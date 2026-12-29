@@ -1,0 +1,51 @@
+{
+ "id": 1540,
+ "text": "“I do not believe it,” replied the Canadian.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "8",
+   44
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "believe",
+  "replied",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ]
+ ],
+ "center": [
+  0,
+  44
+ ],
+ "quote": "“I do not believe it,” replied the Canadian.",
+ "contrast": "",
+ "previous": 0.33989018201828003,
+ "link": 2212,
+ "similarity": 0.7494,
+ "note": "与上段关联较弱。跨章 2212，共词 replied, canadian。",
+ "ask": "结合「believe」，答复改变了先前哪项要求？",
+ "interpretation": "该句为直接引语，加拿大人以否定态度回应某事，表明其不认同前文所述内容。此回应独立成句，强调其立场，且“replied”暗示该回应是对话中的一环，需结合上下文理解所反对的具体对象。原文未说明“它”指何事，亦未交代加拿大人态度的成因，故其拒绝理由与背景仍属未知。",
+ "anchor": "“I do not believe it,” replied the Canadian.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 120,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

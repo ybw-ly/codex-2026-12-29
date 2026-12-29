@@ -1,0 +1,49 @@
+{
+ "id": 617,
+ "text": "“We have arrived,” said the captain.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "9",
+   36
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "arrived"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ]
+ ],
+ "center": [
+  0,
+  36
+ ],
+ "quote": "“We have arrived,” said the captain.",
+ "contrast": "",
+ "previous": 0.5459761023521423,
+ "link": 1260,
+ "similarity": 0.749,
+ "note": "邻段对照。跨章 1260，向量相近，未命中共词。",
+ "ask": "结合「arrived」，行动改变了谁的处境？",
+ "interpretation": "这句话是船长宣告抵达的明示性陈述，具有仪式感和权威性。它直接传达事件完成——抵达目的地，同时“said the captain”强调由权威人物确认，暗示此前可能有航行过程或不确定性。但原文未说明抵达的具体地点、时间或乘客/船员反应，也未解释为何此刻才宣告，这些细节尚待补充。",
+ "anchor": "“We have arrived,” said the captain.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 116,
+  "total_tokens": 196,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

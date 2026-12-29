@@ -1,0 +1,777 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 2161",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 40 章 · 2161 This speed was k",
+     "e": "This speed was kept up for several days, and in the evening of the 9th of April we sighted the most easterly point of South America that forms Cape San Roque. But then the Nautilus swerved again, and sought the lowest depth of a submarine valley, which is between this cape and Sierra Leone on the African coast. This valley bifurcates to the parallel of the Antilles, and terminates at the north by the enormous depression of 9,000 yards. In this place, the geological basin of the ocean forms, as far as the Lesser Antilles, a cliff of three and a half miles perpendicular in height, and at the parallel of the Cape Verde Islands, another wall not less considerable, that incloses thus all the sunk continent of the Atlantic. The bottom of this immense valley is dotted with some mountains, that give to these submarine places a picturesque aspect. I speak, moreover, from the manuscript charts that were in the library of the Nautilus-charts evidently due to Captain Nemo’s hand, and made after his personal observations. For two days the desert and deep waters were visited by means of the inclined planes. The Nautilus was furnished with long diagonal broadsides, which carried it to all elevations. But, on the 11th of April, it rose suddenly, and land appeared at the mouth of the Amazon River, a vast estuary, the embouchure of which is so considerable that it freshens the sea-water for the distance of several leagues.",
+     "loc": "第 40 章 · 2161 · 先定位原文再独立生成",
+     "n": "这段文字明确指出，潜艇“鹦鹉螺号”在四月九日晚上抵达南美最东端的圣罗克角，此前已维持高速航行数日。该短语强调航行节奏与地理节点的衔接，暗示速度是实现连续探索的关键。但未说明为何选择此速度，亦未解释为何在抵达圣罗克角后转向，这构成原文尚未解答的具体问题。",
+     "role": "原文",
+     "match": "This speed was kept up for several days, and in the evening of the 9th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号"
+    },
+    {
+     "t": "第 40 章 · 2162 Twenty miles to ",
+     "e": "The equator was crossed. Twenty miles to the west were the Guianas, a French territory, on which we could have found an easy refuge; but a stiff breeze was blowing, and the furious waves would not have allowed a single boat to face them. Ned Land understood that, no doubt, for he spoke not a word about it. For my part, I made no allusion to his schemes of flight, for I would not urge him to make an attempt that must inevitably fail. I made the time pass pleasantly by interesting studies. During the days of April 11 th and 12th the Nautilus did not leave the surface of the sea, and the net brought in a marvelous haul of zoöphytes, fish, and reptiles. Some zoöphytes had been fished up by the chain of the nets; they were for the most part beautiful phyctallines, belonging to the actinidian family, and among other species the phyctalis protexta, peculiar to that part of the ocean, with a little cylindrical trunk, ornamented with vertical lines, speckled with red dots, crowning a marvelous blossoming of tentacles. As to the mollusks, they consisted of some I had already observed—turritellas, olive porphyras, with regular lines intercrossed, with red spots standing out plainly against the flesh; odd peteroceras, like petrified scorpions; translucid hyaleas, argonauts, cuttle-fish (excellent eating), and certain species of calmars that naturalists of antiquity have classed among the flying-fish, and that serve principally for bait for cod fishing. I had not an opportunity of studying several species of fish on these shores. Among the cartilaginous ones, petromyzons-pricka, a sort of eel, fifteen inches long, with a greenish head, violet fins, gray-blue back, brown belly, silvered and sown with bright spots, the pupil of the eye encircled with gold—a curious animal that the current of the Amazon had drawn to the sea, for they inhabit fresh waters—tuberculated streaks, with pointed snouts, and a long loose tail, armed with a long jagged sting; little sharks, a yard long, gray and whitish skin, and several rows of teeth, bent back, that are generally known by the name of pantouffles; vespertilios, a kind of red isosceles triangle, half a yard long, to which pectorals are attached by fleshy prolongations that make them look like bats, but that their horny appendage, situated near the nostrils, has given them the name of sea-unicorns; lastly, some species of balistæ, the curassavian, whose spots were of a brilliant gold color, and the capriscus of clear violet, and with varying shades like a pigeon’s throat.",
+     "loc": "第 40 章 · 2162 · 先定位原文再独立生成",
+     "n": "该段落明示：船在赤道以南二十英里处，西边是法属圭亚那，本可作为避难所。但因强风与汹涌海浪，无人能乘小艇靠近。作者未提及其他人物的逃亡计划，因知其必败。此短语与后文“Ned Land沉默”“我未催促”形成对照——地理上可逃，实际却不可行。未解决的问题：为何作者明知可逃却不主动提议？是否因对Ned Land的判断？或另有隐情？",
+     "role": "原文",
+     "match": "Twenty miles to the west were the Guianas, a French territory, on whic",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Ned Land沉默 / 我未催促"
+    },
+    {
+     "t": "第 40 章 · 2163 I end here this ",
+     "e": "I end here this catalogue, which is somewhat dry, perhaps, but very exact, with a series of bony fish that I observed in passing, belonging to the apteronotes, and whose snout is white as snow, the body of a beautiful black, marked with a very long loose fleshy strip; odontognathes, armed with spikes; sardines, nine inches long, glittering with a bright silver light; a species of mackerel provided with two anal fins; centronotes of a blackish tint, that are fished for with torches, long fish, two yards in length, with fat flesh, white and firm, which, when they are fresh, taste like eel, and when dry, like smoked salmon; labres, half red, covered with scales only at the bottom of the dorsal and anal fins; chrysoptera, on which gold and silver blend their brightness with that of the ruby and topaz; golden-tailed spares, the flesh of which is extremely delicate, and whose phosphorescent properties betray them in the midst of the waters; orange-colored spares with a long tongue; maigres, with gold caudal fins, dark thorn-tails, anableps of Surinam, etc.",
+     "loc": "第 40 章 · 2163 · 先定位原文再独立生成",
+     "n": "作者在此处收束其物种清单，承认描述略显枯燥，但强调其精确性。该短语为段落收尾，暗示前文详尽罗列的鱼类观察记录虽无文采，却具科学价值。其“dry”与“very exact”形成对比，凸显作者对客观记录的坚持。未解决的问题：为何作者不补充主观感受或生态背景，仅聚焦形态与实用特性？",
+     "role": "原文",
+     "match": "I end here this catalogue, which is somewhat dry, perhaps, but very ex",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 40 章 · 2164 But Conseil, not",
+     "e": "Notwithstanding this “et cetera,” I must not omit to mention fish that Conseil will long remember, and with good reason. One of our nets had hauled up a sort of very flat ray-fish, which, with the tail cut off, formed a perfect disk, and weighed twenty ounces. It was white underneath, red above, with large round spots of dark blue encircled with black, very glossy skin, terminating in a bilobed fin. Laid out on the platform, it struggled, tried to turn itself by convulsive movements, and made so many efforts that one last turn had nearly sent it into the sea. But Conseil, not wishing to let the fish go, rushed to it, and, before I could prevent him, had seized it with both hands. In a moment he was overthrown, his legs in the air, and half his body paralyzed, crying:",
+     "loc": "第 40 章 · 2164 · 先定位原文再独立生成",
+     "n": "Conseil因不愿放走鱼而冲向它，动作之急在“before I could prevent him”中显出他已先于叙述者反应。此句强调动作的突发性与主观意志，与前文“鱼挣扎欲翻转”的动态形成张力。鱼的挣扎与Conseil的冲动构成物理与心理的对抗，但原文未解释为何Conseil如此执着——是出于情感、实用，还是习惯？此动机未明，是当前段落未解之点。",
+     "role": "原文",
+     "match": "But Conseil, not wishing to let the fish go, rushed to it, and, before",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鱼挣扎欲翻转"
+    },
+    {
+     "t": "第 40 章 · 2165 “Oh, master, mas",
+     "e": "“Oh, master, master! Come to me!”",
+     "loc": "第 40 章 · 2165 · 先定位原文再独立生成",
+     "n": "该短语为呼喊式重复，体现说话者对“master”的极度依赖或情感投射，重复“master”强化情感强度，暗示其身份地位或心理依附。明示为情绪激动的呼求，猜测可能隐含对权威的服从或对拯救的渴望。未解决的问题：为何仅用“master”而不提具体身份或情境？是否因文化语境中“master”已隐含特定角色？",
+     "role": "原文",
+     "match": "“Oh, master, master!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 40 章 · 2166 Indeed, they, li",
+     "e": "It was the first time the poor boy had not spoken to me in the third person. The Canadian and I took him up, and rubbed his contracted arms till he became sensible. The unfortunate Conseil had attacked a crampfish of the most dangerous kind, the cumana. This odd animal, in a medium conductor like water, strikes fish at several yards’ distance, so great is the power of its electric organ, the two principal surfaces of which do not measure less than twenty-seven square feet. The next day, April 12, the Nautilus approached the Dutch coast, near the mouth of the Maroni. There several groups of sea-cows herded together; they were manatees, that, like the dugong and the stellera, belong to the sirenian order. These beautiful animals, peaceable and inoffensive, from eighteen to twenty-one feet in length, weigh at least sixteen hundredweight. I told Ned Land and Conseil that provident nature had assigned an important rôle to these mammalia. Indeed, they, like the seals, are designed to graze on the submarine prairies, and thus destroy the accumulation of weed that obstructs the tropical rivers.",
+     "loc": "第 40 章 · 2166 · 先定位原文再独立生成",
+     "n": "该段落明确指出，海牛与海豹一样，被自然赋予在海底草场啃食的职责，从而清除热带河流的水生杂草。此句承接前文对海牛生态角色的描述，通过类比海豹强化其功能性。但原文未解释为何“设计”这一拟人化表述，也未说明“海底草场”具体指何种生态系统或其分布范围。",
+     "role": "原文",
+     "match": "Indeed, they, like the seals, are designed to graze on the submarine p",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　设计 / 海底草场"
+    },
+    {
+     "t": "第 40 章 · 2167 Then, infested w",
+     "e": "“And do you know,” I added, “what has been the result since men have almost entirely annihilated this useful race? That the putrified weeds have poisoned the air, and the poisoned air causes the yellow fever, that desolates these beautiful countries. Enormous vegetations are multiplied under the torrid seas, and the evil is irresistibly developed from the mouth of the Rio de la Plata to Florida. If we are to believe Toussenel, this plague is nothing to what it would be if the seas were cleared of whales and seals. Then, infested with poulps, medusæ, and cuttle-fish, they would become immense centers of infection, since their waves would not possess ‘these vast stomachs that God had charged to infest the surface of the seas.’ ”",
+     "loc": "第 40 章 · 2167 · 先定位原文再独立生成",
+     "n": "该短语描述若海洋失去鲸类与海豹的“净化”作用，将被章鱼、水母和乌贼等生物占据，从而成为巨大传染源。作者借“上帝赋予巨胃以污染海面”之说，暗示海洋生物的生态功能被破坏后，其污染能力将失控。此推论依赖于对海洋生态链的假设性重构，但未说明为何这些生物比鲸类更具传染性，亦未解释“巨胃”如何具体导致污染。",
+     "role": "原文",
+     "match": "Then, infested with poulps, medusæ, and cuttle-fish, they would become",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　净化 / 上帝赋予巨胃以污染海面 / 巨胃"
+    },
+    {
+     "t": "第 40 章 · 2168 However, without",
+     "e": "However, without disputing these theories, the crew of the Nautilus took possession of half a dozen manatees. They provisioned the larders with excellent flesh, superior to beef and veal. This sport was not interesting. The manatees allowed themselves to be hit without defending themselves. Several thousand pounds of meat were stored up on board to be dried, On this day, a successful haul of fish increased the stores of the Nautilus, so full of game were these seas. They were echeneides belonging to the third family of the malacopterygiens ; their flattened disks were composed of transverse movable cartilaginous plates, by which the animal was enabled to create a vacuum, and so to adhere to any object like a cupping-glass. The remora that I had observed in the Mediterranean belongs to this species. But the one of which we are speaking was the echeneis osteochera, peculiar to this sea.",
+     "loc": "第 40 章 · 2168 · 先定位原文再独立生成",
+     "n": "尽管未否定前述理论，鹦鹉螺号船员仍捕获了数头海牛，将其肉作为优质补给，优于牛肉与小牛肉。此行为非出于狩猎乐趣，因海牛毫无抵抗。该段明示船员行动与理论无关，强调实际收获。但未说明为何“不争理论”仍执行捕猎，亦未解释理论与捕猎行为间潜在关联，此为原文未解之点。",
+     "role": "原文",
+     "match": "However, without disputing these theories, the crew of the Nautilus to",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不争理论"
+    },
+    {
+     "t": "第 40 章 · 2169 The fishing over",
+     "e": "The fishing over, the Nautilus neared the coast. About here a number of sea-turtles were sleeping on the surface of the water. It would have been difficult to capture these precious reptiles, for the least noise awakens them, and their solid skull is proof against the harpoon. But the echeneis effects their capture with extraordinary precision and certainty. This animal is, indeed, a living fishhook, which would make the fortune of an inexperienced fisherman. The crew of the Nautilus tied a ring to the tail of these fish, so large as not to encumber their movements, and to this ring a long cord, lashed to the ship’s side by the other end. The echeneids, thrown into the sea, directly began their game, and fixed themselves to the breastplate of the turtles. Their tenacity was such that they were torn rather than let go their hold. The men hauled them on board, and with them the turtles to which they adhered. They took also several cacouannes a yard long, which weighed 400 lbs. Their carapace covered with large horny plates, thin, transparent, brown, with white and yellow spots, fetch a good price in the market. Besides, they were excellent in an edible point of view, as well as the fresh turtles, which have an exquisite flavor. This day’s fishing brought to a close our stay on the shores of the Amazon, and by nightfall the Nautilus had regained the high seas.",
+     "loc": "第 40 章 · 2169 · 先定位原文再独立生成",
+     "n": "捕鱼结束后，鹦鹉螺号接近海岸，这一句标志着从海上作业转向沿岸活动的转折。它为后文“海龟在水面休憩”提供地理与时间背景，暗示捕捞时机成熟。同时，该句明示航行状态变化，但未说明为何“捕鱼结束”后立即转向海岸——是因资源耗尽？还是计划性安排？原文未解释此决策动机，属未解决细节。",
+     "role": "原文",
+     "match": "The fishing over, the Nautilus neared the coast.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　海龟在水面休憩 / 捕鱼结束"
+    },
+    {
+     "t": "第 41 章 · 2172 FOR SEVERAL DAYS",
+     "e": "FOR SEVERAL DAYS THE Nautilus kept off from the American coast. Evidently it did not wish to risk the tides of the Gulf of Mexico, or of the sea of the Antilles. April 16th, we sighted Martinique and Guadaloupe from a distance of about thirty miles. I saw their tall peaks for an instant. The Canadian, who counted on carrying out his projects in the Gulf, by either landing, or hailing one of the numerous boats that coast from one island to another, was quite disheartened. Flight would have been quite practicable, if Ned Land had been able to take possession of the boat without the captain’s knowledge. But in the open sea it could not be thought of. The Canadian, Conseil, and I had a long conversation on this subject. For six months we had been prisoners on board the Nautilus. We had traveled 17,000 leagues; and, as Ned Land said, there was no reason why it should not come to an end. We could hope nothing from the captain of the Nautilus, but only from ourselves. Besides, for some time past he had become graver, more retired, less sociable. He seemed to shun me. I met him rarely. Formerly, he was pleased to explain the submarine marvels to me; now, he left me to my studies, and came no more to the saloon. What change had come over him? For what cause? For my part, I did not wish to bury with me my curious and novel studies. I had now the power to write the true book of the sea; and this book, sooner or later, I wished to see daylight. Then again, in the water by the Antilles, ten yards below the surface of the waters, by the open panels, what interesting products I had to enter on my daily notes! There were, among other zoöphytes, those known under the name of physalis pelagica, a sort of large oblong bladder with mother-of-pearl rays, holding out their membranes to the wind, and letting their blue tentacles float like threads of silk; charming medusæ to the eye, real nettles to the touch, that distill a corrosive fluid. There were also annelides, a yard and a half long, furnished with a pink horn, and with 1,700 locomotive organs that wind through the waters, and throw out in passing all the light of the solar spectrum. There were, in the fish category, some Malabar rays, enormous gristly things, ten feet long, weighing 600 pounds, the pectoral fin triangular in the midst of a slightly humped back, the eyes fixed in the extremities of the face, beyond the head, and which floated like weft, and looked sometimes like an opaque shutter on our glass window. There were American balistæ, which nature has only dressed in black and white; gobies, with yellow fins and prominent jaw; mackerel sixteen feet long, with short pointed teeth, covered with small scales, belonging to the albicore species. Then, in swarms, appeared gray mullet, covered with stripes of gold from the head to the tail, beating their resplendent fins, like masterpieces of jewelry, consecrated formerly to Diana, particularly sought after by rich Romans, and of which the proverb says, “Whoever takes them does not eat them.” Lastly, pomacanthe dorees, ornamented with emerald bands, dressed in velvet and silk, passed before our eyes like Veronese lords; spurred spari passed with their pectoral fins; clupanodons, fifteen inches long, enveloped in their phosphorescent light; mullet beat the sea with their large jagged tails; red vendaces seemed to mow the waves with their showy pectoral fins; and silvery selenes, worthy of their name, rose on the horizon of the waters like so many moons with whitish rays. April 20th, we had risen to a mean height of 1,500 yards. The land nearest us then was the archipelago of the Bahamas. There rose high submarine cliffs covered with large weeds, giant laminariæ and fuci, a perfect espalier of hydrophytes worthy of a Titan world. It was about eleven o’clock when Ned Land drew my attention to a formidable pricking, like the sting of an ant, which was produced by means of large seaweeds.",
+     "loc": "第 41 章 · 2172 · 先定位原文再独立生成",
+     "n": "“FOR SEVERAL DAYS THE Nautilus kept off from the American coast”表明潜艇为规避墨西哥湾或加勒比海的潮汐风险而主动远离海岸。这一行为直接导致加拿大人原计划在近岸登陆或拦截船只落空，凸显其行动受制于环境与船长的控制。该短语为后文“我们被困六月”“船长疏离”等情节提供背景，暗示潜艇的航行策略与船长的谨慎态度。未解问题：为何船长如此规避潮汐？是否另有隐情？",
+     "role": "原文",
+     "match": "FOR SEVERAL DAYS THE Nautilus kept off from the American coast.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们被困六月 / 船长疏离"
+    },
+    {
+     "t": "第 41 章 · 2173 “Well,” I said, ",
+     "e": "“Well,” I said, “these are proper caverns for poulps, and I should not be astonished to see some of these monsters.”",
+     "loc": "第 41 章 · 2173 · 先定位原文再独立生成",
+     "n": "“well”引出说话者对眼前洞穴环境的判断，明确指出这些洞穴“适合章鱼”，暗示其天然适配性。后半句“我不会感到惊讶”强化了对“怪物出现”的预期，构成因果关系：环境适配→预期生物存在。此判断基于视觉观察与常识推断，属明示内容。未解决的问题：为何说话者未提及其他可能生物，或洞穴是否曾有章鱼活动？",
+     "role": "原文",
+     "match": "“Well,” I said, “these are proper caverns for poulps, and I should not",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well / 适合章鱼 / 我不会感到惊讶 / 怪物出现"
+    },
+    {
+     "t": "第 41 章 · 2174 “Cuttle-fish, re",
+     "e": "“What!” said Conseil. “Cuttle-fish, real cuttle-fish, of the cephalopod class?”",
+     "loc": "第 41 章 · 2174 · 先定位原文再独立生成",
+     "n": "康塞尔惊讶地确认“墨鱼”是否真属于头足类，其措辞强调“真实”与“分类学归属”，暗示他此前可能对墨鱼的认知存在模糊或误解。此句通过重复“cuttle-fish”强化语气，显示他对物种真实性的质疑。但原文未说明他为何如此惊讶，也未解释“头足类”这一分类在当时是否已为公众所熟知，这构成一个未解答的背景认知问题。",
+     "role": "原文",
+     "match": "“Cuttle-fish, real cuttle-fish, of the cephalopod class?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　墨鱼 / 真实 / 分类学归属 / 头足类"
+    },
+    {
+     "t": "第 41 章 · 2175 “No,” I said; “p",
+     "e": "“No,” I said; “poulps of huge dimensions.”",
+     "loc": "第 41 章 · 2175 · 先定位原文再独立生成",
+     "n": "这句话是说话者对前文某个说法的否定，明确指出“不是普通章鱼”，而是“巨型章鱼”。其中“poulps”为“octopus”的拼写错误，结合上下文可推断为作者笔误。短语“of huge dimensions”强调体型之大，与前文可能提及的普通章鱼形成对比。未解决的问题：作者为何在此处使用错误拼写，是否为刻意幽默或疏忽？",
+     "role": "原文",
+     "match": "“No,” I said; “poulps of huge dimensions.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不是普通章鱼 / 巨型章鱼 / octopus"
+    },
+    {
+     "t": "第 41 章 · 2176 “I will never be",
+     "e": "“I will never believe that such animals exist,” said Ned.",
+     "loc": "第 41 章 · 2176 · 先定位原文再独立生成",
+     "n": "Ned明确表达对某种动物存在的绝对否定，语气强烈，暗示其认知框架中该物种不可能存在。此句为直接引语，凸显其个人立场，未提供任何证据或理由，仅作主观断言。该断语与后文可能的反驳或事实呈现形成潜在张力，但原文未展开任何反驳或解释，故未解决“为何Ned如此断言”的动机或依据问题。",
+     "role": "原文",
+     "match": "“I will never believe that such animals exist,” said Ned.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何Ned如此断言"
+    },
+    {
+     "t": "第 41 章 · 2177 “Well,” said Con",
+     "e": "“Well,” said Conseil, with the most serious air in the world, “I remember perfectly to have seen a large vessel drawn under the waves by a cephalopod’s arm.”",
+     "loc": "第 41 章 · 2177 · 先定位原文再独立生成",
+     "n": "Conseil以极其严肃的语气陈述他亲眼目睹一艘大船被头足类动物的触手拖入水下的记忆。此句明示其证言具有个人见证性质，且情绪庄重，暗示事件非虚构。其“最严肃的神情”与“完美记得”形成语义强化，凸显其可信度。但原文未说明该事件发生的具体时间、地点或头足类物种，亦未解释为何他如此确信。",
+     "role": "原文",
+     "match": "“Well,” said Conseil, with the most serious air in the world, “I remem",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最严肃的神情 / 完美记得"
+    },
+    {
+     "t": "第 41 章 · 2178 said the Canadia",
+     "e": "“You saw that?” said the Canadian.",
+     "loc": "第 41 章 · 2178 · 先定位原文再独立生成",
+     "n": "“said the Canadian”表明说话者身份，是对话中明确标注的叙述性插入，用于区分发言者国籍或背景，强化场景真实感。该短语与前文“你看到那了吗？”构成完整对话单位，暗示加拿大人正在回应某视觉事件。但原文未说明“那”指何物，也未交代听者反应，故“那”具体所指仍属未解细节。",
+     "role": "原文",
+     "match": "said the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你看到那了吗？"
+    },
+    {
+     "t": "第 41 章 · 2179 “Yes, Ned.”",
+     "e": "“Yes, Ned.”",
+     "loc": "第 41 章 · 2179 · 先定位原文再独立生成",
+     "n": "“是的，奈德。”这句简短回应表明说话者对奈德的提议或指令表示认同，语气中性但略带顺从。它在对话中起到确认作用，暗示此前有某种请求或陈述，而当前回应维持了角色间权力或服从关系。未说明为何回应如此简短，也未解释奈德是否期待更复杂的回应，这使角色动机和对话张力尚不明确。",
+     "role": "原文",
+     "match": "“Yes, Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　是的，奈德。"
+    },
+    {
+     "t": "第 41 章 · 2180 “With your own e",
+     "e": "“With your own eyes?”",
+     "loc": "第 41 章 · 2180 · 先定位原文再独立生成",
+     "n": "“With your own eyes?” 是一句质疑性反问，暗示对方应亲自验证而非依赖他人转述。它常用于强调亲眼所见的权威性，或挑战对方对信息来源的可靠性。该短语与上下文中的视觉证据或证词形成对照，暗示存在主观性或误导性。但原文未说明“亲眼所见”的标准或如何判断其真实性，也未解释为何对方不能或不愿亲自确认。",
+     "role": "原文",
+     "match": "“With your own eyes?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亲眼所见"
+    },
+    {
+     "t": "第 41 章 · 2181 “With my own eye",
+     "e": "“With my own eyes.”",
+     "loc": "第 41 章 · 2181 · 先定位原文再独立生成",
+     "n": "“With my own eyes.”强调亲眼所见，排除他人转述或间接证据，凸显观察者主观在场的真实性。此短语常用于强化证词或陈述的可靠性，暗示说话人拒绝依赖传闻或推断。但原文未说明该观察是否受情绪影响，也未交代观察环境是否客观，因此无法判断其证言是否完全可信。",
+     "role": "原文",
+     "match": "“With my own eyes.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2182 “Where, pray, mi",
+     "e": "“Where, pray, might that be?”",
+     "loc": "第 41 章 · 2182 · 先定位原文再独立生成",
+     "n": "该短语为反问式疑问句，含轻微讽刺或调侃语气，通过“pray”（请）与“might”（可能）的搭配，暗示说话人对对方所指地点的荒谬性或不确定性感到不耐烦。其结构将疑问与礼貌混用，凸显语境中对话双方的微妙张力。未明确说明“that”具体指代何物，亦未交代提问者为何质疑，故“that”的指代对象仍属未解之谜。",
+     "role": "原文",
+     "match": "“Where, pray, might that be?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2183 Malo,” answered ",
+     "e": "“At St. Malo,” answered Conseil.",
+     "loc": "第 41 章 · 2183 · 先定位原文再独立生成",
+     "n": "Conseil明确指出地点为“St. Malo”，这是他作为叙述者提供的具体地理信息，用于定位事件发生地。该短语承接前文提问，构成直接回应，表明对话中存在询问与应答关系。但原文未说明为何提及此地，也未解释其在整体情节中的作用，因此尚不清楚该地点与后续发展有何关联。",
+     "role": "原文",
+     "match": "Malo,” answered Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2184 said Ned ironica",
+     "e": "“In the port?” said Ned ironically.",
+     "loc": "第 41 章 · 2184 · 先定位原文再独立生成",
+     "n": "Ned 用讽刺语气说话，表明他对此事持怀疑或不屑态度，暗示“在港口”这一说法不合逻辑或令人难以置信。他的语气与语境形成张力，可能回应前文某人对地点的断言。但原文未说明他讽刺的对象是谁，也未交代“在港口”为何荒谬，因此无法判断其讽刺是否针对特定人物或情境。",
+     "role": "原文",
+     "match": "said Ned ironically.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在港口 / 在港口"
+    },
+    {
+     "t": "第 41 章 · 2185 “No; in a church",
+     "e": "“No; in a church,” replied Conseil.",
+     "loc": "第 41 章 · 2185 · 先定位原文再独立生成",
+     "n": "Conseil明确否定了前文的某种假设，强调事件发生在教堂内。这一回答具有场景限定功能，暗示此前对话中提及的地点或情境可能被误判。其语气简洁，表明他对此地的确认是确定的，而非推测。但原文未说明为何他如此肯定，也未交代教堂内具体发生了什么，这使读者无法判断该场景对情节的真正作用。",
+     "role": "原文",
+     "match": "“No; in a church,” replied Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2186 cried the Canadi",
+     "e": "“In a church!” cried the Canadian.",
+     "loc": "第 41 章 · 2186 · 先定位原文再独立生成",
+     "n": "“cried the Canadian”表明说话者情绪激动，且身份明确为加拿大人，其呼喊内容“在教堂里”暗示场景突兀或语境反常。该短语通过身份标签强化语气的戏剧性，同时“cried”暗示非理性或震惊反应。但原文未说明为何在教堂内如此惊呼，也未交代听者反应或后续发展，故事件动机与社会语境仍存疑。",
+     "role": "原文",
+     "match": "cried the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在教堂里"
+    },
+    {
+     "t": "第 41 章 · 2187 In a picture rep",
+     "e": "“Yes; friend Ned. In a picture representing the poulp in question.”",
+     "loc": "第 41 章 · 2187 · 先定位原文再独立生成",
+     "n": "该短语表明说话者正在指代一幅具体图像，其中描绘了“所讨论的章鱼”。此表达强调视觉媒介在沟通中的作用，暗示对话背景可能涉及图像分析或艺术再现。明示的是图像与章鱼的关联，但未说明图像来源或为何选择该图像。未解决的问题是：为何用图像而非实物或文字描述来指代该章鱼？",
+     "role": "原文",
+     "match": "In a picture representing the poulp in question.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　所讨论的章鱼"
+    },
+    {
+     "t": "第 41 章 · 2188 said Ned Land, b",
+     "e": "“Good!” said Ned Land, bursting out laughing.",
+     "loc": "第 41 章 · 2188 · 先定位原文再独立生成",
+     "n": "该句描述尼德·兰在听到某事后的即时反应，其“bursting out laughing”表明笑声突然爆发，情绪强烈且未加掩饰，暗示他被逗乐或感到荒谬。此动作与“said”并列，说明笑声是伴随言语的自然反应，非独立行为。但原文未交代他为何笑，也未说明“good”是否为他人所言或其语境，故其情绪触发机制尚不明确。",
+     "role": "原文",
+     "match": "said Ned Land, bursting out laughing.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　good"
+    },
+    {
+     "t": "第 41 章 · 2189 Lastly, the anci",
+     "e": "“He is quite right,” I said. “I have heard of this picture; but the subject represented is taken from a legend, and you know what to think of legends in the matter of natural history. Besides, when it is a question of monsters, the imagination is apt to run wild. Not only is it supposed that these poulps can draw down vessels, but a certain Olaüs Magnus speaks of a cephalopod a mile long, that is more like an island than an animal. It is also said that the Bishop of Nidros was building an altar on an immense rock. Mass finished, the rock began to walk, and returned to the sea. The rock was a poulp. Another bishop, Pontoppidan, speaks also of a poulp on which a regiment of cavalry could maneuver. Lastly, the ancient naturalists speak of monsters whose mouths were like gulfs, and which were too large to pass through the Straits of Gibraltar.”",
+     "loc": "第 41 章 · 2189 · 先定位原文再独立生成",
+     "n": "该句明示古代自然学家曾描述过口如海湾、体型庞大到无法通过直布罗陀海峡的怪物。此描述与前文所述的“传说中怪物”形成递进，强化了“想象失控”的论点。但原文未说明这些自然学家是否基于观察或文献，亦未解释为何“口如海湾”这一特征被特别强调，其与“无法通过海峡”之间是否存在逻辑关联，仍属未解之谜。",
+     "role": "原文",
+     "match": "Lastly, the ancient naturalists speak of monsters whose mouths were li",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　传说中怪物 / 想象失控 / 口如海湾 / 无法通过海峡"
+    },
+    {
+     "t": "第 41 章 · 2190 “But how much is",
+     "e": "“But how much is true of these stories?” asked Conseil.",
+     "loc": "第 41 章 · 2190 · 先定位原文再独立生成",
+     "n": "这句话是康塞尔对先前所听故事真实性提出质疑，直接点出核心问题：这些叙述中有多少是真实的。它承接前文可能存在的虚构或夸张成分，暗示叙述者或听众对事实的不确定态度。此句为后续展开真相或澄清铺垫，但原文未说明“这些故事”具体指哪些，也未交代为何康塞尔会在此时提出质疑，其动机与背景尚不明确。",
+     "role": "原文",
+     "match": "“But how much is true of these stories?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这些故事"
+    },
+    {
+     "t": "第 41 章 · 2191 Besides, accordi",
+     "e": "“Nothing, my friends; at least of that which passes the limit of truth to get to fable or legend. Nevertheless, there must be some ground for the imagination of the story-tellers. One cannot deny that poulps and cuttle-fish exist of a large species, inferior, however, to the cetaceans. Aristotle has stated the dimensions of a cuttle-fish as five cubits, or nine feet two inches. Our fishermen frequently see some that are more than four feet long. Some skeletons of poulps are preserved in the museums of Trieste and Montpellier, that measure two yards in length. Besides, according to the calculations of some naturalists, one of these animals, only six feet long, would have tentacles twenty-seven feet long. That would suffice to make a formidable monster.”",
+     "loc": "第 41 章 · 2191 · 先定位原文再独立生成",
+     "n": "该短语引出自然学家对章鱼或乌贼体型的推算，强调其触手长度远超身体，从而为“怪物”形象提供科学依据。前文提及真实生物存在，此句则用数据强化想象基础，暗示体型比例的夸张性。但原文未说明这些计算是否基于现存标本或理论模型，亦未解释为何仅六英尺体长对应二十七英尺触手，此比例是否合理存疑。",
+     "role": "原文",
+     "match": "Besides, according to the calculations of some naturalists, one of the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怪物"
+    },
+    {
+     "t": "第 41 章 · 2192 “Do they fish fo",
+     "e": "“Do they fish for them in these days?” asked Ned.",
+     "loc": "第 41 章 · 2192 · 先定位原文再独立生成",
+     "n": "这句话是Ned提出的疑问，询问当前是否仍有人捕捞“它们”（指代前文提及的某种生物）。该句以现在时态“do they fish”暗示对当下行为的质疑，隐含对传统捕捞方式或生态现状的反思。“in these days”强调时间对比，暗示与过去形成对照。但原文未明确“它们”具体为何物，也未说明Ned为何对此提问，其背后动机或语境未被解答。",
+     "role": "原文",
+     "match": "“Do they fish for them in these days?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　它们 / do they fish / 它们"
+    },
+    {
+     "t": "第 41 章 · 2193 One of my friend",
+     "e": "“If they do not fish for them, sailors see them at least. One of my friends, Captain Paul Bos of Havre, has often affirmed that he met one of these monsters, of colossal dimensions, in the Indian seas. But the most astonishing fact, and which does not permit of the denial of the existence of these gigantic animals, happened some years ago, in 1861.”",
+     "loc": "第 41 章 · 2193 · 先定位原文再独立生成",
+     "n": "该句明示作者引用一位朋友——来自勒阿弗尔的船长保罗·博斯——多次声称曾在印度洋目击巨型生物。此陈述作为佐证，强化前文“若无人捕捞，海员至少会见到它们”的论点，暗示目击者非偶然。但未说明博斯是否提供具体细节或证据，亦未确认其可信度，属明示事实但未解决“目击是否真实”这一核心问题。",
+     "role": "原文",
+     "match": "One of my friends, Captain Paul Bos of Havre, has often affirmed that ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　若无人捕捞，海员至少会见到它们 / 目击是否真实"
+    },
+    {
+     "t": "第 41 章 · 2194 “What is the fac",
+     "e": "“What is the fact?” asked Ned Land.",
+     "loc": "第 41 章 · 2194 · 先定位原文再独立生成",
+     "n": "“what is the fact?”是内德·兰德直接质问的句子，表明他要求确认某个具体事实，而非接受模糊解释或主观判断。此句出现在他质疑他人陈述时，凸显其理性、务实甚至怀疑的态度。该短语与上下文中的冲突或信息争议相关，暗示对话中存在未被证实的主张。但原文未说明他质问的具体对象或事实内容，因此无法判断其质疑的性质或动机。",
+     "role": "原文",
+     "match": "“What is the fact?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what is the fact?"
+    },
+    {
+     "t": "第 41 章 · 2195 In 1861, to the ",
+     "e": "“This is it. In 1861, to the northeast of Teneriffe, very nearly in the same latitude we are in now, the crew of the dispatch-boat Alector perceived a monstrous cuttle-fish swimming in the waters. Captain Bouguer went near to the animal, and attacked it with harpoons and guns, without much success, for balls and harpoons glided over the soft flesh. After several fruitless attempts, the crew tried to pass a slip-knot round the body of the mollusk. The noose slipped as far as the caudal fins, and there stopped. They tried then to haul it on board, but its weight was so considerable that the tightness of the cord separated the tail from the body, and, deprived of this ornament, he disappeared under the water.”",
+     "loc": "第 41 章 · 2195 · 先定位原文再独立生成",
+     "n": "1861年，位于特内里费岛东北方向、几乎与当前纬度相同的位置，船员目击到一只巨型乌贼。此地理坐标设定为事件发生的具体空间背景，暗示该海域可能具备特殊生态或洋流条件，利于巨型生物出现。但原文未解释为何该区域在当时被选为航行路线，也未说明是否曾有类似目击记录，这一地理关联性尚无进一步论证。",
+     "role": "原文",
+     "match": "In 1861, to the northeast of Teneriffe, very nearly in the same latitu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2196 Is that a fact?”",
+     "e": "“Indeed! Is that a fact?”",
+     "loc": "第 41 章 · 2196 · 先定位原文再独立生成",
+     "n": "“Is that a fact?” 是一种带有质疑语气的口语表达，常用于对前文陈述表示怀疑或要求确认。它在对话中起到转折作用，暗示说话人认为对方所言可能不实或需进一步验证。该短语与前文“Indeed!”形成语义张力，前者强调肯定，后者则隐含反问。但原文未说明说话人是否真的怀疑，也未交代对方回应方式，因此无法判断其真实意图或后续发展。",
+     "role": "原文",
+     "match": "Is that a fact?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2197 They proposed to",
+     "e": "“An indisputable fact, my good Ned. They proposed to name this poulp ‘Bouguer’s cuttle-fish.”’",
+     "loc": "第 41 章 · 2197 · 先定位原文再独立生成",
+     "n": "该句明示“他们提议将这只乌贼命名为‘布格的乌贼’”，暗示命名行为由他人发起，且“Bouguer”为某人名，可能与科学发现或命名惯例相关。短语中的“proposed to name”表明命名尚未最终确定，存在未决状态。未解决的问题是：为何选择“Bouguer”？此人与该乌贼有何关联？命名是否基于科学贡献或历史背景？",
+     "role": "原文",
+     "match": "They proposed to name this poulp ‘Bouguer’s cuttle-fish.”’",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们提议将这只乌贼命名为‘布格的乌贼"
+    },
+    {
+     "t": "第 41 章 · 2198 asked the Canadi",
+     "e": "“What length was it?” asked the Canadian.",
+     "loc": "第 41 章 · 2198 · 先定位原文再独立生成",
+     "n": "“asked the Canadian”表明提问者身份明确，为加拿大籍人物，其提问聚焦于“长度”这一具体物理属性。此短语与前文“what length was it?”构成完整问句，体现对话中信息需求的直接性。该动作未揭示提问动机或语境背景，仅明示角色与行为。未解决的问题是：为何此人特别关注长度？是否与前文提及的物体或事件相关？",
+     "role": "原文",
+     "match": "asked the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　长度 / what length was it?"
+    },
+    {
+     "t": "第 41 章 · 2199 said Conseil, wh",
+     "e": "“Did it not measure about six yards?” said Conseil, who, posted at the window, was examining again the irregular windings of the cliff.",
+     "loc": "第 41 章 · 2199 · 先定位原文再独立生成",
+     "n": "Conseil在窗边再次观察悬崖的曲折形态，用“Did it not measure about six yards?”确认其长度。此句通过“posted at the window”表明他处于观察位置，“examining again”暗示此前已有观察，形成连续性。但原文未说明他为何测量、测量依据何在，也未解释“six yards”是否精确或是否与前文事件相关，这些细节仍悬而未决。",
+     "role": "原文",
+     "match": "said Conseil, who, posted at the window, was examining again the irreg",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2200 “Precisely,” I r",
+     "e": "“Precisely,” I replied.",
+     "loc": "第 41 章 · 2200 · 先定位原文再独立生成",
+     "n": "“Precisely,” I replied. 这句话是人物对前文观点的明确肯定，语气坚定，暗示其回应的是对方刚提出的论点或推测。该短语强化了对话中的共识或认同，同时可能带有轻微的强调或讽刺色彩，取决于上下文。但原文未说明对方说了什么，也未交代此回应是否引发后续转折，因此无法判断其情感倾向或对话走向。",
+     "role": "原文",
+     "match": "“Precisely,” I replied.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2201 “Its head,” rejo",
+     "e": "“Its head,” rejoined Conseil, “was it not crowned with eight tentacles, that beat the water like a nest of serpents?”",
+     "loc": "第 41 章 · 2201 · 先定位原文再独立生成",
+     "n": "Conseil在回应中确认章鱼头部有八条触手，如蛇群般搅动水流。此短语强调触手数量与动作特征，呼应前文对章鱼形态的描述。八条触手是章鱼典型解剖结构，此处用于强化视觉意象。但原文未说明触手是否全部同时活动，亦未解释为何用“蛇群”比喻，此细节尚存未解之问。",
+     "role": "原文",
+     "match": "“Its head,” rejoined Conseil, “was it not crowned with eight tentacles",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　蛇群"
+    },
+    {
+     "t": "第 41 章 · 2202 “Precisely.”",
+     "e": "“Precisely.”",
+     "loc": "第 41 章 · 2202 · 先定位原文再独立生成",
+     "n": "“Precisely.” 是一个确认性短语，用于强调前文所述内容完全正确，常作为回应或总结。它在对话中起到强化共识、消除歧义的作用，暗示说话者与对方观点一致。该短语本身无新信息，仅强化已有陈述。未解决的问题是：它为何在此处出现？是否用于回应前文未明示的陈述？其语气是否暗示某种情绪或立场？",
+     "role": "原文",
+     "match": "“Precisely.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2203 “Had not its eye",
+     "e": "“Had not its eyes, placed at the back of its head, considerable development?”",
+     "loc": "第 41 章 · 2203 · 先定位原文再独立生成",
+     "n": "该句以虚拟语气质疑：若眼睛位于头部后方，是否应有显著发育？此设问暗示作者正评估某种生物（如蛇或蜥蜴）的视觉结构是否与其头部形态相适应。短语“placed at the back of its head”明确指出解剖位置，而“considerable development”则强调功能演化预期。未解决的问题是：为何作者用虚拟语气？是否隐含对进化合理性或观察数据的质疑？",
+     "role": "原文",
+     "match": "“Had not its eyes, placed at the back of its head, considerable develo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2204 “Yes, Conseil.”",
+     "e": "“Yes, Conseil.”",
+     "loc": "第 41 章 · 2204 · 先定位原文再独立生成",
+     "n": "“是的，康塞尔。”这一回应表明说话者对康塞尔的指令或提问予以确认，体现服从与协作关系。该短语简洁，无修饰，暗示对话场景中康塞尔处于执行者角色，而说话者可能为权威或引导者。未说明康塞尔所问或所命何事，也未揭示说话者身份，故其具体语境仍存疑。",
+     "role": "原文",
+     "match": "“Yes, Conseil.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　是的，康塞尔。"
+    },
+    {
+     "t": "第 41 章 · 2205 “And was not its",
+     "e": "“And was not its mouth like a parrot’s beak?”",
+     "loc": "第 41 章 · 2205 · 先定位原文再独立生成",
+     "n": "该句通过类比强调嘴部形态的显著特征，将之与鹦鹉喙作比，暗示其结构尖锐、对称或具啄食功能。此描述可能用于强化视觉印象或暗示生物习性，但未说明观察者立场或比较目的。未解释为何选择“鹦鹉喙”作为参照，亦未说明该特征是否具功能性或象征意义。",
+     "role": "原文",
+     "match": "“And was not its mouth like a parrot’s beak?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉喙"
+    },
+    {
+     "t": "第 41 章 · 2206 “Exactly, Consei",
+     "e": "“Exactly, Conseil.”",
+     "loc": "第 41 章 · 2206 · 先定位原文再独立生成",
+     "n": "这句话是说话者对Conseil的回应，确认其观点或陈述无误，带有肯定语气。它表明对话中存在先前的陈述，而当前语句是对该陈述的直接赞同或总结。此短语强化了对话的互动性，暗示Conseil的发言具有关键性。但原文未说明Conseil说了什么，也未交代说话者为何如此肯定，这使我们无法判断其背后的具体语境或动机。",
+     "role": "原文",
+     "match": "“Exactly, Conseil.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2207 No offense to ma",
+     "e": "“Very well! No offense to master,” he replied quietly; “if this is not Bouguer’s cuttle-fish, it is, at least, one of its brothers.”",
+     "loc": "第 41 章 · 2207 · 先定位原文再独立生成",
+     "n": "他平静回应，称若非布格尔的墨鱼，至少也是其同类，表明他对布格尔的权威持尊重态度，同时暗示当前标本在形态或分类上与布格尔原作高度相似。此语既承认权威，又保留学术判断空间。未解决的问题：为何他如此笃定“兄弟”之说？是否基于视觉特征，抑或已有文献佐证？",
+     "role": "原文",
+     "match": "No offense to master,” he replied quietly; “if this is not Bouguer’s c",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　兄弟"
+    },
+    {
+     "t": "第 41 章 · 2208 Ned Land hurried",
+     "e": "I looked at Conseil. Ned Land hurried to the window.",
+     "loc": "第 41 章 · 2208 · 先定位原文再独立生成",
+     "n": "Ned Land迅速奔向窗户，表明他察觉到某种紧急或异常情况，动作急促显示其高度警觉。此行为与前文“我注视着康塞尔”形成对比，暗示陆地角色更直接响应外部刺激。该短语未说明具体诱因，仅描述动作，故其动机仍属未解之谜——他为何如此反应？是否因视觉、听觉或预感？",
+     "role": "原文",
+     "match": "Ned Land hurried to the window.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我注视着康塞尔"
+    },
+    {
+     "t": "第 41 章 · 2209 “What a horrible",
+     "e": "“What a horrible beast!” he cried.",
+     "loc": "第 41 章 · 2209 · 先定位原文再独立生成",
+     "n": "该短语是角色对某物或某人的强烈负面评价，明示其主观厌恶情绪。其中“horrible”强调极度可怕或可憎，“beast”暗示非人或野蛮特质，二者结合强化了贬义强度。此句为直接引语，无修饰语，凸显情绪爆发性。未解决的问题：为何该角色如此反应？是否有前文铺垫？该短语是否用于讽刺或真实恐惧？",
+     "role": "原文",
+     "match": "“What a horrible beast!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2210 Before my eyes w",
+     "e": "I looked in my turn, and could not repress a gesture of disgust. Before my eyes was a horrible monster, worthy to figure in the legends of the marvelous. It was an immense cuttle-fish, being eight yards long. It swam crossways in the direction of the Nautilus with great speed, watching us with its enormous staring green eyes. Its eight arms, or rather feet, fixed to its head, that have given the name of cephalopod to these animals, were twice as long as its body, and were twisted like the Furies’ hair. One could see the 250 air-holes on the inner side of the tentacles. The monster’s mouth, a horned beak like a parrot’s, opened and shut vertically. Its tongue, a horned substance, furnished with several rows of pointed teeth, came out quivering from this veritable pair of shears. What a freak of nature—a bird’s beak on a mollusk! Its spindle-like body formed a fleshy mass that might weigh 4,000 to 5,000 lbs.; the varying color changing with great rapidity, according to the irritation of the animal, passed successively from livid gray to reddish-brown. What irritated this mollusk? No doubt the presence of the Nautilus, more formidable than itself, and on which its suckers or its jaws had no hold. Yet, what monsters these poulps are! What vitality the Creator has given them! What vigor in their movements! And they possess three hearts! Chance had brought us in presence of this cuttle-fish, and I did not wish to lose the opportunity of carefully studying this specimen of cephalopods. I overcame the horror that inspired me; and, taking a pencil, began to draw it.",
+     "loc": "第 41 章 · 2210 · 先定位原文再独立生成",
+     "n": "作者目睹一只八码长的巨型乌贼，其外形骇人，眼睛巨大、触手扭曲如复仇女神之发，口部如鹦鹉喙，舌带尖牙，体色随情绪瞬变。此描述呼应“worthy to figure in the legends”，强调其超自然的恐怖与奇异，使读者感知其非现实之感。但原文未解释为何作者称其“horrible monster”却仍愿研究，亦未说明“legendary”是否因人类认知局限所致。",
+     "role": "原文",
+     "match": "Before my eyes was a horrible monster, worthy to figure in the legends",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　legendary"
+    },
+    {
+     "t": "第 41 章 · 2211 “Perhaps this is",
+     "e": "“Perhaps this is the same which the Alector saw,” said Conseil.",
+     "loc": "第 41 章 · 2211 · 先定位原文再独立生成",
+     "n": "Conseil推测眼前之物可能正是Alector曾目睹的，暗示两者存在视觉或经验上的关联。此句为推测性陈述，非确证，体现角色对未知现象的谨慎判断。Alector的观察未被直接证实，其身份与所见内容仍存疑。原文未说明Alector所见是否与当前景象一致，亦未解释为何Conseil会如此联想。",
+     "role": "原文",
+     "match": "“Perhaps this is the same which the Alector saw,” said Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2212 “No,” replied th",
+     "e": "“No,” replied the Canadian; “for this is whole, and the other had lost its tail.”",
+     "loc": "第 41 章 · 2212 · 先定位原文再独立生成",
+     "n": "加拿大人否认对方的判断，强调眼前这只动物完整无缺，而另一只曾失去尾巴。此回应直接反驳前文隐含的“残缺即非完整”的逻辑，通过对比凸显“完整”这一核心标准。但原文未说明“尾巴”是否为判断完整性的唯一依据，也未解释为何失去尾巴即被判定为不完整，此点尚待澄清。",
+     "role": "原文",
+     "match": "“No,” replied the Canadian; “for this is whole, and the other had lost",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　残缺即非完整 / 完整 / 尾巴"
+    },
+    {
+     "t": "第 41 章 · 2213 “The arms and ta",
+     "e": "“That is no reason,” I replied. “The arms and tails of these animals are reformed by redintegration; and, in seven years, the tail of Bouguer’s cuttle-fish has no doubt had time to grow.”",
+     "loc": "第 41 章 · 2213 · 先定位原文再独立生成",
+     "n": "该句明示“这些动物的触手和尾巴通过‘红整’（redintegration）机制再生”，并以“布格尔的墨鱼尾巴在七年时间足以再生”佐证其可行性。此处“红整”指生物体受损部位经时间恢复原状的自然过程，与“七年”形成因果关联。但原文未说明“红整”是否适用于所有动物，亦未解释“布格尔墨鱼”为何被选作例证，其数据来源与实验依据尚不明确。",
+     "role": "原文",
+     "match": "“The arms and tails of these animals are reformed by redintegration; a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这些动物的触手和尾巴通过‘红整 / 布格尔的墨鱼尾巴在七年时间足以再生 / 红整 / 七年 / 红整 / 布格尔墨鱼"
+    },
+    {
+     "t": "第 41 章 · 2214 They formed a pr",
+     "e": "By this time other poulps appeared at the port light. I counted seven. They formed a procession after the Nautilus, and I heard their beaks gnashing against the iron hull. I continued my work. These monsters kept in the water with such precision that they seemed immovable. Suddenly the Nautilus stopped. A shock made it tremble in every plate.",
+     "loc": "第 41 章 · 2214 · 先定位原文再独立生成",
+     "n": "这些生物紧随鹦鹉螺号，排成队列，其喙部撞击铁壳发出声响，暗示它们有组织地跟随，可能具攻击性或受某种引导。队列形态与撞击声共同强化其机械般的同步性。但为何它们不攻击而只是跟随？原文未解释其动机或与鹦鹉螺号的关系，仅描述现象。",
+     "role": "原文",
+     "match": "They formed a procession after the Nautilus, and I heard their beaks g",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2215 “Have we struck ",
+     "e": "“Have we struck anything?” I asked.",
+     "loc": "第 41 章 · 2215 · 先定位原文再独立生成",
+     "n": "这句话是说话者在勘探或挖掘过程中主动询问是否发现有价值资源，如矿藏或文物。其语气带试探与期待，暗示此前未获明确成果。短语“struck anything”中的“struck”指“击中”或“发现”，常用于矿业语境，与“anything”构成模糊但实用的疑问结构，强调结果的不确定性。未解决的问题：说话者为何在此刻提问？是否因前序动作无果而焦虑？",
+     "role": "原文",
+     "match": "“Have we struck anything?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　击中 / 发现"
+    },
+    {
+     "t": "第 41 章 · 2216 “In any case,” r",
+     "e": "“In any case,” replied the Canadian, “we shall be free, for we are floating.”",
+     "loc": "第 41 章 · 2216 · 先定位原文再独立生成",
+     "n": "“在任何情况下”，加拿大人回答，“我们都会自由，因为我们正在漂浮。”此句明示加拿大人以“漂浮”为理由断言自由，暗示其处境非固定束缚，如船或筏上。但“漂浮”是否真等同于“自由”？原文未解释“自由”的具体定义，亦未说明“漂浮”如何逻辑上保障自由，此为未解之问。",
+     "role": "原文",
+     "match": "“In any case,” replied the Canadian, “we shall be free, for we are flo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在任何情况下 / 我们都会自由，因为我们正在漂浮。 / 漂浮 / 漂浮 / 自由 / 自由 / 漂浮"
+    },
+    {
+     "t": "第 41 章 · 2217 Captain Nemo, fo",
+     "e": "The Nautilus was floating, no doubt, but it did not move. A minute passed. Captain Nemo, followed by his lieutenant, entered the drawing-room. I had not seen him for some time. He seemed dull. Without noticing or speaking to us, he went to the panel, looked at the poulps, and said something to his lieutenant. The latter went out. Soon the panels were shut. The ceiling was lighted. I went toward the captain.",
+     "loc": "第 41 章 · 2217 · 先定位原文再独立生成",
+     "n": "该句明示了尼莫船长与副官一同进入起居室的动作，暗示其行为具有权威性与仪式感。副官的跟随强化了船长的主导地位，而“entered”一词表明动作是主动且有目的的。此场景与前文“Nautilus未移动”形成对比，暗示船长可能在操控或观察外部环境。但原文未说明船长为何此时进入，也未解释其与“poulps”（推测为“pumps”）的互动意图，这一行为动机尚待澄清。",
+     "role": "原文",
+     "match": "Captain Nemo, followed by his lieutenant, entered the drawing-room.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Nautilus未移动 / pumps"
+    },
+    {
+     "t": "第 41 章 · 2218 “A curious colle",
+     "e": "“A curious collection of poulps?” I said.",
+     "loc": "第 41 章 · 2218 · 先定位原文再独立生成",
+     "n": "这句话是说话者对眼前景象的直接反应，带有质疑或调侃语气，暗示他看到的“章鱼”（实际为“poulps”拼写错误）并非寻常，可能数量多或形态怪异。短语中的“curious”强调异常性，“collection”暗示非自然聚集，而“poulps”明显是“poulps”误写，应为“poulps”或“poulps”——此处为笔误。未解决的问题：为何说话者会用“curious”而非“strange”或“odd”，是否隐含对观察者身份的暗示？",
+     "role": "原文",
+     "match": "“A curious collection of poulps?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　章鱼 / strange / odd"
+    },
+    {
+     "t": "第 41 章 · 2219 Naturalist,” he ",
+     "e": "“Yes, indeed, Mr. Naturalist,” he replied; “and we are going to fight them, man to beast.”",
+     "loc": "第 41 章 · 2219 · 先定位原文再独立生成",
+     "n": "该短语“Naturalist,” he replied; “and we are going to fight them, man to beast”表明说话者正回应“自然学家”这一称呼，同时宣告将采取直接对抗姿态，以人类对抗野兽。此回应强化了冲突的原始性与非理性，暗示对抗对象非人类，但又强调“人对兽”的直接性。未解决的问题：为何称对方为“自然学家”？这一称谓是否具有讽刺或特定语境含义？",
+     "role": "原文",
+     "match": "Naturalist,” he replied; “and we are going to fight them, man to beast",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自然学家 / 人对兽 / 自然学家"
+    },
+    {
+     "t": "第 41 章 · 2220 I thought I had ",
+     "e": "I looked at him. I thought I had not heard aright.",
+     "loc": "第 41 章 · 2220 · 先定位原文再独立生成",
+     "n": "这句话表明说话者对刚刚听到的内容感到震惊或难以置信，怀疑自己是否听错了。其中“heard aright”是固定表达，意为“听清楚、听对了”，否定形式“not heard aright”则暗示认知上的不确定。该短语与前文“我看着他”形成因果：视觉触发了对听觉的质疑。未解决的问题是：说话者究竟听到了什么？为何如此震惊？",
+     "role": "原文",
+     "match": "I thought I had not heard aright.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　听清楚、听对了 / 我看着他"
+    },
+    {
+     "t": "第 41 章 · 2221 “Man to beast?”",
+     "e": "“Man to beast?” I repeated.",
+     "loc": "第 41 章 · 2221 · 先定位原文再独立生成",
+     "n": "“Man to beast?” 是一句质疑性反问，表达说话者对“人类退化为野兽”这一说法的困惑或否定。该短语暗示某种社会或道德堕落的隐喻，但未明确指出具体情境。它与前文的“我重复”形成语义呼应，表明说话者试图确认或强调该命题。然而，原文未说明“人变兽”的语境来源，也未解释其背后的社会机制或象征意义，这一转化过程仍存疑。",
+     "role": "原文",
+     "match": "“Man to beast?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　人类退化为野兽 / 我重复 / 人变兽"
+    },
+    {
+     "t": "第 41 章 · 2222 The screw is sto",
+     "e": "“Yes, sir. The screw is stopped. I think that the horny jaw of one of the cuttle-fish is entangled in the blades. That is what prevents our moving.”",
+     "loc": "第 41 章 · 2222 · 先定位原文再独立生成",
+     "n": "“Screw is stopped”表明螺旋桨因外部阻碍而无法转动，直接导致船只无法前进。说话者推断是乌贼的角质颚卡在螺旋桨叶片中，说明故障源于生物干扰。此短语是当前段落的核心事实，与“horny jaw”和“blades”构成因果链。但未说明为何乌贼会出现在此处，也未解释是否可移除障碍物。",
+     "role": "原文",
+     "match": "The screw is stopped.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Screw is stopped"
+    },
+    {
+     "t": "第 41 章 · 2223 “What are you go",
+     "e": "“What are you going to do?”",
+     "loc": "第 41 章 · 2223 · 先定位原文再独立生成",
+     "n": "该短语为直接疑问句，用于询问对方即将采取的行动，语义上带有期待或催促的语气。它常出现在对话转折点，暗示说话人希望对方给出明确回应或决策。其结构“what + be + you + to + do”符合英语将来时疑问句式，但未明确时间或情境。原文未说明提问者身份或对方反应，因此无法判断是试探、催促还是单纯询问，具体语境缺失。",
+     "role": "原文",
+     "match": "“What are you going to do?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what + be + you + to + do"
+    },
+    {
+     "t": "第 41 章 · 2224 “Rise to the sur",
+     "e": "“Rise to the surface, and slaughter this vermin.”",
+     "loc": "第 41 章 · 2224 · 先定位原文再独立生成",
+     "n": "该短语为命令式宣言，直指行动目标：使敌对势力浮出水面并彻底清除。其中“rise to the surface”暗示隐藏或潜伏状态，需被揭露；“slaughter this vermin”则以极端暴力隐喻敌方为害虫，需根除。两者构成“揭露—歼灭”逻辑链。未解问题：为何仅用“vermin”而未指明具体对象？是否隐含群体性或象征性敌意？",
+     "role": "原文",
+     "match": "“Rise to the surface, and slaughter this vermin.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　rise to the surface / 揭露—歼灭"
+    },
+    {
+     "t": "第 41 章 · 2225 “A difficult ent",
+     "e": "“A difficult enterprise.”",
+     "loc": "第 41 章 · 2225 · 先定位原文再独立生成",
+     "n": "“一个艰难的事业”是作者对某项任务或目标的直接评价，暗示其复杂性与挑战性。该短语常用于强调行动所需资源、时间或协调的高成本，可能与前文所述的多方利益冲突或技术障碍相关。但原文未说明“艰难”的具体表现，也未解释为何此评价被提出，因此读者无法判断其是否为客观陈述或主观判断。",
+     "role": "原文",
+     "match": "“A difficult enterprise.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　一个艰难的事业 / 艰难"
+    },
+    {
+     "t": "第 41 章 · 2226 The electric bul",
+     "e": "“Yes, indeed. The electric bullets are powerless against the soft flesh, where they do not find resistance enough to go off. But we shall attack them with the hatchet.”",
+     "loc": "第 41 章 · 2226 · 先定位原文再独立生成",
+     "n": "电弹在柔软的肉体上无法引爆，因缺乏足够阻力。此句强调电弹依赖物理阻力触发，而软组织无法满足该条件，故失效。与后文“用斧头攻击”形成战术替代方案，暗示物理武器更有效。未解决的问题：为何电弹设计未考虑软组织环境？是否因目标设定为硬质结构？",
+     "role": "原文",
+     "match": "The electric bullets are powerless against the soft flesh, where they ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　用斧头攻击"
+    },
+    {
+     "t": "第 41 章 · 2227 “And the harpoon",
+     "e": "“And the harpoon, sir,” said the Canadian, “if you do not refuse my help.”",
+     "loc": "第 41 章 · 2227 · 先定位原文再独立生成",
+     "n": "加拿大人以“和鱼叉”为引，暗示其援助工具或手段，语气中带试探与尊重。此句结构上以“if you do not refuse”构成条件，实为委婉请求，暗示若拒绝则无后续。但“harpoon”与“help”间无直接逻辑关联，仅通过“sir”体现礼貌。未解问题：为何用“harpoon”而非其他工具？是否隐喻某种危险或特定情境？",
+     "role": "原文",
+     "match": "“And the harpoon, sir,” said the Canadian, “if you do not refuse my he",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　和鱼叉"
+    },
+    {
+     "t": "第 41 章 · 2228 “I will accept i",
+     "e": "“I will accept it, Master Land.”",
+     "loc": "第 41 章 · 2228 · 先定位原文再独立生成",
+     "n": "这句话是角色对“Master Land”表达的明确接受态度，表明其认可对方提出的条件或决定。该短语在语境中具有终结性，暗示此前可能有争议或协商，而此刻已达成共识。其与“Master Land”的尊称关系显示说话者处于服从或臣服地位。未解决的问题是：为何该角色如此迅速接受，是否另有隐情或压力未被揭示。",
+     "role": "原文",
+     "match": "“I will accept it, Master Land.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2229 “We will follow ",
+     "e": "“We will follow you,” I said; and following Captain Nemo, we went toward the central staircase.",
+     "loc": "第 41 章 · 2229 · 先定位原文再独立生成",
+     "n": "我主动表示跟随尼摩船长，随后确实跟随他走向中央楼梯。此句明示我与同伴的行动选择，与前文“我”对尼摩船长的观察和信任形成因果。动作“following”强调被动跟随，暗示我尚未掌握船内布局。未解决的问题：为何我选择跟随而非询问或探索其他路径？这是否反映我对船长的服从或对未知的恐惧？",
+     "role": "原文",
+     "match": "“We will follow you,” I said; and following Captain Nemo, we went towa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2230 Just as were pre",
+     "e": "There, about ten men with boarding hatchets were ready for the attack. Conseil and I took two hatchets; Ned Land seized a harpoon. The Nautilus had then risen to the surface. One of the sailors, posted on the top ladderstep, unscrewed the bolts of the panels. But hardly were the screws loosed, when the panel rose with great violence, evidently drawn by the suckers of a poulp’s arm. Immediately one of these arms slid like a serpent down the opening, and twenty others were above. With one blow of the axe, Captain Nemo cut this formidable tentacle, that slid wriggling down the ladder. Just as were pressing one on the other to reach the platform, two other arms, lashing the air, came down on the seaman placed before Captain Nemo and lifted him up with irresistible power. Captain Nemo uttered a cry, and rushed out. We hurried after him.",
+     "loc": "第 41 章 · 2230 · 先定位原文再独立生成",
+     "n": "此时众人正拥挤着争抢登台位置，突然两根触手从空中猛击下方的水手，将其卷起。这一动作与前文“触手吸盘牵引面板”的机制形成连贯性，说明章鱼攻击具有协同性与突发性。原文未解释为何触手选择攻击水手而非直接攻击船员或平台，也未说明水手被卷起后是否被章鱼带入水中。",
+     "role": "原文",
+     "match": "Just as were pressing one on the other to reach the platform, two othe",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　触手吸盘牵引面板"
+    },
+    {
+     "t": "第 41 章 · 2231 The unhappy man,",
+     "e": "What a scene! The unhappy man, seized by the tentacle, and fixed to the suckers, was balanced in the air at the caprice of this enormous trunk. He rattled in his throat, he was stifled, he cried, “Help! Help!” These words, spoken in French, startled me! I had a fellow-countryman on board, perhaps several! That heartrending cry! I shall hear it all my life. The unfortunate man was lost. Who could rescue him from that powerful pressure? However, Captain Nemo had rushed to the poulp, and with one blow of the axe had cut through one arm. His lieutenant struggled furiously against other monsters that crept on the flanks of the Nautilus. The crew fought with their axes. The Canadian, Conseil, and I buried our weapons in the fleshy masses; a strong smell of musk penetrated the atmosphere. It was horrible!",
+     "loc": "第 41 章 · 2231 · 先定位原文再独立生成",
+     "n": "该短语描述一名男子被章鱼触手缠住、吸盘固定在空中的具体状态，强调其无助与被悬吊的物理处境。此状态直接导致他窒息呼救，引发“我”的震惊——因他讲法语暗示同乡在场。该短语是后续救援行动的起点，与“Captain Nemo挥斧斩断触手”形成因果链。未解决的问题：为何章鱼未立即释放受害者？其生理机制是否允许吸盘在受力时松脱？",
+     "role": "原文",
+     "match": "The unhappy man, seized by the tentacle, and fixed to the suckers, was",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Captain Nemo挥斧斩断触手"
+    },
+    {
+     "t": "第 41 章 · 2232 But my bold comp",
+     "e": "For one instant, I thought the unhappy man entangled with the poulp would be torn from its powerful suction. Seven of the eight arms had been cut off. One only wriggled in the air, brandishing the victim like a feather. But just as Captain Nemo and his lieutenant threw themselves on it, the animal ejected a stream of black liquid. We were blinded with it. When the cloud dispersed, the cuttle-fish had disappeared, and my unfortunate countryman with it. Ten or twelve poulps now invaded the platform and sides of the Nautilus. We rolled pell-mell into the midst of this nest of serpents, that wriggled on the platform in the waves of blood and ink. It seemed as though these slimy tentacles sprang up like the hydra’s heads. Ned Land’s harpoon, at each stroke, was plunged into the staring eyes of the cuttle-fish. But my bold companion was suddenly overturned by the tentacles of a monster he had not been able to avoid.",
+     "loc": "第 41 章 · 2232 · 先定位原文再独立生成",
+     "n": "该句描述尼德·兰在与章鱼搏斗时被其触手击倒的瞬间。前文已交代章鱼喷墨致人失明、同伴失踪，此刻新敌群袭平台，尼德虽奋力刺眼，却因疏忽被未及回避的章鱼触手掀翻。此句明示尼德被击倒的直接原因，暗示其动作失误或章鱼数量压倒性优势。未解决的问题是：为何尼德未提前察觉该章鱼的逼近？其触手为何能瞬间制伏他？",
+     "role": "原文",
+     "match": "But my bold companion was suddenly overturned by the tentacles of a mo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 41 章 · 2233 But Captain Nemo",
+     "e": "Ah! how my heart beat with emotion and horror! The formidable beak of a cuttle-fish was open over Ned Land. The unhappy man would be cut in two. I rushed to his succor. But Captain Nemo was before me; his axe disappeared between the two enormous jaws, and, miraculously saved, the Canadian, rising, plunged his harpoon deep into the triple heart of the poulp.",
+     "loc": "第 41 章 · 2233 · 先定位原文再独立生成",
+     "n": "此时尼摩船长抢先一步，挥斧插入章鱼巨口，斧头瞬间被夹住消失于两颚之间，暗示其力量之强与动作之迅捷。此动作直接救下加拿大人，形成“先手干预”与“物理阻隔”的双重机制。但斧头为何能“消失”？是否因章鱼口部结构特殊？原文未解释斧头是否被完全吞没或仅卡住，此细节仍存疑。",
+     "role": "原文",
+     "match": "But Captain Nemo was before me; his axe disappeared between the two en",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　先手干预 / 物理阻隔 / 消失"
+    },
+    {
+     "t": "第 41 章 · 2234 said the captain",
+     "e": "“I owed myself this revenge!” said the captain to the Canadian.",
+     "loc": "第 41 章 · 2234 · 先定位原文再独立生成",
+     "n": "这句话表明船长正直接向加拿大人表达情绪，说明对话对象是加拿大人，而非第三方。这种“对某人说”的结构强调了言说的针对性和情感投射，暗示船长的复仇动机与加拿大人有直接关联。但原文未说明船长为何对加拿大人怀恨在心，也未交代“复仇”具体指什么，因此“复仇”的性质与触发原因仍属未解之谜。",
+     "role": "原文",
+     "match": "said the captain to the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　对某人说 / 复仇 / 复仇"
+    },
+    {
+     "t": "第 41 章 · 2235 Captain Nemo, co",
+     "e": "Ned bowed without replying. The combat had lasted a quarter of an hour. The monsters, vanquished and mutilated, left us at last, and disappeared under the waves. Captain Nemo, covered with blood, nearly exhausted, gazed upon the sea that had swallowed up one of his companions, and great tears gathered in his eyes.",
+     "loc": "第 41 章 · 2235 · 先定位原文再独立生成",
+     "n": "尼摩船长浑身是血、几乎筋疲力尽，凝视着吞噬了同伴的海面。这一描写通过“covered with blood”和“nearly exhausted”强调其身体与精神的双重创伤，“gazed upon the sea”则将视觉焦点投向大海，暗示他正面对失去的现实。此句未解释他为何流泪或是否已决定继续航行，也未说明他凝视海面时是否在思考复仇或哀悼。",
+     "role": "原文",
+     "match": "Captain Nemo, covered with blood, nearly exhausted, gazed upon the sea",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 42 章 · 2238 THIS TERRIBLE SC",
+     "e": "THIS TERRIBLE SCENE OF the 20th of April none of us can ever forget. I have written it under the influence of violent emotion. Since then I have revised the recital; I have read it to Conseil and to the Canadian. They found it exact as to facts, but insufficient as to effect. To paint such pictures, one must have the pen of the most illustrious of our poets, the author of “The Toilers of the Deep.”",
+     "loc": "第 42 章 · 2238 · 先定位原文再独立生成",
+     "n": "作者开篇强调四月二十日那场惨烈场景是众人永难忘怀的，此句为全段情感基调。其后说明自己曾因情绪激动写作，后经修订并朗读给他人听，确认事实无误但“效果不足”，暗示文字未能充分传达震撼。此短语与后文“需如深海诗人之笔”形成因果：因记忆深刻，故欲以诗性笔触重绘。未解问题：为何作者称“事实准确”却仍觉“效果不足”？是否因读者感受差异或自身表达局限？",
+     "role": "原文",
+     "match": "THIS TERRIBLE SCENE OF the 20th of April none of us can ever forget.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　效果不足 / 需如深海诗人之笔 / 事实准确 / 效果不足"
+    },
+    {
+     "t": "第 42 章 · 2239 I have said that",
+     "e": "I have said that Captain Nemo wept while watching the waves; his grief was great. It was the second companion he had lost since our arrival on board, and what a death! That friend, crushed, stifled, bruised by the dreadful arms of a poulp, pounded by his iron jaws, would not rest with his comrades in the peaceful coral cemetery! In the midst of the struggle, it was the despairing cry uttered by the unfortunate man that had torn my heart. The poor Frenchman, forgetting his conventional language, had taken to his own mother tongue, to utter a last appeal! Among the crew of the Nautilus, associated with the body and soul of the captain, recoiling like him from all contact with men, I had a fellow-countryman. Did he alone represent France in this mysterious association, evidently composed of individuals of divers nationalities? It was one of these insoluble problems that rose up unceasingly before my mind!",
+     "loc": "第 42 章 · 2239 · 先定位原文再独立生成",
+     "n": "这句话明示了尼莫船长在凝视海浪时落泪，其悲伤程度显著。此情状与前文“失去第二位同伴”直接关联，构成情感高潮：同伴之死非自然，而是被章鱼吞噬，死状惨烈，且未得安葬，加剧船长之痛。同时，船长与法籍船员的情感纽带暗示其悲痛具个人性。但原文未解释为何“凝视海浪”这一动作触发其情绪，亦未说明该场景是否具象征意义，或是否为唯一一次公开流露情感。",
+     "role": "原文",
+     "match": "I have said that Captain Nemo wept while watching the waves; his grief",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　失去第二位同伴 / 凝视海浪"
+    },
+    {
+     "t": "第 42 章 · 2240 It was on this o",
+     "e": "Captain Nemo entered his room, and I saw him no more for some time. But that he was sad and irresolute I could see by the vessel, of which he was the soul, and which received all his impressions. The Nautilus did not keep on in its settled course; it floated about like a corpse at the will of the waves. It went at random. He could not tear himself away from the scene of the last struggle, from this sea that had devoured one of his men. Ten days passed thus. It was not till the 1 st of May that the Nautilus resumed its northerly course, after having sighted the Bahamas at the mouth of the Bahama Canal. We were then following the current from the largest river to the sea, that has its banks, its fish, and its proper temperatures. I mean the Gulf Stream. It is really a river, that flows freely to the middle of the Atlantic, and whose waters do not mix with the ocean waters. It is a salt river, saltier than the surrounding sea. Its mean depth is 1,500 fathoms, its mean breadth ten miles. In certain places the current flows with the speed of two miles and a half an hour. The body of its waters is more considerable than that of all the rivers on the globe. It was on this ocean river that the Nautilus then sailed.",
+     "loc": "第 42 章 · 2240 · 先定位原文再独立生成",
+     "n": "该句明示“鹦鹉螺号”正航行于一条“海洋之河”，即墨西哥湾暖流。前文描述船体随波漂荡、方向不定，直至五月一日才重新北上，且明确指出此时正顺流而行，借力于“从大河入海的洋流”。此句承接前文的地理与物理描述，将暖流比作“河”，强调其规模、盐度与流速，使航行具象化。未解决的问题：为何“海洋之河”这一比喻未被进一步解释？它是否仅指物理属性，还是隐喻某种命运之流？",
+     "role": "原文",
+     "match": "It was on this ocean river that the Nautilus then sailed.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 海洋之河 / 从大河入海的洋流 / 海洋之河"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

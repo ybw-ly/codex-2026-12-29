@@ -1,0 +1,56 @@
+{
+ "id": 2337,
+ "text": "“We will fly!” I exclaimed.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "40",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "exclaimed",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  14
+ ],
+ "quote": "“We will fly!”",
+ "contrast": " I exclaimed.",
+ "previous": 0.3517457842826843,
+ "link": 1860,
+ "similarity": 0.8331,
+ "note": "与上段关联较弱。跨章 1860，共词 exclaimed。",
+ "ask": "结合「exclaimed」，答复改变了先前哪项要求？",
+ "interpretation": "“我们将会飞！”是说话者在某一时刻的激昂宣告，表明其对即将发生之事充满信心或幻想。此短语作为情绪爆发点，可能预示技术突破、心理转变或象征性突破。它与前文情境形成对比，暗示此前状态受限，而此刻宣告象征转折。但原文未说明“飞”是物理行为还是隐喻，也未交代其触发原因，使“飞”的具体含义仍存疑。",
+ "anchor": "“We will fly!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 111,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们将会飞！"
+ ]
+}

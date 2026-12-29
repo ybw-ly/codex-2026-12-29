@@ -1,0 +1,60 @@
+{
+ "id": 478,
+ "text": "THE BEING FINISHED SPEAKING, and fixed his looks upon me in expectation of a reply. But I was bewildered, perplexed, and unable to arrange my ideas sufficiently to understand the full extent of his proposition. He continued—",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "2",
+   224
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "speaking",
+  "perplexed",
+  "arrange",
+  "proposition"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   210
+  ],
+  [
+   210,
+   224
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "THE BEING FINISHED SPEAKING, and fixed his looks upon me in expectation of a reply.",
+ "contrast": " But I was bewildered, perplexed, and unable to arrange my ideas sufficiently to understand the full extent of his proposition.",
+ "previous": 0.434306263923645,
+ "link": 755,
+ "similarity": 0.722,
+ "note": "邻段对照，线索「But」。跨章 755，向量相近，未命中共词。",
+ "ask": "结合「speaking」，答复改变了先前哪项要求？",
+ "interpretation": "说话者刚结束发言，便将目光聚焦于我，期待回应。此动作暗示其话语已告一段落，且有意等待对方反应，体现对话的互动性。目光聚焦与“expectation”形成行为与心理的双重张力，强化场景的紧迫感。但未说明为何他如此期待，也未解释我为何“bewildered”，其心理动机仍悬而未决。",
+ "anchor": "THE BEING FINISHED SPEAKING, and fixed his looks upon me in expectatio",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 168,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

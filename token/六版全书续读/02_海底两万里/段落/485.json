@@ -1,0 +1,59 @@
+{
+ "id": 485,
+ "text": "“Captain Nemo,” said I to my host, who had just thrown himself on one of the divans, “this is a library which would do honor to more than one of the continental palaces, and I am absolutely astounded when I consider that it can follow you to the bottom of the seas.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "75",
+   266
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "divans",
+  "host",
+  "consider",
+  "continental"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   266
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“Captain Nemo,” said I to my host, who had just thrown himself on one of the divans, “this is a library which would do honor to more than one of the continental palaces, and I am absolutely astounded when I consider that it can follow you to the",
+ "contrast": " bottom of the seas.”",
+ "previous": 0.5401571393013,
+ "link": 731,
+ "similarity": 0.776,
+ "note": "邻段对照。跨章 731，共词 bottom, nemo。",
+ "ask": "结合「divans」，动机来自自述还是旁观推断？",
+ "interpretation": "我向刚躺下的主人称“船长尼莫”，此句明示我正与他对话，且他刚完成一个放松动作，暗示场景从紧张转向闲适。此动作与后文对图书馆的惊叹形成反差——主人的随意姿态与藏书之宏伟形成对比，凸显尼莫身份的矛盾性。但未说明我为何此刻才开口，也未解释“主人”身份是否暗示尼莫的权威性。",
+ "anchor": "“Captain Nemo,” said I to my host, who had just thrown himself on one ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 182,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长尼莫",
+  "主人"
+ ]
+}

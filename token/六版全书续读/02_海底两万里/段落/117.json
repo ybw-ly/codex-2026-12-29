@@ -1,0 +1,55 @@
+{
+ "id": 117,
+ "text": "“But, Ned, you, a whaler by profession, familiarized with all the great marine mammalia—you, whose imagination might easily accept the hypothesis of enormous cetaceans—you ought to be the last to doubt under such circumstances!”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "19",
+   228
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "profession",
+  "mammalia",
+  "cetaceans",
+  "familiarized"
+ ],
+ "spans": [
+  [
+   0,
+   228
+  ]
+ ],
+ "center": [
+  0,
+  228
+ ],
+ "quote": "“But, Ned, you, a whaler by profession, familiarized with all the great marine mammalia—you, whose imagination might easily accept the hypothesis of enormous cetaceans—you ought to be the last to doubt under such circumstances!”",
+ "contrast": "",
+ "previous": 0.38667821884155273,
+ "link": 1920,
+ "similarity": 0.7056,
+ "note": "邻段对照，线索「But」。跨章 1920，共词 last。",
+ "ask": "结合「profession」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语强调说话者对Ned职业背景的强调，指出其作为捕鲸人，理应熟悉各类大型海洋哺乳动物，因而对“巨大鲸类”的假设应更具接受度。此设定旨在通过职业经验强化其判断力的可信度，同时暗示Ned的质疑不合常理。但原文未解释为何Ned会质疑，也未说明“巨大鲸类”假设的具体依据，这构成一个未解决的矛盾。",
+ "anchor": "“But, Ned, you, a whaler by profession, familiarized with all the grea",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 167,
+  "total_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "巨大鲸类",
+  "巨大鲸类"
+ ]
+}

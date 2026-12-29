@@ -1,0 +1,55 @@
+{
+ "id": 1620,
+ "text": "I was leaving the saloon, when Captain Nemo entered; he approached the thermometer, consulted it, and turning to me, said:",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "89",
+   122
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "consulted",
+  "thermometer",
+  "turning",
+  "approached"
+ ],
+ "spans": [
+  [
+   0,
+   122
+  ]
+ ],
+ "center": [
+  0,
+  122
+ ],
+ "quote": "I was leaving the saloon, when Captain Nemo entered; he approached the thermometer, consulted it, and turning to me, said:",
+ "contrast": "",
+ "previous": 0.410791277885437,
+ "link": 2061,
+ "similarity": 0.7944,
+ "note": "邻段对照。跨章 2061，共词 saloon, nemo。",
+ "ask": "结合「consulted」，答复改变了先前哪项要求？",
+ "interpretation": "作者描述主角正欲离场时，尼莫船长突然进入，随即走向温度计。这一动作暗示船长对环境参数高度关注，可能与潜艇运行或实验相关。他“走近温度计”与“转向主角说话”形成动作链，暗示其行为有目的性。但未说明为何此时测量温度，也未解释他为何在主角离开前特意互动，这背后动机尚不明确。",
+ "anchor": "I was leaving the saloon, when Captain Nemo entered; he approached the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 144,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "走近温度计",
+  "转向主角说话"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "domain": "11_城市街景",
+  "project": "pc6910238ed3b4c74",
+  "node": "n06e1fd78dbc648ef",
+  "rev": 4,
+  "trial": "解构室 · 11_城市街景",
+  "card": "item:ec78b0075426c1a6d177aae6682ac9c4",
+  "asset": "made:650c6e8ca9117ad91c01a93f52f45bdd",
+  "sha": "3a296dddace96cfc9fe433b35d0f690a82a58ee8f77fb1e4dafe5d9b85c85e7e",
+  "ops": [
+    [
+      "resize",
+      {
+        "width": 384,
+        "height": 384,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

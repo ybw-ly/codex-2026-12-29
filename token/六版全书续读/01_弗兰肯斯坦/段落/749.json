@@ -1,0 +1,76 @@
+{
+ "id": 749,
+ "text": "And what, Margaret, will be the state of your mind? You will not hear of my destruction, and you will anxiously await my return. Years will pass, and you will have visitings of despair, and yet be tortured by hope. Oh! my beloved sister, the sickening failing of your heartfelt expectations is, in prospect, more terrible to me than my own death. But you have a husband and lovely children; you may be happy: Heaven bless you and make you so!",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "43",
+   442
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "anxiously",
+  "await",
+  "husband",
+  "heartfelt"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ],
+  [
+   51,
+   128
+  ],
+  [
+   128,
+   214
+  ],
+  [
+   214,
+   218
+  ],
+  [
+   218,
+   346
+  ],
+  [
+   346,
+   442
+  ]
+ ],
+ "center": [
+  51,
+  128
+ ],
+ "quote": " You will not hear of my destruction, and you will anxiously await my return.",
+ "contrast": " Years will pass, and you will have visitings of despair, and yet be tortured by hope.",
+ "previous": 0.7175374627113342,
+ "link": 651,
+ "similarity": 0.7618,
+ "note": "延续上段，线索「yet」。跨章 651，共词 will, years, happy, hope。",
+ "ask": "结合「anxiously」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示出玛格丽特将不知“我”的毁灭，却持续焦虑等待归来，体现其情感的被动与执着。此状态与后文“绝望的幻影”形成张力，凸显“我”对她的精神折磨。但原文未解释“我”为何“毁灭”却未告知她，也未说明“等待”是否因“我”主动隐瞒或她不知情，此因果关系未明。",
+ "anchor": "You will not hear of my destruction, and you will anxiously await my r",
+ "offset": 52,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 216,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "绝望的幻影",
+  "毁灭",
+  "等待"
+ ]
+}

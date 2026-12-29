@@ -1,0 +1,56 @@
+{
+ "id": 635,
+ "text": "Ned Land had scarcely pronounced these words when all was suddenly darkness. The luminous ceiling was gone, and so rapidly that my eyes received a painful impression.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "27",
+   166
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "impression",
+  "pronounced",
+  "received",
+  "painful"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ],
+  [
+   76,
+   166
+  ]
+ ],
+ "center": [
+  0,
+  76
+ ],
+ "quote": "Ned Land had scarcely pronounced these words when all was suddenly darkness.",
+ "contrast": " The luminous ceiling was gone, and so rapidly that my eyes received a painful impression.",
+ "previous": 0.5526408553123474,
+ "link": 327,
+ "similarity": 0.7697,
+ "note": "邻段对照。跨章 327，共词 darkness, eyes, land。",
+ "ask": "结合「impression」，转变之前的必要条件是什么？",
+ "interpretation": "Ned Land刚说出话，环境即刻陷入黑暗，说明事件发生极快，暗示某种突发性破坏。天花板的消失与视觉冲击形成因果，突显场景突变的剧烈性。此句明示时间紧迫与视觉突变，但未说明黑暗原因，也未交代是否有人为干预或自然现象所致，是原文未解之谜。",
+ "anchor": "Ned Land had scarcely pronounced these words when all was suddenly dar",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 145,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

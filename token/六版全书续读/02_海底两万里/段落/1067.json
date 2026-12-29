@@ -1,0 +1,62 @@
+{
+ "id": 1067,
+ "text": "Upon that I was going away; but Captain Nemo detained me, and asked me to sit down by him. He questioned me with interest about our excursions on shore, and our hunting, and seemed not to understand the craving for meat that possessed the Canadian. Then the conversation turned on various subjects, and without being more communicative, Captain Nemo showed himself more amiable.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "69",
+   378
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "excursions",
+  "subjects",
+  "questioned",
+  "communicative"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   248
+  ],
+  [
+   248,
+   378
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "Upon that I was going away; but Captain Nemo detained me, and asked me to sit down by him.",
+ "contrast": " He questioned me with interest about our excursions on shore, and our hunting, and seemed not to understand the craving for meat that possessed the Canadian.",
+ "previous": 0.5336507558822632,
+ "link": 686,
+ "similarity": 0.7787,
+ "note": "邻段对照，线索「but」。跨章 686，共词 asked, nemo。",
+ "ask": "结合「excursions」，答复改变了先前哪项要求？",
+ "interpretation": "我正准备离开时，尼摩船长却拦住了我，邀请我坐下。这一举动表明他有意延续对话，而非任我离去。他随后关心地询问我在陆地上的探险和狩猎经历，暗示他对我行为的关注。此句是后续交流的起点，其“ detain”一词凸显船长主动干预的意图，与后文他“更友善”的表现形成衔接。但未说明他为何突然改变态度，动机尚不明确。",
+ "anchor": "Upon that I was going away; but Captain Nemo detained me, and asked me",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 194,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "更友善"
+ ]
+}

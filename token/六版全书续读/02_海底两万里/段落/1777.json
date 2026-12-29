@@ -1,0 +1,66 @@
+{
+ "id": 1777,
+ "text": "Our road grew lighter and lighter. The white glimmer came in rays from the summit of a mountain of about 800 feet high. But what I saw was simply a reflection, developed by the clearness of the waters. The source of this inexplicable light was a fire on the opposite side of the mountain.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "35",
+   288
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "lighter",
+  "mountain",
+  "clearness",
+  "source"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   119
+  ],
+  [
+   119,
+   201
+  ],
+  [
+   201,
+   288
+  ]
+ ],
+ "center": [
+  34,
+  119
+ ],
+ "quote": " The white glimmer came in rays from the summit of a mountain of about 800 feet high.",
+ "contrast": " But what I saw was simply a reflection, developed by the clearness of the waters.",
+ "previous": 0.6564356088638306,
+ "link": 1813,
+ "similarity": 0.7376,
+ "note": "邻段对照，线索「But」。跨章 1813，共词 mountain, summit, grew, high。",
+ "ask": "结合「lighter」，观察者看不到什么？",
+ "interpretation": "白光以射线状从约八百英尺高的山峰顶端射出，实为水面反射所致，光源实则位于山另一侧的火堆。此描述强调视觉错觉：山巅无光源，光源自火堆经水面反射形成。未解问题：为何反射光在山巅呈现“射线状”，而非均匀扩散？",
+ "anchor": "The white glimmer came in rays from the summit of a mountain of about ",
+ "offset": 35,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 181,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "射线状"
+ ]
+}

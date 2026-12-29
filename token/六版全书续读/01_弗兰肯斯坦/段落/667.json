@@ -1,0 +1,64 @@
+{
+ "id": 667,
+ "text": "As the period fixed for our marriage drew nearer, whether from cowardice or a prophetic feeling, I felt my heart sink within me. But I concealed my feelings by an appearance of hilarity, that brought smiles and joy to the countenance of my father, but hardly deceived the ever-watchful and nicer eye of Elizabeth. She looked forward to our union with placid contentment, not unmingled with a little fear, which past misfortunes had impressed, that what now appeared certain and tangible happiness might soon dissipate into an airy dream, and leave no trace but deep and everlasting regret.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "33",
+   589
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "prophetic",
+  "hilarity",
+  "contentment",
+  "airy"
+ ],
+ "spans": [
+  [
+   0,
+   128
+  ],
+  [
+   128,
+   313
+  ],
+  [
+   313,
+   558
+  ],
+  [
+   558,
+   589
+  ]
+ ],
+ "center": [
+  0,
+  128
+ ],
+ "quote": "As the period fixed for our marriage drew nearer, whether from cowardice or a prophetic feeling, I felt my heart sink within me.",
+ "contrast": " But I concealed my feelings by an appearance of hilarity, that brought smiles and joy to the countenance of my father, but hardly deceived the ever-watchful and nicer eye of Elizabeth.",
+ "previous": 0.6045324802398682,
+ "link": 507,
+ "similarity": 0.7431,
+ "note": "邻段对照，线索「But」。跨章 507，共词 union, elizabeth, father。",
+ "ask": "结合「prophetic」，动机来自自述还是旁观推断？",
+ "interpretation": "随着婚期临近，作者因怯懦或预感而心沉，却强作欢颜以取悦父亲，却难瞒过伊丽莎白敏锐的观察。她对婚姻抱持平静的满足，但夹杂着过往不幸带来的忧虑，担心眼前幸福终将如幻梦消散，只余悔恨。此处“cowardice”与“prophetic feeling”并列，暗示作者心理矛盾：既惧怕又预感不祥，但未说明其具体恐惧对象或预感来源，亦未解释为何伊丽莎白能察觉而父亲未觉。",
+ "anchor": "As the period fixed for our marriage drew nearer, whether from cowardi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 236,
+  "total_tokens": 366,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

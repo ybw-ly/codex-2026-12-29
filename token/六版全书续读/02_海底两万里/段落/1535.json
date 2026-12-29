@@ -1,0 +1,68 @@
+{
+ "id": 1535,
+ "text": "THE NEXT DAY, THE 12th of February, at the dawn of day, the Nautilus rose to the surface. I hastened on to the platform. Three miles to the south the dim outline of Pelusium was to be seen. A torrent had carriedus from one sea to the other. About seven o’clock Ned and Conseil joined me.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "3",
+   287
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "outline",
+  "pelusium",
+  "dawn",
+  "carriedus"
+ ],
+ "spans": [
+  [
+   0,
+   89
+  ],
+  [
+   89,
+   120
+  ],
+  [
+   120,
+   189
+  ],
+  [
+   189,
+   240
+  ],
+  [
+   240,
+   287
+  ]
+ ],
+ "center": [
+  0,
+  89
+ ],
+ "quote": "THE NEXT DAY, THE 12th of February, at the dawn of day, the Nautilus rose to the surface.",
+ "contrast": " Three miles to the south the dim outline of Pelusium was to be seen.",
+ "previous": 0.5990703105926514,
+ "link": 2033,
+ "similarity": 0.8412,
+ "note": "邻段对照。跨章 2033，共词 next, three, miles, surface。",
+ "ask": "结合「outline」，行动改变了谁的处境？",
+ "interpretation": "次日二月十二日黎明，鹦鹉螺号浮出水面，时间点明确，暗示航行已进入新阶段。此句为事件起点，后续描写从南三英里处可见佩鲁西姆轮廓，说明位置已转移至新海域。时间与地理坐标共同构建场景，但未说明为何选择此时浮出水面，亦未解释为何选择此方向航行，是作者未解答的行动动机问题。",
+ "anchor": "THE NEXT DAY, THE 12th of February, at the dawn of day, the Nautilus r",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 197,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

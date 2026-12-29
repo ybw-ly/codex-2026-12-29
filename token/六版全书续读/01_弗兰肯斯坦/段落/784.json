@@ -1,0 +1,96 @@
+{
+ "id": 784,
+ "text": "“You, who call Frankenstein your friend, seem to have a knowledge of my crimes and his misfortunes. But in the detail which he gave you of them he could not sum up the hours and months of misery which I endured, wasting in impotent passions. For while I destroyed his hopes, I did not satisfy my own desires. They were for ever ardent and craving; still I desired love and fellowship, and I was still spurned. Was there no injustice in this? Am I to be thought the only criminal when all human kind sinned against me? Why do you not hate Felix who drove his friend from his door with contumely? Why do you not execrate the rustic who sought to destroy the saviour of his child? Nay, these are virtuous and immaculate beings! I, the miserable and the abandoned, am an abortion, to be spurned at, and kicked, and trampled on. Even now my blood boils at the recollection of this injustice.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "80",
+   886
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "spurned",
+  "injustice",
+  "impotent",
+  "seem"
+ ],
+ "spans": [
+  [
+   0,
+   99
+  ],
+  [
+   99,
+   241
+  ],
+  [
+   241,
+   308
+  ],
+  [
+   308,
+   409
+  ],
+  [
+   409,
+   441
+  ],
+  [
+   441,
+   517
+  ],
+  [
+   517,
+   594
+  ],
+  [
+   594,
+   677
+  ],
+  [
+   677,
+   724
+  ],
+  [
+   724,
+   823
+  ],
+  [
+   823,
+   886
+  ]
+ ],
+ "center": [
+  0,
+  99
+ ],
+ "quote": "“You, who call Frankenstein your friend, seem to have a knowledge of my crimes and his misfortunes.",
+ "contrast": " But in the detail which he gave you of them he could not sum up the hours and months of misery which I endured, wasting in impotent passions.",
+ "previous": 0.798210859298706,
+ "link": 312,
+ "similarity": 0.8389,
+ "note": "延续上段，线索「But」。跨章 312，共词 hate, destroy, beings, frankenstein。",
+ "ask": "结合「spurned」，转变之前的必要条件是什么？",
+ "interpretation": "该句通过“你称弗兰肯斯坦为朋友”这一身份设定，暗示听者与主角有情感关联，却未真正理解主角所承受的冤屈。此短语与后文“我并未满足欲望”“人类皆负我”形成对比，凸显主角被背叛的处境。明示的是听者知情，猜测的是听者是否共情。未解决的问题：为何听者不为受害者发声？其立场是否因社会身份而被默认正当？",
+ "anchor": "“You, who call Frankenstein your friend, seem to have a knowledge of m",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 321,
+  "total_tokens": 425,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你称弗兰肯斯坦为朋友",
+  "我并未满足欲望",
+  "人类皆负我"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": 1800,
+ "text": "THE NEXT DAY, THE 20th of February, I awoke very late; the fatigues of the previous night had prolonged my sleep until eleven o’clock. I dressed quickly and hastened to find the course the Nautilus was taking. The instruments showed it to be still toward the south, with a speed of twenty miles an hour and a depth of fifty fathoms.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "3",
+   332
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "late",
+  "fatigues",
+  "awoke",
+  "prolonged"
+ ],
+ "spans": [
+  [
+   0,
+   134
+  ],
+  [
+   134,
+   209
+  ],
+  [
+   209,
+   332
+  ]
+ ],
+ "center": [
+  209,
+  332
+ ],
+ "quote": " The instruments showed it to be still toward the south, with a speed of twenty miles an hour and a depth of fifty fathoms.",
+ "contrast": "THE NEXT DAY, THE 20th of February, I awoke very late; the fatigues of the previous night had prolonged my sleep until eleven o’clock.",
+ "previous": 0.45319509506225586,
+ "link": 1108,
+ "similarity": 0.78,
+ "note": "邻段对照，线索「until」。跨章 1108，共词 course, hour, speed, miles。",
+ "ask": "结合「late」，行动改变了谁的处境？",
+ "interpretation": "该句明示“仪器显示潜艇仍向南航行，航速二十节，水深五十英寻”，说明作者通过观测设备确认了航行方向与速度，体现科学记录的严谨性。此数据与前文“睡至十一点”形成时间与状态的对比，暗示航行持续且稳定。未解决的问题：为何作者未提及水深变化或方向调整，是否因设备无异常？",
+ "anchor": "The instruments showed it to be still toward the south, with a speed o",
+ "offset": 210,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 195,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "仪器显示潜艇仍向南航行，航速二十节，水深五十英寻",
+  "睡至十一点"
+ ]
+}

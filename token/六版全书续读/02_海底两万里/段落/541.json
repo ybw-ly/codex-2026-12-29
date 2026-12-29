@@ -1,0 +1,70 @@
+{
+ "id": 541,
+ "text": "Really, I knew already the anterior part of this submarine boat, of which this is the exact division, starting from the ship’s head: the dining-room, five yards long, separated from the library by a water-tight partition; the library, five yards long; the large drawing-room, ten yards long, separated from the captain’s room by a second water-tight partition; the said room, five yards in length; mine, two and half yards; and lastly, a reservoir of air, seven and a half yards, that extended to the bows. Total length thirty-five yards, or one hundred and five feet. The partitions had doors that were shut hermetically by means of India-rubber instruments, and they insured the safety of the Nautilus in case of a leak.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "20",
+   722
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "tight",
+  "yards",
+  "partition",
+  "five"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   490
+  ],
+  [
+   490,
+   506
+  ],
+  [
+   506,
+   568
+  ],
+  [
+   568,
+   722
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Really, I knew already the anterior part of this submarine boat, of which this is the exact division, starting from the ship’s head: the dining-room, five yards long, separated from the library by a water-tight partition; the library, five yards",
+ "contrast": " The partitions had doors that were shut hermetically by means of India-rubber instruments, and they insured the safety of the Nautilus in case of a leak.",
+ "previous": 0.512498676776886,
+ "link": 719,
+ "similarity": 0.714,
+ "note": "邻段对照。跨章 719，共词 partition, nautilus。",
+ "ask": "结合「tight」，观察者看不到什么？",
+ "interpretation": "作者明确指出自己已熟知潜艇前部结构，强调对空间布局的熟悉度。此短语引出后文对各舱室的精确描述，如餐厅、图书馆、绘图室等，均以长度和分隔方式呈现，体现设计的系统性。门用橡胶密封确保防水安全，是功能设计的关键。未解决的问题：作者为何“已知”前部结构？是否有图纸或先前经验支撑？",
+ "anchor": "Really, I knew already the anterior part of this submarine boat, of wh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 275,
+  "total_tokens": 369,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "已知"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 1411,
+ "text": "“Yes, sir, intelligent and invulnerable. It fears neither the terrible tempests of the Red Sea, nor its currents, nor its sand-banks.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "34",
+   134
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "fears",
+  "intelligent",
+  "tempests",
+  "invulnerable"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ],
+  [
+   40,
+   134
+  ]
+ ],
+ "center": [
+  40,
+  134
+ ],
+ "quote": " It fears neither the terrible tempests of the Red Sea, nor its currents, nor its sand-banks.”",
+ "contrast": "“Yes, sir, intelligent and invulnerable.",
+ "previous": 0.6417347192764282,
+ "link": 1484,
+ "similarity": 0.7026,
+ "note": "邻段对照。跨章 1484，向量相近，未命中共词。",
+ "ask": "结合「fears」，动机来自自述还是旁观推断？",
+ "interpretation": "该句强调“它”对红海的极端自然威胁毫无畏惧，明确列举风暴与洋流作为其无惧对象。短语“neither...nor...”结构强化并列否定，凸显其绝对抗性。但原文未说明“它”为何能免疫这些灾害，也未解释“它”指代何物，仅明示其无惧特性，未揭示其本质或机制。",
+ "anchor": "It fears neither the terrible tempests of the Red Sea, nor its current",
+ "offset": 41,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 148,
+  "total_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "neither...nor..."
+ ]
+}

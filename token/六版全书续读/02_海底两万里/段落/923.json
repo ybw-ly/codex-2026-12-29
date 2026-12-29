@@ -1,0 +1,54 @@
+{
+ "id": 923,
+ "text": "“Excellent!” said Ned Land.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "6",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "excellent",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   27
+  ]
+ ],
+ "center": [
+  12,
+  27
+ ],
+ "quote": " said Ned Land.",
+ "contrast": "“Excellent!”",
+ "previous": 0.3440309166908264,
+ "link": 2188,
+ "similarity": 0.8717,
+ "note": "与上段关联较弱。跨章 2188，共词 land。",
+ "ask": "结合「excellent」，行动改变了谁的处境？",
+ "interpretation": "“said Ned Land.” 明确指出说话者为 Ned Land，表明他刚刚发出评价“Excellent!”，此句结构简洁，仅标注说话人，未提供语境或情绪。该短语与前文的感叹词形成直接因果：Ned Land 的评价是对当前情境的即时反应。但原文未说明他为何称赞，也未交代“Excellent!”的具体对象，因此无法判断其评价的动机或范围。",
+ "anchor": "said Ned Land.",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 111,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

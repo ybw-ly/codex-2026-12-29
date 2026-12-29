@@ -1,0 +1,60 @@
+{
+ "id": 345,
+ "text": "The two strangers, with caps made from the fur of the sea otter and shod with sea boots of seals’ skin, were dressed in clothes of a particular texture, which allowed free movement of the limbs. The taller of the two, evidently the chief on board, examined us with great attention, without saying a word; then turning to his companion, talked with him in an unknown tongue. It was a sonorous, harmonious, and flexible dialect, the vowels seeming to admit of very varied accentuation.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "22",
+   483
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "caps",
+  "flexible",
+  "dialect",
+  "strangers"
+ ],
+ "spans": [
+  [
+   0,
+   194
+  ],
+  [
+   194,
+   373
+  ],
+  [
+   373,
+   483
+  ]
+ ],
+ "center": [
+  0,
+  194
+ ],
+ "quote": "The two strangers, with caps made from the fur of the sea otter and shod with sea boots of seals’ skin, were dressed in clothes of a particular texture, which allowed free movement of the limbs.",
+ "contrast": " It was a sonorous, harmonious, and flexible dialect, the vowels seeming to admit of very varied accentuation.",
+ "previous": 0.5691662430763245,
+ "link": 1027,
+ "similarity": 0.7216,
+ "note": "邻段对照。跨章 1027，共词 examined, dressed, great。",
+ "ask": "结合「caps」，观察者看不到什么？",
+ "interpretation": "两位陌生人头戴海獭毛皮帽，脚穿海豹皮靴，衣着材质特殊，利于肢体活动。此描写强调其服饰来源独特且功能实用，暗示其身份非普通水手，可能属特定族群或部落。服饰与环境关联紧密，体现生存适应性。未说明为何选择海獭与海豹皮，亦未解释其文化象征意义。",
+ "anchor": "The two strangers, with caps made from the fur of the sea otter and sh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 221,
+  "total_tokens": 304,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

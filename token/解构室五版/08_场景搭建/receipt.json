@@ -1,0 +1,21 @@
+{
+  "source": "ui.json",
+  "source_sha": "e09b204ba8e71dbbe37603f9f031187b303f6e927aea50a64c43d8156804e8b1",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 08_场景搭建",
+    "id": "made:eed8b6cd924ac810ba911bd0e5fb1745",
+    "version": "60265b65395d8a9e"
+  },
+  "output": "forward.txt",
+  "sha": "74c51cb63f823ea9dfb34599a41eae9973c88073f33320b18e6937621c1a0080"
+}

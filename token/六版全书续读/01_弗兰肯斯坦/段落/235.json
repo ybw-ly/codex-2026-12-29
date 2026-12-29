@@ -1,0 +1,58 @@
+{
+ "id": 235,
+ "text": "“No one did at first; but several circumstances came out, that have almost forced conviction upon us; and her own behaviour has been so confused, as to add to the evidence of facts a weight that, I fear, leaves no hope for doubt. But she will be tried to-day, and you will then hear all.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "41",
+   288
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "behaviour",
+  "confused",
+  "facts",
+  "conviction"
+ ],
+ "spans": [
+  [
+   0,
+   229
+  ],
+  [
+   229,
+   288
+  ]
+ ],
+ "center": [
+  0,
+  229
+ ],
+ "quote": "“No one did at first; but several circumstances came out, that have almost forced conviction upon us; and her own behaviour has been so confused, as to add to the evidence of facts a weight that, I fear, leaves no hope for doubt.",
+ "contrast": " But she will be tried to-day, and you will then hear all.”",
+ "previous": 0.5797914266586304,
+ "link": 250,
+ "similarity": 0.7518,
+ "note": "邻段对照，线索「but」。跨章 250，共词 confused, facts, several。",
+ "ask": "结合「behaviour」，行动改变了谁的处境？",
+ "interpretation": "起初无人相信，但随后浮现若干情状，几乎迫使众人确信；她自身举止混乱，更添事实之分量，令人难存疑虑。此处“no one did at first”明示初始无人认同，而“several circumstances came out”则指新证据浮现，二者构成认知转变的因果链。未解之问：为何这些情状与行为竟足以压倒初始怀疑？",
+ "anchor": "“No one did at first; but several circumstances came out, that have al",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 180,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "no one did at first"
+ ]
+}

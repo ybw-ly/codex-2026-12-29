@@ -1,0 +1,58 @@
+{
+ "id": 2117,
+ "text": "“M. Aronnax, we must attempt some desperate means, or we shall be sealed up in this solidified water as in cement.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "22",
+   115
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "solidified",
+  "cement",
+  "sealed",
+  "desperate"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   115
+  ]
+ ],
+ "center": [
+  3,
+  115
+ ],
+ "quote": " Aronnax, we must attempt some desperate means, or we shall be sealed up in this solidified water as in cement.”",
+ "contrast": "“M.",
+ "previous": 0.5780287981033325,
+ "link": 2267,
+ "similarity": 0.8256,
+ "note": "邻段对照。跨章 2267，共词 aronnax。",
+ "ask": "结合「solidified」，动机来自自述还是旁观推断？",
+ "interpretation": "此句表明尼摩船长认为当前处境危急，若不采取极端手段，他们将被困在凝固的水中，如同被水泥封住。短语“desperate means”强调手段之极端，与“sealed up in this solidified water”形成因果关系——不行动则必被困。原文未说明“极端手段”具体为何，亦未交代为何水会凝固，是未解之谜。",
+ "anchor": "Aronnax, we must attempt some desperate means, or we shall be sealed u",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 147,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "极端手段"
+ ]
+}

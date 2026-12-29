@@ -1,0 +1,52 @@
+{
+ "id": 2310,
+ "text": "The Canadian knitted his eyebrows, dropped his eyelids, and screwed up the corners of his eyes, and for a few moments fixed a piercing look upon the vessel.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "13",
+   156
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "eyebrows",
+  "dropped",
+  "screwed",
+  "corners"
+ ],
+ "spans": [
+  [
+   0,
+   156
+  ]
+ ],
+ "center": [
+  0,
+  156
+ ],
+ "quote": "The Canadian knitted his eyebrows, dropped his eyelids, and screwed up the corners of his eyes, and for a few moments fixed a piercing look upon the vessel.",
+ "contrast": "",
+ "previous": 0.27029043436050415,
+ "link": 1542,
+ "similarity": 0.6782,
+ "note": "与上段关联较弱。跨章 1542，共词 canadian。",
+ "ask": "结合「eyebrows」，观察者看不到什么？",
+ "interpretation": "该短语描述加拿大人通过皱眉、垂眼睑、眯眼等面部动作，集中精神凝视某物，暗示其正在仔细观察或评估目标。这些动作连贯地构成一种专注而警惕的视觉姿态，强化了“piercing look”的压迫感。动作细节与“vessel”形成视觉张力，暗示观察者与被观察者间存在某种紧张关系。但原文未说明他为何如此观察，也未交代“vessel”是否为威胁或目标，其动机仍属未解。",
+ "anchor": "The Canadian knitted his eyebrows, dropped his eyelids, and screwed up",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 149,
+  "total_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,103 @@
+{
+ "id": 345,
+ "text": "“By degrees I made a discovery of still greater moment. I found that these people possessed a method of communicating their experience and feelings to one another by articulate sounds. I perceived that the words they spoke sometimes produced pleasure or pain, smiles or sadness, in the minds and countenances of the hearers. This was indeed a godlike science, and I ardently desired to become acquainted with it. But I was baffled in every attempt I made for this purpose. Their pronunciation was quick; and the words they uttered, not having any apparent connection with visible objects, I was unable to discover any clue by which I could unravel the mystery of their reference. By great application, however, and after having remained during the space of several revolutions of the moon in my hovel, I discovered the names that were given to some of the most familiar objects of discourse; I learned and applied the words, fire, milk, bread, and wood. I learned also the names of the cottagers themselves. The youth and his companion had each of them several names, but the old man had only one, which was father. The girl was called sister, or Agatha; and the youth Felix, brother, or son. I cannot describe the delight I felt when I learned the ideas appropriated to each of these sounds, and was able to pronounce them. I distinguished several other words, without being able as yet to understand or apply them; such as good, dearest, unhappy.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "10",
+   1448
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "names",
+  "learned",
+  "able",
+  "objects"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   184
+  ],
+  [
+   184,
+   324
+  ],
+  [
+   324,
+   412
+  ],
+  [
+   412,
+   472
+  ],
+  [
+   472,
+   679
+  ],
+  [
+   679,
+   924
+  ],
+  [
+   924,
+   953
+  ],
+  [
+   953,
+   1007
+  ],
+  [
+   1007,
+   1115
+  ],
+  [
+   1115,
+   1192
+  ],
+  [
+   1192,
+   1324
+  ],
+  [
+   1324,
+   1448
+  ]
+ ],
+ "center": [
+  55,
+  184
+ ],
+ "quote": " I found that these people possessed a method of communicating their experience and feelings to one another by articulate sounds.",
+ "contrast": " But I was baffled in every attempt I made for this purpose.",
+ "previous": 0.6027924418449402,
+ "link": 362,
+ "similarity": 0.7792,
+ "note": "邻段对照，线索「But」。跨章 362，共词 learned, sounds, words, articulate。",
+ "ask": "结合「names」，答复改变了先前哪项要求？",
+ "interpretation": "作者发现当地人拥有一种通过可发音的声音传递经验与情感的方法，这使他意识到语言能引发听者的情绪反应。该方法的“可发音”特性与“无视觉关联”的词汇形成矛盾，导致他初期无法破解语义。他通过长期观察和反复尝试，逐步掌握部分词汇如“fire”“bread”，并理解其指代对象。但“good”“dearest”等词仍无法应用，暗示语义系统存在未解层级。原文未说明这些词为何无法理解，是否因文化差异或语法结构。",
+ "anchor": "I found that these people possessed a method of communicating their ex",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 409,
+  "total_tokens": 529,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "可发音",
+  "无视觉关联"
+ ]
+}

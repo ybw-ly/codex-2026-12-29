@@ -1,0 +1,52 @@
+{
+ "id": 1944,
+ "text": "“I think that we are caught, captain.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "9",
+   38
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "caught",
+  "think"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "“I think that we are caught, captain.”",
+ "contrast": "",
+ "previous": 0.4501486122608185,
+ "link": 617,
+ "similarity": 0.7362,
+ "note": "邻段对照。跨章 617，向量相近，未命中共词。",
+ "ask": "结合「caught」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是说话者对当前处境的判断，表明其认为己方已被敌方发现或包围。语气中带出紧迫感与无奈，暗示此前可能有隐蔽行动或潜行，但现已失败。短语中的“think”表明判断非绝对，尚存不确定性；“caught”则明确指出被动暴露状态。“captain”一词显示对话对象为指挥官，暗示场景具有军事或指挥层级。未解决的问题：说话者如何得知“被抓住”，是否有目击者或信号确认？",
+ "anchor": "“I think that we are caught, captain.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 118,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被抓住"
+ ]
+}

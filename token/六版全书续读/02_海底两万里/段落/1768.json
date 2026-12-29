@@ -1,0 +1,54 @@
+{
+ "id": 1768,
+ "text": "“What you say, captain, only heightens my curiosity; I am ready to follow you.”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "26",
+   79
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "curiosity",
+  "heightens",
+  "ready",
+  "follow"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "“What you say, captain, only heightens my curiosity; I am ready to follow you.”",
+ "contrast": "",
+ "previous": 0.39764654636383057,
+ "link": 1622,
+ "similarity": 0.6865,
+ "note": "邻段对照。跨章 1622，向量相近，未命中共词。",
+ "ask": "结合「curiosity」，动机来自自述还是旁观推断？",
+ "interpretation": "此句表明说话者对“船长”的言论产生更强兴趣，非否定而是强化动机。\"only heightens my curiosity\" 明示其认知状态未变，但态度更积极；\"I am ready to follow you\" 则明示行动意愿。两者构成因果链：言论激发好奇，好奇促成追随。未解决的问题是：为何仅此言就足以激发如此强烈反应？是否隐含先前对话或情境未被提及？",
+ "anchor": "“What you say, captain, only heightens my curiosity; I am ready to fol",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 136,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长"
+ ]
+}

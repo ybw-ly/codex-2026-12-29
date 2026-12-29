@@ -1,0 +1,77 @@
+{
+ "id": 352,
+ "text": "“My mode of life in my hovel was uniform. During the morning, I attended the motions of the cottagers; and when they were dispersed in various occupations I slept: the remainder of the day was spent in observing my friends. When they had retired to rest, if there was any moon, or the night was star-light, I went into the woods, and collected my own food and fuel for the cottage. When I returned, as often as it was necessary, I cleared their path from the snow, and performed those offices that I had seen done by Felix. I afterwards found that these labours, performed by an invisible hand, greatly astonished them; and once or twice I heard them, on these occasions, utter the words good spirit, wonderful; but I did not then understand the signification of these terms.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "17",
+   775
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "performed",
+  "star",
+  "fuel",
+  "twice"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   223
+  ],
+  [
+   223,
+   381
+  ],
+  [
+   381,
+   523
+  ],
+  [
+   523,
+   768
+  ],
+  [
+   768,
+   775
+  ]
+ ],
+ "center": [
+  41,
+  223
+ ],
+ "quote": " During the morning, I attended the motions of the cottagers; and when they were dispersed in various occupations I slept: the remainder of the day was spent in observing my friends.",
+ "contrast": " When they had retired to rest, if there was any moon, or the night was star-light, I went into the woods, and collected my own food and fuel for the cottage.",
+ "previous": 0.5782132744789124,
+ "link": 326,
+ "similarity": 0.7753,
+ "note": "邻段对照，线索「if」。跨章 326，共词 hovel, snow, cottage, found。",
+ "ask": "结合「performed」，行动改变了谁的处境？",
+ "interpretation": "该句表明叙述者在晨间观察农舍居民的日常活动，这是其隐居生活的一部分。他并非主动参与，而是被动“注视”，体现其观察者身份。此行为与后文“睡”“观察朋友”“夜间入林”形成时间与行为上的递进，暗示其生活节奏由外界活动驱动。未明示其动机，但可推测其意图是学习或模仿人类行为。原文未解释为何选择“早晨”作为观察起点，也未说明“motions”是否包含语言或情感互动。",
+ "anchor": "During the morning, I attended the motions of the cottagers; and when ",
+ "offset": 42,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 282,
+  "total_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "注视",
+  "观察朋友",
+  "夜间入林",
+  "早晨"
+ ]
+}

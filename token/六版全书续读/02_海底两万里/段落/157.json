@@ -1,0 +1,69 @@
+{
+ "id": 157,
+ "text": "This was represented to the commander. The sailors could not hide their discontent, and the service suffered. I will not say there was a mutiny on board, but after a reasonable period of obstinacy, Captain Farragut (as Columbus did) asked for three days’ patience. If in three days the monster did not appear, the man at the helm should give three turns of the wheel, and the Abraham Lincoln would make for the European seas.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "18",
+   425
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "three",
+  "obstinacy",
+  "columbus",
+  "days"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   109
+  ],
+  [
+   109,
+   264
+  ],
+  [
+   264,
+   425
+  ]
+ ],
+ "center": [
+  264,
+  425
+ ],
+ "quote": " If in three days the monster did not appear, the man at the helm should give three turns of the wheel, and the Abraham Lincoln would make for the European seas.",
+ "contrast": " I will not say there was a mutiny on board, but after a reasonable period of obstinacy, Captain Farragut (as Columbus did) asked for three days’ patience.",
+ "previous": 0.774905800819397,
+ "link": 2319,
+ "similarity": 0.793,
+ "note": "延续上段，线索「but」。跨章 2319，共词 three, farragut, appear, monster。",
+ "ask": "结合「three」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述了法拉格特在等待“怪物”（指敌舰）出现时的战术忍耐策略，若三日内未现身，则由掌舵者转舵三次，使“林肯号”驶向欧洲海域。此“怪物”为明示敌舰，转舵动作是象征性命令，非实际操作。未解决的问题是：为何“转舵三次”这一动作被赋予如此关键意义？是否隐含某种仪式或信号？",
+ "anchor": "If in three days the monster did not appear, the man at the helm shoul",
+ "offset": 265,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 209,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怪物",
+  "林肯号",
+  "怪物",
+  "转舵三次"
+ ]
+}

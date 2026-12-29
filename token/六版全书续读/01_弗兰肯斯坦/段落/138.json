@@ -1,0 +1,92 @@
+{
+ "id": 138,
+ "text": "When I found so astonishing a power placed within my hands, I hesitated a long time concerning the manner in which I should employ it. Although I possessed the capacity of bestowing animation, yet to prepare a frame for the reception of it, with all its intricacies of fibres, muscles, and veins, still remained a work of inconceivable difficulty and labour. I doubted at first whether I should attempt the creation of a being like myself, or one of simpler organisation; but my imagination was too much exalted by my first success to permit me to doubt of my ability to give life to an animal as complex and wonderful as man. The materials at present within my command hardly appeared adequate to so arduous an undertaking; but I doubted not that I should ultimately succeed. I prepared myself for a multitude of reverses; my operations might be incessantly baffled, and at last my work be imperfect: yet, when I considered the improvement which every day takes place in science and mechanics, I was encouraged to hope my present attempts would at least lay the foundations of future success. Nor could I consider the magnitude and complexity of my plan as any argument of its impracticability. It was with these feelings that I began the creation of a human being. As the minuteness of the parts formed a great hinderance to my speed, I resolved, contrary to my first intention, to make the being of a gigantic stature; that is to say, about eight feet in height, and proportionably large. After having formed this determination, and having spent some months in successfully collecting and arranging my materials, I began.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "8",
+   1624
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "doubted",
+  "materials",
+  "success",
+  "creation"
+ ],
+ "spans": [
+  [
+   0,
+   134
+  ],
+  [
+   134,
+   358
+  ],
+  [
+   358,
+   603
+  ],
+  [
+   603,
+   626
+  ],
+  [
+   626,
+   776
+  ],
+  [
+   776,
+   1021
+  ],
+  [
+   1021,
+   1093
+  ],
+  [
+   1093,
+   1195
+  ],
+  [
+   1195,
+   1266
+  ],
+  [
+   1266,
+   1491
+  ],
+  [
+   1491,
+   1624
+  ]
+ ],
+ "center": [
+  0,
+  134
+ ],
+ "quote": "When I found so astonishing a power placed within my hands, I hesitated a long time concerning the manner in which I should employ it.",
+ "contrast": " Although I possessed the capacity of bestowing animation, yet to prepare a frame for the reception of it, with all its intricacies of fibres, muscles, and veins, still remained a work of inconceivable difficulty and labour.",
+ "previous": 0.6183069944381714,
+ "link": 128,
+ "similarity": 0.7671,
+ "note": "邻段对照，线索「Although」。跨章 128，共词 ultimately, foundations, give, science。",
+ "ask": "结合「doubted」，动机来自自述还是旁观推断？",
+ "interpretation": "作者发现自身掌握着令人惊异的力量时，犹豫良久，因这力量既赋予他创造生命的能力，又带来道德与实践上的巨大压力。他虽能赋予生命，但构建承载生命的躯体却异常艰难，因此对是否创造类人生物产生疑虑。此犹豫体现其对责任的审慎，也暗示他尚未完全掌控技术后果。未解决的问题是：他为何最终选择创造人类而非更简单的生物？这是否源于对自身能力的过度自信？",
+ "anchor": "When I found so astonishing a power placed within my hands, I hesitate",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 442,
+  "total_tokens": 549,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

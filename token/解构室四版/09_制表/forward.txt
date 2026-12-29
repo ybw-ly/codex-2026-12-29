@@ -1,0 +1,8 @@
+"""Editable behavior model. ASCII and LF only."""
+import sys
+def transform(lines):
+    return [s.expandtabs(4) for s in lines]
+def run(text):
+    return transform([text])[0]
+if __name__ == "__main__":
+    sys.stdout.buffer.write(run(sys.stdin.buffer.read().decode("ascii")).encode("ascii"))

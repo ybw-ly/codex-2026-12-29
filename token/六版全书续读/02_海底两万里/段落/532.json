@@ -1,0 +1,47 @@
+{
+ "id": 532,
+ "text": "“Yes, sir.” “Yes, sir.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "11",
+   23
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   23
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "“Yes, sir.” “Yes, sir.”",
+ "contrast": "",
+ "previous": 0.41433313488960266,
+ "link": 1056,
+ "similarity": 0.8806,
+ "note": "邻段对照。跨章 1056，向量相近，未命中共词。",
+ "ask": "结合「“Yes, sir.” “Yes, si」，答复改变了先前哪项要求？",
+ "interpretation": "两个“Yes, sir.”重复出现，表明人物在服从命令或回应权威时的机械性回应，强调服从的仪式感与重复性。这种重复暗示场景中权力结构的固化，人物缺乏自主性。但未说明为何重复两次，是否因情绪、节奏或角色设定，原文未解释其语用目的。",
+ "anchor": "“Yes, sir.” “Yes, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 71,
+  "prompt_tokens": 118,
+  "total_tokens": 189,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

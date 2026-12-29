@@ -1,0 +1,55 @@
+{
+ "id": 470,
+ "text": "“The child still struggled, and loaded me with epithets which carried despair to my heart; I grasped his throat to silence him, and in a moment he lay dead at my feet.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "32",
+   167
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "loaded",
+  "throat",
+  "grasped",
+  "struggled"
+ ],
+ "spans": [
+  [
+   0,
+   167
+  ]
+ ],
+ "center": [
+  0,
+  167
+ ],
+ "quote": "“The child still struggled, and loaded me with epithets which carried despair to my heart; I grasped his throat to silence him, and in a moment he lay dead at my feet.",
+ "contrast": "",
+ "previous": 0.3750779628753662,
+ "link": 204,
+ "similarity": 0.6399,
+ "note": "与上段关联较弱。跨章 204，共词 child。",
+ "ask": "结合「loaded」，答复改变了先前哪项要求？",
+ "interpretation": "孩子仍在挣扎，并向我抛掷充满绝望的辱骂，这直接触发了叙述者暴力反应的动机。辱骂的“携带绝望”暗示其情绪强度，与后文“我扼住他的喉咙”形成因果链。但原文未说明孩子为何如此激烈反抗，也未解释叙述者为何在辱骂中选择暴力而非沟通，这构成未解的心理动因。",
+ "anchor": "“The child still struggled, and loaded me with epithets which carried ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 152,
+  "total_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "携带绝望",
+  "我扼住他的喉咙"
+ ]
+}

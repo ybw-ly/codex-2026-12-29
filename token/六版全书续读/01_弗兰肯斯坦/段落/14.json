@@ -1,0 +1,67 @@
+{
+ "id": 14,
+ "text": "These visions faded when I perused, for the first time, those poets whose effusions entranced my soul, and lifted it to heaven. I also became a poet, and for one year lived in a Paradise of my own creation; I imagined that I also might obtain a niche in the temple where the names of Homer and Shakspeare are consecrated. You are well acquainted with my failure, and how heavily I bore the disappointment. But just at that time I inherited the fortune of my cousin, and my thoughts were turned into the channel of their earlier bent.",
+ "chapter": "Letter I",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "16",
+   533
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "inherited",
+  "failure",
+  "heavily",
+  "earlier"
+ ],
+ "spans": [
+  [
+   0,
+   127
+  ],
+  [
+   127,
+   321
+  ],
+  [
+   321,
+   405
+  ],
+  [
+   405,
+   533
+  ]
+ ],
+ "center": [
+  0,
+  127
+ ],
+ "quote": "These visions faded when I perused, for the first time, those poets whose effusions entranced my soul, and lifted it to heaven.",
+ "contrast": " But just at that time I inherited the fortune of my cousin, and my thoughts were turned into the channel of their earlier bent.",
+ "previous": 0.695153534412384,
+ "link": 744,
+ "similarity": 0.7454,
+ "note": "延续上段，线索「But」。跨章 744，共词 creation, heaven, thoughts。",
+ "ask": "结合「inherited」，转变之前的必要条件是什么？",
+ "interpretation": "当作者首次阅读那些令他灵魂震撼的诗人作品时，他原本的幻想便消散了。这些“vision”指他早前对诗歌与文学殿堂的憧憬，而“perused”表明他主动深入阅读，触发了认知转变。此句明示幻想破灭的转折点，与后文“我成为诗人”“自创天堂”形成因果。未解问题：为何“perused”这一动作直接导致“visions faded”，而非渐进过程？",
+ "anchor": "These visions faded when I perused, for the first time, those poets wh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 231,
+  "total_tokens": 336,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我成为诗人",
+  "自创天堂"
+ ]
+}

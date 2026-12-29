@@ -1,0 +1,80 @@
+{
+ "id": 269,
+ "text": "“I did confess; but I confessed a lie. I confessed, that I might obtain absolution; but now that falsehood lies heavier at my heart than all my other sins. The God of heaven forgive me! Ever since I was condemned, my confessor has besieged me; he threatened and menaced, until I almost began to think that I was the monster that he said I was. He threatened excommunication and hell fire in my last moments, if I continued obdurate. Dear lady, I had none to support me; all looked on me as a wretch doomed to ignominy and perdition. What could I do? In an evil hour I subscribed to a lie; and now only am I truly miserable.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "23",
+   624
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "threatened",
+  "confessed",
+  "sins",
+  "confessor"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   155
+  ],
+  [
+   155,
+   185
+  ],
+  [
+   185,
+   343
+  ],
+  [
+   343,
+   432
+  ],
+  [
+   432,
+   532
+  ],
+  [
+   532,
+   549
+  ],
+  [
+   549,
+   624
+  ]
+ ],
+ "center": [
+  38,
+  155
+ ],
+ "quote": " I confessed, that I might obtain absolution; but now that falsehood lies heavier at my heart than all my other sins.",
+ "contrast": "“I did confess; but I confessed a lie.",
+ "previous": 0.672372043132782,
+ "link": 655,
+ "similarity": 0.7447,
+ "note": "延续上段，线索「but」。跨章 655，共词 until。",
+ "ask": "结合「threatened」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示忏悔动机为换取赦免，但现因谎言之重压反成心之重负。作者将“confessed”与“absolution”直接关联，暗示宗教仪式的功利性；而“falsehood lies heavier”则凸显道德后果的逆转——罪责从行为转向心理负担。此对比揭示忏悔未达救赎目的，反而加深愧疚。未解问题：为何“absolution”未生效？是否因神职者手段压迫，抑或作者自身信仰动摇？",
+ "anchor": "I confessed, that I might obtain absolution; but now that falsehood li",
+ "offset": 39,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 263,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

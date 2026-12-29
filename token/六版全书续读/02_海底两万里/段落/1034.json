@@ -1,0 +1,62 @@
+{
+ "id": 1034,
+ "text": "“What is the matter, sir?” he asked, in surprise. “Has master been bitten?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "36",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "bitten",
+  "surprise",
+  "matter",
+  "master"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   49
+  ],
+  [
+   49,
+   75
+  ]
+ ],
+ "center": [
+  49,
+  75
+ ],
+ "quote": " “Has master been bitten?”",
+ "contrast": " he asked, in surprise.",
+ "previous": 0.47136497497558594,
+ "link": 2259,
+ "similarity": 0.7774,
+ "note": "邻段对照。跨章 2259，向量相近，未命中共词。",
+ "ask": "结合「bitten」，答复改变了先前哪项要求？",
+ "interpretation": "该句为仆人对主人状况的直接询问，体现其对主人异常状态的关切。短语“Has master been bitten?”暗示主人可能遭遇外伤或中毒，但未说明咬人者或咬伤原因。此句与前文“what is the matter, sir?”形成因果呼应，前者设问，后者给出具体疑点。原文未解释“咬”是否真实发生，亦未交代咬伤后果或责任方，留下事件真实性与后续影响的悬疑。",
+ "anchor": "“Has master been bitten?”",
+ "offset": 50,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 126,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what is the matter, sir?"
+ ]
+}

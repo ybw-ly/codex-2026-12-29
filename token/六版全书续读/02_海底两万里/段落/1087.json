@@ -1,0 +1,52 @@
+{
+ "id": 1087,
+ "text": "“I have given the order to open the hatches.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "89",
+   45
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "hatches",
+  "order",
+  "given",
+  "open"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ]
+ ],
+ "center": [
+  0,
+  45
+ ],
+ "quote": "“I have given the order to open the hatches.”",
+ "contrast": "",
+ "previous": 0.48470309376716614,
+ "link": 148,
+ "similarity": 0.6088,
+ "note": "邻段对照。跨章 148，共词 open。",
+ "ask": "结合「hatches」，答复改变了先前哪项要求？",
+ "interpretation": "这句话明示了说话者已下达指令，要求开启舱口，属于明确的行动命令。其语境暗示该指令已执行或即将执行，可能涉及紧急或关键操作。短语中的“hatches”指代具体物理结构，与“order”形成动作与对象的直接关联。未解决的问题是：谁下达此令？为何此时开启舱口？是否有后续动作或风险未被提及？",
+ "anchor": "“I have given the order to open the hatches.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 122,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

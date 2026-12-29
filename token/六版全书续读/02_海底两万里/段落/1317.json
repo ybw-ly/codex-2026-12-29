@@ -1,0 +1,54 @@
+{
+ "id": 1317,
+ "text": "“Then, please to follow me.”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "7",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "please",
+  "follow"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“Then, please to follow me.”",
+ "contrast": "",
+ "previous": 0.5710844993591309,
+ "link": 2365,
+ "similarity": 0.7917,
+ "note": "邻段对照。跨章 2365，共词 follow。",
+ "ask": "结合「please」，行动改变了谁的处境？",
+ "interpretation": "该句为引导性指令，明示说话者正邀请听者跟随其行动，语义上带有礼貌请求的语气。“Then”表明承接前文，暗示动作或对话的延续；“please”强化礼貌，但语法上“to follow me”结构略显非正式，通常应为“follow me”。“follow me”是核心动词短语，与“then”构成时间与行为的衔接，但未说明跟随的具体目的或地点，原文未交代“为何”或“去哪”，属未解决细节。",
+ "anchor": "“Then, please to follow me.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 116,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "then",
+  "为何",
+  "去哪"
+ ]
+}

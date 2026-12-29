@@ -1,0 +1,47 @@
+{
+ "id": 294,
+ "text": "“What did you see?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "42",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“What did you see?”",
+ "contrast": "",
+ "previous": 0.3057328462600708,
+ "link": 2069,
+ "similarity": 0.6946,
+ "note": "与上段关联较弱。跨章 2069，向量相近，未命中共词。",
+ "ask": "结合「“What did you see?”」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接提问句，用于询问观察者所见内容，强调视觉感知与信息获取。其结构为疑问句式，隐含对前文情境的依赖，如某人目睹事件后被追问。短语本身无修饰，未说明观察对象或时间，故需结合上下文判断具体所指。未解决的问题是：提问者为何在此刻提出此问？是否暗示隐藏动机或未明示的背景？",
+ "anchor": "“What did you see?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 111,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

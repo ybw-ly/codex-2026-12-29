@@ -1,0 +1,52 @@
+{
+ "id": 1085,
+ "text": "“We are going to start,” said he.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "87",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "start",
+  "going"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  33
+ ],
+ "quote": "“We are going to start,” said he.",
+ "contrast": "",
+ "previous": 0.30579692125320435,
+ "link": 521,
+ "similarity": 0.6651,
+ "note": "与上段关联较弱。跨章 521，向量相近，未命中共词。",
+ "ask": "结合「start」，行动改变了谁的处境？",
+ "interpretation": "该句为直接引语，表明说话者即将启动某项行动，语义上具有预告性。主语“he”未指明身份，但“we”暗示群体参与，暗示后续动作需多人协作。此句结构简洁，无修饰成分，强调动作的即时性。未说明“start”的具体内容或场景，亦未交代“he”为何如此宣布，故其动机与语境仍存疑。",
+ "anchor": "“We are going to start,” said he.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 118,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "we"
+ ]
+}

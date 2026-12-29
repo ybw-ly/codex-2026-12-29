@@ -1,0 +1,96 @@
+{
+ "id": 692,
+ "text": "There were no horses to be procured, and I must return by the lake; but the wind was unfavourable and the rain fell in torrents. However, it was hardly morning, and I might reasonably hope to arrive by night. I hired men to row, and took an oar myself; for I had always experienced relief from mental torment in bodily exercise. But the overflowing misery I now felt, and the excess of agitation that I endured, rendered me incapable of any exertion. I threw down the oar, and leaning my head upon my hands gave way to every gloomy idea that arose. If I looked up, I saw the scenes which were familiar to me in my happier time, and which I had contemplated but the day before in the company of her who was now but a shadow and a recollection. Tears streamed from my eyes. The rain had ceased for a moment, and I saw the fish play in the waters as they had done a few hours before; they had then been observed by Elizabeth. Nothing is so painful to the human mind as a great and sudden change. The sun might shine or the clouds might lower: but nothing could appear to me as it had done the day before. A fiend had snatched from me every hope of future happiness: no creature had ever been so miserable as I was; so frightful an event is single in the history of man.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "15",
+   1266
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "done",
+  "rain",
+  "unfavourable",
+  "torrents"
+ ],
+ "spans": [
+  [
+   0,
+   128
+  ],
+  [
+   128,
+   208
+  ],
+  [
+   208,
+   328
+  ],
+  [
+   328,
+   450
+  ],
+  [
+   450,
+   548
+  ],
+  [
+   548,
+   742
+  ],
+  [
+   742,
+   771
+  ],
+  [
+   771,
+   922
+  ],
+  [
+   922,
+   992
+  ],
+  [
+   992,
+   1101
+  ],
+  [
+   1101,
+   1266
+  ]
+ ],
+ "center": [
+  0,
+  128
+ ],
+ "quote": "There were no horses to be procured, and I must return by the lake; but the wind was unfavourable and the rain fell in torrents.",
+ "contrast": " A fiend had snatched from me every hope of future happiness: no creature had ever been so miserable as I was; so frightful an event is single in the history of man.",
+ "previous": 0.7549088001251221,
+ "link": 574,
+ "similarity": 0.8604,
+ "note": "延续上段，线索「but」。跨章 574，共词 torment, waters, clouds, frightful。",
+ "ask": "结合「done」，转变之前的必要条件是什么？",
+ "interpretation": "作者因无法租到马匹，被迫沿湖返回，此为现实约束下的无奈选择。湖路虽非首选，但尚存可乘之机，故他暂存希望。此短语明示其行动受限，与后文“风不利、暴雨倾盆”形成双重阻碍，凸显其处境之艰难。但“尚非正午”暗示时间尚早，为后续“夜行”埋下伏笔。未解之问：为何作者不考虑其他交通方式？是否因湖路更贴近情感记忆？",
+ "anchor": "There were no horses to be procured, and I must return by the lake; bu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 402,
+  "total_tokens": 519,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "风不利、暴雨倾盆",
+  "尚非正午",
+  "夜行"
+ ]
+}

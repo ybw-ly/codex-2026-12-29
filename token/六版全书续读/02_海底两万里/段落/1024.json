@@ -1,0 +1,80 @@
+{
+ "id": 1024,
+ "text": "The captain’s fingers were then running over the keys of the instrument, and I remarked that he touched only the black keys, which gave to his melodies an essentially Scotch character. Soon he had forgotten my presence, and had plunged into a reverie that I did not disturb. I went up again on to the platform—night had already fallen; for, in this low latitude, the sun sets rapidly and without twilight. I could only see the island indistinctly; but the numerous fires lighted on the beach showed that the natives did not think of leaving it. I was alone for several hours, sometimes thinking of the natives—but without any dread of them, for the imperturbable confidence of the captain was catching—sometimes forgetting them to admire the splendors of the night in the tropics. My remembrances went to France, in the train of those zodiacal stars that would shine in some hours’ time. The moon shone in the midst of the constellations of the zenith.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "26",
+   952
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "keys",
+  "natives",
+  "sometimes",
+  "essentially"
+ ],
+ "spans": [
+  [
+   0,
+   184
+  ],
+  [
+   184,
+   274
+  ],
+  [
+   274,
+   405
+  ],
+  [
+   405,
+   544
+  ],
+  [
+   544,
+   780
+  ],
+  [
+   780,
+   887
+  ],
+  [
+   887,
+   952
+  ]
+ ],
+ "center": [
+  544,
+  780
+ ],
+ "quote": " I was alone for several hours, sometimes thinking of the natives—but without any dread of them, for the imperturbable confidence of the captain was catching—sometimes forgetting them to admire the splendors of the night in the tropics.",
+ "contrast": " I could only see the island indistinctly; but the numerous fires lighted on the beach showed that the natives did not think of leaving it.",
+ "previous": 0.5604471564292908,
+ "link": 1796,
+ "similarity": 0.7874,
+ "note": "邻段对照，线索「but」。跨章 1796，共词 sometimes, moon。",
+ "ask": "结合「keys」，观察者看不到什么？",
+ "interpretation": "作者描述自己在夜晚独自伫立于平台，数小时间思绪游移：或忆及岛上居民，却无惧意，因船长沉稳之态令人安心；或沉醉于热带夜景之壮丽。此句“我独自数小时”为明示，与前文“船长沉浸遐想”“夜已降临”形成时间与空间上的孤寂对照。未解之问：作者为何在无威胁情境下仍反复忆及原住民？是否暗示潜在文化隔阂或心理投射？",
+ "anchor": "I was alone for several hours, sometimes thinking of the natives—but w",
+ "offset": 545,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 319,
+  "total_tokens": 437,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我独自数小时",
+  "船长沉浸遐想",
+  "夜已降临"
+ ]
+}

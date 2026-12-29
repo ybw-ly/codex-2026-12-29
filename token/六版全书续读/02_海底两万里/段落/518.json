@@ -1,0 +1,54 @@
+{
+ "id": 518,
+ "text": "“Your room adjoins mine,” said he, opening a door, “and mine opens into the drawing-room that we have just quitted.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "108",
+   116
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "mine",
+  "opens",
+  "room",
+  "adjoins"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "“Your room adjoins mine,” said he, opening a door, “and mine opens into the drawing-room that we have just quitted.”",
+ "contrast": "",
+ "previous": 0.3309006094932556,
+ "link": 1703,
+ "similarity": 0.616,
+ "note": "与上段关联较弱。跨章 1703，共词 room, door。",
+ "ask": "结合「mine」，观察者看不到什么？",
+ "interpretation": "他开门时说明两间房相邻，且他的房间通向刚离开的客厅，暗示空间布局连贯。开门动作与空间描述同步，强化了物理连接的直观性。但原文未说明“相邻”是否指共享墙或仅门对门，也未解释为何此刻强调此布局，其功能或心理意图尚不明确。",
+ "anchor": "“Your room adjoins mine,” said he, opening a door, “and mine opens int",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 76,
+  "prompt_tokens": 150,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "相邻"
+ ]
+}

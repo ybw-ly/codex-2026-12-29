@@ -1,0 +1,59 @@
+{
+ "id": 940,
+ "text": "Chance rewarded our search for eatable vegetables, and one of the most useful products of the tropical zones furnished us with precious food that we missed on board. I would speak of the bread-fruit tree, very abundant in the island of Gilboa; and I remarked chiefly the variety destitute of seeds, which bears in Malaya the name of “rima.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "23",
+   340
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "malaya",
+  "search",
+  "destitute",
+  "vegetables"
+ ],
+ "spans": [
+  [
+   0,
+   165
+  ],
+  [
+   165,
+   340
+  ]
+ ],
+ "center": [
+  165,
+  340
+ ],
+ "quote": " I would speak of the bread-fruit tree, very abundant in the island of Gilboa; and I remarked chiefly the variety destitute of seeds, which bears in Malaya the name of “rima.”",
+ "contrast": "Chance rewarded our search for eatable vegetables, and one of the most useful products of the tropical zones furnished us with precious food that we missed on board.",
+ "previous": 0.36761346459388733,
+ "link": 2162,
+ "similarity": 0.5935,
+ "note": "与上段关联较弱。跨章 2162，共词 name。",
+ "ask": "结合「malaya」，观察者看不到什么？",
+ "interpretation": "作者提及面包树在吉尔伯岛极为丰富，作为热带地区可食用植物的重要资源，其无籽品种在马来地区称“rima”，凸显该树在食物供给上的实用价值。此句承接前文“运气奖励了我们对可食蔬菜的搜寻”，强调面包树是意外收获的关键物种。但原文未说明作者为何选择吉尔伯岛作为例证，也未解释“无籽品种”在食用上的具体优势。",
+ "anchor": "I would speak of the bread-fruit tree, very abundant in the island of ",
+ "offset": 166,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 191,
+  "total_tokens": 291,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "运气奖励了我们对可食蔬菜的搜寻",
+  "无籽品种"
+ ]
+}

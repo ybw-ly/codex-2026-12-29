@@ -1,0 +1,68 @@
+{
+ "id": 415,
+ "text": "“My heart beat quick; this was the hour and moment of trial which would decide my hopes or realise my fears. The servants were gone to a neighbouring fair. All was silent in and around the cottage: it was an excellent opportunity; yet, when I proceeded to execute my plan, my limbs failed me, and I sank to the ground. Again I rose; and, exerting all the firmness of which I was master, removed the planks which I had placed before my hovel to conceal my retreat. The fresh air revived me, and, with renewed determination, I approached the door of their cottage.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "16",
+   562
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "realise",
+  "neighbouring",
+  "execute",
+  "revived"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   155
+  ],
+  [
+   155,
+   318
+  ],
+  [
+   318,
+   463
+  ],
+  [
+   463,
+   562
+  ]
+ ],
+ "center": [
+  463,
+  562
+ ],
+ "quote": " The fresh air revived me, and, with renewed determination, I approached the door of their cottage.",
+ "contrast": " All was silent in and around the cottage: it was an excellent opportunity; yet, when I proceeded to execute my plan, my limbs failed me, and I sank to the ground.",
+ "previous": 0.6007635593414307,
+ "link": 446,
+ "similarity": 0.7992,
+ "note": "邻段对照，线索「yet」。跨章 446，共词 cottage, hovel, silent, hour。",
+ "ask": "结合「realise」，行动改变了谁的处境？",
+ "interpretation": "新鲜空气使他恢复体力，随之而来的是重新燃起的决心，他走向邻屋的门。此处“revived me”表明身体状态由虚弱转为清醒，与前文“limbs failed me”形成转折；“renewed determination”则呼应前文“excellent opportunity”与“execute my plan”的动机。但原文未说明他为何在恢复后仍选择此时行动，是否因时间紧迫或心理变化？这一动机未被解释。",
+ "anchor": "The fresh air revived me, and, with renewed determination, I approache",
+ "offset": 464,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 239,
+  "total_tokens": 340,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

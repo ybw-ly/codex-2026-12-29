@@ -1,0 +1,49 @@
+{
+ "id": 1088,
+ "text": "“And the Papuans?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "90",
+   18
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "papuans"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ]
+ ],
+ "center": [
+  0,
+  18
+ ],
+ "quote": "“And the Papuans?”",
+ "contrast": "",
+ "previous": 0.295332133769989,
+ "link": 824,
+ "similarity": 0.5827,
+ "note": "与上段关联较弱。跨章 824，向量相近，未命中共词。",
+ "ask": "结合「papuans」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为一句设问，直接点出对巴布亚人（Papuans）的关注，暗示此前讨论可能未涵盖此群体。其出现常作为转折或补充，意在强调被忽略的边缘群体。与前文逻辑关联不明，或为后续论述铺垫。原文未解释为何此时提及巴布亚人，亦未说明其与前述议题的关联，此点尚待澄清。",
+ "anchor": "“And the Papuans?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 113,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

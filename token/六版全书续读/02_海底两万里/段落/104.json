@@ -1,0 +1,57 @@
+{
+ "id": 104,
+ "text": "I leave you to judge how eyes were used on board the Abraham Lincoln.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "6",
+   69
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "judge",
+  "used",
+  "leave",
+  "abraham"
+ ],
+ "spans": [
+  [
+   0,
+   69
+  ]
+ ],
+ "center": [
+  0,
+  69
+ ],
+ "quote": "I leave you to judge how eyes were used on board the Abraham Lincoln.",
+ "contrast": "",
+ "previous": 0.39077335596084595,
+ "link": 87,
+ "similarity": 0.648,
+ "note": "邻段对照。跨章 87，共词 abraham, lincoln。",
+ "ask": "结合「judge」，行动改变了谁的处境？",
+ "interpretation": "这句话表明说话者将判断权交给听众，让其自行评估“亚伯拉罕·林肯号”舰上“眼睛”的用途。这里的“眼睛”并非字面意思，而是隐喻监视或观察设备，如望远镜或摄像头。该短语强调听众需自行推理其功能，暗示前文已提供足够线索。但原文未明确“眼睛”具体指什么设备，也未说明为何需听众判断，这是未解决的细节。",
+ "anchor": "I leave you to judge how eyes were used on board the Abraham Lincoln.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 130,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号",
+  "眼睛",
+  "眼睛",
+  "眼睛"
+ ]
+}

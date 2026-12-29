@@ -1,0 +1,62 @@
+{
+ "id": 2008,
+ "text": "We now began to climb the blackish rocks, amid unforeseen stumbles, and over stones which the ice made slippery. More than once I rolled over, at the expense of my loins. Conseil, more prudent or more steady, did not stumble, and helped me up, saying:",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "31",
+   251
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "climb",
+  "steady",
+  "unforeseen",
+  "expense"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ],
+  [
+   112,
+   170
+  ],
+  [
+   170,
+   251
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "We now began to climb the blackish rocks, amid unforeseen stumbles, and over stones which the ice made slippery.",
+ "contrast": " Conseil, more prudent or more steady, did not stumble, and helped me up, saying:",
+ "previous": 0.31646957993507385,
+ "link": 1781,
+ "similarity": 0.7379,
+ "note": "与上段关联较弱。跨章 1781，向量相近，未命中共词。",
+ "ask": "结合「climb」，转变之前的必要条件是什么？",
+ "interpretation": "我们开始攀爬黑色岩石，途中意外跌倒，冰面使石块滑腻。此句明示攀登行为与环境险恶，\"unforeseen stumbles\"强调意外性，与后文“我滚倒伤腰”形成因果。Conseil未跌倒并协助，暗示其更稳重。未解决的问题：为何冰面使石块滑腻？是否因天气或地质因素？",
+ "anchor": "We now began to climb the blackish rocks, amid unforeseen stumbles, an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 177,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我滚倒伤腰"
+ ]
+}

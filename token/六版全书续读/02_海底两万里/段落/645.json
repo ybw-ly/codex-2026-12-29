@@ -1,0 +1,66 @@
+{
+ "id": 645,
+ "text": "For two whole hours an aquatic army escorted the Nautilus. During their games, their bounds, while rivaling each other in beauty, brightness, and velocity, I distinguished the green labre; the banded mullet, marked by a double line of black; the round-tailed goby, of a white color, with violet spots on the back; the Japanese scombrus, a beautiful mackerel of these seas, with a blue body and silvery head; the brilliant azurors, whose name alone defies description; some banded spares, with variegated fins of blue and yellow; some aclostones, the woodcocks of the seas, some specimens of which attain a yard in length; Japanese salamanders, spider lampreys, serpents six feet long, with eyes small and lively, and a huge mouth bristling with teeth; with many other species.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "37",
+   776
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "japanese",
+  "banded",
+  "blue",
+  "army"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   303
+  ],
+  [
+   303,
+   548
+  ],
+  [
+   548,
+   776
+  ]
+ ],
+ "center": [
+  548,
+  776
+ ],
+ "quote": "e woodcocks of the seas, some specimens of which attain a yard in length; Japanese salamanders, spider lampreys, serpents six feet long, with eyes small and lively, and a huge mouth bristling with teeth; with many other species.",
+ "contrast": "For two whole hours an aquatic army escorted the Nautilus.",
+ "previous": 0.2947835624217987,
+ "link": 1649,
+ "similarity": 0.8047,
+ "note": "与上段关联较弱。跨章 1649，共词 blue, lampreys, beauty, silvery。",
+ "ask": "结合「japanese」，观察者看不到什么？",
+ "interpretation": "这段文字描述了“Nautilus”号潜艇在水下航行时，伴随其行进的各类海洋生物。其中提到“aclostones, the woodcocks of the seas”，明确指出这是一种海中“木鹬”类生物，部分个体可达一码长（约0.91米）。此短语与前文列举的其他鱼类形成并列结构，用于展示生物多样性。但原文未解释为何称其为“woodcocks”，也未说明其生态习性或分类依据，这一命名来源仍属未解之谜。",
+ "anchor": "e woodcocks of the seas, some specimens of which attain a yard in leng",
+ "offset": 548,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 304,
+  "total_tokens": 425,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "木鹬"
+ ]
+}

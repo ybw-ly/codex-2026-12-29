@@ -1,0 +1,78 @@
+{
+ "id": 2341,
+ "text": "Night arrived. Deep silence reigned on board. The compass showed that the Nautilus had not altered its course. It was on the surface, rolling slightly. My companions and I resolved to fly when the vessel should be near enough either to hear us or to see us; for the moon, which would be full in two or three days, shone brightly. Once on board the ship, if we could not prevent the blow which threatened it, we could, at least we would, do all that circumstances would allow. Several times I thought the Nautilus was preparing for attack; but Captain Nemo contented himself with allowing his adversary to approach, and then fled once more before it.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "44",
+   649
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "once",
+  "brightly",
+  "altered",
+  "allowing"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   45
+  ],
+  [
+   45,
+   110
+  ],
+  [
+   110,
+   151
+  ],
+  [
+   151,
+   329
+  ],
+  [
+   329,
+   475
+  ],
+  [
+   475,
+   649
+  ]
+ ],
+ "center": [
+  475,
+  649
+ ],
+ "quote": " Several times I thought the Nautilus was preparing for attack; but Captain Nemo contented himself with allowing his adversary to approach, and then fled once more before it.",
+ "contrast": " Once on board the ship, if we could not prevent the blow which threatened it, we could, at least we would, do all that circumstances would allow.",
+ "previous": 0.5814743638038635,
+ "link": 2033,
+ "similarity": 0.8762,
+ "note": "邻段对照，线索「if」。跨章 2033，共词 shone, deep, showed, least。",
+ "ask": "结合「once」，行动改变了谁的处境？",
+ "interpretation": "作者多次感知到鹦鹉螺号似在蓄势攻击，但尼莫船长始终未采取主动，反而退避。这种“准备攻击却未发动”的行为，暗示船长有策略性克制，可能为后续行动保留空间。但原文未解释尼莫为何不直接反击，也未说明其退避是否出于战术考量或心理因素，这一动机仍属未解之谜。",
+ "anchor": "Several times I thought the Nautilus was preparing for attack; but Cap",
+ "offset": 476,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 253,
+  "total_tokens": 341,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "准备攻击却未发动"
+ ]
+}

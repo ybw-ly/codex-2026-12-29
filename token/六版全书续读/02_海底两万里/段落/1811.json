@@ -1,0 +1,49 @@
+{
+ "id": 1811,
+ "text": "“But I do not understand.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "14",
+   26
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "understand"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“But I do not understand.”",
+ "contrast": "",
+ "previous": 0.428018182516098,
+ "link": 1095,
+ "similarity": 0.7328,
+ "note": "邻段对照，线索「But」。跨章 1095，共词 understand。",
+ "ask": "结合「understand」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为角色直接表达认知障碍，表明其对当前情境或对话内容缺乏理解。它常作为转折或质疑的起点，暗示前文信息未被接收或解释不清。其后常接解释性内容，但原文未提供后续，故无法判断该短语是否引发后续行动或澄清。未明示该角色是否主动寻求理解，亦未说明其理解障碍的具体原因。",
+ "anchor": "“But I do not understand.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 112,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

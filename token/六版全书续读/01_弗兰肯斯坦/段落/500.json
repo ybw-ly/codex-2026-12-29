@@ -1,0 +1,94 @@
+{
+ "id": 500,
+ "text": "DAY AFTER DAY, WEEK after week, passed away on my return to Geneva; and I could not collect the courage to recommence my work. I feared the vengeance of the disappointed fiend, yet I was unable to overcome my repugnance to the task which was enjoined me. I found that I could not compose a female without again devoting several months to profound study and laborious disquisition. I had heard of some discoveries having been made by an English philosopher, the knowledge of which was material to my success, and I sometimes thought of obtaining my father’s consent to visit England for this purpose; but I clung to every pretence of delay, and shrunk from taking the first step in an undertaking whose immediate necessity began to appear less absolute to me. A change indeed had taken place in me: my health, which had hitherto declined, was now much restored; and my spirits, when unchecked by the memory of my unhappy promise, rose proportionably. My father saw this change with pleasure, and he turned his thoughts towards the best method of eradicating the remains of my melancholy, which every now and then would return by fits, and with a devouring blackness overcast the approaching sunshine. At these moments I took refuge in the most perfect solitude. I passed whole days on the lake alone in a little boat, watching the clouds, and listening to the rippling of the waves, silent and listless. But the fresh air and bright sun seldom failed to restore me to some degree of composure; and, on my return, I met the salutations of my friends with a readier smile and a more cheerful heart.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "2",
+   1595
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "week",
+  "return",
+  "enjoined",
+  "unchecked"
+ ],
+ "spans": [
+  [
+   0,
+   126
+  ],
+  [
+   126,
+   254
+  ],
+  [
+   254,
+   380
+  ],
+  [
+   380,
+   625
+  ],
+  [
+   625,
+   758
+  ],
+  [
+   758,
+   949
+  ],
+  [
+   949,
+   1194
+  ],
+  [
+   1194,
+   1199
+  ],
+  [
+   1199,
+   1260
+  ],
+  [
+   1260,
+   1402
+  ],
+  [
+   1402,
+   1595
+  ]
+ ],
+ "center": [
+  0,
+  126
+ ],
+ "quote": "DAY AFTER DAY, WEEK after week, passed away on my return to Geneva; and I could not collect the courage to recommence my work.",
+ "contrast": " I feared the vengeance of the disappointed fiend, yet I was unable to overcome my repugnance to the task which was enjoined me.",
+ "previous": 0.5199090242385864,
+ "link": 634,
+ "similarity": 0.8331,
+ "note": "邻段对照，线索「yet」。跨章 634，共词 return, delay, father, geneva。",
+ "ask": "结合「week」，转变之前的必要条件是什么？",
+ "interpretation": "返回日内瓦后，日复一日、周复一周的时间悄然流逝，主角因恐惧被“受挫的恶魔”报复而迟迟不敢重启工作。他意识到创作女性角色需耗费数月研究，且曾考虑赴英求知，却因拖延借口而始终未行动。此短语强调时间流逝的被动性，暗示主角意志消沉，与后文健康恢复、精神振作形成对比。未解问题：为何他明知拖延有害，仍持续回避？",
+ "anchor": "DAY AFTER DAY, WEEK after week, passed away on my return to Geneva; an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 455,
+  "total_tokens": 559,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "受挫的恶魔"
+ ]
+}

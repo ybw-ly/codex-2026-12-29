@@ -1,0 +1,72 @@
+{
+ "id": 2393,
+ "text": "We were in dread. Our horror was at its height, circulation had stopped, all nervous influence was annihilated, and we were covered with cold sweat, like a sweat of agony! And what noise around our frail bark! What roarings repeated by the echo miles away! What an uproar was that of the waters broken on the sharp rocks at the bottom, where the hardest bodies are crushed, and trees worn away, “with all the fur rubbed off,” according to the Norwegian phrase!",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "41",
+   460
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "sweat",
+  "away",
+  "annihilated",
+  "roarings"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   171
+  ],
+  [
+   171,
+   209
+  ],
+  [
+   209,
+   256
+  ],
+  [
+   256,
+   460
+  ]
+ ],
+ "center": [
+  17,
+  171
+ ],
+ "quote": " Our horror was at its height, circulation had stopped, all nervous influence was annihilated, and we were covered with cold sweat, like a sweat of agony!",
+ "contrast": " What an uproar was that of the waters broken on the sharp rocks at the bottom, where the hardest bodies are crushed, and trees worn away, “with all the fur rubbed off,” according to the Norwegian phrase!",
+ "previous": 0.5683985352516174,
+ "link": 2137,
+ "similarity": 0.7564,
+ "note": "邻段对照。跨章 2137，向量相近，未命中共词。",
+ "ask": "结合「sweat」，动机来自自述还是旁观推断？",
+ "interpretation": "此句明示人物处于极度恐惧状态，生理反应包括血液循环停滞、神经功能丧失，暗示身体已濒临崩溃。这些症状与“冷汗如 agony”形成感官与生理的双重强化，凸显危机的致命性。短语“circulation had stopped”与“nervous influence annihilated”构成因果链：恐惧引发生理瘫痪。但原文未解释为何恐惧会直接导致循环停止，亦未说明“nervous influence annihilated”是否为文学夸张或真实生理现象。",
+ "anchor": "Our horror was at its height, circulation had stopped, all nervous inf",
+ "offset": 18,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 213,
+  "total_tokens": 322,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "冷汗如 agony",
+  "nervous influence annihilated",
+  "nervous influence annihilated"
+ ]
+}

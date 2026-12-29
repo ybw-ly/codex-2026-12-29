@@ -1,0 +1,120 @@
+{
+ "id": 2022,
+ "text": "At nine we landed; the sky was brightening, the clouds were flying to the south, and the fog seemed to be leaving the cold surface of the waters. Captain Nemo went toward the peak, which he doubtless meant to be his observatory. It was a painful ascent over the sharp lava and the pumice-stones, in an atmosphere often impregnated with a sulphurous smell from the smoking cracks. For a man unaccustomed to walk on land, the captain climbed the steep slopes with an agility I never saw equaled, and which a hunter would have envied. We were two hours getting to the summit of this peak, which was half porphyry and half basalt. From thence we looked upon a vast sea, which, toward the north, distinctly traced its boundary line upon the sky. At our feet lay fields of dazzling whiteness. Over our heads a pale azure, free from fog. To the north the disk of the sun seemed like a ball of fire, already horned by the cutting of the horizon. From the bosom of the water rose sheaves of liquid jets by hundreds. In the distance lay the Nautilus like a cetacean asleep on the water. Behind us, to the south and east, an immense country, and a chaotic heap of rocks and ice, the limits of which were not visible. On arriving at the summit, Captain Nemo carefully took the mean height of the barometer, for he would have to consider that in taking his observations. At a quarter to twelve, the sun, then seen only by refraction, looked like a golden disk shedding its last rays upon this deserted continent, and seas which never man had yet plowed. Captain Nemo, furnished with a lenticular glass, which, by means of a mirror, corrected the refraction, watched the orb sinking below the horizon by degrees, following a lengthened diagonal. I held the chronometer. My heart beat fast. If the disappearance of the half-disk of the sun coincided with twelve o’clock on the chronometer, we were at the pole itself.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "45",
+   1902
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "disk",
+  "chronometer",
+  "refraction",
+  "peak"
+ ],
+ "spans": [
+  [
+   0,
+   145
+  ],
+  [
+   145,
+   228
+  ],
+  [
+   228,
+   379
+  ],
+  [
+   379,
+   531
+  ],
+  [
+   531,
+   626
+  ],
+  [
+   626,
+   740
+  ],
+  [
+   740,
+   786
+  ],
+  [
+   786,
+   830
+  ],
+  [
+   830,
+   937
+  ],
+  [
+   937,
+   1006
+  ],
+  [
+   1006,
+   1076
+  ],
+  [
+   1076,
+   1205
+  ],
+  [
+   1205,
+   1357
+  ],
+  [
+   1357,
+   1540
+  ],
+  [
+   1540,
+   1731
+  ],
+  [
+   1731,
+   1755
+  ],
+  [
+   1755,
+   1775
+  ],
+  [
+   1775,
+   1902
+  ]
+ ],
+ "center": [
+  0,
+  145
+ ],
+ "quote": "At nine we landed; the sky was brightening, the clouds were flying to the south, and the fog seemed to be leaving the cold surface of the waters.",
+ "contrast": " At a quarter to twelve, the sun, then seen only by refraction, looked like a golden disk shedding its last rays upon this deserted continent, and seas which never man had yet plowed.",
+ "previous": 0.7752054929733276,
+ "link": 1976,
+ "similarity": 0.8868,
+ "note": "延续上段，线索「yet」。跨章 1976，共词 slopes, toward, painful, fast。",
+ "ask": "结合「disk」，观察者看不到什么？",
+ "interpretation": "九点我们登陆，天空渐亮，云层向南飘移，雾气正从水面的冷层消散。此句明示登陆时刻与天象变化同步，暗示环境正从阴冷转向开阔。云向南移与雾消散，预示天气转晴，为后续登顶观测做铺垫。但未说明为何云南飞与雾散会在此刻发生，是否与纬度或气流有关，原文未解释。",
+ "anchor": "At nine we landed; the sky was brightening, the clouds were flying to ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 549,
+  "total_tokens": 650,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

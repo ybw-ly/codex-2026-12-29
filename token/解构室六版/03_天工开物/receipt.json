@@ -1,0 +1,21 @@
+{
+  "source": "reading.json",
+  "source_sha": "247c6e658d6842c35fcbb31d856d9d75a6f70954598046d8b7e682661281d25c",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 03_天工开物",
+    "id": "made:6cc99e5254f0ac8e0634223906d34a43",
+    "version": "356dfa8198955689"
+  },
+  "output": "forward.txt",
+  "sha": "3082bd43f4bf7540cae8de10aeed717d2ab02e483703ec8c93e08ac16fa16d4b"
+}

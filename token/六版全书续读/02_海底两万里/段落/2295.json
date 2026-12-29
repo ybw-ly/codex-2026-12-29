@@ -1,0 +1,96 @@
+{
+ "id": 2295,
+ "text": "“At one time this ship was called the Marseillais. It carried seventy-four guns, and was launched in 1762. In 1778, the 13th of August, commanded by La Poype-Vertrieux, it fought boldly against the Preston. In 1779, on the 4th of July, it was at the taking of Grenada, with the squadron of Admiral Estaing. In 1781, on the 5th of September, it took part in the battle of Comte de Grasse, in Chesapeake Bay. In 1794, the French Republic changed its name. On the 16th of April, in the same year, it joined the squadron of Villaret Joyeuse, at Brest, being intrusted with the escort of a cargo of corn coming from America, under the command of Admiral Van Stabel. On the 11th and 12th Prairal of the second year, this squadron fell in with an English vessel. Sir, to-day is the 13th Prairal, the 1st of June, 1868. It is now seventy-four years ago, day for day, on this very spot, in latitude 47° 24’, longitude 17° 28’, that this vessel, after fighting heroically, losing its three masts, with the water in its hold, and the third of its crew disabled, preferred sinking with its 356 sailors to surrendering; and nailing its colors to the poop, disappeared under the waves to the cry of ‘Long live the Republic!’ ”",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "17",
+   1212
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "squadron",
+  "admiral",
+  "seventy",
+  "republic"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ],
+  [
+   50,
+   106
+  ],
+  [
+   106,
+   206
+  ],
+  [
+   206,
+   306
+  ],
+  [
+   306,
+   406
+  ],
+  [
+   406,
+   453
+  ],
+  [
+   453,
+   660
+  ],
+  [
+   660,
+   755
+  ],
+  [
+   755,
+   811
+  ],
+  [
+   811,
+   1056
+  ],
+  [
+   1056,
+   1209
+  ],
+  [
+   1209,
+   1212
+  ]
+ ],
+ "center": [
+  0,
+  50
+ ],
+ "quote": "“At one time this ship was called the Marseillais.",
+ "contrast": " In 1778, the 13th of August, commanded by La Poype-Vertrieux, it fought boldly against the Preston.",
+ "previous": 0.5182281136512756,
+ "link": 859,
+ "similarity": 0.7324,
+ "note": "邻段对照。跨章 859，共词 vessel, sailors, second。",
+ "ask": "结合「squadron」，行动改变了谁的处境？",
+ "interpretation": "该段落开篇明示，此船曾名为“Marseillais”，但未说明更名原因或时间。后文提到1794年法国共和政府改名，暗示原名被废止。此短语为后续事件提供历史锚点：如1778至1794年间以“Marseillais”作战，与1794年后身份转变形成对照。未解决的问题是：为何1794年改名？是否因政治或军事原因？原文未提。",
+ "anchor": "“At one time this ship was called the Marseillais.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 463,
+  "total_tokens": 579,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

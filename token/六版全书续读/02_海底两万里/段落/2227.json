@@ -1,0 +1,54 @@
+{
+ "id": 2227,
+ "text": "“And the harpoon, sir,” said the Canadian, “if you do not refuse my help.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "58",
+   74
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "refuse",
+  "help",
+  "harpoon",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "“And the harpoon, sir,” said the Canadian, “if you do not refuse my help.”",
+ "contrast": "",
+ "previous": 0.46130359172821045,
+ "link": 1933,
+ "similarity": 0.7437,
+ "note": "邻段对照，线索「if」。跨章 1933，共词 harpoon, canadian。",
+ "ask": "结合「refuse」，答复改变了先前哪项要求？",
+ "interpretation": "加拿大人以“和鱼叉”为引，暗示其援助工具或手段，语气中带试探与尊重。此句结构上以“if you do not refuse”构成条件，实为委婉请求，暗示若拒绝则无后续。但“harpoon”与“help”间无直接逻辑关联，仅通过“sir”体现礼貌。未解问题：为何用“harpoon”而非其他工具？是否隐喻某种危险或特定情境？",
+ "anchor": "“And the harpoon, sir,” said the Canadian, “if you do not refuse my he",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 139,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "和鱼叉"
+ ]
+}

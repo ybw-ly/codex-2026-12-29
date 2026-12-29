@@ -1,0 +1,62 @@
+{
+ "id": 796,
+ "text": "The general direction of the Nautilus was southeast, and it kept between 100 and 150 yards of depth. One day, however, I do not know why, being drawn diagonally by means of the inclined planes, it touched the bed of the sea. The thermometer indicated a temperature of 4.25 (Cent.); a temperature that at this depth seemed common to all latitudes.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "21",
+   346
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "temperature",
+  "cent",
+  "depth",
+  "diagonally"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   224
+  ],
+  [
+   224,
+   346
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "The general direction of the Nautilus was southeast, and it kept between 100 and 150 yards of depth.",
+ "contrast": " One day, however, I do not know why, being drawn diagonally by means of the inclined planes, it touched the bed of the sea.",
+ "previous": 0.5425422191619873,
+ "link": 1114,
+ "similarity": 0.8412,
+ "note": "邻段对照，线索「however」。跨章 1114，共词 temperature, depth, latitudes, planes。",
+ "ask": "结合「temperature」，转变之前的必要条件是什么？",
+ "interpretation": "潜艇“鹦鹉螺号”航行方向为东南，且维持在100至150码深度。此设定表明其有明确的航路规划与深度控制。然而，某日因斜坡装置牵引，其意外触底，暗示机械系统可能被外部因素干扰。温度读数4.25摄氏度在该深度属常态，说明环境温度稳定，与深度相关。未解释为何斜坡装置会触发触底，且未说明该温度是否影响航行安全。",
+ "anchor": "The general direction of the Nautilus was southeast, and it kept betwe",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 200,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

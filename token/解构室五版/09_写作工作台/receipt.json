@@ -1,0 +1,21 @@
+{
+  "source": "ui.json",
+  "source_sha": "8deff9c1763b70c81f438c73350533ee8932c3a740e4bcf106a3669e4c44eae2",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 09_写作工作台",
+    "id": "made:0cf2741728133d3cf6782b7ebc27427a",
+    "version": "2a88700f2c4c0092"
+  },
+  "output": "forward.txt",
+  "sha": "f83e77acfe0ae386860a79550e7271f72d5a58d4b35fc82c232e4373d929d75b"
+}

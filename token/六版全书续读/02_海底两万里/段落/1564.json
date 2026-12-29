@@ -1,0 +1,70 @@
+{
+ "id": 1564,
+ "text": "“Friend Ned, this is my answer. Your reasoning is against me. We must not rely on Captain Nemo’s goodwill. Common prudence forbids him to set us at liberty. On the other side, prudence bids us profit by the first opportunity to leave the Nautilus.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "32",
+   248
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "prudence",
+  "reasoning",
+  "rely",
+  "profit"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   61
+  ],
+  [
+   61,
+   106
+  ],
+  [
+   106,
+   156
+  ],
+  [
+   156,
+   248
+  ]
+ ],
+ "center": [
+  61,
+  106
+ ],
+ "quote": " We must not rely on Captain Nemo’s goodwill.",
+ "contrast": " On the other side, prudence bids us profit by the first opportunity to leave the Nautilus.”",
+ "previous": 0.3782162070274353,
+ "link": 906,
+ "similarity": 0.8178,
+ "note": "与上段关联较弱。跨章 906，共词 nemo, nautilus。",
+ "ask": "结合「prudence」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明确表达对尼莫船长善意的不信任，与前文“Friend Ned, this is my answer. Your reasoning is against me”形成立场对立。后文“common prudence forbids him to set us at liberty”进一步佐证：即便尼莫有释放之意，理性也认为不可依赖。此句与“profit by the first opportunity to leave”构成行动逻辑——不依赖他人，主动脱身。未解决的问题：为何“prudence”能否定尼莫的善意？是否因过往行为？",
+ "anchor": "We must not rely on Captain Nemo’s goodwill.",
+ "offset": 62,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 169,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "common prudence forbids him to set us at liberty"
+ ]
+}

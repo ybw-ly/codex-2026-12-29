@@ -1,0 +1,52 @@
+{
+ "id": 1356,
+ "text": "The shark’s struggles agitated the water with such fury that the rocking threatened to upset me.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "46",
+   96
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "upset",
+  "fury",
+  "struggles",
+  "rocking"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "The shark’s struggles agitated the water with such fury that the rocking threatened to upset me.",
+ "contrast": "",
+ "previous": 0.755540132522583,
+ "link": 1119,
+ "similarity": 0.7137,
+ "note": "延续上段。跨章 1119，共词 fury, agitated, water。",
+ "ask": "结合「upset」，动机来自自述还是旁观推断？",
+ "interpretation": "鲨鱼的挣扎剧烈搅动水面，导致船体晃动，几乎令我失衡。此处“fury”强调动作强度，与“rocking”形成因果关系——挣扎引发晃动。明示的是物理反应，未解决的问题是：为何作者未描写鲨鱼挣扎的具体形态或持续时间？这可能影响读者对威胁程度的感知。",
+ "anchor": "The shark’s struggles agitated the water with such fury that the rocki",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 134,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

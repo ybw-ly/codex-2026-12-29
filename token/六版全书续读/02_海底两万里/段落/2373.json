@@ -1,0 +1,61 @@
+{
+ "id": 2373,
+ "text": "At that moment I heard the distant strains of the organ, a sad harmony to an undefinable chant, the wail of a soul longing to break these earthly bonds. I listened with every sense, scarcely breathing; plunged, like Captain Nemo, in that musical ecstasy, which was drawing him in spirit to the end of life.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "21",
+   306
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "strains",
+  "harmony",
+  "musical",
+  "longing"
+ ],
+ "spans": [
+  [
+   0,
+   152
+  ],
+  [
+   152,
+   306
+  ]
+ ],
+ "center": [
+  152,
+  306
+ ],
+ "quote": " I listened with every sense, scarcely breathing; plunged, like Captain Nemo, in that musical ecstasy, which was drawing him in spirit to the end of life.",
+ "contrast": "At that moment I heard the distant strains of the organ, a sad harmony to an undefinable chant, the wail of a soul longing to break these earthly bonds.",
+ "previous": 0.5247440338134766,
+ "link": 1011,
+ "similarity": 0.77,
+ "note": "邻段对照。跨章 1011，共词 musical, ecstasy, organ, plunged。",
+ "ask": "结合「strains」，动机来自自述还是旁观推断？",
+ "interpretation": "作者以“我用全部感官倾听，几乎屏住呼吸”描绘其沉浸之态，将自身比作“像尼莫船长般沉入音乐的狂喜”，暗示音乐具有超越现实的召唤力。此比喻强化了音乐对灵魂的牵引，与前文“灵魂渴望挣脱尘世”的意象呼应。但原文未解释为何尼莫船长的隐喻恰能表达这种精神状态，也未说明“音乐的狂喜”是否真如尼莫之死般终结性。",
+ "anchor": "I listened with every sense, scarcely breathing; plunged, like Captain",
+ "offset": 153,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 181,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我用全部感官倾听，几乎屏住呼吸",
+  "像尼莫船长般沉入音乐的狂喜",
+  "灵魂渴望挣脱尘世",
+  "音乐的狂喜"
+ ]
+}

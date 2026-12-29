@@ -1,0 +1,55 @@
+{
+ "id": 732,
+ "text": "“At this moment, professor, the Nautilus is stranded in five fathoms, and we have nothing to do but to start.”",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "16",
+   110
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "stranded",
+  "start",
+  "fathoms",
+  "professor"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "“At this moment, professor, the Nautilus is stranded in five fathoms, and we have nothing to do but to start.”",
+ "contrast": "",
+ "previous": 0.5892096161842346,
+ "link": 2050,
+ "similarity": 0.7651,
+ "note": "邻段对照，线索「but」。跨章 2050，共词 stranded, nautilus。",
+ "ask": "结合「stranded」，转变之前的必要条件是什么？",
+ "interpretation": "此刻，鹦鹉螺号被困在五海深度，无事可做只能启动。此语明示当前处境：潜艇被卡在浅水区，且无其他选择，只能启动引擎。短语“at this moment”强调即时性，“stranded in five fathoms”点明具体困境。未解决的问题是：为何五海深度会构成“困局”，是否因地形或机械故障？",
+ "anchor": "“At this moment, professor, the Nautilus is stranded in five fathoms, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 145,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "at this moment",
+  "困局"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": 1198,
+ "text": "It was eight o’clock in the morning. At half-past eight we were equipped for this new excursion, and provided with two contrivances for light and breathing. The double door was open; and accompanied by Captain Nemo, who was followed by a dozen of the crew, we set foot, at a depth of about thirty feet, on the solid bottom on which the Nautilus rested.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "46",
+   352
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "equipped",
+  "eight",
+  "contrivances",
+  "rested"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   156
+  ],
+  [
+   156,
+   352
+  ]
+ ],
+ "center": [
+  36,
+  156
+ ],
+ "quote": " At half-past eight we were equipped for this new excursion, and provided with two contrivances for light and breathing.",
+ "contrast": " The double door was open; and accompanied by Captain Nemo, who was followed by a dozen of the crew, we set foot, at a depth of about thirty feet, on the solid bottom on which the Nautilus rested.",
+ "previous": 0.5288231372833252,
+ "link": 1976,
+ "similarity": 0.8332,
+ "note": "邻段对照。跨章 1976，共词 eight, door, morning, depth。",
+ "ask": "结合「equipped」，行动改变了谁的处境？",
+ "interpretation": "八点半时，众人已为此次新探险做好准备，配备了照明与呼吸装置。此句明示时间、状态与装备细节，强调行动前的系统性准备。装备“照明与呼吸装置”暗示水下环境的危险性，需依赖技术保障生存。但原文未说明为何选择此时出发，亦未解释这些装置如何具体运作或由谁负责维护，属于未解决的技术与时间逻辑问题。",
+ "anchor": "At half-past eight we were equipped for this new excursion, and provid",
+ "offset": 37,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 196,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "照明与呼吸装置"
+ ]
+}

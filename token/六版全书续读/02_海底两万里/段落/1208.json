@@ -1,0 +1,64 @@
+{
+ "id": 1208,
+ "text": "Upon a sign from Captain Nemo, one of the men advanced; and at some feet from the cross, he began to dig a hole with a pickaxe that he took from his belt. I understood all! This glade was a cemetery, this hole a tomb, this oblong object the body of the man who had died in the night! The captain and his men had come to bury their companion in this general resting-place, at the bottom of this inaccessible ocean!",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "56",
+   413
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "hole",
+  "glade",
+  "bury",
+  "tomb"
+ ],
+ "spans": [
+  [
+   0,
+   154
+  ],
+  [
+   154,
+   172
+  ],
+  [
+   172,
+   283
+  ],
+  [
+   283,
+   413
+  ]
+ ],
+ "center": [
+  0,
+  154
+ ],
+ "quote": "Upon a sign from Captain Nemo, one of the men advanced; and at some feet from the cross, he began to dig a hole with a pickaxe that he took from his belt.",
+ "contrast": " The captain and his men had come to bury their companion in this general resting-place, at the bottom of this inaccessible ocean!",
+ "previous": 0.5040140151977539,
+ "link": 864,
+ "similarity": 0.7755,
+ "note": "邻段对照。跨章 864，共词 tomb, nemo。",
+ "ask": "结合「hole」，行动改变了谁的处境？",
+ "interpretation": "当尼莫船长示意后，一名手下上前，在十字架附近数英尺处开始用镐挖洞。这一动作直接触发了“我”的认知：此处是墓地，洞是坟墓，长条物是死者遗体。该短语明确展示船长指挥下的仪式性行为，与后续推断形成因果链。但原文未解释为何选择此特定位置，也未说明为何“我”能如此迅速判断死者身份。",
+ "anchor": "Upon a sign from Captain Nemo, one of the men advanced; and at some fe",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 214,
+  "total_tokens": 313,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

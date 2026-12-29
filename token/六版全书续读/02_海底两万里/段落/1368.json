@@ -1,0 +1,59 @@
+{
+ "id": 1368,
+ "text": "“It was in revenge, captain,” replied Ned Land. “I owed you that.”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "58",
+   66
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "revenge",
+  "owed",
+  "replied",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   66
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "“It was in revenge, captain,” replied Ned Land.",
+ "contrast": " “I owed you that.”",
+ "previous": 0.562233030796051,
+ "link": 2234,
+ "similarity": 0.747,
+ "note": "邻段对照。跨章 2234，共词 revenge, owed。",
+ "ask": "结合「revenge」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是内德·兰德对船长的直接回应，明确表达他行动的动机是“复仇”。他将自身行为归因于对船长的亏欠，暗示此前曾有冲突或恩怨。此语句结构简洁，语气坚定，凸显角色立场。但原文未说明“亏欠”的具体性质或复仇的起因，也未交代船长是否知情或是否接受此解释，留下动机与关系的未解疑问。",
+ "anchor": "“It was in revenge, captain,” replied Ned Land.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 128,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "复仇",
+  "亏欠"
+ ]
+}

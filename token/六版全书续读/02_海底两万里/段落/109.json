@@ -1,0 +1,63 @@
+{
+ "id": 109,
+ "text": "Ned Land was about forty years of age; he was a tall man (more than six feet high), strongly built, grave and taciturn, occasionally violent, and very passionate when contradicted. His person attracted attention, but above all the boldness of his look, which gave a singular expression to his face.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "11",
+   298
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "strongly",
+  "taciturn",
+  "tall",
+  "occasionally"
+ ],
+ "spans": [
+  [
+   0,
+   180
+  ],
+  [
+   180,
+   298
+  ]
+ ],
+ "center": [
+  0,
+  180
+ ],
+ "quote": "Ned Land was about forty years of age; he was a tall man (more than six feet high), strongly built, grave and taciturn, occasionally violent, and very passionate when contradicted.",
+ "contrast": " His person attracted attention, but above all the boldness of his look, which gave a singular expression to his face.",
+ "previous": 0.7300970554351807,
+ "link": 720,
+ "similarity": 0.7349,
+ "note": "延续上段，线索「but」。跨章 720，共词 land。",
+ "ask": "结合「strongly」，观察者看不到什么？",
+ "interpretation": "该句明示Ned Land年龄约四十，身高超六英尺，属体格健壮者。其外貌特征如“严肃寡言”“易怒”“目光大胆”等，皆服务于塑造其粗犷、冲动的个性。身高与目光的“大胆”形成视觉与性格的呼应，强化其威慑力。但原文未说明其“暴力”行为是否源于职业或过往经历，亦未解释“目光大胆”如何具体影响他人对其评价，此为未解细节。",
+ "anchor": "Ned Land was about forty years of age; he was a tall man (more than si",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 184,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "严肃寡言",
+  "易怒",
+  "目光大胆",
+  "大胆",
+  "暴力",
+  "目光大胆"
+ ]
+}

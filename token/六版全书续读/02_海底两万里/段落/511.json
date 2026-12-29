@@ -1,0 +1,71 @@
+{
+ "id": 511,
+ "text": "Apart, in separate compartments, were spread out chaplets of pearls of the greatest beauty, which reflected the electric light in little sparks of fire; pink pearls, torn from the pinna-marina of the Red Sea; green pearls of the haliotyde iris; yellow, blue, and black pearls, the curious productions of the divers mollusks of every ocean, and certain mussels of the watercourses of the North; lastly, several specimens of inestimable value which had been gathered from the rarest pintadines. Some of these pearls were larger than a pigeon’s egg, and were worth as much, and more than that which the traveler Tavernier sold to the Shah of Persia for three millions, and surpassed the one in the possession of the Imaum of Muscat, which I had believed to be unrivaled in the world.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "101",
+   780
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "pearls",
+  "compartments",
+  "chaplets",
+  "marina"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   490
+  ],
+  [
+   490,
+   492
+  ],
+  [
+   492,
+   737
+  ],
+  [
+   737,
+   780
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Apart, in separate compartments, were spread out chaplets of pearls of the greatest beauty, which reflected the electric light in little sparks of fire; pink pearls, torn from the pinna-marina of the Red Sea; green pearls of the haliotyde iris; ",
+ "contrast": " Some of these pearls were larger than a pigeon’s egg, and were worth as much, and more than that which the traveler Tavernier sold to the Shah of Persia for three millions, and surpassed the one in the possession of the Imaum of Muscat, which I",
+ "previous": 0.6838597655296326,
+ "link": 1294,
+ "similarity": 0.7082,
+ "note": "延续上段。跨章 1294，共词 pearls, sold, lastly。",
+ "ask": "结合「pearls」，观察者看不到什么？",
+ "interpretation": "该短语描述珍珠被分隔陈列于不同隔间，暗示展示方式具有系统性与珍贵性。其后列举珍珠来源与价值，强化“分隔陈列”非随意布置，而是为突出稀有性与等级。明示珍珠种类多样、价值极高，但未说明为何“分隔”——是否为视觉或价值区分？原文未解释陈列逻辑，亦未说明“chaplets”是否指成串佩戴之物，此为未解细节。",
+ "anchor": "Apart, in separate compartments, were spread out chaplets of pearls of",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 292,
+  "total_tokens": 396,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "分隔陈列",
+  "分隔"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": 400,
+ "text": "“That is my opinion.”",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "19",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "opinion"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“That is my opinion.”",
+ "contrast": "",
+ "previous": 0.26392456889152527,
+ "link": 1065,
+ "similarity": 0.7125,
+ "note": "与上段关联较弱。跨章 1065，向量相近，未命中共词。",
+ "ask": "结合「opinion」，观察者看不到什么？",
+ "interpretation": "该短语是说话者对自身观点的明确声明，具有主观性与立场性，常用于回应质疑或表达立场。它与其他细节的联系在于，其前文可能有争议性陈述，后文可能有反驳或补充，但该短语本身不提供新事实，仅确认主观判断。原文未解决的问题是：说话者是否意识到他人可能不同意，以及是否期待对方接受其观点。",
+ "anchor": "“That is my opinion.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 110,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

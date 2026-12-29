@@ -1,0 +1,70 @@
+{
+ "id": 330,
+ "text": "“Confound it!” cried he. “Here are people who come up to the Scotch for hospitality. They only just miss being cannibals. I should not be surprised at it, but I declare that they shall not eat me without my protesting.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "7",
+   219
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "scotch",
+  "hospitality",
+  "cannibals",
+  "miss"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   24
+  ],
+  [
+   24,
+   84
+  ],
+  [
+   84,
+   121
+  ],
+  [
+   121,
+   219
+  ]
+ ],
+ "center": [
+  121,
+  219
+ ],
+ "quote": " I should not be surprised at it, but I declare that they shall not eat me without my protesting.”",
+ "contrast": " “Here are people who come up to the Scotch for hospitality.",
+ "previous": 0.4643440544605255,
+ "link": 321,
+ "similarity": 0.7329,
+ "note": "邻段对照，线索「but」。跨章 321，共词 confound, cried。",
+ "ask": "结合「scotch」，行动改变了谁的处境？",
+ "interpretation": "他虽不意外对方可能食人，却坚决声明绝不允许被吃。前者是容忍态度，后者是道德底线，形成张力。此句暗含对人性之恶的预判，但未说明他如何阻止食人行为，也未交代“抗议”具体形式。明示的是态度与立场，猜测的是执行手段与后果。",
+ "anchor": "I should not be surprised at it, but I declare that they shall not eat",
+ "offset": 122,
+ "usage": {
+  "completion_tokens": 77,
+  "prompt_tokens": 167,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "抗议"
+ ]
+}

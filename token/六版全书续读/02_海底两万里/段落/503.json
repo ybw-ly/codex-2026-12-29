@@ -1,0 +1,77 @@
+{
+ "id": 503,
+ "text": "“An amateur, nothing more, sir. Formerly I loved to collect these beautiful works created by the hand of man. I sought them greedily and ferreted them out indefatigably, and I have been able to bring together some objects of great value. These are my last souvenirs of that world which is dead to me. In my eyes, your modern artists are already old; they have two or three thousand years of existence; I confound them in my own mind. Masters have no age.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "93",
+   455
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "greedily",
+  "indefatigably",
+  "collect",
+  "loved"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   109
+  ],
+  [
+   109,
+   237
+  ],
+  [
+   237,
+   300
+  ],
+  [
+   300,
+   433
+  ],
+  [
+   433,
+   455
+  ]
+ ],
+ "center": [
+  300,
+  433
+ ],
+ "quote": " In my eyes, your modern artists are already old; they have two or three thousand years of existence; I confound them in my own mind.",
+ "contrast": " Formerly I loved to collect these beautiful works created by the hand of man.",
+ "previous": 0.5429348945617676,
+ "link": 871,
+ "similarity": 0.6589,
+ "note": "邻段对照。跨章 871，共词 last。",
+ "ask": "结合「greedily」，观察者看不到什么？",
+ "interpretation": "说话者将现代艺术家视为“已老”的存在，认为他们已有两三千年的历史，暗示其艺术传统久远，甚至超越当代。此说法与前文“已逝之世界”形成呼应，强调艺术价值的永恒性。但“两三千年的存在”是明示的比喻，非真实时间跨度，其具体指代（如哪类艺术传统）原文未明说，亦未解释为何“老”即为“大师”。",
+ "anchor": "In my eyes, your modern artists are already old; they have two or thre",
+ "offset": 301,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 223,
+  "total_tokens": 322,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "已老",
+  "已逝之世界",
+  "两三千年的存在",
+  "大师"
+ ]
+}

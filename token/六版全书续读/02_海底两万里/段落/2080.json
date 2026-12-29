@@ -1,0 +1,58 @@
+{
+ "id": 2080,
+ "text": "In speaking thus, I wished to appear more confident than I really was. But the retrograde motion of the Nautilus was increasing: and, reversing the screw, it carried us at great speed.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "50",
+   184
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "retrograde",
+  "increasing",
+  "confident",
+  "reversing"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   184
+  ]
+ ],
+ "center": [
+  70,
+  184
+ ],
+ "quote": " But the retrograde motion of the Nautilus was increasing: and, reversing the screw, it carried us at great speed.",
+ "contrast": "In speaking thus, I wished to appear more confident than I really was.",
+ "previous": 0.47708049416542053,
+ "link": 1108,
+ "similarity": 0.7047,
+ "note": "邻段对照，线索「But」。跨章 1108，共词 motion, screw, speed, nautilus。",
+ "ask": "结合「retrograde」，动机来自自述还是旁观推断？",
+ "interpretation": "作者明示“Nautilus”正经历逆向运动加剧，且通过反转螺旋桨迅速改变航向。此动作与前文“我欲装作更自信”形成反差：表面从容实则被动应对危机。未解决的问题是：为何此时不直接调整航向而非反转螺旋桨？是否因机械限制或战术考量？",
+ "anchor": "But the retrograde motion of the Nautilus was increasing: and, reversi",
+ "offset": 71,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 156,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我欲装作更自信"
+ ]
+}

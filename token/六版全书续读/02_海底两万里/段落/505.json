@@ -1,0 +1,61 @@
+{
+ "id": 505,
+ "text": "“These musicians,” replied Captain Nemo, “are the contemporaries of Orpheus; for in the memory of the dead all chronological differences are effaced; and I am dead, professor; as much dead as those of your friends who are sleeping six feet under the earth!”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "95",
+   257
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "dead",
+  "musicians",
+  "contemporaries",
+  "memory"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   257
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“These musicians,” replied Captain Nemo, “are the contemporaries of Orpheus; for in the memory of the dead all chronological differences are effaced; and I am dead, professor; as much dead as those of your friends who are sleeping six feet under",
+ "contrast": " the earth!”",
+ "previous": 0.4661625623703003,
+ "link": 1947,
+ "similarity": 0.7466,
+ "note": "邻段对照。跨章 1947，共词 nemo。",
+ "ask": "结合「dead」，动机来自自述还是旁观推断？",
+ "interpretation": "“这些音乐家”是尼莫船长的回应，他将他们与俄耳甫斯并列，暗示其艺术价值跨越时空。此说法建立在“死者记忆中时间差异消弭”的前提上，强调死亡使时间统一。尼莫自称“已死”，与陆地死者类比，强化其超脱现实的立场。但未说明为何俄耳甫斯能作为参照，也未解释“同时代”如何在死亡后成立，这仍是未解之谜。",
+ "anchor": "“These musicians,” replied Captain Nemo, “are the contemporaries of Or",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 172,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这些音乐家",
+  "死者记忆中时间差异消弭",
+  "已死",
+  "同时代"
+ ]
+}

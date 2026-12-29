@@ -1,0 +1,74 @@
+{
+ "id": 288,
+ "text": "Our house was the house of mourning. My father’s health was deeply shaken by the horror of the recent events. Elizabeth was sad and desponding; she no longer took delight in her ordinary occupations; all pleasure seemed to her sacrilege toward the dead; eternal woe and tears she then thought was the just tribute she should pay to innocence so blasted and destroyed. She was no longer that happy creature, who in earlier youth wandered with me on the banks of the lake, and talked with ecstasy of our future prospects. The first of those sorrows which are sent to wean us from the earth, had visited her, and its dimming influence quenched her dearest smiles.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "8",
+   660
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "longer",
+  "shaken",
+  "toward",
+  "tribute"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   109
+  ],
+  [
+   109,
+   354
+  ],
+  [
+   354,
+   367
+  ],
+  [
+   367,
+   519
+  ],
+  [
+   519,
+   660
+  ]
+ ],
+ "center": [
+  519,
+  660
+ ],
+ "quote": " The first of those sorrows which are sent to wean us from the earth, had visited her, and its dimming influence quenched her dearest smiles.",
+ "contrast": "Our house was the house of mourning.",
+ "previous": 0.6804438829421997,
+ "link": 112,
+ "similarity": 0.8033,
+ "note": "延续上段。跨章 112，共词 longer, future, happy, elizabeth。",
+ "ask": "结合「longer」，转变之前的必要条件是什么？",
+ "interpretation": "该短语指代一种使人脱离尘世的初始悲痛，强调其作为生命转折点的象征意义。前文描述伊丽莎白因亲人离世而陷入沉郁，不再享受日常，将欢乐视为对逝者的亵渎，这与“wean us from the earth”形成情感呼应——即悲伤促使人从世俗中抽离。但原文未明确说明“这种悲伤是否具有普遍性”，亦未解释“wean”在此处是否仅指心理层面的转变，还是包含生理或社会功能的丧失。",
+ "anchor": "The first of those sorrows which are sent to wean us from the earth, h",
+ "offset": 520,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 257,
+  "total_tokens": 375,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这种悲伤是否具有普遍性"
+ ]
+}

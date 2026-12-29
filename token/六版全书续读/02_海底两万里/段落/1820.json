@@ -1,0 +1,60 @@
+{
+ "id": 1820,
+ "text": "“But of what use is this refuge, captain? The Nautilus wants no port.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "23",
+   70
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "wants",
+  "refuge",
+  "port",
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   70
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "“But of what use is this refuge, captain?",
+ "contrast": " The Nautilus wants no port.”",
+ "previous": 0.4940780997276306,
+ "link": 2050,
+ "similarity": 0.7677,
+ "note": "邻段对照，线索「But」。跨章 2050，共词 nautilus。",
+ "ask": "结合「wants」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是乘客对船长的质问，意在质疑“避难所”对潜艇“鹦鹉螺号”而言是否必要。其语境暗示该处所本为人类船只的停泊点，但潜艇无需港口，凸显其自主性与非传统航行特性。短语“refuge”与“Nautilus wants no port”形成对比，强调潜艇的独立性。未解决的问题：为何乘客仍坚持此地为“避难所”，是否隐含对人类文明的某种依赖？",
+ "anchor": "“But of what use is this refuge, captain?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 127,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "避难所",
+  "鹦鹉螺号",
+  "避难所"
+ ]
+}

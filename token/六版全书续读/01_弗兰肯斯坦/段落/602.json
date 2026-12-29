@@ -1,0 +1,58 @@
+{
+ "id": 602,
+ "text": "“Are you better now, sir?” said she.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "16",
+   36
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "better"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   36
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“Are you better now, sir?”",
+ "contrast": " said she.",
+ "previous": 0.4882659912109375,
+ "link": 162,
+ "similarity": 0.6087,
+ "note": "邻段对照。跨章 162，向量相近，未命中共词。",
+ "ask": "结合「better」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是仆人对主人的直接询问，语气关切但带点礼貌距离。短语“Are you better now, sir?”中的“sir”表明说话者对听者有社会地位上的尊重，而“better now”暗示此前主人可能状态不佳，此刻在询问恢复情况。此句未说明“更好”指身体、情绪还是其他，也未交代“之前”的具体状况，因此“更好”的标准和“之前”的对比仍属未解之谜。",
+ "anchor": "“Are you better now, sir?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 119,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "更好",
+  "之前",
+  "更好",
+  "之前"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": 1086,
+ "text": "“Ah!” replied I.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "88",
+   16
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   16
+  ]
+ ],
+ "center": [
+  0,
+  5
+ ],
+ "quote": "“Ah!”",
+ "contrast": " replied I.",
+ "previous": 0.46172571182250977,
+ "link": 1270,
+ "similarity": 0.8914,
+ "note": "邻段对照。跨章 1270，向量相近，未命中共词。",
+ "ask": "结合「replied」，答复改变了先前哪项要求？",
+ "interpretation": "“Ah!” 是人物在回应前一句对话时的语气词，表明其情绪或反应的突然性，可能带有惊讶、认同或转折意味。它未附加具体语义，仅作为情绪标记，与上下文的对话节奏形成互动。该词暗示说话者正从某种状态切换至回应状态，但未说明其情绪倾向或对话内容的实质。原文未解释“Ah!”背后的心理动机或其在情节中的功能。",
+ "anchor": "“Ah!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 109,
+  "total_tokens": 206,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

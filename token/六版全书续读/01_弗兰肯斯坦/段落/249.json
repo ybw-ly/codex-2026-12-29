@@ -1,0 +1,78 @@
+{
+ "id": 249,
+ "text": "The appearance of Justine was calm. She was dressed in mourning; and her countenance, always engaging, was rendered, by the solemnity of her feelings, exquisitely beautiful. Yet she appeared confident in innocence, and did not tremble, although gazed on and execrated by thousands; for all the kindness which her beauty might otherwise have excited, was obliterated in the minds of the spectators by the imagination of the enormity she was supposed to have committed. She was tranquil, yet her tranquillity was evidently constrained; and as her confusion had before been adduced as a proof of her guilt, she worked up her mind to an appearance of courage. When she entered the court, she threw her eyes round it, and quickly discovered where we were seated. A tear seemed to dim her eye when she saw us; but she quickly recovered herself, and a look of sorrowful affection seemed to attest her utter guiltlessness.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "3",
+   914
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "quickly",
+  "engaging",
+  "enormity",
+  "adduced"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   173
+  ],
+  [
+   173,
+   418
+  ],
+  [
+   418,
+   467
+  ],
+  [
+   467,
+   655
+  ],
+  [
+   655,
+   757
+  ],
+  [
+   757,
+   914
+  ]
+ ],
+ "center": [
+  757,
+  914
+ ],
+ "quote": " A tear seemed to dim her eye when she saw us; but she quickly recovered herself, and a look of sorrowful affection seemed to attest her utter guiltlessness.",
+ "contrast": " Yet she appeared confident in innocence, and did not tremble, although gazed on and execrated by thousands; for all the kindness which her beauty might otherwise have excited, was obliterated in the minds of the spectators by the imagination of",
+ "previous": 0.6567888855934143,
+ "link": 181,
+ "similarity": 0.7398,
+ "note": "邻段对照，线索「Yet」。跨章 181，共词 threw, justine。",
+ "ask": "结合「quickly」，观察者看不到什么？",
+ "interpretation": "Justine’s tear upon seeing the spectators suggests emotional vulnerability, yet she swiftly regains composure, indicating rehearsed restraint. This contrast highlights her attempt to project innocence despite public condemnation. The tear is a momentary lapse, not a sign of guilt, but her forced calmness implies she is performing. The unresolved issue: why does she react emotionally only to the observers, not to her own fate, and how does this behavior align with her earlier “confession” of guilt?",
+ "anchor": "A tear seemed to dim her eye when she saw us; but she quickly recovere",
+ "offset": 758,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 308,
+  "total_tokens": 406,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "confession"
+ ]
+}

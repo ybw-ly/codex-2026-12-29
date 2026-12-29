@@ -1,0 +1,79 @@
+{
+ "id": 536,
+ "text": "“Oh, I could manufacture the air necessary for my consumption, but it is useless, because I go up to the surface of the water when I please. However, if electricity does not furnish me with air to breathe, it works at least the powerful pumps that are stored in spacious reservoirs, and which enable me to prolong at need, and as long as I will, my stay in the depths of the sea. It gives a uniform and unintermittent light, which the sun does not. Now look at this clock; it is electrical, and goes with a regularity that defies the best chronometers. I have divided it into twenty-four hours, like the Italian clocks, because for me there is neither night nor day, sun nor moon, but only the factitious light that I take with me to the bottom of the sea. Look! just now, it is ten o’clock in the morning.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "15",
+   807
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "because",
+  "does",
+  "look",
+  "stored"
+ ],
+ "spans": [
+  [
+   0,
+   140
+  ],
+  [
+   140,
+   379
+  ],
+  [
+   379,
+   448
+  ],
+  [
+   448,
+   552
+  ],
+  [
+   552,
+   756
+  ],
+  [
+   756,
+   762
+  ],
+  [
+   762,
+   807
+  ]
+ ],
+ "center": [
+  0,
+  140
+ ],
+ "quote": "“Oh, I could manufacture the air necessary for my consumption, but it is useless, because I go up to the surface of the water when I please.",
+ "contrast": " Now look at this clock; it is electrical, and goes with a regularity that defies the best chronometers.",
+ "previous": 0.43199461698532104,
+ "link": 743,
+ "similarity": 0.749,
+ "note": "邻段对照，线索「but」。跨章 743，共词 light, morning, surface。",
+ "ask": "结合「because」，观察者看不到什么？",
+ "interpretation": "该句明示说话者具备制造呼吸空气的能力，但因无需依赖此能力而弃用。其与后文“若电力不供空气，至少可驱动水泵”形成对比：前者是自给能力，后者是电力的实用替代方案。此句暗示说话者身处水下，且能自主调节生存条件。未解决的问题：为何制造空气“无用”？是否因成本、效率或心理因素？原文未解释其判断依据。",
+ "anchor": "“Oh, I could manufacture the air necessary for my consumption, but it ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 301,
+  "total_tokens": 401,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若电力不供空气，至少可驱动水泵",
+  "无用"
+ ]
+}

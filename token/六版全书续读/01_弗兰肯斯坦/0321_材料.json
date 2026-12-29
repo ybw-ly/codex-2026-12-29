@@ -1,0 +1,777 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "01_弗兰肯斯坦 · 0321",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 11 章 · 321 My eyes became a",
+     "e": "“The moon had disappeared from the night, and again, with a lessened form, showed itself, while I still remained in the forest. My sensations had, by this time, become distinct, and my mind received every day additional ideas. My eyes became accustomed to the light, and to perceive objects in their right forms; I distinguished the insect from the herb, and, by degrees, one herb from another. I found that the sparrow uttered none but harsh notes, whilst those of the blackbird and thrush were sweet and enticing.",
+     "loc": "第 11 章 · 321 · 先定位原文再独立生成",
+     "n": "该句说明叙述者视觉能力随时间恢复，眼睛逐渐适应环境光线，能准确辨识物体形态。此过程与前文“月隐现”形成时间线索，暗示其感官复苏与自然节律同步。明示其视觉恢复与认知提升相关，但未解释为何“适应光线”会直接导致“辨识昆虫与草木”，此因果机制原文未明言。",
+     "role": "原文",
+     "match": "My eyes became accustomed to the light, and to perceive objects in the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　月隐现 / 适应光线 / 辨识昆虫与草木"
+    },
+    {
+     "t": "第 11 章 · 322 “One day, when I",
+     "e": "“One day, when I was oppressed by cold, I found a fire which had been left by some wandering beggars, and was overcome with delight at the warmth I experienced from it. In my joy I thrust my hand into the live embers, but quickly drew it out again with a cry of pain. How strange, I thought, that the same cause should produce such opposite effects! I examined the materials of the fire, and to my joy found it to be composed of wood. I quickly collected some branches; but they were wet, and would not burn. I was pained at this, and sat still watching the operation of the fire. The wet wood which I had placed near the heat dried, and itself became inflamed. I reflected on this; and, by touching the various branches, I discovered the cause, and busied myself in collecting a great quantity of wood, that I might dry it, and have a plentiful supply of fire. When night came on, and brought sleep with it, I was in the greatest fear lest my fire should be extinguished. I covered it carefully with dry wood and leaves, and placed wet branches upon it; and then, spreading my cloak, I lay on the ground, and sunk into sleep.",
+     "loc": "第 11 章 · 322 · 先定位原文再独立生成",
+     "n": "该段落开篇描述作者在寒冷中意外发现他人遗弃的火堆，这一“被压迫的寒冷”与“意外发现的火”形成强烈感官对比，构成事件起点。火带来的温暖引发愉悦，但随后因触碰热灰而受伤，凸显“同一原因产生相反效果”的认知冲突。作者通过观察湿木干燥后燃烧，推导出“干燥”是燃烧必要条件，从而主动收集并处理材料。此段未解决的问题是：作者如何判断“湿木干燥后能燃烧”这一现象具有普遍性，而非偶然？",
+     "role": "原文",
+     "match": "“One day, when I was oppressed by cold, I found a fire which had been ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被压迫的寒冷 / 意外发现的火 / 同一原因产生相反效果 / 干燥 / 湿木干燥后能燃烧"
+    },
+    {
+     "t": "第 11 章 · 323 I observed this ",
+     "e": "“It was morning when I awoke, and my first care was to visit the fire. I uncovered it, and a gentle breeze quickly fanned it into a flame. I observed this also, and contrived a fan of branches, which roused the embers when they were nearly extinguished. When night came again, I found, with pleasure, that the fire gave light as well as heat; and that the discovery of this element was useful to me in my food; for I found some of the offals that the travellers had left had been roasted, and tasted much more savoury than the berries I gathered from the trees. I tried, therefore, to dress my food in the same manner, placing it on the live embers. I found that the berries were spoiled by this operation, and the nuts and roots much improved.",
+     "loc": "第 11 章 · 323 · 先定位原文再独立生成",
+     "n": "作者观察到风助燃的现象，并据此制作简易扇具以复燃即将熄灭的余烬，这是对自然现象的主动模仿与技术转化。该行为直接服务于生存需求——维持火源，进而支持夜间照明与食物加工。但原文未说明作者如何判断“风助燃”的时机或如何选择合适枝条制作扇具，也未提及该工具是否可重复使用或存在失效风险。",
+     "role": "原文",
+     "match": "I observed this also, and contrived a fan of branches, which roused th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　风助燃"
+    },
+    {
+     "t": "第 11 章 · 324 “Food, however, ",
+     "e": "“Food, however, became scarce; and I often spent the whole day searching in vain for a few acorns to assuage the pangs of hunger. When I found this, I resolved to quit the place that I had hitherto inhabited, to seek for one where the few wants I experienced would be more easily satisfied. In this emigration, I exceedingly lamented the loss of the fire which I had obtained through accident, and knew not how to reproduce it. I gave several hours to the serious consideration of this difficulty; but I was obliged to relinquish all attempt to supply it; and, wrapping myself up in my cloak, I struck across the wood towards the setting sun. I passed three days in three rambles, and at length discovered the open country. A great fall of snow had taken place the night before, and the fields were of one uniform white; the appearance was disconsolate, and I found my feet chilled by the cold damp substance that covered the ground.",
+     "loc": "第 11 章 · 324 · 先定位原文再独立生成",
+     "n": "该段落明示“食物变得稀缺”，主角每日耗尽时间徒劳搜寻橡果，凸显生存压力。此短语与后文“迁徙决定”直接关联——因饥饿难耐，他被迫离开原居地。但未说明为何“食物稀缺”是迁徙的唯一动因，亦未解释其如何在无火状态下维持生存，暗示作者未解决“无火如何应对寒冷”这一矛盾。",
+     "role": "原文",
+     "match": "“Food, however, became scarce; and I often spent the whole day searchi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　食物变得稀缺 / 迁徙决定 / 食物稀缺 / 无火如何应对寒冷"
+    },
+    {
+     "t": "第 11 章 · 325 “It was about se",
+     "e": "“It was about seven in the morning, and I longed to obtain food and shelter; at length I perceived a small hut, on a rising ground, which had doubtless been built for the convenience of some shepherd. This was a new sight to me; and I examined the structure with great curiosity. Finding the door open, I entered. An old man sat in it, near a fire, over which he was preparing his breakfast. He turned on hearing a noise; and, perceiving me, shrieked loudly, and, quitting the hut, ran across the fields with a speed of which his debilitated form hardly appeared capable. His appearance, different from any I had ever before seen, and his flight, somewhat surprised me. But I was enchanted by the appearance of the hut: here the snow and rain could not penetrate; the ground was dry; and it presented to me then as exquisite and divine a retreat as Pandæmonium appeared to the daemons of hell after their sufferings in the lake of fire. I greedily devoured the remnants of the shepherd’s breakfast, which consisted of bread, cheese, milk, and wine; the latter, however, I did not like. Then, overcome by fatigue, I lay down among some straw, and fell asleep.",
+     "loc": "第 11 章 · 325 · 先定位原文再独立生成",
+     "n": "七点左右，叙述者因饥饿与无处栖身而迫切渴望食物与庇护。这一状态直接推动他发现并进入小屋，凸显其生存需求的紧迫性。时间点“七点”暗示黎明后不久，环境尚冷，强化其处境的脆弱。此短语为后续行为（如进入小屋、偷食）提供动机基础，也与“雪雨不能侵入”的屋内温暖形成对比。未解问题：为何他“渴望”而非“需要”？是否暗示心理层面的饥渴？",
+     "role": "原文",
+     "match": "“It was about seven in the morning, and I longed to obtain food and sh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　七点 / 雪雨不能侵入 / 渴望 / 需要"
+    },
+    {
+     "t": "第 11 章 · 326 “It was noon whe",
+     "e": "“It was noon when I awoke; and, allured by the warmth of the sun, which shone brightly on the white ground, I determined to recommence my travels; and, depositing the remains of the peasant’s breakfast in a wallet I found, I proceeded across the fields for several hours, until at sunset I arrived at a village. How miraculous did this appear! the huts, the neater cottages, and stately houses, engaged my admiration by turns. The vegetables in the gardens, the milk and cheese that I saw placed at the windows of some of the cottages, allured my appetite. One of the best of these I entered; but I had hardly placed my foot within the door, before the children shrieked, and one of the women fainted. The whole village was roused; some fled, some attacked me, until, grievously bruised by stones and many other kinds of missile weapons, I escaped to the open country, and fearfully took refuge in a low hovel, quite bare, and making a wretched appearance after the palaces I had beheld in the village. This hovel, however, joined a cottage of a neat and pleasant appearance; but, after my late dearly bought experience, I dared not enter it. My place of refuge was constructed of wood, but so low that I could with difficulty sit upright in it. No wood, however, was placed on the earth, which formed the floor, but it was dry; and although the wind entered it by innumerable chinks, I found it an agreeable asylum from the snow and rain.",
+     "loc": "第 11 章 · 326 · 先定位原文再独立生成",
+     "n": "作者在正午醒来，被阳光温暖吸引，决定继续旅程。此句明示其生理状态（刚醒）与心理动机（被阳光吸引），暗示其对自然的依赖与行动的主动性。阳光“shone brightly on the white ground”与后文“huts...stately houses”形成视觉对比，暗示环境从荒凉到文明的过渡。但未解释为何“allured”会促使他立即行动，也未说明“white ground”是否暗示雪地或荒原，此为原文未解决之细节。",
+     "role": "原文",
+     "match": "“It was noon when I awoke; and, allured by the warmth of the sun, whic",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　huts...stately houses"
+    },
+    {
+     "t": "第 11 章 · 327 “Here then I ret",
+     "e": "“Here then I retreated, and lay down happy to have found a shelter, however miserable, from the inclemency of the season, and still more from the barbarity of man.",
+     "loc": "第 11 章 · 327 · 先定位原文再独立生成",
+     "n": "作者在此处描述自己主动退避并躺下休息，因找到一处哪怕简陋的庇护所而感到满足，既避开了恶劣天气，也逃离了人性的残酷。此句明示其生存状态与心理感受，强调“shelter”作为物理与精神双重庇护的意义。但未说明该庇护所具体位置或如何获得，亦未解释“barbarity of man”具体指何事件，仍属未解之谜。",
+     "role": "原文",
+     "match": "“Here then I retreated, and lay down happy to have found a shelter, ho",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 11 章 · 328 “As soon as morn",
+     "e": "“As soon as morning dawned, I crept from my kennel, that I might view the adjacent cottage, and discover if I could remain in the habitation I had found. It was situated against the back of the cottage, and surrounded on the sides which were exposed by a pig-sty and a clear pool of water. One part was open, and by that I had crept in; but now I covered every crevice by which I might be perceived with stones and wood, yet in such a manner that I might move them on occasion to pass out: all the light I enjoyed came through the sty, and that was sufficient for me.",
+     "loc": "第 11 章 · 328 · 先定位原文再独立生成",
+     "n": "清晨一亮，我便从狗窝中悄悄爬出，目的是观察邻近小屋，判断能否继续占据。此句明示“我”行动的触发条件（晨光）与动机（观察小屋），暗示“我”对居所的占有欲。动作“crept”体现谨慎，与后文“覆盖缝隙”形成行为连贯性。未解问题：为何“我”如此迫切想确认能否留下？是否因恐惧被发现或期待长期占据？",
+     "role": "原文",
+     "match": "“As soon as morning dawned, I crept from my kennel, that I might view ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　覆盖缝隙"
+    },
+    {
+     "t": "第 11 章 · 329 “Having thus arr",
+     "e": "“Having thus arranged my dwelling, and carpeted it with clean straw, I retired; for I saw the figure of a man at a distance, and I remembered too well my treatment the night before to trust myself in his power. I had first, however, provided for my sustenance for that day, by a loaf of coarse bread, which I purloined, and a cup with which I could drink, more conveniently than from my hand, of the pure water which flowed by my retreat. The floor was a little raised, so that it was kept perfectly dry, and by its vicinity to the chimney of the cottage it was tolerably warm.",
+     "loc": "第 11 章 · 329 · 先定位原文再独立生成",
+     "n": "作者在完成居所布置后，以干净的稻草铺地，既防潮又保暖，体现其对生存环境的细致准备。稻草作为临时“地毯”，与“稍高地面”“靠近烟囱”共同构成干燥温暖的栖身之所，凸显其生存策略的务实性。但原文未说明稻草如何获取或是否具备防虫功能，亦未解释为何选择稻草而非其他材料，这些细节尚待补充。",
+     "role": "原文",
+     "match": "“Having thus arranged my dwelling, and carpeted it with clean straw, I",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　地毯 / 稍高地面 / 靠近烟囱"
+    },
+    {
+     "t": "第 11 章 · 330 Presently I saw ",
+     "e": "“Being thus provided, I resolved to reside in this hovel until something should occur which might alter my determination. It was indeed a paradise compared to the bleak forest, my former residence, the rain-dropping branches, and dank earth. I ate my breakfast with pleasure, and was about to remove a plank to procure myself a little water, when I heard a step, and looking through a small chink, I beheld a young creature, with a pail on her head, passing before my hovel. The girl was young, and of gentle demeanour, unlike what I have since found cottagers and farm-house servants to be. Yet she was meanly dressed, a coarse blue petticoat and a linen jacket being her only garb; her fair hair was plaited, but not adorned: she looked patient, yet sad. I lost sight of her; and in about a quarter of an hour she returned, bearing the pail, which was now partly filled with milk. As she walked along, seemingly incommoded by the burden, a young man met her, whose countenance expressed a deeper despondence. Uttering a few sounds with an air of melancholy, he took the pail from her head, and bore it to the cottage himself. She followed, and they disappeared. Presently I saw the young man again, with some tools in his hand, cross the field behind the cottage: and the girl was also busied, sometimes in the house, and sometimes in the yard.",
+     "loc": "第 11 章 · 330 · 先定位原文再独立生成",
+     "n": "作者此时观察到年轻男子再次出现，手持工具，从屋后穿过田野，暗示其可能从事农活或修缮工作。这一细节与前文女孩送奶、男子接替的互动形成生活场景的延续，强化了两人日常协作的氛围。但原文未说明男子为何“深陷沮丧”，也未解释工具用途或他与女孩关系的性质，这些仍属未解之谜。",
+     "role": "原文",
+     "match": "Presently I saw the young man again, with some tools in his hand, cros",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　深陷沮丧"
+    },
+    {
+     "t": "第 11 章 · 331 “On examining my",
+     "e": "“On examining my dwelling, I found that one of the windows of the cottage had formerly occupied a part of it, but the panes had been filled up with wood. In one of these was a small and almost imperceptible chink, through which the eye could just penetrate. Through this crevice a small room was visible, whitewashed and clean, but very bare of furniture. In one corner, near a small fire, sat an old man, leaning his head on his hands in a disconsolate attitude. The young girl was occupied in arranging the cottage; but presently she took something out of a drawer, which employed her hands, and she sat down beside the old man, who, taking up an instrument, began to play, and to produce sounds sweeter than the voice of the thrush or the nightingale. It was a lovely sight, even to me, poor wretch! who had never beheld aught beautiful before. The silver hair and benevolent countenance of the aged cottager won my reverence, while the gentle manners of the girl enticed my love. He played a sweet mournful air, which I perceived drew tears from the eyes of his amiable companion, of which the old man took no notice, until she sobbed audibly; he then pronounced a few sounds, and the fair creature, leaving her work, knelt at his feet. He raised her, and smiled with such kindness and affection that I felt sensations of a peculiar and overpowering nature: they were a mixture of pain and pleasure, such as I had never before experienced, either from hunger or cold, warmth or food; and I withdrew from the window, unable to bear these emotions.",
+     "loc": "第 11 章 · 331 · 先定位原文再独立生成",
+     "n": "作者检查自己的居所，发现一间小屋的窗户曾被木板封堵，仅留一道微小缝隙。透过缝隙，他窥见室内陈设简陋却洁净，一位老者与少女相对而坐，老者弹奏乐器，其音色优美动人，令作者深受触动。此段通过“窗户”这一视觉通道，构建出一个与外界隔绝却充满情感张力的内景，强化了作者对老者与少女的敬畏与爱慕。但作者未解释为何自己从未见过“美丽”，也未说明老者为何能引发如此强烈的情感反应。",
+     "role": "原文",
+     "match": "“On examining my dwelling, I found that one of the windows of the cott",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　窗户 / 美丽"
+    },
+    {
+     "t": "第 11 章 · 332 After he had bee",
+     "e": "“Soon after this the young man returned, bearing on his shoulders a load of wood. The girl met him at the door, helped to relieve him of his burden, and, taking some of the fuel into the cottage, placed it on the fire; then she and the youth went apart into a nook of the cottage and he showed her a large loaf and a piece of cheese. She seemed pleased, and went into the garden for some roots and plants, which she placed in water, and then upon the fire. She afterwards continued her work, whilst the young man went into the garden, and appeared busily employed in digging and pulling up roots. After he had been employed thus about an hour, the young woman joined him, and they entered the cottage together.",
+     "loc": "第 11 章 · 332 · 先定位原文再独立生成",
+     "n": "该句表明青年男子在花园中劳作约一小时后，少女主动加入，二人一同返回屋内。此动作暗示少女对男子劳动的认同或参与意愿，也体现两人关系从分工协作走向共同生活。但原文未说明少女为何此时加入，是否因任务完成、时间推移或情感驱动，这一动机尚无明确交代。",
+     "role": "原文",
+     "match": "After he had been employed thus about an hour, the young woman joined ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 11 章 · 333 “The old man had",
+     "e": "“The old man had, in the meantime, been pensive; but, on the appearance of his companions, he assumed a more cheerful air, and they sat down to eat. The meal was quickly despatched. The young woman was again occupied in arranging the cottage; the old man walked before the cottage in the sun for a few minutes, leaning on the arm of the youth. Nothing could exceed in beauty the contrast between these two excellent creatures. One was old, with silver hairs and a countenance beaming with benevolence and love: the younger was slight and graceful in his figure, and his features were moulded with the finest symmetry; yet his eyes and attitude expressed the utmost sadness and despondency. The old man returned to the cottage; and the youth, with tools different from those he had used in the morning, directed his steps across the fields.",
+     "loc": "第 11 章 · 333 · 先定位原文再独立生成",
+     "n": "该短语表明老人此前情绪低落，但同伴出现后情绪转为开朗。此转变与后文“他们坐下吃饭”形成因果衔接，暗示老人因社交互动而情绪恢复。明示的是情绪变化与场景转换，猜测的是老人为何先前忧郁。原文未解释其忧郁根源，也未说明同伴如何具体影响其情绪，留下心理动机未解之谜。",
+     "role": "原文",
+     "match": "“The old man had, in the meantime, been pensive; but, on the appearanc",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们坐下吃饭"
+    },
+    {
+     "t": "第 11 章 · 334 “Night quickly s",
+     "e": "“Night quickly shut in; but, to my extreme wonder, I found that the cottagers had a means of prolonging light by the use of tapers, and was delighted to find that the setting of the sun did not put an end to the pleasure I experienced in watching my human neighbours. In the evening, the young girl and her companion were employed in various occupations which I did not understand; and the old man again took up the instrument which produced the divine sounds that had enchanted me in the morning. So soon as he had finished, the youth began, not to play, but to utter sounds that were monotonous, and neither resembling the harmony of the old man’s instrument nor the songs of the birds: I since found that he read aloud, but at that time I knew nothing of the science of words or letters.",
+     "loc": "第 11 章 · 334 · 先定位原文再独立生成",
+     "n": "夜幕迅速降临，但令我极度惊讶的是，我发觉当地人用蜡烛延展了光线，使黄昏仍可观赏邻居们的活动。此短语强调“夜来得快”与“人却有应对之法”的反差，突显作者对陌生环境的惊奇。蜡烛的使用暗示当地生活节奏与自然节律的调和，也隐含作者对“光”的象征性依赖——他将视觉延续与情感愉悦绑定。未解问题：为何作者对“光”的依赖如此强烈？是否与他“观察人类”的动机有关？",
+     "role": "原文",
+     "match": "“Night quickly shut in; but, to my extreme wonder, I found that the co",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　夜来得快 / 人却有应对之法 / 观察人类"
+    },
+    {
+     "t": "第 11 章 · 335 “The family, aft",
+     "e": "“The family, after having been thus occupied for a short time, extinguished their lights, and retired, as I conjectured, to rest.”",
+     "loc": "第 11 章 · 335 · 先定位原文再独立生成",
+     "n": "该短语描述家庭在完成某项活动后不久便熄灯，暗示其行为具有时间上的连续性与目的性。\"thus occupied\" 暗示此前活动与当前行为相关，\"extinguished their lights\" 是具体动作，体现生活节奏的转换。明示熄灯与退场的关联，但未说明“thus occupied”具体为何事，亦未解释为何“as I conjectured”成为作者判断依据，此为原文未解之点。",
+     "role": "原文",
+     "match": "“The family, after having been thus occupied for a short time, extingu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 12 章 · 337 I LAY ON MY stra",
+     "e": "I LAY ON MY straw, but I could not sleep. I thought of the occurrences of the day. What chiefly struck me was the gentle manners of these people; and I longed to join them, but dared not. I remembered too well the treatment I had suffered the night before from the barbarous villagers, and resolved, whatever course of conduct I might hereafter think it right to pursue, that for the present I would remain quietly in my hovel, watching, and endeavouring to discover the motives which influenced their actions.",
+     "loc": "第 12 章 · 337 · 先定位原文再独立生成",
+     "n": "作者躺在草垫上却无法入睡，这一状态暗示其内心活动强烈，与外在静止形成对比。此句为段落起点，引出对白日所见“温和举止”的反思，也与后文“不敢加入”“回忆前夜遭遇”形成心理过渡。明示其失眠源于思绪纷扰，但未说明具体是何种情绪驱动（如恐惧、好奇或愧疚），此为原文未解之点。",
+     "role": "原文",
+     "match": "I LAY ON MY straw, but I could not sleep.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　温和举止 / 不敢加入 / 回忆前夜遭遇"
+    },
+    {
+     "t": "第 12 章 · 338 The young woman ",
+     "e": "“The cottagers arose the next morning before the sun. The young woman arranged the cottage, and prepared the food; and the youth departed after the first meal.",
+     "loc": "第 12 章 · 338 · 先定位原文再独立生成",
+     "n": "清晨，年轻女子主动整理房屋并备餐，体现其勤劳与责任感；青年则在第一餐后即离开，暗示其行动有目的性或时间紧迫。此行为链显示两人分工明确，但未说明女子为何主动承担家务，青年离开是否与她有关，或是否有隐情。原文未解释青年离开的动机，也未交代女子行为是否出于习惯或临时决定。",
+     "role": "原文",
+     "match": "The young woman arranged the cottage, and prepared the food; and the y",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 12 章 · 339 The young man wa",
+     "e": "“This day was passed in the same routine as that which preceded it. The young man was constantly employed out of doors, and the girl in various laborious occupations within. The old man, whom I soon perceived to be blind, employed his leisure hours on his instrument or in contemplation. Nothing could exceed the love and respect which the younger cottagers exhibited towards their venerable companion. They performed towards him every little office of affection and duty with gentleness; and he rewarded them by his benevolent smiles.",
+     "loc": "第 12 章 · 339 · 先定位原文再独立生成",
+     "n": "该段落描述青年男性持续在户外劳作，少女则在室内从事繁重事务，形成内外分工。此句与后文“老者盲而静坐”形成对比，凸显年轻一代的忙碌与老者的闲适。明示的是劳动分配与敬老氛围，但未解释为何老者盲而仍受尊崇，亦未说明“常在户外”是否暗示其体力优势或社会角色。原文未解答：老者如何具体影响年轻人的劳动安排？",
+     "role": "原文",
+     "match": "The young man was constantly employed out of doors, and the girl in va",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　老者盲而静坐 / 常在户外"
+    },
+    {
+     "t": "第 12 章 · 340 I saw no cause f",
+     "e": "“They were not entirely happy. The young man and his companion often went apart, and appeared to weep. I saw no cause for their unhappiness ; but I was deeply affected by it. If such lovely creatures were miserable, it was less strange that I, an imperfect and solitary being, should be wretched. Yet why were these gentle beings unhappy? They possessed a delightful house (for such it was in my eyes) and every luxury; they had a fire to warm them when chill, and delicious viands when hungry; they were dressed in excellent clothes; and, still more, they enjoyed one another’s company and speech, interchanging each day looks of affection and kindness. What did their tears imply? Did they really express pain? I was at first unable to solve these questions; but perpetual attention and time explained to me many appearances which were at first enigmatic.",
+     "loc": "第 12 章 · 340 · 先定位原文再独立生成",
+     "n": "作者明确表示自己并未发现年轻人及其同伴悲伤的合理原因，但内心却被其痛苦深深触动。这种“无因之感”与后文列举的丰裕生活形成鲜明对比，凸显作者对“幸福与痛苦并存”的困惑。他并未质疑他们是否真的痛苦，而是被情绪本身感染。未解决的问题是：为何作者能被无理由的悲伤打动，而自己却未因物质丰足而感到同等痛苦？",
+     "role": "原文",
+     "match": "I saw no cause for their unhappiness ; but I was deeply affected by it",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无因之感 / 幸福与痛苦并存"
+    },
+    {
+     "t": "第 12 章 · 341 “A considerable ",
+     "e": "“A considerable period elapsed before I discovered one of the causes of the uneasiness of this amiable family: it was poverty; and they suffered that evil in a very distressing degree. Their nourishment consisted entirely of the vegetables of their garden, and the milk of one cow, which gave very little during the winter, when its masters could scarcely procure food to support it. They often, I believe, suffered the pangs of hunger very poignantly, especially the two younger cottagers; for several times they placed food before the old man when they reserved none for themselves.",
+     "loc": "第 12 章 · 341 · 先定位原文再独立生成",
+     "n": "作者花了相当长的时间才察觉到这个友善家庭不安的主要原因之一是贫穷，且贫困程度令人痛苦。他观察到他们仅靠园中蔬菜和一头产奶稀少的牛维持生计，冬季连牛都难喂饱。这表明作者并非立刻洞察真相，而是通过持续观察才逐步推断出贫困是核心问题。未解决的问题：作者为何如此迟钝？是否因他刻意回避社会现实？",
+     "role": "原文",
+     "match": "“A considerable period elapsed before I discovered one of the causes o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 12 章 · 342 I had been accus",
+     "e": "“This trait of kindness moved me sensibly. I had been accustomed, during the night, to steal a part of their store for my own consumption; but when I found that in doing this I inflicted pain on the cottagers, I abstained, and satisfied myself with berries, nuts, and roots, which I gathered from a neighbouring wood.",
+     "loc": "第 12 章 · 342 · 先定位原文再独立生成",
+     "n": "该句明示叙述“我”过去夜间常偷取 cottagers 的食物以自用，此行为与后文“因觉痛苦而停止”形成因果转折。短语“had been accustomed”表明习惯性行为，与“during the night”限定时间，与“steal a part of their store”构成具体动作。未解决的问题：为何“我”未被发现或未受惩罚？此细节未在原文中解释。",
+     "role": "原文",
+     "match": "I had been accustomed, during the night, to steal a part of their stor",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　因觉痛苦而停止"
+    },
+    {
+     "t": "第 12 章 · 343 I found that the",
+     "e": "“I discovered also another means through which I was enabled to assist their labours. I found that the youth spent a great part of each day in collecting wood for the family fire; and, during the night, I often took his tools, the use of which I quickly discovered, and brought home firing sufficient for the consumption of several days.",
+     "loc": "第 12 章 · 343 · 先定位原文再独立生成",
+     "n": "该句明示作者观察到青年每日大量时间用于采柴，暗示其劳动负担重。此细节与后文作者夜间偷用其工具、提前备柴形成因果关联，体现作者主动介入其生活。但原文未说明作者为何选择“偷用工具”而非直接帮助，也未解释青年是否知情或是否因此产生矛盾，此点尚无解答。",
+     "role": "原文",
+     "match": "I found that the youth spent a great part of each day in collecting wo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　偷用工具"
+    },
+    {
+     "t": "第 12 章 · 344 “I remember the ",
+     "e": "“I remember the first time that I did this the young woman, when she opened the door in the morning, appeared greatly astonished on seeing a great pile of wood on the outside. She uttered some words in a loud voice, and the youth joined her, who also expressed surprise. I observed, with pleasure, that he did not go to the forest that day, but spent it in repairing the cottage and cultivating the garden.",
+     "loc": "第 12 章 · 344 · 先定位原文再独立生成",
+     "n": "作者回忆首次实施某行为时，年轻女子清晨开门见门外堆满木材，大感惊讶并高声说话，青年也随声附和表示惊讶。作者观察到青年未去森林，转而修缮房屋与整理花园。此处“我 remember the first time that I did this the young woman”明示作者在描述首次执行某事时女子的反应，但“this”具体指代未明，是行为还是结果？作者未解释“我”为何“做”此事，亦未说明该行为对后续事件的影响。",
+     "role": "原文",
+     "match": "“I remember the first time that I did this the young woman, when she o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我 remember the first time that I did this the young woman"
+    },
+    {
+     "t": "第 12 章 · 345 I found that the",
+     "e": "“By degrees I made a discovery of still greater moment. I found that these people possessed a method of communicating their experience and feelings to one another by articulate sounds. I perceived that the words they spoke sometimes produced pleasure or pain, smiles or sadness, in the minds and countenances of the hearers. This was indeed a godlike science, and I ardently desired to become acquainted with it. But I was baffled in every attempt I made for this purpose. Their pronunciation was quick; and the words they uttered, not having any apparent connection with visible objects, I was unable to discover any clue by which I could unravel the mystery of their reference. By great application, however, and after having remained during the space of several revolutions of the moon in my hovel, I discovered the names that were given to some of the most familiar objects of discourse; I learned and applied the words, fire, milk, bread, and wood. I learned also the names of the cottagers themselves. The youth and his companion had each of them several names, but the old man had only one, which was father. The girl was called sister, or Agatha; and the youth Felix, brother, or son. I cannot describe the delight I felt when I learned the ideas appropriated to each of these sounds, and was able to pronounce them. I distinguished several other words, without being able as yet to understand or apply them; such as good, dearest, unhappy.",
+     "loc": "第 12 章 · 345 · 先定位原文再独立生成",
+     "n": "作者发现当地人拥有一种通过可发音的声音传递经验与情感的方法，这使他意识到语言能引发听者的情绪反应。该方法的“可发音”特性与“无视觉关联”的词汇形成矛盾，导致他初期无法破解语义。他通过长期观察和反复尝试，逐步掌握部分词汇如“fire”“bread”，并理解其指代对象。但“good”“dearest”等词仍无法应用，暗示语义系统存在未解层级。原文未说明这些词为何无法理解，是否因文化差异或语法结构。",
+     "role": "原文",
+     "match": "I found that these people possessed a method of communicating their ex",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　可发音 / 无视觉关联"
+    },
+    {
+     "t": "第 12 章 · 346 The gentle manne",
+     "e": "“I spent the winter in this manner. The gentle manners and beauty of the cottagers greatly endeared them to me: when they were unhappy, I felt depressed; when they rejoiced, I sympathised in their joys. I saw few human beings beside them; and if any other happened to enter the cottage, their harsh manners and rude gait only enhanced to me the superior accomplishments of my friends. The old man, I could perceive, often endeavoured to encourage his children, as sometimes I found that he called them, to cast off their melancholy. He would talk in a cheerful accent, with an expression of goodness that bestowed pleasure even upon me. Agatha listened with respect, her eyes sometimes filled with tears, which she endeavoured to wipe away unperceived; but I generally found that her countenance and tone were more cheerful after having listened to the exhortations of her father. It was not thus with Felix. He was always the saddest of the group; and, even to my unpractised senses, he appeared to have suffered more deeply than his friends. But if his countenance was more sorrowful, his voice was more cheerful than that of his sister, especially when he addressed the old man.",
+     "loc": "第 12 章 · 346 · 先定位原文再独立生成",
+     "n": "该短语表明叙述者因 cottagers 的温婉举止与外貌而对其产生深厚情感依附。其“gentle manners”与“beauty”形成感官与道德双重吸引力，与后文“harsh manners”形成对比，强化叙述者对 cottagers 的偏好。但原文未解释为何“beauty”与“manners”结合能引发如此强烈依附，亦未说明叙述者是否因自身孤独而放大这种情感。",
+     "role": "原文",
+     "match": "The gentle manners and beauty of the cottagers greatly endeared them t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 12 章 · 347 At other times h",
+     "e": "“I could mention innumerable instances, which, although slight, marked the dispositions of these amiable cottagers. In the midst of poverty and want, Felix carried with pleasure to his sister the first little white flower that peeped out from beneath the snowy ground. Early in the morning, before she had risen, he cleared away the snow that obstructed her path to the milkhouse, drew water from the well, and brought the wood from the out-house, where, to his perpetual astonishment, he found his store always replenished by an invisible hand. In the day, I believe, he worked sometimes for a neighbouring farmer, because he often went forth, and did not return until dinner, yet brought no wood with him. At other times he worked in the garden, but, as there was little to do in the frosty season, he read to the old man and Agatha.",
+     "loc": "第 12 章 · 347 · 先定位原文再独立生成",
+     "n": "此句说明菲利克斯在非农忙时段会转至花园工作，但因寒冬季节园务稀少，他转而读书消遣。此“但”字转折强调季节限制导致劳动内容变更，与前文“他为邻人劳作”形成行为模式的补充说明。明示其生活节奏随季节调整，但未解释为何他选择读书而非其他活动，亦未说明“老者与阿加莎”是否常在园中，此为原文未解之细节。",
+     "role": "原文",
+     "match": "At other times he worked in the garden, but, as there was little to do",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他为邻人劳作 / 老者与阿加莎"
+    },
+    {
+     "t": "第 12 章 · 348 “This reading ha",
+     "e": "“This reading had puzzled me extremely at first; but, by degrees, I discovered that he uttered many of the same sounds when he read as when he talked. I conjectured, therefore, that he found on the paper signs for speech which he understood, and I ardently longed to comprehend these also; but how was that possible, when I did not even understand the sounds for which they stood as signs? I improved, however, sensibly in this science, but not sufficiently to follow up any kind of conversation, although I applied my whole mind to the endeavour: for I easily perceived that, although I eagerly longed to discover myself to the cottagers, I ought not to make the attempt until I had first become master of their language; which knowledge might enable me to make them overlook the deformity of my figure; for with this also the contrast perpetually presented to my eyes had made me acquainted.",
+     "loc": "第 12 章 · 348 · 先定位原文再独立生成",
+     "n": "起初，作者对“阅读”感到极度困惑，但逐渐发现此人朗读时发出的音与说话时相同，暗示纸上的符号代表语音。这使作者推测对方通过符号理解语言，自己也渴望掌握这些符号，但因无法理解符号所代表的音而受阻。作者虽逐步进步，却仍无法对话，意识到必须先掌握语言才能被接纳，因外貌缺陷常被注意。未解决的问题：作者如何最终突破符号与语音的关联障碍？",
+     "role": "原文",
+     "match": "“This reading had puzzled me extremely at first; but, by degrees, I di",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　阅读"
+    },
+    {
+     "t": "第 12 章 · 349 “I had admired t",
+     "e": "“I had admired the perfect forms of my cottagers—their grace, beauty, and delicate complexions: but how was I terrified when I viewed myself in a transparent pool! At first I started back, unable to believe that it was indeed I who was reflected in the mirror; and when I became fully convinced that I was in reality the monster that I am, I was filled with the bitterest sensations of despondence and mortification. Alas! I did not yet entirely know the fatal effects of this miserable deformity.",
+     "loc": "第 12 章 · 349 · 先定位原文再独立生成",
+     "n": "作者曾赞美乡邻的体态优雅、容貌美丽，这构成他早期对“美”的认知基准。对比之下，镜中倒影的恐怖突显其自我认知的崩塌，形成强烈反差。此句明示作者曾有审美标准，但未说明为何他未早察觉自身异变，也未解释“完美”如何具体影响其心理预期。原文未解答：为何“美”的参照物未提前预警其变形？",
+     "role": "原文",
+     "match": "“I had admired the perfect forms of my cottagers—their grace, beauty, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　完美"
+    },
+    {
+     "t": "第 12 章 · 350 Several new kind",
+     "e": "“As the sun became warmer, and the light of day longer, the snow vanished, and I beheld the bare trees and the black earth. From this time Felix was more employed; and the heart-moving indications of impending famine disappeared. Their food, as I afterwards found, was coarse, but it was wholesome; and they procured a sufficiency of it. Several new kinds of plants sprung up in the garden, which they dressed; and these signs of comfort increased daily as the season advanced.",
+     "loc": "第 12 章 · 350 · 先定位原文再独立生成",
+     "n": "随着气温回暖、白昼延长，积雪消融，树木与土地显露。此时费利克斯事务增多，饥荒前兆消失。后文揭示其食物虽粗粝却健康，足以维持生计。花园中陆续出现数种新植物，他们加以照料，这象征着生活改善，且随季节推进而日益明显。此句明示植物生长与照料行为，暗示环境复苏与人力投入。但未说明这些植物如何具体改变生存状况，亦未解释为何“照料”能带来“舒适感”。",
+     "role": "原文",
+     "match": "Several new kinds of plants sprung up in the garden, which they dresse",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　照料 / 舒适感"
+    },
+    {
+     "t": "第 12 章 · 351 “The old man, le",
+     "e": "“The old man, leaning on his son, walked each day at noon, when it did not rain, as I found it was called when the heavens poured forth its waters. This frequently took place; but a high wind quickly dried the earth, and the season became far more pleasant than it had been.",
+     "loc": "第 12 章 · 351 · 先定位原文再独立生成",
+     "n": "老人每日正午倚靠儿子行走，前提是不下雨。此句明示其行为具有规律性与条件性，强调“正午”与“无雨”为固定前提，暗示其活动与天气密切相关。倚靠儿子说明行动受限，可能因年迈或健康问题。未说明为何选择正午，亦未解释“天降雨水”之语是否为当地俗语，此为原文未解决之具体问题。",
+     "role": "原文",
+     "match": "“The old man, leaning on his son, walked each day at noon, when it did",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　正午 / 无雨 / 天降雨水"
+    },
+    {
+     "t": "第 12 章 · 352 During the morni",
+     "e": "“My mode of life in my hovel was uniform. During the morning, I attended the motions of the cottagers; and when they were dispersed in various occupations I slept: the remainder of the day was spent in observing my friends. When they had retired to rest, if there was any moon, or the night was star-light, I went into the woods, and collected my own food and fuel for the cottage. When I returned, as often as it was necessary, I cleared their path from the snow, and performed those offices that I had seen done by Felix. I afterwards found that these labours, performed by an invisible hand, greatly astonished them; and once or twice I heard them, on these occasions, utter the words good spirit, wonderful; but I did not then understand the signification of these terms.",
+     "loc": "第 12 章 · 352 · 先定位原文再独立生成",
+     "n": "该句表明叙述者在晨间观察农舍居民的日常活动，这是其隐居生活的一部分。他并非主动参与，而是被动“注视”，体现其观察者身份。此行为与后文“睡”“观察朋友”“夜间入林”形成时间与行为上的递进，暗示其生活节奏由外界活动驱动。未明示其动机，但可推测其意图是学习或模仿人类行为。原文未解释为何选择“早晨”作为观察起点，也未说明“motions”是否包含语言或情感互动。",
+     "role": "原文",
+     "match": "During the morning, I attended the motions of the cottagers; and when ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　注视 / 观察朋友 / 夜间入林 / 早晨"
+    },
+    {
+     "t": "第 12 章 · 353 “My thoughts now",
+     "e": "“My thoughts now became more active, and I longed to discover the motives and feelings of these lovely creatures; I was inquisitive to know why Felix appeared so miserable and Agatha so sad. I thought (foolish wretch!) that it might be in my power to restore happiness to these deserving people. When I slept, or was absent, the forms of the venerable blind father, the gentle Agatha, and the excellent Felix flitted before me. I looked upon them as superior beings, who would be the arbiters of my future destiny. I formed in my imagination a thousand pictures of presenting myself to them, and their reception of me. I imagined that they would be disgusted, until, by my gentle demeanour and conciliating words, I should first win their favour, and afterwards their love.",
+     "loc": "第 12 章 · 353 · 先定位原文再独立生成",
+     "n": "作者此刻思绪活跃，渴望探究盲父、阿加莎与费利克斯的情感与动机，尤其关注他们为何悲苦。这种“渴望发现动机”的心理驱动其后续幻想，使他将三人视为命运主宰者。明示的是其主观愿望与想象构建，猜测的是他是否真能改变他人命运。原文未解决的问题是：他为何如此执着于“动机”，而未考虑自身行为可能带来的后果？",
+     "role": "原文",
+     "match": "“My thoughts now became more active, and I longed to discover the moti",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　渴望发现动机 / 动机"
+    },
+    {
+     "t": "第 12 章 · 354 My organs were i",
+     "e": "“These thoughts exhilarated me, and led me to apply with fresh ardour to the acquiring the art of language. My organs were indeed harsh, but supple; and although my voice was very unlike the soft music of their tones, yet I pronounced such words as I understood with tolerable ease. It was as the ass and the lap-dog; yet surely the gentle ass whose intentions were affectionate, although his manners were rude, deserved better treatment than blows and execration.",
+     "loc": "第 12 章 · 354 · 先定位原文再独立生成",
+     "n": "作者描述自身发声器官“粗粝却灵活”，承认嗓音与他人“柔和音调”不同，但强调发音能力尚可。此短语突出生理缺陷与功能适应的矛盾，为后文“驴与小狗”的比喻铺垫——虽粗鲁，但意图温和。未解决的问题：作者如何克服语音缺陷以实现“语言艺术”的目标？此句仅明示器官状态，未说明具体训练方法或社会接纳度。",
+     "role": "原文",
+     "match": "My organs were indeed harsh, but supple; and although my voice was ver",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　粗粝却灵活 / 柔和音调 / 驴与小狗 / 语言艺术"
+    },
+    {
+     "t": "第 12 章 · 355 “The pleasant sh",
+     "e": "“The pleasant showers and genial warmth of spring greatly altered the aspect of the earth. Men, who before this change seemed to have been hid in caves, dispersed themselves, and were employed in various arts of cultivation. The birds sang in more cheerful notes, and the leaves began to bud forth on the trees. Happy, happy earth! fit habitation for gods, which, so short a time before, was bleak, damp, and unwholesome. My spirits were elevated by the enchanting appearance of nature; the past was blotted from my memory, the present was tranquil, and the future gilded by bright rays of hope and anticipations of joy.”",
+     "loc": "第 12 章 · 355 · 先定位原文再独立生成",
+     "n": "春日的甘霖与和煦暖意显著改变了大地风貌，使蛰伏的人类重新活跃于田畴，从事耕作；鸟鸣更欢，树木萌芽，自然景象焕然一新。此短语为全段核心触发点，引出后续对自然复苏的赞美与心境转变。明示因果：气候改变→人类活动复苏→自然生机勃发。未解问题：为何作者将此变化与“神明宜居之地”直接关联？是否隐含宗教或神话隐喻？",
+     "role": "原文",
+     "match": "“The pleasant showers and genial warmth of spring greatly altered the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　神明宜居之地"
+    },
+    {
+     "t": "第 13 章 · 357 I shall relate e",
+     "e": "I NOW HASTEN TO the more moving part of my story. I shall relate events that impressed me with feelings which, from what I had been, have made me what I am.",
+     "loc": "第 13 章 · 357 · 先定位原文再独立生成",
+     "n": "作者即将讲述影响深远的事件，这些事件引发的情感，源于他过去的自我，塑造了现在的他。此处“from what”指代“过去的自我”，强调转变的根源。该短语连接了情感体验与身份变迁，暗示过去与现在之间的因果关系。但原文未明确说明“这些情感”具体为何种情感，亦未解释“我”如何从过去过渡到现在。",
+     "role": "原文",
+     "match": "I shall relate events that impressed me with feelings which, from what",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　过去的自我 / 这些情感"
+    },
+    {
+     "t": "第 13 章 · 358 It surprised me ",
+     "e": "“Spring advanced rapidly; the weather became fine, and the skies cloudless. It surprised me that what before was desert and gloomy should now bloom with the most beautiful flowers and verdure. My senses were gratified and refreshed by a thousand scents of delight, and a thousand sights of beauty.",
+     "loc": "第 13 章 · 358 · 先定位原文再独立生成",
+     "n": "作者惊讶于先前荒芜阴郁之地如今竟繁花似锦，此句凸显自然转变之剧烈与视觉冲击力。\"desert and gloomy\"与\"bloom\"形成强烈对比，强调环境逆转之突兀。明示作者感官被愉悦，但未解释为何如此转变——是气候所致？抑或时间推移？原文未解答环境剧变的根本原因。",
+     "role": "原文",
+     "match": "It surprised me that what before was desert and gloomy should now bloo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 13 章 · 359 “It was on one o",
+     "e": "“It was on one of these days, when my cottagers periodically rested from labour—the old man played on his guitar, and the children listened to him—that I observed the countenance of Felix was melancholy beyond expression; he sighed frequently; and once his father paused in his music, and I conjectured by his manner that he inquired the cause of his son’s sorrow. Felix replied in a cheerful accent, and the old man was recommencing his music when some one tapped at the door.",
+     "loc": "第 13 章 · 359 · 先定位原文再独立生成",
+     "n": "这段文字描述了一个特定场景：作者在农舍劳作间隙的休息日观察到费利克斯神情忧郁。短语“it was on one of these days”指代的是农舍定期休憩的日子，此时老农弹吉他、孩子聆听，构成背景氛围。该短语与后文“老农暂停音乐”“费利克斯回应”“有人敲门”形成因果链——休息日的宁静被打破。未解决的问题：为何费利克斯在父亲暂停音乐时仍用欢快语调回应？是否暗示其情绪伪装？",
+     "role": "原文",
+     "match": "“It was on one of these days, when my cottagers periodically rested fr",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　it was on one of these days / 老农暂停音乐 / 费利克斯回应 / 有人敲门"
+    },
+    {
+     "t": "第 13 章 · 360 “It was a lady o",
+     "e": "“It was a lady on horseback, accompanied by a countryman as a guide. The lady was dressed in a dark suit, and covered with a thick black veil. Agatha asked a question; to which the stranger only replied by pronouncing, in a sweet accent, the name of Felix. Her voice was musical, but unlike that of either of my friends. On hearing this word, Felix came up hastily to the lady; who, when she saw him, threw up her veil, and I beheld a countenance of angelic beauty and expression. Her hair of a shining raven black, and curiously braided; her eyes were dark, but gentle, although animated; her features of a regular proportion, and her complexion wondrously fair, each cheek tinged with a lovely pink.",
+     "loc": "第 13 章 · 360 · 先定位原文再独立生成",
+     "n": "该句明示一位骑马的女士，由一名本地人陪同引路，暗示场景具有地域性与仪式感。女士着深色套装并戴黑纱，与后续“抛开面纱”形成视觉对比，强化神秘感。陪同者身份为“countryman”，暗示非城市背景，可能具向导或见证者功能。此句为后续“Felix认出女士”埋下空间与身份伏笔，但未说明为何选择此引导者，亦未解释女士为何骑马而至，其动机与目的仍悬而未决。",
+     "role": "原文",
+     "match": "“It was a lady on horseback, accompanied by a countryman as a guide.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　抛开面纱 / Felix认出女士"
+    },
+    {
+     "t": "第 13 章 · 361 “Felix seemed ra",
+     "e": "“Felix seemed ravished with delight when he saw her, every trait of sorrow vanished from his face, and it instantly expressed a degree of ecstatic joy, of which I could hardly have believed it capable; his eyes sparkled as his cheek flushed with pleasure; and at that moment I thought him as beautiful as the stranger. She appeared affected by different feelings; wiping a few tears from her lovely eyes, she held out her hand to Felix, who kissed it rapturously, and called her, as well as I could distinguish, his sweet Arabian. She did not appear to understand him, but smiled. He assisted her to dismount, and dismissing her guide, conducted her into the cottage. Some conversation took place between him and his father; and the young stranger knelt at the old man’s feet, and would have kissed his hand, but he raised her, and embraced her affectionately.",
+     "loc": "第 13 章 · 361 · 先定位原文再独立生成",
+     "n": "Felix 看到她时表现出极度喜悦，所有悲伤瞬间消失，面部表情转为狂喜，眼睛发亮、脸颊泛红，甚至让作者觉得他比那位陌生女子更美。这说明他情绪被强烈激发，且这种反应超出常理。他主动亲吻她伸出的手，并称她为“sweet Arabian”，但对方未理解却微笑回应。此段明示他情感爆发与行为冲动，但未解释为何他如此激动，也未说明她为何未回应他的称呼。",
+     "role": "原文",
+     "match": "“Felix seemed ravished with delight when he saw her, every trait of so",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 13 章 · 362 “I soon perceive",
+     "e": "“I soon perceived that, although the stranger uttered articulate sounds, and appeared to have a language of her own, she was neither understood by, not herself understood, the cottagers. They made many signs which I did not comprehend; but I saw that her presence diffused gladness through the cottage, dispelling their sorrow as the sun dissipates the morning mists. Felix seemed peculiarly happy, and with smiles of delight welcomed his Arabian. Agatha, the ever-gentle Agatha, kissed the hands of the lovely stranger; and, pointing to her brother, made signs which appeared to me to mean that he had been sorrowful until she came. Some hours passed thus, while they, by their countenances, expressed joy, the cause of which I did not comprehend. Presently I found, by the frequent recurrence of some sound which the stranger repeated after them, that she was endeavouring to learn their language; and the idea instantly occurred to me that I should make use of the same instructions to the same end. The stranger learned about twenty words at the first lesson, most of them, indeed, were those which I had before understood, but I profited by the others.",
+     "loc": "第 13 章 · 362 · 先定位原文再独立生成",
+     "n": "我很快意识到，尽管这位陌生人能发出清晰的声音，她所用的语言却无人能懂，包括她自己。这表明她的语言并非通用，而是一种未被理解的表达系统。她通过重复音节试图学习当地语言，而我则模仿她的方法，借此教她。她学了约二十个词，其中多数我已知，但新词让我受益。问题在于：她为何选择重复特定音节？是否暗示她有某种语言习得策略？原文未解释她语言的结构或学习动机。",
+     "role": "原文",
+     "match": "“I soon perceived that, although the stranger uttered articulate sound",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 13 章 · 363 When they separa",
+     "e": "“As night came on, Agatha and the Arabian retired early. When they separated, Felix kissed the hand of the stranger, and said, ‘Good night, sweet Safie.’ He sat up much longer, conversing with his father; and, by the frequent repetition of her name, I conjectured that their lovely guest was the subject of their conversation. I ardently desired to understand them, and bent every faculty towards that purpose, but found it utterly impossible.",
+     "loc": "第 13 章 · 363 · 先定位原文再独立生成",
+     "n": "当他们分别时，费利克斯吻了陌生人的手并称其为“甜美的萨菲”。这一举动表明他对萨菲怀有尊敬与情感，暗示其身份特殊。吻手是当时西方社会对女性或尊贵客人的礼节性表达，此处强化了萨菲的“美丽”与“被珍视”地位。费利克斯的称呼“sweet Safie”也暗示他已将她视为亲近之人。但原文未说明为何他如此称呼她，也未解释萨菲为何会出现在此夜，其身份与背景仍属未知。",
+     "role": "原文",
+     "match": "When they separated, Felix kissed the hand of the stranger, and said, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　甜美的萨菲 / 美丽 / 被珍视"
+    },
+    {
+     "t": "第 13 章 · 364 “The next mornin",
+     "e": "“The next morning Felix went out to his work; and, after the usual occupations of Agatha were finished, the Arabian sat at the feet of the old man, and, taking his guitar, played some airs so entrancingly beautiful that they at once drew tears of sorrow and delight from my eyes. She sang, and her voice flowed in a rich cadence, swelling or dying away, like a nightingale of the woods.",
+     "loc": "第 13 章 · 364 · 先定位原文再独立生成",
+     "n": "次日清晨，费利克斯出门工作，阿加莎完成日常事务后，阿拉伯女子坐于老人脚边，拨动吉他，奏出令人心醉神迷的曲调，引得“我”泪眼朦胧。此处“the usual occupations of Agatha”明示其日常活动已结束，为后文音乐表演铺垫时间与场景。但未说明“我”为何在场，亦未交代阿加莎与老人关系，此为原文未解之点。",
+     "role": "原文",
+     "match": "“The next morning Felix went out to his work; and, after the usual occ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 13 章 · 365 “When she had fi",
+     "e": "“When she had finished, she gave the guitar to Agatha, who at first declined it. She played a simple air, and her voice accompanied it in sweet accents, but unlike the wondrous strain of the stranger. The old man appeared enraptured, and said some words, which Agatha endeavoured to explain to Safie, and by which he appeared to wish to express that she bestowed on him the greatest delight by her music.",
+     "loc": "第 13 章 · 365 · 先定位原文再独立生成",
+     "n": "当她演奏完毕后，将吉他递给阿加莎，后者起初推辞。这一动作暗示音乐传递的仪式性，也体现阿加莎对乐器的陌生或谦逊。推辞后她仍演奏，说明音乐本身具有不可抗拒的感染力。老者陶醉反应强化了音乐的魔力，但未说明为何阿加莎最终接受吉他，也未解释她为何选择演奏而非拒绝，这构成原文未解的动机问题。",
+     "role": "原文",
+     "match": "“When she had finished, she gave the guitar to Agatha, who at first de",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 13 章 · 366 Safie was always",
+     "e": "“The days now passed as peaceably as before, with the sole alteration that joy had taken place of sadness in the countenances of my friends. Safie was always gay and happy; she and I improved rapidly in the knowledge of language, so that in two months I began to comprehend most of the words uttered by my protectors.",
+     "loc": "第 13 章 · 366 · 先定位原文再独立生成",
+     "n": "Safie 的情绪状态持续积极，与叙述者形成对比，暗示环境或关系已改善。两人语言能力提升迅速，说明学习条件优越或动机强烈。此句明示学习成果与情绪状态并行，但未解释为何 Safie 的快乐与语言进步直接相关，也未说明“保护者”如何影响学习效率，这仍是原文未解答的细节。",
+     "role": "原文",
+     "match": "Safie was always gay and happy; she and I improved rapidly in the know",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　保护者"
+    },
+    {
+     "t": "第 13 章 · 367 “In the meanwhil",
+     "e": "“In the meanwhile also the black ground was covered with herbage, and the green banks interspersed with innumerable flowers, sweet to the scent and the eyes, stars of pale radiance among the moonlight woods; the sun became warmer, the nights clear and balmy; and my nocturnal rambles were an extreme pleasure to me, although they were considerably shortened by the late setting and early rising of the sun; for I never ventured abroad during daylight, fearful of meeting with the same treatment I had formerly endured in the first village which I entered.",
+     "loc": "第 13 章 · 367 · 先定位原文再独立生成",
+     "n": "该句描述环境转变：黑土被草覆盖，暗示土地恢复生机，与前文“荒芜”形成对比。此短语强调自然复苏，为后文“花香、月林、温暖日月”铺垫视觉与感官愉悦。明示自然状态改善，但未说明“黑土”为何“黑”，亦未解释“草覆盖”是否人为或自然所致，此为原文未解决之具体问题。",
+     "role": "原文",
+     "match": "“In the meanwhile also the black ground was covered with herbage, and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　荒芜 / 花香、月林、温暖日月 / 黑土 / 草覆盖"
+    },
+    {
+     "t": "第 13 章 · 368 “My days were sp",
+     "e": "“My days were spent in close attention, that I might more speedily master the language; and I may boast that I improved more rapidly than the Arabian, who understood very little, and conversed in broken accents, whilst I comprehended and could imitate almost every word that was spoken.",
+     "loc": "第 13 章 · 368 · 先定位原文再独立生成",
+     "n": "该句明示“我日日专注学习，以更快掌握语言”，其“close attention”与“more speedily master”构成因果：专注是手段，提速掌握是目的。后文对比阿拉伯人“理解甚少、发音破碎”，反衬“我”模仿能力突出。未解决的问题：为何“我”能如此高效？是否因方法特殊或环境优势？原文未提供任何解释。",
+     "role": "原文",
+     "match": "“My days were spent in close attention, that I might more speedily mas",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我日日专注学习，以更快掌握语言 / 理解甚少、发音破碎"
+    },
+    {
+     "t": "第 13 章 · 369 “While I improve",
+     "e": "“While I improved in speech, I also learned the science of letters, as it was taught to the stranger; and this opened before me a wide field for wonder and delight.",
+     "loc": "第 13 章 · 369 · 先定位原文再独立生成",
+     "n": "“While I improved in speech, I also learned the science of letters, as”表明说话者在语言能力提升的同时，同步掌握了文字知识，且这种学习是通过“外人传授”的方式获得的。这暗示了知识来源的非本土性，也暗示了“科学”一词在此语境中指系统化文字技能。该句未说明“外人”具体是谁，也未解释“科学”如何与“speech”形成并列关系，这使我们无法判断学习路径是否具有文化冲突或转化性质。",
+     "role": "原文",
+     "match": "“While I improved in speech, I also learned the science of letters, as",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　外人传授 / 科学 / 外人 / 科学"
+    },
+    {
+     "t": "第 13 章 · 370 “The book from w",
+     "e": "“The book from which Felix instructed Safie was Volney’s Ruins of Empires. I should not have understood the purport of this book, had not Felix, in reading it, given very minute explanations. He had chosen this work, he said, because the declamatory style was framed in imitation of the eastern authors. Through this work I obtained a cursory knowledge of history, and a view of the several empires at present existing in the world; it gave me an insight into the manners, governments, and religions of the different nations of the earth. I heard of the slothful Asiatics; of the stupendous genius and mental activity of the Grecians; of the wars and wonderful virtue of the early Romans—of their subsequent degenerating—of the decline of that mighty empire; of chivalry, Christianity, and kings. I heard of the discovery of the American hemisphere, and wept with Safie over the hapless fate of its original inhabitants.",
+     "loc": "第 13 章 · 370 · 先定位原文再独立生成",
+     "n": "该句明示弗里西安选择《帝国的废墟》作为教材，目的是让萨菲接受历史与文明知识。此书风格模仿东方作家，使萨菲得以粗略了解世界各帝国、宗教与风俗。该书内容涵盖亚洲惰性、希腊智慧、罗马兴衰、骑士精神与美洲发现等，间接说明弗里西安教育方式的系统性。但原文未解释为何他选此书而非其他，亦未说明萨菲是否真正吸收了这些知识。",
+     "role": "原文",
+     "match": "“The book from which Felix instructed Safie was Volney’s Ruins of Empi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 13 章 · 371 For a long time ",
+     "e": "“These wonderful narrations inspired me with strange feelings. Was man, indeed, at once so powerful, so virtuous and magnificent, yet so vicious and base? He appeared at one time a mere scion of the evil principle, and at another as all that can be conceived of noble and godlike. To be a great and virtuous man appeared the highest honour that can befall a sensitive being; to be base and vicious, as many on record have been, appeared the lowest degradation, a condition more abject than that of the blind mole or harmless worm. For a long time I could not conceive how one man could go forth to murder his fellow, or even why there were laws and governments; but when I heard details of vice and bloodshed, my wonder ceased, and I turned away with disgust and loathing.",
+     "loc": "第 13 章 · 371 · 先定位原文再独立生成",
+     "n": "作者曾长期无法理解，为何有人会主动去杀害同伴，这反映出他对人性中极端暴力的困惑。此句与前文“人既可崇高亦可卑劣”的矛盾感相呼应，暗示其认知转变：从哲学思辨转向现实厌恶。但原文未解释作者最终如何“理解”或“接受”这种暴力行为，也未说明其道德立场是否因此动摇。",
+     "role": "原文",
+     "match": "For a long time I could not conceive how one man could go forth to mur",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　人既可崇高亦可卑劣 / 理解 / 接受"
+    },
+    {
+     "t": "第 13 章 · 372 While I listened",
+     "e": "“Every conversation of the cottagers now opened new wonders to me. While I listened to the instructions which Felix bestowed upon the Arabian, the strange system of human society was explained to me. I heard of the division of property, of immense wealth and squalid poverty; of rank, descent, and noble blood.",
+     "loc": "第 13 章 · 372 · 先定位原文再独立生成",
+     "n": "我倾听费利克斯向阿拉伯人下达指令时，目睹了人类社会的奇异结构。此场景通过具体对话揭示社会分层，如财产分配、贫富悬殊、贵族血统等概念。短语“While I listened...”是观察窗口，将抽象制度具象化于互动中。但原文未解释费利克斯为何如此安排，也未说明阿拉伯人是否理解这些指令，其社会角色与动机仍存疑。",
+     "role": "原文",
+     "match": "While I listened to the instructions which Felix bestowed upon the Ara",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　While I listened..."
+    },
+    {
+     "t": "第 13 章 · 373 Was I then a mon",
+     "e": "“The words induced me to turn towards myself. I learned that the possessions most esteemed by your fellow-creatures were high and unsullied descent united with riches. A man might be respected with only one of these advantages; but, without either, he was considered, except in very rare instances, as a vagabond and a slave, doomed to waste his powers for the profits of the chosen few! And what was I? Of my creation and creator I was absolutely ignorant; but I knew that I possessed no money, no friends, no kind of property. I was, besides, endued with a figure hideously deformed and loathsome; I was not even of the same nature as man. I was more agile than they, and could subsist upon coarser diet; I bore the extremes of heat and cold with less injury to my frame; my stature far exceeded theirs. When I looked around, I saw and heard of none like me. Was I then a monster, a blot upon the earth, from which all men fled, and whom all men disowned?",
+     "loc": "第 13 章 · 373 · 先定位原文再独立生成",
+     "n": "该句是主角在自我认知后的质问，直指社会对“非人者”的排斥。前文已铺陈其无财无友、形貌可怖、生理异于常人，此句以“怪物”“污点”强化其被驱逐的处境。短语“from which all men fled”与前文“vagabond and slave”形成递进，强调社会排斥的彻底性。但原文未解释“为何人类如此恐惧”，也未说明主角是否被误解或主动被排斥，此问题尚待解答。",
+     "role": "原文",
+     "match": "Was I then a monster, a blot upon the earth, from which all men fled, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　非人者 / 怪物 / 污点 / vagabond and slave / 为何人类如此恐惧"
+    },
+    {
+     "t": "第 13 章 · 374 “I cannot descri",
+     "e": "“I cannot describe to you the agony that these reflections inflicted upon me: I tried to dispel them, but sorrow only increased with knowledge. Oh, that I had for ever remained in my native wood, nor known nor felt beyond the sensations of hunger, thirst, and heat!",
+     "loc": "第 13 章 · 374 · 先定位原文再独立生成",
+     "n": "该句明示作者因沉思而承受剧烈痛苦，且这种痛苦无法言喻。短语“inflicted upon me”表明痛苦是外部反思施加于内心的，非主动产生。与后文“sorrow only increased with knowledge”呼应，说明痛苦源于认知深化。未解决的问题：为何“反思”本身会引发如此剧烈痛苦？是否因认知颠覆了原有生存状态？",
+     "role": "原文",
+     "match": "“I cannot describe to you the agony that these reflections inflicted u",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　反思"
+    },
+    {
+     "t": "第 13 章 · 375 The mild exhorta",
+     "e": "“Of what a strange nature is knowledge! It clings to the mind, when it has once seized on it, like a lichen on the rock. I wished sometimes to shake off all thought and feeling; but I learned that there was but one means to overcome the sensation of pain, and that was death—a state which I feared yet did not understand. I admired virtue and good feelings, and loved the gentle manners and amiable qualities of my cottagers; but I was shut out from intercourse with them, except through means which I obtained by stealth, when I was unseen and unknown, and which rather increased than satisfied the desire I had of becoming one among my fellows. The gentle words of Agatha, and the animated smiles of the charming Arabian, were not for me. The mild exhortations of the old man, and the lively conversation of the loved Felix, were not for me. Miserable, unhappy wretch!",
+     "loc": "第 13 章 · 375 · 先定位原文再独立生成",
+     "n": "该短语描述主角对老者温和劝诫与费利克斯活泼交谈的排斥，暗示其内心隔绝与社交渴望的矛盾。他虽向往这些正面互动，却因身份隐匿而无法真正参与，强化其“被排斥”的处境。原文未解决的问题是：为何他明知这些交流“非为我”，仍持续渴望融入？这是否源于深层心理需求，或仅是表面的社交饥渴？",
+     "role": "原文",
+     "match": "The mild exhortations of the old man, and the lively conversation of t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被排斥 / 非为我"
+    },
+    {
+     "t": "第 13 章 · 376 rge; how the min",
+     "e": "“Other lessons were impressed upon me even more deeply. I heard of the difference of sexes; and the birth and growth of children; how the father doated on the smiles of the infant, and the lively sallies of the older child; how all the life and cares of the mother were wrapped up in the precious charge; how the mind of youth expanded and gained knowledge; of brother, sister, and all the various relationships which bind one human being to another in mutual bonds.",
+     "loc": "第 13 章 · 376 · 先定位原文再独立生成",
+     "n": "该段落描述青年心智如何扩展并获取知识，同时提及兄弟姐妹等社会关系。短语“the mind of youth expanded and gained knowledge”强调成长过程中认知能力的自然发展，与前文“birth and growth of children”形成递进，体现生命阶段的连续性。后接“of brother, sister”则转向人际关系，暗示社会纽带对个体成长的支撑作用。但原文未说明这些关系如何具体影响认知发展，也未解释“expanded”是否指生理或心理层面。",
+     "role": "原文",
+     "match": "rge; how the mind of youth expanded and gained knowledge; of brother, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 13 章 · 377 “But where were ",
+     "e": "“But where were my friends and relations? No father had watched my infant days, no mother had blessed me with smiles and caresses; or if they had, all my past life was now a blot, a blind vacancy in which I distinguished nothing. From my earliest remembrance I had been as I then was in height and proportion. I had never yet seen a being resembling me, or who claimed any intercourse with me. What was I? The question again recurred, to be answered only with groans.",
+     "loc": "第 13 章 · 377 · 先定位原文再独立生成",
+     "n": "“但我的朋友和亲人在哪里？”这一句明示了叙述者对亲情与社会联结的缺失感。它承接前文对童年无父母抚育的描述，强化了“空白”与“隔绝”的心理状态。此句与后文“我从未见过与我相似的生物”形成因果：因无归属，故无认同。但原文未解释为何叙述者在无亲人陪伴下仍能形成“我”的自我认知，这构成一个未解的心理矛盾。",
+     "role": "原文",
+     "match": "“But where were my friends and relations?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　但我的朋友和亲人在哪里？ / 空白 / 隔绝 / 我从未见过与我相似的生物"
+    },
+    {
+     "t": "第 13 章 · 378 “I will soon exp",
+     "e": "“I will soon explain to what these feelings tended; but allow me now to return to the cottagers, whose story excited in me such various feelings of indignation, delight, and wonder, but which all terminated in additional love and reverence for my protectors (for so I loved, in an innocent, half painful self-deceit, to call them).”",
+     "loc": "第 13 章 · 378 · 先定位原文再独立生成",
+     "n": "作者先预告将解释这些情绪的归宿，但此刻先回归对小屋居民的描写。此句承接前文对情感的复杂反应——愤怒、喜悦、惊奇——并强调这些情绪最终统一为对保护者的爱与敬意。作者称其为“自我欺骗”，暗示情感认知的不自觉性。未解问题：为何作者选择“自我欺骗”这一措辞，是否暗示其情感认知存在矛盾？",
+     "role": "原文",
+     "match": "“I will soon explain to what these feelings tended; but allow me now t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自我欺骗 / 自我欺骗"
+    },
+    {
+     "t": "第 14 章 · 380 SOME TIME ELAPSE",
+     "e": "SOME TIME ELAPSED BEFORE I learned the history of my friends. It was one which could not fail to impress itself deeply on my mind, unfolding as it did a number of circumstances, each interesting and wonderful to one so utterly inexperienced as I was.",
+     "loc": "第 14 章 · 380 · 先定位原文再独立生成",
+     "n": "该句表明叙述者在一段时间后才得知朋友的过往，暗示此前他对此一无所知。此短语为全段设定了时间与认知上的延迟，为后文“令人印象深刻”的历史铺垫了认知落差。它与“utterly inexperienced”形成因果：无知导致后来的震撼。未解决的问题是：为何叙述者如此晚才得知朋友历史？是否有外部因素或主观原因？",
+     "role": "原文",
+     "match": "SOME TIME ELAPSED BEFORE I learned the history of my friends.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　令人印象深刻"
+    },
+    {
+     "t": "第 14 章 · 381 He was descended",
+     "e": "“The name of the old man was De Lacey. He was descended from a good family in France, where he had lived for many years in affluence, respected by his superiors and beloved by his equals. His son was bred in the service of his country; and Agatha had ranked with ladies of the highest distinction. A few months before my arrival they had lived in a large and luxurious city called Paris, surrounded by friends, and possessed of every enjoyment which virtue, refinement of intellect, or taste, accompanied by a moderate fortune, could afford.",
+     "loc": "第 14 章 · 381 · 先定位原文再独立生成",
+     "n": "德莱斯先生出身法国名门，曾在当地长期生活，享有社会尊重与同辈爱戴。此句明示其家族背景与社会地位，暗示其过往生活稳定体面。与后文“巴黎奢华生活”形成因果衔接，说明其社会资源支撑了后续的优渥处境。但原文未说明他为何离开法国，亦未交代其家族在法国的衰落或迁徙动因，此为未解之点。",
+     "role": "原文",
+     "match": "He was descended from a good family in France, where he had lived for ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　巴黎奢华生活"
+    },
+    {
+     "t": "第 14 章 · 382 “The father of S",
+     "e": "“The father of Safie had been the cause of their ruin. He was a Turkish merchant, and had inhabited Paris for many years, when, for some reason which I could not learn, he became obnoxious to the government. He was seized and cast into prison the very day that Safie arrived from Constantinople to join him. He was tried and condemned to death. The injustice of his sentence was very flagrant; all Paris was indignant; and it was judged that his religion and wealth, rather than the crime alleged against him, had been the cause of his condemnation.",
+     "loc": "第 14 章 · 382 · 先定位原文再独立生成",
+     "n": "该句明示萨菲之父是导致“他们”毁灭的根源。结合后文可知，“他们”指萨菲与父亲，其父因宗教与财富被政府迫害，萨菲抵达巴黎当日即遭父亲入狱，暗示她命运与父亲直接相连。此句强调父亲行为引发灾难，但未说明“他们”具体如何“毁灭”，亦未解释萨菲是否知情或参与。原文未解决“毁灭”是否包含萨菲自身遭遇或情感创伤。",
+     "role": "原文",
+     "match": "“The father of Safie had been the cause of their ruin.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们 / 他们 / 他们 / 毁灭 / 毁灭"
+    },
+    {
+     "t": "第 14 章 · 383 “Felix had accid",
+     "e": "“Felix had accidentally been present at the trial; his horror and indignation were uncontrollable when he heard the decision of the court. He made, at that moment, a solemn vow to deliver him, and then looked around for the means. After many fruitless attempts to gain admittance to the prison, he found a strongly grated window in an unguarded part of the building which lighted the dungeon of the unfortunate Mahom etan; who, loaded with chains, waited in despair the execution of the barbarous sentence. Felix visited the grate at night, and made known to the prisoner his intentions in his favour. The Turk, amazed and delighted, endeavoured to kindle the zeal of his deliverer by promises of reward and wealth. Felix rejected his offers with contempt; yet when he saw the lovely Safie, who was allowed to visit her father, and who, by her gestures, expressed her lively gratitude, the youth could not help owning to his own mind that the captive possessed a treasure which would fully reward his toil and hazard.",
+     "loc": "第 14 章 · 383 · 先定位原文再独立生成",
+     "n": "Felix偶然在审判现场目睹判决，其震惊与愤怒无法抑制，直接触发他发誓要营救囚犯的动机。这一事件是后续行动的起点，其情绪反应与“偶然在场”形成因果链，使他从旁观者变为行动者。明示的是他情绪失控与誓言，暗示他可能因道德感或同情驱动。未解决的问题：为何他未在判决后立即行动，而是等待“许多徒劳尝试”后才找到机会？",
+     "role": "原文",
+     "match": "“Felix had accidentally been present at the trial; his horror and indi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　偶然在场 / 许多徒劳尝试"
+    },
+    {
+     "t": "第 14 章 · 384 “The Turk quickl",
+     "e": "“The Turk quickly perceived the impression that his daughter had made on the heart of Felix, and endeavoured to secure him more entirely in his interests by the promise of her hand in marriage, so soon as he should be conveyed to a place of safety. Felix was too delicate to accept this offer; yet he looked forward to the probability of the event as to the consummation of his happiness.",
+     "loc": "第 14 章 · 384 · 先定位原文再独立生成",
+     "n": "土耳其人迅速察觉女儿在他心上留下的印记，指他已因女儿产生情感。此感知促使他以婚约承诺巩固利益，暗示情感与政治目的交织。明示的是感知与行动的因果，猜测的是女儿是否主动或情感是否被利用。未解决的问题：为何他“迅速”察觉，是否因女儿行为明显或他刻意观察？",
+     "role": "原文",
+     "match": "“The Turk quickly perceived the impression that his daughter had made ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　迅速"
+    },
+    {
+     "t": "第 14 章 · 385 “During the ensu",
+     "e": "“During the ensuing days, while the preparations were going forward for the escape of the merchant, the zeal of Felix was warmed by several letters that he received from this lovely girl, who found means to express her thoughts in the language of her lover by the aid of an old man, a servant of her father, who understood French. She thanked him in the most ardent terms for his intended services towards her parent; and at the same time she gently deplored her own fate.",
+     "loc": "第 14 章 · 385 · 先定位原文再独立生成",
+     "n": "此句明示“随后几天”内，商人逃亡的准备工作正推进中，同时菲利克斯因收到少女来信而热情被激发。短语“going forward”表明行动处于进行时，暗示准备尚未完成，且与菲利克斯情绪变化形成并列因果。未明示的是：这些准备是否受少女通信影响，或是否已影响逃亡时机。",
+     "role": "原文",
+     "match": "“During the ensuing days, while the preparations were going forward fo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　随后几天"
+    },
+    {
+     "t": "第 14 章 · 386 “I have copies o",
+     "e": "“I have copies of these letters; for I found means, during my residence in the hovel, to procure the implements of writing; and the letters were often in the hands of Felix or Agatha. Before I depart, I will give them to you, they will prove the truth of my tale; but at present, as the sun is already far declined, I shall only have time to repeat the substance of them to you.",
+     "loc": "第 14 章 · 386 · 先定位原文再独立生成",
+     "n": "作者在居所期间设法获取了书写工具，并通过费利克斯或阿加莎之手接触到这些信件，因此能复制它们。此短语表明作者并非仅凭记忆叙述，而是有实证材料支撑其故事。复制信件将作为真相的佐证，但当前因日落临近，仅能概括内容。未解决的问题：作者如何在简陋居所中获得书写工具？是否暗示他人协助？",
+     "role": "原文",
+     "match": "“I have copies of these letters; for I found means, during my residenc",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 387 “Safie related t",
+     "e": "“Safie related that her mother was a Christian Arab, seized and made a slave by the Turks; recommended by her beauty, she had won the heart of the father of Safie, who married her. The young girl spoke in high and enthusiastic terms of her mother, who, born in freedom, spurned the bondage to which she was now reduced. She instructed her daughter in the tenets of her religion, and taught her to aspire to higher powers of intellect, and an independence of spirit, forbidden to the female followers of Mahomet. This lady died; but her lessons were indelibly impressed on the mind of Safie, who sickened at the prospect of again returning to Asia and being immured within the walls of a harem, allowed only to occupy herself with infantile amusements, ill suited to the temper of her soul, now accustomed to grand ideas and a noble emulation for virtue. The prospect of marrying a Christian, and remaining in a country where women were allowed to take a rank in society, was enchanting to her.",
+     "loc": "第 14 章 · 387 · 先定位原文再独立生成",
+     "n": "Safie叙述其母为被土耳其人掳掠的基督教阿拉伯女子，此事件构成她母亲命运转折点。该短语明示母亲身份与遭遇，暗示其母因美貌被掳后获土耳其人收养并嫁入家庭，为后文母亲教化女儿埋下伏笔。母亲自由出身与被迫为奴的对比，强化了Safie对压迫性东方社会的抗拒。原文未解决的问题是：母亲如何在被掳后仍能保持信仰并影响女儿？",
+     "role": "原文",
+     "match": "“Safie related that her mother was a Christian Arab, seized and made a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 388 “The day for the",
+     "e": "“The day for the execution of the Turk was fixed; but, on the night previous to it, he quitted his prison, and before morning was distant many leagues from Paris. Felix had procured passports in the name of his father, sister, and himself. He had previously communicated his plan to the former, who aided the deceit by quitting his house, under the pretence of a journey, and concealed himself, with his daughter, in an obscure part of Paris.",
+     "loc": "第 14 章 · 388 · 先定位原文再独立生成",
+     "n": "执行日期已定，但夜幕降临前，此人逃离监狱，晨光未现便已远遁数里。此句明示执行迫近，却突生变故，暗示计划周密。Felix伪造证件，父亲与妹妹配合藏匿，说明逃亡非偶然。未解之问：为何仅此一人逃脱？守卫与狱方是否知情？",
+     "role": "原文",
+     "match": "“The day for the execution of the Turk was fixed; but, on the night pr",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 389 “Felix conducted",
+     "e": "“Felix conducted the fugitives through France to Lyons, and across Mont Cenis to Leghorn, where the merchant had decided to wait a favourable opportunity of passing into some part of the Turkish dominions.",
+     "loc": "第 14 章 · 389 · 先定位原文再独立生成",
+     "n": "Felix带领逃亡者穿越法国抵达里昂，再经蒙岑尼山口抵达热那亚，此段路线体现其为逃亡者规划的陆路转移路径。蒙岑尼山口是阿尔卑斯山重要通道，暗示路线需穿越险峻地形，凸显行动之艰难。热那亚作为港口城市，为后续渡海进入奥斯曼领土做准备。未说明Felix如何获得通行许可或当地是否安全，亦未提及逃亡者具体身份与动机。",
+     "role": "原文",
+     "match": "“Felix conducted the fugitives through France to Lyons, and across Mon",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 390 “Safie resolved ",
+     "e": "“Safie resolved to remain with her father until the moment of his departure, before which time the Turk renewed his promise that she should be united to his deliverer; and Felix remained with them in expectation of that event; and in the meantime he enjoyed the society of the Arabian, who exhibited towards him the simplest and tenderest affection. They conversed with one another through the means of an interpreter, and sometimes with the interpretation of looks; and Safie sang to him the divine airs of her native country.",
+     "loc": "第 14 章 · 390 · 先定位原文再独立生成",
+     "n": "萨菲决定陪伴父亲直至他启程，此决定与土耳其人此前承诺她将与解救者结合形成时间上的张力。费利克斯则等待这一时刻，期间与阿拉伯人建立亲密关系，通过翻译或眼神交流沟通，萨菲还为他演唱故乡歌曲。此处“departure”是明确事件节点，但未说明父亲启程后萨菲是否仍会遵守承诺，亦未交代土耳其人承诺是否兑现，其真实性与后续发展仍存疑。",
+     "role": "原文",
+     "match": "“Safie resolved to remain with her father until the moment of his depa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 391 “The Turk allowe",
+     "e": "“The Turk allowed this intimacy to take place, and encouraged the hopes of the youthful lovers, while in his heart he had formed far other plans. He loathed the idea that his daughter should be united to a Christian; but he feared the resentment of Felix, if he should appear lukewarm; for he knew that he was still in the power of his deliverer, if he should choose to betray him to the Italian state which they inhabited. He revolved a thousand plans by which he should be enabled to prolong the deceit until it might be no longer necessary, and secretly to take his daughter with him when he departed. His plans were facilitated by the news which arrived from Paris.",
+     "loc": "第 14 章 · 391 · 先定位原文再独立生成",
+     "n": "该句表明土耳其人表面上默许并推动青年男女的亲密关系，实则暗中另有图谋。他虽厌恶女儿与基督徒结合，却因惧怕被救赎者菲利克斯报复而不敢揭穿。此“允许”与“鼓励”是其维持假象的策略，为后续私带女儿离境铺路。但原文未说明他为何在明知对方掌握其命运时仍选择纵容，亦未交代其“鼓励”的具体手段或心理动机。",
+     "role": "原文",
+     "match": "“The Turk allowed this intimacy to take place, and encouraged the hope",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　允许 / 鼓励 / 鼓励"
+    },
+    {
+     "t": "第 14 章 · 392 The plot of Feli",
+     "e": "“The government of France were greatly enraged at the escape of their victim, and spared no pains to detect and punish his deliverer. The plot of Felix was quickly discovered, and De Lacey and Agatha were thrown into prison. The news reached Felix, and roused him from his dream of pleasure. His blind and aged father, and his gentle sister, lay in a noisome dungeon, while he enjoyed the free air and the society of her whom he loved. This idea was torture to him. He quickly arranged with the Turks that if the latter should find a favourable opportunity for escape before Felix could return to Italy, Safie should remain as a boarder at a convent at Leghorn; and then, quitting the lovely Arabian, he hastened to Paris, and delivered himself up to the vengeance of the law, hoping to free De Lacey and Agatha by this proceeding.",
+     "loc": "第 14 章 · 392 · 先定位原文再独立生成",
+     "n": "法国政府因受害者逃脱而震怒，全力追查并惩罚救他的人。菲利克斯的阴谋很快被揭发，导致德莱斯和阿加莎被捕入狱。这一事件直接触发了菲利克斯的觉醒，他立即与土耳其人达成协议，安排若自己无法及时返回意大利，萨菲将被安置在热那亚修道院，以保其安全。此安排显示他优先考虑亲人处境，而非自身享乐。但原文未说明德莱斯与阿加莎为何被囚，也未交代菲利克斯如何确保萨菲安全抵达修道院。",
+     "role": "原文",
+     "match": "The plot of Felix was quickly discovered, and De Lacey and Agatha were",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 393 They remained co",
+     "e": "“He did not succeed. They remained confined for five months before the trial took place; the result of which deprived them of their fortune, and condemned them to a perpetual exile from their native country.",
+     "loc": "第 14 章 · 393 · 先定位原文再独立生成",
+     "n": "他们被监禁五个月，直至审判开始；这一延迟直接导致审判结果更糟——财产被剥夺，被迫流放。此处“remained confined”是明示状态，与“before the trial took place”构成时间因果链，暗示司法程序拖延加剧了后果。但原文未说明为何监禁期如此之长，也未解释审判为何如此严苛，这些是未解决的细节。",
+     "role": "原文",
+     "match": "They remained confined for five months before the trial took place; th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 394 Felix soon learn",
+     "e": "“They found a miserable asylum in the cottage in Germany where I discovered them. Felix soon learned that the treacherous Turk, for whom he and his family endured such unheard-of oppression, on discovering that his deliverer was thus reduced to poverty and ruin, became a traitor to good feeling and honour, and had quitted Italy with his daughter, insultingly sending Felix a pittance of money, to aid him, as he said, in some plan of future maintenance.",
+     "loc": "第 14 章 · 394 · 先定位原文再独立生成",
+     "n": "Felix迅速得知，那个曾对他及其家人施加残酷压迫的背叛者——土耳其人，在发现救他的人如今穷困潦倒后，竟背信弃义，携女儿离开意大利，并轻蔑地寄来少量钱款，声称用于未来谋生。此处“for whom he and his family endured such unheard-of oppression”明确点出土耳其人是压迫者，而Felix是受害者，其“soon learned”表明认知转折，暗示后续情感或行动变化。未解决的问题：为何Felix未立即报复或追索？",
+     "role": "原文",
+     "match": "Felix soon learned that the treacherous Turk, for whom he and his fami",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 395 “Such were the e",
+     "e": "“Such were the events that preyed on the heart of Felix, and rendered him, when I first saw him, the most miserable of his family. He could have endured poverty; and while this distress had been the meed of his virtue, he gloried in it: but the ingratitude of the Turk, and the loss of his beloved Safie, were misfortunes more bitter and irreparable. The arrival of the Arabian now infused new life into his soul.",
+     "loc": "第 14 章 · 395 · 先定位原文再独立生成",
+     "n": "这些事件折磨着费利克斯的心，使他在我初次见到他时成为家中最悲惨的人。此处“rendered”表明前述苦难直接导致他当前的惨状，强调因果关系。前文提到贫困他尚能忍受，但土耳其人的忘恩与萨菲的失去则彻底击垮他。此短语连接了情感冲击与外在表现，但未说明“我”为何在特定时刻观察到他，也未解释“最悲惨”是否仅因情感或社会地位。",
+     "role": "原文",
+     "match": "“Such were the events that preyed on the heart of Felix, and rendered ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最悲惨"
+    },
+    {
+     "t": "第 14 章 · 396 “When the news r",
+     "e": "“When the news reached Leghorn that Felix was deprived of his wealth and rank, the merchant commanded his daughter to think no more of her lover, but to prepare to return to her native country. The generous nature of Safie was outraged by this command; she attempted to expostulate with her father, but he left her angrily, reiterating his tyrannical mandate.",
+     "loc": "第 14 章 · 396 · 先定位原文再独立生成",
+     "n": "当消息传到热那亚时，父亲得知菲利克斯被剥夺财产与地位，立即命令女儿放弃恋人、准备回国。此句明示事件触发点——外部消息（菲利克斯失势）引发父亲的决策。该短语与后文女儿的反抗形成因果：父亲的命令直接激怒了萨菲，导致冲突升级。未解决的问题：为何父亲对菲利克斯的遭遇如此敏感？是否与过往恩怨有关？",
+     "role": "原文",
+     "match": "“When the news reached Leghorn that Felix was deprived of his wealth a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 397 “A few days afte",
+     "e": "“A few days after, the Turk entered his daughter’s apartment, and told her hastily that he had reason to believe that his residence at Leghorn had been divulged, and that he should speedily be delivered up to the French government; he had, consequently, hired a vessel to convey him to Constantinople, for which city he should sail in a few hours. He intended to leave his daughter under the care of a confidential servant, to follow at her leisure with the greater part of his property, which had not yet arrived at Leghorn.",
+     "loc": "第 14 章 · 397 · 先定位原文再独立生成",
+     "n": "几天后，这位土耳其人进入女儿的公寓，迅速告知她自己在里窝那的住所可能已被泄露，即将被法国政府逮捕，因此已租船前往君士坦丁堡，数小时后启程。他计划将女儿托付给一名可靠仆人照看，自己则稍后携大部分未抵达的财产跟随。此段明示其紧急行动与财产安排，暗示他对女儿的依赖与对局势的掌控力。但未说明女儿对此反应如何，也未交代仆人是否已知悉安排。",
+     "role": "原文",
+     "match": "“A few days after, the Turk entered his daughter’s apartment, and told",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 398 Taking with her ",
+     "e": "“When alone, Safie resolved in her own mind the plan of conduct that it would become her to pursue in this emergency. A residence in Turkey was abhorrent to her; her religion and her feelings were alike adverse to it. By some papers of her father, which fell into her hands, she heard of the exile of her lover, and learnt the name of the spot where he then resided. She hesitated some time, but at length she formed her determination. Taking with her some jewels that belonged to her, and a sum of money, she quitted Italy with an attendant, a native of Leghorn, but who understood the common language of Turkey, and departed for Germany.",
+     "loc": "第 14 章 · 398 · 先定位原文再独立生成",
+     "n": "萨菲在决定前往德国前，携带了属于自己的珠宝和一笔钱财，这表明她并非仓促逃离，而是有计划地准备物资，以确保旅途安全与生活所需。此举与她对土耳其的排斥形成对比，凸显其行动的自主性与务实性。但原文未说明这些财物是否足以支撑她在德国的生存，也未交代她如何获取资金或珠宝的来源，属于未解细节。",
+     "role": "原文",
+     "match": "Taking with her some jewels that belonged to her, and a sum of money, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 14 章 · 399 The Italian had ",
+     "e": "“She arrived in safety at a town about twenty leagues from the cottage of De Lacey, when her attendant fell dangerously ill. Safie nursed her with the most devoted affection; but the poor girl died, and the Arabian was left alone, unacquainted with the language of the country, and utterly ignorant of the customs of the world. She fell, however, into good hands. The Italian had mentioned the name of the spot for which they were bound; and, after her death, the woman of the house in which they had lived took care that Safie should arrive in safety at the cottage of her lover.”",
+     "loc": "第 14 章 · 399 · 先定位原文再独立生成",
+     "n": "意大利人曾提及他们所前往之地的名称，这一信息使 Safie 在同伴去世后仍能被妥善安排抵达德莱西的农舍。该短语是关键转折点，它解释了为何 Safie 能在语言不通、孤身无依的情况下被安全送达目的地。但原文未说明意大利人如何传递此信息，也未交代该女子是否主动或被动地执行了这一安排。",
+     "role": "原文",
+     "match": "The Italian had mentioned the name of the spot for which they were bou",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": 64,
+ "text": "Such is my journal of what relates to this strange occurrence up to the present day. The stranger has gradually improved in health, but is very silent, and appears uneasy when any one except myself enters his cabin. Yet his manners are so conciliating and gentle that the sailors are all interested in him, although they have had very little communication with him. For my own part, I begin to love him as a brother; and his constant and deep grief fills me with sympathy and compassion. He must have been a noble creature in his better days, being even now in wreck so attractive and amiable.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "69",
+   593
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "conciliating",
+  "attractive",
+  "relates",
+  "uneasy"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ],
+  [
+   84,
+   215
+  ],
+  [
+   215,
+   365
+  ],
+  [
+   365,
+   487
+  ],
+  [
+   487,
+   593
+  ]
+ ],
+ "center": [
+  84,
+  215
+ ],
+ "quote": " The stranger has gradually improved in health, but is very silent, and appears uneasy when any one except myself enters his cabin.",
+ "contrast": " He must have been a noble creature in his better days, being even now in wreck so attractive and amiable.",
+ "previous": 0.7382205128669739,
+ "link": 27,
+ "similarity": 0.7586,
+ "note": "延续上段，线索「but」。跨章 27，共词 noble, silent, sympathy, gentle。",
+ "ask": "结合「conciliating」，行动改变了谁的处境？",
+ "interpretation": "该段落明示“陌生人健康渐愈”，但“非常沉默”暗示其心理状态未恢复，与“健康改善”形成矛盾。沉默与“对非我之人进入其舱室的不安”相辅，暗示其社交回避源于创伤或戒备。健康改善与“深沉悲伤”并存，说明生理恢复未消除精神负担。原文未解释沉默是否因语言障碍、文化隔阂或心理创伤，亦未说明“悲伤”是否与“沉船”直接相关。",
+ "anchor": "The stranger has gradually improved in health, but is very silent, and",
+ "offset": 85,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 235,
+  "total_tokens": 344,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "陌生人健康渐愈",
+  "非常沉默",
+  "健康改善",
+  "对非我之人进入其舱室的不安",
+  "深沉悲伤",
+  "悲伤",
+  "沉船"
+ ]
+}

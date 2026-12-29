@@ -1,0 +1,56 @@
+{
+ "id": 856,
+ "text": "Captain Nemo said nothing, but signed to me to follow him into the large saloon. The Nautilus sank several yards below the waves, and the panels were opened.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "49",
+   157
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "signed",
+  "sank",
+  "panels",
+  "below"
+ ],
+ "spans": [
+  [
+   0,
+   80
+  ],
+  [
+   80,
+   157
+  ]
+ ],
+ "center": [
+  0,
+  80
+ ],
+ "quote": "Captain Nemo said nothing, but signed to me to follow him into the large saloon.",
+ "contrast": " The Nautilus sank several yards below the waves, and the panels were opened.",
+ "previous": 0.38451820611953735,
+ "link": 2106,
+ "similarity": 0.8228,
+ "note": "邻段对照，线索「but」。跨章 2106，共词 sank, yards, nemo, nautilus。",
+ "ask": "结合「signed」，答复改变了先前哪项要求？",
+ "interpretation": "尼莫船长未言一词，仅以手势示意我跟随他进入大客厅。此时鹦鹉螺号下沉数码，舱壁随之开启。此动作暗示船长掌控环境，且“sign”是其非语言沟通方式，体现其权威与神秘。未解问题：为何此时下沉并开启舱门？是否为预设程序或突发操作？",
+ "anchor": "Captain Nemo said nothing, but signed to me to follow him into the lar",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 151,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

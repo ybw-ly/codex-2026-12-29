@@ -1,0 +1,70 @@
+{
+ "id": 472,
+ "text": "“As I fixed my eyes on the child, I saw something glittering on his breast. I took it; it was a portrait of a most lovely woman. In spite of my malignity, it softened and attracted me. For a few moments I gazed with delight on her dark eyes, fringed by deep lashes, and her lovely lips; but presently my rage returned: I remembered that I was for ever deprived of the delights that such beautiful creatures could bestow; and that she whose resemblance I contemplated would, in regarding me, have changed that air of divine benignity to one expressive of disgust and affright.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "34",
+   575
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "lovely",
+  "fringed",
+  "lashes",
+  "resemblance"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ],
+  [
+   75,
+   128
+  ],
+  [
+   128,
+   184
+  ],
+  [
+   184,
+   429
+  ],
+  [
+   429,
+   575
+  ]
+ ],
+ "center": [
+  429,
+  575
+ ],
+ "quote": " she whose resemblance I contemplated would, in regarding me, have changed that air of divine benignity to one expressive of disgust and affright.",
+ "contrast": " For a few moments I gazed with delight on her dark eyes, fringed by deep lashes, and her lovely lips; but presently my rage returned: I remembered that I was for ever deprived of the delights that such beautiful creatures could bestow; and that",
+ "previous": 0.4697549045085907,
+ "link": 89,
+ "similarity": 0.7409,
+ "note": "邻段对照，线索「but」。跨章 89，共词 attracted, expressive, lips, eyes。",
+ "ask": "结合「lovely」，观察者看不到什么？",
+ "interpretation": "该句描述“我”注视的女子画像，若被真实面对，“我”将引发她的厌恶与恐惧。此句与前文“我”的暴怒形成因果：因“我”被剥夺感官享受，故对美之物产生报复性敌意。此处“she whose resemblance I contemplated”是“我”所凝视之像的实体化，暗示“我”将画像拟人化。未解问题：为何“我”仅凭想象便预判她会“改变表情”？是否基于“我”对自身外貌的恐惧？",
+ "anchor": "she whose resemblance I contemplated would, in regarding me, have chan",
+ "offset": 430,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 238,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "改变表情"
+ ]
+}

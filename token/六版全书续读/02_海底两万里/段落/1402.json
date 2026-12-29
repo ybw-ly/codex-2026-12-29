@@ -1,0 +1,58 @@
+{
+ "id": 1402,
+ "text": "What charming hours I passed thus at the window of the saloon! What new specimens of submarine flora and fauna did I admire under the brightness of our electric lantern!",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "25",
+   169
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "fauna",
+  "admire",
+  "flora",
+  "window"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   169
+  ]
+ ],
+ "center": [
+  62,
+  169
+ ],
+ "quote": " What new specimens of submarine flora and fauna did I admire under the brightness of our electric lantern!",
+ "contrast": "What charming hours I passed thus at the window of the saloon!",
+ "previous": 0.6328775882720947,
+ "link": 1116,
+ "similarity": 0.706,
+ "note": "邻段对照。跨章 1116，共词 electric, saloon。",
+ "ask": "结合「fauna」，观察者看不到什么？",
+ "interpretation": "作者在窗边观察水下景象，惊叹于新发现的海洋动植物。短语“what new specimens of submarine flora and fauna”强调视觉发现的丰富性与新鲜感，与“under the brightness of our electric lantern”形成因果：灯光照亮水下世界，使观察成为可能。但原文未说明这些生物是否真实存在，或灯光是否足以还原自然状态，这一技术细节尚存疑问。",
+ "anchor": "What new specimens of submarine flora and fauna did I admire under the",
+ "offset": 63,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 146,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what new specimens of submarine flora and fauna"
+ ]
+}

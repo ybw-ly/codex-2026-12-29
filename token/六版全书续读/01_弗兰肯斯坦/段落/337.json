@@ -1,0 +1,72 @@
+{
+ "id": 337,
+ "text": "I LAY ON MY straw, but I could not sleep. I thought of the occurrences of the day. What chiefly struck me was the gentle manners of these people; and I longed to join them, but dared not. I remembered too well the treatment I had suffered the night before from the barbarous villagers, and resolved, whatever course of conduct I might hereafter think it right to pursue, that for the present I would remain quietly in my hovel, watching, and endeavouring to discover the motives which influenced their actions.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "2",
+   510
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "hereafter",
+  "quietly",
+  "influenced",
+  "barbarous"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   82
+  ],
+  [
+   82,
+   187
+  ],
+  [
+   187,
+   432
+  ],
+  [
+   432,
+   510
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "I LAY ON MY straw, but I could not sleep.",
+ "contrast": "hing, and endeavouring to discover the motives which influenced their actions.",
+ "previous": 0.49749600887298584,
+ "link": 128,
+ "similarity": 0.7899,
+ "note": "邻段对照，线索「but」。跨章 128，共词 sleep, manners, night。",
+ "ask": "结合「hereafter」，行动改变了谁的处境？",
+ "interpretation": "作者躺在草垫上却无法入睡，这一状态暗示其内心活动强烈，与外在静止形成对比。此句为段落起点，引出对白日所见“温和举止”的反思，也与后文“不敢加入”“回忆前夜遭遇”形成心理过渡。明示其失眠源于思绪纷扰，但未说明具体是何种情绪驱动（如恐惧、好奇或愧疚），此为原文未解之点。",
+ "anchor": "I LAY ON MY straw, but I could not sleep.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 221,
+  "total_tokens": 319,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "温和举止",
+  "不敢加入",
+  "回忆前夜遭遇"
+ ]
+}

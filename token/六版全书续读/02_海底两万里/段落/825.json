@@ -1,0 +1,49 @@
+{
+ "id": 825,
+ "text": "“Yes, professor,” said the captain.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "18",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "professor"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  35
+ ],
+ "quote": "“Yes, professor,” said the captain.",
+ "contrast": "",
+ "previous": 0.4052405059337616,
+ "link": 1922,
+ "similarity": 0.749,
+ "note": "邻段对照。跨章 1922，向量相近，未命中共词。",
+ "ask": "结合「professor」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是船长对教授的回应，表明他服从或认可教授的指令。短语结构简洁，通过直接引语突出对话的即时性与权威关系。其中“professor”暗示教授拥有某种权威地位，“said the captain”则明确角色分工。未说明教授具体说了什么，也未交代船长为何如此回应，因此无法判断其动机或上下文情境。",
+ "anchor": "“Yes, professor,” said the captain.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 116,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

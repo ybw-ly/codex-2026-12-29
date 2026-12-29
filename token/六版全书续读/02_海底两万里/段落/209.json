@@ -1,0 +1,68 @@
+{
+ "id": 209,
+ "text": "Every eye was turned toward the point indicated. There, a mile and a half from the frigate, a long blackish body emerged a yard above the waves. Its tail, violently agitated, produced a considerable eddy. Never did a caudal appendage beat the sea with such violence. An immense track, of a dazzling whiteness, marked the passage of the animal, and described a long curve.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "34",
+   371
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "appendage",
+  "eddy",
+  "caudal",
+  "described"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   144
+  ],
+  [
+   144,
+   204
+  ],
+  [
+   204,
+   266
+  ],
+  [
+   266,
+   371
+  ]
+ ],
+ "center": [
+  144,
+  204
+ ],
+ "quote": " Its tail, violently agitated, produced a considerable eddy.",
+ "contrast": " There, a mile and a half from the frigate, a long blackish body emerged a yard above the waves.",
+ "previous": 0.6268990635871887,
+ "link": 1929,
+ "similarity": 0.7895,
+ "note": "邻段对照。跨章 1929，共词 violence, long, produced, body。",
+ "ask": "结合「appendage」，行动改变了谁的处境？",
+ "interpretation": "该句描述鲸鱼尾鳍剧烈摆动时搅动海水，形成明显涡流，强调动作强度与视觉冲击。短语“violently agitated”与“considerable eddy”构成因果关系，说明尾鳍动作幅度大、能量强，导致水流紊乱。此细节与前文“emerged a yard above the waves”呼应，凸显其体型与动态。未解决的问题：为何尾鳍如此剧烈摆动？是否为加速或转向？原文未解释动机。",
+ "anchor": "Its tail, violently agitated, produced a considerable eddy.",
+ "offset": 145,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 198,
+  "total_tokens": 304,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

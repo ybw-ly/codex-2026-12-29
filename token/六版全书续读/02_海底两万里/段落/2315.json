@@ -1,0 +1,62 @@
+{
+ "id": 2315,
+ "text": "“What! They are firing at us!” I exclaimed.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "18",
+   43
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "firing",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   30
+  ],
+  [
+   30,
+   43
+  ]
+ ],
+ "center": [
+  6,
+  30
+ ],
+ "quote": " They are firing at us!”",
+ "contrast": " I exclaimed.",
+ "previous": 0.5606147646903992,
+ "link": 1860,
+ "similarity": 0.7979,
+ "note": "邻段对照。跨章 1860，共词 exclaimed。",
+ "ask": "结合「firing」，答复改变了先前哪项要求？",
+ "interpretation": "“他们正在向我们开火！”这一呼喊表明说话者突然目睹敌方攻击，情绪急迫。短语中的“firing at us”直指敌对行动，暗示战场或冲突情境。此句为即时反应，非预判，与前文“我惊呼”形成因果：视觉或听觉触发警觉。未说明攻击来源或己方应对，仅揭示事件突发性。原文未交代“他们”是谁，亦未说明是否已遭伤亡。",
+ "anchor": "They are firing at us!”",
+ "offset": 7,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 117,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们正在向我们开火！",
+  "我惊呼",
+  "他们"
+ ]
+}

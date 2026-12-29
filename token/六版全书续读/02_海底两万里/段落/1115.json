@@ -1,0 +1,64 @@
+{
+ "id": 1115,
+ "text": "On the 16th of January, the Nautilus seemed becalmed, only a few yards beneath the surface of the waves. Her electric apparatus remained inactive, and her motionless screw left her to drift at the mercy of the currents. I supposed that the crew was occupied with interior repairs, rendered necessary by the violence of the mechanical movements of the machine.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "10",
+   359
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "drift",
+  "repairs",
+  "rendered",
+  "mechanical"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ],
+  [
+   104,
+   219
+  ],
+  [
+   219,
+   359
+  ]
+ ],
+ "center": [
+  0,
+  104
+ ],
+ "quote": "On the 16th of January, the Nautilus seemed becalmed, only a few yards beneath the surface of the waves.",
+ "contrast": " I supposed that the crew was occupied with interior repairs, rendered necessary by the violence of the mechanical movements of the machine.",
+ "previous": 0.608220100402832,
+ "link": 1852,
+ "similarity": 0.7999,
+ "note": "邻段对照。跨章 1852，共词 screw, left, yards, waves。",
+ "ask": "结合「drift」，动机来自自述还是旁观推断？",
+ "interpretation": "一月十六日，鹦鹉螺号看似静止于水面下数码，暗示其未受风浪推动，也未依赖电力推进。此状态表明船体被水流裹挟，而非主动航行。结合后文“电动装置失灵”与“螺旋桨静止”，可推断其动力系统瘫痪，被迫随流漂移。但为何仅“几码”之深？未说明是否为刻意潜行或被动下沉，此细节未解。",
+ "anchor": "On the 16th of January, the Nautilus seemed becalmed, only a few yards",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 195,
+  "total_tokens": 299,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "电动装置失灵",
+  "螺旋桨静止",
+  "几码"
+ ]
+}

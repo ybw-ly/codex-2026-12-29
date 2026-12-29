@@ -1,0 +1,56 @@
+{
+ "id": 1044,
+ "text": "“Conseil!” cried I; “Conseil!”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "46",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "cried",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   30
+  ]
+ ],
+ "center": [
+  10,
+  30
+ ],
+ "quote": " cried I; “Conseil!”",
+ "contrast": "“Conseil!”",
+ "previous": 0.5805841684341431,
+ "link": 299,
+ "similarity": 0.8673,
+ "note": "邻段对照。跨章 299，共词 conseil。",
+ "ask": "结合「cried」，答复改变了先前哪项要求？",
+ "interpretation": "“cried I; ‘Conseil!’” 是作者在紧急情境下发出的呼喊，表明主角正试图唤醒或吸引名为Conseil的人物注意。此句结构为倒装，强调呼喊动作，凸显紧迫感。Conseil作为被呼唤者，其身份未明，但呼喊方式暗示其重要性。原文未说明Conseil是否回应，亦未交代为何此刻必须呼喊，留下角色关系与情境动机未解之谜。",
+ "anchor": "cried I; “Conseil!”",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 123,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "cried I; ‘Conseil!"
+ ]
+}

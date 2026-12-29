@@ -1,0 +1,56 @@
+{
+ "id": 1752,
+ "text": "I then related to the Canadian the incidents of the preceding night, hoping to bring him back to the idea of not abandoning the captain; but my recital had no other result than an energetically expressed regret from Ned, that he had not been able to take a walk on the battlefield of Vigo on his own account.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "10",
+   308
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "battlefield",
+  "abandoning",
+  "incidents",
+  "recital"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   308
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I then related to the Canadian the incidents of the preceding night, hoping to bring him back to the idea of not abandoning the captain; but my recital had no other result than an energetically expressed regret from Ned, that he had not been abl",
+ "contrast": "e to take a walk on the battlefield of Vigo on his own account.",
+ "previous": 0.3832875192165375,
+ "link": 1693,
+ "similarity": 0.7259,
+ "note": "邻段对照，线索「but」。跨章 1693，共词 take, canadian。",
+ "ask": "结合「battlefield」，行动改变了谁的处境？",
+ "interpretation": "作者向加拿大人复述前夜事件，意图唤起对方对不抛弃船长的重视，但对方反应偏离主题，仅表达对未能亲临维哥战场的遗憾。此句明示作者的沟通目的与实际效果的落差，暗示说服失败。未解决的问题是：为何对方对战场回忆如此执着，而对船长安危无动于衷？",
+ "anchor": "I then related to the Canadian the incidents of the preceding night, h",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 180,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,31 @@
+{
+  "domain": "05_起坐",
+  "project": "p22feae6fba3d4902",
+  "node": "n93160a72a16a4a01",
+  "rev": 4,
+  "trial": "解构室 · 05_起坐",
+  "card": "item:19c52dcac711c3d57a7cdecc2a5d9fc0",
+  "asset": "made:5f4dfb62c176574c4c17e7c1bbabd871",
+  "sha": "42b95405d2fd5b5c8a188ac80cfe9b6c6f22fba6d9a2ede131ebf4062e39ac12",
+  "ops": [
+    [
+      "sequence",
+      {
+        "clip": 52,
+        "second": 55,
+        "fade": 0.4
+      }
+    ],
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 0.85,
+        "reverse": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

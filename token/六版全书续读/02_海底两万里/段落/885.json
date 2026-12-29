@@ -1,0 +1,54 @@
+{
+ "id": 885,
+ "text": "I was reflecting thus, when the captain, cool and calm, always master of himself, approached me.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "21",
+   96
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "cool",
+  "reflecting",
+  "calm",
+  "always"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "I was reflecting thus, when the captain, cool and calm, always master of himself, approached me.",
+ "contrast": "",
+ "previous": 0.4490608274936676,
+ "link": 1094,
+ "similarity": 0.7193,
+ "note": "邻段对照。跨章 1094，向量相近，未命中共词。",
+ "ask": "结合「cool」，动机来自自述还是旁观推断？",
+ "interpretation": "“我正如此沉思时，船长却冷静从容地走近我”，此句表明叙述者正沉浸于内心思考，而船长的出现打断了这种状态。短语“cool and calm, always master of himself”强调船长情绪稳定、掌控力强，暗示其性格与叙述者当前的沉思形成对比。但原文未说明船长为何在此时出现，也未解释“thus”所指的具体沉思内容，这一因果关系尚待澄清。",
+ "anchor": "I was reflecting thus, when the captain, cool and calm, always master ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 137,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我正如此沉思时，船长却冷静从容地走近我"
+ ]
+}

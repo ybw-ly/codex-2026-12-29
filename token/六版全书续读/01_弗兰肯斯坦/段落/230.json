@@ -1,0 +1,62 @@
+{
+ "id": 230,
+ "text": "Tears, unrestrained, fell from my brother’s eyes; a sense of mortal agony crept over my frame. Before, I had only imagined the wretchedness of my desolated home; the reality came on me as a new, and a not less terrible, disaster. I tried to calm Ernest; I inquired more minutely concerning my father and her I named my cousin.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "36",
+   326
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "unrestrained",
+  "desolated",
+  "minutely",
+  "disaster"
+ ],
+ "spans": [
+  [
+   0,
+   94
+  ],
+  [
+   94,
+   229
+  ],
+  [
+   229,
+   326
+  ]
+ ],
+ "center": [
+  0,
+  94
+ ],
+ "quote": "Tears, unrestrained, fell from my brother’s eyes; a sense of mortal agony crept over my frame.",
+ "contrast": " I tried to calm Ernest; I inquired more minutely concerning my father and her I named my cousin.",
+ "previous": 0.690054714679718,
+ "link": 633,
+ "similarity": 0.7263,
+ "note": "延续上段。跨章 633，共词 ernest, tried, cousin, father。",
+ "ask": "结合「unrestrained」，转变之前的必要条件是什么？",
+ "interpretation": "弟弟眼中无拘无束地落下泪水，我自身亦被一种濒临死亡的痛苦感攫住。此句明示弟弟情绪崩溃，而“mortal agony”暗示其痛苦已近生理极限，非仅心理。该描写与后文“我”试图安抚形成对比，凸显“我”亦受冲击。未解问题：为何弟弟如此剧烈反应？是否与父亲或“表亲”相关？原文未明示触发点。",
+ "anchor": "Tears, unrestrained, fell from my brother’s eyes; a sense of mortal ag",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 197,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "表亲"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 978,
+ "text": "That was sensible advice, and was followed out. After walking for one hour, we had attained a forest of sago trees. Some inoffensive serpents glided away from us. The birds of paradise fled at our approach, and truly I despaired of getting near one, when Conseil, who was walking in front, suddenly bent down, uttered a triumphal cry, and came back to me bringing a magnificent specimen.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "61",
+   387
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "walking",
+  "sensible",
+  "sago",
+  "advice"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   115
+  ],
+  [
+   115,
+   162
+  ],
+  [
+   162,
+   387
+  ]
+ ],
+ "center": [
+  162,
+  387
+ ],
+ "quote": " The birds of paradise fled at our approach, and truly I despaired of getting near one, when Conseil, who was walking in front, suddenly bent down, uttered a triumphal cry, and came back to me bringing a magnificent specimen.",
+ "contrast": " After walking for one hour, we had attained a forest of sago trees.",
+ "previous": 0.6993480920791626,
+ "link": 2011,
+ "similarity": 0.7316,
+ "note": "延续上段。跨章 2011，共词 bringing, near。",
+ "ask": "结合「walking」，转变之前的必要条件是什么？",
+ "interpretation": "鸟类在靠近时逃逸，作者一度绝望无法接近任何一只，但随后康塞尔在前方发现并捕获了一只。此处“fled at our approach”表明鸟类对人类存在高度警觉，而“despaired”则凸显作者此前的挫败感。两者构成转折前的铺垫，康塞尔的行动成为转折点。未解决的问题：为何康塞尔能成功接近而作者失败？是否与康塞尔的行动方式或环境因素有关？",
+ "anchor": "The birds of paradise fled at our approach, and truly I despaired of g",
+ "offset": 163,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 204,
+  "total_tokens": 306,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

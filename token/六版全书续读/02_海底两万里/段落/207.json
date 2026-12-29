@@ -1,0 +1,70 @@
+{
+ "id": 207,
+ "text": "I climbed the mizzen-mast. Some officers were already perched on the mast-heads. At eight o’clock the fog lay heavily on the waves, and its thick scrolls rose little by little. The horizon grew wider and clearer at the same time. Suddenly, just as on the day before, Ned Land’s voice was heard:",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "32",
+   294
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "mast",
+  "wider",
+  "mizzen",
+  "perched"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   80
+  ],
+  [
+   80,
+   176
+  ],
+  [
+   176,
+   229
+  ],
+  [
+   229,
+   294
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "I climbed the mizzen-mast.",
+ "contrast": " At eight o’clock the fog lay heavily on the waves, and its thick scrolls rose little by little.",
+ "previous": 0.6649687886238098,
+ "link": 1758,
+ "similarity": 0.8044,
+ "note": "延续上段。跨章 1758，共词 rose, horizon, land。",
+ "ask": "结合「mast」，观察者看不到什么？",
+ "interpretation": "“我爬上后桅杆”是动作的起点，表明叙述者主动攀爬以获取高处视野，与前文军官们已在桅顶形成呼应，暗示观察视角的统一性。此动作发生在浓雾渐散、地平线清晰化的背景下，为后续听闻内德·兰德的声音埋下空间与时间伏笔。但原文未说明为何此时必须攀爬，也未解释桅杆高度与声音传播的关系，这一因果尚未明确。",
+ "anchor": "I climbed the mizzen-mast.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 179,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我爬上后桅杆"
+ ]
+}

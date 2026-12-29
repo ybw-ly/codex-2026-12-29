@@ -1,0 +1,54 @@
+{
+ "id": 2110,
+ "text": "“I will add,” he continued, “that being as handy with the pickaxe as with the harpoon, if I can be useful to the captain, he can command my services.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "15",
+   150
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "services",
+  "pickaxe",
+  "handy",
+  "command"
+ ],
+ "spans": [
+  [
+   0,
+   150
+  ]
+ ],
+ "center": [
+  0,
+  150
+ ],
+ "quote": "“I will add,” he continued, “that being as handy with the pickaxe as with the harpoon, if I can be useful to the captain, he can command my services.”",
+ "contrast": "",
+ "previous": 0.3458324372768402,
+ "link": 222,
+ "similarity": 0.5936,
+ "note": "与上段关联较弱，线索「if」。跨章 222，共词 harpoon。",
+ "ask": "结合「services」，行动改变了谁的处境？",
+ "interpretation": "该句中“being as handy with the pickaxe as with the harpoon”表明说话者自认在两种工具使用上能力相当，强调其多面实用性。此短语与后文“if I can be useful to the captain, he can command my services”形成因果逻辑：工具熟练度是服务的资本。明示的是技能与服从关系，但未解决“为何他不直接说‘我愿效劳’”这一语用选择问题。",
+ "anchor": "“I will add,” he continued, “that being as handy with the pickaxe as w",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 155,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何他不直接说‘我愿效劳"
+ ]
+}

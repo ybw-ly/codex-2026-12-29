@@ -1,0 +1,99 @@
+{
+ "id": 1152,
+ "text": "I then heard the panels shut. The undulations of the sea, which caused a slight rolling motion, ceased. Had the Nautilus quitted the surface of the ocean? Had it gone back to the motionless bed of water? I tried to resist sleep. It was impossible. My breathing grew weak. I felt a mortal cold freeze my stiffened and half-paralyzed limbs. My eyelids, like leaden caps, fell over my eyes. I could not raise them; a morbid sleep, full of hallucinations, bereft me of my being. Then the visions disappeared, and left me in complete insensibility.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "47",
+   543
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "sleep",
+  "caps",
+  "morbid",
+  "eyelids"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ],
+  [
+   29,
+   103
+  ],
+  [
+   103,
+   154
+  ],
+  [
+   154,
+   203
+  ],
+  [
+   203,
+   228
+  ],
+  [
+   228,
+   247
+  ],
+  [
+   247,
+   271
+  ],
+  [
+   271,
+   338
+  ],
+  [
+   338,
+   387
+  ],
+  [
+   387,
+   474
+  ],
+  [
+   474,
+   543
+  ]
+ ],
+ "center": [
+  387,
+  474
+ ],
+ "quote": " I could not raise them; a morbid sleep, full of hallucinations, bereft me of my being.",
+ "contrast": " Had the Nautilus quitted the surface of the ocean?",
+ "previous": 0.8099444508552551,
+ "link": 2145,
+ "similarity": 0.8884,
+ "note": "延续上段。跨章 2145，共词 gone, felt, back, heard。",
+ "ask": "结合「sleep」，动机来自自述还是旁观推断？",
+ "interpretation": "“我无法抬起它们”指眼皮沉重无力，是身体瘫痪状态的直接表现；“病态睡眠”与“幻觉”共同构成意识丧失的机制，而“剥夺”一词暗示睡眠非自然，而是强制性剥夺清醒状态。此句明示身体与意识的双重崩溃，但未解释为何“病态睡眠”会伴随“剥夺”，也未说明幻觉是否源于生理或心理因素，原文未解答睡眠失控的根源。",
+ "anchor": "I could not raise them; a morbid sleep, full of hallucinations, bereft",
+ "offset": 388,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 246,
+  "total_tokens": 347,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我无法抬起它们",
+  "病态睡眠",
+  "幻觉",
+  "剥夺",
+  "病态睡眠",
+  "剥夺"
+ ]
+}

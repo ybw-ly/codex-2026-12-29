@@ -1,0 +1,137 @@
+{
+ "id": 312,
+ "text": "“How can I move thee? Will no entreaties cause thee to turn a favourable eye upon thy creature, who implores thy goodness and compassion? Believe me, Frankenstein: I was benevolent; my soul glowed with love and humanity: but am I not alone, miserably alone? You, my creator, abhor me; what hope can I gather from your fellow-creatures, who owe me nothing? they spurn and hate me. The desert mountains and dreary glaciers are my refuge. I have wandered here many days; the caves of ice, which I only do not fear, are a dwelling to me, and the only one which man does not grudge. These bleak skies I hail, for they are kinder to me than your fellow-beings. If the multitude of mankind knew of my existence, they would do as you do, and arm themselves for my destruction. Shall I not then hate them who abhor me? I will keep no terms with my enemies. I am miserable, and they shall share my wretchedness. Yet it is in your power to recompense me, and deliver them from an evil which it only remains for you to make so great that not only you and your family, but thousands of others, shall be swallowed up in the whirlwinds of its rage. Let your compassion be moved, and do not disdain me. Listen to my tale: when you have heard that, abandon or commiserate me, as you shall judge that I deserve. But hear me. The guilty are allowed, by human laws, bloody as they are, to speak in their own defence before they are condemned. Listen to me, Frankenstein. You accuse me of murder; and yet you would, with a satisfied conscience, destroy your own creature. Oh, praise the eternal justice of man! Yet I ask you not to spare me: listen to me; and then, if you can, and if you will, destroy the work of your hands.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "16",
+   1706
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "listen",
+  "abhor",
+  "thee",
+  "hate"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   137
+  ],
+  [
+   137,
+   257
+  ],
+  [
+   257,
+   355
+  ],
+  [
+   355,
+   379
+  ],
+  [
+   379,
+   435
+  ],
+  [
+   435,
+   577
+  ],
+  [
+   577,
+   654
+  ],
+  [
+   654,
+   768
+  ],
+  [
+   768,
+   809
+  ],
+  [
+   809,
+   847
+  ],
+  [
+   847,
+   901
+  ],
+  [
+   901,
+   1133
+  ],
+  [
+   1133,
+   1186
+  ],
+  [
+   1186,
+   1293
+  ],
+  [
+   1293,
+   1306
+  ],
+  [
+   1306,
+   1422
+  ],
+  [
+   1422,
+   1450
+  ],
+  [
+   1450,
+   1550
+  ],
+  [
+   1550,
+   1589
+  ],
+  [
+   1589,
+   1706
+  ]
+ ],
+ "center": [
+  1133,
+  1186
+ ],
+ "quote": " Let your compassion be moved, and do not disdain me.",
+ "contrast": " Believe me, Frankenstein: I was benevolent; my soul glowed with love and humanity: but am I not alone, miserably alone?",
+ "previous": 0.7304343581199646,
+ "link": 482,
+ "similarity": 0.8815,
+ "note": "延续上段，线索「but」。跨章 482，共词 destroy, mankind, will, creator。",
+ "ask": "结合「listen」，答复改变了先前哪项要求？",
+ "interpretation": "该句是怪物向弗兰肯斯坦发出的恳求，意在唤起对方的怜悯，避免被轻视。它与前文“你憎恨我”“人类皆弃我”形成因果——怪物的处境迫使他乞求同情，而“不要轻视我”则强调其尊严未被剥夺。此句隐含对弗兰肯斯坦道德责任的质问：若你制造我，你有义务救赎我。但原文未解决的问题是：为何弗兰肯斯坦在听到怪物自白后仍可能拒绝其请求？其道德立场是否真如怪物所言“被人类法律允许的罪犯有权辩护”？",
+ "anchor": "Let your compassion be moved, and do not disdain me.",
+ "offset": 1134,
+ "usage": {
+  "completion_tokens": 144,
+  "prompt_tokens": 519,
+  "total_tokens": 663,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你憎恨我",
+  "人类皆弃我",
+  "不要轻视我",
+  "被人类法律允许的罪犯有权辩护"
+ ]
+}

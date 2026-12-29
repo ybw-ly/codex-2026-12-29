@@ -1,0 +1,52 @@
+{
+ "id": 2027,
+ "text": "“In whose name, captain?”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "50",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "name",
+  "whose"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“In whose name, captain?”",
+ "contrast": "",
+ "previous": 0.3807976245880127,
+ "link": 582,
+ "similarity": 0.7471,
+ "note": "邻段对照。跨章 582，向量相近，未命中共词。",
+ "ask": "结合「name」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是船长被问及执行某项行动时所代表的名义，暗示该行动需有合法或权威的授权。短语中的“whose name”强调责任归属，而“captain”则明确对象身份，构成对权力来源的直接质询。此句未说明提问者身份或行动性质，仅聚焦于授权链条的起点。未解决的问题是：提问者为何如此强调“名义”，是否隐含对船长权限的质疑？",
+ "anchor": "“In whose name, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 113,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "名义"
+ ]
+}

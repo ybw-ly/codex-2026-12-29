@@ -1,0 +1,54 @@
+{
+ "id": 1007,
+ "text": "It was indeed necessary to beat a retreat, for about twenty natives, armed with bows and slings, appeared on the skirts of a copse that masked the horizon to the right, hardly a hundred steps from us.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "9",
+   200
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "slings",
+  "retreat",
+  "masked",
+  "skirts"
+ ],
+ "spans": [
+  [
+   0,
+   200
+  ]
+ ],
+ "center": [
+  0,
+  200
+ ],
+ "quote": "It was indeed necessary to beat a retreat, for about twenty natives, armed with bows and slings, appeared on the skirts of a copse that masked the horizon to the right, hardly a hundred steps from us.",
+ "contrast": "",
+ "previous": 0.3419349193572998,
+ "link": 2003,
+ "similarity": 0.6038,
+ "note": "与上段关联较弱。跨章 2003，向量相近，未命中共词。",
+ "ask": "结合「slings」，行动改变了谁的处境？",
+ "interpretation": "该句明示“撤退确有必要”，因约二十名持弓 sling 的原住民出现在右侧树林边缘，距我方仅百余步，构成直接威胁。短语“a”为冠词，与“twenty natives”构成数量限定，强调人数虽不多但具战术威胁。未解决的问题：为何仅百步距离即触发撤退，而无进一步侦察或火力压制措施？",
+ "anchor": "It was indeed necessary to beat a retreat, for about twenty natives, a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 159,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "撤退确有必要"
+ ]
+}

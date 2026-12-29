@@ -1,0 +1,69 @@
+{
+ "id": 205,
+ "text": "We were on the qui vive till daylight, and prepared for the combat. The fishing implements were laid along the hammock nettings. The second lieutenant loaded the blunderbusses, which could throw harpoons to the distance of a mile, and long duck-guns, with explosive bullets, which inflicted mortal wounds even to the most terrible animals. Ned Land contented himself with sharpening his harpoon—a terrible weapon in his hands.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "30",
+   426
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "terrible",
+  "harpoons",
+  "explosive",
+  "duck"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   128
+  ],
+  [
+   128,
+   339
+  ],
+  [
+   339,
+   426
+  ]
+ ],
+ "center": [
+  67,
+  128
+ ],
+ "quote": " The fishing implements were laid along the hammock nettings.",
+ "contrast": " Ned Land contented himself with sharpening his harpoon—a terrible weapon in his hands.",
+ "previous": 0.46145814657211304,
+ "link": 1337,
+ "similarity": 0.7598,
+ "note": "邻段对照。跨章 1337，共词 harpoon, land。",
+ "ask": "结合「terrible」，行动改变了谁的处境？",
+ "interpretation": "该句明示“捕鱼工具被放置在吊床网边”，暗示船员已将日常渔具转为战斗装备，体现环境从休闲向备战的转变。此布置与后文“装填火枪”“磨尖鱼叉”形成并列，强化备战状态。但未说明为何选择“吊床网边”而非其他位置，也未解释工具如何快速转换用途，这仍是原文未解之谜。",
+ "anchor": "The fishing implements were laid along the hammock nettings.",
+ "offset": 68,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 200,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "捕鱼工具被放置在吊床网边",
+  "装填火枪",
+  "磨尖鱼叉",
+  "吊床网边"
+ ]
+}

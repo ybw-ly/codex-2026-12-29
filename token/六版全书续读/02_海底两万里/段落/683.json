@@ -1,0 +1,52 @@
+{
+ "id": 683,
+ "text": "Ned Land shrugged his shoulders without speaking, and Conseil and he left me.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "36",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "shrugged",
+  "shoulders",
+  "speaking",
+  "left"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "Ned Land shrugged his shoulders without speaking, and Conseil and he left me.",
+ "contrast": "",
+ "previous": 0.4443768858909607,
+ "link": 1581,
+ "similarity": 0.7562,
+ "note": "邻段对照。跨章 1581，共词 land。",
+ "ask": "结合「shrugged」，答复改变了先前哪项要求？",
+ "interpretation": "Ned Land 以耸肩动作沉默离开，与 Conseil 一同离去，表明他拒绝沟通或对当前状况无动于衷。此动作与“without speaking”形成肢体语言与言语沉默的双重表达，强化其情绪疏离。原文未说明他为何离开，也未交代 Conseil 的态度，故其动机与后续影响仍属未解之谜。",
+ "anchor": "Ned Land shrugged his shoulders without speaking, and Conseil and he l",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 132,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

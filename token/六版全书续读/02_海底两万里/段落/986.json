@@ -1,0 +1,59 @@
+{
+ "id": 986,
+ "text": "“Yes, sir; drunk with the nutmegs that it devoured under the nutmeg-tree under which I found it. See, friend Ned, see the monstrous effects of intemperance!”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "69",
+   157
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "nutmeg",
+  "monstrous",
+  "effects",
+  "drunk"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ],
+  [
+   96,
+   157
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "“Yes, sir; drunk with the nutmegs that it devoured under the nutmeg-tree under which I found it.",
+ "contrast": " See, friend Ned, see the monstrous effects of intemperance!”",
+ "previous": 0.5051187872886658,
+ "link": 2021,
+ "similarity": 0.6289,
+ "note": "邻段对照。跨章 2021，向量相近，未命中共词。",
+ "ask": "结合「nutmeg」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示说话者承认某物因“胡椒树下食用的肉豆蔻”而醉态，暗示其行为源于过度食用。短语“drunk with the nutmegs that it devoured”将醉态归因于肉豆蔻摄入，构成因果论证。但“nutmeg-tree”与“nutmegs”之间无直接逻辑关联，因肉豆蔻为果实，树下食用实为隐喻。原文未解释“醉”为何由“食用”引发，亦未说明“醉”是否真实生理反应。",
+ "anchor": "“Yes, sir; drunk with the nutmegs that it devoured under the nutmeg-tr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 160,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "胡椒树下食用的肉豆蔻",
+  "食用"
+ ]
+}

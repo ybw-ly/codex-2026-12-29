@@ -1,0 +1,84 @@
+{
+ "id": 381,
+ "text": "My two companions stretched themselves on the cabin carpet, and were soon sound asleep. For my own part, too many thoughts crowded my brain, too many insoluble questions pressed upon me, too many fancies kept my eyes half open. Where were we? What strange power carried us on? I felt—or rather fancied I felt—the machine sinking down to the lowest beds of the sea. Dreadful night-mares beset me; I saw in these mysterious asylums a world of unknown animals, among which this submarine boat seemed to be of the same kind, living, moving, and formidable as they. Then my brain grew calmer, my imagination wandered into vague unconsciousness, and I soon fell into a deep sleep.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "60",
+   674
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "brain",
+  "insoluble",
+  "wandered",
+  "felt"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   227
+  ],
+  [
+   227,
+   242
+  ],
+  [
+   242,
+   276
+  ],
+  [
+   276,
+   364
+  ],
+  [
+   364,
+   560
+  ],
+  [
+   560,
+   674
+  ]
+ ],
+ "center": [
+  560,
+  674
+ ],
+ "quote": " Then my brain grew calmer, my imagination wandered into vague unconsciousness, and I soon fell into a deep sleep.",
+ "contrast": "My two companions stretched themselves on the cabin carpet, and were soon sound asleep.",
+ "previous": 0.3712638318538666,
+ "link": 1152,
+ "similarity": 0.7938,
+ "note": "与上段关联较弱。跨章 1152，共词 felt, grew, sleep, fell。",
+ "ask": "结合「brain」，动机来自自述还是旁观推断？",
+ "interpretation": "作者描述自己从焦虑幻想中逐渐过渡到沉睡的过程，此时“脑中平静下来”，想象力“飘入模糊的无意识”，暗示精神状态由紧张转向松弛。此短语与前文“思绪纷乱”“噩梦缠身”形成转折，显示心理状态的缓和。但原文未解释“模糊无意识”具体指何种生理或心理状态，也未说明为何“脑平静”后仍能“想象游荡”，这是未解决的细节。",
+ "anchor": "Then my brain grew calmer, my imagination wandered into vague unconsci",
+ "offset": 561,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 261,
+  "total_tokens": 366,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "脑中平静下来",
+  "飘入模糊的无意识",
+  "思绪纷乱",
+  "噩梦缠身",
+  "模糊无意识",
+  "脑平静",
+  "想象游荡"
+ ]
+}

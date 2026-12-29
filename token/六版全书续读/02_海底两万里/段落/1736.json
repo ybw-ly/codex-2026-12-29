@@ -1,0 +1,49 @@
+{
+ "id": 1736,
+ "text": "“And which?”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "60",
+   12
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   12
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“And which?”",
+ "contrast": "",
+ "previous": 0.310698539018631,
+ "link": 2078,
+ "similarity": 0.705,
+ "note": "与上段关联较弱。跨章 2078，向量相近，未命中共词。",
+ "ask": "结合「“And which?”」，答复改变了先前哪项要求？",
+ "interpretation": "“and which?” 是一个简短的反问句，用于在对话中要求对方进一步澄清或选择。它常出现在前文提出多个选项或模糊陈述后，暗示说话人期待对方明确具体是哪一个。该短语本身无新信息，仅起引导作用，其有效性依赖于上下文中的选项或语境。原文未说明“which”所指对象，也未交代提问者意图，因此无法判断其是否构成有效追问。",
+ "anchor": "“And which?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 107,
+  "total_tokens": 206,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "and which?"
+ ]
+}

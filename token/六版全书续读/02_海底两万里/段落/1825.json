@@ -1,0 +1,72 @@
+{
+ "id": 1825,
+ "text": "“No; not this time at least; for I am in a hurry to continue our submarine tour of the earth. So I shall content myself with drawing from the reserve of sodium I already possess. The time for loading is one day only, and we continue our voyage. So if you wish to go over the cavern, and make the round of the lagoon, you must take advantage of to-day, M. Aronnax.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "28",
+   364
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "continue",
+  "lagoon",
+  "loading",
+  "cavern"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   178
+  ],
+  [
+   178,
+   244
+  ],
+  [
+   244,
+   354
+  ],
+  [
+   354,
+   364
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "“No; not this time at least; for I am in a hurry to continue our submarine tour of the earth.",
+ "contrast": " So if you wish to go over the cavern, and make the round of the lagoon, you must take advantage of to-day, M.",
+ "previous": 0.3733958601951599,
+ "link": 460,
+ "similarity": 0.7709,
+ "note": "与上段关联较弱，线索「if」。跨章 460，共词 time, aronnax。",
+ "ask": "结合「continue」，行动改变了谁的处境？",
+ "interpretation": "“不，这次至少不会。”这句话表明说话者（尼摩船长）拒绝当前请求，原因是他急于继续海底航行。他提到“储备的钠”和“仅有一天的装载时间”，说明时间紧迫，行动受限。此语暗示他已做好准备，但拒绝延宕。未解决的问题：为何他如此急切？是否与外部威胁或内部计划有关？",
+ "anchor": "“No; not this time at least; for I am in a hurry to continue our subma",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 206,
+  "total_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不，这次至少不会。",
+  "储备的钠",
+  "仅有一天的装载时间"
+ ]
+}

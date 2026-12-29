@@ -1,0 +1,85 @@
+{
+ "id": 573,
+ "text": "Between two and three in the morning the moon rose; and I then, putting my basket aboard a little skiff, sailed out about four miles from the shore. The scene was perfectly solitary: a few boats were returning towards land, but I sailed away from them. I felt as if I was about the commission of a dreadful crime, and avoided with shuddering anxiety any encounter with my fellow-creatures. At one time the moon, which had before been clear, was suddenly overspread by a thick cloud, and I took advantage of the moment of darkness, and cast my basket into the sea: I listened to the gurgling sound as it sunk, and then sailed away from the spot. The sky became clouded; but the air was pure, although chilled by the north-east breeze that was then rising. But it refreshed me, and filled me with such agreeable sensations, that I resolved to prolong my stay on the water; and, fixing the rudder in a direct position, stretched myself at the bottom of the boat. Clouds hid the moon, everything was obscure, and I heard only the sound of the boat, as its keel cut through the waves; the murmur lulled me, and in a short time I slept soundly.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "25",
+   1138
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "sailed",
+  "basket",
+  "moon",
+  "boat"
+ ],
+ "spans": [
+  [
+   0,
+   148
+  ],
+  [
+   148,
+   252
+  ],
+  [
+   252,
+   389
+  ],
+  [
+   389,
+   634
+  ],
+  [
+   634,
+   644
+  ],
+  [
+   644,
+   754
+  ],
+  [
+   754,
+   959
+  ],
+  [
+   959,
+   1138
+  ]
+ ],
+ "center": [
+  0,
+  148
+ ],
+ "quote": "Between two and three in the morning the moon rose; and I then, putting my basket aboard a little skiff, sailed out about four miles from the shore.",
+ "contrast": " The scene was perfectly solitary: a few boats were returning towards land, but I sailed away from them.",
+ "previous": 0.556973934173584,
+ "link": 319,
+ "similarity": 0.7572,
+ "note": "邻段对照，线索「but」。跨章 319，共词 moon, darkness, felt。",
+ "ask": "结合「sailed」，观察者看不到什么？",
+ "interpretation": "凌晨两点至三点，月亮升起，作者随即登船离岸四英里。此句明示时间与动作的因果关系：月升为行动起点，登船为直接反应。月升营造静谧氛围，强化后文“孤寂”“犯罪感”等心理描写。但未解释为何选择此时登船，亦未说明“月升”与“投篮入海”之间是否存在象征或心理关联，此点原文未解答。",
+ "anchor": "Between two and three in the morning the moon rose; and I then, puttin",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 375,
+  "total_tokens": 475,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "孤寂",
+  "犯罪感",
+  "月升",
+  "投篮入海"
+ ]
+}

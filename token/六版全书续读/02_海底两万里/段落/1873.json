@@ -1,0 +1,62 @@
+{
+ "id": 1873,
+ "text": "“Why?” I replied, looking fixedly at Ned Land, whose meaning was easy to guess. “Because,” I added, “if my surmises are correct, and if I have well understood the captain’s existence, the Nautilus is not only a vessel, it is also a place of refuge for those who, like its commander, have broken every tie upon earth.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "11",
+   317
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "correct",
+  "meaning",
+  "fixedly",
+  "guess"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   79
+  ],
+  [
+   79,
+   317
+  ]
+ ],
+ "center": [
+  79,
+  317
+ ],
+ "quote": " “Because,” I added, “if my surmises are correct, and if I have well understood the captain’s existence, the Nautilus is not only a vessel, it is also a place of refuge for those who, like its commander, have broken every tie upon earth.”",
+ "contrast": "“Why?”",
+ "previous": 0.4824466407299042,
+ "link": 1820,
+ "similarity": 0.7439,
+ "note": "邻段对照，线索「Why」。跨章 1820，共词 refuge, nautilus。",
+ "ask": "结合「correct」，动机来自自述还是旁观推断？",
+ "interpretation": "“Because”引出的假设性推理，建立在“我”的推测与对船长身份的理解之上，将“鹦鹉螺号”从一艘船升格为避难所，暗示其容纳了与船长同质的叛离者。该短语与前文“Why?”形成因果回应，后接“if”引导的双重条件句，强化不确定性。未解决的问题：为何“我”能如此精准推断船长身份？其依据是否仅来自表面观察？",
+ "anchor": "“Because,” I added, “if my surmises are correct, and if I have well un",
+ "offset": 80,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 198,
+  "total_tokens": 306,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

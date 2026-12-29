@@ -1,0 +1,81 @@
+{
+ "id": 232,
+ "text": "“The murderer discovered! Good God! how can that be? who could attempt to pursue him? It is impossible; one might as well try to overtake the winds, or confine a mountain-stream with a straw. I saw him too; he was free last night!”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "38",
+   231
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "confine",
+  "overtake",
+  "stream",
+  "winds"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   35
+  ],
+  [
+   35,
+   52
+  ],
+  [
+   52,
+   85
+  ],
+  [
+   85,
+   191
+  ],
+  [
+   191,
+   231
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“The murderer discovered!",
+ "contrast": " It is impossible; one might as well try to overtake the winds, or confine a mountain-stream with a straw.",
+ "previous": 0.5995482802391052,
+ "link": 69,
+ "similarity": 0.7095,
+ "note": "邻段对照。跨章 69，向量相近，未命中共词。",
+ "ask": "结合「confine」，行动改变了谁的处境？",
+ "interpretation": "“the murderer discovered!”是叙述者在发现凶手后发出的惊愕呼喊，强调事件的突兀与不可置信。其后“how can that be?”等反问句强化了逻辑矛盾：凶手竟被“发现”，却仍“自由”，暗示追捕失败或证据存疑。此短语与“不可能”“风”“山泉”等比喻形成对照，凸显现实与认知的冲突。但原文未解释“发现”的具体方式或证据来源，亦未说明为何“自由”与“发现”并存，留下关键疑问：如何确证凶手身份？",
+ "anchor": "“The murderer discovered!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 160,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the murderer discovered!",
+  "发现",
+  "自由",
+  "不可能",
+  "山泉",
+  "发现",
+  "自由",
+  "发现"
+ ]
+}

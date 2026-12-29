@@ -1,0 +1,60 @@
+{
+ "id": 893,
+ "text": "Having said this Captain Nemo, followed by his lieutenant, re-descended to the interior of the Nautilus. As to the vessel, it moved not, and was immovable, as if the coralline polypi had already walled it up with their indestructible cement.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "29",
+   241
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "coralline",
+  "cement",
+  "walled",
+  "indestructible"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ],
+  [
+   104,
+   241
+  ]
+ ],
+ "center": [
+  0,
+  104
+ ],
+ "quote": "Having said this Captain Nemo, followed by his lieutenant, re-descended to the interior of the Nautilus.",
+ "contrast": " As to the vessel, it moved not, and was immovable, as if the coralline polypi had already walled it up with their indestructible cement.",
+ "previous": 0.4484141767024994,
+ "link": 2112,
+ "similarity": 0.7715,
+ "note": "邻段对照，线索「if」。跨章 2112，共词 lieutenant, already, nemo, nautilus。",
+ "ask": "结合「coralline」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话描述了尼莫船长在说完话后，与副手一同重新下潜至鹦鹉螺号内部的动作。该短语强调“说完即行动”的即时性，暗示其话语具有终结性或决断性。与后文“船体静止如被珊瑚封堵”形成对照，暗示其行为与船体状态的关联。未说明尼莫为何“重新下潜”，也未解释其话语内容，是原文未解决的行动动机问题。",
+ "anchor": "Having said this Captain Nemo, followed by his lieutenant, re-descende",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 173,
+  "total_tokens": 277,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "说完即行动",
+  "船体静止如被珊瑚封堵",
+  "重新下潜"
+ ]
+}

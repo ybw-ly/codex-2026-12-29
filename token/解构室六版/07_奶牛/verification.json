@@ -1,0 +1,119 @@
+{
+  "sha": "bf470825184001993eaa3e45bbd944826b2f4ae0b776520b8697c316013c5d56",
+  "rig": [
+    {
+      "id": 16,
+      "name": "spine",
+      "parent": "Motion",
+      "vertices": 2387
+    },
+    {
+      "id": 2,
+      "name": "neckBase",
+      "parent": "spine",
+      "vertices": 2300
+    },
+    {
+      "id": 1,
+      "name": "neckTop",
+      "parent": "neckBase",
+      "vertices": 5884
+    },
+    {
+      "id": 0,
+      "name": "head",
+      "parent": "neckTop",
+      "vertices": 5237
+    },
+    {
+      "id": 3,
+      "name": "tail",
+      "parent": "spine",
+      "vertices": 3413
+    },
+    {
+      "id": 6,
+      "name": "upperbackL",
+      "parent": "spine",
+      "vertices": 2043
+    },
+    {
+      "id": 5,
+      "name": "lowerbackL",
+      "parent": "upperbackL",
+      "vertices": 2465
+    },
+    {
+      "id": 4,
+      "name": "hoofbackL",
+      "parent": "lowerbackL",
+      "vertices": 1189
+    },
+    {
+      "id": 9,
+      "name": "upperbackR",
+      "parent": "spine",
+      "vertices": 2043
+    },
+    {
+      "id": 8,
+      "name": "lowerbackR",
+      "parent": "upperbackR",
+      "vertices": 2451
+    },
+    {
+      "id": 7,
+      "name": "hoofbackR",
+      "parent": "lowerbackR",
+      "vertices": 1173
+    },
+    {
+      "id": 12,
+      "name": "upperfrontL",
+      "parent": "spine",
+      "vertices": 2667
+    },
+    {
+      "id": 11,
+      "name": "lowerfrontL",
+      "parent": "upperfrontL",
+      "vertices": 2543
+    },
+    {
+      "id": 10,
+      "name": "hooffrontL",
+      "parent": "lowerfrontL",
+      "vertices": 964
+    },
+    {
+      "id": 15,
+      "name": "upperfrontR",
+      "parent": "spine",
+      "vertices": 2646
+    },
+    {
+      "id": 14,
+      "name": "lowerfrontR",
+      "parent": "upperfrontR",
+      "vertices": 2557
+    },
+    {
+      "id": 13,
+      "name": "hooffrontR",
+      "parent": "lowerfrontR",
+      "vertices": 965
+    }
+  ],
+  "vertices": 17564,
+  "weightError": 1.1920928955078125e-07,
+  "clips": [
+    {
+      "name": "Motion",
+      "index": 0,
+      "duration": 1.333333,
+      "channels": 51,
+      "keys": 854
+    }
+  ],
+  "meshes": 1
+}

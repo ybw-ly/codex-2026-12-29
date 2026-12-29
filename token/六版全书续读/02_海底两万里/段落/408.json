@@ -1,0 +1,56 @@
+{
+ "id": 408,
+ "text": "Before I could rush forward to stop him, the Canadian had thrown him down, and held him by the throat. The steward was choking under the grip of his powerful hand.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "27",
+   163
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "choking",
+  "rush",
+  "grip",
+  "throat"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   163
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "Before I could rush forward to stop him, the Canadian had thrown him down, and held him by the throat.",
+ "contrast": " The steward was choking under the grip of his powerful hand.",
+ "previous": 0.4852742552757263,
+ "link": 2231,
+ "similarity": 0.6938,
+ "note": "邻段对照。跨章 2231，共词 throat, powerful, canadian。",
+ "ask": "结合「choking」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述了“我”尚未行动前，加拿大人已将对方摔倒并扼住喉咙，动作迅猛且具有压迫性。短语“Before I could rush forward to stop him”强调“我”的反应滞后于加拿大人的行动，凸显其力量与突发性。此动作直接导致“steward”窒息，暗示冲突升级。未解决的问题：为何加拿大人突然出手？是否有预兆或挑衅行为？",
+ "anchor": "Before I could rush forward to stop him, the Canadian had thrown him d",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 150,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

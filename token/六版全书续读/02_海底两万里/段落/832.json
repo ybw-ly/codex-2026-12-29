@@ -1,0 +1,70 @@
+{
+ "id": 832,
+ "text": "We were close to Vanikoro, really the one to which Dumont d’Urville gave the name of Isle de la Récherché, and exactly facing the little harbor of Vanou, situated in 16° 4’ south latitude, and 164° 32’ east longitude. The earth seemed covered with verdure from the shore to the summits in the interior, that were crowned by Mount Kapogo, 476 feet high. The Nautilus, having passed the outer belt of rocks by a narrow strait, found itself among breakers where the sea was from thirty to forty fathoms deep. Under the verdant shade of some mangroves I perceived some savages, who appeared greatly surprised at our approach. In the long black body, moving between wind and water, did they not see some formidable cetacean that they regarded with suspicion?",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "25",
+   753
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "verdure",
+  "crowned",
+  "outer",
+  "regarded"
+ ],
+ "spans": [
+  [
+   0,
+   217
+  ],
+  [
+   217,
+   352
+  ],
+  [
+   352,
+   505
+  ],
+  [
+   505,
+   621
+  ],
+  [
+   621,
+   753
+  ]
+ ],
+ "center": [
+  0,
+  217
+ ],
+ "quote": "We were close to Vanikoro, really the one to which Dumont d’Urville gave the name of Isle de la Récherché, and exactly facing the little harbor of Vanou, situated in 16° 4’ south latitude, and 164° 32’ east longitude.",
+ "contrast": " In the long black body, moving between wind and water, did they not see some formidable cetacean that they regarded with suspicion?",
+ "previous": 0.6061905026435852,
+ "link": 797,
+ "similarity": 0.7975,
+ "note": "邻段对照。跨章 797，共词 moving, longitude, wind, latitude。",
+ "ask": "结合「verdure」，观察者看不到什么？",
+ "interpretation": "该句明示作者所在位置临近Vanikoro岛，且此岛即为杜蒙·德·乌尔维尔所命名的“研究岛”。此命名与地理坐标（南纬16°4′，东经164°32′）共同确认了地点，强化了历史地理关联。但原文未说明为何作者确认此岛即为杜蒙·德·乌尔维尔所指，亦未解释该命名是否为官方或临时称谓，存在未解的语义模糊点。",
+ "anchor": "We were close to Vanikoro, really the one to which Dumont d’Urville ga",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 304,
+  "total_tokens": 417,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "研究岛"
+ ]
+}

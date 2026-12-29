@@ -1,0 +1,56 @@
+{
+ "id": 703,
+ "text": "“I do not doubt that he hovers near the spot which I inhabit; and if he has indeed taken refuge in the Alps, he may be hunted like the chamois, and destroyed as a beast of prey. But I perceive your thoughts: you do not credit my narrative, and do not intend to pursue my enemy with the punishment which is his desert.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "26",
+   318
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "chamois",
+  "beast",
+  "narrative",
+  "punishment"
+ ],
+ "spans": [
+  [
+   0,
+   177
+  ],
+  [
+   177,
+   318
+  ]
+ ],
+ "center": [
+  0,
+  177
+ ],
+ "quote": "“I do not doubt that he hovers near the spot which I inhabit; and if he has indeed taken refuge in the Alps, he may be hunted like the chamois, and destroyed as a beast of prey.",
+ "contrast": " But I perceive your thoughts: you do not credit my narrative, and do not intend to pursue my enemy with the punishment which is his desert.”",
+ "previous": 0.6389358043670654,
+ "link": 722,
+ "similarity": 0.7212,
+ "note": "邻段对照，线索「if」。跨章 722，共词 enemy, near, indeed。",
+ "ask": "结合「chamois」，观察者看不到什么？",
+ "interpretation": "作者确信敌人正徘徊于自己所在之地，若敌藏身阿尔卑斯山，则可如猎捕岩羚羊般将其剿灭。此句明示作者对敌踪的判断与处置方案，强调地理关联与猎杀可行性。但未说明“我”如何获知敌踪，亦未解释为何“我”能确信敌在阿尔卑斯，此为原文未解之谜。",
+ "anchor": "“I do not doubt that he hovers near the spot which I inhabit; and if h",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 191,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

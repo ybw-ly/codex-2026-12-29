@@ -1,0 +1,83 @@
+{
+ "id": 1783,
+ "text": "Two hours after quitting the Nautilus, we had crossed the line of trees, and a hundred feet above our heads rose the top of the mountain, which cast a shadow on the brilliant irradiation of the opposite slope. Some petrified shrubs ran fantastically here and there. Fishes got up under our feet like birds in the long grass. The massive rocks were rent with impenetrable fractures, deep grottoes, and unfathomable holes, at the bottom of which formidable creatures might be heard moving. My blood curdled when I saw enormous antennae blocking my road, or some frightful claw closing with a noise in the shadow of some cavity. Millions of luminous spots shone brightly in the midst of the darkness. They were the eyes of giant crustacea crouched in their holes; giant lobsters setting them selves up like halberdiers, and moving their claws with the clicking sound of pinchers; titanic crabs, pointed like a gun on its carriage; and frightful-looking poulps, interweaving their tentacles like a living nest of serpents.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "41",
+   1018
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "giant",
+  "frightful",
+  "shadow",
+  "holes"
+ ],
+ "spans": [
+  [
+   0,
+   209
+  ],
+  [
+   209,
+   265
+  ],
+  [
+   265,
+   324
+  ],
+  [
+   324,
+   487
+  ],
+  [
+   487,
+   625
+  ],
+  [
+   625,
+   697
+  ],
+  [
+   697,
+   942
+  ],
+  [
+   942,
+   1018
+  ]
+ ],
+ "center": [
+  0,
+  209
+ ],
+ "quote": "Two hours after quitting the Nautilus, we had crossed the line of trees, and a hundred feet above our heads rose the top of the mountain, which cast a shadow on the brilliant irradiation of the opposite slope.",
+ "contrast": " They were the eyes of giant crustacea crouched in their holes; giant lobsters setting them selves up like halberdiers, and moving their claws with the clicking sound of pinchers; titanic crabs, pointed like a gun on its carriage; and frightful-",
+ "previous": 0.6783498525619507,
+ "link": 1845,
+ "similarity": 0.8445,
+ "note": "延续上段。跨章 1845，共词 lobsters, crabs, crustacea, feet。",
+ "ask": "结合「giant」，观察者看不到什么？",
+ "interpretation": "离开鹦鹉螺号两小时后，我们已越过树林边缘，此时山峰高耸于头顶，投下阴影覆盖对岸的明亮斜坡。此句确立了时间与空间坐标：两小时的行进已脱离森林，进入山地环境，为后文“巨蟹、章鱼”等生物的出现提供地理铺垫。明示时间与地形转换，暗示环境剧变。未解决的问题：为何两小时后才“越过树林”，是否暗示行进速度缓慢或路径曲折？",
+ "anchor": "Two hours after quitting the Nautilus, we had crossed the line of tree",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 344,
+  "total_tokens": 456,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "巨蟹、章鱼",
+  "越过树林"
+ ]
+}

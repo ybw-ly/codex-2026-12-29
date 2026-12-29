@@ -1,0 +1,75 @@
+{
+ "id": 477,
+ "text": "“This, which you believe to be meat, professor, is nothing else than fillet of turtle. Here are also some dolphin’s livers, which you take to be ragout of pork. My cook is a clever fellow, who excels in dressing these various products of the ocean. Taste all these dishes. Here is a preserve of holothuria, which a Malay would declare to be unrivaled in the world; here is a cream, of which the milk has been furnished by the cetacea, and the sugar by the great fucus of the North Sea; and lastly, permit me to offer you some preserve of anemones, which is equal to that of the most delicious fruits.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "67",
+   601
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "preserve",
+  "anemones",
+  "turtle",
+  "clever"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   160
+  ],
+  [
+   160,
+   248
+  ],
+  [
+   248,
+   272
+  ],
+  [
+   272,
+   517
+  ],
+  [
+   517,
+   601
+  ]
+ ],
+ "center": [
+  0,
+  86
+ ],
+ "quote": "“This, which you believe to be meat, professor, is nothing else than fillet of turtle.",
+ "contrast": "you some preserve of anemones, which is equal to that of the most delicious fruits.”",
+ "previous": 0.6851468682289124,
+ "link": 371,
+ "similarity": 0.733,
+ "note": "延续上段。跨章 371，向量相近，未命中共词。",
+ "ask": "结合「preserve」，观察者看不到什么？",
+ "interpretation": "这段文字通过“this, which you believe to be meat, professor, is nothing else than fillet of turtle”揭示了厨师对食客认知的颠覆：所谓“肉”实为海龟肉，暗示饮食认知的错位。此句与后文“dolphin’s livers”“holothuria preserve”等并列，构成对“海洋食材伪装成陆地食材”的系统性揭露，凸显烹饪技艺的欺骗性与文化误解。未解决的问题：为何教授未质疑或反驳，是否因文化惯性或作者刻意忽略其反应？",
+ "anchor": "“This, which you believe to be meat, professor, is nothing else than f",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 259,
+  "total_tokens": 382,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "holothuria preserve",
+  "海洋食材伪装成陆地食材"
+ ]
+}

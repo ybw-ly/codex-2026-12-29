@@ -1,0 +1,55 @@
+{
+ "id": 942,
+ "text": "“Master,” he said, “I shall die if I do not taste a little of this bread-fruit pie.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "25",
+   84
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "fruit",
+  "bread",
+  "taste",
+  "master"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ]
+ ],
+ "center": [
+  0,
+  84
+ ],
+ "quote": "“Master,” he said, “I shall die if I do not taste a little of this bread-fruit pie.”",
+ "contrast": "",
+ "previous": 0.481406033039093,
+ "link": 285,
+ "similarity": 0.6317,
+ "note": "邻段对照，线索「if」。跨章 285，共词 master。",
+ "ask": "结合「fruit」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示角色以极端语气表达对某种食物的渴望，将“死亡”与“未品尝”直接挂钩，凸显其主观迫切性。此表述与“bread-fruit pie”形成具象关联，暗示该食物在情境中具有特殊意义。但原文未解释为何此食物如此重要，亦未说明“Master”身份或角色动机，故其行为背后的原因仍属未解之谜。",
+ "anchor": "“Master,” he said, “I shall die if I do not taste a little of this bre",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 144,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "死亡",
+  "未品尝"
+ ]
+}

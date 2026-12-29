@@ -1,0 +1,91 @@
+{
+ "id": 762,
+ "text": "A few steps off, a monster sea-spider, about thirty-eight inches high, was watching me with squinting eyes, ready to spring upon me. Though my diver’s dress was thick enough to defend me from the bite of this animal, I could not help shuddering with horror. Conseil and the sailor of the Nautilus awoke at this moment. Captain Nemo pointed out the hideous crustacean, which a blow from the butt end of the gun knocked over, and I saw the horrible claws of the monster writhe in terrible convulsions. This accident reminded me that other animals more to be feared might haunt these obscure depths, against whose attacks my diving-dress would not protect me. I had never thought of it before, but I now resolved to be upon my guard. Indeed, I thought that this halt would mark the termination of our walk; but I was mistaken, for, instead of returning to the Nautilus, Captain Nemo continued his bold excursion. The ground was still on the incline, its declivity seemed to be getting greater, and to be leading us to greater depths. It must have been about three o’clock when we reached a narrow valley, between high perpendicular walls, situated about seventy-five fathoms deep. Thanks to the perfection of our apparatus, we were forty-five fathoms below the limit which nature seems to have imposed on man as to his submarine excursions.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "14",
+   1337
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "dress",
+  "greater",
+  "fathoms",
+  "depths"
+ ],
+ "spans": [
+  [
+   0,
+   132
+  ],
+  [
+   132,
+   257
+  ],
+  [
+   257,
+   318
+  ],
+  [
+   318,
+   499
+  ],
+  [
+   499,
+   656
+  ],
+  [
+   656,
+   730
+  ],
+  [
+   730,
+   909
+  ],
+  [
+   909,
+   1030
+  ],
+  [
+   1030,
+   1177
+  ],
+  [
+   1177,
+   1337
+  ]
+ ],
+ "center": [
+  0,
+  132
+ ],
+ "quote": "A few steps off, a monster sea-spider, about thirty-eight inches high, was watching me with squinting eyes, ready to spring upon me.",
+ "contrast": " I had never thought of it before, but I now resolved to be upon my guard.",
+ "previous": 0.6952635049819946,
+ "link": 1343,
+ "similarity": 0.795,
+ "note": "延续上段，线索「but」。跨章 1343，共词 high, claws, pointed, ground。",
+ "ask": "结合「dress」，动机来自自述还是旁观推断？",
+ "interpretation": "这段文字描述了主角在海底行走时，前方几步外出现一只体型巨大的海蜘蛛，高约三十八英寸，正用眯眼凝视他，随时准备扑击。该短语是场景的视觉锚点，强调其庞大与威胁性，与后文“我虽有潜水服防护，仍不寒而栗”形成心理反差。海蜘蛛被枪托击倒后，其爪子抽搐的细节强化了其恐怖感，进而引出主角对未知深海危险的警觉。未解决的问题：为何海蜘蛛未被立即击毙，而仅被“敲倒”？是否暗示其行为非致命？",
+ "anchor": "A few steps off, a monster sea-spider, about thirty-eight inches high,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 142,
+  "prompt_tokens": 409,
+  "total_tokens": 551,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我虽有潜水服防护，仍不寒而栗",
+  "敲倒"
+ ]
+}

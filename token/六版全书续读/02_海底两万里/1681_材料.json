@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1681",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 31 章 · 1681 A strong souther",
+     "e": "I mounted at once, accompanied by Ned Land and Conseil. At a distance of about twelve miles, Cape St. Vincent was dimly to be seen, forming the southwestern point of the Spanish peninsula. A strong southerly gale was blowing. The sea was swollen and billowy; it made the Nautilus rock violently. It was almost impossible to keep one’s footing on the platform, which the heavy rolls of the sea beat over every instant. So we descended after inhaling some mouthfuls of fresh air.",
+     "loc": "第 31 章 · 1681 · 先定位原文再独立生成",
+     "n": "该短语表明当时正刮着强劲的南风，直接导致海面波涛汹涌、潜艇剧烈摇晃，使甲板难以立足。风向与风力共同加剧了航行的危险性，迫使三人不得不中途下船呼吸空气。风力是海况恶化的直接原因，但原文未说明为何南风如此强劲，也未解释风向是否与潜艇航线或地理环境相关，这一因果链条尚待补充。",
+     "role": "原文",
+     "match": "A strong southerly gale was blowing.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1682 I returned to my",
+     "e": "I returned to my room, Conseil to his cabin; but the Canadian, with a preoccupied air, followed me. Our rapid passage across the Mediterranean had not allowed him to put his project into execution, and he could not help showing his disappointment. When the door of my room was shut, he sat down and looked at me silently.",
+     "loc": "第 31 章 · 1682 · 先定位原文再独立生成",
+     "n": "我回到房间，康塞尔去他的舱房，但加拿大人神情专注地尾随我。这表明他未在途中执行原计划，因航程匆忙而感到失望。他的跟随与沉默暗示其意图未决，但未说明他为何执意跟随，也未解释其“预occupied air”是否与后续行动直接相关。原文未交代他是否已放弃计划或另有所图。",
+     "role": "原文",
+     "match": "I returned to my room, Conseil to his cabin; but the Canadian, with a ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　预occupied air"
+    },
+    {
+     "t": "第 31 章 · 1683 To have attempte",
+     "e": "“Friend Ned,” said I, “I understand you; but you cannot reproach yourself. To have attempted to leave the Nautilus under the circumstances would have been folly.”",
+     "loc": "第 31 章 · 1683 · 先定位原文再独立生成",
+     "n": "该短语意为“在当时情况下试图离开鹦鹉螺号是愚蠢的”，强调行动的荒谬性。作者用虚拟语气表达对“Ned”行为的否定评价，暗示当时环境极端危险，任何逃离尝试都无异于自寻死路。此判断与前文“我理解你”形成张力，表明作者虽体谅对方动机，但认为其行为不合情理。未解决的问题：为何“我”不阻止Ned，反而先承认其理解？",
+     "role": "原文",
+     "match": "To have attempted to leave the Nautilus under the circumstances would ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在当时情况下试图离开鹦鹉螺号是愚蠢的 / 我理解你"
+    },
+    {
+     "t": "第 31 章 · 1684 Ned Land did not",
+     "e": "Ned Land did not answer; his compressed lips and frowning brow showed with him the violent possession this fixed idea had taken of his mind.",
+     "loc": "第 31 章 · 1684 · 先定位原文再独立生成",
+     "n": "Ned Land未作回应，其紧抿的嘴唇与皱起的眉头，直观呈现了他内心被固执念头占据的状态。此处“showed”表明外在表情直接映射内在情绪，强化其心理状态的外显性。但未说明该念头具体内容，亦未解释为何他选择沉默，这使读者无法判断其行为动机是否合理或可预测。",
+     "role": "原文",
+     "match": "Ned Land did not answer; his compressed lips and frowning brow showed ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1685 But we know now ",
+     "e": "“Let us see,” I continued; “we need not despair yet. We are going up the coast of Portugal again; France and England are not far off, where we can easily find refuge. Now, if the Nautilus, on leaving the Straits of Gibraltar, had gone to the south, if it had carried us toward regions where there were no continents, I should share your uneasiness. But we know now that Captain Nemo does not fly from civilized seas, and in some days I think you can act with security.”",
+     "loc": "第 31 章 · 1685 · 先定位原文再独立生成",
+     "n": "当前段落中，说话者基于对“鹦鹉螺号”航向的判断，明确指出：既然船未向南驶入无陆地的海域，而选择沿葡萄牙海岸北上，靠近法国与英国——即“文明海域”——那么此前的担忧可缓解。此处“我们如今知道尼莫船长不逃避文明海域”是明示结论，与前文“若向南则令人不安”形成对比，凸显航向选择的合理性。未解决的问题：尼莫船长为何仍选择绕行欧洲海岸？其动机是否与政治或个人原因相关？原文未作解释。",
+     "role": "原文",
+     "match": "But we know now that Captain Nemo does not fly from civilized seas, an",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 文明海域 / 我们如今知道尼莫船长不逃避文明海域 / 若向南则令人不安"
+    },
+    {
+     "t": "第 31 章 · 1686 Ned Land still l",
+     "e": "Ned Land still looked at me fixedly; at length his fixed lips parted, and he said, “It is for to-night.”",
+     "loc": "第 31 章 · 1686 · 先定位原文再独立生成",
+     "n": "Ned Land持续凝视着说话者，表情僵硬，最终嘴唇微张，表明他即将开口。这一动作暗示他情绪压抑或蓄意表达，与“for to-night”形成时间上的紧迫感。他的凝视和沉默的打破显示他正做出关键决定。但原文未说明他为何选择此刻发言，也未解释“for to-night”具体指什么事件或计划。",
+     "role": "原文",
+     "match": "Ned Land still looked at me fixedly; at length his fixed lips parted, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1687 I was, I admit, ",
+     "e": "I drew myself up suddenly. I was, I admit, little prepared for this communication. I wanted to answer the Canadian, but words would not come.",
+     "loc": "第 31 章 · 1687 · 先定位原文再独立生成",
+     "n": "这句话表明说话者承认自己对即将发生的交流缺乏心理准备，暗示该沟通可能出乎意料或具有冲击性。\"little prepared\"强调其未预料到的性质，而\"admit\"则显示其坦诚态度。此句与后文“欲回应加拿大人却无言”形成因果：因未准备，故语塞。未解决的问题：为何此沟通如此突兀？是否因对方身份或语境所致？",
+     "role": "原文",
+     "match": "I was, I admit, little prepared for this communication.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　欲回应加拿大人却无言"
+    },
+    {
+     "t": "第 31 章 · 1688 This night we sh",
+     "e": "“We agreed to wait for an opportunity,” continued Ned Land, “and the opportunity has arrived. This night we shall be but a few miles from the Spanish coast. It is cloudy. The wind blows freely. I have your word, M. Aronnax, and I rely upon you.”",
+     "loc": "第 31 章 · 1688 · 先定位原文再独立生成",
+     "n": "这句话表明尼德·兰德判断当前时机成熟，他们即将抵达西班牙海岸，距离极近。结合前文“等待机会”与后文“风势有利、天色阴沉”，说明他选择在夜间行动，利用自然条件隐蔽接近目标。但原文未明确说明他们为何选择此时登陆，也未交代登陆后具体计划或潜在风险，这一决策动机尚不清晰。",
+     "role": "原文",
+     "match": "This night we shall be but a few miles from the Spanish coast.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　等待机会 / 风势有利、天色阴沉"
+    },
+    {
+     "t": "第 31 章 · 1689 As I was still s",
+     "e": "As I was still silent, the Canadian approached me.",
+     "loc": "第 31 章 · 1689 · 先定位原文再独立生成",
+     "n": "该句明示“我”保持沉默时，加拿大人主动靠近。此动作暗示对方可能因“我”的沉默而产生某种意图或反应，如试探、交流或施压。沉默与靠近形成对比，暗示沉默并非被动，而是引发后续互动的触发点。但原文未说明加拿大人靠近的具体动机或“我”沉默的深层原因，此动机与沉默的因果关系仍属未解之谜。",
+     "role": "原文",
+     "match": "As I was still silent, the Canadian approached me.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1690 At that moment, ",
+     "e": "“To-night, at nine oVigo Bay clock,” said he. “I have warned Conseil. At that moment, Captain Nemo will be shut up in his room, probably in bed. Neither the engineers nor the ship’s crew can see us. Conseil and I will gain the central staircase, and you, M. Aronnax, will remain in the library, two steps from us, waiting my signal. The oars, the mast, and the sail are in the canoe. I have even succeeded in getting in some provisions. I have procured an English wrench, to unfasten the bolts which attach it to the shell of the Nautilus. So all is ready, till to-night.”",
+     "loc": "第 31 章 · 1690 · 先定位原文再独立生成",
+     "n": "该句明示“那刻尼莫船长将被锁在房间内，大概在床上”，暗示行动窗口期的隐蔽性。此安排依赖尼莫的作息规律与舱室隔离机制，与前文“工程师与船员无法看见我们”形成因果支撑。但原文未说明“锁门”是否为自动或人为操作，亦未解释为何尼莫会“大概在床上”——这是否基于预测或偶然？",
+     "role": "原文",
+     "match": "At that moment, Captain Nemo will be shut up in his room, probably in ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　那刻尼莫船长将被锁在房间内，大概在床上 / 工程师与船员无法看见我们 / 锁门 / 大概在床上"
+    },
+    {
+     "t": "第 31 章 · 1691 “The sea is bad.",
+     "e": "“The sea is bad.”",
+     "loc": "第 31 章 · 1691 · 先定位原文再独立生成",
+     "n": "该句明示“海况恶劣”，是直接陈述判断，未附加修饰或语境。其与“bad”一词的关联体现为对自然环境的负面评价，但未说明“坏”指风浪、温度或能见度等具体维度。原文未解释“坏”的标准或依据，亦未说明说话者身份或观察视角，故无法判断该判断是否主观或客观。此句缺乏上下文支撑，其“坏”之程度与影响范围仍属未解问题。",
+     "role": "原文",
+     "match": "“The sea is bad.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　海况恶劣"
+    },
+    {
+     "t": "第 31 章 · 1692 Let circumstance",
+     "e": "“That I allow,” replied the Canadian, “but we must risk that. Liberty is worth paying for; besides, the boat is strong, and a few miles with a fair wind to carry us is no great thing. Who knows but by tomorrow we may be a hundred leagues away? Let circumstances only favor us, and by ten or eleven oVigo Bay clock we shall have landed on some spot of terra firma, alive or dead. But adieu now till to-night.”",
+     "loc": "第 31 章 · 1692 · 先定位原文再独立生成",
+     "n": "该短语表达一种对自然条件的依赖性乐观，即若环境配合，他们将在十一点左右抵达陆地。其中“Vigo Bay clock”暗示以当地时区为基准，体现航海中对时间与地理的精确计算。此句与前文“船坚风顺”形成因果支撑，但未说明“十一点”是否为保守估计，亦未解释若风向突变或遭遇风暴如何调整计划，故实际风险未被量化。",
+     "role": "原文",
+     "match": "Let circumstances only favor us, and by ten or eleven oVigo Bay clock ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船坚风顺 / 十一点"
+    },
+    {
+     "t": "第 31 章 · 1693 With these words",
+     "e": "With these words, the Canadian withdrew, leaving me almost dumb. I had imagined that, the chance gone, I should have time to reflect and discuss the matter. My obstinate companion had given me no time; and, after all, what could I have said to him? Ned Land was perfectly right. There was almost the opportunity to profit by. Could I retract my word, and take upon myself the responsibility of compromising the future of my companions? To-morrow Captain Nemo might take us far from all land.",
+     "loc": "第 31 章 · 1693 · 先定位原文再独立生成",
+     "n": "加拿大人说完话便退下，令我几乎无言以对。这一动作标志着他拒绝继续讨论，也切断了我本可争取的时间。他的果断与我内心的犹豫形成对比，凸显我无力反驳的处境。此句明示加拿大人主动退出对话，暗示其立场坚定，但未说明他为何如此决绝，也未解释“几乎哑口无言”是否因震惊或无力应对。",
+     "role": "原文",
+     "match": "With these words, the Canadian withdrew, leaving me almost dumb.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　几乎哑口无言"
+    },
+    {
+     "t": "第 31 章 · 1694 At that moment a",
+     "e": "At that moment a rather loud hissing told me that the reservoirs were filling, and that the Nautilus was sinking under the waves of the Atlantic.",
+     "loc": "第 31 章 · 1694 · 先定位原文再独立生成",
+     "n": "该句描述一个具体感官触发点：作者听见“相当响亮的嘶嘶声”，由此推断“储水罐正在注水”，并进一步联想到“鹦鹉螺号正沉入大西洋波浪之下”。嘶嘶声是机械注水的直接听觉信号，与储水罐状态直接关联，而“沉入波浪”是推论结果，暗示船体下沉。未解决的问题：为何储水罐注水会导致船体下沉？是否与压载系统有关？",
+     "role": "原文",
+     "match": "At that moment a rather loud hissing told me that the reservoirs were ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　相当响亮的嘶嘶声 / 储水罐正在注水 / 鹦鹉螺号正沉入大西洋波浪之下 / 沉入波浪"
+    },
+    {
+     "t": "第 31 章 · 1695 A sad day I pass",
+     "e": "A sad day I passed, between the desire of regaining my liberty of action, and of abandoning the wonderful Nautilus, and leaving my submarine studies incomplete.",
+     "loc": "第 31 章 · 1695 · 先定位原文再独立生成",
+     "n": "作者度过了一天充满矛盾情绪的日子，既渴望恢复自由行动，又不舍得离开鹦鹉螺号。这种心理挣扎体现了他对潜艇研究的执着与对自由的向往之间的冲突。短语“between the desire of regaining my liberty of action”明确表达了两种对立愿望，但未说明他最终如何抉择，也未交代“放弃研究”是否真的发生，这构成了原文尚未解决的具体问题。",
+     "role": "原文",
+     "match": "A sad day I passed, between the desire of regaining my liberty of acti",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　放弃研究"
+    },
+    {
+     "t": "第 31 章 · 1696 What dreadful ho",
+     "e": "What dreadful hours I passed thus, sometimes seeing myself and companions safely landed, sometimes wishing, in spite of my reason, that some unforeseen circumstances would prevent the realization of Ned Land’s project.",
+     "loc": "第 31 章 · 1696 · 先定位原文再独立生成",
+     "n": "这段文字描述了叙述者在特定情境下经历的煎熬时刻，他时而目睹同伴安全登岸，时而又因理智无法抑制地渴望意外阻止尼德·兰的计划。短语“What dreadful hours I passed thus”点明其心理状态的痛苦与矛盾，与后文“sometimes seeing... sometimes wishing...”形成对照，凸显其内心挣扎。未解决的问题：为何叙述者明知危险仍无法阻止自己陷入这种反复折磨？",
+     "role": "原文",
+     "match": "What dreadful hours I passed thus, sometimes seeing myself and compani",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　sometimes seeing... sometimes wishing..."
+    },
+    {
+     "t": "第 31 章 · 1697 I wished to see ",
+     "e": "Twice I went to the saloon. I wished to consult the compass. I wished to see if the direction the Nautilus was taking was bringing us nearer or taking us further from the coast. But no; the Nautilus kept in Portuguese waters.",
+     "loc": "第 31 章 · 1697 · 先定位原文再独立生成",
+     "n": "作者两次前往酒馆，意图通过罗盘确认“鹦鹉螺号”航向是否正使船体靠近或远离海岸。此句明确表达其观测目的，与后文“但船仍停留在葡萄牙水域”形成对比，凸显航向与地理现实的矛盾。未解决的问题：作者为何未直接在船上观测，而是选择去酒馆？这暗示了某种限制或隐喻，但原文未解释。",
+     "role": "原文",
+     "match": "I wished to see if the direction the Nautilus was taking was bringing ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 但船仍停留在葡萄牙水域"
+    },
+    {
+     "t": "第 31 章 · 1698 My luggage was n",
+     "e": "I must therefore take my part, and prepare for flight. My luggage was not heavy; my notes, nothing more.",
+     "loc": "第 31 章 · 1698 · 先定位原文再独立生成",
+     "n": "这句话表明说话者行李轻便，仅携带必要文件，暗示其行动迅速、准备充分，可能为紧急撤离或重要任务。轻行李与“notes”并列，强调实用而非冗余。但未说明为何“必须准备逃亡”，也未解释“notes”具体内容或其重要性，读者无法判断其行动动机或潜在风险。",
+     "role": "原文",
+     "match": "My luggage was not heavy; my notes, nothing more.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　必须准备逃亡"
+    },
+    {
+     "t": "第 31 章 · 1699 As to Captain Ne",
+     "e": "As to Captain Nemo, I asked myself what he would think of our escape; what trouble, what wrong it might cause him, and what he might do in case of its discovery or failure. Certainly I had no cause to complain of him; on the contrary, never was hospitality freer than his. In leaving him I could not be taxed with ingratitude. No oath bound us to him. It was on the strength of circumstances he relied, and not upon our word, to fix us forever.",
+     "loc": "第 31 章 · 1699 · 先定位原文再独立生成",
+     "n": "作者在思考逃亡后尼莫船长可能的反应，此句表明他正评估自身行为对尼莫的潜在影响。该短语引出后续对尼莫宽容与无约束关系的反思，暗示逃亡非契约义务，而是基于情境的临时依附。但未明确尼莫是否知晓逃亡计划，亦未说明尼莫是否可能追捕或报复，此点原文未解答。",
+     "role": "原文",
+     "match": "As to Captain Nemo, I asked myself what he would think of our escape; ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1700 I felt an unbear",
+     "e": "I had not seen the captain since our visit to the island of Santorin. Would chance bring me to his presence before our departure? I wished it, and I feared it at the same time. I listened if I could hear him walking in the room contiguous to mine. No sound reached my ear. I felt an unbearable uneasiness. This day of waiting seemed eternal. Hours struck too slowly to keep pace with my impatience.",
+     "loc": "第 31 章 · 1700 · 先定位原文再独立生成",
+     "n": "该句明示“我”因无法确定船长是否出现而产生强烈不安，这种情绪源于前文对“是否能重逢”的矛盾期待。前文“倾听脚步”与“无声音”的细节强化了这种焦虑，而“eternal”与“too slowly”则暗示时间感知扭曲，是心理状态的外化。未解决的问题：这种“无法忍受的不安”是否因具体事件（如船长缺席）或抽象恐惧（如命运不可控）引发？",
+     "role": "原文",
+     "match": "I felt an unbearable uneasiness.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　是否能重逢 / 倾听脚步 / 无声音 / 无法忍受的不安"
+    },
+    {
+     "t": "第 31 章 · 1701 desertion, made ",
+     "e": "My dinner was served in my room as usual. I ate but little, I was too preoccupied. I left the table at seven oVigo Bay clock. A hundred and twenty minutes (I counted them) still separated me from the moment in which I was to join Ned Land. My agitation redoubled. My pulse beat violently. I could not remain quiet. I went and came, hoping to calm my troubled spirit by constant movement. The idea of failure in our bold enterprise was the least painful of my anxieties; but the thought of seeing our project discovered before leaving the Nautilus, of being brought before Captain Nemo, irritated, or (what was worse) saddened at my desertion, made my heart beat.",
+     "loc": "第 31 章 · 1701 · 先定位原文再独立生成",
+     "n": "“desertion”在此指主角因计划被发现而可能被尼莫船长视为背叛者，引发内心不安。该词与“made my heart beat”构成因果：对被揭发或被惩罚的恐惧直接导致生理反应。明示的是情绪紧张与身体反应的关联，但未说明主角是否已确知计划将被发现，仅暗示其担忧。原文未解决的问题是：主角为何如此确信“被发现”会发生在离船前？是否基于情报或直觉？",
+     "role": "原文",
+     "match": "desertion, made my heart beat.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被发现"
+    },
+    {
+     "t": "第 31 章 · 1702 I should like to",
+     "e": "I wanted to see the saloon for the last time. I descended the stairs, and arrived in the museum where I had passed so many useful and agreeable hours. I looked at all its riches, all its treasures, like a man on the eve of an eternal exile who was leaving never to return. These wonders of nature, these masterpieces of art, among which, for so many days, my life had been concentrated, I was going to abandon them forever! I should like to have taken a last look through the windows of the saloon into the waters of the Atlantic; but the panels were hermetically closed, and a cloak of steel separated me from that ocean which I had not yet explored.",
+     "loc": "第 31 章 · 1702 · 先定位原文再独立生成",
+     "n": "作者渴望最后一次透过沙龙的窗户凝望大西洋，象征对过往生活的告别与未竟探索的遗憾。此愿望与“hermetically closed panels”形成矛盾，暗示物理阻隔与心理渴望的冲突。明示的是作者的主观愿望，猜测的是为何窗户被封——是否因安全或象征性隔离？原文未解释为何“未探索”的海洋此刻被阻隔，也未说明作者是否真正“放弃”了探索。",
+     "role": "原文",
+     "match": "I should like to have taken a last look through the windows of the sal",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　hermetically closed panels / 未探索 / 放弃"
+    },
+    {
+     "t": "第 31 章 · 1703 In passing throu",
+     "e": "In passing through the saloon, I came near the door, let into the angle, which opened into the captain’s room. To my great surprise this door was ajar. I drew back, involuntarily. If Captain Nemo should be in his room, he could see me. But, hearing no noise, I drew nearer. The room was deserted. I pushed open the door, and took some steps forward. Still the same monk-like severity of aspect.",
+     "loc": "第 31 章 · 1703 · 先定位原文再独立生成",
+     "n": "作者在穿过沙龙时接近一扇嵌入角落的门，该门通向船长舱室。此描述强调空间布局与作者的行动路径，暗示其有意接近但保持警惕。门“嵌入角落”暗示隐蔽性，与后文“门半开”形成张力，强化悬念。作者未说明为何“无意中”靠近，仅称“出于惊讶”，属明示。未解释门为何半开，是否有人故意为之，仍属未解之谜。",
+     "role": "原文",
+     "match": "In passing through the saloon, I came near the door, let into the angl",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　嵌入角落 / 门半开 / 无意中 / 出于惊讶"
+    },
+    {
+     "t": "第 31 章 · 1704 The first beat o",
+     "e": "Suddenly the clock struck eight. The first beat of the hammer on the bell awoke me from my dreams. I trembled as if an invisible eye had plunged into my most secret thoughts, and I hurried from the room.",
+     "loc": "第 31 章 · 1704 · 先定位原文再独立生成",
+     "n": "该句描述钟声第一声敲击唤醒了叙述者，暗示其正沉睡或半梦半醒状态。\"hammer on the bell\" 明确指钟楼的机械敲击，而\"awoke me from my dreams\" 表明其梦境被突然打断，情绪上伴随“trembled”所体现的惊惧。两者构成因果：钟声（外部刺激）→ 梦境中断 → 情绪反应。未解决的问题：为何钟声第一声如此具有心理冲击力？是否与钟声频率、时间点或叙述者心理状态有关？",
+     "role": "原文",
+     "match": "The first beat of the hammer on the bell awoke me from my dreams.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1705 The log indicate",
+     "e": "There my eye fell upon the compass. Our course was still north. The log indicated moderate speed, the manometer a depth of about sixty feet.",
+     "loc": "第 31 章 · 1705 · 先定位原文再独立生成",
+     "n": "该句明示船速适中、水深约六十英尺，通过“log”与“manometer”两个仪器并列，暗示航行状态被客观仪器记录。两者共同构成航行数据的双重验证，但未说明为何水深与航速同时被强调，也未解释其与“compass”或“north course”的关联性。原文未解决：为何在航向不变时，需同时记录速度与深度？",
+     "role": "原文",
+     "match": "The log indicated moderate speed, the manometer a depth of about sixty",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　north course"
+    },
+    {
+     "t": "第 31 章 · 1706 I returned to my",
+     "e": "I returned to my room, clothed myself warmly—sea boots, an otterskin cap, a great-coat of byssus, lined with sealskin; I was ready, I was waiting. The vibration of the screw alone broke the deep silence which reigned on board. I listened attentively. Would no loud voice suddenly inform me that Ned Land had been surprised in his projected flight? A mortal dread hung over me, and I vainly tried to regain my accustomed coolness.",
+     "loc": "第 31 章 · 1706 · 先定位原文再独立生成",
+     "n": "作者返回房间后迅速穿戴厚重装备，包括海靴、海獭皮帽与byssus大衣，暗示即将面对严寒或危险环境。此行为与后文“等待”形成张力，表明其心理状态已高度紧张。装备细节（如海獭皮、海豹皮内衬）强化生存准备的紧迫性，也暗示环境极端。但未说明为何如此着装，也未解释“等待”对象是谁或为何如此恐惧——这仍是未解之谜。",
+     "role": "原文",
+     "match": "I returned to my room, clothed myself warmly—sea boots, an otterskin c",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　等待 / 等待"
+    },
+    {
+     "t": "第 31 章 · 1707 At a few minutes",
+     "e": "At a few minutes to nine, I put my ear to the captain’s door. No noise. I left my room and returned to the saloon, which was half in obscurity, but deserted.",
+     "loc": "第 31 章 · 1707 · 先定位原文再独立生成",
+     "n": "在九点前几分钟，我贴耳倾听船长房门，表明我刻意确认内部动静，暗示对船长状态的关切或潜伏的不安。此动作与后文“无声音”形成因果，强化环境静谧与潜在危险的张力。但未说明我为何此时行动，也未交代是否曾怀疑船长，这些动机仍悬而未决。",
+     "role": "原文",
+     "match": "At a few minutes to nine, I put my ear to the captain’s door.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无声音"
+    },
+    {
+     "t": "第 31 章 · 1708 I placed myself ",
+     "e": "I opened the door communicating with the library. The same insufficient light, the same solitude. I placed myself near the door leading to the central staircase, and there waited for Ned Land’s signal.",
+     "loc": "第 31 章 · 1708 · 先定位原文再独立生成",
+     "n": "作者将自己置于通往中央楼梯的门边，暗示其位置具有战略意义，便于观察或响应后续行动。此动作与前文“与图书馆沟通”形成空间延续，表明角色未离开原区域，而是调整位置以等待信号。该短语未说明为何选此门边，也未解释“Ned Land’s signal”的性质，是明示位置安排，但未解决为何此位置被选中，以及信号如何触发。",
+     "role": "原文",
+     "match": "I placed myself near the door leading to the central staircase, and th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　与图书馆沟通"
+    },
+    {
+     "t": "第 31 章 · 1709 I felt that we w",
+     "e": "At that moment the trembling of the screw sensibly diminished, then it stopped entirely. The silence was now only disturbed by the beatings of my own heart. Suddenly a slight shock was felt; and I knew that the Nautilus had stopped at the bottom of the ocean. My uneasiness increased. The Canadian’s signal did not come. I felt inclined to join Ned Land and beg of him to put off his attempt. I felt that we were not sailing under our usual conditions.",
+     "loc": "第 31 章 · 1709 · 先定位原文再独立生成",
+     "n": "该句表明说话者察觉到当前航行状态与以往不同，暗示异常。前文提到潜艇停在海底、心跳声与寂静、加拿大人未发出信号，这些细节共同构成“非正常状态”的证据。句中“usual conditions”与前述环境变化形成对比，明示异常感。但原文未解释为何“非正常”——是机械故障、人为操控，还是未知危险？这一问题未被解答。",
+     "role": "原文",
+     "match": "I felt that we were not sailing under our usual conditions.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　非正常状态 / 非正常"
+    },
+    {
+     "t": "第 31 章 · 1710 At this moment t",
+     "e": "At this moment the door of the large saloon opened, and Captain Nemo appeared. He saw me, and, without further preamble, began in an amiable tone of voice:",
+     "loc": "第 31 章 · 1710 · 先定位原文再独立生成",
+     "n": "此时大厅的门打开，尼莫船长现身。他看见我，未加寒暄便开口，语气友善。此句明示场景转换与人物登场，强调“无预兆”与“直接互动”，暗示尼莫船长掌控节奏。未解问题：为何他“未加寒暄”却“语气友善”，是否预示后续态度转变？",
+     "role": "原文",
+     "match": "At this moment the door of the large saloon opened, and Captain Nemo a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无预兆 / 直接互动 / 未加寒暄 / 语气友善"
+    },
+    {
+     "t": "第 31 章 · 1711 Do you know the ",
+     "e": "“Ah, sir! I have been looking for you. Do you know the history of Spain?”",
+     "loc": "第 31 章 · 1711 · 先定位原文再独立生成",
+     "n": "该短语是对话中一方突然抛出的提问，带有试探或转移话题的意图。它与前文“Ah, sir! I have been looking for you”形成衔接，暗示提问者可能因寻找对方而产生某种目的，但具体动机未明。提问本身看似普通，实则可能隐含对对方知识背景的评估或对西班牙历史的特定兴趣。但原文未说明提问者为何关心此话题，也未交代对方是否知晓，留下动机与回应的悬而未决。",
+     "role": "原文",
+     "match": "Do you know the history of Spain?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1712 Now, one might k",
+     "e": "Now, one might know the history of one’s own country by heart; but in the condition I was at the time, with troubled mind and head quite lost, I could not have said a word of it.",
+     "loc": "第 31 章 · 1712 · 先定位原文再独立生成",
+     "n": "该短语通过对比强调认知状态的差异：即便某人熟记本国历史，但在“我”当时精神混乱、思维失焦的状态下，也完全无法表达。此句明示“记忆能力”与“心理状态”的关联，暗示认知功能受情绪干扰。未解决的问题是：为何“我”的心理状态如此混乱？是否与外部事件或内在情绪直接相关？",
+     "role": "原文",
+     "match": "Now, one might know the history of one’s own country by heart; but in ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　记忆能力 / 心理状态"
+    },
+    {
+     "t": "第 31 章 · 1713 “Well,” continue",
+     "e": "“Well,” continued Captain Nemo, “you heard my question? Do you know the history of Spain?”",
+     "loc": "第 31 章 · 1713 · 先定位原文再独立生成",
+     "n": "“well” 表示话锋转折，暗示前文有铺垫或质疑，此处承接前文，使提问更具压迫感。Captain Nemo 用“continued”强调对话延续性，表明他未被回应打断，语气中带权威。问句“you heard my question?” 是双重确认，既检验对方是否注意，也隐含对沉默的不满。此句未明确说明历史问题的背景，但暗示对话主题已转向西班牙历史，尚无解释为何突然提问。",
+     "role": "原文",
+     "match": "“Well,” continued Captain Nemo, “you heard my question?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well"
+    },
+    {
+     "t": "第 31 章 · 1714 “Very slightly,”",
+     "e": "“Very slightly,” I answered.",
+     "loc": "第 31 章 · 1714 · 先定位原文再独立生成",
+     "n": "“Very slightly,” I answered. 这句是人物对某个问题的简短回应，语气轻描淡写，暗示其态度或立场并不强烈。它与前文提问形成互动，但未展开解释，留下语义模糊空间。该短语的“very slightly”在程度上极弱，可能表示轻微否定、轻微肯定或轻微回避，但原文未明确语境，无法判断其真实意图。未解决的问题：作者为何选择如此克制的回应？是否隐含情绪或策略？",
+     "role": "原文",
+     "match": "“Very slightly,” I answered.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　very slightly"
+    },
+    {
+     "t": "第 31 章 · 1715 Sir, listen well",
+     "e": "“Well, here are learned men having to learn,” said the captain. “Come, sit down, and I will tell you a curious episode in this history. Sir, listen well,” said he; “this history will interest you on one side, for it will answer a question which doubtless you have not been able to solve.”",
+     "loc": "第 31 章 · 1715 · 先定位原文再独立生成",
+     "n": "“Sir, listen well”是船长对听众的直接指令，意在强调后续讲述的重要性。他称这段历史“会从一个方面吸引你”，暗示其内容能解答听众尚未解决的疑问，从而建立期待。此句与前文“learned men having to learn”形成对比，凸显历史叙述的特殊价值。但原文未说明“一个方面”具体指什么，也未明确“疑问”是什么，使听众动机与内容关联性存疑。",
+     "role": "原文",
+     "match": "Sir, listen well,” said he; “this history will interest you on one sid",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　会从一个方面吸引你 / 一个方面 / 疑问"
+    },
+    {
+     "t": "第 31 章 · 1716 “I listen, capta",
+     "e": "“I listen, captain,” said I, not knowing what my interlocutor was driving at, and asking myself if this incident was bearing on our projected flight.",
+     "loc": "第 31 章 · 1716 · 先定位原文再独立生成",
+     "n": "说话者回应“我听你说，船长”，但明确表示不了解对方意图，内心疑惑当前事件是否影响原定飞行计划。此句体现说话者被动倾听、认知模糊的状态，与后文“是否影响飞行”形成因果关联。未解决的问题：说话者为何未主动追问或澄清对方意图？其“听”的态度是否出于服从或无奈？",
+     "role": "原文",
+     "match": "“I listen, captain,” said I, not knowing what my interlocutor was driv",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我听你说，船长 / 是否影响飞行"
+    },
+    {
+     "t": "第 31 章 · 1717 You cannot be ig",
+     "e": "“Sir, if you have no objection, we will go back to 1702. You cannot be ignorant that your king, Louis XIV, thinking that the gesture of a potentate was sufficient to bring the Pyrenees under his yoke, had imposed the Duke of Anjou, his grandson, on the Spaniards. This prince reigned more or less badly under the name of Philip V, and had a strong party against him abroad. Indeed, the preceding year, the royal houses of Holland, Austria, and England had concluded a treaty of alliance at the Hague, with the intention of plucking the crown of Spain from the head of Philip V, and placing it on that of an archduke to whom they prematurely gave the title of Charles III.",
+     "loc": "第 31 章 · 1717 · 先定位原文再独立生成",
+     "n": "该句明示路易十四曾试图通过安排其孙子安茹公爵继承西班牙王位，以武力或政治姿态确立对比利牛斯山脉以南的控制。此行为引发欧洲列强联合反对，尤其荷兰、奥地利与英国于前一年缔结海牙同盟，意图废黜腓力五世并扶植奥地利的查理三世。短语“you cannot be ignorant”强调对方应知此历史事实，暗示其对法国王室的意图缺乏认知。未解决的问题：为何路易十四未预见此联盟的迅速形成？",
+     "role": "原文",
+     "match": "You cannot be ignorant that your king, Louis XIV, thinking that the ge",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　you cannot be ignorant"
+    },
+    {
+     "t": "第 31 章 · 1718 This convoy was ",
+     "e": "“Spain must resist this coalition; but she was almost entirely un-provided with either soldiers or sailors. However, money would not fail them, provided that their galleons, laden with gold and silver from America, once entered their ports. And about the end of 1702 they expected a rich convoy which France was escorting with a fleet of twenty-three vessels, commanded by Admiral Château-Renaud, for the ships of the coalition were already beating the Atlantic. This convoy was to go to Cadiz, but the admiral, hearing that an English fleet was cruising in those waters, resolved to make for a French port.",
+     "loc": "第 31 章 · 1718 · 先定位原文再独立生成",
+     "n": "该段落描述西班牙为抵抗联盟而亟需物资，尤其依赖美洲运来的金银船队。原计划中，法国护航舰队护送的船队本应驶往加的斯，但因得知英军在该海域巡航，指挥官改道驶向法国港口。这一决策直接关联到西班牙防御能力的脆弱性——其军事力量不足，唯有依赖海上补给。未解决的问题是：为何法国指挥官未提前调整航线，而是等到情报后才改变计划？这是否暗示其情报系统存在延迟？",
+     "role": "原文",
+     "match": "This convoy was to go to Cadiz, but the admiral, hearing that an Engli",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1719 They wanted to b",
+     "e": "“The Spanish commanders of the convoy objected to this decision. They wanted to be taken to a Spanish port, and if not to Cadiz, into Vigo Bay, situated on the northwest coast of Spain, and which was not blocked.",
+     "loc": "第 31 章 · 1719 · 先定位原文再独立生成",
+     "n": "西班牙护航指挥官反对此决定，明确要求前往西班牙港口，首选是卡迪兹，次选是未被封锁的维哥湾。该短语表明他们对目的地有明确优先级，且强调维哥湾的可用性作为备选方案。未解决的问题是：为何他们不选择维哥湾而非卡迪兹？原文未说明其偏好差异或地理/战略原因。",
+     "role": "原文",
+     "match": "They wanted to be taken to a Spanish port, and if not to Cadiz, into V",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1720 “Admiral Château",
+     "e": "“Admiral Château-Renaud had the rashness to obey this injunction, and the galleons entered Vigo Bay.",
+     "loc": "第 31 章 · 1720 · 先定位原文再独立生成",
+     "n": "该句明示“香榭丽舍将军”违抗命令却仍执行，暗示其行为冒失且违背上级意图。短语“had the rashness to obey”强调其行为的悖逆性，与后文“galleons entered Vigo Bay”形成因果：因他违抗，舰队才进入维哥湾。未解决的问题是：为何他明知禁令仍执行？是否另有隐情或命令被篡改？",
+     "role": "原文",
+     "match": "“Admiral Château-Renaud had the rashness to obey this injunction, and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　香榭丽舍将军"
+    },
+    {
+     "t": "第 31 章 · 1721 They must theref",
+     "e": "“Unfortunately, it formed an open road which could not be defended in any way. They must therefore hasten to unload the galleons before the arrival of the combined fleet; and time would not have failed them had not a miserable question of rivalry suddenly arisen.",
+     "loc": "第 31 章 · 1721 · 先定位原文再独立生成",
+     "n": "该句指出，由于地形形成易攻难守的开阔道路，故必须尽快卸载加莱昂船队物资，以防联合舰队抵达。此“必须”是基于防御形势所迫的战术判断，与前文“open road”直接关联。但未说明“hasten”具体指何方行动，亦未交代“rivalry”如何干扰卸载进程，此为原文未解之关键。",
+     "role": "原文",
+     "match": "They must therefore hasten to unload the galleons before the arrival o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　必须"
+    },
+    {
+     "t": "第 31 章 · 1722 asked Captain Ne",
+     "e": "“You are following the chain of events?” asked Captain Nemo.",
+     "loc": "第 31 章 · 1722 · 先定位原文再独立生成",
+     "n": "“asked Captain Nemo.”表明说话者正以直接提问方式确认对方是否在追踪事件脉络，凸显角色间互动的紧张感。此句为对话收尾，暗示前文有“你是否在追踪事件”的语境，但未明确说明提问者身份或动机。该短语与“you are following the chain of events?”构成完整问句，但未交代为何此时提问，也未说明Nemo是否期待对方回应，留下行为动机未解。",
+     "role": "原文",
+     "match": "asked Captain Nemo.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你是否在追踪事件 / you are following the chain of events?"
+    },
+    {
+     "t": "第 31 章 · 1723 “Perfectly,” sai",
+     "e": "“Perfectly,” said I, not knowing the end proposed by this historical lesson.",
+     "loc": "第 31 章 · 1723 · 先定位原文再独立生成",
+     "n": "“Perfectly,” said I，表明说话人自认理解或认同当前情境，但后半句“not knowing the end proposed by this historical lesson”揭示其认知盲区——他误以为自己已掌握历史教训的意图，实则未触及核心目的。此句构成认知错位：表面肯定，内里无知。未解问题：为何说话人会误判历史教训的“终点”？是信息缺失，还是主观误读？",
+     "role": "原文",
+     "match": "“Perfectly,” said I, not knowing the end proposed by this historical l",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　终点"
+    },
+    {
+     "t": "第 31 章 · 1724 They complained ",
+     "e": "“I will continue. This is what passed. The merchants of Cadiz had a privilege by which they had the right of receiving all merchandise coming from the West Indies. Now, to disembark these ingots at the port of Vigo was depriving them of their rights. They complained at Madrid, and obtained the consent of the weak-minded Philip that the convoy, without discharging its cargo, should remain sequestered in the roads of Vigo until the enemy had disappeared.",
+     "loc": "第 31 章 · 1724 · 先定位原文再独立生成",
+     "n": "商人向马德里申诉，因货物卸货地被指定为维戈港，侵犯了他们从西印度群岛进口商品的专营权。他们成功说服了菲利普——被描述为“头脑软弱”的君主——允许船队不卸货滞留维戈港，直到敌军撤离。此处“weak-minded”是作者对菲利普的主观评价，暗示其决策易受压力或非理性影响。但原文未说明为何菲利普会如此轻易妥协，也未解释马德里是否真正支持商人诉求。",
+     "role": "原文",
+     "match": "They complained at Madrid, and obtained the consent of the weak-minded",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　头脑软弱"
+    },
+    {
+     "t": "第 31 章 · 1725 “But while comin",
+     "e": "“But while coming to this decision, on the 22d of October, 1702, the English vessels arrived in Vigo Bay, when Admiral Château-Renaud, in spite of inferior forces, fought bravely. But seeing that the treasure must fall into the enemy’s hands, he burned and scuttled every galleon, which went to the bottom with their immense riches.”",
+     "loc": "第 31 章 · 1725 · 先定位原文再独立生成",
+     "n": "1702年10月22日，英舰抵达维哥湾之际，法方指挥官夏特鲁-雷诺德虽兵力劣势仍英勇作战，但为防止财宝落入敌手，他下令焚毁并凿沉所有加莱昂，致使巨量财富沉入海底。此句以“while coming to this decision”强调决策时刻与英舰抵达的同步性，暗示其行动是为应对英军逼近而被迫采取的极端措施。未说明他是否曾尝试谈判或拖延时间。",
+     "role": "原文",
+     "match": "“But while coming to this decision, on the 22d of October, 1702, the E",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1726 Captain Nemo sto",
+     "e": "Captain Nemo stopped. I admit I could not yet see why this history should interest me.",
+     "loc": "第 31 章 · 1726 · 先定位原文再独立生成",
+     "n": "“Captain Nemo stopped”是明示动作，表明角色突然中断前行或对话，暗示其行为具有目的性或情绪转折。此句与后文“我承认尚不知为何这段历史吸引我”形成对照，暗示Nemo的停顿可能与他即将揭示的历史相关。但原文未说明他为何停顿，也未解释“这段历史”具体指什么，因此读者无法判断其行为动机或历史内容的性质。",
+     "role": "原文",
+     "match": "Captain Nemo stopped.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我承认尚不知为何这段历史吸引我 / 这段历史"
+    },
+    {
+     "t": "第 31 章 · 1727 I asked.",
+     "e": "“Well?” I asked.",
+     "loc": "第 31 章 · 1727 · 先定位原文再独立生成",
+     "n": "“我问”是对话中一个简短的提问动作，表明说话者在等待回应或推动对话继续。它与前文“Well?”形成语义呼应，后者是试探性语气，而“I asked”则更明确地将动作指向提问行为本身。该短语未说明提问内容或对象，仅表明动作发生。未解决的问题是：此问句是否带有情绪色彩？是否隐含对前文的不满或期待？",
+     "role": "原文",
+     "match": "I asked.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我问"
+    },
+    {
+     "t": "第 31 章 · 1728 Aronnax,” replie",
+     "e": "“Well, M. Aronnax,” replied Captain Nemo, “we are in that Vigo Bay, and it rests with yourself whether you will penetrate its mysteries.”",
+     "loc": "第 31 章 · 1728 · 先定位原文再独立生成",
+     "n": "“it rests with yourself”表明行动的最终决定权在Aronnax手中，Nemo虽身处Vigo Bay，却未强迫他探索，而是赋予其选择权。此语暗示Nemo尊重对方意愿，同时暗含对未知风险的警示。未说明Aronnax是否真正理解“mysteries”的危险性，也未解释Nemo为何在此时提出选择——是出于试探？还是策略性退让？",
+     "role": "原文",
+     "match": "Aronnax,” replied Captain Nemo, “we are in that Vigo Bay, and it rests",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1729 The captain rose",
+     "e": "The captain rose, telling me to follow him. I had had time to recover. I obeyed. The saloon was dark, but through the transparent glass the waves were sparkling. I looked.",
+     "loc": "第 31 章 · 1729 · 先定位原文再独立生成",
+     "n": "船长起身并命令我跟随他，这一动作表明他正主导当前情境，暗示即将发生重要事件。他的“起身”是主动行为，“命令”则体现权威与紧迫感。此句与后文“我服从”形成顺承，说明角色间权力结构清晰。但原文未解释为何船长此时突然行动，也未说明他带我前往何处，其动机仍属未解之谜。",
+     "role": "原文",
+     "match": "The captain rose, telling me to follow him.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　起身 / 命令 / 我服从"
+    },
+    {
+     "t": "第 31 章 · 1730 Laden with their",
+     "e": "For half a mile around the Nautilus the waters seemed bathed in electric light. The sandy bottom was clean and bright. Some of the ship’s crew in their diving-dresses were clearing away half-rotten barrels and empty cases from the midst of the blackened wrecks. From these cases and from these barrels escaped ingots of gold and silver, cascades of piastres and jewels. The sand was heaped up with them. Laden with their precious booty the men returned to the Nautilus, disposed of their burden, and went back to this inexhaustible fishery of gold and silver.",
+     "loc": "第 31 章 · 1730 · 先定位原文再独立生成",
+     "n": "船员们携带着刚从沉船中打捞出的金银珠宝返回鹦鹉螺号，这些战利品堆满沙地，被他们搬运上船。短语“laden with their precious booty”强调他们满载而归，突显打捞成果之丰。此句承接前文对沉船中财宝的描写，形成因果闭环。但原文未说明这些财宝如何被分配或是否被用于后续航行，这一问题尚未解答。",
+     "role": "原文",
+     "match": "Laden with their precious booty the men returned to the Nautilus, disp",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　laden with their precious booty"
+    },
+    {
+     "t": "第 31 章 · 1731 Here on this ver",
+     "e": "I understood now. This was the scene of the battle of the 22d of October, 1702. Here on this very spot the galleons laden for the Spanish government had sunk. Here Captain Nemo came, according to his wants, to pack up those millions with which he burdened the Nautilus. It was for him and him alone America had given up her precious metals. He was heir direct, without anyone to share in those treasures torn from the Incas and from the conquered of Ferdinand Cortez.",
+     "loc": "第 31 章 · 1731 · 先定位原文再独立生成",
+     "n": "此处明确指出沉船位置与历史事件的重合，强调西班牙运银船在此处沉没，与后文尼莫船长劫掠宝藏形成因果关联。该短语将地理坐标与历史事实绑定，为后续解释尼莫行为提供背景依据。但原文未说明为何沉船恰好在此处，亦未解释尼莫如何精准定位此地，此为未解之谜。",
+     "role": "原文",
+     "match": "Here on this very spot the galleons laden for the Spanish government h",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1732 “Did you know, s",
+     "e": "“Did you know, sir,” he asked, smiling, “that the sea contained such riches?”",
+     "loc": "第 31 章 · 1732 · 先定位原文再独立生成",
+     "n": "该句以反问语气开启，通过“smiling”暗示说话者自信或带有诱导性，意在引发听者对“sea contained such riches”的认知转变。短语“Did you know, sir”具社交礼貌色彩，同时“such riches”暗示海洋财富远超听者想象。但原文未说明“riches”具体指什么，也未解释为何说话者如此强调，其真实意图或背景仍存疑。",
+     "role": "原文",
+     "match": "“Did you know, sir,” he asked, smiling, “that the sea contained such r",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 31 章 · 1733 “I knew,” I answ",
+     "e": "“I knew,” I answered, “that they value the money held in suspension in these waters at two millions.”",
+     "loc": "第 31 章 · 1733 · 先定位原文再独立生成",
+     "n": "我回应时明确表示自己知道对方对悬浮于水中的资金估值为两百万。此句为直接引语，表明说话人确知该数值，且“held in suspension in these waters”暗示资金非实体存于水中，而是某种隐喻或技术状态。未说明“这些水”具体指代何物，亦未解释为何悬浮资金会被估值。",
+     "role": "原文",
+     "match": "“I knew,” I answered, “that they value the money held in suspension in",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这些水"
+    },
+    {
+     "t": "第 31 章 · 1734 “Doubtless; but ",
+     "e": "“Doubtless; but to extract this money the expense would be greater than the profit. Here, on the contrary, I have but to pick up what man has lost; and not only in Vigo Bay, but in a thousand other spots where shipwrecks have happened, and which are marked on my submarine map. Can you understand now the source of the millions I am worth?”",
+     "loc": "第 31 章 · 1734 · 先定位原文再独立生成",
+     "n": "该短语表明说话者承认某种可能性，但强调其成本过高，无法盈利。这与后文形成对比：他无需“提取”财富，而是“拾取”他人遗失之物，暗示其财富来自无成本的掠夺性回收。此对比凸显其商业模式的非传统性。但原文未解释他如何确保这些沉船位置的精确性，也未说明他是否已实际执行这些打捞。",
+     "role": "原文",
+     "match": "“Doubtless; but to extract this money the expense would be greater tha",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　提取 / 拾取"
+    },
+    {
+     "t": "第 31 章 · 1735 But allow me to ",
+     "e": "“I understand, captain. But allow me to tell you that in exploring Vigo Bay you have only been beforehand with a rival society.”",
+     "loc": "第 31 章 · 1735 · 先定位原文再独立生成",
+     "n": "该句明示说话者正以谦逊姿态指出对方在探索Vigo Bay一事上未独占先机，暗示存在竞争者。其与“only been”构成对比，强调“仅此而已”，暗含对方成就未达预期或被超越。但原文未说明此“竞争者”是谁、为何未被提及，亦未解释为何“仅此而已”构成反驳，此为未解决之具体问题。",
+     "role": "原文",
+     "match": "But allow me to tell you that in exploring Vigo Bay you have only been",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　仅此而已 / 竞争者 / 仅此而已"
+    },
+    {
+     "t": "第 31 章 · 1736 “And which?”",
+     "e": "“And which?”",
+     "loc": "第 31 章 · 1736 · 先定位原文再独立生成",
+     "n": "“and which?” 是一个简短的反问句，用于在对话中要求对方进一步澄清或选择。它常出现在前文提出多个选项或模糊陈述后，暗示说话人期待对方明确具体是哪一个。该短语本身无新信息，仅起引导作用，其有效性依赖于上下文中的选项或语境。原文未说明“which”所指对象，也未交代提问者意图，因此无法判断其是否构成有效追问。",
+     "role": "原文",
+     "match": "“And which?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　and which?"
+    },
+    {
+     "t": "第 31 章 · 1737 “A society which",
+     "e": "“A society which has received from the Spanish government the privilege of seeking these buried galleons. The shareholders are led on by the allurement of an enormous bounty, for they value these rich shipwrecks at five hundred millions.”",
+     "loc": "第 31 章 · 1737 · 先定位原文再独立生成",
+     "n": "该短语指一个获得西班牙政府特许权的组织，可合法搜寻沉没西班牙商船。此特权是政府授予的，暗示其合法性与官方背书，而“股东被巨额回报吸引”则说明该组织运作动机源于经济利益。特许权与估值五亿的宝藏形成因果链，但原文未说明该特许权是否附带限制或费用，亦未解释政府为何授予此权。",
+     "role": "原文",
+     "match": "“A society which has received from the Spanish government the privileg",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　股东被巨额回报吸引"
+    },
+    {
+     "t": "第 31 章 · 1738 “Five hundred mi",
+     "e": "“Five hundred millions they were,” answered Captain Nemo, “but they are so no longer.”",
+     "loc": "第 31 章 · 1738 · 先定位原文再独立生成",
+     "n": "“Five hundred millions they were”是尼摩船长对过去某群体数量的陈述，后接“but they are so no longer”表明该群体已不复存在。此句通过对比“曾是”与“已非”，强调消亡的不可逆性。明示的是数量与状态的转变，但未说明“他们”指谁、为何消失，是原文未解决的具体问题。",
+     "role": "原文",
+     "match": "“Five hundred millions they were,” answered Captain Nemo, “but they ar",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　曾是 / 已非 / 他们"
+    },
+    {
+     "t": "第 31 章 · 1739 After all, I pit",
+     "e": "“Just so,” said I; “and a warning to those shareholders would be an act of charity. But who knows if it would be well received? What gamblers usually regret above all is less the loss of their money, than of their foolish hopes. After all, I pity them less than the thousands of unfortunates to whom so much riches well distributed would have been profitable, while for them they will be forever barren.”",
+     "loc": "第 31 章 · 1739 · 先定位原文再独立生成",
+     "n": "“After all, I pity them less than the thousands of unfortunates to whom” 表示说话者在对比两类人：一类是赌徒（前文所指），另一类是“不幸者”，后者因财富分配不均而长期贫困。此短语强调说话者对赌徒的同情程度低于对后者。前者因赌输钱而懊悔，后者因缺乏资源而永远无法受益。此处“unfortunates”明示为经济弱势群体，但“well distributed”与“barren”暗示财富分配机制未被解决，原文未说明如何改变这一机制。",
+     "role": "原文",
+     "match": "After all, I pity them less than the thousands of unfortunates to whom",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不幸者"
+    },
+    {
+     "t": "第 31 章 · 1740 I had no sooner ",
+     "e": "I had no sooner expressed this regret than I felt that it must have wounded Captain Nemo.",
+     "loc": "第 31 章 · 1740 · 先定位原文再独立生成",
+     "n": "作者刚表达遗憾，立刻意识到此举可能伤及尼莫船长。此句强调心理反应的即时性，“no sooner...than...”结构凸显因果连贯。作者推测对方情绪受损，但未说明尼莫船长实际反应，也未解释为何“遗憾”会引发“伤害感”。该推测属主观推断，缺乏直接证据支撑。",
+     "role": "原文",
+     "match": "I had no sooner expressed this regret than I felt that it must have wo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　no sooner...than... / 遗憾 / 伤害感"
+    },
+    {
+     "t": "第 31 章 · 1741 “Do you think th",
+     "e": "“Barren!” he exclaimed, with animation. “Do you think then, sir, that these riches are lost because I gather them? Is it for myself alone, according to your idea, that I take the trouble to collect these treasures? Who told you that I did not make a good use of it? Do you think I am ignorant that there are suffering beings and oppressed races on this earth, miserable creatures to console, victims to avenge? Do you not understand?”",
+     "loc": "第 31 章 · 1741 · 先定位原文再独立生成",
+     "n": "该短语是说话者对听者质疑的直接回应，意在反驳“财富因他收集而丧失”的观点。他强调自己并非为私利而积累，而是为更宏大的目的服务。此句承接前文“Barren!”的激动情绪，通过反问强化立场。明示其行动有正当性，但未说明“好用途”具体指什么，也未解释为何听者会误解其动机。原文未解决“他如何证明自己用途之正当”这一关键问题。",
+     "role": "原文",
+     "match": "“Do you think then, sir, that these riches are lost because I gather t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　财富因他收集而丧失 / 好用途 / 他如何证明自己用途之正当"
+    },
+    {
+     "t": "第 31 章 · 1742 And I then under",
+     "e": "Captain Nemo stopped at these last words, regretting perhaps that he had spoken so much. But I had guessed that, whatever the motive which had forced him to seek independence under the sea, it had left him still a man, that his heart still beat for the sufferings of humanity, and that his immense charity was for oppressed races as well as individuals. And I then understood for whom those millions were destined, which were forwarded by Captain Nemo when the Nautilus was cruising in the waters of Crete.",
+     "loc": "第 31 章 · 1742 · 先定位原文再独立生成",
+     "n": "我此时明白了那些被送往克里特海域时由尼莫船长转交的百万资金，其受惠对象是谁。这揭示了尼莫虽追求海底独立，却仍怀有对受压迫族群的悲悯。资金流向暗示其援助对象非个人，而是群体。但原文未明确说明这些资金具体援助了哪些族群或如何分配，也未交代尼莫是否亲自监督使用。",
+     "role": "原文",
+     "match": "And I then understood for whom those millions were destined, which wer",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1745 THE NEXT MORNING",
+     "e": "THE NEXT MORNING, THE 19th of February, I saw the Canadian enter my room. I expected this visit. He looked very disappointed.",
+     "loc": "第 32 章 · 1745 · 先定位原文再独立生成",
+     "n": "次日清晨，二月十九日，我目睹加拿大人进入我的房间，此行我早有预料。该短语明确标示事件发生的时间与具体动作，暗示叙述者对来访者身份与行为早有心理准备。时间点与“我看见”构成视觉见证，强化事件真实性。但未说明为何“我”预期其来访，亦未解释加拿大人“失望”的具体缘由，此为原文未解之谜。",
+     "role": "原文",
+     "match": "THE NEXT MORNING, THE 19th of February, I saw the Canadian enter my ro",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我看见 / 失望"
+    },
+    {
+     "t": "第 32 章 · 1746 “Well, sir?”",
+     "e": "“Well, sir?” said he.",
+     "loc": "第 32 章 · 1746 · 先定位原文再独立生成",
+     "n": "“well, sir?” 是一种礼貌但略带试探或打断的语气，常用于对话中回应对方的发言，暗示说话人希望对方继续或澄清。此处“well”可能表示犹豫或转折，而“sir”则体现对对方身份的尊重。该短语与前文语境形成互动，暗示对话即将推进或转折。但原文未说明说话人身份或对方反应，无法判断其真实意图或后续发展。",
+     "role": "原文",
+     "match": "“Well, sir?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well, sir? / well"
+    },
+    {
+     "t": "第 32 章 · 1747 “Well, Ned, fort",
+     "e": "“Well, Ned, fortune was against us yesterday.”",
+     "loc": "第 32 章 · 1747 · 先定位原文再独立生成",
+     "n": "这句话是说话者对 Ned 的直接回应，承认昨日遭遇不顺，将责任归于“命运”而非个人能力。语气中带点无奈与自嘲，暗示事件非人为可控。短语“fortune was against us”是核心，强调外部不可抗力，与“yesterday”形成时间锚点，限定事件范围。未说明具体遭遇，也未解释为何命运如此安排，留下“命运如何影响结果”的未解问题。",
+     "role": "原文",
+     "match": "“Well, Ned, fortune was against us yesterday.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　命运 / 命运如何影响结果"
+    },
+    {
+     "t": "第 32 章 · 1748 “Yes; that capta",
+     "e": "“Yes; that captain must needs stop exactly at the hour we intended leaving his vessel.”",
+     "loc": "第 32 章 · 1748 · 先定位原文再独立生成",
+     "n": "该句明示“船长必须在我们原定离船时间精确停泊”，体现对时间的严格要求。短语“must needs”为古英语强调语气，强化“必然性”。与“exactly at the hour”呼应，凸显计划的精确性。未解决的问题：为何如此强调时间？是否因后续行程依赖此节点？原文未说明时间紧迫性或后果。",
+     "role": "原文",
+     "match": "“Yes; that captain must needs stop exactly at the hour we intended lea",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船长必须在我们原定离船时间精确停泊 / 必然性"
+    },
+    {
+     "t": "第 32 章 · 1749 “Yes, Ned, he ha",
+     "e": "“Yes, Ned, he had business at his banker’s.”",
+     "loc": "第 32 章 · 1749 · 先定位原文再独立生成",
+     "n": "这句话是对话中的一句回应，确认了Ned所提及的某人确有前往银行的正当理由。短语“had business at his banker’s”表明该人有明确事务需处理，暗示其行为非偶然或可疑。此句未解释为何Ned提出此问题，也未说明该人是否已离开或银行具体事务内容，因此无法判断其行为是否正当或是否与后续情节相关。",
+     "role": "原文",
+     "match": "“Yes, Ned, he had business at his banker’s.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1750 “His banker’s!”",
+     "e": "“His banker’s!”",
+     "loc": "第 32 章 · 1750 · 先定位原文再独立生成",
+     "n": "“His banker’s!” 是一句突兀的呼喊，暗示说话者认定某物属于对方的银行，可能指代财物或账户归属。该短语与前文未明确的物品或情境关联，推测是银行职员或客户在争执中确认所有权。其语气急促，暗示紧张或误解。原文未说明为何突然提及“banker’s”，也未解释物品为何与银行相关，留下归属权与情境逻辑的未解疑问。",
+     "role": "原文",
+     "match": "“His banker’s!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1751 “Or rather his b",
+     "e": "“Or rather his banking-house; by that I mean the ocean, where his riches are safer than in the chests of the state.”",
+     "loc": "第 32 章 · 1751 · 先定位原文再独立生成",
+     "n": "“Or rather his banking-house”是比喻，指财富的存放处非传统银行，而是海洋——暗示财富以贸易或航海形式流通。后句“where his riches are safer than in the chests of the state”强调海洋比国家金库更安全，暗含对官方金融体系的不信任。但未说明为何海洋更安全，也未解释“riches”具体指什么资产，是货物、货币还是利润？",
+     "role": "原文",
+     "match": "“Or rather his banking-house; by that I mean the ocean, where his rich",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1752 I then related t",
+     "e": "I then related to the Canadian the incidents of the preceding night, hoping to bring him back to the idea of not abandoning the captain; but my recital had no other result than an energetically expressed regret from Ned, that he had not been able to take a walk on the battlefield of Vigo on his own account.",
+     "loc": "第 32 章 · 1752 · 先定位原文再独立生成",
+     "n": "作者向加拿大人复述前夜事件，意图唤起对方对不抛弃船长的重视，但对方反应偏离主题，仅表达对未能亲临维哥战场的遗憾。此句明示作者的沟通目的与实际效果的落差，暗示说服失败。未解决的问题是：为何对方对战场回忆如此执着，而对船长安危无动于衷？",
+     "role": "原文",
+     "match": "I then related to the Canadian the incidents of the preceding night, h",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1753 “However,” said ",
+     "e": "“However,” said he, “all is not ended. It is only a blow of the harpoon lost. Another time we must succeed, and to-night, if necessary—”",
+     "loc": "第 32 章 · 1753 · 先定位原文再独立生成",
+     "n": "“However,” said he, “all is not ended”表明说话者虽承认当前失败，但强调事态未终结，暗示后续仍有机会。此句承接前文的挫败，转折中保留希望，与后文“another time we must succeed”形成因果逻辑。明示失败可逆，但未说明为何“今夜”仍具关键性，亦未解释“失之 harpoon”如何影响后续行动，此为原文未解之关键矛盾。",
+     "role": "原文",
+     "match": "“However,” said he, “all is not ended.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　another time we must succeed / 今夜 / 失之 harpoon"
+    },
+    {
+     "t": "第 32 章 · 1754 “In what directi",
+     "e": "“In what direction is the Nautilus going?” I asked.",
+     "loc": "第 32 章 · 1754 · 先定位原文再独立生成",
+     "n": "这句话是叙述者直接向尼摩船长提问，询问“鹦鹉螺号”的航向，体现其对航行目标的关切。该短语作为对话开端，暗示后续将展开关于航程或目的地的讨论。提问本身无修饰，语气中性，但结合上下文，可能隐含对未知或危险航程的担忧。未明确回答者是谁，也未说明为何此刻提问，是当前段落未解决的悬念。",
+     "role": "原文",
+     "match": "“In what direction is the Nautilus going?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号"
+    },
+    {
+     "t": "第 32 章 · 1755 “I do not know,”",
+     "e": "“I do not know,” replied Ned.",
+     "loc": "第 32 章 · 1755 · 先定位原文再独立生成",
+     "n": "该句是角色Ned的直接引语，明示他拒绝提供信息或承认无知。此回应可能用于回避问题、表达不确定，或作为策略性沉默。其结构简洁，无修饰，强化了角色的被动或谨慎态度。未说明为何他不知，也未交代提问者身份或上下文，故无法判断其动机或后果。",
+     "role": "原文",
+     "match": "“I do not know,” replied Ned.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1756 “Well, at noon w",
+     "e": "“Well, at noon we shall see the point.”",
+     "loc": "第 32 章 · 1756 · 先定位原文再独立生成",
+     "n": "这句话表明说话人对即将发生的事持观望态度，暗示“中午时分”将揭晓结果或关键转折。“shall see the point”意味着届时才能判断情况是否如预期，隐含不确定性。此语境中，“noon”是具体时间节点，“see the point”是抽象判断行为，二者构成时间与认知的关联。未解决的问题：说话人所指的“point”究竟是什么？是否涉及外部事件或内部决策？",
+     "role": "原文",
+     "match": "“Well, at noon we shall see the point.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　中午时分"
+    },
+    {
+     "t": "第 32 章 · 1757 The course of th",
+     "e": "The Canadian returned to Conseil. As soon as I was dressed, I went into the saloon. The compass was not reassuring. The course of the Nautilus was S.S.W. We were turning our backs on Europe.",
+     "loc": "第 32 章 · 1757 · 先定位原文再独立生成",
+     "n": "该句明确指出“鹦鹉螺号”的航向为西南偏西（S.S.W.），与前文“我们背对欧洲”形成空间逻辑关联，暗示船只正远离大陆。此航向数据与指南针状态“不令人安心”相呼应，强化了航行的异常性。但原文未解释为何选择此航向，亦未说明是否受外部指令或自然因素驱动，这一决策动机尚无解答。",
+     "role": "原文",
+     "match": "The course of the Nautilus was S.S.W.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 我们背对欧洲 / 不令人安心"
+    },
+    {
+     "t": "第 32 章 · 1758 I waited with so",
+     "e": "I waited with some impatience till the ship’s place was pricked on the chart. At about half-past eleven the reservoirs were emptied, and our vessel rose to the surface of the ocean. I rushed toward the platform. Ned Land had preceded me. No more land in sight. Nothing but an immense sea. Some sails on the horizon, doubtless those going to San Roque in search of favorable winds for doubling the Cape of Good Hope. The weather was cloudy. A gale of wind was preparing. Ned raved, and tried to pierce the cloudy horizon. He still hoped that behind all that fog stretched the land he so longed for.",
+     "loc": "第 32 章 · 1758 · 先定位原文再独立生成",
+     "n": "“我等待着，有些不耐烦，直到船的位置被标在地图上。”这句话表明主角在等待一个关键的地理确认点——船的坐标被正式标注在航海图上，象征着航行计划的落实。此动作是后续行动的前提，如升出水面、登平台等。明示的是等待行为与地图标注的因果关系，暗示对精确导航的依赖。未解决的问题：为何主角如此急切？是否因后续任务紧迫？",
+     "role": "原文",
+     "match": "I waited with some impatience till the ship’s place was pricked on the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我等待着，有些不耐烦，直到船的位置被标在地图上。"
+    },
+    {
+     "t": "第 32 章 · 1759 Then the sea bec",
+     "e": "At noon the sun showed itself for an instant. The second profited by this brightness to take its height. Then the sea becoming more billowy, we descended, and the panel closed.",
+     "loc": "第 32 章 · 1759 · 先定位原文再独立生成",
+     "n": "“Then the sea becoming more billowy, we descended, and the panel closed” 描述了因海面波浪加剧，观测者被迫下撤，观测舱门随之关闭。此句承接前文“太阳短暂出现”后立即进行的观测动作，暗示天气变化影响操作。明示因果：浪大→下撤→舱门关闭。未解决的问题：为何“panel closed”是唯一应对措施？是否还有其他安全程序未提及？",
+     "role": "原文",
+     "match": "Then the sea becoming more billowy, we descended, and the panel closed",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　太阳短暂出现"
+    },
+    {
+     "t": "第 32 章 · 1760 An hour after, u",
+     "e": "An hour after, upon consulting the chart, I saw the position of the Nautilus was marked at 16° 17’ longitude, and 33° 22’ latitude, at 150 leagues from the nearest coast. There was no means of flight, and I leave you to imagine the rage of the Canadian, when I informed him of our situation.",
+     "loc": "第 32 章 · 1760 · 先定位原文再独立生成",
+     "n": "一小时后，我查阅海图，发现鹦鹉螺号位于东经16度17分、北纬33度22分，距最近海岸150海里。此句明示作者通过海图确认位置，强调“一小时后”暗示时间紧迫，而“距海岸150海里”暗示孤立无援。未解决的问题是：为何作者未提及如何获取或更新海图，是否依赖仪器或目测？",
+     "role": "原文",
+     "match": "An hour after, upon consulting the chart, I saw the position of the Na",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　一小时后 / 距海岸150海里"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

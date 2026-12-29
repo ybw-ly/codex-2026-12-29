@@ -1,0 +1,64 @@
+{
+ "id": 693,
+ "text": "But why should I dwell upon the incidents that followed this last overwhelming event? Mine has been a tale of horrors; I have reached their acme, and what I must now relate can but be tedious to you. Know that, one by one, my friends were snatched away; I was left desolate. My own strength is exhausted; and I must tell, in a few words, what remains of my hideous narration.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "16",
+   375
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "overwhelming",
+  "tedious",
+  "snatched",
+  "dwell"
+ ],
+ "spans": [
+  [
+   0,
+   85
+  ],
+  [
+   85,
+   199
+  ],
+  [
+   199,
+   274
+  ],
+  [
+   274,
+   375
+  ]
+ ],
+ "center": [
+  85,
+  199
+ ],
+ "quote": " Mine has been a tale of horrors; I have reached their acme, and what I must now relate can but be tedious to you.",
+ "contrast": "But why should I dwell upon the incidents that followed this last overwhelming event?",
+ "previous": 0.6906017065048218,
+ "link": 634,
+ "similarity": 0.7607,
+ "note": "延续上段，线索「But」。跨章 634，共词 strength。",
+ "ask": "结合「overwhelming」，转变之前的必要条件是什么？",
+ "interpretation": "作者承认自己经历的恐怖已达顶点，暗示后续事件虽仍需叙述，但已无新冲击力。此语承接前文“last overwhelming event”，表明转折点已过，余下内容将趋于平淡。作者自述“exhausted”与“tedious”形成因果，暗示叙述动机已非情感驱动。未解问题：为何作者仍坚持讲述，若已无新恐怖，是否另有隐情？",
+ "anchor": "Mine has been a tale of horrors; I have reached their acme, and what I",
+ "offset": 86,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 205,
+  "total_tokens": 299,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

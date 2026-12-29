@@ -1,0 +1,56 @@
+{
+ "id": 675,
+ "text": "Thus Elizabeth endeavoured to divert her thoughts and mine from all reflection upon melancholy subjects. But her temper was fluctuating; joy for a few instants shone in her eyes, but it continually gave place to distraction and reverie.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "41",
+   236
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "fluctuating",
+  "reverie",
+  "subjects",
+  "divert"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ],
+  [
+   104,
+   236
+  ]
+ ],
+ "center": [
+  0,
+  104
+ ],
+ "quote": "Thus Elizabeth endeavoured to divert her thoughts and mine from all reflection upon melancholy subjects.",
+ "contrast": " But her temper was fluctuating; joy for a few instants shone in her eyes, but it continually gave place to distraction and reverie.",
+ "previous": 0.6269230246543884,
+ "link": 112,
+ "similarity": 0.6664,
+ "note": "邻段对照，线索「But」。跨章 112，共词 thoughts, place, elizabeth。",
+ "ask": "结合「fluctuating」，动机来自自述还是旁观推断？",
+ "interpretation": "伊丽莎白试图转移我们对忧郁话题的思考，但她的性情不稳定，短暂的喜悦随即被分心与沉思取代。此处“divert her thoughts and mine”表明她主动干预两人心理状态，试图营造轻松氛围，但“fluctuating”与“reverie”揭示其努力无效，情绪反复。未解决的问题：为何她如此执着于转移注意力？是否暗示她自身亦受情绪困扰？",
+ "anchor": "Thus Elizabeth endeavoured to divert her thoughts and mine from all re",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 163,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

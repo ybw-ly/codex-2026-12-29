@@ -1,0 +1,52 @@
+{
+ "id": 1592,
+ "text": "I turned toward Captain Nemo, and in an agitated voice exclaimed:",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "61",
+   65
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "agitated",
+  "voice",
+  "turned",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   65
+  ]
+ ],
+ "center": [
+  0,
+  65
+ ],
+ "quote": "I turned toward Captain Nemo, and in an agitated voice exclaimed:",
+ "contrast": "",
+ "previous": 0.3684441149234772,
+ "link": 785,
+ "similarity": 0.7724,
+ "note": "与上段关联较弱。跨章 785，共词 nemo。",
+ "ask": "结合「agitated」，答复改变了先前哪项要求？",
+ "interpretation": "我转向尼莫船长，语气激动地喊道：这一句明示了说话者情绪紧张，动作上转向对方，暗示即将有重要或紧急的表达。\"agitated voice\" 表明情绪波动，可能因危机或冲突触发。\"exclaimed\" 暗示内容具有突发性或强烈性。但原文未说明具体喊什么，也未交代为何转向尼莫，这使我们无法判断事件性质或人物动机。",
+ "anchor": "I turned toward Captain Nemo, and in an agitated voice exclaimed:",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 130,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

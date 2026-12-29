@@ -1,0 +1,78 @@
+{
+ "id": 323,
+ "text": "“It was morning when I awoke, and my first care was to visit the fire. I uncovered it, and a gentle breeze quickly fanned it into a flame. I observed this also, and contrived a fan of branches, which roused the embers when they were nearly extinguished. When night came again, I found, with pleasure, that the fire gave light as well as heat; and that the discovery of this element was useful to me in my food; for I found some of the offals that the travellers had left had been roasted, and tasted much more savoury than the berries I gathered from the trees. I tried, therefore, to dress my food in the same manner, placing it on the live embers. I found that the berries were spoiled by this operation, and the nuts and roots much improved.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "8",
+   744
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "embers",
+  "berries",
+  "fire",
+  "food"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   138
+  ],
+  [
+   138,
+   253
+  ],
+  [
+   253,
+   498
+  ],
+  [
+   498,
+   561
+  ],
+  [
+   561,
+   649
+  ],
+  [
+   649,
+   744
+  ]
+ ],
+ "center": [
+  138,
+  253
+ ],
+ "quote": " I observed this also, and contrived a fan of branches, which roused the embers when they were nearly extinguished.",
+ "contrast": " I tried, therefore, to dress my food in the same manner, placing it on the live embers.",
+ "previous": 0.8382167220115662,
+ "link": 452,
+ "similarity": 0.7192,
+ "note": "延续上段，线索「therefore」。跨章 452，共词 fire, fanned, quickly, nearly。",
+ "ask": "结合「embers」，转变之前的必要条件是什么？",
+ "interpretation": "作者观察到风助燃的现象，并据此制作简易扇具以复燃即将熄灭的余烬，这是对自然现象的主动模仿与技术转化。该行为直接服务于生存需求——维持火源，进而支持夜间照明与食物加工。但原文未说明作者如何判断“风助燃”的时机或如何选择合适枝条制作扇具，也未提及该工具是否可重复使用或存在失效风险。",
+ "anchor": "I observed this also, and contrived a fan of branches, which roused th",
+ "offset": 139,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 287,
+  "total_tokens": 378,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "风助燃"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": 538,
+ "text": "“Another application of electricity. This dial hanging in front of us indicates the speed of the Nautilus. An electric thread puts it in communication with the screw, and the needle indicates the real speed. Look! now we are spinning along with a uniform speed of fifteen miles an hour.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "17",
+   287
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "indicates",
+  "speed",
+  "dial",
+  "thread"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   106
+  ],
+  [
+   106,
+   207
+  ],
+  [
+   207,
+   213
+  ],
+  [
+   213,
+   287
+  ]
+ ],
+ "center": [
+  36,
+  106
+ ],
+ "quote": " This dial hanging in front of us indicates the speed of the Nautilus.",
+ "contrast": " An electric thread puts it in communication with the screw, and the needle indicates the real speed.",
+ "previous": 0.425506055355072,
+ "link": 2058,
+ "similarity": 0.7672,
+ "note": "邻段对照。跨章 2058，共词 needle, look, nautilus。",
+ "ask": "结合「indicates」，行动改变了谁的处境？",
+ "interpretation": "该仪表悬挂在前方，用于显示鹦鹉螺号当前航行速度。它通过一根电丝与螺旋桨相连，实现速度实时反馈，指针则直观呈现实际速率。此设计将机械动力与电学传感结合，体现当时科技对航行控制的革新。但原文未说明该仪表是否具备校准机制，或如何应对水流等外部干扰。",
+ "anchor": "This dial hanging in front of us indicates the speed of the Nautilus.",
+ "offset": 37,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 172,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

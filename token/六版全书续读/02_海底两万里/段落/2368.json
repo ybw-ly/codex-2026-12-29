@@ -1,0 +1,116 @@
+{
+ "id": 2368,
+ "text": "I had made up my mind to all. The Canadian left me. I reached the platform, on which I could with difficulty support myself against the shock of the waves. The sky was threatening, but as land was in those thick brown shadows we must fly. I returned to the saloon, fearing and yet hoping to see Captain Nemo, wishing and yet not wishing to see him. What could I have said to him? Could I hide the involuntary horror with which he inspired me? No. It was better that I should not meet him face to face; better to forget him. And yet—How long seemed that day, the last that I should pass in the Nautilus. I remained alone. Ned Land and Conseil avoided speaking, for fear of betraying themselves. At six I dined, but I was not hungry; I forced myself to eat in spite of my disgust, that I might not weaken myself. At half-past six Ned Land came to my room saying, “We shall not see each other again before our departure. At ten the moon will not be risen. We will profit by the darkness. Come to the boat; Conseil and I will wait for you.”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "16",
+   1036
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "wishing",
+  "face",
+  "better",
+  "inspired"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ],
+  [
+   29,
+   51
+  ],
+  [
+   51,
+   155
+  ],
+  [
+   155,
+   238
+  ],
+  [
+   238,
+   348
+  ],
+  [
+   348,
+   379
+  ],
+  [
+   379,
+   442
+  ],
+  [
+   442,
+   446
+  ],
+  [
+   446,
+   523
+  ],
+  [
+   523,
+   602
+  ],
+  [
+   602,
+   620
+  ],
+  [
+   620,
+   693
+  ],
+  [
+   693,
+   810
+  ],
+  [
+   810,
+   917
+  ],
+  [
+   917,
+   952
+  ],
+  [
+   952,
+   984
+  ],
+  [
+   984,
+   1036
+  ]
+ ],
+ "center": [
+  984,
+  1036
+ ],
+ "quote": " Come to the boat; Conseil and I will wait for you.”",
+ "contrast": " The sky was threatening, but as land was in those thick brown shadows we must fly.",
+ "previous": 0.5530006289482117,
+ "link": 1693,
+ "similarity": 0.825,
+ "note": "邻段对照，线索「but」。跨章 1693，共词 profit, land, canadian, nemo。",
+ "ask": "结合「wishing」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是内德·兰德对主角的告别指令，明确指示主角在十点前前往小艇，他与康塞尔将在此等候。此语暗示三人即将分离，且行动需在月未升起的黑暗中进行，凸显逃亡的紧迫性。明示了时间、地点与人物分工，但未说明为何选择此时、小艇是否已准备妥当，以及主角是否真正愿意配合。",
+ "anchor": "Come to the boat; Conseil and I will wait for you.”",
+ "offset": 985,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 356,
+  "total_tokens": 447,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

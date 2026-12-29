@@ -1,0 +1,55 @@
+{
+ "id": 1994,
+ "text": "“Till to-morrow,” said the captain quietly, and we returned to the Nautilus amid these atmospheric disturbances.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "17",
+   112
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "atmospheric",
+  "disturbances",
+  "morrow",
+  "quietly"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "“Till to-morrow,” said the captain quietly, and we returned to the Nautilus amid these atmospheric disturbances.",
+ "contrast": "",
+ "previous": 0.640890896320343,
+ "link": 1072,
+ "similarity": 0.7679,
+ "note": "邻段对照。跨章 1072，共词 morrow, nautilus。",
+ "ask": "结合「atmospheric」，转变之前的必要条件是什么？",
+ "interpretation": "“Till to-morrow”是船长在气压异常时的简短宣告，表明他决定暂缓行动，等待次日再作决策。此语与“我们返回Nautilus”构成因果：因环境不稳定，故暂停外出，回归潜艇以保安全。该短语凸显船长的冷静与务实，但未说明“明日”具体指哪一天，也未交代气压异常是否已构成威胁，这仍是原文未解之谜。",
+ "anchor": "“Till to-morrow,” said the captain quietly, and we returned to the Nau",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 143,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们返回Nautilus",
+  "明日"
+ ]
+}

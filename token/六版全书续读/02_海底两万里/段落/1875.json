@@ -1,0 +1,49 @@
+{
+ "id": 1875,
+ "text": "“How, Conseil?”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "13",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“How, Conseil?”",
+ "contrast": "",
+ "previous": 0.548171877861023,
+ "link": 983,
+ "similarity": 0.8415,
+ "note": "邻段对照。跨章 983，共词 conseil。",
+ "ask": "结合「conseil」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对Conseil的直接提问，语气略带惊讶或质问，暗示Conseil刚刚做了某事或说了某话，引发说话者反应。短语“How”表明说话者对当前情境感到意外或需要确认，而“Conseil”是称呼，说明对话者身份明确。未说明具体事件，但可推断Conseil的行为或回应触发了此问。原文未解释Conseil为何被如此质问，也未交代上下文动机。",
+ "anchor": "“How, Conseil?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 111,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

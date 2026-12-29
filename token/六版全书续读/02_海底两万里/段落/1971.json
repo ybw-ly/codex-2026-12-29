@@ -1,0 +1,62 @@
+{
+ "id": 1971,
+ "text": "“I think so, too, M. Aronnax,” replied Captain Nemo. “I only wish you to observe that, after having made so many objections to my project, you are now crushing me with arguments in its favor!”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "36",
+   192
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "arguments",
+  "objections",
+  "project",
+  "crushing"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   52
+  ],
+  [
+   52,
+   192
+  ]
+ ],
+ "center": [
+  20,
+  52
+ ],
+ "quote": " Aronnax,” replied Captain Nemo.",
+ "contrast": " “I only wish you to observe that, after having made so many objections to my project, you are now crushing me with arguments in its favor!”",
+ "previous": 0.4529958665370941,
+ "link": 540,
+ "similarity": 0.7632,
+ "note": "邻段对照。跨章 540，共词 aronnax, nemo。",
+ "ask": "结合「arguments」，动机来自自述还是旁观推断？",
+ "interpretation": "Aronnax,” replied Captain Nemo. 这句是尼摩船长对阿龙纳斯的直接回应，语气中带有自嘲与讽刺，暗示阿龙纳斯先前反对他的计划，如今却用强力论据支持。此短语连接了人物互动与心理张力，凸显尼摩的被动处境。但原文未说明尼摩是否真正“被压制”，还是策略性退让，其真实态度仍存疑。",
+ "anchor": "Aronnax,” replied Captain Nemo.",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 158,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被压制"
+ ]
+}

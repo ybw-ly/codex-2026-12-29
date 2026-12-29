@@ -1,0 +1,53 @@
+{
+ "id": 267,
+ "text": "“That shock threw you as well as me into the sea?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "14",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "threw",
+  "shock"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ]
+ ],
+ "center": [
+  0,
+  50
+ ],
+ "quote": "“That shock threw you as well as me into the sea?”",
+ "contrast": "",
+ "previous": 0.32490432262420654,
+ "link": 544,
+ "similarity": 0.6719,
+ "note": "与上段关联较弱。跨章 544，向量相近，未命中共词。",
+ "ask": "结合「threw」，转变之前的必要条件是什么？",
+ "interpretation": "该句为直接引语，表明说话者在质问对方是否也因同一事件被抛入海中，暗示“那冲击”具有共同作用对象。短语“threw you as well as me”强调动作的双向性，凸显事件影响范围。但未说明“冲击”的具体性质或触发机制，也未解释为何“我”与“你”同时被抛入海中，是巧合还是必然。此句明示事件结果，但未解决冲击来源与因果链条。",
+ "anchor": "“That shock threw you as well as me into the sea?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 125,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那冲击",
+  "冲击"
+ ]
+}

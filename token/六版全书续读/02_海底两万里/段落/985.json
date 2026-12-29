@@ -1,0 +1,49 @@
+{
+ "id": 985,
+ "text": "“Drunk!”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "68",
+   8
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "drunk"
+ ],
+ "spans": [
+  [
+   0,
+   8
+  ]
+ ],
+ "center": [
+  0,
+  8
+ ],
+ "quote": "“Drunk!”",
+ "contrast": "",
+ "previous": 0.5023162364959717,
+ "link": 2380,
+ "similarity": 0.6437,
+ "note": "邻段对照。跨章 2380，向量相近，未命中共词。",
+ "ask": "结合「drunk」，转变之前的必要条件是什么？",
+ "interpretation": "“Drunk!” 是一个简短的感叹词，用于直接表达对某人醉酒状态的惊讶或指责。它常出现在对话或叙述中，作为情绪反应，而非完整句子。该词与上下文中的行为或情境紧密关联，如人物动作失控或言语失常。原文未说明是谁喊出此词，也未交代醉酒者身份或场景背景，因此无法判断其语气是愤怒、调侃还是震惊。",
+ "anchor": "“Drunk!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 109,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

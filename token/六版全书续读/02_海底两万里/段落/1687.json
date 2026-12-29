@@ -1,0 +1,62 @@
+{
+ "id": 1687,
+ "text": "I drew myself up suddenly. I was, I admit, little prepared for this communication. I wanted to answer the Canadian, but words would not come.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "11",
+   141
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "drew",
+  "wanted",
+  "prepared",
+  "communication"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   82
+  ],
+  [
+   82,
+   141
+  ]
+ ],
+ "center": [
+  26,
+  82
+ ],
+ "quote": " I was, I admit, little prepared for this communication.",
+ "contrast": " I wanted to answer the Canadian, but words would not come.",
+ "previous": 0.3969832956790924,
+ "link": 2368,
+ "similarity": 0.6698,
+ "note": "邻段对照，线索「but」。跨章 2368，共词 come, canadian。",
+ "ask": "结合「drew」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明说话者承认自己对即将发生的交流缺乏心理准备，暗示该沟通可能出乎意料或具有冲击性。\"little prepared\"强调其未预料到的性质，而\"admit\"则显示其坦诚态度。此句与后文“欲回应加拿大人却无言”形成因果：因未准备，故语塞。未解决的问题：为何此沟通如此突兀？是否因对方身份或语境所致？",
+ "anchor": "I was, I admit, little prepared for this communication.",
+ "offset": 27,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 143,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "欲回应加拿大人却无言"
+ ]
+}

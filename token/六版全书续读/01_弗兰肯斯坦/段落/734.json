@@ -1,0 +1,76 @@
+{
+ "id": 734,
+ "text": "In this manner many appalling hours passed; several of my dogs died; and I myself was about to sink under the accumulation of distress when I saw your vessel riding at anchor, and holding forth to me hopes of succour and life. I had no conception that vessels ever came so far north, and was astounded at the sight. I quickly destroyed part of my sledge to construct oars; and by these means was enabled, with infinite fatigue, to move my ice-raft in the direction of your ship. I had determined, if you were going southward, still to trust myself to the mercy of the seas rather than abandon my purpose. I hoped to induce you to grant me a boat with which I could pursue my enemy. But your direction was northward. You took me on board when my vigour was exhausted, and I should soon have sunk under my multiplied hardships into a death which I still dread-for my task is unfulfilled.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "26",
+   885
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "direction",
+  "accumulation",
+  "succour",
+  "oars"
+ ],
+ "spans": [
+  [
+   0,
+   226
+  ],
+  [
+   226,
+   315
+  ],
+  [
+   315,
+   478
+  ],
+  [
+   478,
+   604
+  ],
+  [
+   604,
+   681
+  ],
+  [
+   681,
+   715
+  ],
+  [
+   715,
+   885
+  ]
+ ],
+ "center": [
+  0,
+  226
+ ],
+ "quote": "In this manner many appalling hours passed; several of my dogs died; and I myself was about to sink under the accumulation of distress when I saw your vessel riding at anchor, and holding forth to me hopes of succour and life.",
+ "contrast": " I had determined, if you were going southward, still to trust myself to the mercy of the seas rather than abandon my purpose.",
+ "previous": 0.7816963791847229,
+ "link": 574,
+ "similarity": 0.8311,
+ "note": "延续上段，线索「if」。跨章 574，共词 north, boat, task, quickly。",
+ "ask": "结合「direction」，转变之前的必要条件是什么？",
+ "interpretation": "此段描述主角在极地冰原上挣扎求生的过程，他以冰筏为舟，用拆毁的雪橇制作桨，耗尽体力向船只靠近。短语“In this manner many appalling hours passed; several of my dogs died;”明示了时间流逝与同伴牺牲，暗示其处境极端恶劣。狗之死象征资源枯竭与环境残酷，与后文主角体力衰竭形成因果链。未解决的问题：为何主角未在狗死前放弃，而仍坚持向北？这是否出于执念或未知的生存策略？",
+ "anchor": "In this manner many appalling hours passed; several of my dogs died; a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 308,
+  "total_tokens": 431,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

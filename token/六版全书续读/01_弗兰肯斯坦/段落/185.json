@@ -1,0 +1,50 @@
+{
+ "id": 185,
+ "text": "ELIZABETH LAVENZA.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "13",
+   18
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "lavenza",
+  "elizabeth"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ]
+ ],
+ "center": [
+  0,
+  18
+ ],
+ "quote": "ELIZABETH LAVENZA.",
+ "contrast": "",
+ "previous": 0.21316330134868622,
+ "link": 653,
+ "similarity": 0.9703,
+ "note": "与上段关联较弱。跨章 653，共词 lavenza, elizabeth。",
+ "ask": "结合「lavenza」，观察者看不到什么？",
+ "interpretation": "ELIZABETH LAVENZA 是小说中一个被提及但未详述的角色，其名字出现在开篇，暗示她是故事中重要人物之一。她与主角有直接关联，但文中未说明她的身份、背景或与主角的具体互动。作者仅用名字点出她的存在，未展开其情节功能。未解决的问题是：为何作者在开篇仅提其名而不作任何背景铺垫？这是否为伏笔或叙事策略？",
+ "anchor": "ELIZABETH LAVENZA.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 118,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

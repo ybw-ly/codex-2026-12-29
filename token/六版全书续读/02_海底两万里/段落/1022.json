@@ -1,0 +1,53 @@
+{
+ "id": 1022,
+ "text": "“A hundred at least.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "24",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "least",
+  "hundred"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“A hundred at least.”",
+ "contrast": "",
+ "previous": 0.5987778902053833,
+ "link": 1871,
+ "similarity": 0.6428,
+ "note": "邻段对照。跨章 1871，向量相近，未命中共词。",
+ "ask": "结合「least」，行动改变了谁的处境？",
+ "interpretation": "“至少一百”是说话者对数量的最低估计，暗示实际数字可能更高，但未给出确切值。该短语常用于强调下限，同时保留模糊性以避免绝对化。其与上下文的联系在于，说话者可能在回应质疑或提供保守判断。未解决的问题是：为何选择“至少一百”而非其他数字？是否因缺乏精确数据或有意模糊？",
+ "anchor": "“A hundred at least.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 110,
+  "total_tokens": 197,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "至少一百",
+  "至少一百"
+ ]
+}

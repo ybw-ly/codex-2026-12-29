@@ -1,0 +1,69 @@
+{
+ "id": 1336,
+ "text": "“Guns! What for? Do not mountaineers attack the bear with a dagger in their hand, and is not steel surer than lead? Here is a strong blade, put it in your belt, and we start.”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "26",
+   175
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "start",
+  "belt",
+  "dagger",
+  "mountaineers"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   16
+  ],
+  [
+   16,
+   115
+  ],
+  [
+   115,
+   175
+  ]
+ ],
+ "center": [
+  16,
+  115
+ ],
+ "quote": " Do not mountaineers attack the bear with a dagger in their hand, and is not steel surer than lead?",
+ "contrast": "“Guns!",
+ "previous": 0.5965718626976013,
+ "link": 1267,
+ "similarity": 0.7022,
+ "note": "邻段对照。跨章 1267，共词 dagger, bear, attack, hand。",
+ "ask": "结合「start」，行动改变了谁的处境？",
+ "interpretation": "该句通过类比质疑枪支必要性：登山者面对熊时用匕首而非枪械，暗示近战武器更直接有效。短语“do not mountaineers...”以反问强化对比，将“匕首”与“铅弹”并置，凸显材质与用途差异。但未说明为何“钢比铅更可靠”，也未解释为何登山场景可类推至其他冲突情境，其论证隐含假设——即所有对抗皆可类比为近身搏斗，而未考虑距离、精度或环境变量。",
+ "anchor": "Do not mountaineers attack the bear with a dagger in their hand, and i",
+ "offset": 17,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 164,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "do not mountaineers...",
+  "匕首",
+  "铅弹",
+  "钢比铅更可靠"
+ ]
+}

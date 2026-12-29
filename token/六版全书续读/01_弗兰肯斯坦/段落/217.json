@@ -1,0 +1,79 @@
+{
+ "id": 217,
+ "text": "My journey was very melancholy. At first I wished to hurry on, for I longed to console and sympathise with my loved and sorrowing friends; but when I drew near my native town, I slackened my progress. I could hardly sustain the multitude of feelings that crowded into my mind. I passed through scenes familiar to my youth, but which I had not seen for nearly six years. How altered everything might be during that time! One sudden and desolating change had taken place; but a thousand little circumstances might have by degrees worked other alterations, which, although they were done more tranquilly, might not be the less decisive. Fear overcame me; I dared not advance, dreading a thousand nameless evils that made me tremble, although I was unable to define them.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "23",
+   767
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "thousand",
+  "hurry",
+  "decisive",
+  "advance"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   200
+  ],
+  [
+   200,
+   276
+  ],
+  [
+   276,
+   369
+  ],
+  [
+   369,
+   419
+  ],
+  [
+   419,
+   633
+  ],
+  [
+   633,
+   767
+  ]
+ ],
+ "center": [
+  0,
+  31
+ ],
+ "quote": "My journey was very melancholy.",
+ "contrast": " At first I wished to hurry on, for I longed to console and sympathise with my loved and sorrowing friends; but when I drew near my native town, I slackened my progress.",
+ "previous": 0.6093142628669739,
+ "link": 296,
+ "similarity": 0.8288,
+ "note": "邻段对照，线索「but」。跨章 296，共词 journey, during。",
+ "ask": "结合「thousand」，动机来自自述还是旁观推断？",
+ "interpretation": "作者开篇即点明旅途情绪低落，此句为全段情感基调。后文详述其因：欲速归慰友，却因临近故乡而放缓脚步，因旧景重逢引发复杂情绪。此句明示心理状态，与后文“恐惧”“颤抖”等细节形成因果链。未解问题：为何“melancholy”在旅程中持续，而未因抵达故乡或与亲友重逢而缓解？",
+ "anchor": "My journey was very melancholy.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 269,
+  "total_tokens": 369,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "恐惧",
+  "颤抖"
+ ]
+}

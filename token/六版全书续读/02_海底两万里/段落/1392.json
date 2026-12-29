@@ -1,0 +1,59 @@
+{
+ "id": 1392,
+ "text": "For four days, till the 3d of February, the Nautilus scoured the Sea of Oman, at various speeds and at various depths. It seemed to go at random, as if hesitating as to which road it should follow, but we never passed the Tropic of Cancer.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "15",
+   239
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "various",
+  "scoured",
+  "oman",
+  "cancer"
+ ],
+ "spans": [
+  [
+   0,
+   118
+  ],
+  [
+   118,
+   239
+  ]
+ ],
+ "center": [
+  0,
+  118
+ ],
+ "quote": "For four days, till the 3d of February, the Nautilus scoured the Sea of Oman, at various speeds and at various depths.",
+ "contrast": " It seemed to go at random, as if hesitating as to which road it should follow, but we never passed the Tropic of Cancer.",
+ "previous": 0.6044270396232605,
+ "link": 797,
+ "similarity": 0.7981,
+ "note": "邻段对照，线索「if」。跨章 797，共词 cancer, tropic, february, nautilus。",
+ "ask": "结合「various」，行动改变了谁的处境？",
+ "interpretation": "“for four days, till the 3d of February” 明确指出时间跨度与截止日期，表明“鹦鹉螺号”在二月三日前持续搜寻，期间未突破北纬23.5度的赤道纬度线，暗示其活动范围受某种限制。此短语与“scoured the Sea of Oman”构成动作与地点的结合，说明搜寻行为具有持续性与地理针对性。未解决的问题：为何在特定海域反复搜寻，却始终未越界？是否因导航或任务设定所致？",
+ "anchor": "For four days, till the 3d of February, the Nautilus scoured the Sea o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 179,
+  "total_tokens": 300,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "for four days, till the 3d of February",
+  "鹦鹉螺号"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 465,
+ "text": "“Urged by this impulse, I seized on the boy as he passed and drew him towards me. As soon as he beheld my form, he placed his hands before his eyes and uttered a shrill scream: I drew his hand forcibly from his face, and said, ‘Child, what is the meaning of this? I do not intend to hurt you; listen to me.’",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "27",
+   307
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "drew",
+  "shrill",
+  "scream",
+  "forcibly"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   263
+  ],
+  [
+   263,
+   307
+  ]
+ ],
+ "center": [
+  81,
+  263
+ ],
+ "quote": " As soon as he beheld my form, he placed his hands before his eyes and uttered a shrill scream: I drew his hand forcibly from his face, and said, ‘Child, what is the meaning of this?",
+ "contrast": "“Urged by this impulse, I seized on the boy as he passed and drew him towards me.",
+ "previous": 0.6006338000297546,
+ "link": 304,
+ "similarity": 0.6596,
+ "note": "邻段对照。跨章 304，共词 beheld, towards, eyes。",
+ "ask": "结合「drew」，答复改变了先前哪项要求？",
+ "interpretation": "男孩一看到说话者身形便本能地用手遮眼并尖叫，表明他瞬间产生强烈恐惧或视觉冲击反应。此动作与“我”主动拉他靠近形成对比，暗示“我”意图安抚却引发反制。该短语凸显视觉触发的本能防御机制，但未解释为何“我”的外形会引发如此反应，也未说明男孩是否曾见过“我”或是否认知“我”为威胁。",
+ "anchor": "As soon as he beheld my form, he placed his hands before his eyes and ",
+ "offset": 82,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 198,
+  "total_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

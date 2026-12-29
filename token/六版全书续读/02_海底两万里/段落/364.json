@@ -1,0 +1,59 @@
+{
+ "id": 364,
+ "text": "“My opinion is formed,” replied Ned Land sharply. “They are rascals.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "41",
+   69
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "rascals",
+  "sharply",
+  "opinion",
+  "formed"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ],
+  [
+   49,
+   69
+  ]
+ ],
+ "center": [
+  0,
+  49
+ ],
+ "quote": "“My opinion is formed,” replied Ned Land sharply.",
+ "contrast": " “They are rascals.”",
+ "previous": 0.5601881146430969,
+ "link": 2340,
+ "similarity": 0.786,
+ "note": "邻段对照。跨章 2340，共词 opinion, land。",
+ "ask": "结合「rascals」，答复改变了先前哪项要求？",
+ "interpretation": "“我的意见已定”是内德·兰德语气坚决的回应，表明他已做出判断，不再接受质疑。此句中的“sharply”强化其情绪的激烈与立场的不可动摇，暗示他已观察到足以支持其负面评价的证据。该短语与后文“他们是一群骗子”形成因果关系，前者是判断的完成，后者是结论。但原文未说明他观察到的具体行为或证据，使判断依据成悬而未决之谜。",
+ "anchor": "“My opinion is formed,” replied Ned Land sharply.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 127,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的意见已定",
+  "他们是一群骗子"
+ ]
+}

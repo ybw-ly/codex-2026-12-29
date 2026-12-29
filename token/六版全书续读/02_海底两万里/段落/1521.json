@@ -1,0 +1,64 @@
+{
+ "id": 1521,
+ "text": "Captain Nemo led me toward the central staircase; halfway down he opened a door, traversed the upper deck, and landed in the pilot’s cage, which it may be remembered rose at the extremity of the platform. It was a cabin measuring six feet square, very much like that occupied by the pilot on the steamboats of the Mississippi or Hudson. In the midst worked a wheel, placed vertically, and caught to the tiller-rope, which ran to the back of the Nautilus. Four light-ports with lenticular glasses, let in a groove in the partition of the cabin, allowed the man at the wheel to see in all directions.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "59",
+   598
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "wheel",
+  "pilot",
+  "cabin",
+  "remembered"
+ ],
+ "spans": [
+  [
+   0,
+   204
+  ],
+  [
+   204,
+   336
+  ],
+  [
+   336,
+   454
+  ],
+  [
+   454,
+   598
+  ]
+ ],
+ "center": [
+  0,
+  204
+ ],
+ "quote": "Captain Nemo led me toward the central staircase; halfway down he opened a door, traversed the upper deck, and landed in the pilot’s cage, which it may be remembered rose at the extremity of the platform.",
+ "contrast": " Four light-ports with lenticular glasses, let in a groove in the partition of the cabin, allowed the man at the wheel to see in all directions.",
+ "previous": 0.6121550798416138,
+ "link": 556,
+ "similarity": 0.7936,
+ "note": "邻段对照。跨章 556，共词 partition, door, opened, feet。",
+ "ask": "结合「wheel」，行动改变了谁的处境？",
+ "interpretation": "尼莫船长带我走向中央楼梯，行至半途时打开一扇门，进入上层甲板并抵达驾驶舱。此动作暗示他熟悉船内结构，且有意引导我参观关键区域。门的位置在楼梯中段，说明驾驶舱并非直接可达，需经特定路径。未说明为何选此时开门，或是否为战术安排。原文未解释他为何在此刻展示驾驶舱，亦未说明该舱与船体其他部分的关联性。",
+ "anchor": "Captain Nemo led me toward the central staircase; halfway down he open",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 248,
+  "total_tokens": 353,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

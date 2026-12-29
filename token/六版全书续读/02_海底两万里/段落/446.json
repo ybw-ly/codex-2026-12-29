@@ -1,0 +1,59 @@
+{
+ "id": 446,
+ "text": "“Pardon me, sir,” I resumed, “but this liberty is only what every prisoner has of pacing his prison. It cannot suffice us.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "36",
+   123
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "prisoner",
+  "suffice",
+  "pardon",
+  "pacing"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   123
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "“Pardon me, sir,” I resumed, “but this liberty is only what every prisoner has of pacing his prison.",
+ "contrast": " It cannot suffice us.”",
+ "previous": 0.4985423684120178,
+ "link": 2273,
+ "similarity": 0.6718,
+ "note": "邻段对照，线索「but」。跨章 2273，共词 liberty。",
+ "ask": "结合「prisoner」，动机来自自述还是旁观推断？",
+ "interpretation": "说话者以“Pardon me, sir”开头，表明礼貌但带有转折意图，随后用“resumed”暗示此前对话中断，此刻重新介入。短语“this liberty is only what every prisoner has”明示当前所享自由仅限于囚徒基本权利，即“踱步监狱”之权。此限定与“cannot suffice us”形成对比，暗示需求更高自由。未解决的问题：为何说话者认为“仅此自由”不足够？是否因身份或处境特殊？",
+ "anchor": "“Pardon me, sir,” I resumed, “but this liberty is only what every pris",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 149,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "踱步监狱",
+  "仅此自由"
+ ]
+}

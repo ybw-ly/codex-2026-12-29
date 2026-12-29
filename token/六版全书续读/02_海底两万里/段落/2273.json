@@ -1,0 +1,79 @@
+{
+ "id": 2273,
+ "text": "“Sir,” I said, “to return a second time to this subject will be neither to your nor to my taste; but as we have entered upon it, let us go through with it. I repeat, it is not only myself whom it concerns. Study is to me a relief, a diversion, a passion that could make me forget everything. Like you, I am willing to live obscure in the frail hope of bequeathing one day, to future time, the result of my labors. But it is otherwise with Ned Land. Every man, worthy of the name, deserves some consideration. Have you thought that love of liberty, hatred of slavery, can give rise to schemes of revenge in a nature like the Canadian’s; that he could think, attempt, and try—”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "38",
+   675
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "passion",
+  "deserves",
+  "consideration",
+  "slavery"
+ ],
+ "spans": [
+  [
+   0,
+   155
+  ],
+  [
+   155,
+   205
+  ],
+  [
+   205,
+   291
+  ],
+  [
+   291,
+   413
+  ],
+  [
+   413,
+   448
+  ],
+  [
+   448,
+   508
+  ],
+  [
+   508,
+   675
+  ]
+ ],
+ "center": [
+  508,
+  675
+ ],
+ "quote": " Have you thought that love of liberty, hatred of slavery, can give rise to schemes of revenge in a nature like the Canadian’s; that he could think, attempt, and try—”",
+ "contrast": "“Sir,” I said, “to return a second time to this subject will be neither to your nor to my taste; but as we have entered upon it, let us go through with it.",
+ "previous": 0.3522932529449463,
+ "link": 1887,
+ "similarity": 0.7332,
+ "note": "与上段关联较弱，线索「but」。跨章 1887，共词 taste, everything, make, will。",
+ "ask": "结合「passion」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语提出一个假设性推论：自由之爱与奴隶制之恨可能激发加拿大人内德·兰德的复仇计划。说话者借此强调兰德并非单纯反叛者，而是受其价值观驱动的行动者。此推论与前文“兰德与我不同”形成对比，暗示其行为有深层动机。但原文未明确说明兰德是否真有复仇计划，也未解释“加拿大人”身份如何影响其行为，属于未解决的推论缺口。",
+ "anchor": "Have you thought that love of liberty, hatred of slavery, can give ris",
+ "offset": 509,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 275,
+  "total_tokens": 385,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "兰德与我不同",
+  "加拿大人"
+ ]
+}

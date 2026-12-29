@@ -1,0 +1,86 @@
+{
+ "id": 475,
+ "text": "“The sleeper stirred; a thrill of terror ran through me. Should she indeed awake, and see me, and curse me, and denounce the murderer? Thus would she assuredly act, if her darkened eyes opened and she beheld me. The thought was madness; it stirred the fiend within me—not I, but she shall suffer: the murder I have committed because I am for ever robbed of all that she could give me, she shall atone. The crime had its source in her: be hers the punishment! Thanks to the lessons of Felix and the sanguinary laws of man, I had learned now to work mischief. I bent over her, and placed the portrait securely in one of the folds of her dress. She moved again, and I fled.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "37",
+   670
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "stirred",
+  "thrill",
+  "hers",
+  "sanguinary"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   134
+  ],
+  [
+   134,
+   211
+  ],
+  [
+   211,
+   401
+  ],
+  [
+   401,
+   458
+  ],
+  [
+   458,
+   557
+  ],
+  [
+   557,
+   641
+  ],
+  [
+   641,
+   670
+  ]
+ ],
+ "center": [
+  211,
+  401
+ ],
+ "quote": " The thought was madness; it stirred the fiend within me—not I, but she shall suffer: the murder I have committed because I am for ever robbed of all that she could give me, she shall atone.",
+ "contrast": " Thus would she assuredly act, if her darkened eyes opened and she beheld me.",
+ "previous": 0.7261273264884949,
+ "link": 567,
+ "similarity": 0.7623,
+ "note": "延续上段，线索「if」。跨章 567，共词 murderer, thought, eyes。",
+ "ask": "结合「stirred」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示叙述者因恐惧妻子苏醒后会诅咒自己而陷入疯狂，这种恐惧激发了他内心邪恶的冲动。他将罪责归于妻子，认为她应为自己的“剥夺”负责，从而合理化自己的谋杀行为。此短语与前文“她若醒来必会谴责凶手”的假设直接关联，也与后文“她应受惩罚”的复仇逻辑一致。但原文未解释为何“我”会因“她”而激发“恶魔”，也未说明“恶魔”是否代表其潜意识中的暴力倾向，这一心理机制尚无解答。",
+ "anchor": "The thought was madness; it stirred the fiend within me—not I, but she",
+ "offset": 212,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 274,
+  "total_tokens": 404,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "剥夺",
+  "她若醒来必会谴责凶手",
+  "她应受惩罚",
+  "恶魔",
+  "恶魔"
+ ]
+}

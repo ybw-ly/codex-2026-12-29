@@ -1,0 +1,80 @@
+{
+ "id": 779,
+ "text": "His voice seemed suffocated; and my first impulses, which had suggested to me the duty of obeying the dying request of my friend, in destroying his enemy, were now suspended by a mixture of curiosity and compassion. I approached this tremendous being; I dared not again raise my eyes to his face, there was something so scaring and unearthly in his ugliness. I attempted to speak, but the words died away on my lips. The monster continued to utter wild and incoherent self-reproaches. At length I gathered resolution to address him in a pause of the tempest of his passion: “Your repentance,” I said, “is now superfluous. If you had listened to the voice of conscience, and heeded the stings of remorse, before you had urged your diabolical vengeance to this extremity, Frankenstein would yet have lived.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "75",
+   804
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "suffocated",
+  "suspended",
+  "ugliness",
+  "incoherent"
+ ],
+ "spans": [
+  [
+   0,
+   215
+  ],
+  [
+   215,
+   358
+  ],
+  [
+   358,
+   416
+  ],
+  [
+   416,
+   484
+  ],
+  [
+   484,
+   621
+  ],
+  [
+   621,
+   804
+  ]
+ ],
+ "center": [
+  0,
+  215
+ ],
+ "quote": "His voice seemed suffocated; and my first impulses, which had suggested to me the duty of obeying the dying request of my friend, in destroying his enemy, were now suspended by a mixture of curiosity and compassion.",
+ "contrast": " I attempted to speak, but the words died away on my lips.",
+ "previous": 0.7284802198410034,
+ "link": 287,
+ "similarity": 0.7766,
+ "note": "延续上段，线索「but」。跨章 287，共词 remorse, lived, monster, eyes。",
+ "ask": "结合「suffocated」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语描述说话者最初因朋友临终嘱托而产生的服从冲动，此刻被好奇与同情所中止。这表明说话者内心道德挣扎，其行为动机从“应遵从”转向“犹豫”。与后文“我走近怪物”“不敢直视其脸”形成心理过渡，暗示其道德立场未变，但情感被怪物的恐怖外貌与混乱言语所动摇。未解决的问题：为何“冲动”被“好奇与同情”取代？是否因怪物形象颠覆了说话者对“复仇正当性”的认知？",
+ "anchor": "His voice seemed suffocated; and my first impulses, which had suggeste",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 295,
+  "total_tokens": 416,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "应遵从",
+  "犹豫",
+  "我走近怪物",
+  "不敢直视其脸",
+  "冲动",
+  "好奇与同情",
+  "复仇正当性"
+ ]
+}

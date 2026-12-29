@@ -1,0 +1,54 @@
+{
+ "id": 1172,
+ "text": "“I am ready to follow you.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "20",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "ready",
+  "follow"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  27
+ ],
+ "quote": "“I am ready to follow you.”",
+ "contrast": "",
+ "previous": 0.5469172596931458,
+ "link": 2365,
+ "similarity": 0.8683,
+ "note": "邻段对照。跨章 2365，共词 follow。",
+ "ask": "结合「ready」，行动改变了谁的处境？",
+ "interpretation": "该句明示说话者处于服从状态，表达对指令或领导者的即时响应意愿。其结构为简单陈述句，强调“准备”与“跟随”的动作关联，暗示上下文存在权威或引导者。未说明跟随的具体对象或情境，也未解释为何此刻选择跟随。此句未解决“跟随”的动机或潜在风险，仅陈述状态，缺乏心理或环境背景支撑。",
+ "anchor": "“I am ready to follow you.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 114,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "准备",
+  "跟随",
+  "跟随"
+ ]
+}

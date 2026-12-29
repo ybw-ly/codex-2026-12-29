@@ -1,0 +1,68 @@
+{
+ "id": 74,
+ "text": "Even broken in spirit as he is, no one can feel more deeply than he does the beauties of nature. The starry sky, the sea, and every sight afforded by these wonderful regions, seems still to have the power of elevating his soul from earth. Such a man has a double existence: he may suffer misery, and be overwhelmed by disappointments ; yet, when he has retired into himself, he will be like a celestial spirit that has a halo around him, within whose circle no grief or folly ventures.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "80",
+   485
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "elevating",
+  "double",
+  "circle",
+  "folly"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ],
+  [
+   96,
+   238
+  ],
+  [
+   238,
+   483
+  ],
+  [
+   483,
+   485
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "Even broken in spirit as he is, no one can feel more deeply than he does the beauties of nature.",
+ "contrast": " Such a man has a double existence: he may suffer misery, and be overwhelmed by disappointments ; yet, when he has retired into himself, he will be like a celestial spirit that has a halo around him, within whose circle no grief or folly venture",
+ "previous": 0.593454122543335,
+ "link": 742,
+ "similarity": 0.7132,
+ "note": "邻段对照，线索「yet」。跨章 742，共词 spirit, regions, soul, will。",
+ "ask": "结合「elevating」，观察者看不到什么？",
+ "interpretation": "尽管精神受创，他仍对自然之美感受最深，这种感受力超越他人。短语强调其内在情感强度，与后文“星夜、海洋”等自然意象形成呼应，凸显其精神高度。明示其痛苦与超然并存，但未解释为何“感受更深”与“精神破碎”能共存，也未说明这种感受力是否源于其孤独或创伤。",
+ "anchor": "Even broken in spirit as he is, no one can feel more deeply than he do",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 223,
+  "total_tokens": 313,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "星夜、海洋",
+  "感受更深",
+  "精神破碎"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": 1908,
+ "text": "“And build houses,” said Conseil.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "46",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "houses",
+  "build",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  33
+ ],
+ "quote": "“And build houses,” said Conseil.",
+ "contrast": "",
+ "previous": 0.40765801072120667,
+ "link": 372,
+ "similarity": 0.748,
+ "note": "邻段对照。跨章 372，共词 conseil。",
+ "ask": "结合「houses」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是 Conseil 的直接引语，明示他提议建造房屋，暗示行动目标或计划。其语法结构为陈述句，语气平实，无情绪修饰，表明该提议是理性或功能性建议。短语与上下文关联性需结合前文，如是否在讨论殖民、定居或生存需求。原文未说明为何提议建房、谁将执行、或是否有资源支持，这些细节未被解决。",
+ "anchor": "“And build houses,” said Conseil.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 116,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

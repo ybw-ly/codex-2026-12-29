@@ -1,0 +1,76 @@
+{
+ "id": 815,
+ "text": "Madrepores (which must not be mistaken for corals) have a tissue lined with a calcareous crust, and the modifications of its structure have induced M. Milne-Edwards, my worthy master, to class them into five sections. The animalculæ that the marine polypus secretes live by millions at the bottom of their cells. Their calcareous deposits become rocks, reefs, and large and small islands. Here they form a ring, surrounding a little inland lake, that communicates with the sea by means of gaps. There they make barriers of reefs like those on the coast of New Caledonia and the various Pomotou islands. In other places, like those at Reunion and at Maurice, they raise fringed reefs, high, straight walls, near which the depth of the ocean is considerable.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "8",
+   756
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "reefs",
+  "calcareous",
+  "islands",
+  "corals"
+ ],
+ "spans": [
+  [
+   0,
+   150
+  ],
+  [
+   150,
+   217
+  ],
+  [
+   217,
+   312
+  ],
+  [
+   312,
+   388
+  ],
+  [
+   388,
+   494
+  ],
+  [
+   494,
+   602
+  ],
+  [
+   602,
+   756
+  ]
+ ],
+ "center": [
+  0,
+  150
+ ],
+ "quote": "Madrepores (which must not be mistaken for corals) have a tissue lined with a calcareous crust, and the modifications of its structure have induced M.",
+ "contrast": " In other places, like those at Reunion and at Maurice, they raise fringed reefs, high, straight walls, near which the depth of the ocean is considerable.",
+ "previous": 0.5533096194267273,
+ "link": 1340,
+ "similarity": 0.6716,
+ "note": "邻段对照。跨章 1340，共词 ocean。",
+ "ask": "结合「reefs」，转变之前的必要条件是什么？",
+ "interpretation": "该短语指出“Madrepores”并非珊瑚，其结构由一层钙质外壳覆盖的组织构成。这一解剖特征是分类依据，使Milne-Edwards得以将其划分为五类。钙质沉积物由动物微体分泌，最终形成礁石与岛屿。该短语为后续描述礁体形态（如环湖、障壁礁）提供结构基础。未解决的问题：为何该组织结构差异会导致五种分类？是否与分泌机制相关？",
+ "anchor": "Madrepores (which must not be mistaken for corals) have a tissue lined",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 286,
+  "total_tokens": 391,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,58 @@
+{
+ "id": 1770,
+ "text": "Arrived at the robing-room, I saw that neither of my companions nor any of the ship’s crew were to follow us on this excursion. Captain Nemo had not even proposed my taking with me either Ned or Conseil.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "28",
+   203
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "proposed",
+  "robing",
+  "excursion",
+  "neither"
+ ],
+ "spans": [
+  [
+   0,
+   127
+  ],
+  [
+   127,
+   203
+  ]
+ ],
+ "center": [
+  127,
+  203
+ ],
+ "quote": " Captain Nemo had not even proposed my taking with me either Ned or Conseil.",
+ "contrast": "Arrived at the robing-room, I saw that neither of my companions nor any of the ship’s crew were to follow us on this excursion.",
+ "previous": 0.37142816185951233,
+ "link": 1330,
+ "similarity": 0.8022,
+ "note": "与上段关联较弱。跨章 1330，共词 excursion, companions, nemo。",
+ "ask": "结合「proposed」，动机来自自述还是旁观推断？",
+ "interpretation": "此句表明尼莫船长在此次探险中未主动提议带上助手尼德或康塞尔，暗示他刻意排除外人参与，强化其行动的私密性与自主性。该短语与前文“同伴与船员均不随行”形成递进，凸显尼莫的独断。但原文未说明尼莫为何如此安排，也未解释他是否预料到同伴会跟随，此为未解之点。",
+ "anchor": "Captain Nemo had not even proposed my taking with me either Ned or Con",
+ "offset": 128,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 162,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "同伴与船员均不随行"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": 331,
+ "text": "“On examining my dwelling, I found that one of the windows of the cottage had formerly occupied a part of it, but the panes had been filled up with wood. In one of these was a small and almost imperceptible chink, through which the eye could just penetrate. Through this crevice a small room was visible, whitewashed and clean, but very bare of furniture. In one corner, near a small fire, sat an old man, leaning his head on his hands in a disconsolate attitude. The young girl was occupied in arranging the cottage; but presently she took something out of a drawer, which employed her hands, and she sat down beside the old man, who, taking up an instrument, began to play, and to produce sounds sweeter than the voice of the thrush or the nightingale. It was a lovely sight, even to me, poor wretch! who had never beheld aught beautiful before. The silver hair and benevolent countenance of the aged cottager won my reverence, while the gentle manners of the girl enticed my love. He played a sweet mournful air, which I perceived drew tears from the eyes of his amiable companion, of which the old man took no notice, until she sobbed audibly; he then pronounced a few sounds, and the fair creature, leaving her work, knelt at his feet. He raised her, and smiled with such kindness and affection that I felt sensations of a peculiar and overpowering nature: they were a mixture of pain and pleasure, such as I had never before experienced, either from hunger or cold, warmth or food; and I withdrew from the window, unable to bear these emotions.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "16",
+   1550
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "small",
+  "sounds",
+  "occupied",
+  "girl"
+ ],
+ "spans": [
+  [
+   0,
+   153
+  ],
+  [
+   153,
+   257
+  ],
+  [
+   257,
+   355
+  ],
+  [
+   355,
+   463
+  ],
+  [
+   463,
+   708
+  ],
+  [
+   708,
+   754
+  ],
+  [
+   754,
+   802
+  ],
+  [
+   802,
+   847
+  ],
+  [
+   847,
+   983
+  ],
+  [
+   983,
+   1228
+  ],
+  [
+   1228,
+   1240
+  ],
+  [
+   1240,
+   1485
+  ],
+  [
+   1485,
+   1550
+  ]
+ ],
+ "center": [
+  0,
+  153
+ ],
+ "quote": "“On examining my dwelling, I found that one of the windows of the cottage had formerly occupied a part of it, but the panes had been filled up with wood.",
+ "contrast": " He raised her, and smiled with such kindness and affection that I felt sensations of a peculiar and overpowering nature: they were a mixture of pain and pleasure, such as I had never before experienced, either from hunger or cold, warmth or foo",
+ "previous": 0.8070854544639587,
+ "link": 410,
+ "similarity": 0.7765,
+ "note": "延续上段，线索「but」。跨章 410，共词 took, cottage, beheld, found。",
+ "ask": "结合「small」，观察者看不到什么？",
+ "interpretation": "作者检查自己的居所，发现一间小屋的窗户曾被木板封堵，仅留一道微小缝隙。透过缝隙，他窥见室内陈设简陋却洁净，一位老者与少女相对而坐，老者弹奏乐器，其音色优美动人，令作者深受触动。此段通过“窗户”这一视觉通道，构建出一个与外界隔绝却充满情感张力的内景，强化了作者对老者与少女的敬畏与爱慕。但作者未解释为何自己从未见过“美丽”，也未说明老者为何能引发如此强烈的情感反应。",
+ "anchor": "“On examining my dwelling, I found that one of the windows of the cott",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 131,
+  "prompt_tokens": 463,
+  "total_tokens": 594,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "窗户",
+  "美丽"
+ ]
+}

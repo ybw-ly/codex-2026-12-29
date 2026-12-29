@@ -1,0 +1,77 @@
+{
+ "id": 486,
+ "text": "“If you consent, neither you nor any other human being shall ever see us again: I will go to the vast wilds of South America. My food is not that of man; I do not destroy the lamb and the kid to glut my appetite; acorns and berries afford me sufficient nourishment. My companion will be of the same nature as myself, and will be content with the same fare. We shall make our bed of dried leaves; the sun will shine on us as on man, and will ripen our food. The picture I present to you is peaceful and human, and you must feel that you could deny it only in the wantonness of power and cruelty. Pitiless as you have been towards me, I now see compassion in your eyes; let me seize the favourable moment, and persuade you to promise what I so ardently desire.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "10",
+   759
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "food",
+  "glut",
+  "acorns",
+  "wilds"
+ ],
+ "spans": [
+  [
+   0,
+   125
+  ],
+  [
+   125,
+   265
+  ],
+  [
+   265,
+   356
+  ],
+  [
+   356,
+   456
+  ],
+  [
+   456,
+   594
+  ],
+  [
+   594,
+   759
+  ]
+ ],
+ "center": [
+  0,
+  125
+ ],
+ "quote": "“If you consent, neither you nor any other human being shall ever see us again: I will go to the vast wilds of South America.",
+ "contrast": " My food is not that of man; I do not destroy the lamb and the kid to glut my appetite; acorns and berries afford me sufficient nourishment.",
+ "previous": 0.6142897605895996,
+ "link": 312,
+ "similarity": 0.8056,
+ "note": "邻段对照，线索「If」。跨章 312，共词 will, favourable, human, compassion。",
+ "ask": "结合「food」，观察者看不到什么？",
+ "interpretation": "该句明示一个交换条件：若对方同意，人类将永远无法再见到说话者。此承诺与后文“我将前往南美荒野”形成因果——前者是结果，后者是行动。说话者强调自身非人、素食、与自然共生，以此构建“和平”形象，暗示人类拒绝将源于“权力与残忍”。但原文未解释为何“人类永远见不到”是可行的，也未说明说话者如何确保此承诺不被违背，存在执行机制缺失的问题。",
+ "anchor": "“If you consent, neither you nor any other human being shall ever see ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 289,
+  "total_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我将前往南美荒野",
+  "和平",
+  "权力与残忍",
+  "人类永远见不到"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2049,
+ "text": "“No.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "19",
+   5
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   5
+  ]
+ ],
+ "center": [
+  0,
+  5
+ ],
+ "quote": "“No.”",
+ "contrast": "",
+ "previous": 0.40499433875083923,
+ "link": 1186,
+ "similarity": 0.7766,
+ "note": "邻段对照。跨章 1186，向量相近，未命中共词。",
+ "ask": "结合「“No.”」，转变之前的必要条件是什么？",
+ "interpretation": "“no” 是一个简短的否定回应，常用于拒绝、否定或表示不同意。它在语境中可能独立存在，也可能作为对话中的断言，具有明确的否定功能。其简洁性暗示说话者意图清晰，无需附加解释。但未说明该回应针对何事，也未交代对话背景，因此无法判断其情感色彩或深层意图。原文未解决的问题是：这个“no”究竟回应了什么？",
+ "anchor": "“No.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 104,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "no",
+  "no"
+ ]
+}

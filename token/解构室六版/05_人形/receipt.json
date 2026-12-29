@@ -1,0 +1,23 @@
+{
+  "source": "skin.glb",
+  "source_sha": "190cdbfea66cbb1258754406e59083de59d2f9741666d727d0e0c229e83e522d",
+  "operations": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.25,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 05_人形",
+    "id": "made:3b37598243fcaeb7994d1531ad5f66ee",
+    "version": "e44a8be0a9e9b0de"
+  },
+  "output": "forward.glb",
+  "sha": "e4d310b730492a01b80eebf1b84c7ce2ea91176f9c91431370b999db743fbc81"
+}

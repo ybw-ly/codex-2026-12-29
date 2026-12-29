@@ -1,0 +1,49 @@
+{
+ "id": 1867,
+ "text": "“Speak, Ned.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "5",
+   13
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "speak"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ]
+ ],
+ "center": [
+  0,
+  13
+ ],
+ "quote": "“Speak, Ned.”",
+ "contrast": "",
+ "previous": 0.38932478427886963,
+ "link": 308,
+ "similarity": 0.7647,
+ "note": "邻段对照。跨章 308，向量相近，未命中共词。",
+ "ask": "结合「speak」，答复改变了先前哪项要求？",
+ "interpretation": "“Speak, Ned.” 是一句直接命令，要求名为Ned的人物开口说话，语气简洁而强制，暗示说话者掌握主导权。该短语未说明为何要求Ned说话，也未交代Ned是否愿意或有能力回应，仅呈现一个行动指令。其背后动机未明，可能涉及权力关系或紧急情境，但原文未提供足够信息判断Ned的立场或后续反应。",
+ "anchor": "“Speak, Ned.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 110,
+  "total_tokens": 198,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

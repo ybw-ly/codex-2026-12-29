@@ -1,0 +1,56 @@
+{
+ "id": 554,
+ "text": "I left the room, and, locking the door, made a solemn vow in my own heart never to resume my labours; and then, with trembling steps, I sought my own apartment. I was alone; none were near me to dissipate the gloom, and relieve me from the sickening oppression of the most terrible reveries.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "6",
+   291
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "oppression",
+  "reveries",
+  "sickening",
+  "locking"
+ ],
+ "spans": [
+  [
+   0,
+   160
+  ],
+  [
+   160,
+   291
+  ]
+ ],
+ "center": [
+  0,
+  160
+ ],
+ "quote": "I left the room, and, locking the door, made a solemn vow in my own heart never to resume my labours; and then, with trembling steps, I sought my own apartment.",
+ "contrast": " I was alone; none were near me to dissipate the gloom, and relieve me from the sickening oppression of the most terrible reveries.",
+ "previous": 0.5311874747276306,
+ "link": 140,
+ "similarity": 0.7136,
+ "note": "邻段对照。跨章 140，共词 labours, room, near, alone。",
+ "ask": "结合「oppression」，动机来自自述还是旁观推断？",
+ "interpretation": "作者离开房间后锁门，内心立下庄严誓言永不继续工作，这一动作强化了其决绝与自我惩罚的意味。锁门既是物理隔绝，也是心理屏障，与“solemn vow”形成因果：封闭空间促使内心誓言更显沉重。但未说明誓言具体内容，也未交代为何“vow”如此强烈，其情绪根源仍悬而未决。",
+ "anchor": "I left the room, and, locking the door, made a solemn vow in my own he",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 188,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

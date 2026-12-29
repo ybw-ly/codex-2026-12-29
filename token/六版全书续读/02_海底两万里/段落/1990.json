@@ -1,0 +1,97 @@
+{
+ "id": 1990,
+ "text": "I landed, followed by Conseil, leaving the two men in the boat. For a long way the soil was composed of a reddish, sandy stone, something like crushed brick, scoriæ, streams of lava, and pumice-stones. One could not mistake its volcanic origin. In some parts, slight curls of smoke emitted a sulphurous smell, proving that the internal fires had lost nothing of their expansive powers, though, having climbed a high acclivity, I could see no volcano for a radius of several miles. We know that in those antarctic countries, James Ross found two craters, the Erebus and Terror, in full activity, on the 167th meridian, latitude 77° 32’. The vegetation of this desolate continent seemed to me much restricted. Some lichens of the species usnea melanoxantha lay upon the black rocks; some microscopic plants, rudimentary diatomas, a kind of cells, placed between two quartz shells; long purple and scarlet fucus, supported on little swimming bladders, which the breaking of the waves brought to the shore. These constituted the meager flora of this region. The shore was strewn with mollusks, little mussels, limpets, smooth bucards in the shape of a heart, and particularly some clios, with oblong membranous bodies, the head of which was formed of two rounded lobes. I also saw myriads of northern clios, one and a quarter inches long, of which a whale would swallow a whole world at a mouthful; and some charming pteropods, perfect sea-butterflies, animating the waters on the skirts of the shore.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "13",
+   1497
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "clios",
+  "shore",
+  "brick",
+  "scori"
+ ],
+ "spans": [
+  [
+   0,
+   63
+  ],
+  [
+   63,
+   201
+  ],
+  [
+   201,
+   244
+  ],
+  [
+   244,
+   480
+  ],
+  [
+   480,
+   635
+  ],
+  [
+   635,
+   707
+  ],
+  [
+   707,
+   952
+  ],
+  [
+   952,
+   1002
+  ],
+  [
+   1002,
+   1053
+  ],
+  [
+   1053,
+   1265
+  ],
+  [
+   1265,
+   1497
+  ]
+ ],
+ "center": [
+  63,
+  201
+ ],
+ "quote": " For a long way the soil was composed of a reddish, sandy stone, something like crushed brick, scoriæ, streams of lava, and pumice-stones.",
+ "contrast": "I landed, followed by Conseil, leaving the two men in the boat.",
+ "previous": 0.3114529848098755,
+ "link": 1340,
+ "similarity": 0.8241,
+ "note": "与上段关联较弱。跨章 1340，共词 long, rounded, soil, mollusks。",
+ "ask": "结合「clios」，观察者看不到什么？",
+ "interpretation": "该段落描述登陆后所见土壤质地，明确指出其为红褐色砂质岩石，类似碎砖、火山渣、熔岩流与浮石，直接佐证火山地貌。此短语与后文“硫磺气味”“内部火势未衰”形成因果链，共同支撑“火山活动仍在”的推论。但原文未解释为何如此广袤区域无可见火山口，仅凭“烟雾”推断内部活动是否合理？此问题未被解答。",
+ "anchor": "For a long way the soil was composed of a reddish, sandy stone, someth",
+ "offset": 64,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 471,
+  "total_tokens": 578,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "硫磺气味",
+  "内部火势未衰",
+  "火山活动仍在",
+  "烟雾"
+ ]
+}

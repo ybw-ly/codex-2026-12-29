@@ -1,0 +1,58 @@
+{
+ "id": 1083,
+ "text": "However, some warning vibrations began to be felt in the vessel. I heard the keel grating against the rough, calcareous bottom of the coral reef.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "85",
+   145
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "warning",
+  "calcareous",
+  "reef",
+  "vibrations"
+ ],
+ "spans": [
+  [
+   0,
+   64
+  ],
+  [
+   64,
+   145
+  ]
+ ],
+ "center": [
+  0,
+  64
+ ],
+ "quote": "However, some warning vibrations began to be felt in the vessel.",
+ "contrast": " I heard the keel grating against the rough, calcareous bottom of the coral reef.",
+ "previous": 0.5604398250579834,
+ "link": 738,
+ "similarity": 0.6938,
+ "note": "邻段对照，线索「However」。跨章 738，共词 felt, bottom, heard, vessel。",
+ "ask": "结合「warning」，转变之前的必要条件是什么？",
+ "interpretation": "该句表明船体开始感受到预警性的震动，暗示即将发生危险。此描述与后文“龙骨刮擦珊瑚礁的钙质底部”形成因果关联，震动是礁石摩擦的前兆。明示的是震动发生，猜测的是震动是否已导致结构损伤。原文未说明震动是否已造成实际损害，也未交代船员是否采取应对措施。",
+ "anchor": "However, some warning vibrations began to be felt in the vessel.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 146,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "龙骨刮擦珊瑚礁的钙质底部"
+ ]
+}

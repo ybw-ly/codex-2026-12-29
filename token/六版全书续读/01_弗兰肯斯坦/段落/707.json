@@ -1,0 +1,59 @@
+{
+ "id": 707,
+ "text": "“Man,” I cried, “how ignorant art thou in thy pride of wisdom! Cease; you know not what it is you say.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "30",
+   103
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "wisdom",
+  "pride",
+  "thou",
+  "cease"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   103
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "“Man,” I cried, “how ignorant art thou in thy pride of wisdom!",
+ "contrast": " Cease; you know not what it is you say.”",
+ "previous": 0.527296245098114,
+ "link": 740,
+ "similarity": 0.6636,
+ "note": "邻段对照。跨章 740，向量相近，未命中共词。",
+ "ask": "结合「wisdom」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对“人”的直接斥责，强调对方因自诩智慧而陷入无知。短语“how ignorant art thou in thy pride of wisdom”直指其傲慢与认知错位，将“骄傲”与“无知”并置，形成强烈反讽。说话者以“Man”开头，暗示普遍性批判，但未说明具体情境或对象身份。未解决的问题：为何说话者如此愤怒？是否因对方言论本身，还是其态度？",
+ "anchor": "“Man,” I cried, “how ignorant art thou in thy pride of wisdom!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 146,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "骄傲",
+  "无知"
+ ]
+}

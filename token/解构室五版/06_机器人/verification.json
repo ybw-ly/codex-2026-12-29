@@ -1,0 +1,41 @@
+{
+  "sha": "9cff739684e98b509e38c1920af9ef4c740241f8d5fffb836a09818a96a9e7d4",
+  "rig": [
+    {
+      "id": 3,
+      "name": "drive",
+      "parent": "Controls",
+      "vertices": 355
+    },
+    {
+      "id": 2,
+      "name": "neck",
+      "parent": "drive",
+      "vertices": 77
+    },
+    {
+      "id": 1,
+      "name": "head",
+      "parent": "neck",
+      "vertices": 529
+    },
+    {
+      "id": 0,
+      "name": "cap",
+      "parent": "head",
+      "vertices": 140
+    }
+  ],
+  "vertices": 968,
+  "weightError": 1.1920928955078125e-07,
+  "clips": [
+    {
+      "name": "Controls",
+      "index": 0,
+      "duration": 2.5,
+      "channels": 12,
+      "keys": 259
+    }
+  ],
+  "meshes": 1
+}

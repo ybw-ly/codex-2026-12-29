@@ -1,0 +1,69 @@
+{
+ "id": 547,
+ "text": "Thus situated, employed in the most detestable occupation, immersed in a solitude where nothing could for an instant call my attention from the actual scene in which I was engaged, my spirits became unequal; I grew restless and nervous. Every moment I feared to meet my persecutor. Sometimes I sat with my eyes fixed on the ground, fearing to raise them, lest they should encounter the object which I so much dreaded to behold. I feared to wander from the sight of my fellow-creatures, lest when alone he should come to claim his companion.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "23",
+   540
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "lest",
+  "feared",
+  "detestable",
+  "actual"
+ ],
+ "spans": [
+  [
+   0,
+   236
+  ],
+  [
+   236,
+   281
+  ],
+  [
+   281,
+   427
+  ],
+  [
+   427,
+   540
+  ]
+ ],
+ "center": [
+  427,
+  540
+ ],
+ "quote": " I feared to wander from the sight of my fellow-creatures, lest when alone he should come to claim his companion.",
+ "contrast": "Thus situated, employed in the most detestable occupation, immersed in a solitude where nothing could for an instant call my attention from the actual scene in which I was engaged, my spirits became unequal; I grew restless and nervous.",
+ "previous": 0.7074983716011047,
+ "link": 149,
+ "similarity": 0.7677,
+ "note": "延续上段。跨章 149，共词 fearing, fixed, became, eyes。",
+ "ask": "结合「lest」，动机来自自述还是旁观推断？",
+ "interpretation": "作者因恐惧而不敢离开同伴视线，唯恐独处时遭遇追捕者。此句与前文“沉浸于孤寂”“恐惧遭遇”形成因果：因持续恐惧，故需依赖群体在场以求安全。明示“不敢离开”“唯恐独处”，暗示追捕者可能在无人时现身。未解问题：为何作者不主动逃离或寻求庇护？是否因环境限制或心理瘫痪？",
+ "anchor": "I feared to wander from the sight of my fellow-creatures, lest when al",
+ "offset": 428,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 228,
+  "total_tokens": 325,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "沉浸于孤寂",
+  "恐惧遭遇",
+  "不敢离开",
+  "唯恐独处"
+ ]
+}

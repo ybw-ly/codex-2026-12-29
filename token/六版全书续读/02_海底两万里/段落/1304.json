@@ -1,0 +1,52 @@
+{
+ "id": 1304,
+ "text": "“In the water.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "55",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "water"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“In the water.”",
+ "contrast": "",
+ "previous": 0.8009457588195801,
+ "link": 1905,
+ "similarity": 0.6917,
+ "note": "延续上段。跨章 1905，共词 water。",
+ "ask": "结合「water」，行动改变了谁的处境？",
+ "interpretation": "“在水里”是该短语的直译，常用于描述物体或生物处于水中状态，如游泳、沉没或漂浮。它在原文中可能作为场景设定或隐喻，暗示环境或状态的转变。若无上下文，该短语仅具字面意义；若结合其他细节，可能象征危险、净化或过渡。原文未说明为何强调此状态，也未解释其与后续情节的关联，留下“为何在此处强调水”的未解问题。",
+ "anchor": "“In the water.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 108,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在水里",
+  "为何在此处强调水"
+ ]
+}

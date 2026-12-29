@@ -1,0 +1,56 @@
+{
+ "id": 396,
+ "text": "“When the news reached Leghorn that Felix was deprived of his wealth and rank, the merchant commanded his daughter to think no more of her lover, but to prepare to return to her native country. The generous nature of Safie was outraged by this command; she attempted to expostulate with her father, but he left her angrily, reiterating his tyrannical mandate.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "18",
+   359
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "commanded",
+  "leghorn",
+  "rank",
+  "command"
+ ],
+ "spans": [
+  [
+   0,
+   193
+  ],
+  [
+   193,
+   359
+  ]
+ ],
+ "center": [
+  0,
+  193
+ ],
+ "quote": "“When the news reached Leghorn that Felix was deprived of his wealth and rank, the merchant commanded his daughter to think no more of her lover, but to prepare to return to her native country.",
+ "contrast": " The generous nature of Safie was outraged by this command; she attempted to expostulate with her father, but he left her angrily, reiterating his tyrannical mandate.",
+ "previous": 0.7006121873855591,
+ "link": 91,
+ "similarity": 0.6279,
+ "note": "延续上段，线索「but」。跨章 91，共词 father。",
+ "ask": "结合「commanded」，答复改变了先前哪项要求？",
+ "interpretation": "当消息传到热那亚时，父亲得知菲利克斯被剥夺财产与地位，立即命令女儿放弃恋人、准备回国。此句明示事件触发点——外部消息（菲利克斯失势）引发父亲的决策。该短语与后文女儿的反抗形成因果：父亲的命令直接激怒了萨菲，导致冲突升级。未解决的问题：为何父亲对菲利克斯的遭遇如此敏感？是否与过往恩怨有关？",
+ "anchor": "“When the news reached Leghorn that Felix was deprived of his wealth a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 190,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

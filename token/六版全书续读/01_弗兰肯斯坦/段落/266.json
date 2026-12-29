@@ -1,0 +1,64 @@
+{
+ "id": 266,
+ "text": "“Oh, Justine! said she, ”why did you rob me of my last consolation? I relied on your innocence; and although I was then very wretched, I was not so miserable as I am now.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "20",
+   171
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "relied",
+  "consolation",
+  "innocence",
+  "wretched"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   67
+  ],
+  [
+   67,
+   171
+  ]
+ ],
+ "center": [
+  13,
+  67
+ ],
+ "quote": " said she, ”why did you rob me of my last consolation?",
+ "contrast": "“Oh, Justine!",
+ "previous": 0.6514274477958679,
+ "link": 289,
+ "similarity": 0.7665,
+ "note": "邻段对照，线索「why」。跨章 289，共词 justine, miserable。",
+ "ask": "结合「relied」，转变之前的必要条件是什么？",
+ "interpretation": "“said she,” 表明说话者是女性角色，此处为 Justine 的直接引语，她质问对方为何夺走自己最后的精神慰藉。此句情感强烈，暗示此前她曾依赖对方的清白，而对方行为令她从“悲惨”跌入“更悲惨”的境地。该短语与“last consolation”形成情感递进，凸显心理崩溃的转折。未解决的问题：她所指的“最后慰藉”具体为何？是否与对方行为直接相关？",
+ "anchor": "said she, ”why did you rob me of my last consolation?",
+ "offset": 14,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 158,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "悲惨",
+  "更悲惨",
+  "最后慰藉"
+ ]
+}

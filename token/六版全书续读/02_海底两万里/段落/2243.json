@@ -1,0 +1,64 @@
+{
+ "id": 2243,
+ "text": "“Master,” he said that day to me, “this must come to an end. I must make a clean breast of it. This Nemo is leaving land and going up to the north. But I declare to you, I have had enough of the South Pole, and I will not follow him to the north.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "8",
+   247
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "north",
+  "clean",
+  "breast",
+  "declare"
+ ],
+ "spans": [
+  [
+   0,
+   60
+  ],
+  [
+   60,
+   94
+  ],
+  [
+   94,
+   147
+  ],
+  [
+   147,
+   247
+  ]
+ ],
+ "center": [
+  147,
+  247
+ ],
+ "quote": " But I declare to you, I have had enough of the South Pole, and I will not follow him to the north.”",
+ "contrast": "“Master,” he said that day to me, “this must come to an end.",
+ "previous": 0.6231944561004639,
+ "link": 2374,
+ "similarity": 0.7515,
+ "note": "邻段对照，线索「But」。跨章 2374，共词 nemo。",
+ "ask": "结合「north」，行动改变了谁的处境？",
+ "interpretation": "该句表明说话者已彻底放弃南极大冒险，明确拒绝追随Nemo前往北方。他用“declare”强调决断性，将“enough of the South Pole”作为转折点，暗示此前的南方探索已耗尽其意志。与“going up to the north”形成对比，凸显其选择的转向。原文未解释为何南极大冒险令他厌倦，也未说明“north”具体指代何地，仅明示其态度，未揭示动机或地理意图。",
+ "anchor": "But I declare to you, I have had enough of the South Pole, and I will ",
+ "offset": 148,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 184,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

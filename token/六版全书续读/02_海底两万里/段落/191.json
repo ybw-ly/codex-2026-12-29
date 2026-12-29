@@ -1,0 +1,52 @@
+{
+ "id": 191,
+ "text": "“You have no further doubt, captain, of the nature of the animal?”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "16",
+   66
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "further",
+  "doubt",
+  "nature",
+  "animal"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "“You have no further doubt, captain, of the nature of the animal?”",
+ "contrast": "",
+ "previous": 0.5378936529159546,
+ "link": 1598,
+ "similarity": 0.6933,
+ "note": "邻段对照。跨章 1598，向量相近，未命中共词。",
+ "ask": "结合「further」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是提问者对船长确认其对某种动物本质的认知是否已彻底明确。它暗示此前已有讨论或观察，现需船长表态是否确信无误。短语中的“nature of the animal”强调对物种属性的判定，而“no further doubt”则要求排除所有疑虑。此句未说明动物为何物或为何如此确认，仅聚焦于认知状态的最终性。未解决的问题是：提问者如何得知船长此前存疑？",
+ "anchor": "“You have no further doubt, captain, of the nature of the animal?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 131,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

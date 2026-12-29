@@ -1,0 +1,52 @@
+{
+ "id": 451,
+ "text": "“I did not ask you for your word of honor, Master Land,” answered the commander coldly.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "41",
+   87
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "coldly",
+  "honor",
+  "word",
+  "answered"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "“I did not ask you for your word of honor, Master Land,” answered the commander coldly.",
+ "contrast": "",
+ "previous": 0.5081442594528198,
+ "link": 1367,
+ "similarity": 0.6531,
+ "note": "邻段对照。跨章 1367，共词 master, land。",
+ "ask": "结合「coldly」，答复改变了先前哪项要求？",
+ "interpretation": "指挥官冷淡回应，明确拒绝接受“Master Land”的荣誉承诺，暗示其不信任或不屑于对方的誓言。此句以直接否定语气强化立场，凸显权力层级中对形式性承诺的轻视。未说明为何拒绝，也未解释“Master Land”是否曾提出该承诺，留下动机与上下文缺失问题。",
+ "anchor": "“I did not ask you for your word of honor, Master Land,” answered the ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 137,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

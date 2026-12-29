@@ -1,0 +1,61 @@
+{
+ "id": 425,
+ "text": "“M. Aronnax,” he replied, “dare you affirm that your frigate would not as soon have pursued and cannonaded a submarine boat as a monster?”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "15",
+   138
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "affirm",
+  "dare",
+  "pursued",
+  "cannonaded"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   138
+  ]
+ ],
+ "center": [
+  3,
+  138
+ ],
+ "quote": " Aronnax,” he replied, “dare you affirm that your frigate would not as soon have pursued and cannonaded a submarine boat as a monster?”",
+ "contrast": "“M.",
+ "previous": 0.3060004711151123,
+ "link": 2267,
+ "similarity": 0.794,
+ "note": "与上段关联较弱。跨章 2267，共词 aronnax。",
+ "ask": "结合「affirm」，动机来自自述还是旁观推断？",
+ "interpretation": "该句中“dare you affirm that your frigate would not as”构成一个反问式挑战，意在质疑阿龙纳斯是否敢断言其军舰不会优先攻击潜艇而非怪物。此短语通过“dare you affirm”制造语义张力，暗示对方立场可能过于武断。其后“would not as”与“as soon...as”结构呼应，强调“优先选择”的对比关系。未解决的问题：为何说话者如此强调“潜艇”与“怪物”的优先级差异？是否隐含对潜艇威胁性的认知？",
+ "anchor": "Aronnax,” he replied, “dare you affirm that your frigate would not as ",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 157,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "as soon...as",
+  "优先选择",
+  "潜艇",
+  "怪物"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 777,
+ "text": "He paused, looking on me with wonder; and, again turning towards the lifeless form of his creator, he seemed to forget my presence, and every feature and gesture seemed instigated by the wildest rage of some uncontrollable passion.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "73",
+   231
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "feature",
+  "gesture",
+  "uncontrollable",
+  "instigated"
+ ],
+ "spans": [
+  [
+   0,
+   231
+  ]
+ ],
+ "center": [
+  0,
+  231
+ ],
+ "quote": "He paused, looking on me with wonder; and, again turning towards the lifeless form of his creator, he seemed to forget my presence, and every feature and gesture seemed instigated by the wildest rage of some uncontrollable passion.",
+ "contrast": "",
+ "previous": 0.5738940238952637,
+ "link": 553,
+ "similarity": 0.6621,
+ "note": "邻段对照。跨章 553，共词 passion。",
+ "ask": "结合「feature」，动机来自自述还是旁观推断？",
+ "interpretation": "他停顿下来，以惊异的目光凝视着我，随即又转向那具无生命的创造者躯体，仿佛我已不存在。这一动作转折暗示他正被某种强烈情绪驱使，其注意力完全被创造者吸引。此处“turning towards the lifeless form”与“looking on me with wonder”形成对比，凸显他情感的分裂状态。但为何他突然转向创造者？原文未解释触发情绪的具体原因。",
+ "anchor": "He paused, looking on me with wonder; and, again turning towards the l",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 164,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

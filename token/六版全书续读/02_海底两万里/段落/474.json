@@ -1,0 +1,53 @@
+{
+ "id": 474,
+ "text": "“So,” said I, “all these eatables are the produce of the sea?”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "64",
+   62
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "eatables",
+  "produce"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "“So,” said I, “all these eatables are the produce of the sea?”",
+ "contrast": "",
+ "previous": 0.5814027786254883,
+ "link": 2037,
+ "similarity": 0.6012,
+ "note": "邻段对照。跨章 2037，向量相近，未命中共词。",
+ "ask": "结合「eatables」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是叙述者直接引语，表明其对眼前食物来源的惊讶与确认。短语“So”承接前文，暗示此前已有铺垫，如展示海产或提及海洋资源。后半句“all these eatables are the produce of the sea?”以疑问形式强化认知冲击，隐含对“全部”来源的质疑。该句未明确回答是否“全部”，留下认知缺口：是否真无陆产？或叙述者尚未意识到存在陆产？",
+ "anchor": "“So,” said I, “all these eatables are the produce of the sea?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 135,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "全部",
+  "全部"
+ ]
+}

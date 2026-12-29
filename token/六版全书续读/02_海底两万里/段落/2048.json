@@ -1,0 +1,53 @@
+{
+ "id": 2048,
+ "text": "“Is the danger immediate?”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "18",
+   26
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "immediate",
+  "danger"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“Is the danger immediate?”",
+ "contrast": "",
+ "previous": 0.45368990302085876,
+ "link": 1040,
+ "similarity": 0.667,
+ "note": "邻段对照。跨章 1040，向量相近，未命中共词。",
+ "ask": "结合「immediate」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语为直接提问，用于确认危险是否迫在眉睫，暗示决策需基于时效性判断。其后文可能提供环境或行为依据，如“火势已蔓延至出口”等，以支撑“立即性”判断。但原文未说明危险来源、评估依据或应对措施，亦未明确提问者身份或情境紧迫度，故无法判断该问题是否构成行动触发点。",
+ "anchor": "“Is the danger immediate?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 113,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "火势已蔓延至出口",
+  "立即性"
+ ]
+}

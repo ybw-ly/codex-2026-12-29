@@ -1,0 +1,56 @@
+{
+ "id": 428,
+ "text": "I answered nothing, purposely. For what good would it be to discuss such a proposition, when force could destroy the best arguments?",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "18",
+   132
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "discuss",
+  "proposition",
+  "arguments",
+  "destroy"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   132
+  ]
+ ],
+ "center": [
+  30,
+  132
+ ],
+ "quote": " For what good would it be to discuss such a proposition, when force could destroy the best arguments?",
+ "contrast": "I answered nothing, purposely.",
+ "previous": 0.3557664155960083,
+ "link": 577,
+ "similarity": 0.6251,
+ "note": "与上段关联较弱。跨章 577，向量相近，未命中共词。",
+ "ask": "结合「discuss」，答复改变了先前哪项要求？",
+ "interpretation": "作者刻意保持沉默，因他认为辩论无益——暴力可轻易摧毁理性论证。此句强调力量对逻辑的压倒性优势，暗示对话在武力面前徒劳。明示的是作者对辩论价值的否定，猜测其是否预设暴力已实际存在。未解决的问题：作者为何不采取行动，而仅选择沉默？",
+ "anchor": "For what good would it be to discuss such a proposition, when force co",
+ "offset": 31,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 141,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

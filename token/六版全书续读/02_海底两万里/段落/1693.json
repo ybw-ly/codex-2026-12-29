@@ -1,0 +1,78 @@
+{
+ "id": 1693,
+ "text": "With these words, the Canadian withdrew, leaving me almost dumb. I had imagined that, the chance gone, I should have time to reflect and discuss the matter. My obstinate companion had given me no time; and, after all, what could I have said to him? Ned Land was perfectly right. There was almost the opportunity to profit by. Could I retract my word, and take upon myself the responsibility of compromising the future of my companions? To-morrow Captain Nemo might take us far from all land.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "17",
+   491
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "almost",
+  "withdrew",
+  "imagined",
+  "discuss"
+ ],
+ "spans": [
+  [
+   0,
+   64
+  ],
+  [
+   64,
+   156
+  ],
+  [
+   156,
+   248
+  ],
+  [
+   248,
+   278
+  ],
+  [
+   278,
+   325
+  ],
+  [
+   325,
+   435
+  ],
+  [
+   435,
+   491
+  ]
+ ],
+ "center": [
+  0,
+  64
+ ],
+ "quote": "With these words, the Canadian withdrew, leaving me almost dumb.",
+ "contrast": " I had imagined that, the chance gone, I should have time to reflect and discuss the matter.",
+ "previous": 0.7448984384536743,
+ "link": 2368,
+ "similarity": 0.825,
+ "note": "延续上段。跨章 2368，共词 profit, land, canadian, nemo。",
+ "ask": "结合「almost」，转变之前的必要条件是什么？",
+ "interpretation": "加拿大人说完话便退下，令我几乎无言以对。这一动作标志着他拒绝继续讨论，也切断了我本可争取的时间。他的果断与我内心的犹豫形成对比，凸显我无力反驳的处境。此句明示加拿大人主动退出对话，暗示其立场坚定，但未说明他为何如此决绝，也未解释“几乎哑口无言”是否因震惊或无力应对。",
+ "anchor": "With these words, the Canadian withdrew, leaving me almost dumb.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 218,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几乎哑口无言"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 2248,
+ "text": "“Well, Ned! Do you wish me to ask Captain Nemo his intentions concerning us?”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "13",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "concerning",
+  "intentions",
+  "wish",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   77
+  ]
+ ],
+ "center": [
+  11,
+  77
+ ],
+ "quote": " Do you wish me to ask Captain Nemo his intentions concerning us?”",
+ "contrast": "“Well, Ned!",
+ "previous": 0.7213791608810425,
+ "link": 1549,
+ "similarity": 0.815,
+ "note": "延续上段。跨章 1549，共词 nemo。",
+ "ask": "结合「concerning」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是角色在询问对方是否希望他去向尼摩船长探询他们当前处境的意图。短语“ask Captain Nemo his intentions concerning us”表明说话者将采取主动行动，但需对方授权。此句隐含对尼摩船长动机的疑虑，也暗示双方对当前关系的不确定。未解决的问题是：为何说话者不直接询问尼摩船长，而是先征询对方意见？",
+ "anchor": "Do you wish me to ask Captain Nemo his intentions concerning us?”",
+ "offset": 12,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 133,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

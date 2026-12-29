@@ -1,0 +1,63 @@
+{
+ "id": 1321,
+ "text": "“Not yet. I have not allowed the Nautilus to come too near this coast, and we are some distance from the Manaar Bank; but the boat is ready, and will take us to the exact point of disembarking, which will save us a long way. It carries our diving apparatus, which we will put on when we begin our submarine journey.”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "11",
+   316
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "carries",
+  "manaar",
+  "save",
+  "begin"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   224
+  ],
+  [
+   224,
+   316
+  ]
+ ],
+ "center": [
+  9,
+  224
+ ],
+ "quote": " I have not allowed the Nautilus to come too near this coast, and we are some distance from the Manaar Bank; but the boat is ready, and will take us to the exact point of disembarking, which will save us a long way.",
+ "contrast": "“Not yet.",
+ "previous": 0.5424704551696777,
+ "link": 1690,
+ "similarity": 0.7615,
+ "note": "邻段对照，线索「yet」。跨章 1690，共词 will, ready, nautilus。",
+ "ask": "结合「carries」，行动改变了谁的处境？",
+ "interpretation": "作者明示“Nautilus尚未靠近此海岸”，说明当前位置仍保持安全距离，避免潜在风险。此限制与后文“船已备好接驳”形成对比，暗示行动虽准备就绪，但地理上仍受约束。未解决的问题是：为何作者刻意保持距离？是否因未知危险或特定任务需求？此点原文未明示。",
+ "anchor": "I have not allowed the Nautilus to come too near this coast, and we ar",
+ "offset": 10,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 190,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Nautilus尚未靠近此海岸",
+  "船已备好接驳"
+ ]
+}

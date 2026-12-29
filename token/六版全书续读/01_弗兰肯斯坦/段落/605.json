@@ -1,0 +1,58 @@
+{
+ "id": 605,
+ "text": "I turned with loathing from the woman who could utter so unfeeling a speech to a person just saved, on the very edge of death; but I felt languid, and unable to reflect on all that had passed. The whole series of my life appeared to me as a dream; I sometimes doubted if indeed it were all true, for it never presented itself to my mind with the force of reality.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "19",
+   363
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "languid",
+  "doubted",
+  "unfeeling",
+  "edge"
+ ],
+ "spans": [
+  [
+   0,
+   192
+  ],
+  [
+   192,
+   363
+  ]
+ ],
+ "center": [
+  0,
+  192
+ ],
+ "quote": "I turned with loathing from the woman who could utter so unfeeling a speech to a person just saved, on the very edge of death; but I felt languid, and unable to reflect on all that had passed.",
+ "contrast": " The whole series of my life appeared to me as a dream; I sometimes doubted if indeed it were all true, for it never presented itself to my mind with the force of reality.",
+ "previous": 0.5352468490600586,
+ "link": 149,
+ "similarity": 0.7621,
+ "note": "邻段对照，线索「but」。跨章 149，共词 dream, unable, appeared, indeed。",
+ "ask": "结合「languid」，动机来自自述还是旁观推断？",
+ "interpretation": "作者因女子对濒死之人冷漠言语而厌恶转身，此动作体现其道德反感。该短语强调“loathing”情绪，与后文“languid”“dream-like”状态形成对比：前者是激烈情感反应，后者是认知模糊。女子言语的“unfeeling”触发作者道德评判，但其自身“unable to reflect”暗示他无法理性回应。未解决的问题：为何作者对他人冷漠如此敏感，却对自身经历失真无动于衷？",
+ "anchor": "I turned with loathing from the woman who could utter so unfeeling a s",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 200,
+  "total_tokens": 308,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "dream-like"
+ ]
+}

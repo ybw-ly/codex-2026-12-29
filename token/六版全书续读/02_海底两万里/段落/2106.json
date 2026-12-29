@@ -1,0 +1,62 @@
+{
+ "id": 2106,
+ "text": "Captain Nemo went out. Soon I discovered by a hissing noise that the water was entering the reservoirs. The Nautilus sank slowly, and rested on the ice at a depth of 350 yards, the depth at which the lower bank was immersed.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "11",
+   224
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "depth",
+  "immersed",
+  "entering",
+  "rested"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ],
+  [
+   22,
+   103
+  ],
+  [
+   103,
+   224
+  ]
+ ],
+ "center": [
+  103,
+  224
+ ],
+ "quote": " The Nautilus sank slowly, and rested on the ice at a depth of 350 yards, the depth at which the lower bank was immersed.",
+ "contrast": "Captain Nemo went out.",
+ "previous": 0.6754745841026306,
+ "link": 1976,
+ "similarity": 0.8425,
+ "note": "延续上段。跨章 1976，共词 depth, slowly, lower, reservoirs。",
+ "ask": "结合「depth」，转变之前的必要条件是什么？",
+ "interpretation": "潜艇缓慢下沉，最终停在冰层上，深度为350码。这一描述表明潜艇并非垂直沉没，而是以某种姿态触冰，暗示其结构或控制系统在下沉过程中仍保持稳定。350码深度与“下层河岸浸没”形成空间对应，但未说明为何选择此深度停泊，也未解释冰层如何承受潜艇重量。原文未解答潜艇为何在此处停驻，以及冰层是否足以支撑其重量。",
+ "anchor": "The Nautilus sank slowly, and rested on the ice at a depth of 350 yard",
+ "offset": 104,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 174,
+  "total_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "下层河岸浸没"
+ ]
+}

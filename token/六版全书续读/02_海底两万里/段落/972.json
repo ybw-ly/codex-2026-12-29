@@ -1,0 +1,70 @@
+{
+ "id": 972,
+ "text": "The Malays, who carry on a great trade in these birds with the Chinese, have several means that we could not employ for taking them. Sometimes they put snares at the top of high trees that the birds of paradise prefer to frequent. Sometimes they catch them with a viscous birdlime that paralyzes their movements. They even go so far as to poison the fountain that the birds generally drink from. But we were obliged to fire at them during flight, which gave us few chances to bring them down; and indeed, we vainly exhausted one-half of our ammunition.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "55",
+   552
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "birds",
+  "sometimes",
+  "malays",
+  "chinese"
+ ],
+ "spans": [
+  [
+   0,
+   132
+  ],
+  [
+   132,
+   230
+  ],
+  [
+   230,
+   312
+  ],
+  [
+   312,
+   395
+  ],
+  [
+   395,
+   552
+  ]
+ ],
+ "center": [
+  0,
+  132
+ ],
+ "quote": "The Malays, who carry on a great trade in these birds with the Chinese, have several means that we could not employ for taking them.",
+ "contrast": " But we were obliged to fire at them during flight, which gave us few chances to bring them down; and indeed, we vainly exhausted one-half of our ammunition.",
+ "previous": 0.470512717962265,
+ "link": 1228,
+ "similarity": 0.6728,
+ "note": "邻段对照，线索「But」。跨章 1228，共词 birds, flight, great。",
+ "ask": "结合「birds」，行动改变了谁的处境？",
+ "interpretation": "马来人与中国人进行鸟类贸易，说明该地区是鸟类交易的重要节点。他们掌握的捕鸟方法（如树上陷阱、鸟胶、毒水）显示其技术成熟且针对性强，与后文“我们”被迫用枪射击形成对比，凸显殖民者手段的粗暴与效率低下。原文未解释为何马来人能垄断此贸易，也未说明中国买家为何接受这些鸟类。",
+ "anchor": "The Malays, who carry on a great trade in these birds with the Chinese",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 232,
+  "total_tokens": 321,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": 1320,
+ "text": "“Are we not to put on our diver’s dresses?” asked I.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "10",
+   52
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "dresses",
+  "diver",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   52
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "“Are we not to put on our diver’s dresses?”",
+ "contrast": " asked I.",
+ "previous": 0.44146543741226196,
+ "link": 2062,
+ "similarity": 0.7886,
+ "note": "邻段对照。跨章 2062，共词 asked。",
+ "ask": "结合「dresses」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者在确认是否即将穿戴潜水服，语气中带点犹豫或期待。它直接关联前文情境——可能正准备下水或进入某种水下环境。该句以反问形式表达，暗示潜台词是“我们是否该这么做”，但未明确是否已决定。未解决的问题是：对方是否已做出决定，或是否还有其他因素影响是否穿戴潜水服。",
+ "anchor": "“Are we not to put on our diver’s dresses?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 127,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们是否该这么做"
+ ]
+}

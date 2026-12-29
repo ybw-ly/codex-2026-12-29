@@ -1,0 +1,60 @@
+{
+ "id": 673,
+ "text": "I took the hand of Elizabeth: “You are sorrowful, my love. Ah! if you knew what I have suffered, and what I may yet endure, you would endeavour to let me taste the quiet and freedom from despair that this one day at least permits me to enjoy.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "39",
+   243
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "quiet",
+  "freedom",
+  "taste",
+  "permits"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   62
+  ],
+  [
+   62,
+   243
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "I took the hand of Elizabeth: “You are sorrowful, my love.",
+ "contrast": " if you knew what I have suffered, and what I may yet endure, you would endeavour to let me taste the quiet and freedom from despair that this one day at least permits me to enjoy.”",
+ "previous": 0.5416543483734131,
+ "link": 290,
+ "similarity": 0.8118,
+ "note": "邻段对照，线索「if」。跨章 290，共词 hand, despair, love, elizabeth。",
+ "ask": "结合「quiet」，行动改变了谁的处境？",
+ "interpretation": "说话者主动握住伊丽莎白的手，以亲密姿态开启倾诉，表明情感联结与安抚意图。“You are sorrowful, my love”直指对方情绪状态，同时用“my love”强化关系亲密度，暗示说话者已将对方纳入情感共同体。此句为后续自白铺垫情绪基调，但未说明伊丽莎白是否回应或是否理解此情感表达，其情绪反应与关系动态仍存疑。",
+ "anchor": "I took the hand of Elizabeth: “You are sorrowful, my love.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 173,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

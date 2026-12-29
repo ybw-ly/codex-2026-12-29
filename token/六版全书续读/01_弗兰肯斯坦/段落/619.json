@@ -1,0 +1,60 @@
+{
+ "id": 619,
+ "text": "“Oh! take him away! I cannot see him; for God’s sake do not let him enter!”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "33",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "sake",
+  "take",
+  "enter",
+  "cannot"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   19
+  ],
+  [
+   19,
+   75
+  ]
+ ],
+ "center": [
+  19,
+  75
+ ],
+ "quote": " I cannot see him; for God’s sake do not let him enter!”",
+ "contrast": " take him away!",
+ "previous": 0.4634854197502136,
+ "link": 468,
+ "similarity": 0.685,
+ "note": "邻段对照。跨章 468，向量相近，未命中共词。",
+ "ask": "结合「sake」，行动改变了谁的处境？",
+ "interpretation": "该短语是人物在极度恐惧或厌恶下发出的强烈指令，表明其视觉或心理上无法承受对方的存在。\"for God’s sake\"强化了情绪的急迫性，暗示道德或宗教层面的恳求。\"do not let him enter\"是具体行动要求，与前半句形成因果逻辑：因无法见，故求阻隔。未解决的问题：为何此人如此恐惧？是否涉及宗教、政治或个人恩怨？原文未提供动机。",
+ "anchor": "I cannot see him; for God’s sake do not let him enter!”",
+ "offset": 20,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 137,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": 119,
+ "text": "“But, Ned, they tell of ships which the teeth of the narwhal have pierced through and through.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "21",
+   95
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "pierced",
+  "ships",
+  "narwhal",
+  "teeth"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "“But, Ned, they tell of ships which the teeth of the narwhal have pierced through and through.”",
+ "contrast": "",
+ "previous": 0.670812726020813,
+ "link": 40,
+ "similarity": 0.6674,
+ "note": "延续上段，线索「But」。跨章 40，共词 pierced, ships, narwhal。",
+ "ask": "结合「pierced」，答复改变了先前哪项要求？",
+ "interpretation": "该句以“但，内德”开头，引出一个传说：鲸牙能贯穿船只。此短语强调“传说”性质，暗示非现实但被广泛传播。与后文“pierced through and through”形成因果——鲸牙之强被夸张为可穿船体。明示的是传说内容，猜测的是鲸牙是否真有此能力。未解决的问题：为何传说中鲸牙能穿船，而无科学依据？",
+ "anchor": "“But, Ned, they tell of ships which the teeth of the narwhal have pier",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 140,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "但，内德",
+  "传说"
+ ]
+}

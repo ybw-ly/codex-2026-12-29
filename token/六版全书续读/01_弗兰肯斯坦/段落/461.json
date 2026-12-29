@@ -1,0 +1,56 @@
+{
+ "id": 461,
+ "text": "“After some weeks my wound healed, and I continued my journey. The labours I endured were no longer to be alleviated by the bright sun or gentle breezes of spring; all joy was but a mockery, which insulted my desolate state, and made me feel more painfully that I was not made for the enjoyment of pleasure.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "23",
+   307
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "breezes",
+  "wound",
+  "healed",
+  "alleviated"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   307
+  ]
+ ],
+ "center": [
+  62,
+  307
+ ],
+ "quote": " The labours I endured were no longer to be alleviated by the bright sun or gentle breezes of spring; all joy was but a mockery, which insulted my desolate state, and made me feel more painfully that I was not made for the enjoyment of pleasure.",
+ "contrast": "“After some weeks my wound healed, and I continued my journey.",
+ "previous": 0.729317307472229,
+ "link": 500,
+ "similarity": 0.7647,
+ "note": "延续上段，线索「but」。跨章 500，共词 bright, pleasure。",
+ "ask": "结合「breezes」，观察者看不到什么？",
+ "interpretation": "作者描述伤口愈合后继续前行，但劳动之苦已无法被春日阳光或微风抚慰。此处“alleviated by the bright sun”明示自然景物本可缓解痛苦，却因作者心境转变而失效，凸显其精神上的荒芜。未解问题：为何自然景物的疗愈力在作者心中失效？是否与心理状态或过往经历有关？",
+ "anchor": "The labours I endured were no longer to be alleviated by the bright su",
+ "offset": 63,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 185,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

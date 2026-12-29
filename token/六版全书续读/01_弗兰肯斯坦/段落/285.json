@@ -1,0 +1,60 @@
+{
+ "id": 285,
+ "text": "This advice, although good, was totally inapplicable to my case; I should have been the first to hide my grief, and console my friends, if remorse had not mingled its bitterness, and terror its alarm with my other sensations. Now I could only answer my father with a look of despair, and endeavour to hide myself from his view.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "5",
+   327
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "hide",
+  "advice",
+  "totally",
+  "alarm"
+ ],
+ "spans": [
+  [
+   0,
+   225
+  ],
+  [
+   225,
+   327
+  ]
+ ],
+ "center": [
+  0,
+  225
+ ],
+ "quote": "This advice, although good, was totally inapplicable to my case; I should have been the first to hide my grief, and console my friends, if remorse had not mingled its bitterness, and terror its alarm with my other sensations.",
+ "contrast": " Now I could only answer my father with a look of despair, and endeavour to hide myself from his view.",
+ "previous": 0.6991239190101624,
+ "link": 641,
+ "similarity": 0.6883,
+ "note": "延续上段，线索「although」。跨章 641，共词 father。",
+ "ask": "结合「hide」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示作者认为某条建议虽好，但完全不适用于自身处境。作者强调自己本应压抑悲伤、安慰他人，但因悔恨与恐惧的夹杂，无法照做。此短语与后文“只能用绝望的眼神回应父亲”形成因果：建议的“适用性”被情绪状态彻底否定。未解决的问题是：作者为何未尝试其他应对方式，而仅依赖“隐藏”？",
+ "anchor": "This advice, although good, was totally inapplicable to my case; I sho",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 188,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "只能用绝望的眼神回应父亲",
+  "适用性",
+  "隐藏"
+ ]
+}

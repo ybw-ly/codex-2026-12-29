@@ -1,0 +1,72 @@
+{
+ "id": 156,
+ "text": "The warmest partisans of the enterprise now became its most ardent detractors. Reaction mounted from the crew to the captain himself, and certainly, had it not been for resolute determination on the part of Captain Farragut, the frigate would have headed due southward. This useless search could not last much longer. The Abraham Lincoln had nothing to reproach herself with, she had done her best to succeed. Never had an American ship’s crew shown more zeal or patience; its failure could not be placed to their charge—there remained nothing but to return.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "17",
+   558
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "partisans",
+  "ardent",
+  "determination",
+  "charge"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   269
+  ],
+  [
+   269,
+   317
+  ],
+  [
+   317,
+   409
+  ],
+  [
+   409,
+   558
+  ]
+ ],
+ "center": [
+  409,
+  558
+ ],
+ "quote": " Never had an American ship’s crew shown more zeal or patience; its failure could not be placed to their charge—there remained nothing but to return.",
+ "contrast": "The warmest partisans of the enterprise now became its most ardent detractors.",
+ "previous": 0.6950868368148804,
+ "link": 2319,
+ "similarity": 0.7438,
+ "note": "延续上段，线索「but」。跨章 2319，共词 farragut, longer, abraham, lincoln。",
+ "ask": "结合「partisans」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示美国船员展现出前所未有的热情与耐心，其失败不应归咎于他们。此评价与前文“船员对船长的不满”形成对比，暗示船员虽尽责，但外部因素（如指挥失误或环境限制）导致失败。未解决的问题是：为何船员的“最大努力”仍导致无果？是否因战略错误或资源不足？原文未解释失败根源，仅归因于“无法持续的徒劳搜索”。",
+ "anchor": "Never had an American ship’s crew shown more zeal or patience; its fai",
+ "offset": 410,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 231,
+  "total_tokens": 336,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船员对船长的不满",
+  "最大努力",
+  "无法持续的徒劳搜索"
+ ]
+}

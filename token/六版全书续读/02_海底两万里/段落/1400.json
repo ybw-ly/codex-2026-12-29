@@ -1,0 +1,60 @@
+{
+ "id": 1400,
+ "text": "The 8th of February, from the first dawn of day, Mocha came in sight, now a ruined town, whose walls would fall at a gunshot, yet which shelters here and there some verdant date-trees; once an important city, containing six public markets and twenty-six mosques, and whose walls, defended by fourteen forts, formed a girdle of two miles in circumference.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "23",
+   354
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "walls",
+  "gunshot",
+  "shelters",
+  "markets"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   354
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The 8th of February, from the first dawn of day, Mocha came in sight, now a ruined town, whose walls would fall at a gunshot, yet which shelters here and there some verdant date-trees; once an important city, containing six public markets and tw",
+ "contrast": "enty-six mosques, and whose walls, defended by fourteen forts, formed a girdle of two miles in circumference.",
+ "previous": 0.2581852078437805,
+ "link": 1791,
+ "similarity": 0.5138,
+ "note": "与上段关联较弱，线索「yet」。跨章 1791，共词 walls, ruined, town, sight。",
+ "ask": "结合「walls」，观察者看不到什么？",
+ "interpretation": "二月八日清晨，摩卡城首次出现在视野中，这一时间点标志着作者航行的特定阶段，暗示其抵达过程的精确性。此句以“首次出现”强调视觉上的新发现，与后文“已成废墟”形成对比，暗示历史变迁。未说明作者为何选择此日记录，也未解释为何“从第一缕曙光”开始观察，这可能与航海惯例或天气条件有关，但原文未明确。",
+ "anchor": "The 8th of February, from the first dawn of day, Mocha came in sight, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 201,
+  "total_tokens": 300,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "首次出现",
+  "已成废墟",
+  "从第一缕曙光"
+ ]
+}

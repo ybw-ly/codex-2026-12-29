@@ -1,0 +1,96 @@
+{
+ "id": 1865,
+ "text": "DURING THE NIGHTS OF the 13th and 14th of March, the Nautilus returned to its southerly course. I fancied that, when on a level with Cape Horn, he would turn the helm westward, in order to beat the Pacific seas, and so complete the tour of the world. He did nothing of the kind, but continued on his way to the southern regions. Where was he going to? To the pole? It was madness! I began to think that the captain’s temerity justified Ned Land’s fears. For some time past the Canadian had not spoken to me of his projects of flight; he was less communicative, almost silent. I could see that this lengthened imprisonment was weighing upon him, and I felt that rage was burning within him. When he met the captain, his eyes lit up with suppressed anger; and I feared that his natural violence would lead him into some extreme. That day, the 14th of March, Conseil and he came to me in my room. I inquired the cause of their visit.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "3",
+   930
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "march",
+  "westward",
+  "madness",
+  "inquired"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   250
+  ],
+  [
+   250,
+   328
+  ],
+  [
+   328,
+   351
+  ],
+  [
+   351,
+   364
+  ],
+  [
+   364,
+   380
+  ],
+  [
+   380,
+   453
+  ],
+  [
+   453,
+   575
+  ],
+  [
+   575,
+   689
+  ],
+  [
+   689,
+   826
+  ],
+  [
+   826,
+   893
+  ],
+  [
+   893,
+   930
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "DURING THE NIGHTS OF the 13th and 14th of March, the Nautilus returned to its southerly course.",
+ "contrast": " He did nothing of the kind, but continued on his way to the southern regions.",
+ "previous": 0.5415263772010803,
+ "link": 2355,
+ "similarity": 0.8523,
+ "note": "邻段对照，线索「but」。跨章 2355，共词 madness, silent, almost, within。",
+ "ask": "结合「march」，转变之前的必要条件是什么？",
+ "interpretation": "三月十三至十四日夜间，鹦鹉螺号重新转向南方航线，这与此前绕行好望角、穿越太平洋的预期路线形成对比。作者推测船长可能意图直抵极地，但实际未改变航向，暗示其目标未知。此段明示时间与航向转折，暗含对船长决策的质疑。未解决的问题是：船长为何刻意避开太平洋航线？是否另有隐情？",
+ "anchor": "DURING THE NIGHTS OF the 13th and 14th of March, the Nautilus returned",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 347,
+  "total_tokens": 442,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

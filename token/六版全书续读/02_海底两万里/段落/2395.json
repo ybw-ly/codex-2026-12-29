@@ -1,0 +1,56 @@
+{
+ "id": 2395,
+ "text": "“We must hold on,” said Ned, “and look after the bolts. We may still be saved if we stick to the Nautilus——”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "43",
+   108
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "stick",
+  "saved",
+  "bolts",
+  "hold"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   108
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "“We must hold on,” said Ned, “and look after the bolts.",
+ "contrast": " We may still be saved if we stick to the Nautilus——”",
+ "previous": 0.5952005982398987,
+ "link": 2277,
+ "similarity": 0.7475,
+ "note": "邻段对照，线索「if」。跨章 2277，共词 nautilus。",
+ "ask": "结合「stick」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是内德在紧急情境下的指令，强调坚持不放弃并检查固定装置，暗示他们仍可能获救，前提是继续依赖鹦鹉螺号。其中“hold on”是核心动作，指向维持现状；“look after the bolts”是具体操作，关乎设备安全。两者构成行动与保障的关联。但原文未说明为何“bolts”如此关键，也未解释“Nautilus”为何能成为救命关键，这仍是未解之谜。",
+ "anchor": "“We must hold on,” said Ned, “and look after the bolts.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 144,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

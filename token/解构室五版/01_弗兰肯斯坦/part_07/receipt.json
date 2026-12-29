@@ -1,0 +1,21 @@
+{
+  "source": "reading.json",
+  "source_sha": "5d20114eb38bf281e7ee85e4152c7303d16bf8fba80121b9d22c5ab3a8847f83",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 01_弗兰肯斯坦7",
+    "id": "made:06f8263b768e9ea7db33a6444da12c34",
+    "version": "17b53ae2b09c0f9f"
+  },
+  "output": "forward.txt",
+  "sha": "5d20114eb38bf281e7ee85e4152c7303d16bf8fba80121b9d22c5ab3a8847f83"
+}

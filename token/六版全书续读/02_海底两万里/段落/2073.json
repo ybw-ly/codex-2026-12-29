@@ -1,0 +1,80 @@
+{
+ "id": 2073,
+ "text": "My eyes turned involuntarily toward the glass, but I could not stand the fire which seemed to devour them. I understood what had happened. The Nautilus had put on full speed. All the quiet luster of the ice-walls was at once changed into flashes of lightning. The fire from these myriads of diamonds was blinding. It required some time to calm our troubled looks. At last the hands were taken down.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "43",
+   398
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "fire",
+  "devour",
+  "diamonds",
+  "luster"
+ ],
+ "spans": [
+  [
+   0,
+   106
+  ],
+  [
+   106,
+   138
+  ],
+  [
+   138,
+   174
+  ],
+  [
+   174,
+   259
+  ],
+  [
+   259,
+   313
+  ],
+  [
+   313,
+   363
+  ],
+  [
+   363,
+   398
+  ]
+ ],
+ "center": [
+  0,
+  106
+ ],
+ "quote": "My eyes turned involuntarily toward the glass, but I could not stand the fire which seemed to devour them.",
+ "contrast": " The Nautilus had put on full speed.",
+ "previous": 0.5931868553161621,
+ "link": 1637,
+ "similarity": 0.8208,
+ "note": "邻段对照，线索「but」。跨章 1637，共词 glass, nautilus。",
+ "ask": "结合「fire」，动机来自自述还是旁观推断？",
+ "interpretation": "眼睛不自觉转向玻璃，却无法承受那灼烧感，暗示视觉被强烈反光刺激。玻璃映出冰壁钻石般的光芒，因潜艇加速而闪烁如电，造成视觉冲击。此“无法承受”与“冰墙变闪电”直接关联，说明环境突变引发生理不适。未解问题：为何“玻璃”成为唯一反射源？是否暗示观察者正通过它看冰壁？",
+ "anchor": "My eyes turned involuntarily toward the glass, but I could not stand t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 204,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法承受",
+  "冰墙变闪电",
+  "玻璃"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": 920,
+ "text": "I WAS MUCH IMPRESSED on touching land. Ned Land tried the soil with his feet, as if to take possession of it. However, it was only two months before that we had become, according to Captain Nemo, “passengers on board the Nautilus,” but, in reality, prisoners of its commander.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "3",
+   276
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "impressed",
+  "touching",
+  "reality",
+  "prisoners"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   109
+  ],
+  [
+   109,
+   276
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "I WAS MUCH IMPRESSED on touching land.",
+ "contrast": " Ned Land tried the soil with his feet, as if to take possession of it.",
+ "previous": 0.4811774492263794,
+ "link": 2112,
+ "similarity": 0.7834,
+ "note": "邻段对照，线索「if」。跨章 2112，共词 land, however, take, nemo。",
+ "ask": "结合「impressed」，行动改变了谁的处境？",
+ "interpretation": "作者用“我被深深打动”强调登陆时的强烈心理冲击，暗示对自由的渴望与现实的落差。此句与后文“尼德·兰试探土地”形成动作呼应，体现角色对陆地的本能占有欲。但“被打动”是否源于解脱，还是对过往囚禁的反思，原文未明示。该短语与“囚徒”身份的矛盾未被解释，读者无法判断情感来源。",
+ "anchor": "I WAS MUCH IMPRESSED on touching land.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 173,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我被深深打动",
+  "尼德·兰试探土地",
+  "被打动",
+  "囚徒"
+ ]
+}

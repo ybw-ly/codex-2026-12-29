@@ -1,0 +1,60 @@
+{
+ "id": 908,
+ "text": "Ned Land could not restrain his joy. He was like a prisoner that had escaped from prison, and knew not that it was necessary to reenter it.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "44",
+   139
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "restrain",
+  "prisoner",
+  "reenter",
+  "prison"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   139
+  ]
+ ],
+ "center": [
+  0,
+  36
+ ],
+ "quote": "Ned Land could not restrain his joy.",
+ "contrast": " He was like a prisoner that had escaped from prison, and knew not that it was necessary to reenter it.",
+ "previous": 0.5212174654006958,
+ "link": 1101,
+ "similarity": 0.7135,
+ "note": "邻段对照。跨章 1101，共词 land。",
+ "ask": "结合「restrain」，转变之前的必要条件是什么？",
+ "interpretation": "Ned Land 的喜悦无法抑制，表明他因某种解脱或胜利而情绪高涨。此句明示其情绪状态，与后文“像逃出监狱的囚犯”形成比喻，暗示他误以为自由是永久的。该短语与“必须重新进入监狱”构成对比，凸显其认知偏差。原文未解释他为何如此乐观，也未说明“监狱”象征何物，仅暗示其行为可能带来更大危险。",
+ "anchor": "Ned Land could not restrain his joy.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 141,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "像逃出监狱的囚犯",
+  "必须重新进入监狱",
+  "监狱"
+ ]
+}

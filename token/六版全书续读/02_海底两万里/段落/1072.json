@@ -1,0 +1,57 @@
+{
+ "id": 1072,
+ "text": "“To-morrow,” added the captain, rising, “to-morrow, at twenty minutes to three P.M., the Nautilus shall float, and leave the Strait of Torres uninjured.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "74",
+   153
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "morrow",
+  "float",
+  "strait",
+  "uninjured"
+ ],
+ "spans": [
+  [
+   0,
+   153
+  ]
+ ],
+ "center": [
+  0,
+  153
+ ],
+ "quote": "“To-morrow,” added the captain, rising, “to-morrow, at twenty minutes to three P.M., the Nautilus shall float, and leave the Strait of Torres uninjured.”",
+ "contrast": "",
+ "previous": 0.6142223477363586,
+ "link": 1994,
+ "similarity": 0.7679,
+ "note": "邻段对照。跨章 1994，共词 morrow, nautilus。",
+ "ask": "结合「morrow」，转变之前的必要条件是什么？",
+ "interpretation": "船长起身补充道“明天”，明确时间点为“明天下午三点前两分钟”，此语句通过重复“to-morrow”强化行动紧迫性，结合“rising”动作暗示权威性与决断力。时间精确到分钟，显示计划严密。但原文未说明“浮起”具体指潜艇升出水面还是脱离海峡，亦未交代“无损伤”是否指物理或象征层面，此细节尚待澄清。",
+ "anchor": "“To-morrow,” added the captain, rising, “to-morrow, at twenty minutes ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 157,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "明天",
+  "明天下午三点前两分钟",
+  "浮起",
+  "无损伤"
+ ]
+}

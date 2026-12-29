@@ -1,0 +1,55 @@
+{
+ "id": 1472,
+ "text": "“Certainly,” said I, after close attention; “I see something like a long black body on the top of the water.”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "10",
+   109
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "something",
+  "attention",
+  "close",
+  "certainly"
+ ],
+ "spans": [
+  [
+   0,
+   109
+  ]
+ ],
+ "center": [
+  0,
+  109
+ ],
+ "quote": "“Certainly,” said I, after close attention; “I see something like a long black body on the top of the water.”",
+ "contrast": "",
+ "previous": 0.5177639126777649,
+ "link": 804,
+ "similarity": 0.7145,
+ "note": "邻段对照。跨章 804，共词 black。",
+ "ask": "结合「something」，观察者看不到什么？",
+ "interpretation": "我经过仔细观察后确认所见之物，描述为“类似一个长而黑的物体浮在水面”。此语表明观察者已主动聚焦细节，且用“类似”暗示不确定，体现谨慎态度。该描述与前文“close attention”直接呼应，强调观察过程的严谨性。但未说明该物体是否移动或是否为真实存在，原文未解决其本质属性问题。",
+ "anchor": "“Certainly,” said I, after close attention; “I see something like a lo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 143,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 97
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "类似一个长而黑的物体浮在水面",
+  "类似"
+ ]
+}

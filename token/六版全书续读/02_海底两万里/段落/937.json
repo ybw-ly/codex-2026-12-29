@@ -1,0 +1,56 @@
+{
+ "id": 937,
+ "text": "“Friend Conseil, I like you much, but not enough to eat you unnecessarily.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "20",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "unnecessarily",
+  "friend",
+  "enough",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "“Friend Conseil, I like you much, but not enough to eat you unnecessarily.”",
+ "contrast": "",
+ "previous": 0.5798144936561584,
+ "link": 910,
+ "similarity": 0.6583,
+ "note": "邻段对照，线索「but」。跨章 910，共词 conseil。",
+ "ask": "结合「unnecessarily」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示说话者对Conseil有好感，但程度不足以采取极端行为（如“吃掉”）。此表达通过“not enough to...”结构，强调情感边界，暗示理性克制。短语“eat you unnecessarily”属夸张修辞，非字面威胁，而是强化语气。未解决的问题：为何“吃掉”被选作极端行为？是否隐喻某种社会或心理机制？",
+ "anchor": "“Friend Conseil, I like you much, but not enough to eat you unnecessar",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 137,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "吃掉",
+  "not enough to...",
+  "吃掉"
+ ]
+}

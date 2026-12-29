@@ -1,0 +1,56 @@
+{
+ "id": 935,
+ "text": "“My word!” returned the Canadian, “I begin to understand the charms of anthropophagy.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "18",
+   86
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "charms",
+  "begin",
+  "anthropophagy",
+  "word"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   86
+  ]
+ ],
+ "center": [
+  10,
+  86
+ ],
+ "quote": " returned the Canadian, “I begin to understand the charms of anthropophagy.”",
+ "contrast": "“My word!”",
+ "previous": 0.452833354473114,
+ "link": 677,
+ "similarity": 0.7139,
+ "note": "邻段对照。跨章 677，共词 canadian。",
+ "ask": "结合「charms」，行动改变了谁的处境？",
+ "interpretation": "加拿大人回应道，他开始理解食人行为的魅力。此句表明他从先前的震惊或排斥，转向对食人习俗的某种欣赏或认同，暗示文化冲击后的认知转变。其“charms”一词暗示审美或仪式层面的吸引力，而非单纯生理或道德层面。但原文未说明他为何产生此转变，也未解释“anthropophagy”在此语境中的具体文化象征，其动机仍属未解之谜。",
+ "anchor": "returned the Canadian, “I begin to understand the charms of anthropoph",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 133,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

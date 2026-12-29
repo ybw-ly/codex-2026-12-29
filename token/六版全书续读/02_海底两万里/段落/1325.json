@@ -1,0 +1,68 @@
+{
+ "id": 1325,
+ "text": "The boat went toward the south; the oarsmen did not hurry. I noticed that their strokes, strong in the water, only followed each other every ten seconds, according to the method generally adopted in the navy. While the craft was running by its own velocity, the liquid drops struck the dark depths of the waves crisply like spats of melted lead. A little billow, spreading wide, gave a slight roll to the boat, and some samphire reeds flapped before it.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "15",
+   453
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "oarsmen",
+  "method",
+  "billow",
+  "adopted"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   208
+  ],
+  [
+   208,
+   345
+  ],
+  [
+   345,
+   453
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "The boat went toward the south; the oarsmen did not hurry.",
+ "contrast": " I noticed that their strokes, strong in the water, only followed each other every ten seconds, according to the method generally adopted in the navy.",
+ "previous": 0.6368250846862793,
+ "link": 907,
+ "similarity": 0.7674,
+ "note": "邻段对照。跨章 907，共词 boat, slight。",
+ "ask": "结合「oarsmen」，行动改变了谁的处境？",
+ "interpretation": "船向南行驶，划桨者不急不躁，暗示航程从容，非紧急任务。此句为段落起始，奠定平静节奏，与后文“每十秒一桨”的海军常规节奏相呼应，体现纪律性与自然同步。明示方向与速度控制，暗示环境无威胁。未解决的问题：为何“不急不躁”与“海军常规”并置？是否暗示作者对军事规范的反思？",
+ "anchor": "The boat went toward the south; the oarsmen did not hurry.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 216,
+  "total_tokens": 314,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "每十秒一桨",
+  "不急不躁",
+  "海军常规"
+ ]
+}

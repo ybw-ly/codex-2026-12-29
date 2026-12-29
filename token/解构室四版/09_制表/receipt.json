@@ -1,0 +1,21 @@
+{
+  "source": "edit.py",
+  "source_sha": "34ad8a573becbad92ca5efff43a7282222c87eae431dee25bd8652ae64af66f2",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 09_制表",
+    "id": "made:08dca0701880c2066da9dd9e85bd72f7",
+    "version": "ea47ac9f6681cd86"
+  },
+  "output": "forward.txt",
+  "sha": "2e30d8c7815affde9cbc65657e63178cecb97efde880b1263c47ae45b8065d61"
+}

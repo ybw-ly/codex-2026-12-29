@@ -1,0 +1,21 @@
+{
+  "domain": "02_海底两万里",
+  "project": "p86ce18d3468b44bf",
+  "node": "nddb1fda9182b47db",
+  "rev": 4,
+  "trial": "解构室 · 02_海底两万里",
+  "card": "item:9480504480b74b2cb9fe8e8194b307a2",
+  "asset": "made:207112521d568399fb0bc5f0f1da7ead",
+  "sha": "2d3bbb64128d94382ba6bcf26297613fb9b6bb2a781ac32e207c04a761b43e1d",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

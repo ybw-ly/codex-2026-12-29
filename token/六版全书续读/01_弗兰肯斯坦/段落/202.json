@@ -1,0 +1,74 @@
+{
+ "id": 202,
+ "text": "“Last Thursday (May 7th), I, my niece, and your two brothers, went to walk in Plainpalais. The evening was warm and serene, and we prolonged our walk farther than usual. It was already dusk before we thought of returning; and then we discovered that William and Ernest, who had gone on before, were not to be found. We accordingly rested on a seat until they should return. Presently Ernest came, and inquired if we had seen his brother: he said, that he had been playing with him, that William had run away to hide himself, and that he vainly sought for him, and afterwards waited for him a long time, but that he did not return.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "7",
+   630
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "walk",
+  "ernest",
+  "william",
+  "prolonged"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   169
+  ],
+  [
+   169,
+   315
+  ],
+  [
+   315,
+   373
+  ],
+  [
+   373,
+   618
+  ],
+  [
+   618,
+   630
+  ]
+ ],
+ "center": [
+  169,
+  315
+ ],
+ "quote": " It was already dusk before we thought of returning; and then we discovered that William and Ernest, who had gone on before, were not to be found.",
+ "contrast": " We accordingly rested on a seat until they should return.",
+ "previous": 0.445107102394104,
+ "link": 117,
+ "similarity": 0.7074,
+ "note": "邻段对照，线索「until」。跨章 117，共词 last, away。",
+ "ask": "结合「walk」，行动改变了谁的处境？",
+ "interpretation": "傍晚时分我们才想起该返程，此时天色已近暮色；随后我们发现威廉与埃内斯特先前先行，却杳无踪迹。此句点明时间推移与行动迟缓，暗示众人因贪玩延长行程，未及时察觉同伴失踪。暮色降临与“未察觉”形成因果关联，凸显环境宁静下的疏忽。但原文未说明为何未在天色昏暗前返回，亦未交代为何未主动寻找威廉，此为未解细节。",
+ "anchor": "It was already dusk before we thought of returning; and then we discov",
+ "offset": 170,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 260,
+  "total_tokens": 370,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未察觉"
+ ]
+}

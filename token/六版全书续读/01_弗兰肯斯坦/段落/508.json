@@ -1,0 +1,93 @@
+{
+ "id": 508,
+ "text": "I remembered also the necessity imposed upon me of either journeying to England, or entering into a long correspondence with those philosophers of that country, whose knowledge and discoveries were of indispensable use to me in my present undertaking. The latter method of obtaining the desired intelligence was dilatory and unsatisfactory: besides, I had an insurmountable aversion to the idea of engaging myself in my loathsome task in my father’s house, while in habits of familiar intercourse with those I loved. I knew that a thousand fearful accidents might occur, the slightest of which would disclose a tale to thrill all connected with me with horror. I was aware also that I should often lose all self-command, all capacity of hiding the harrowing sensations that would possess me during the progress of my unearthly occupation. I must absent myself from all I loved while thus employed. Once commenced, it would quickly be achieved, and I might be restored to my family in peace and happiness. My promise fulfilled, the monster would depart for ever. Or (so my fond fancy imaged) some accident might meanwhile occur to destroy him, and put an end to my slavery for ever.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "10",
+   1181
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "occur",
+  "journeying",
+  "correspondence",
+  "engaging"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   251
+  ],
+  [
+   251,
+   496
+  ],
+  [
+   496,
+   516
+  ],
+  [
+   516,
+   660
+  ],
+  [
+   660,
+   838
+  ],
+  [
+   838,
+   897
+  ],
+  [
+   897,
+   1004
+  ],
+  [
+   1004,
+   1061
+  ],
+  [
+   1061,
+   1181
+  ]
+ ],
+ "center": [
+  1061,
+  1181
+ ],
+ "quote": " Or (so my fond fancy imaged) some accident might meanwhile occur to destroy him, and put an end to my slavery for ever.",
+ "contrast": "I remembered also the necessity imposed upon me of either journeying to England, or entering into a long correspondence with those philosophers of that country, whose knowledge and discoveries were of indispensable use to me in my present undert",
+ "previous": 0.8060860633850098,
+ "link": 538,
+ "similarity": 0.8054,
+ "note": "延续上段。跨章 538，共词 promise, thousand, peace, idea。",
+ "ask": "结合「occur」，行动改变了谁的处境？",
+ "interpretation": "作者设想，若自己完成任务后怪物仍存，或因意外事件导致怪物毁灭，从而彻底终结自身被奴役的状态。此设想与前文“必须离开亲人”形成对照，暗示作者对“完成任务后重归家庭”的期待，以及对“意外解脱”的幻想。该短语明示作者对“意外终止奴役”的想象，但未说明此类意外是否可能、是否可控，亦未交代作者是否真正相信此可能性。",
+ "anchor": "Or (so my fond fancy imaged) some accident might meanwhile occur to de",
+ "offset": 1062,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 349,
+  "total_tokens": 449,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "必须离开亲人",
+  "完成任务后重归家庭",
+  "意外解脱",
+  "意外终止奴役"
+ ]
+}

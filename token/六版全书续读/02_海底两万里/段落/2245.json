@@ -1,0 +1,84 @@
+{
+ "id": 2245,
+ "text": "“We must speak to the captain,” said he; “you said nothing when we were in your native seas. I will speak, now we are in mine. When I think that before long the Nautilus will be by Nova Scotia, and that there near Newfoundland is a large bay, and into that bay the St. Lawrence empties itself, and that the St. Lawrence is my river, the river by Quebec, my native town—when I think of this I feel furious, it makes my hair stand on end. Sir, I would rather throw myself into the sea! I will not stay here! I am stifled!”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "10",
+   520
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "lawrence",
+  "native",
+  "river",
+  "speak"
+ ],
+ "spans": [
+  [
+   0,
+   92
+  ],
+  [
+   92,
+   126
+  ],
+  [
+   126,
+   268
+  ],
+  [
+   268,
+   310
+  ],
+  [
+   310,
+   436
+  ],
+  [
+   436,
+   483
+  ],
+  [
+   483,
+   505
+  ],
+  [
+   505,
+   520
+  ]
+ ],
+ "center": [
+  436,
+  483
+ ],
+ "quote": " Sir, I would rather throw myself into the sea!",
+ "contrast": "“We must speak to the captain,” said he; “you said nothing when we were in your native seas.",
+ "previous": 0.5002057552337646,
+ "link": 1267,
+ "similarity": 0.7784,
+ "note": "邻段对照。跨章 1267，共词 think, will, large。",
+ "ask": "结合「lawrence」，动机来自自述还是旁观推断？",
+ "interpretation": "该句是角色在情绪激昂时的极端表达，明示其对当前处境的极度不满与绝望。前文提到他因被囚禁于“鹦鹉螺号”而愤怒，尤其想到家乡魁北克与圣劳伦斯河时更感屈辱。此句强化了他宁可赴死也不愿继续忍受的心理状态，与“我将不会留下”形成情感递进。但原文未解释他为何如此极端，也未说明“抛入大海”是否真有行动意图，仅属情绪宣泄。",
+ "anchor": "Sir, I would rather throw myself into the sea!",
+ "offset": 437,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 239,
+  "total_tokens": 358,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "我将不会留下",
+  "抛入大海"
+ ]
+}

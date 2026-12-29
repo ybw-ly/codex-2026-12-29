@@ -1,0 +1,174 @@
+{
+ "id": 2159,
+ "text": "I could not answer that question, and I feared that Captain Nemo would rather take us to the vast ocean that touches the coasts of Asia and America at the same time. He would thus complete the tour round the submarine world, and return to those waters in which the Nautilus could sail freely. We ought, before long, to settle this important point. The Nautilus went at a rapid pace. The polar circle was soon passed, and the course shaped for Cape Horn. We were off the American point, March 31, at seven o’clock in the evening. Then all our past sufferings were forgotten. The remembrance of that imprisonment in the ice was effaced from our minds. We only thought of the future. Captain Nemo did not appear again either in the drawing-room or on the platform. The point shown each day on the planisphere, and marked by the lieutenant, showed me the exact direction of the Nautilus. Now, on that evening, it was evident, to my great satisfaction, that we were going back to the north by the Atlantic. The next day, April 1, when the Nautilus ascended to the surface, some minutes before noon, we sighted land to the west. It was Terra del Fuego, which the first navigators named thus from seeing the quantity of smoke that rose from the natives’ huts. The coast seemed low to me, but in the distance rose high mountains. I even thought I had a glimpse of Mount Sarmiento, that rises 2,070 yards above the level of the sea, with a very pointed summit, which, according as it is misty or clear, is a sign of fine or of wet weather. At this moment, the peak was clearly defined against the sky. The Nautilus, diving again under the water, approached the coast, which was only some few miles off. From the glass windows in the drawing-room, I saw long seaweeds, and gigantic fuci, and varech, of which the open polar sea contains so many specimens, with their sharp polished filaments; they measured about 300 yards in length—real cables, thicker than one’s thumb; and having great tenacity, they are often used as ropes for vessels. Another weed known as velp, with leaves four feet long, buried in the coral concretions, hung at the bottom. It served as nest and food for myriads of crustacea and mollusks, crabs and cuttlefish. There seals and otters had splendid repasts, eating the flesh of fish with sea-vegetables, according to the English fashion. Over this fertile and luxuriant ground the Nautilus passed with great rapidity. Toward evening it approached the Falkland group, the rough summits of which I recognized the following day. The depth of the sea was moderate. On the shores, our nets brought in beautiful specimens of seaweed, and particularly a certain fucus, the roots of which were filled with the best mussels in the world. Geese and ducks fell by dozens on the platform, and soon took their places in the pantry on board. With regard to fish, I observed especially specimens of the goby species, some two feet long, all over white and yellow spots. I admired also numerous medusæ, and the finest of the sort, the crysaora, peculiar to the sea about the Falkland Isles. I should have liked to preserve some specimens of these delicate zoöphytes; but they are only like clouds, shadows, apparitions, that sink and evaporate, when out of their native element.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "14",
+   3277
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "specimens",
+  "evening",
+  "falkland",
+  "polar"
+ ],
+ "spans": [
+  [
+   0,
+   165
+  ],
+  [
+   165,
+   292
+  ],
+  [
+   292,
+   347
+  ],
+  [
+   347,
+   382
+  ],
+  [
+   382,
+   453
+  ],
+  [
+   453,
+   528
+  ],
+  [
+   528,
+   573
+  ],
+  [
+   573,
+   649
+  ],
+  [
+   649,
+   680
+  ],
+  [
+   680,
+   761
+  ],
+  [
+   761,
+   883
+  ],
+  [
+   883,
+   1001
+  ],
+  [
+   1001,
+   1122
+  ],
+  [
+   1122,
+   1252
+  ],
+  [
+   1252,
+   1321
+  ],
+  [
+   1321,
+   1530
+  ],
+  [
+   1530,
+   1592
+  ],
+  [
+   1592,
+   1693
+  ],
+  [
+   1693,
+   1938
+  ],
+  [
+   1938,
+   2030
+  ],
+  [
+   2030,
+   2139
+  ],
+  [
+   2139,
+   2227
+  ],
+  [
+   2227,
+   2352
+  ],
+  [
+   2352,
+   2432
+  ],
+  [
+   2432,
+   2540
+  ],
+  [
+   2540,
+   2575
+  ],
+  [
+   2575,
+   2743
+  ],
+  [
+   2743,
+   2842
+  ],
+  [
+   2842,
+   2969
+  ],
+  [
+   2969,
+   3089
+  ],
+  [
+   3089,
+   3277
+  ]
+ ],
+ "center": [
+  0,
+  165
+ ],
+ "quote": "I could not answer that question, and I feared that Captain Nemo would rather take us to the vast ocean that touches the coasts of Asia and America at the same time.",
+ "contrast": " The coast seemed low to me, but in the distance rose high mountains.",
+ "previous": 0.6052234172821045,
+ "link": 2172,
+ "similarity": 0.9072,
+ "note": "邻段对照，线索「but」。跨章 2172，共词 world, long, rose, coast。",
+ "ask": "结合「specimens」，观察者看不到什么？",
+ "interpretation": "作者无法回应某个问题，担心尼莫船长会带他们前往同时毗邻亚洲与美洲的广阔海域，以完成对“海底世界”的环游并回归自由航行水域。此担忧暗示作者对航程方向的不确定，而尼莫船长的沉默与航向调整（如转向北纬、经由大西洋）构成行动与心理的双重转折。未解问题：尼莫为何选择此路线？是否因政治、科学或个人原因？原文未明示动机。",
+ "anchor": "I could not answer that question, and I feared that Captain Nemo would",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 861,
+  "total_tokens": 968,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海底世界"
+ ]
+}

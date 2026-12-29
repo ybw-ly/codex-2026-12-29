@@ -1,0 +1,56 @@
+{
+ "id": 1483,
+ "text": "“Is the dugong dangerous to attack?” I asked, in spite of the Canadian’s shrug of the shoulders.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "21",
+   96
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "shrug",
+  "shoulders",
+  "dugong",
+  "dangerous"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   96
+  ]
+ ],
+ "center": [
+  0,
+  36
+ ],
+ "quote": "“Is the dugong dangerous to attack?”",
+ "contrast": " I asked, in spite of the Canadian’s shrug of the shoulders.",
+ "previous": 0.37494558095932007,
+ "link": 1283,
+ "similarity": 0.7181,
+ "note": "与上段关联较弱。跨章 1283，共词 asked, canadian。",
+ "ask": "结合「shrug」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者直接向对方提出的一个具体疑问，意在确认儒艮是否具有攻击性。提问时“in spite of the Canadian’s shrug of the shoulders”暗示对方态度轻蔑或不以为然，但提问者仍坚持追问，说明其对儒艮的潜在危险性存有疑虑。该短语与后文可能的回应形成张力，但原文未交代对方如何回应，也未说明提问者为何如此执着，这构成一个未解决的互动悬念。",
+ "anchor": "“Is the dugong dangerous to attack?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 133,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

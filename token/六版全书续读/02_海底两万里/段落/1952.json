@@ -1,0 +1,68 @@
+{
+ "id": 1952,
+ "text": "Yes, I knew that. I knew that this man was bold, even to rashness. But to conquer those obstacles which bristled round the South Pole, rendering it more inaccessible than the north, which had not yet been reached by the boldest navigators—was it not a mad enterprise, one which only a maniac would have conceived? It then came into my head to ask Captain Nemo if he had ever discovered that pole which had never yet been trodden by a human creature.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "17",
+   449
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "pole",
+  "conquer",
+  "conceived",
+  "knew"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   66
+  ],
+  [
+   66,
+   311
+  ],
+  [
+   311,
+   313
+  ],
+  [
+   313,
+   449
+  ]
+ ],
+ "center": [
+  313,
+  449
+ ],
+ "quote": " It then came into my head to ask Captain Nemo if he had ever discovered that pole which had never yet been trodden by a human creature.",
+ "contrast": " But to conquer those obstacles which bristled round the South Pole, rendering it more inaccessible than the north, which had not yet been reached by the boldest navigators—was it not a mad enterprise, one which only a maniac would have conceive",
+ "previous": 0.6831989288330078,
+ "link": 1778,
+ "similarity": 0.748,
+ "note": "延续上段，线索「But」。跨章 1778，共词 knew, nemo。",
+ "ask": "结合「pole」，动机来自自述还是旁观推断？",
+ "interpretation": "作者突然想到向尼摩船长提问，是否曾抵达尚未有人踏足的南极点。这一念头承接前文对南极极端险阻的描述，暗示尼摩船长的行动可能超越常人认知，从而强化其神秘性。提问本身是理性推断，但未说明作者为何此刻产生此念，亦未确认尼摩是否真有此能力或意图。原文未解答：作者如何判断尼摩船长可能掌握南极秘密？",
+ "anchor": "It then came into my head to ask Captain Nemo if he had ever discovere",
+ "offset": 314,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 218,
+  "total_tokens": 318,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

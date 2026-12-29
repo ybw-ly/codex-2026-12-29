@@ -1,0 +1,66 @@
+{
+ "id": 1587,
+ "text": "The next day, the 14th of February, I resolved to employ some hours in studying the fishes of the archipelago; but for some reason or other, the panels remained hermetically sealed. Upon taking the course of the Nautilus I found that we were going toward Candia, the ancient isle of Crete. At the time I embarked on the Abraham Lincoln, the whole of this island had risen in insurrection against the despotism of the Turks. But how the insurgents had fared since that time I was absolutely ignorant, and it was not Captain Nemo, deprived of all land communications, who could tell me.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "56",
+   584
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "turks",
+  "communications",
+  "employ",
+  "isle"
+ ],
+ "spans": [
+  [
+   0,
+   181
+  ],
+  [
+   181,
+   289
+  ],
+  [
+   289,
+   423
+  ],
+  [
+   423,
+   584
+  ]
+ ],
+ "center": [
+  0,
+  181
+ ],
+ "quote": "The next day, the 14th of February, I resolved to employ some hours in studying the fishes of the archipelago; but for some reason or other, the panels remained hermetically sealed.",
+ "contrast": " But how the insurgents had fared since that time I was absolutely ignorant, and it was not Captain Nemo, deprived of all land communications, who could tell me.",
+ "previous": 0.5733304619789124,
+ "link": 1851,
+ "similarity": 0.8148,
+ "note": "邻段对照，线索「but」。跨章 1851，共词 time, february, next, course。",
+ "ask": "结合「turks」，动机来自自述还是旁观推断？",
+ "interpretation": "次日二月十四日，主角决定抽出时间研究群岛鱼类，但舱门密封，无法外出。此句为行动起点，暗示其研究计划受制于环境限制。与后文“我们正驶向克里特岛”形成空间与时间上的衔接，但未说明为何研究计划被搁置或为何密封。原文未解释主角为何在航行途中突然转向研究鱼类，也未交代密封舱门是否与船长意图相关，此为未解细节。",
+ "anchor": "The next day, the 14th of February, I resolved to employ some hours in",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 251,
+  "total_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们正驶向克里特岛"
+ ]
+}

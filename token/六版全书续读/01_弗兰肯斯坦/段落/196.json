@@ -1,0 +1,61 @@
+{
+ "id": 196,
+ "text": "We returned to our college on a Sunday afternoon: the peasants were dancing, and every one we met appeared gay and happy. My own spirits were high, and I bounded along with feelings of unbridled joy and hilarity.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "25",
+   212
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "afternoon",
+  "hilarity",
+  "college",
+  "bounded"
+ ],
+ "spans": [
+  [
+   0,
+   121
+  ],
+  [
+   121,
+   212
+  ]
+ ],
+ "center": [
+  0,
+  121
+ ],
+ "quote": "We returned to our college on a Sunday afternoon: the peasants were dancing, and every one we met appeared gay and happy.",
+ "contrast": " My own spirits were high, and I bounded along with feelings of unbridled joy and hilarity.",
+ "previous": 0.5000067949295044,
+ "link": 457,
+ "similarity": 0.6497,
+ "note": "邻段对照。跨章 457，共词 happy, appeared。",
+ "ask": "结合「afternoon」，行动改变了谁的处境？",
+ "interpretation": "作者于周日下午返回学院，此时乡民正在跳舞，所遇之人皆显欢快。此句以“我们”为视角，将“返回学院”与“乡民欢舞”的场景并置，暗示社会氛围的愉悦。短语“the peasants were da”虽未完整，但“dancing”与“every one we met appeared gay and happy”形成互文，共同构建出节日般的集体欢乐。未解问题：作者为何选择“周日下午”这一特定时间？是否与后续情绪转折有关？",
+ "anchor": "We returned to our college on a Sunday afternoon: the peasants were da",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 160,
+  "total_tokens": 274,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们",
+  "返回学院",
+  "乡民欢舞",
+  "周日下午"
+ ]
+}

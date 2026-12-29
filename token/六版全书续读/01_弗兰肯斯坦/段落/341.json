@@ -1,0 +1,60 @@
+{
+ "id": 341,
+ "text": "“A considerable period elapsed before I discovered one of the causes of the uneasiness of this amiable family: it was poverty; and they suffered that evil in a very distressing degree. Their nourishment consisted entirely of the vegetables of their garden, and the milk of one cow, which gave very little during the winter, when its masters could scarcely procure food to support it. They often, I believe, suffered the pangs of hunger very poignantly, especially the two younger cottagers; for several times they placed food before the old man when they reserved none for themselves.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "6",
+   584
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "suffered",
+  "food",
+  "uneasiness",
+  "pangs"
+ ],
+ "spans": [
+  [
+   0,
+   184
+  ],
+  [
+   184,
+   383
+  ],
+  [
+   383,
+   584
+  ]
+ ],
+ "center": [
+  0,
+  184
+ ],
+ "quote": "“A considerable period elapsed before I discovered one of the causes of the uneasiness of this amiable family: it was poverty; and they suffered that evil in a very distressing degree.",
+ "contrast": " They often, I believe, suffered the pangs of hunger very poignantly, especially the two younger cottagers; for several times they placed food before the old man when they reserved none for themselves.",
+ "previous": 0.6852192878723145,
+ "link": 544,
+ "similarity": 0.6532,
+ "note": "延续上段。跨章 544，共词 food, poverty, cottagers, gave。",
+ "ask": "结合「suffered」，动机来自自述还是旁观推断？",
+ "interpretation": "作者花了相当长的时间才察觉到这个友善家庭不安的主要原因之一是贫穷，且贫困程度令人痛苦。他观察到他们仅靠园中蔬菜和一头产奶稀少的牛维持生计，冬季连牛都难喂饱。这表明作者并非立刻洞察真相，而是通过持续观察才逐步推断出贫困是核心问题。未解决的问题：作者为何如此迟钝？是否因他刻意回避社会现实？",
+ "anchor": "“A considerable period elapsed before I discovered one of the causes o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 229,
+  "total_tokens": 322,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

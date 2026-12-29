@@ -1,0 +1,100 @@
+{
+ "id": 2254,
+ "text": "I went to my room. From thence I meant to go to Captain Nemo’s. It would not do to let this opportunity of meeting him slip. I knocked at the door. No answer. I knocked again, then turned the handle. The door opened, I went in. The captain was there. Bending over his work-table, he had not heard me. Resolved not to go without having spoken, I approached him. He raised his head quickly, frowned, and said roughly, “You here! What do you want?”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "19",
+   445
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "knocked",
+  "door",
+  "slip",
+  "handle"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   63
+  ],
+  [
+   63,
+   124
+  ],
+  [
+   124,
+   147
+  ],
+  [
+   147,
+   158
+  ],
+  [
+   158,
+   199
+  ],
+  [
+   199,
+   227
+  ],
+  [
+   227,
+   250
+  ],
+  [
+   250,
+   300
+  ],
+  [
+   300,
+   360
+  ],
+  [
+   360,
+   426
+  ],
+  [
+   426,
+   445
+  ]
+ ],
+ "center": [
+  124,
+  147
+ ],
+ "quote": " I knocked at the door.",
+ "contrast": " From thence I meant to go to Captain Nemo’s.",
+ "previous": 0.5095833539962769,
+ "link": 1162,
+ "similarity": 0.831,
+ "note": "邻段对照。跨章 1162，共词 door, work, opened, room。",
+ "ask": "结合「knocked」，答复改变了先前哪项要求？",
+ "interpretation": "“我敲了敲门”表明主角主动发起接触，意图明确——不希望错过与尼摩船长见面的机会。此动作是进入房间前的必要步骤，与“未得回应便开门”形成对比，暗示其决心。敲门行为与船长“未听见”构成明示矛盾，引发疑问：为何敲门未被察觉？是否因船长专注工作或环境隔音？原文未解释船长为何未回应，亦未说明主角为何不等待或尝试其他方式。",
+ "anchor": "I knocked at the door.",
+ "offset": 125,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 217,
+  "total_tokens": 326,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我敲了敲门",
+  "未得回应便开门",
+  "未听见"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 867,
+ "text": "DURING THE NIGHT OF the 27th or 28th of December, the Nautilus left the shores of Vanikoro with great speed. Her course was south-westerly, and in three days she had gone over the 750 leagues that separated it from La Perouse’s group and the southeast point of Papua.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "3",
+   267
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "westerly",
+  "papua",
+  "southeast",
+  "december"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   267
+  ]
+ ],
+ "center": [
+  0,
+  108
+ ],
+ "quote": "DURING THE NIGHT OF the 27th or 28th of December, the Nautilus left the shores of Vanikoro with great speed.",
+ "contrast": " Her course was south-westerly, and in three days she had gone over the 750 leagues that separated it from La Perouse’s group and the southeast point of Papua.",
+ "previous": 0.525438666343689,
+ "link": 1233,
+ "similarity": 0.7862,
+ "note": "邻段对照。跨章 1233，共词 shores, leagues, south, course。",
+ "ask": "结合「westerly」，行动改变了谁的处境？",
+ "interpretation": "12月27日或28日晚，鹦鹉螺号迅速离岸启航，此为明确时间点与动作。该短语确立了航行的起始时刻，与后文“三天后抵达”形成时间跨度，暗示其航速之快。但原文未说明为何选择该夜启航，亦未交代离岸时的天气或船员状态，这些细节未被提及，属于未解决之谜。",
+ "anchor": "DURING THE NIGHT OF the 27th or 28th of December, the Nautilus left th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 193,
+  "total_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "三天后抵达"
+ ]
+}

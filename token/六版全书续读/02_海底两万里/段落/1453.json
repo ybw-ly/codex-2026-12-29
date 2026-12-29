@@ -1,0 +1,58 @@
+{
+ "id": 1453,
+ "text": "“Well, unless the Nautilus sails on dry land, and passes above the isthmus——”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "76",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "sails",
+  "unless",
+  "isthmus",
+  "passes"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "“Well, unless the Nautilus sails on dry land, and passes above the isthmus——”",
+ "contrast": "",
+ "previous": 0.4198499619960785,
+ "link": 901,
+ "similarity": 0.7496,
+ "note": "邻段对照，线索「unless」。跨章 901，共词 nautilus。",
+ "ask": "结合「sails」，观察者看不到什么？",
+ "interpretation": "该短语为假设性转折，暗示“鹦鹉螺号”若非航行于陆地之上、未穿越地峡，则某事不会发生。此句明示一种地理条件限制，即“航行于陆地”与“穿越地峡”为必要前提。但未说明“某事”具体为何，亦未解释为何此条件如此关键。原文未解决“穿越地峡”是否可行或是否被作者设定为不可能。",
+ "anchor": "“Well, unless the Nautilus sails on dry land, and passes above the ist",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 136,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "航行于陆地",
+  "穿越地峡",
+  "某事",
+  "穿越地峡"
+ ]
+}

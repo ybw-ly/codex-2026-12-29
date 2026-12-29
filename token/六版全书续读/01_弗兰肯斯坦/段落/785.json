@@ -1,0 +1,78 @@
+{
+ "id": 785,
+ "text": "“But it is true that I am a wretch. I have murdered the lovely and the helpless; I have strangled the innocent as they slept, and grasped to death his throat who never injured me or any other living thing. I have devoted my creator, the select specimen of all that is worthy of love and admiration among men, to misery; I have pursued him even to that irremediable ruin. There he lies, white and cold in death. You hate me; but your abhorrence cannot equal that with which I regard myself. I look on the hands which executed the deed; I think on the heart in which the imagination of it was conceived, and long for the moment when these hands will meet my eyes, when that imagination will haunt my thoughts no more.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "81",
+   715
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "imagination",
+  "strangled",
+  "throat",
+  "executed"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   205
+  ],
+  [
+   205,
+   370
+  ],
+  [
+   370,
+   410
+  ],
+  [
+   410,
+   489
+  ],
+  [
+   489,
+   715
+  ]
+ ],
+ "center": [
+  35,
+  205
+ ],
+ "quote": " I have murdered the lovely and the helpless; I have strangled the innocent as they slept, and grasped to death his throat who never injured me or any other living thing.",
+ "contrast": "“But it is true that I am a wretch.",
+ "previous": 0.8056760430335999,
+ "link": 482,
+ "similarity": 0.8094,
+ "note": "延续上段，线索「But」。跨章 482，共词 hands, creator, will, cannot。",
+ "ask": "结合「imagination」，观察者看不到什么？",
+ "interpretation": "该段落中，叙述者以第一人称承认自己杀害了“美丽而无助者”与“无辜者”，强调其行为之残忍与非正义性。这些描述与后文“我迫害了创造者”形成递进，凸显其罪孽的深度。短语“murdered the lovely and the helpless”与“strangled the innocent”并列，强化其暴力的多样性与道德的彻底崩坏。但原文未解释“为何选择这些特定受害者”，也未说明“这些行为是否出于理性或情感驱动”，属于未解之谜。",
+ "anchor": "I have murdered the lovely and the helpless; I have strangled the inno",
+ "offset": 36,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 275,
+  "total_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "美丽而无助者",
+  "无辜者",
+  "我迫害了创造者",
+  "为何选择这些特定受害者",
+  "这些行为是否出于理性或情感驱动"
+ ]
+}

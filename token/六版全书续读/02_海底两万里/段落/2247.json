@@ -1,0 +1,54 @@
+{
+ "id": 2247,
+ "text": "“Well, sir?” said Ned, seeing I did not reply.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "12",
+   46
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "reply",
+  "seeing"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   46
+  ]
+ ],
+ "center": [
+  12,
+  46
+ ],
+ "quote": " said Ned, seeing I did not reply.",
+ "contrast": "“Well, sir?”",
+ "previous": 0.428742915391922,
+ "link": 894,
+ "similarity": 0.801,
+ "note": "邻段对照。跨章 894，向量相近，未命中共词。",
+ "ask": "结合「reply」，答复改变了先前哪项要求？",
+ "interpretation": "Ned主动开口，因察觉对方沉默，其“seeing I did not reply”表明他观察到对方未回应，从而触发自身反应。此短语强调动作的因果性：Ned的提问是基于对沉默的感知，非无端发问。但原文未说明Ned为何如此关切沉默，亦未交代沉默持续多久或是否暗示更深层情绪，此因果链条尚缺解释。",
+ "anchor": "said Ned, seeing I did not reply.",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 122,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

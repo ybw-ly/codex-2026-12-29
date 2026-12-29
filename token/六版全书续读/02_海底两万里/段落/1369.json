@@ -1,0 +1,52 @@
+{
+ "id": 1369,
+ "text": "A ghastly smile passed across the captain’s lips, and that was all.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "59",
+   67
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "smile",
+  "ghastly",
+  "lips",
+  "across"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ]
+ ],
+ "center": [
+  0,
+  67
+ ],
+ "quote": "A ghastly smile passed across the captain’s lips, and that was all.",
+ "contrast": "",
+ "previous": 0.4698481559753418,
+ "link": 189,
+ "similarity": 0.6658,
+ "note": "邻段对照。跨章 189，向量相近，未命中共词。",
+ "ask": "结合「smile」，观察者看不到什么？",
+ "interpretation": "该句描述船长瞬间浮现出一个令人毛骨悚然的微笑，随即消失，暗示其情绪或意图的突变。短语“passed across”强调表情的短暂与非自愿性，“ghastly”暗示恐怖或不祥，“and that was all”强化了动作的终结感，暗示后续无言或沉默。未说明微笑触发原因或其后果，读者无法判断其是否预示危险或心理崩溃。",
+ "anchor": "A ghastly smile passed across the captain’s lips, and that was all.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 134,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

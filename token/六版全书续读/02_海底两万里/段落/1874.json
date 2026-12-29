@@ -1,0 +1,58 @@
+{
+ "id": 1874,
+ "text": "“Perhaps so,” said Conseil, “but, in any case, the Nautilus can only contain a certain number of men. Could not you, sir, estimate their maximum?”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "12",
+   146
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "estimate",
+  "maximum",
+  "contain",
+  "case"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   146
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "“Perhaps so,” said Conseil, “but, in any case, the Nautilus can only contain a certain number of men.",
+ "contrast": " Could not you, sir, estimate their maximum?”",
+ "previous": 0.5917535424232483,
+ "link": 996,
+ "similarity": 0.7018,
+ "note": "邻段对照，线索「but」。跨章 996，共词 conseil, nautilus。",
+ "ask": "结合「estimate」，动机来自自述还是旁观推断？",
+ "interpretation": "Conseil承认前文推测可能成立，但强调“鹦鹉螺号”有容纳上限。他直接将问题转向船长，要求估算最大人数，凸显他对船体容量的现实关切。此句承接前文假设，转为具象限制，暗示船员数量与空间资源的矛盾。未解决的问题：船长是否已知确切容量？为何未直接回应？",
+ "anchor": "“Perhaps so,” said Conseil, “but, in any case, the Nautilus can only c",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 159,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

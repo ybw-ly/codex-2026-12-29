@@ -1,0 +1,56 @@
+{
+ "id": 1293,
+ "text": "“The price of these pearls varies according to their size?’ asked Conseil.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "44",
+   74
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "price",
+  "varies",
+  "pearls",
+  "size"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   74
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "“The price of these pearls varies according to their size?",
+ "contrast": "’ asked Conseil.",
+ "previous": 0.4370409846305847,
+ "link": 2190,
+ "similarity": 0.7026,
+ "note": "邻段对照。跨章 2190，共词 asked, conseil。",
+ "ask": "结合「price」，答复改变了先前哪项要求？",
+ "interpretation": "康塞尔询问珍珠价格是否随尺寸变化，此句为直接引语，体现他对市场规律的质疑或确认需求。短语“varies according to”表明价格与尺寸存在函数关系，暗示商业定价机制。但原文未说明该关系是否成立，亦未提供数据或案例支撑，故无法判断其真实性。问题在于：作者未解释为何尺寸影响价格，也未说明是否有例外情况。",
+ "anchor": "“The price of these pearls varies according to their size?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 126,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

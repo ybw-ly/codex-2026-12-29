@@ -1,0 +1,56 @@
+{
+ "id": 240,
+ "text": "“My dear father, you are mistaken; Justine is innocent.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "46",
+   56
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "mistaken",
+  "innocent",
+  "justine",
+  "dear"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ]
+ ],
+ "center": [
+  0,
+  56
+ ],
+ "quote": "“My dear father, you are mistaken; Justine is innocent.”",
+ "contrast": "",
+ "previous": 0.5524833798408508,
+ "link": 268,
+ "similarity": 0.6969,
+ "note": "邻段对照。跨章 268，共词 innocent, justine, dear。",
+ "ask": "结合「mistaken」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是叙述者对父亲的直接反驳，明确宣告“Justine无罪”，语气坚定，带有情感张力。它与前文父亲的指控形成对立，暗示叙述者掌握关键证据或真相。但原文未说明叙述者如何得知真相，也未交代父亲为何坚持错误判断，这使“无罪”的断言缺乏支撑性解释，留下“真相依据”这一未解问题。",
+ "anchor": "“My dear father, you are mistaken; Justine is innocent.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 126,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Justine无罪",
+  "无罪",
+  "真相依据"
+ ]
+}

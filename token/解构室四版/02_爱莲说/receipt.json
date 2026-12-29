@@ -1,0 +1,21 @@
+{
+  "source": "reading.md",
+  "source_sha": "ca1e1ee3076ffafe5e20b774f9399e2b1b62e74a98d534d52e9a41a558c1e629",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 02_爱莲说",
+    "id": "made:19c3a78b1d8013fa3d5412c29c5adff0",
+    "version": "84ab00a195e22e7c"
+  },
+  "output": "forward.md",
+  "sha": "28ed1a0c883b3e5595b9e3d64162e11362dba3edff3de8ec24abdd713484972e"
+}

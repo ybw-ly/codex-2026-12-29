@@ -1,0 +1,73 @@
+{
+ "id": 26,
+ "text": "Well, these are useless complaints; I shall certainly find no friend on the wide ocean, nor even here in Archangel, among merchants and seamen. Yet some feelings, unallied to the dross of human nature, beat even in these rugged bosoms. My lieutenant, for instance, is a man of wonderful courage and enterprise; he is madly desirous of glory: or rather, to word my phrase more characteristically, of advancement in his profession. He is an Englishman, and in the midst of national and professional prejudices, unsoftened by cultivation, retains some of the noblest endowments of humanity. I first became acquainted with him on board a whale vessel: finding that he was unemployed in this city, I easily engaged him to assist in my enterprise.",
+ "chapter": "Letter II",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "29",
+   741
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "enterprise",
+  "complaints",
+  "lieutenant",
+  "profession"
+ ],
+ "spans": [
+  [
+   0,
+   143
+  ],
+  [
+   143,
+   235
+  ],
+  [
+   235,
+   429
+  ],
+  [
+   429,
+   587
+  ],
+  [
+   587,
+   741
+  ]
+ ],
+ "center": [
+  0,
+  143
+ ],
+ "quote": "Well, these are useless complaints; I shall certainly find no friend on the wide ocean, nor even here in Archangel, among merchants and seamen.",
+ "contrast": " Yet some feelings, unallied to the dross of human nature, beat even in these rugged bosoms.",
+ "previous": 0.6985470056533813,
+ "link": 83,
+ "similarity": 0.7285,
+ "note": "延续上段，线索「Yet」。跨章 83，共词 friend。",
+ "ask": "结合「enterprise」，行动改变了谁的处境？",
+ "interpretation": "作者承认自己在阿纳德尔难以获得支持，直言抱怨无用，暗示孤立无援。此语为情绪铺垫，后接“却仍有未被人性污浊侵蚀的良知”，形成转折。他以副官为例，说明即使在粗粝环境中，仍存崇高品格。副官的“狂热追求荣耀”实为职业晋升，与作者“招募他协助”的动机直接关联。未解问题：作者为何不直接求助于副官，而先强调“无友”？此为明示，但动机未明。",
+ "anchor": "Well, these are useless complaints; I shall certainly find no friend o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 275,
+  "total_tokens": 396,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "却仍有未被人性污浊侵蚀的良知",
+  "狂热追求荣耀",
+  "招募他协助",
+  "无友"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": 297,
+ "text": "At length I arrived at the village of Chamounix. Exhaustion succeeded to the extreme fatigue both of body and of mind which I had endured. For a short space of time I remained at the window, watching the pallid lightnings that played above Mont Blanc, and listening to the rushing of the Arve, which pursued its noisy way beneath. The same lulling sounds acted as a lullaby to my too keen sensations: when I placed my head upon my pillow, sleep crept over me; I felt it as it came, and blest the giver of oblivion.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "17",
+   514
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "lightnings",
+  "rushing",
+  "arve",
+  "keen"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   138
+  ],
+  [
+   138,
+   330
+  ],
+  [
+   330,
+   514
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "At length I arrived at the village of Chamounix.",
+ "contrast": " The same lulling sounds acted as a lullaby to my too keen sensations: when I placed my head upon my pillow, sleep crept over me; I felt it as it came, and blest the giver of oblivion.",
+ "previous": 0.7398785352706909,
+ "link": 317,
+ "similarity": 0.779,
+ "note": "延续上段。跨章 317，共词 fatigue, sleep, sensations, came。",
+ "ask": "结合「lightnings」，观察者看不到什么？",
+ "interpretation": "“终于抵达夏蒙尼村”标志着作者长途跋涉的终点，此前身心俱疲，此句为转折点。它与后文“疲惫”“闪电”“河流”等意象形成因果：抵达村庄是身体恢复的契机，自然声响成为抚慰神经的媒介。明示的是地理抵达，暗示的是精神状态的转折。未解决的问题：为何“终于”一词强调“抵达”而非“离开”或“等待”，是否隐含对旅程的某种情感总结？",
+ "anchor": "At length I arrived at the village of Chamounix.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 231,
+  "total_tokens": 340,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "终于抵达夏蒙尼村",
+  "疲惫",
+  "闪电",
+  "河流",
+  "终于",
+  "抵达",
+  "离开",
+  "等待"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": 2128,
+ "text": "“Boiling water?” I cried.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "33",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "boiling",
+  "cried",
+  "water"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  16
+ ],
+ "quote": "“Boiling water?”",
+ "contrast": " I cried.",
+ "previous": 0.7866037487983704,
+ "link": 302,
+ "similarity": 0.7539,
+ "note": "延续上段。跨章 302，共词 cried。",
+ "ask": "结合「boiling」，答复改变了先前哪项要求？",
+ "interpretation": "“Boiling water?” 是一个疑问句，表达说话人对“水正在沸腾”这一状态的惊讶或确认。该短语可能回应前文提及的水温或状态，暗示说话人此前未预料到水已沸腾。其疑问语气表明说话人希望确认或表达震惊，但未明确是质疑还是感叹。未说明水为何沸腾、是否安全或是否与前文事件相关，这是原文尚未解决的具体问题。",
+ "anchor": "“Boiling water?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 113,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "水正在沸腾"
+ ]
+}

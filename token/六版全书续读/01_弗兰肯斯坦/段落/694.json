@@ -1,0 +1,79 @@
+{
+ "id": 694,
+ "text": "I arrived at Geneva. My father and Ernest yet lived; but the former sunk under the tidings that I bore. I see him now, excellent and venerable old man! his eyes wandered in vacancy, for they had lost their charm and their delight—his Elizabeth, his more than daughter, whom he doated on with all that affection which a man feels, who in the decline of life, having few affections, clings more earnestly to those that remain. Cursed, cursed be the fiend that brought misery on his grey hairs, and doomed him to waste in wretchedness! He could not live under the horrors that were accumulated around him; the springs of existence suddenly gave way: he was unable to rise from his bed, and in a few days he died in my arms.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "17",
+   720
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "cursed",
+  "tidings",
+  "vacancy",
+  "doated"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   103
+  ],
+  [
+   103,
+   151
+  ],
+  [
+   151,
+   396
+  ],
+  [
+   396,
+   424
+  ],
+  [
+   424,
+   532
+  ],
+  [
+   532,
+   720
+  ]
+ ],
+ "center": [
+  20,
+  103
+ ],
+ "quote": " My father and Ernest yet lived; but the former sunk under the tidings that I bore.",
+ "contrast": "I arrived at Geneva.",
+ "previous": 0.621781051158905,
+ "link": 229,
+ "similarity": 0.7933,
+ "note": "邻段对照，线索「yet」。跨章 229，共词 venerable, ernest, delight, misery。",
+ "ask": "结合「cursed」，行动改变了谁的处境？",
+ "interpretation": "作者抵达日内瓦时，父亲与Ernest尚在人世，但父亲因得知作者所携带的消息而崩溃。此短语点明父亲的猝然衰亡源于“消息”本身，而非自然衰老。消息内容未明示，但足以摧毁父亲精神支柱——其挚爱Elizabeth的死亡。作者未解释“消息”为何如此致命，亦未说明Ernest是否知情或受影响，仅暗示父亲的崩溃与“tidings”直接相关，而“yet lived”与“sunk”形成强烈对比，凸显悲剧性转折。",
+ "anchor": "My father and Ernest yet lived; but the former sunk under the tidings ",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 279,
+  "total_tokens": 399,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "消息",
+  "消息"
+ ]
+}

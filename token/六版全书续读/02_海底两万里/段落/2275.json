@@ -1,0 +1,79 @@
+{
+ "id": 2275,
+ "text": "“Whatever Ned Land thinks of, attempts, or tries, what does it matter to me? I did not seek him! It is not for my pleasure that I keep him on board! As for you, M. Aronnax, you are one of those who can understand everything, even silence. I have nothing more to say to you. Let this first time you have come to treat of this subject be the last; for a second time I will not listen to you.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "40",
+   390
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "treat",
+  "attempts",
+  "thinks",
+  "tries"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ],
+  [
+   76,
+   96
+  ],
+  [
+   96,
+   148
+  ],
+  [
+   148,
+   163
+  ],
+  [
+   163,
+   238
+  ],
+  [
+   238,
+   273
+  ],
+  [
+   273,
+   390
+  ]
+ ],
+ "center": [
+  0,
+  76
+ ],
+ "quote": "“Whatever Ned Land thinks of, attempts, or tries, what does it matter to me?",
+ "contrast": " Let this first time you have come to treat of this subject be the last; for a second time I will not listen to you.”",
+ "previous": 0.5597935914993286,
+ "link": 1582,
+ "similarity": 0.8053,
+ "note": "邻段对照。跨章 1582，共词 subject, come, will, land。",
+ "ask": "结合「treat」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明说话者对尼德·兰的任何想法、行为或行动均不关心，强调其个人意志与己无关。此短语与后文“我并未主动寻找他”“非为取乐而留他”形成逻辑递进，凸显说话者对兰的冷漠与控制权。但未解释为何兰的行为如此被忽视，也未说明说话者是否因任务需要而容忍其存在，此点原文未明示。",
+ "anchor": "“Whatever Ned Land thinks of, attempts, or tries, what does it matter ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 214,
+  "total_tokens": 313,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我并未主动寻找他",
+  "非为取乐而留他"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": 1340,
+ "text": "The heightening sun lit the mass of waters more and more. The soil changed by degrees. To the fine sand succeeded a perfect causeway of boulders, covered with a carpet of mollusks and zoöphytes. Among the specimens of these branches I noticed some placenæ, with thin, unequal shells, a kind of ostracion peculiar to the Red Sea and the Indian Ocean; some orange lucinae with rounded shells; rock-fish three feet and a half long, which raised themselves under the waves like hands ready to seize one. There were also some panopyres, slightly luminous; and lastly, some oculines, like magnificent fans, forming one of the richest vegetations of these seas.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "30",
+   654
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "shells",
+  "unequal",
+  "richest",
+  "vegetations"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   86
+  ],
+  [
+   86,
+   194
+  ],
+  [
+   194,
+   439
+  ],
+  [
+   439,
+   499
+  ],
+  [
+   499,
+   654
+  ]
+ ],
+ "center": [
+  499,
+  654
+ ],
+ "quote": " There were also some panopyres, slightly luminous; and lastly, some oculines, like magnificent fans, forming one of the richest vegetations of these seas.",
+ "contrast": "The heightening sun lit the mass of waters more and more.",
+ "previous": 0.575406014919281,
+ "link": 745,
+ "similarity": 0.8245,
+ "note": "邻段对照。跨章 745，共词 shells, carpet, succeeded, soil。",
+ "ask": "结合「shells」，观察者看不到什么？",
+ "interpretation": "该段描述海底生物群落的渐进变化，其中“panopyres，slightly luminous”指一种微发光的生物，与前文“placenæ”“lucinae”等共同构成视觉层次丰富的海洋生态。其“slightly luminous”属性与“oculines”形成对比，后者被形容为“magnificent fans”，暗示视觉上更醒目。原文未解释“panopyres”为何发光，亦未说明其生态功能或与oculines的互动关系，属未解决细节。",
+ "anchor": "There were also some panopyres, slightly luminous; and lastly, some oc",
+ "offset": 500,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 267,
+  "total_tokens": 385,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "panopyres，slightly luminous"
+ ]
+}

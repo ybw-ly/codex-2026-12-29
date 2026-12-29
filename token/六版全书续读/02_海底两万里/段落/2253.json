@@ -1,0 +1,53 @@
+{
+ "id": 2253,
+ "text": "“That is all the more reason for you to go to see him.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "18",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "reason"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "“That is all the more reason for you to go to see him.”",
+ "contrast": "",
+ "previous": 0.4502151906490326,
+ "link": 1097,
+ "similarity": 0.6009,
+ "note": "邻段对照。跨章 1097，向量相近，未命中共词。",
+ "ask": "结合「reason」，行动改变了谁的处境？",
+ "interpretation": "该句明示说话人认为对方有更充分的理由去见某人，暗示此前已有某种动机或情境支持此行为。短语“all the more”强调程度递增，说明当前情境比之前更需采取行动。但原文未说明“更充分的理由”具体指什么，也未交代“某人”身份或“见他”的目的，因此无法判断该建议是否基于新信息或旧情势的强化。",
+ "anchor": "“That is all the more reason for you to go to see him.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 128,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "更充分的理由",
+  "某人",
+  "见他"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 1221,
+ "text": "I could no longer content myself with the hypothesis which satisfied Conseil.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "4",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "content",
+  "hypothesis",
+  "satisfied",
+  "longer"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "I could no longer content myself with the hypothesis which satisfied Conseil.",
+ "contrast": "",
+ "previous": 0.3826354444026947,
+ "link": 355,
+ "similarity": 0.6426,
+ "note": "邻段对照。跨章 355，共词 conseil。",
+ "ask": "结合「content」，转变之前的必要条件是什么？",
+ "interpretation": "作者无法再接受那个让康塞尔满意的假设，表明其认知已发生转变。该短语强调作者主观立场的升级，暗示新证据或思考挑战了旧有解释。与“satisfied Conseil”形成对比，凸显作者与康塞尔认知差异。未解决的问题：作者为何突然质疑原假设？是否有外部触发因素？",
+ "anchor": "I could no longer content myself with the hypothesis which satisfied C",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 74,
+  "prompt_tokens": 126,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

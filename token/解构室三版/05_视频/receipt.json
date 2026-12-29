@@ -1,0 +1,21 @@
+{
+  "source": "timeline.json",
+  "source_sha": "c7dc6a772751d2a902a63578c2741975ad11a0a9b0abeaf570128b86d9d3d527",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 三栏对照 · 时间线重建",
+    "id": "made:70ad0258ef941f6bf56854ad37bc2427",
+    "version": "5171dc855ed4c95e"
+  },
+  "output": "forward.txt",
+  "sha": "288610f0ec07d06d3ad2fdb5848e7198914f2c32690c24ff14b2f03e6b64cb84"
+}

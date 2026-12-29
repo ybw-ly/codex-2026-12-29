@@ -1,0 +1,56 @@
+{
+ "id": 2396,
+ "text": "He had not finished the words when we heard a crashing noise, the bolts gave way, and the boat, torn from its groove, was hurled like a stone from a sling into the midst of the whirlpool.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "44",
+   187
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "sling",
+  "whirlpool",
+  "groove",
+  "hurled"
+ ],
+ "spans": [
+  [
+   0,
+   187
+  ]
+ ],
+ "center": [
+  0,
+  187
+ ],
+ "quote": "He had not finished the words when we heard a crashing noise, the bolts gave way, and the boat, torn from its groove, was hurled like a stone from a sling into the midst of the whirlpool.",
+ "contrast": "",
+ "previous": 0.4349583387374878,
+ "link": 1612,
+ "similarity": 0.7102,
+ "note": "邻段对照。跨章 1612，共词 noise, heard。",
+ "ask": "结合「sling」，转变之前的必要条件是什么？",
+ "interpretation": "“他话未说完，我们便听见一声巨响，螺栓断裂，小艇脱离轨道，如石离 sling 般被抛入漩涡中心。”此句以“未完之言”与“突发巨响”形成因果转折，强调事件猝然发生。螺栓断裂是物理触发点，小艇被抛入漩涡则体现机械失效后的失控运动。原文未解释为何螺栓会突然断裂，亦未说明“sling”比喻是否暗示某种预设力量或工具。",
+ "anchor": "He had not finished the words when we heard a crashing noise, the bolt",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 159,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他话未说完，我们便听见一声巨响，螺栓断裂，小艇脱离轨道，如石离 sling 般被抛入漩涡中心。",
+  "未完之言",
+  "突发巨响"
+ ]
+}

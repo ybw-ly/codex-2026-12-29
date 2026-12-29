@@ -1,0 +1,63 @@
+{
+ "id": 630,
+ "text": "“Where are we—where are we?” exclaimed the Canadian. “In the museum at Quebec?”",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "22",
+   79
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "quebec",
+  "museum",
+  "exclaimed",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   52
+  ],
+  [
+   52,
+   79
+  ]
+ ],
+ "center": [
+  52,
+  79
+ ],
+ "quote": " “In the museum at Quebec?”",
+ "contrast": " exclaimed the Canadian.",
+ "previous": 0.35542812943458557,
+ "link": 952,
+ "similarity": 0.7588,
+ "note": "与上段关联较弱。跨章 952，共词 canadian。",
+ "ask": "结合「quebec」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是加拿大人对当前所处地点的疑问，带有不确定与确认的语气。他通过询问“在魁北克博物馆吗？”试图确认环境，暗示此前可能已知或推测位置，但未完全确定。此句与前文“Where are we?”形成递进，显示其认知过程。未解决的问题：为何他如此不确定？是否因环境陌生或信息缺失？",
+ "anchor": "“In the museum at Quebec?”",
+ "offset": 53,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 127,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在魁北克博物馆吗？",
+  "Where are we?"
+ ]
+}

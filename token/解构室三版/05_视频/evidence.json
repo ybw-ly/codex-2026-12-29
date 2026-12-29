@@ -1,0 +1,58 @@
+{
+  "title": "两种做法同屏看.mp4",
+  "source_hash": "50fd1a9d72a5a2497cf2aeafe90ca639b9de11cc09a8aeb2846bb3add2a754af",
+  "width": 1384,
+  "height": 944,
+  "fps": 24.0,
+  "frames": 120,
+  "tracks": [
+    {
+      "file": "04_TextOnly.mp4",
+      "left": 24,
+      "top": 120,
+      "width": 432,
+      "height": 768,
+      "scores": [
+        0.999533,
+        0.999443,
+        0.999447
+      ],
+      "sha": "2f7dbd51fe274da1f41931dbf437c74130fa2f8d8219f23f056c18ba3113ac6c",
+      "proxy": "track_1.mp4"
+    },
+    {
+      "file": "01_NewDance.mp4",
+      "left": 484,
+      "top": 120,
+      "width": 432,
+      "height": 768,
+      "scores": [
+        0.999797,
+        0.99971,
+        0.999602
+      ],
+      "sha": "2d1f6b4b6caa3edf77a13cd8772a2db4623991084aea332f05cc19dd733d3081",
+      "proxy": "track_2.mp4"
+    },
+    {
+      "file": "02_RubyIn.mp4",
+      "left": 928,
+      "top": 120,
+      "width": 432,
+      "height": 768,
+      "scores": [
+        0.999794,
+        0.999715,
+        0.999647
+      ],
+      "sha": "01786c870c7e6c896d124084c7fb1b94a965c605636af2e172baaba55058c498",
+      "proxy": "track_3.mp4"
+    }
+  ],
+  "comparison": {
+    "frames": 120,
+    "mae": 1.73002,
+    "highest_frame_mae": 1.79584,
+    "peak": 66
+  }
+}

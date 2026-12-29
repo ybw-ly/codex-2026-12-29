@@ -1,0 +1,76 @@
+{
+ "id": 1681,
+ "text": "I mounted at once, accompanied by Ned Land and Conseil. At a distance of about twelve miles, Cape St. Vincent was dimly to be seen, forming the southwestern point of the Spanish peninsula. A strong southerly gale was blowing. The sea was swollen and billowy; it made the Nautilus rock violently. It was almost impossible to keep one’s footing on the platform, which the heavy rolls of the sea beat over every instant. So we descended after inhaling some mouthfuls of fresh air.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "5",
+   477
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "dimly",
+  "gale",
+  "blowing",
+  "billowy"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   101
+  ],
+  [
+   101,
+   188
+  ],
+  [
+   188,
+   225
+  ],
+  [
+   225,
+   295
+  ],
+  [
+   295,
+   417
+  ],
+  [
+   417,
+   477
+  ]
+ ],
+ "center": [
+  188,
+  225
+ ],
+ "quote": " A strong southerly gale was blowing.",
+ "contrast": "I mounted at once, accompanied by Ned Land and Conseil.",
+ "previous": 0.7200808525085449,
+ "link": 1985,
+ "similarity": 0.819,
+ "note": "延续上段。跨章 1985，共词 seen, miles, land, conseil。",
+ "ask": "结合「dimly」，行动改变了谁的处境？",
+ "interpretation": "该短语表明当时正刮着强劲的南风，直接导致海面波涛汹涌、潜艇剧烈摇晃，使甲板难以立足。风向与风力共同加剧了航行的危险性，迫使三人不得不中途下船呼吸空气。风力是海况恶化的直接原因，但原文未说明为何南风如此强劲，也未解释风向是否与潜艇航线或地理环境相关，这一因果链条尚待补充。",
+ "anchor": "A strong southerly gale was blowing.",
+ "offset": 189,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 216,
+  "total_tokens": 313,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

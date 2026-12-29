@@ -1,0 +1,33 @@
+{
+  "name": "天工开物",
+  "sha": "1e852255701090bf6bb31cd174301983ec0a645ed71bf419a23d07eee92e46ec",
+  "source": "天工开物 - 宋应星.epub",
+  "blocks": 575,
+  "chapters": 0,
+  "parts": [
+    {
+      "file": "part_01/forward.txt",
+      "sha": "3109537f6371639c948468c37d28a6eae37e820abaeece8b168c8c6f6ff26f35",
+      "size": 95922
+    },
+    {
+      "file": "part_02/forward.txt",
+      "sha": "a659627ec918b30f00056cc9fbcf0362327144bd5aaada70306fbecfbfb5e926",
+      "size": 32125
+    }
+  ],
+  "units": 575,
+  "segments": 2811,
+  "headings": 148,
+  "chars": 57640,
+  "classes": {
+    "标题": 148,
+    "史料事例": 65,
+    "定义分类": 50,
+    "限制条件": 75,
+    "推理辨误": 50,
+    "测量比较": 34,
+    "工序方法": 80,
+    "材料结构": 73
+  }
+}

@@ -1,0 +1,70 @@
+{
+ "id": 205,
+ "text": "“She fainted, and was restored with extreme difficulty. When she again lived, it was only to weep and sigh. She told me that that same evening William had teased her to let him wear a very valuable miniature that she possessed of your mother. This picture is gone, and was doubtless the temptation which urged the murdered to the deed. We have no trace of him at present, although our exertions to discover him are unremitted; but they will not restore my beloved William!",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "10",
+   472
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "william",
+  "miniature",
+  "valuable",
+  "temptation"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   107
+  ],
+  [
+   107,
+   242
+  ],
+  [
+   242,
+   335
+  ],
+  [
+   335,
+   472
+  ]
+ ],
+ "center": [
+  55,
+  107
+ ],
+ "quote": " When she again lived, it was only to weep and sigh.",
+ "contrast": " We have no trace of him at present, although our exertions to discover him are unremitted; but they will not restore my beloved William!",
+ "previous": 0.6711876392364502,
+ "link": 253,
+ "similarity": 0.7873,
+ "note": "延续上段，线索「although」。跨章 253，共词 william, picture, evening, gone。",
+ "ask": "结合「william」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示女子苏醒后仅能哭泣叹息，暗示其精神状态极度脆弱，情绪崩溃。此状态与前文“fainted, and was restored with extreme difficulty”形成因果链，说明她因创伤而生理与心理双重受损。哭泣叹息是她唯一能表达的反应，侧面印证威廉之死对她造成毁灭性打击。但原文未解释为何她“仅能”如此反应，是否因失血、药物或心理创伤？此问题未被解答。",
+ "anchor": "When she again lived, it was only to weep and sigh.",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 214,
+  "total_tokens": 320,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "仅能"
+ ]
+}

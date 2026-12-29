@@ -1,0 +1,53 @@
+{
+ "id": 604,
+ "text": "“One last question, Captain Nemo.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "43",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "question",
+  "last",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "“One last question, Captain Nemo.”",
+ "contrast": "",
+ "previous": 0.45411768555641174,
+ "link": 1334,
+ "similarity": 0.8554,
+ "note": "邻段对照。跨章 1334，共词 question, last, nemo。",
+ "ask": "结合「question」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者在与尼莫船长对话时提出的最终问题，暗示此前已有多个提问，且此问可能具有总结性或关键性。它与前文的对话节奏形成递进，预示即将收束或转折。但原文未说明该问题的具体内容或为何是“最后一问”，也未交代尼莫船长的反应，因此无法判断其实际作用或后续发展。",
+ "anchor": "“One last question, Captain Nemo.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 116,
+  "total_tokens": 204,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最后一问"
+ ]
+}

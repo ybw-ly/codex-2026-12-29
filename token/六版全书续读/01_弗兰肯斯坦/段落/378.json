@@ -1,0 +1,59 @@
+{
+ "id": 378,
+ "text": "“I will soon explain to what these feelings tended; but allow me now to return to the cottagers, whose story excited in me such various feelings of indignation, delight, and wonder, but which all terminated in additional love and reverence for my protectors (for so I loved, in an innocent, half painful self-deceit, to call them).”",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "23",
+   332
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "deceit",
+  "explain",
+  "reverence",
+  "additional"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   332
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“I will soon explain to what these feelings tended; but allow me now to return to the cottagers, whose story excited in me such various feelings of indignation, delight, and wonder, but which all terminated in additional love and reverence for m",
+ "contrast": "y protectors (for so I loved, in an innocent, half painful self-deceit, to call them).”",
+ "previous": 0.5347940325737,
+ "link": 353,
+ "similarity": 0.6683,
+ "note": "邻段对照，线索「but」。跨章 353，共词 feelings, love。",
+ "ask": "结合「deceit」，动机来自自述还是旁观推断？",
+ "interpretation": "作者先预告将解释这些情绪的归宿，但此刻先回归对小屋居民的描写。此句承接前文对情感的复杂反应——愤怒、喜悦、惊奇——并强调这些情绪最终统一为对保护者的爱与敬意。作者称其为“自我欺骗”，暗示情感认知的不自觉性。未解问题：为何作者选择“自我欺骗”这一措辞，是否暗示其情感认知存在矛盾？",
+ "anchor": "“I will soon explain to what these feelings tended; but allow me now t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 188,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自我欺骗",
+  "自我欺骗"
+ ]
+}

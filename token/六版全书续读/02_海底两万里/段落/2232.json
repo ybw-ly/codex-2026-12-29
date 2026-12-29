@@ -1,0 +1,92 @@
+{
+ "id": 2232,
+ "text": "For one instant, I thought the unhappy man entangled with the poulp would be torn from its powerful suction. Seven of the eight arms had been cut off. One only wriggled in the air, brandishing the victim like a feather. But just as Captain Nemo and his lieutenant threw themselves on it, the animal ejected a stream of black liquid. We were blinded with it. When the cloud dispersed, the cuttle-fish had disappeared, and my unfortunate countryman with it. Ten or twelve poulps now invaded the platform and sides of the Nautilus. We rolled pell-mell into the midst of this nest of serpents, that wriggled on the platform in the waves of blood and ink. It seemed as though these slimy tentacles sprang up like the hydra’s heads. Ned Land’s harpoon, at each stroke, was plunged into the staring eyes of the cuttle-fish. But my bold companion was suddenly overturned by the tentacles of a monster he had not been able to avoid.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "63",
+   923
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "wriggled",
+  "tentacles",
+  "cuttle",
+  "blinded"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   150
+  ],
+  [
+   150,
+   219
+  ],
+  [
+   219,
+   332
+  ],
+  [
+   332,
+   357
+  ],
+  [
+   357,
+   455
+  ],
+  [
+   455,
+   528
+  ],
+  [
+   528,
+   650
+  ],
+  [
+   650,
+   726
+  ],
+  [
+   726,
+   816
+  ],
+  [
+   816,
+   923
+  ]
+ ],
+ "center": [
+  816,
+  923
+ ],
+ "quote": " But my bold companion was suddenly overturned by the tentacles of a monster he had not been able to avoid.",
+ "contrast": " But just as Captain Nemo and his lieutenant threw themselves on it, the animal ejected a stream of black liquid.",
+ "previous": 0.8101838231086731,
+ "link": 1929,
+ "similarity": 0.8116,
+ "note": "延续上段，线索「But」。跨章 1929，共词 fish, platform, torn, blood。",
+ "ask": "结合「wriggled」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述尼德·兰在与章鱼搏斗时被其触手击倒的瞬间。前文已交代章鱼喷墨致人失明、同伴失踪，此刻新敌群袭平台，尼德虽奋力刺眼，却因疏忽被未及回避的章鱼触手掀翻。此句明示尼德被击倒的直接原因，暗示其动作失误或章鱼数量压倒性优势。未解决的问题是：为何尼德未提前察觉该章鱼的逼近？其触手为何能瞬间制伏他？",
+ "anchor": "But my bold companion was suddenly overturned by the tentacles of a mo",
+ "offset": 817,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 328,
+  "total_tokens": 451,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

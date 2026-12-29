@@ -1,0 +1,54 @@
+{
+ "id": 290,
+ "text": "“Yes! Yes!”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "38",
+   11
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   11
+  ]
+ ],
+ "center": [
+  0,
+  5
+ ],
+ "quote": "“Yes!",
+ "contrast": " Yes!”",
+ "previous": 0.4895284175872803,
+ "link": 172,
+ "similarity": 0.8063,
+ "note": "邻段对照。跨章 172，向量相近，未命中共词。",
+ "ask": "结合「“Yes! Yes!”」，答复改变了先前哪项要求？",
+ "interpretation": "“yes! yes!” 是对前文陈述的双重确认，语气强烈，暗示说话者情绪激动或态度坚决。它与上下文中的否定或质疑形成对比，强化了立场的不可动摇性。但原文未说明为何重复“yes”，也未交代听者反应或后续行动，因此无法判断该确认是否具有说服力或是否引发后续转折。",
+ "anchor": "“Yes!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 107,
+  "total_tokens": 187,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes! yes!",
+  "yes"
+ ]
+}

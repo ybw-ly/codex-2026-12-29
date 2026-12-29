@@ -1,0 +1,62 @@
+{
+ "id": 852,
+ "text": "Dumont d’Urville, questioning the natives, learned, too, that La Perouse, after losing both his vessels on the reefs of this island, had constructed a smaller boat, only to be lost a second time. Where? No one knew.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "45",
+   215
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "losing",
+  "constructed",
+  "questioning",
+  "smaller"
+ ],
+ "spans": [
+  [
+   0,
+   195
+  ],
+  [
+   195,
+   202
+  ],
+  [
+   202,
+   215
+  ]
+ ],
+ "center": [
+  0,
+  195
+ ],
+ "quote": "Dumont d’Urville, questioning the natives, learned, too, that La Perouse, after losing both his vessels on the reefs of this island, had constructed a smaller boat, only to be lost a second time.",
+ "contrast": " No one knew.",
+ "previous": 0.4564511775970459,
+ "link": 1068,
+ "similarity": 0.6827,
+ "note": "邻段对照。跨章 1068，共词 dumont, urville, lost。",
+ "ask": "结合「losing」，答复改变了先前哪项要求？",
+ "interpretation": "杜蒙·德·乌尔维尔向当地人询问时得知，拉佩鲁兹在该岛礁石上损失两艘船后，曾建造一艘小船，但再次失事。此句明示他通过询问获得该信息，且小船第二次沉没地点未知。该细节与前文“拉佩鲁兹失船”形成因果链，但未说明小船沉没的具体位置或原因，仍属未解之谜。",
+ "anchor": "Dumont d’Urville, questioning the natives, learned, too, that La Perou",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 171,
+  "total_tokens": 269,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "拉佩鲁兹失船"
+ ]
+}

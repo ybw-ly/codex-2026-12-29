@@ -1,0 +1,52 @@
+{
+ "id": 196,
+ "text": "The captain, Ned Land, and I were then on the poop, eagerly peering through the profound darkness.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "21",
+   98
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "eagerly",
+  "profound",
+  "peering",
+  "poop"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "The captain, Ned Land, and I were then on the poop, eagerly peering through the profound darkness.",
+ "contrast": "",
+ "previous": 0.6350486874580383,
+ "link": 114,
+ "similarity": 0.7896,
+ "note": "邻段对照。跨章 114，共词 poop, land。",
+ "ask": "结合「eagerly」，观察者看不到什么？",
+ "interpretation": "此时，船长、内德·兰德与我位于船尾甲板，正专注地在浓重黑暗中窥探。此句明示三人位置与行为，强调“eagerly peering”体现紧迫观察状态，暗示外部环境危险或未知。但未说明为何在黑暗中观察，亦未交代观察对象或目的，使读者无法判断其动机或后续发展。",
+ "anchor": "The captain, Ned Land, and I were then on the poop, eagerly peering th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 140,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

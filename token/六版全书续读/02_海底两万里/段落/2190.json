@@ -1,0 +1,58 @@
+{
+ "id": 2190,
+ "text": "“But how much is true of these stories?” asked Conseil.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "21",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "stories",
+  "true",
+  "asked",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ],
+  [
+   40,
+   55
+  ]
+ ],
+ "center": [
+  0,
+  40
+ ],
+ "quote": "“But how much is true of these stories?”",
+ "contrast": " asked Conseil.",
+ "previous": 0.47791439294815063,
+ "link": 1287,
+ "similarity": 0.7772,
+ "note": "邻段对照，线索「But」。跨章 1287，共词 asked, conseil。",
+ "ask": "结合「stories」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是康塞尔对先前所听故事真实性提出质疑，直接点出核心问题：这些叙述中有多少是真实的。它承接前文可能存在的虚构或夸张成分，暗示叙述者或听众对事实的不确定态度。此句为后续展开真相或澄清铺垫，但原文未说明“这些故事”具体指哪些，也未交代为何康塞尔会在此时提出质疑，其动机与背景尚不明确。",
+ "anchor": "“But how much is true of these stories?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 122,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这些故事"
+ ]
+}

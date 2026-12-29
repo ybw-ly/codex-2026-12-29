@@ -1,0 +1,50 @@
+{
+ "id": 308,
+ "text": "“Explain yourself, Ned!”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "56",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "explain",
+  "yourself"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“Explain yourself, Ned!”",
+ "contrast": "",
+ "previous": 0.42175737023353577,
+ "link": 1867,
+ "similarity": 0.7647,
+ "note": "邻段对照。跨章 1867，向量相近，未命中共词。",
+ "ask": "结合「explain」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是直接命令式质问，语气强硬，带有责备或威胁意味，针对名为Ned的人物。它表明说话者已对Ned的行为或沉默感到不满，要求其给出合理解释。该短语与上下文中的权力关系或冲突有关，暗示Ned可能处于被动或被指控地位。但原文未说明Ned是否已做解释，也未交代说话者身份或事件起因，因此无法判断Ned是否已知错或是否在逃避责任。",
+ "anchor": "“Explain yourself, Ned!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 115,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

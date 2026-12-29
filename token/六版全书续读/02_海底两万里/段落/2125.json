@@ -1,0 +1,60 @@
+{
+ "id": 2125,
+ "text": "The captain looked in my face. “After to-morrow they will be empty!”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "30",
+   68
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "empty",
+  "morrow",
+  "face",
+  "looked"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   68
+  ]
+ ],
+ "center": [
+  30,
+  68
+ ],
+ "quote": " “After to-morrow they will be empty!”",
+ "contrast": "The captain looked in my face.",
+ "previous": 0.4345444440841675,
+ "link": 1094,
+ "similarity": 0.7001,
+ "note": "邻段对照。跨章 1094，共词 looked。",
+ "ask": "结合「empty」，观察者看不到什么？",
+ "interpretation": "这句话是船长对说话者直接说出的预言，明示了“明天之后”某个地方或状态将“空无一物”。结合上下文，它暗示资源或人员即将耗尽，带有紧迫感。短语中的“after to-morrow”语法略显口语化，但语义清晰，强调时间点的临近。未解决的问题是：船长为何如此确信？“空”具体指什么？是否涉及物资、人手或某种隐喻？",
+ "anchor": "“After to-morrow they will be empty!”",
+ "offset": 31,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 128,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "明天之后",
+  "空无一物",
+  "after to-morrow"
+ ]
+}

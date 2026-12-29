@@ -1,0 +1,71 @@
+{
+ "id": 509,
+ "text": "The division containing the zoöphytes presented the most curious specimens of the two groups of polypi and echinodermes. In the first group, the tubipores, were gorgones arranged like a fan, soft sponges of Syria, ises of the Moluccas, pennatules, an admirable virgularia of the Norwegian seas, variegated umbellulariæ, alcyonariae, a whole series of madrepores, which my master Milne-Edwards has so cleverly classified, among which I remarked some wonderful flabellinae, oculinæ of the island of Bourbon, the “Neptune’s car” of the Antilles, superb varieties of corals, in short, every species of those curious polypi of which entire islands are formed, which will one day become continents. Of the echinodermes, remarkable for their coating of spines, asteri, sea-stars, pantacrinæ, comatules, astérophons, echini, holothuri, etc., represented individually a complete collection of this group.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "99",
+   895
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "echinodermes",
+  "polypi",
+  "group",
+  "curious"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   365
+  ],
+  [
+   365,
+   610
+  ],
+  [
+   610,
+   692
+  ],
+  [
+   692,
+   895
+  ]
+ ],
+ "center": [
+  0,
+  120
+ ],
+ "quote": "The division containing the zoöphytes presented the most curious specimens of the two groups of polypi and echinodermes.",
+ "contrast": " In the first group, the tubipores, were gorgones arranged like a fan, soft sponges of Syria, ises of the Moluccas, pennatules, an admirable virgularia of the Norwegian seas, variegated umbellulariæ, alcyonariae, a whole series of madrepores, wh",
+ "previous": 0.5171923041343689,
+ "link": 1404,
+ "similarity": 0.6987,
+ "note": "邻段对照。跨章 1404，共词 sponges, varieties, represented, phytes。",
+ "ask": "结合「echinodermes」，观察者看不到什么？",
+ "interpretation": "该段落开篇指出，包含腔肠动物（zoöphytes）的分类单元中，呈现了两类生物——刺胞动物与棘皮动物——最奇特的标本。作者列举了如管状珊瑚、海葵、海胆等多样形态，强调其地质意义（如可成岛）。此短语为全段总起，统领后文对两类动物的详尽罗列，暗示其“最奇特”源于物种多样性与生态规模。未解决的问题：为何作者特别强调“最奇特”，而未说明其科学价值或分类学意义？",
+ "anchor": "The division containing the zoöphytes presented the most curious speci",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 344,
+  "total_tokens": 470,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最奇特",
+  "最奇特"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": 229,
+ "text": "Six years had elapsed, passed as a dream but for one indelible trace, and I stood in the same place where I had last embraced my father before my departure for Ingolstadt. Beloved and venerable parent! He still remained to me. I gazed on the picture of my mother, which stood over the mantel-piece. It was an historical subject, painted at my father’s desire, and represented Caroline Beaufort in an agony of despair, kneeling by the coffin of her dead father. Her garb was rustic, and her cheek pale; but there was an air of dignity and beauty, that hardly permitted the sentiment of pity. Below this picture was a miniature of William; and my tears flowed when I looked upon it. While I was thus engaged, Ernest entered: he had heard me arrive, and hastened to welcome me. He expressed a sorrowful delight to see me: “Welcome, my dearest Victor,” said he. “Ah! I wish you had come three months ago, and then you would have found us all joyous and delighted! You come to us now to share a misery which nothing can alleviate; yet your presence will, I hope, revive our father, who seems sinking under his misfortune; and your persuasions will induce poor Elizabeth to cease her vain and tormenting self-accusations.—Poor William! he was our darling and our pride!”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "35",
+   1264
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "welcome",
+  "stood",
+  "picture",
+  "william"
+ ],
+ "spans": [
+  [
+   0,
+   171
+  ],
+  [
+   171,
+   201
+  ],
+  [
+   201,
+   226
+  ],
+  [
+   226,
+   298
+  ],
+  [
+   298,
+   460
+  ],
+  [
+   460,
+   590
+  ],
+  [
+   590,
+   680
+  ],
+  [
+   680,
+   774
+  ],
+  [
+   774,
+   857
+  ],
+  [
+   857,
+   862
+  ],
+  [
+   862,
+   959
+  ],
+  [
+   959,
+   1204
+  ],
+  [
+   1204,
+   1229
+  ],
+  [
+   1229,
+   1264
+  ]
+ ],
+ "center": [
+  590,
+  680
+ ],
+ "quote": " Below this picture was a miniature of William; and my tears flowed when I looked upon it.",
+ "contrast": "Six years had elapsed, passed as a dream but for one indelible trace, and I stood in the same place where I had last embraced my father before my departure for Ingolstadt.",
+ "previous": 0.5377866625785828,
+ "link": 694,
+ "similarity": 0.7933,
+ "note": "邻段对照，线索「but」。跨章 694，共词 venerable, father, ernest, delight。",
+ "ask": "结合「welcome」，观察者看不到什么？",
+ "interpretation": "该句明示“我”在凝视母亲画像后，目光转向威廉的微型肖像，随即落泪。此动作与前文“凝视母亲画像”形成视觉与情感的连续性，暗示“我”对威廉的哀悼与怀念。威廉的肖像位置在母亲画像之下，暗示其在“我”心中地位的次序或情感权重。但原文未解释“我”为何仅在看到威廉像时落泪，而非对父亲或母亲产生同等反应，这一情感优先级未被说明。",
+ "anchor": "Below this picture was a miniature of William; and my tears flowed whe",
+ "offset": 591,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 401,
+  "total_tokens": 518,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "凝视母亲画像"
+ ]
+}

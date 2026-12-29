@@ -1,0 +1,62 @@
+{
+ "id": 1101,
+ "text": "Conseil was in ecstasy. Ned Land, carried away by his violent instincts, rushed on to the staircase. But the moment he seized the rail with both hands, he, in his turn, was overthrown.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "103",
+   184
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "instincts",
+  "overthrown",
+  "rail",
+  "ecstasy"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   100
+  ],
+  [
+   100,
+   184
+  ]
+ ],
+ "center": [
+  23,
+  100
+ ],
+ "quote": " Ned Land, carried away by his violent instincts, rushed on to the staircase.",
+ "contrast": " But the moment he seized the rail with both hands, he, in his turn, was overthrown.",
+ "previous": 0.5895861387252808,
+ "link": 414,
+ "similarity": 0.7385,
+ "note": "邻段对照，线索「But」。跨章 414，共词 land, conseil。",
+ "ask": "结合「instincts」，行动改变了谁的处境？",
+ "interpretation": "Ned Land因暴力本能驱使，冲向楼梯，此动作与Conseil的狂喜形成对比，暗示其行为冲动且失控。短语“carried away by his violent instincts”明示其受本能控制，非理性行动，与后文“被推倒”构成因果链。未解决的问题：为何Conseil未阻止他？是否因自身状态或环境限制？",
+ "anchor": "Ned Land, carried away by his violent instincts, rushed on to the stai",
+ "offset": 24,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 161,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被推倒"
+ ]
+}

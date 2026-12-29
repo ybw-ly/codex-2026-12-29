@@ -1,0 +1,52 @@
+{
+ "id": 75,
+ "text": "“They will feed it during our absence; besides, I will give orders to forward our menagerie to France.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "23",
+   103
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "feed",
+  "absence",
+  "menagerie",
+  "orders"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ]
+ ],
+ "center": [
+  0,
+  103
+ ],
+ "quote": "“They will feed it during our absence; besides, I will give orders to forward our menagerie to France.”",
+ "contrast": "",
+ "previous": 0.2993714213371277,
+ "link": 1257,
+ "similarity": 0.5845,
+ "note": "与上段关联较弱。跨章 1257，共词 orders, will, give。",
+ "ask": "结合「feed」，行动改变了谁的处境？",
+ "interpretation": "该句明示说话人将委托他人照料动物，且主动安排动物迁往法国。\"They will feed it during our absence\"表明责任转移给他人，\"besides\"暗示补充性措施，\"I will give orders to\"则体现说话人掌控权。未解决的问题是：为何迁往法国？是否与政治或安全有关？原文未说明动机或目的地的合理性。",
+ "anchor": "“They will feed it during our absence; besides, I will give orders to ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 139,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

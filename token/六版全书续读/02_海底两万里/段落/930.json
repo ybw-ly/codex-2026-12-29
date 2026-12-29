@@ -1,0 +1,52 @@
+{
+ "id": 930,
+ "text": "“Master is right,” replied Conseil; “and I propose to reserve three places in our vessel: one for fruits, the other for vegetables, and the third for the venison, of which I have not yet seen the smallest specimen.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "13",
+   215
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "propose",
+  "venison",
+  "smallest",
+  "vegetables"
+ ],
+ "spans": [
+  [
+   0,
+   215
+  ]
+ ],
+ "center": [
+  0,
+  215
+ ],
+ "quote": "“Master is right,” replied Conseil; “and I propose to reserve three places in our vessel: one for fruits, the other for vegetables, and the third for the venison, of which I have not yet seen the smallest specimen.”",
+ "contrast": "",
+ "previous": 0.6334701776504517,
+ "link": 271,
+ "similarity": 0.6721,
+ "note": "邻段对照，线索「yet」。跨章 271，共词 master, replied, conseil。",
+ "ask": "结合「propose」，观察者看不到什么？",
+ "interpretation": "Conseil认同主事者判断，并主动规划船舱用途，明确划分三处空间分别存放水果、蔬菜与鹿肉，体现其务实与前瞻性。此提议与前文主事者之判断直接呼应，显示团队协作。但原文未说明为何鹿肉需单独预留，亦未交代鹿肉来源或是否确有其物，此点尚待澄清。",
+ "anchor": "“Master is right,” replied Conseil; “and I propose to reserve three pl",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 166,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,59 @@
+{
+ "id": 402,
+ "text": "“As yet I looked upon crime as a distant evil; benevolence and generosity were ever present before me, inciting within me a desire to become an actor in the busy scene where so many admirable qualities were called forth and displayed. But, in giving an account of the progress of my intellect, I must not omit a circumstance which occurred in the beginning of the month of August of the same year.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "3",
+   397
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "generosity",
+  "admirable",
+  "displayed",
+  "giving"
+ ],
+ "spans": [
+  [
+   0,
+   234
+  ],
+  [
+   234,
+   397
+  ]
+ ],
+ "center": [
+  0,
+  234
+ ],
+ "quote": "“As yet I looked upon crime as a distant evil; benevolence and generosity were ever present before me, inciting within me a desire to become an actor in the busy scene where so many admirable qualities were called forth and displayed.",
+ "contrast": " But, in giving an account of the progress of my intellect, I must not omit a circumstance which occurred in the beginning of the month of August of the same year.",
+ "previous": 0.534865140914917,
+ "link": 128,
+ "similarity": 0.6556,
+ "note": "邻段对照，线索「yet」。跨章 128，共词 account, ever。",
+ "ask": "结合「generosity」，行动改变了谁的处境？",
+ "interpretation": "作者此前将犯罪视为遥远的恶，而仁慈与慷慨常在他眼前，激发他渴望投身于展现诸多美德的繁忙社会。此句明示其道德倾向，与后文“August事件”形成对比，暗示其认知将被颠覆。但未说明为何“August事件”会改变其看法，亦未交代该事件具体性质，此为原文未解之关键。",
+ "anchor": "“As yet I looked upon crime as a distant evil; benevolence and generos",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 198,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "August事件",
+  "August事件"
+ ]
+}

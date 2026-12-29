@@ -1,0 +1,57 @@
+{
+ "id": 2026,
+ "text": "“I, Captain Nemo, on this 21st day of March, 1868, have reached the South Pole on the ninetieth degree; and I take possession of this part of the globe, equal to one-sixth of the known continents.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "49",
+   197
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "sixth",
+  "ninetieth",
+  "possession",
+  "degree"
+ ],
+ "spans": [
+  [
+   0,
+   197
+  ]
+ ],
+ "center": [
+  0,
+  197
+ ],
+ "quote": "“I, Captain Nemo, on this 21st day of March, 1868, have reached the South Pole on the ninetieth degree; and I take possession of this part of the globe, equal to one-sixth of the known continents.”",
+ "contrast": "",
+ "previous": 0.5617921352386475,
+ "link": 1110,
+ "similarity": 0.7345,
+ "note": "邻段对照。跨章 1110，共词 nemo。",
+ "ask": "结合「sixth」，行动改变了谁的处境？",
+ "interpretation": "Nemo以第一人称宣告抵达南极点，明确日期为1868年3月21日，强调其个人行动与主权宣称。此句为事件起点，后续“占领”行为依附于该地理坐标。但未说明其如何抵达，亦未解释“九十分度”与“六分之一大陆”的地理关系。原文未解决：他如何精确导航至该点？“九十分度”是否为笔误或特殊坐标？",
+ "anchor": "“I, Captain Nemo, on this 21st day of March, 1868, have reached the So",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 181,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "占领",
+  "九十分度",
+  "六分之一大陆",
+  "九十分度"
+ ]
+}

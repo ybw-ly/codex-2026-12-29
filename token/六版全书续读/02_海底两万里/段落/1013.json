@@ -1,0 +1,52 @@
+{
+ "id": 1013,
+ "text": "He did not hear me.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "15",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "hear"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "He did not hear me.",
+ "contrast": "",
+ "previous": 0.41604965925216675,
+ "link": 2220,
+ "similarity": 0.7238,
+ "note": "邻段对照。跨章 2220，向量相近，未命中共词。",
+ "ask": "结合「hear」，行动改变了谁的处境？",
+ "interpretation": "该句明示说话者认为对方未听见自己，暗示沟通失败。此陈述无动作描写，仅表达主观认知，未说明为何未听见（如对方是否故意、是否环境干扰等）。未解释“未听见”是否因距离、噪音或对方注意力转移所致。原文未解决“未听见”背后的具体原因或后续影响。",
+ "anchor": "He did not hear me.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 112,
+  "total_tokens": 187,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未听见",
+  "未听见"
+ ]
+}

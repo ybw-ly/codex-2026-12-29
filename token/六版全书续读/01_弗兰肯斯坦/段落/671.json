@@ -1,0 +1,56 @@
+{
+ "id": 671,
+ "text": "After the ceremony was performed a large party assembled at my father’s; but it was agreed that Elizabeth and I should commence our journey by water, sleeping that night at Evian, and continuing our voyage on the following day. The day was fair, the wind favourable, all smiled on our nuptial embarkation.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "37",
+   305
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "evian",
+  "continuing",
+  "embarkation",
+  "ceremony"
+ ],
+ "spans": [
+  [
+   0,
+   227
+  ],
+  [
+   227,
+   305
+  ]
+ ],
+ "center": [
+  0,
+  227
+ ],
+ "quote": "After the ceremony was performed a large party assembled at my father’s; but it was agreed that Elizabeth and I should commence our journey by water, sleeping that night at Evian, and continuing our voyage on the following day.",
+ "contrast": " The day was fair, the wind favourable, all smiled on our nuptial embarkation.",
+ "previous": 0.5994594693183899,
+ "link": 635,
+ "similarity": 0.7061,
+ "note": "邻段对照，线索「but」。跨章 635，共词 fair, wind, night, father。",
+ "ask": "结合「evian」，行动改变了谁的处境？",
+ "interpretation": "仪式结束后，大量宾客聚集在我父亲家中，这是婚礼后的常规社交安排，暗示家族重视并以盛大场面迎接新婚。此句明示宾客聚集地点，但未说明宾客具体身份或他们为何聚集于此，也未解释为何后续安排乘船出行。原文未解决宾客聚集与水路启程之间的逻辑衔接问题。",
+ "anchor": "After the ceremony was performed a large party assembled at my father’",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 74,
+  "prompt_tokens": 177,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

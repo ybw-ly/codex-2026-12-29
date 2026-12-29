@@ -1,0 +1,56 @@
+{
+ "id": 1403,
+ "text": "There grew sponges of all shapes, pediculated, foliated, globular, and digital. They certainly justified the names of baskets, cups, distaffs, elk‘s-horns, lion’s-feet, peacock‘s-tails, and Neptune’s-gloves, which have been given to them by the fishermen, greater poets than the savants.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "26",
+   287
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "horns",
+  "gloves",
+  "shapes",
+  "lion"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   287
+  ]
+ ],
+ "center": [
+  79,
+  287
+ ],
+ "quote": " They certainly justified the names of baskets, cups, distaffs, elk‘s-horns, lion’s-feet, peacock‘s-tails, and Neptune’s-gloves, which have been given to them by the fishermen, greater poets than the savants.",
+ "contrast": "There grew sponges of all shapes, pediculated, foliated, globular, and digital.",
+ "previous": 0.4378039836883545,
+ "link": 2241,
+ "similarity": 0.67,
+ "note": "邻段对照。跨章 2241，共词 tails, feet。",
+ "ask": "结合「horns」，观察者看不到什么？",
+ "interpretation": "这些海绵形态各异，如篮子、杯子、纺锤、鹿角、狮足等，其外形确实与渔民所赋予的俗名相符，这些名称虽非科学术语，却生动贴切。渔民的命名源于直观观察，而非学术分类，凸显了民间认知对自然形态的敏锐捕捉。但原文未解释为何这些名称在科学语境中未被采纳，也未说明命名者是否曾系统记录过这些形态。",
+ "anchor": "They certainly justified the names of baskets, cups, distaffs, elk‘s-h",
+ "offset": 80,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 193,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

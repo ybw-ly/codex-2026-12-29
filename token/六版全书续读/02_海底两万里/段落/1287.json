@@ -1,0 +1,56 @@
+{
+ "id": 1287,
+ "text": "“Are many pearls found in the same oyster?” asked Conseil.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "38",
+   58
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "oyster",
+  "pearls",
+  "found",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   58
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "“Are many pearls found in the same oyster?”",
+ "contrast": " asked Conseil.",
+ "previous": 0.6027382016181946,
+ "link": 2190,
+ "similarity": 0.7772,
+ "note": "邻段对照。跨章 2190，共词 asked, conseil。",
+ "ask": "结合「oyster」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是康塞尔提出的一个具体疑问，聚焦于自然现象中珍珠的分布规律。它暗示了珍珠形成机制可能具有稀有性或限制性，与后文对海洋生物生理结构的探讨形成呼应。但原文未解释为何同一牡蛎内珍珠数量极少，也未说明是否存在例外情况，这构成一个尚未解答的生物学疑问。",
+ "anchor": "“Are many pearls found in the same oyster?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 126,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

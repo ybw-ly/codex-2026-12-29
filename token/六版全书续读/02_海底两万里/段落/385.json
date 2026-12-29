@@ -1,0 +1,84 @@
+{
+ "id": 385,
+ "text": "Hardly roused from my somewhat hard couch, I felt my brain freed, my mind clear. I then began an attentive examination of our cell. Nothing was changed inside. The prison was still a prison; the prisoners, prisoners. However, the steward, during our sleep, had cleared the table. I breathed with difficulty. The heavy air seemed to oppress my lungs. Although the cell was large, we had evidently consumed a great part of the oxygen that it contained. Indeed, each man consumes, in one hour, the oxygen contained in more than 176 pints of air, and this air, charged (as then) with a nearly equal quantity of carbonic acid, becomes unbreathable.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "4",
+   643
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "prisoners",
+  "cell",
+  "prison",
+  "oxygen"
+ ],
+ "spans": [
+  [
+   0,
+   80
+  ],
+  [
+   80,
+   131
+  ],
+  [
+   131,
+   159
+  ],
+  [
+   159,
+   216
+  ],
+  [
+   216,
+   279
+  ],
+  [
+   279,
+   307
+  ],
+  [
+   307,
+   349
+  ],
+  [
+   349,
+   450
+  ],
+  [
+   450,
+   643
+  ]
+ ],
+ "center": [
+  349,
+  450
+ ],
+ "quote": " Although the cell was large, we had evidently consumed a great part of the oxygen that it contained.",
+ "contrast": " However, the steward, during our sleep, had cleared the table.",
+ "previous": 0.6263453960418701,
+ "link": 2145,
+ "similarity": 0.8119,
+ "note": "邻段对照，线索「However」。跨章 2145，共词 breathed, lungs, mind, felt。",
+ "ask": "结合「prisoners」，转变之前的必要条件是什么？",
+ "interpretation": "尽管牢房空间宽敞，但作者明确指出，囚徒们在睡眠期间已明显消耗了大量氧气。这一判断基于前文提到的生理数据：每人每小时消耗超过176品脱空气中的氧气，且空气中二氧化碳含量高，导致空气变得难以呼吸。作者将空间大小与实际气体消耗量对比，强调环境限制并非物理空间，而是气体成分。未解决的问题：作者未说明为何在睡眠中仍持续消耗氧气，是否因代谢未停？",
+ "anchor": "Although the cell was large, we had evidently consumed a great part of",
+ "offset": 350,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 259,
+  "total_tokens": 364,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

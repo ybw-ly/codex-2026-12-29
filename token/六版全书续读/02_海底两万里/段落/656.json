@@ -1,0 +1,54 @@
+{
+ "id": 656,
+ "text": "The course of the Nautilus was E.N.E., her speed twelve knots, the depth below the surface between twenty-five and thirty fathoms.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "7",
+   130
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "knots",
+  "twelve",
+  "fathoms",
+  "below"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ]
+ ],
+ "center": [
+  0,
+  130
+ ],
+ "quote": "The course of the Nautilus was E.N.E., her speed twelve knots, the depth below the surface between twenty-five and thirty fathoms.",
+ "contrast": "",
+ "previous": 0.37853163480758667,
+ "link": 1114,
+ "similarity": 0.7441,
+ "note": "与上段关联较弱。跨章 1114，共词 fathoms, depth, five, nautilus。",
+ "ask": "结合「knots」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“鹦鹉螺号”航向为东北偏东，航速十二节，水深介于二十五至三十英寻之间。其中“course”“speed”“depth”三者构成航行状态的客观数据，彼此独立但共同构成航行参数。未解决的问题是：为何水深范围被限定在此区间？是否与海底地形或潜航安全有关？原文未解释。",
+ "anchor": "The course of the Nautilus was E.N.E., her speed twelve knots, the dep",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 148,
+  "total_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 530,
+ "text": "We had arrived in England at the beginning of October, and it was now February. We accordingly determined to commence our journey towards the north at the expiration of another month. In this expedition we did not intend to follow the great road to Edinburgh, but to visit Windsor, Oxford, Matlock, and the Cumberland lakes, resolving to arrive at the completion of this tour about the end of July. I packed up my chemical instruments, and the materials I had collected, resolving to finish my labours in some obscure nook in the northern highlands of Scotland.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "6",
+   561
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "resolving",
+  "expiration",
+  "windsor",
+  "matlock"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   183
+  ],
+  [
+   183,
+   398
+  ],
+  [
+   398,
+   561
+  ]
+ ],
+ "center": [
+  183,
+  398
+ ],
+ "quote": " In this expedition we did not intend to follow the great road to Edinburgh, but to visit Windsor, Oxford, Matlock, and the Cumberland lakes, resolving to arrive at the completion of this tour about the end of July.",
+ "contrast": "We had arrived in England at the beginning of October, and it was now February.",
+ "previous": 0.7032314538955688,
+ "link": 523,
+ "similarity": 0.6816,
+ "note": "延续上段，线索「but」。跨章 523，共词 england, arrived, journey。",
+ "ask": "结合「resolving」，行动改变了谁的处境？",
+ "interpretation": "作者计划的北行之旅不走通往爱丁堡的主干道，而是选择绕路访问温莎、牛津、马特洛克及坎伯兰湖区，意图在七月前完成。此举表明其路线设计侧重于风景与科研结合，而非效率或主流交通。未说明为何避开主路，也未解释这些地点与化学研究的关联，使读者无法判断其路线选择是否出于实用或审美考量。",
+ "anchor": "In this expedition we did not intend to follow the great road to Edinb",
+ "offset": 184,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 228,
+  "total_tokens": 322,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

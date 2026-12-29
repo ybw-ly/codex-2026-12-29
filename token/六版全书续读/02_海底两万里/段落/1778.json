@@ -1,0 +1,72 @@
+{
+ "id": 1778,
+ "text": "In the midst of this stony maze, furrowing the bottom of the Atlantic, Captain Nemo advanced without hesitation. He knew this dreary road. Doubtless he had often traveled over it, and could not lose himself. I followed him with unshaken confidence. He seemed to me like a genie of the sea; and, as he walked before me, I could not help admiring his stature, which was outlined in black on the luminous horizon.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "36",
+   410
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "genie",
+  "stature",
+  "outlined",
+  "furrowing"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ],
+  [
+   112,
+   138
+  ],
+  [
+   138,
+   207
+  ],
+  [
+   207,
+   248
+  ],
+  [
+   248,
+   410
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "In the midst of this stony maze, furrowing the bottom of the Atlantic, Captain Nemo advanced without hesitation.",
+ "contrast": " He seemed to me like a genie of the sea; and, as he walked before me, I could not help admiring his stature, which was outlined in black on the luminous horizon.",
+ "previous": 0.5493664741516113,
+ "link": 1124,
+ "similarity": 0.7929,
+ "note": "邻段对照。跨章 1124，共词 walked, nemo。",
+ "ask": "结合「genie」，动机来自自述还是旁观推断？",
+ "interpretation": "“在这一片布满岩石的迷宫中，犁开大西洋底部”描绘了尼摩船长在海底地形复杂区域前行的场景。短语“stony maze”强调地形险峻、路径曲折，“furrowing”暗示船长操控潜艇如犁地般稳定穿行，体现其对环境的掌控力。此句与后文“他熟悉此路”形成因果：地形虽险，因熟悉而无惧。未解问题：为何“犁开”一词被用于描述潜艇移动？是否隐喻其动作的持续性或破坏性？",
+ "anchor": "In the midst of this stony maze, furrowing the bottom of the Atlantic,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 212,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在这一片布满岩石的迷宫中，犁开大西洋底部",
+  "他熟悉此路",
+  "犁开"
+ ]
+}

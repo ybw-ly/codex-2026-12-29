@@ -1,0 +1,83 @@
+{
+ "id": 597,
+ "text": "“Yes, professor; and I love it as if it were part of myself. If danger threatens one of your vessels on the ocean, the first impression is the feeling of an abyss above and below. On the Nautilus, men’s hearts never fail them. No defects to be afraid of, for the double shell is as firm as iron; no rigging to attend to; no sails for the wind to carry away; no boilers to burst; no fire to fear, for the vessel is made of iron, not of wood; no coal to run short, for electricity is the only mechanical agent; no collision to fear, for it alone swims in deep water; no tempest to brave, for when it dives below the water, it reaches absolute tranquillity. There, sir! that is the perfection of vessels! And if it is true that the engineer has more confidence in the vessel than the builder, and the builder than the captain himself, you understand the trust I repose in my Nautilus; for I am at once captain, builder, and engineer.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "36",
+   931
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "builder",
+  "engineer",
+  "fear",
+  "vessels"
+ ],
+ "spans": [
+  [
+   0,
+   60
+  ],
+  [
+   60,
+   179
+  ],
+  [
+   179,
+   226
+  ],
+  [
+   226,
+   471
+  ],
+  [
+   471,
+   654
+  ],
+  [
+   654,
+   666
+  ],
+  [
+   666,
+   701
+  ],
+  [
+   701,
+   931
+  ]
+ ],
+ "center": [
+  701,
+  931
+ ],
+ "quote": " And if it is true that the engineer has more confidence in the vessel than the builder, and the builder than the captain himself, you understand the trust I repose in my Nautilus; for I am at once captain, builder, and engineer.”",
+ "contrast": "“Yes, professor; and I love it as if it were part of myself.",
+ "previous": 0.7120205163955688,
+ "link": 548,
+ "similarity": 0.7752,
+ "note": "延续上段，线索「if」。跨章 548，共词 vessel, double, water, part。",
+ "ask": "结合「builder」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语强调工程师对船只的信任程度高于建造者，建造者又高于船长，以此凸显说话者对“鹦鹉螺号”的绝对信赖。这种信任层级结构强化了“鹦鹉螺号”无懈可击的设定——其设计、材料与动力系统皆由说话者亲自掌控，使他同时担任三重角色。明示的是信任递减关系，但未解释为何工程师会比船长更信赖船只，这仍是未解之谜。",
+ "anchor": "And if it is true that the engineer has more confidence in the vessel ",
+ "offset": 702,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 331,
+  "total_tokens": 435,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "鹦鹉螺号"
+ ]
+}

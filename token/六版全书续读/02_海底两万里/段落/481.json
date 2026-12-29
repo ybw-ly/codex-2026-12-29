@@ -1,0 +1,60 @@
+{
+ "id": 481,
+ "text": "Captain Nemo suddenly became silent in the midst of this enthusiasm, by which he was quite carried away. For a few moments he paced up and down, much agitated. Then he became more calm, regained his accustomed coldness of expression, and turning toward me:",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "71",
+   256
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "became",
+  "enthusiasm",
+  "paced",
+  "coldness"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ],
+  [
+   104,
+   159
+  ],
+  [
+   159,
+   256
+  ]
+ ],
+ "center": [
+  0,
+  104
+ ],
+ "quote": "Captain Nemo suddenly became silent in the midst of this enthusiasm, by which he was quite carried away.",
+ "contrast": " Then he became more calm, regained his accustomed coldness of expression, and turning toward me:",
+ "previous": 0.4849623143672943,
+ "link": 785,
+ "similarity": 0.7807,
+ "note": "邻段对照。跨章 785，共词 nemo。",
+ "ask": "结合「became」，动机来自自述还是旁观推断？",
+ "interpretation": "在众人热情高涨之际，尼摩船长突然沉默，情绪波动明显，随后踱步、冷静下来，恢复常态并转向说话。这一行为暗示他内心有未言明的考量，与周围热烈氛围形成张力。沉默并非无意义，而是情绪转折的标志，但具体原因未明，是因外界刺激、个人信念或深层忧虑？原文未揭示其沉默背后的动机。",
+ "anchor": "Captain Nemo suddenly became silent in the midst of this enthusiasm, b",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 168,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

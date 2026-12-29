@@ -1,0 +1,56 @@
+{
+ "id": 789,
+ "text": "He sprung from the cabin-window, as he said this, upon the ice-raft which lay close to the vessel. He was soon borne away by the waves and lost in darkness and distance.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "85",
+   169
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "raft",
+  "sprung",
+  "borne",
+  "cabin"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   169
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "He sprung from the cabin-window, as he said this, upon the ice-raft which lay close to the vessel.",
+ "contrast": " He was soon borne away by the waves and lost in darkness and distance.",
+ "previous": 0.5140148401260376,
+ "link": 566,
+ "similarity": 0.7154,
+ "note": "邻段对照。跨章 566，共词 waves, lost, soon。",
+ "ask": "结合「raft」，行动改变了谁的处境？",
+ "interpretation": "他从船舱窗口跃出，同时说话，落在靠近船只的浮冰上。这一动作与他说话同步，暗示其行为具有戏剧性或决绝性。浮冰作为落点，表明环境危险且不可控。动作与环境的结合强化了场景的紧迫感。但原文未说明他为何选择此时跃出，也未交代浮冰是否稳定或他是否预知后果。",
+ "anchor": "He sprung from the cabin-window, as he said this, upon the ice-raft wh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 157,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": 1621,
+ "text": "“Forty-two degrees.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "90",
+   20
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "forty",
+  "degrees"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“Forty-two degrees.”",
+ "contrast": "",
+ "previous": 0.3175540864467621,
+ "link": 1883,
+ "similarity": 0.5662,
+ "note": "与上段关联较弱。跨章 1883，向量相近，未命中共词。",
+ "ask": "结合「forty」，转变之前的必要条件是什么？",
+ "interpretation": "“Forty-two degrees” 是一个具体数值，可能指温度、角度或某种测量标准，但原文未说明其语境。若为温度，可能暗示环境或生理状态；若为角度，则可能关联几何或机械结构。该短语孤立出现，未与其他细节建立逻辑联系，也未解释为何突出此数值。原文未解决的问题是：此数值为何被强调？它在整体语境中承担何种功能？",
+ "anchor": "“Forty-two degrees.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 112,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

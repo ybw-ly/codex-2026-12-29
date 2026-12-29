@@ -1,0 +1,59 @@
+{
+ "id": 2134,
+ "text": "“I think,” he answered, “that we shall not be crushed. We have no more suffocation to fear.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "39",
+   92
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "suffocation",
+  "crushed",
+  "fear",
+  "answered"
+ ],
+ "spans": [
+  [
+   0,
+   54
+  ],
+  [
+   54,
+   92
+  ]
+ ],
+ "center": [
+  0,
+  54
+ ],
+ "quote": "“I think,” he answered, “that we shall not be crushed.",
+ "contrast": " We have no more suffocation to fear.”",
+ "previous": 0.5479136109352112,
+ "link": 1954,
+ "similarity": 0.6947,
+ "note": "邻段对照。跨章 1954，向量相近，未命中共词。",
+ "ask": "结合「suffocation」，动机来自自述还是旁观推断？",
+ "interpretation": "该句为人物直接回应，明示其对当前处境的判断——“我们不会被压垮”。短语“I think,” he answered, 表明此为主观推测而非绝对断言，但后文“we shall not be crushed”构成坚定信念。与“no more suffocation to fear”呼应，暗示其已克服窒息感，心理状态转为抗压。未解决的问题：他如何确信“不会被压垮”？是否有外部支持或内在力量支撑此判断？",
+ "anchor": "“I think,” he answered, “that we shall not be crushed.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 137,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们不会被压垮",
+  "不会被压垮"
+ ]
+}

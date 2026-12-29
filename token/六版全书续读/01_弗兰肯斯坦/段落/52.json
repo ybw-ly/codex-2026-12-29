@@ -1,0 +1,84 @@
+{
+ "id": 52,
+ "text": "Upon hearing this he appeared satisfied, and consented to come on board. Good God! Margaret, if you had seen the man who thus capitulated for his safety, your surprise would have been boundless. His limbs were nearly frozen, and his body dreadfully emaciated by fatigue and suffering. I never saw a man in so wretched a condition. We attempted to carry him into the cabin; but as soon as he had quitted the fresh air, he fainted. We accordingly brought him back to the deck, and restored him to animation by rubbing him with brandy, and forcing him to swallow a small quantity. As soon as he showed signs of life we wrapped him up in blankets, and placed him near the chimney of the kitchen stove. By slow degrees he recovered, and ate a little soup, which restored him wonderfully.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "57",
+   782
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "restored",
+  "carry",
+  "chimney",
+  "boundless"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   82
+  ],
+  [
+   82,
+   194
+  ],
+  [
+   194,
+   284
+  ],
+  [
+   284,
+   330
+  ],
+  [
+   330,
+   429
+  ],
+  [
+   429,
+   577
+  ],
+  [
+   577,
+   697
+  ],
+  [
+   697,
+   782
+  ]
+ ],
+ "center": [
+  330,
+  429
+ ],
+ "quote": " We attempted to carry him into the cabin; but as soon as he had quitted the fresh air, he fainted.",
+ "contrast": " Margaret, if you had seen the man who thus capitulated for his safety, your surprise would have been boundless.",
+ "previous": 0.5670300722122192,
+ "link": 589,
+ "similarity": 0.7508,
+ "note": "邻段对照，线索「if」。跨章 589，共词 accordingly, body, near, appeared。",
+ "ask": "结合「restored」，转变之前的必要条件是什么？",
+ "interpretation": "作者描述救援者试图将冻伤濒死之人带入船舱，但此人一离开新鲜空气即昏厥，暗示其身体极度虚弱，对环境变化敏感。此行为与后文用烈酒唤醒、用炉火保暖形成因果链，凸显救援的紧迫性与脆弱性。未解问题：为何舱内空气比甲板更致命？是否舱内温度或湿度导致其昏迷？",
+ "anchor": "We attempted to carry him into the cabin; but as soon as he had quitte",
+ "offset": 331,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 288,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

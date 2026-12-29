@@ -1,0 +1,56 @@
+{
+ "id": 240,
+ "text": "The forecastle gun was immediately loaded and slewed round. But the shot passed some feet above the cetacean, which was half a mile off.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "65",
+   136
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "forecastle",
+  "loaded",
+  "slewed",
+  "immediately"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   136
+  ]
+ ],
+ "center": [
+  59,
+  136
+ ],
+ "quote": " But the shot passed some feet above the cetacean, which was half a mile off.",
+ "contrast": "The forecastle gun was immediately loaded and slewed round.",
+ "previous": 0.5909693837165833,
+ "link": 769,
+ "similarity": 0.6936,
+ "note": "邻段对照，线索「But」。跨章 769，共词 above。",
+ "ask": "结合「forecastle」，行动改变了谁的处境？",
+ "interpretation": "炮弹被迅速装填并转向，却在鲸鱼上方数英尺处飞过，而鲸鱼距离约半英里。此处“which was half a mile”明确说明距离，与“passed some feet above”形成空间对比，凸显射击未命中。但原文未解释为何炮弹未击中目标，也未说明鲸鱼是否察觉或反应，这一动态关系未被解答。",
+ "anchor": "But the shot passed some feet above the cetacean, which was half a mil",
+ "offset": 60,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 148,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": 424,
+ "text": "A half-smile curled the lips of the commander: then, in a calmer tone:",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "14",
+   70
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "smile",
+  "curled",
+  "calmer",
+  "lips"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ]
+ ],
+ "center": [
+  0,
+  70
+ ],
+ "quote": "A half-smile curled the lips of the commander: then, in a calmer tone:",
+ "contrast": "",
+ "previous": 0.26552340388298035,
+ "link": 1369,
+ "similarity": 0.6342,
+ "note": "与上段关联较弱。跨章 1369，共词 smile, lips。",
+ "ask": "结合「smile」，答复改变了先前哪项要求？",
+ "interpretation": "指挥官嘴角浮起半笑，暗示其内心复杂情绪，可能含讽刺或克制；随后语气转为平和，显示其试图控制局面或安抚他人。此过渡表明情绪与语态的调整，强化角色权威与心理张力。未解问题：为何此时选择“半笑”而非全笑或无表情？是否暗示对下属或局势的微妙不满？",
+ "anchor": "A half-smile curled the lips of the commander: then, in a calmer tone:",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 138,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "半笑"
+ ]
+}

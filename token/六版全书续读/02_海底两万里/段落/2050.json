@@ -1,0 +1,53 @@
+{
+ "id": 2050,
+ "text": "“The Nautilus has stranded?”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "20",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "stranded",
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“The Nautilus has stranded?”",
+ "contrast": "",
+ "previous": 0.5002875924110413,
+ "link": 1820,
+ "similarity": 0.7677,
+ "note": "邻段对照。跨章 1820，共词 nautilus。",
+ "ask": "结合「stranded」，转变之前的必要条件是什么？",
+ "interpretation": "“the Nautilus has stranded?” 是一个疑问句，表明说话者得知“鹦鹉螺号”可能搁浅，语气中带惊讶或确认。该短语直接关联前文对船只状态的推测，暗示此前已有迹象或传闻。但原文未说明是谁提出此问、为何突然提及，也未交代搁浅的具体位置或原因，因此无法判断事件真实性或后续发展。",
+ "anchor": "“The Nautilus has stranded?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 113,
+  "total_tokens": 199,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Nautilus has stranded?",
+  "鹦鹉螺号"
+ ]
+}

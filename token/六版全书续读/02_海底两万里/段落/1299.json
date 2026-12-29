@@ -1,0 +1,68 @@
+{
+ "id": 1299,
+ "text": "“I!” replied the Canadian. “A harpooner by profession! It is my trade to make light of them.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "50",
+   93
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "profession",
+  "trade",
+  "harpooner",
+  "make"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   26
+  ],
+  [
+   26,
+   54
+  ],
+  [
+   54,
+   93
+  ]
+ ],
+ "center": [
+  26,
+  54
+ ],
+ "quote": " “A harpooner by profession!",
+ "contrast": " replied the Canadian.",
+ "previous": 0.5628525614738464,
+ "link": 1899,
+ "similarity": 0.7554,
+ "note": "邻段对照。跨章 1899，共词 canadian。",
+ "ask": "结合「profession」，答复改变了先前哪项要求？",
+ "interpretation": "该短语表明说话者以捕鲸手为职业，强调其身份与技能。他自称“以捕鲸为业”，并立刻补充“专精于轻视鲸鱼”，暗示其职业特性与态度的关联。此句明示其职业身份，但未说明为何“轻视鲸鱼”——是因职业习惯、幽默，还是其他动机？原文未解释其态度背后的动机或职业伦理，留下未解之问。",
+ "anchor": "“A harpooner by profession!",
+ "offset": 27,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 131,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "以捕鲸为业",
+  "专精于轻视鲸鱼",
+  "轻视鲸鱼"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": 2317,
+ "text": "“But,” I exclaimed, “surely they can see that there are men in the case?”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "20",
+   73
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "surely",
+  "case",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   73
+  ]
+ ],
+ "center": [
+  0,
+  73
+ ],
+ "quote": "“But,” I exclaimed, “surely they can see that there are men in the case?”",
+ "contrast": "",
+ "previous": 0.4110203683376312,
+ "link": 2067,
+ "similarity": 0.5691,
+ "note": "邻段对照，线索「But」。跨章 2067，向量相近，未命中共词。",
+ "ask": "结合「surely」，动机来自自述还是旁观推断？",
+ "interpretation": "我突然喊出这句话，强调“他们”应能察觉箱内有人。此句以“but”转折，暗示前文可能有矛盾或忽视点，而“surely”表达确信，凸显说话人认为“人”的存在是显而易见的。短语“in the case”指箱内，与“men”形成视觉与逻辑关联。未解问题：为何“他们”未察觉？是否因视角、光线或认知偏差？",
+ "anchor": "“But,” I exclaimed, “surely they can see that there are men in the cas",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 138,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们",
+  "but",
+  "他们"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": 1082,
+ "text": "I waited still some time, then went into the large saloon. The clock marked half-past two. In ten minutes it would be high tide, and if Captain Nemo had not made a rash promise, the Nautilus would be immediately detached. If not, many months would pass ere she could leave her bed of coral.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "84",
+   290
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "rash",
+  "detached",
+  "promise",
+  "tide"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   90
+  ],
+  [
+   90,
+   221
+  ],
+  [
+   221,
+   290
+  ]
+ ],
+ "center": [
+  90,
+  221
+ ],
+ "quote": " In ten minutes it would be high tide, and if Captain Nemo had not made a rash promise, the Nautilus would be immediately detached.",
+ "contrast": "I waited still some time, then went into the large saloon.",
+ "previous": 0.7120156288146973,
+ "link": 1976,
+ "similarity": 0.799,
+ "note": "延续上段，线索「if」。跨章 1976，共词 saloon, time, nemo, nautilus。",
+ "ask": "结合「rash」，动机来自自述还是旁观推断？",
+ "interpretation": "十分钟后潮水将至，若尼莫船长未轻率许诺，鹦鹉螺号将立即离岸。此句以“潮水”为时间锚点，强调行动紧迫性，与“若未许诺”形成条件转折，凸显船长承诺对计划的决定性影响。未解问题：为何“轻率承诺”会直接导致延迟？原文未说明承诺内容或后果机制。",
+ "anchor": "In ten minutes it would be high tide, and if Captain Nemo had not made",
+ "offset": 91,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 184,
+  "total_tokens": 275,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "潮水",
+  "若未许诺",
+  "轻率承诺"
+ ]
+}

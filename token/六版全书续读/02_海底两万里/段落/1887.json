@@ -1,0 +1,86 @@
+{
+ "id": 1887,
+ "text": "“Will you allow me to make one observation, sir?” said Conseil. “Poor Ned is longing for everything that he cannot have. His past life is always present to him; everything that we are forbidden he regrets. His head is full of old recollections. And we must understand him. What has he to do here? Nothing; he is not learned like you, sir; and has not the same taste for the beauties of the sea that we have. He would risk everything to be able to go once more into a tavern in his own country.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "25",
+   494
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "everything",
+  "forbidden",
+  "regrets",
+  "longing"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ],
+  [
+   49,
+   63
+  ],
+  [
+   63,
+   120
+  ],
+  [
+   120,
+   205
+  ],
+  [
+   205,
+   244
+  ],
+  [
+   244,
+   272
+  ],
+  [
+   272,
+   296
+  ],
+  [
+   296,
+   407
+  ],
+  [
+   407,
+   494
+  ]
+ ],
+ "center": [
+  63,
+  120
+ ],
+ "quote": " “Poor Ned is longing for everything that he cannot have.",
+ "contrast": "“Will you allow me to make one observation, sir?”",
+ "previous": 0.45422306656837463,
+ "link": 2275,
+ "similarity": 0.7635,
+ "note": "邻段对照。跨章 2275，共词 everything, understand, will。",
+ "ask": "结合「everything」，动机来自自述还是旁观推断？",
+ "interpretation": "“Poor Ned is longing for everything that he cannot have”表明Ned对失去的物质与情感满足极度渴望，这种渴望源于他无法再接触的日常与自由。Conseil将此归因于他过往生活仍深深影响其当下，暗示其心理状态受限于记忆与现实的落差。该句与后文“他渴望回到家乡酒馆”形成因果，但未解释为何他无法获得这些，也未说明这种渴望是否影响其行为或团队动态。原文未解决：Ned的渴望是否构成实际威胁或情感负担？",
+ "anchor": "“Poor Ned is longing for everything that he cannot have.",
+ "offset": 64,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 226,
+  "total_tokens": 348,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他渴望回到家乡酒馆"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": 701,
+ "text": "When I had concluded my narration, I said, “This is the being whom I accuse, and for whose seizure and punishment I call upon you to exert your whole power. It is your duty as a magistrate, and I believe and hope that your feelings as a man will not revolt from the execution of those functions on this occasion.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "24",
+   312
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "accuse",
+  "functions",
+  "exert",
+  "concluded"
+ ],
+ "spans": [
+  [
+   0,
+   156
+  ],
+  [
+   156,
+   312
+  ]
+ ],
+ "center": [
+  0,
+  156
+ ],
+ "quote": "When I had concluded my narration, I said, “This is the being whom I accuse, and for whose seizure and punishment I call upon you to exert your whole power.",
+ "contrast": " It is your duty as a magistrate, and I believe and hope that your feelings as a man will not revolt from the execution of those functions on this occasion.",
+ "previous": 0.5183191895484924,
+ "link": 769,
+ "similarity": 0.6891,
+ "note": "邻段对照。跨章 769，共词 duty, power。",
+ "ask": "结合「accuse」，答复改变了先前哪项要求？",
+ "interpretation": "叙述完毕后，我明确指出“此人即我指控的对象”，并要求对方动用全部权力将其逮捕惩处。此句是控诉的收束与权力移交的转折点，将此前的陈述转化为司法行动的指令。明示的是控诉对象与行动要求，隐含的是对对方职责与良知的双重倚重。未解决的问题：为何我如此强调“你作为法官的职责”，而未提及对方是否已知此人身份？",
+ "anchor": "When I had concluded my narration, I said, “This is the being whom I a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 185,
+  "total_tokens": 286,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "此人即我指控的对象",
+  "你作为法官的职责"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "domain": "三栏对照 · 时间线重建",
+  "project": "pd3a7a5611c224f42",
+  "node": "nb09a02419baf456f",
+  "rev": 4,
+  "trial": "解构室 · 三栏对照 · 时间线重建",
+  "card": "item:a94687b323fdc30295f6937a0da4bd2a",
+  "asset": "made:70ad0258ef941f6bf56854ad37bc2427",
+  "sha": "288610f0ec07d06d3ad2fdb5848e7198914f2c32690c24ff14b2f03e6b64cb84",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

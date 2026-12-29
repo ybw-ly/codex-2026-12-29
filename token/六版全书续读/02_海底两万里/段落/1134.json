@@ -1,0 +1,51 @@
+{
+ "id": 1134,
+ "text": "“None, sir.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "29",
+   12
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "none"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“None, sir.”",
+ "contrast": "",
+ "previous": 0.49902525544166565,
+ "link": 1960,
+ "similarity": 0.8891,
+ "note": "邻段对照。跨章 1960，向量相近，未命中共词。",
+ "ask": "结合「none」，答复改变了先前哪项要求？",
+ "interpretation": "“None, sir.” 是一个简短的回应，表明说话者没有其他可提供的信息或物品，语气恭敬但克制。它常用于上下文明确的对话中，如回应询问或请求时的默认否定。该短语与“sir”搭配，暗示对话对象是位尊者或权威者，而“none”则排除了任何可能性。未解决的问题是：为何此回应如此简短？是否暗示说话者有意回避进一步说明？",
+ "anchor": "“None, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 110,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "none"
+ ]
+}

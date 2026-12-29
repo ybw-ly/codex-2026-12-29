@@ -1,0 +1,70 @@
+{
+ "id": 1371,
+ "text": "The boat flew over the waves. Some minutes after we met the shark’s dead body floating. By the black marking of the extremity of its fins, I recognized the terrible melanopteron of the Indian seas, of the species of shark properly so called. It was more than twenty-five feet long; its enormous mouth occupied one-third of its body. It was an adult, as was known by its six rows of teeth placed in an isosceles triangle in the upper jaw.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "61",
+   437
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "shark",
+  "body",
+  "isosceles",
+  "properly"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ],
+  [
+   29,
+   87
+  ],
+  [
+   87,
+   241
+  ],
+  [
+   241,
+   332
+  ],
+  [
+   332,
+   437
+  ]
+ ],
+ "center": [
+  87,
+  241
+ ],
+ "quote": " By the black marking of the extremity of its fins, I recognized the terrible melanopteron of the Indian seas, of the species of shark properly so called.",
+ "contrast": " It was more than twenty-five feet long; its enormous mouth occupied one-third of its body.",
+ "previous": 0.3820034861564636,
+ "link": 1929,
+ "similarity": 0.7863,
+ "note": "邻段对照。跨章 1929，共词 body, third, mouth, teeth。",
+ "ask": "结合「shark」，观察者看不到什么？",
+ "interpretation": "作者通过鲨鱼鳍尖端的黑色标记，辨识出其物种，这是基于对特定海洋鲨鱼形态特征的熟悉。该标记是区分“印度海域的黑鳍鲨”的关键视觉线索，与后文描述的体型、口部比例及牙齿排列形成佐证。但原文未说明为何仅凭鳍尖黑斑即可确认物种，也未解释该标记在同类鲨鱼中是否唯一或是否受环境影响。",
+ "anchor": "By the black marking of the extremity of its fins, I recognized the te",
+ "offset": 88,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 214,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "印度海域的黑鳍鲨"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 388,
+ "text": "“The day for the execution of the Turk was fixed; but, on the night previous to it, he quitted his prison, and before morning was distant many leagues from Paris. Felix had procured passports in the name of his father, sister, and himself. He had previously communicated his plan to the former, who aided the deceit by quitting his house, under the pretence of a journey, and concealed himself, with his daughter, in an obscure part of Paris.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "10",
+   442
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "paris",
+  "aided",
+  "leagues",
+  "previously"
+ ],
+ "spans": [
+  [
+   0,
+   162
+  ],
+  [
+   162,
+   239
+  ],
+  [
+   239,
+   442
+  ]
+ ],
+ "center": [
+  0,
+  162
+ ],
+ "quote": "“The day for the execution of the Turk was fixed; but, on the night previous to it, he quitted his prison, and before morning was distant many leagues from Paris.",
+ "contrast": " He had previously communicated his plan to the former, who aided the deceit by quitting his house, under the pretence of a journey, and concealed himself, with his daughter, in an obscure part of Paris.",
+ "previous": 0.4970473051071167,
+ "link": 253,
+ "similarity": 0.628,
+ "note": "邻段对照，线索「but」。跨章 253，共词 quitted, house, morning, night。",
+ "ask": "结合「paris」，行动改变了谁的处境？",
+ "interpretation": "执行日期已定，但夜幕降临前，此人逃离监狱，晨光未现便已远遁数里。此句明示执行迫近，却突生变故，暗示计划周密。Felix伪造证件，父亲与妹妹配合藏匿，说明逃亡非偶然。未解之问：为何仅此一人逃脱？守卫与狱方是否知情？",
+ "anchor": "“The day for the execution of the Turk was fixed; but, on the night pr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 212,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": 730,
+ "text": "I cannot guess how many days have passed since then; but I have endured misery which nothing but the eternal sentiment of a just retribution burning within my heart could have enabled me to support. Immense and rugged mountains of ice often barred up my passage, and I often heard the thunder of the ground sea which threatened my destruction. But again the frost came and made the paths of the sea secure.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "22",
+   406
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "guess",
+  "sentiment",
+  "rugged",
+  "barred"
+ ],
+ "spans": [
+  [
+   0,
+   198
+  ],
+  [
+   198,
+   343
+  ],
+  [
+   343,
+   406
+  ]
+ ],
+ "center": [
+  198,
+  343
+ ],
+ "quote": " Immense and rugged mountains of ice often barred up my passage, and I often heard the thunder of the ground sea which threatened my destruction.",
+ "contrast": "I cannot guess how many days have passed since then; but I have endured misery which nothing but the eternal sentiment of a just retribution burning within my heart could have enabled me to support.",
+ "previous": 0.5839098691940308,
+ "link": 456,
+ "similarity": 0.7658,
+ "note": "邻段对照，线索「but」。跨章 456，共词 often, endured, within, misery。",
+ "ask": "结合「guess」，转变之前的必要条件是什么？",
+ "interpretation": "冰山巨大而崎岖，频繁阻断行进路线，凸显环境之险恶。此句与后文“我常听见地海雷鸣”形成并列，共同强化生存威胁。但“我”如何应对这些障碍未明示，仅暗示内心信念支撑其承受。未解决的问题是：冰山与地海雷鸣是否为同一自然现象的不同表现？",
+ "anchor": "Immense and rugged mountains of ice often barred up my passage, and I ",
+ "offset": 199,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 196,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我常听见地海雷鸣"
+ ]
+}

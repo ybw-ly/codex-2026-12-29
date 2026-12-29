@@ -1,0 +1,52 @@
+{
+ "id": 1383,
+ "text": "“We are going where our captain’s fancy takes us, Master Ned.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "6",
+   62
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "fancy",
+  "takes",
+  "master",
+  "going"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "“We are going where our captain’s fancy takes us, Master Ned.”",
+ "contrast": "",
+ "previous": 0.5998174548149109,
+ "link": 1537,
+ "similarity": 0.7723,
+ "note": "邻段对照。跨章 1537，向量相近，未命中共词。",
+ "ask": "结合「fancy」，行动改变了谁的处境？",
+ "interpretation": "这句话表明船长的决定具有随意性，航行方向由其个人喜好主导，而非理性规划。对“Master Ned”使用尊称暗示其身份特殊，可能为贵族或受尊敬者，但被排除在决策之外。此语暗含权力结构：船长拥有最终决策权，而“fancy”一词强调主观性，削弱了责任与秩序感。未解决的问题是：为何船长如此任性？是否有外部压力或内部矛盾未被提及？",
+ "anchor": "“We are going where our captain’s fancy takes us, Master Ned.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 128,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

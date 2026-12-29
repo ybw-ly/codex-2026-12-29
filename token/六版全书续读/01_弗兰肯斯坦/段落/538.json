@@ -1,0 +1,95 @@
+{
+ "id": 538,
+ "text": "We had scarcely visited the various lakes of Cumberland and Westmoreland and conceived an affection for some of the inhabitants, when the period of our appointment with our Scotch friend approached, and we left them to travel on. For my own part I was not sorry. I had now neglected my promise for some time, and I feared the effects of the daemon’s disappointment. He might remain in Switzerland, and wreak his vengeance on my relatives. This idea pursued me, and tormented me at every moment from which I might otherwise have snatched repose and peace. I waited for my letters with feverish impatience: if they were delayed, I was miserable, and overcome by a thousand fears; and when they arrived, and I saw the superscription of Elizabeth or my father, I hardly dared to read and ascertain my fate. Sometimes I thought that the fiend followed me, and might expedite my remissness by murdering my companion. When these thoughts possessed me, I would not quit Henry for a moment, but followed him as his shadow, to protect him from the fancied rage of his destroyer. I felt as if I had committed some great crime, the consciousness of which haunted me. I was guiltless, but I had indeed drawn down a horrible curse upon my head, as mortal as that of crime.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "14",
+   1258
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "crime",
+  "followed",
+  "westmoreland",
+  "scotch"
+ ],
+ "spans": [
+  [
+   0,
+   229
+  ],
+  [
+   229,
+   262
+  ],
+  [
+   262,
+   365
+  ],
+  [
+   365,
+   438
+  ],
+  [
+   438,
+   554
+  ],
+  [
+   554,
+   799
+  ],
+  [
+   799,
+   802
+  ],
+  [
+   802,
+   910
+  ],
+  [
+   910,
+   1068
+  ],
+  [
+   1068,
+   1154
+  ],
+  [
+   1154,
+   1258
+  ]
+ ],
+ "center": [
+  1068,
+  1154
+ ],
+ "quote": " I felt as if I had committed some great crime, the consciousness of which haunted me.",
+ "contrast": " I waited for my letters with feverish impatience: if they were delayed, I was miserable, and overcome by a thousand fears; and when they arrived, and I saw the superscription of Elizabeth or my father, I hardly dared to read and ascertain my fa",
+ "previous": 0.5618855953216553,
+ "link": 287,
+ "similarity": 0.8202,
+ "note": "邻段对照，线索「if」。跨章 287，共词 crime, wreak, conceived, head。",
+ "ask": "结合「crime」，动机来自自述还是旁观推断？",
+ "interpretation": "我感到仿佛犯下重大罪行，这种罪恶感如影随形。此句明示“我”因未履行对魔鬼的承诺而自感有罪，虽无实际罪行，却因恐惧诅咒而产生道德负罪感。此感受与前文“我害怕魔鬼报复亲人”“我焦虑等待信件”直接关联，构成心理压力的递进。未解决的问题：为何“我”仅因拖延承诺就产生如此强烈的罪恶感？是否暗示“我”对魔鬼的契约有深层心理认同？",
+ "anchor": "I felt as if I had committed some great crime, the consciousness of wh",
+ "offset": 1069,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 382,
+  "total_tokens": 502,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我害怕魔鬼报复亲人",
+  "我焦虑等待信件"
+ ]
+}

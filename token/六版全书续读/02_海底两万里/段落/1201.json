@@ -1,0 +1,68 @@
+{
+ "id": 1201,
+ "text": "Chance had thrown me just by the most precious specimens of this zoöphyte. This coral was more valuable than that found in the Mediterranean, on the coasts of France, Italy, and Barbary. Its tints justified the poetical names of “Flower of Blood” and “Froth of Blood” that trade has given to its most beautiful productions. Coral is sold for £20 per ounce, and in this place the watery beds would make the fortunes of a company of coral-divers. This precious matter, often confounded with other polypi, formed then the inextricable plots called “macciota,” and on which I noticed several beautiful specimens of pink coral.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "49",
+   622
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "coral",
+  "blood",
+  "precious",
+  "specimens"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   186
+  ],
+  [
+   186,
+   323
+  ],
+  [
+   323,
+   444
+  ],
+  [
+   444,
+   622
+  ]
+ ],
+ "center": [
+  444,
+  622
+ ],
+ "quote": " This precious matter, often confounded with other polypi, formed then the inextricable plots called “macciota,” and on which I noticed several beautiful specimens of pink coral.",
+ "contrast": " This coral was more valuable than that found in the Mediterranean, on the coasts of France, Italy, and Barbary.",
+ "previous": 0.5692580938339233,
+ "link": 873,
+ "similarity": 0.7117,
+ "note": "邻段对照。跨章 873，共词 coral, specimens, beautiful, found。",
+ "ask": "结合「coral」，观察者看不到什么？",
+ "interpretation": "该短语指出，这种珍贵物质常被误认作其他水螅类生物，且当时以“macciota”形式存在，即混杂难辨的珊瑚丛。此描述强调珊瑚在采集时的辨识困难与商业价值，暗示其经济重要性源于稀缺与混杂状态。未解决的问题：为何“macciota”这种混杂形态在当时未被系统分类或标准化？",
+ "anchor": "This precious matter, often confounded with other polypi, formed then ",
+ "offset": 445,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 257,
+  "total_tokens": 347,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

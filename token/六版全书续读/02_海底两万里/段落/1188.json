@@ -1,0 +1,64 @@
+{
+ "id": 1188,
+ "text": "For some moments I still watched the dying man, whose life ebbed slowly. His pallor increased under the electric light that was shed over his deathbed. I looked at his intelligent forehead, furrowed with premature wrinkles, produced probably by misfortune and sorrow. I tried to learn the secret of his life from the last words that escaped his lips.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "36",
+   350
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "furrowed",
+  "misfortune",
+  "life",
+  "learn"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   151
+  ],
+  [
+   151,
+   267
+  ],
+  [
+   267,
+   350
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "For some moments I still watched the dying man, whose life ebbed slowly.",
+ "contrast": " I looked at his intelligent forehead, furrowed with premature wrinkles, produced probably by misfortune and sorrow.",
+ "previous": 0.49471864104270935,
+ "link": 2379,
+ "similarity": 0.6666,
+ "note": "邻段对照。跨章 2379，共词 words, last, light。",
+ "ask": "结合「furrowed」，动机来自自述还是旁观推断？",
+ "interpretation": "作者凝视垂死之人，生命正缓慢流逝，暗示其临终状态的脆弱与不可逆。此句强调“ebbed slowly”体现死亡过程的渐进性，与后文“pallor increased”“intelligent forehead”形成视觉与心理对照，强化观察者对生命终结的沉浸感。未解问题：为何作者“still watched”而非立即离开？是否因情感牵绊或求证其遗言？",
+ "anchor": "For some moments I still watched the dying man, whose life ebbed slowl",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 188,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

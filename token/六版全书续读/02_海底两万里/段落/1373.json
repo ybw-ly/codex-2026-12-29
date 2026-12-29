@@ -1,0 +1,52 @@
+{
+ "id": 1373,
+ "text": "While I was contemplating this inert mass, a dozen of these voracious beasts appeared round the boat, and, without noticing us, threw themselves upon the dead body and fought with one another for the pieces.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "63",
+   207
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "contemplating",
+  "beasts",
+  "voracious",
+  "fought"
+ ],
+ "spans": [
+  [
+   0,
+   207
+  ]
+ ],
+ "center": [
+  0,
+  207
+ ],
+ "quote": "While I was contemplating this inert mass, a dozen of these voracious beasts appeared round the boat, and, without noticing us, threw themselves upon the dead body and fought with one another for the pieces.",
+ "contrast": "",
+ "previous": 0.31963443756103516,
+ "link": 2351,
+ "similarity": 0.7269,
+ "note": "与上段关联较弱。跨章 2351，共词 dead, mass, appeared。",
+ "ask": "结合「contemplating」，行动改变了谁的处境？",
+ "interpretation": "作者凝视一具无生命躯体时，十余头贪婪生物突然围拢船只，无视人类存在，争抢尸体残骸。短语“While I was contemplating this inert mass”确立观察者视角与静态场景，与“voracious beasts”形成对比——前者静止无动，后者动态暴食。此句明示作者目睹事件，但未说明生物为何无视人类，亦未解释其“voracious”属性是否与环境或物种特性相关，该问题原文未解答。",
+ "anchor": "While I was contemplating this inert mass, a dozen of these voracious ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 156,
+  "total_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,59 @@
+{
+ "id": 231,
+ "text": "“She most of all,” said Ernest, “requires consolation; she accused herself of having caused the death of my brother, and that made her very wretched. But since the murderer has been discovered—”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "37",
+   194
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "requires",
+  "accused",
+  "caused",
+  "ernest"
+ ],
+ "spans": [
+  [
+   0,
+   149
+  ],
+  [
+   149,
+   194
+  ]
+ ],
+ "center": [
+  0,
+  149
+ ],
+ "quote": "“She most of all,” said Ernest, “requires consolation; she accused herself of having caused the death of my brother, and that made her very wretched.",
+ "contrast": " But since the murderer has been discovered—”",
+ "previous": 0.622391939163208,
+ "link": 263,
+ "similarity": 0.6711,
+ "note": "邻段对照，线索「But」。跨章 263，向量相近，未命中共词。",
+ "ask": "结合「requires」，转变之前的必要条件是什么？",
+ "interpretation": "Ernest明确指出，她最需要安慰，因为她自责导致了他弟弟的死亡。这一陈述直接关联到她的情绪状态与行为动机，暗示她因内疚而痛苦。但原文未说明“她”是否确信自己有罪，也未解释为何“最需要安慰”——这是否因她比他人更受打击，或因她主动承担罪责？原文未解决“她”为何被认定为“最需要”的对象。",
+ "anchor": "“She most of all,” said Ernest, “requires consolation; she accused her",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 156,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最需要安慰",
+  "最需要"
+ ]
+}

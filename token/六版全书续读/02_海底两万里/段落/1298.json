@@ -1,0 +1,58 @@
+{
+ "id": 1298,
+ "text": "“As you say, Ned. By the bye,” said I, trying to take Captain Nemo’s careless tone, “are you afraid of sharks, brave Ned?”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "49",
+   122
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "careless",
+  "afraid",
+  "trying",
+  "tone"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   122
+  ]
+ ],
+ "center": [
+  17,
+  122
+ ],
+ "quote": " By the bye,” said I, trying to take Captain Nemo’s careless tone, “are you afraid of sharks, brave Ned?”",
+ "contrast": "“As you say, Ned.",
+ "previous": 0.7030450701713562,
+ "link": 1549,
+ "similarity": 0.8033,
+ "note": "延续上段。跨章 1549，共词 nemo。",
+ "ask": "结合「careless」，动机来自自述还是旁观推断？",
+ "interpretation": "“By the bye,”是插入语，表示话题转接，暗示说话者欲借轻松语气转移对话焦点。此处“trying to take Captain Nemo’s careless tone”表明说话者刻意模仿对方的随意态度，以缓和气氛或试探对方反应。“are you afraid of sharks, brave Ned?”则通过反问与褒义词“brave”制造矛盾修辞，既测试Ned的胆量，又暗含对“勇敢”定义的质疑。未解问题：为何此时突然提及鲨鱼？是否与前文情节有隐性关联？",
+ "anchor": "By the bye,” said I, trying to take Captain Nemo’s careless tone, “are",
+ "offset": 18,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 153,
+  "total_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "勇敢"
+ ]
+}

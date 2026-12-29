@@ -1,0 +1,107 @@
+{
+ "id": 25,
+ "text": "But I have one want which I have never yet been able to satisfy; and the absence of the object of which I now feel as a most severe evil. I have no friend, Margaret: when I am glowing with the enthusiasm of success, there will be none to participate my joy; if I am assailed by disappointment, no one will endeavour to sustain me in dejection. I shall commit my thoughts to paper, it is true; but that is a poor medium for the communication of feeling. I desire the company of a man who could sympathise with me; whose eyes would reply to mine. You may deem me romantic, my dear sister, but I bitterly feel the want of a friend. I have no one near me, gentle yet courageous, possessed of a cultivated as well as of a capacious mind, whose tastes are like my own, to approve or amend my plans. How would such a friend repair the faults of your poor brother! I am too ardent in execution, and too impatient of difficulties. But it is a still greater evil to me that I am self-educated: for the first fourteen years of my life I ran wild on a common, and read nothing but our uncle Thomas’s books of voyages. At that age I became acquainted with the celebrated poets of our own country; but it was only when it had ceased to be in my power to derive its most important benefits from such a conviction that I perceived the necessity of becoming acquainted with more languages than that of my native country. Now I am twenty-eight, and am in reality more illiterate than many schoolboys of fifteen. It is true that I have thought more, and that my day dreams are more extended and magnificent; but they want (as the painters call it) keeping; and I greatly need a friend who would have sense enough not to despise me as romantic, and affection enough for me to endeavour to regulate my mind.",
+ "chapter": "Letter II",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "28",
+   1786
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "romantic",
+  "want",
+  "endeavour",
+  "enough"
+ ],
+ "spans": [
+  [
+   0,
+   137
+  ],
+  [
+   137,
+   343
+  ],
+  [
+   343,
+   452
+  ],
+  [
+   452,
+   544
+  ],
+  [
+   544,
+   628
+  ],
+  [
+   628,
+   792
+  ],
+  [
+   792,
+   856
+  ],
+  [
+   856,
+   921
+  ],
+  [
+   921,
+   1105
+  ],
+  [
+   1105,
+   1350
+  ],
+  [
+   1350,
+   1403
+  ],
+  [
+   1403,
+   1493
+  ],
+  [
+   1493,
+   1738
+  ],
+  [
+   1738,
+   1786
+  ]
+ ],
+ "center": [
+  544,
+  628
+ ],
+ "quote": " You may deem me romantic, my dear sister, but I bitterly feel the want of a friend.",
+ "contrast": "But I have one want which I have never yet been able to satisfy; and the absence of the object of which I now feel as a most severe evil.",
+ "previous": 0.5975474119186401,
+ "link": 484,
+ "similarity": 0.8087,
+ "note": "邻段对照，线索「But」。跨章 484，共词 true, feel, dreams, will。",
+ "ask": "结合「romantic」，动机来自自述还是旁观推断？",
+ "interpretation": "作者坦言自己虽被妹妹视为“浪漫”，却深切感到缺乏朋友的痛苦。此短语点明其情感核心：表面是“浪漫”的自我认知，实则是对真正理解与陪伴的渴望。他强调“bitterly feel the want”，暗示这种缺失带来实质痛苦，非单纯性格缺陷。前文铺垫其孤独处境，后文则具体描述其教育缺陷与性格弱点，皆因无人纠正。未解问题：为何他不主动寻求朋友，或是否因自我认知偏差导致社交回避？",
+ "anchor": "You may deem me romantic, my dear sister, but I bitterly feel the want",
+ "offset": 545,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 505,
+  "total_tokens": 619,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "浪漫",
+  "浪漫"
+ ]
+}

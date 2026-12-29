@@ -1,0 +1,54 @@
+{
+ "id": 573,
+ "text": "“Then unless you quite fill the Nautilus, I do not see how you can draw it down to those depths.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "12",
+   97
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "fill",
+  "unless",
+  "draw",
+  "depths"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "“Then unless you quite fill the Nautilus, I do not see how you can draw it down to those depths.”",
+ "contrast": "",
+ "previous": 0.30080243945121765,
+ "link": 560,
+ "similarity": 0.6916,
+ "note": "与上段关联较弱，线索「unless」。跨章 560，共词 depths, nautilus。",
+ "ask": "结合「fill」，观察者看不到什么？",
+ "interpretation": "该句指出，若“Nautilus”未完全注满水，便难以将其沉至深海。此为物理原理的直接应用：排水量决定浮力，唯有完全注水才能压低船体。说话者基于常识推断操作可行性，隐含对“Nautilus”结构与水压机制的默认认知。未解决的问题：为何“完全注满”是必要条件？是否因舱室密闭性或压强分布导致？",
+ "anchor": "“Then unless you quite fill the Nautilus, I do not see how you can dra",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 142,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "完全注满"
+ ]
+}

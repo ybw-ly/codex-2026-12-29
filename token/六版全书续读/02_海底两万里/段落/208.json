@@ -1,0 +1,60 @@
+{
+ "id": 208,
+ "text": "“The thing itself on the port quarter!” cried the harpooner.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "33",
+   60
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "quarter",
+  "harpooner",
+  "thing",
+  "port"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   60
+  ]
+ ],
+ "center": [
+  0,
+  39
+ ],
+ "quote": "“The thing itself on the port quarter!”",
+ "contrast": " cried the harpooner.",
+ "previous": 0.6038931608200073,
+ "link": 634,
+ "similarity": 0.7526,
+ "note": "邻段对照。跨章 634，共词 harpooner。",
+ "ask": "结合「quarter」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是捕鲸手在发现目标时的惊呼，明确指出“目标就在船左舷后方”，强调位置与即时性。其中“the thing itself”表明目标已清晰可见，非推测；“port quarter”是航海术语，指船体左后角，具象化了观察点。此呼喊推动情节，引发后续行动。但原文未说明“目标”具体为何物，亦未交代为何如此紧急，留下身份与动机未解之谜。",
+ "anchor": "“The thing itself on the port quarter!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 122,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "目标就在船左舷后方",
+  "the thing itself",
+  "目标"
+ ]
+}

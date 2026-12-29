@@ -1,0 +1,67 @@
+{
+ "id": 2288,
+ "text": "But the Nautilus was still going southward. On the 30th of May, it passed in sight of Land’s End, between the extreme point of England and the Scilly Isles, which were left to starboard. If he wished to enter the Mauch he must go straight to the east. He did not do so.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "10",
+   269
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "mauch",
+  "southward",
+  "enter",
+  "isles"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   186
+  ],
+  [
+   186,
+   251
+  ],
+  [
+   251,
+   269
+  ]
+ ],
+ "center": [
+  43,
+  186
+ ],
+ "quote": " On the 30th of May, it passed in sight of Land’s End, between the extreme point of England and the Scilly Isles, which were left to starboard.",
+ "contrast": "But the Nautilus was still going southward.",
+ "previous": 0.7561562061309814,
+ "link": 2160,
+ "similarity": 0.7765,
+ "note": "延续上段，线索「But」。跨章 2160，共词 passed, between, land, nautilus。",
+ "ask": "结合「mauch」，行动改变了谁的处境？",
+ "interpretation": "五月三十日，鹦鹉螺号经过英伦最南端的兰德尽头，位于锡利群岛以西。此处为地理坐标点，明确标示其航行路径。作者强调“未转向东”，暗示其未按计划进入马赫港。该句明示时间、地点与航向选择，但未解释为何未转向，亦未说明“马赫港”具体位置或其战略意义，留下决策动机未解。",
+ "anchor": "On the 30th of May, it passed in sight of Land’s End, between the extr",
+ "offset": 44,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 190,
+  "total_tokens": 287,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未转向东",
+  "马赫港"
+ ]
+}

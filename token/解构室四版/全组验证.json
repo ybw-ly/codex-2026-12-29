@@ -1,0 +1,128 @@
+[
+  {
+    "case": "01_桃花源记",
+    "sha": "5a08ad709e349aaac0ddc2d015f3892bfa86543e93461c27f77d007d9df6efba",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "02_爱莲说",
+    "sha": "28ed1a0c883b3e5595b9e3d64162e11362dba3edff3de8ec24abdd713484972e",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "03_朱子治家格言",
+    "sha": "f4506d21be9ff85a02af6df0b9986fef00cb6fc92651c3600cfdb2290f249180",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "04_施法",
+    "sha": "34707d6b9c677d98d388c1fda041e36a649568f7fe8510e169abe9e31d572a62",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "04_施法\\头部改件",
+    "sha": "95fbd16bfef44cf74438e1a57e15999d84bd656de996b5792d573847cd5b499f",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "05_起坐",
+    "sha": "42b95405d2fd5b5c8a188ac80cfe9b6c6f22fba6d9a2ede131ebf4062e39ac12",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "05_起坐\\头部改件",
+    "sha": "ac0521119ee04bf91d93d1d82f743a02495aaaad9ff6cb37fb3ba926e32e6fd7",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "06_夹爪",
+    "sha": "809137098d8776e9506d5c66c2cd2ee5a27faaa871e15b2e31968fffe4ce0b19",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "07_去重",
+    "sha": "2df1cc4349fab6280ebaa65c95eabdcab4d786bf0153fc6bab034e17f2fad0a2",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "07_去重\\拟合",
+    "sha": "8bea26e72cc6ab440554cb8c7c6362cc50efe09b8c01317a918d614780d75cc3",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "08_分栏",
+    "sha": "2fb1f81808ed3713fd5e1064021ef76cc2bb886a24c77b9effca1321cc0bc25a",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "08_分栏\\拟合",
+    "sha": "323e489aa8017b84961746b3c3f4854b2d55a4350fcf3a99dd844e6bfd7fa48d",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "09_制表",
+    "sha": "2e30d8c7815affde9cbc65657e63178cecb97efde880b1263c47ae45b8065d61",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "09_制表\\拟合",
+    "sha": "0c274c0b13313ad9640dbdbcf81827440c6ac615f331c20aa528cdcc700d002d",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "10_线稿",
+    "sha": "6bb5f8bd6980415aedc591213356d35bdca3c5fceb4eff7b5b0312290dc5d32c",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "11_彩球",
+    "sha": "e4150d76d2a91d5dc34e593323c59ba39fa3eae020b903b02274f83eb6d196c8",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "12_红绿墙",
+    "sha": "fd448c5b0bb87e6b60a582117bba5ada3cf3d90940ada51c94c164b31d2d38b3",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "13_并排",
+    "sha": "7138fedfcba43323e5b6c8687e1144d772b27a847ac64729b36aa96c97c18921",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "14_平面运动",
+    "sha": "43b175bf15975e600d7b5238fe0cbc64d68b1ebf86519efadd81b07bff539d4d",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "15_三栏",
+    "sha": "8d3038cec746c6d07c5fde92416bd9bfa9fbfd59c843f3399162aa9b5c0f1f55",
+    "revision": 4,
+    "pins": 2
+  },
+  {
+    "case": "16_茶经",
+    "sha": "5158094cd22c1ab816a6a15f8f22d7f2812c943e6825420f4a17e9a5e8a89cdc",
+    "revision": 4,
+    "pins": 2
+  }
+]

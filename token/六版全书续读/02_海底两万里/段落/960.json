@@ -1,0 +1,58 @@
+{
+ "id": 960,
+ "text": "At dawn we set off. The boat, carried on by the waves that flowed to shore, reached the island in a few minutes.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "43",
+   112
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "dawn",
+  "flowed",
+  "reached",
+  "shore"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   112
+  ]
+ ],
+ "center": [
+  19,
+  112
+ ],
+ "quote": " The boat, carried on by the waves that flowed to shore, reached the island in a few minutes.",
+ "contrast": "At dawn we set off.",
+ "previous": 0.6450879573822021,
+ "link": 1026,
+ "similarity": 0.7399,
+ "note": "邻段对照。跨章 1026，共词 dawn, shore, island。",
+ "ask": "结合「dawn」，行动改变了谁的处境？",
+ "interpretation": "船被涌向岸边的波浪推动，几分钟内抵达岛屿。此句明示波浪是推动船只的动力，且行进迅速，暗示水流强劲或航程短。但未说明波浪方向是否与船行方向一致，也未解释为何“涌向岸边”却能将船推至岛屿——若岛屿在岸外，逻辑上需逆流或借力。原文未解决波浪如何同时推动船体并使其抵达岛屿的物理矛盾。",
+ "anchor": "The boat, carried on by the waves that flowed to shore, reached the is",
+ "offset": 20,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 143,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "涌向岸边"
+ ]
+}

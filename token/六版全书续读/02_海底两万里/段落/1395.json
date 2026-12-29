@@ -1,0 +1,63 @@
+{
+ "id": 1395,
+ "text": "The 6th of February, the Nautilus floated in sight of Aden, perched upon a promontory which a narrow isthmus joins to the mainland, a kind of inaccessible Gibraltar, the fortifications of which were rebuilt by the English after taking possession in 1839. I caught a glimpse of the octagon minarets of this town, which was at one time, according to the historian Edrisi, the richest commercial magazine on the coast.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "18",
+   415
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "mainland",
+  "edrisi",
+  "richest",
+  "aden"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   254
+  ],
+  [
+   254,
+   415
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The 6th of February, the Nautilus floated in sight of Aden, perched upon a promontory which a narrow isthmus joins to the mainland, a kind of inaccessible Gibraltar, the fortifications of which were rebuilt by the English after taking possession",
+ "contrast": " I caught a glimpse of the octagon minarets of this town, which was at one time, according to the historian Edrisi, the richest commercial magazine on the coast.",
+ "previous": 0.6367562413215637,
+ "link": 1465,
+ "similarity": 0.7461,
+ "note": "邻段对照。跨章 1465，共词 town, floated, coast, nautilus。",
+ "ask": "结合「mainland」，行动改变了谁的处境？",
+ "interpretation": "二月六日，鹦鹉螺号浮于阿丁港外，该港踞于狭窄陆桥连接的岬角，形如易守难攻的直布罗陀。此句明示时间、船名与地理位置，强调阿丁“高踞”之态，暗示其战略险要。后文提及英军1839年占领后重建防御，与“perched up”形成地理与历史呼应。未解问题：为何作者特选“perched up”而非“situated”等词？是否隐含对殖民统治的隐喻？",
+ "anchor": "The 6th of February, the Nautilus floated in sight of Aden, perched up",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 218,
+  "total_tokens": 344,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "高踞",
+  "situated"
+ ]
+}

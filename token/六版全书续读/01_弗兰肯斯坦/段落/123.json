@@ -1,0 +1,92 @@
+{
+ "id": 123,
+ "text": "I returned home, not disappointed, for I have said that I had long considered those authors useless whom the professor reprobated; but I returned, not at all the more inclined to recur to these studies in any shape. M. Krempe was a little squat man, with a gruff voice and a repulsive countenance; the teacher, therefore, did not prepossess me in favour of his pursuits. In rather a too philosophical and connected a strain, perhaps, I have given an account of the conclusions I had come to concerning them in my early years. As a child, I had not been content with the results promised by the modern professors of natural science. With a confusion of ideas only to be accounted for by my extreme youth, and my want of a guide on such matters, I had retrod the steps of knowledge along the paths of time, and exchanged the discoveries of recent inquirers for the dreams of forgotten alchymists. Besides, I had a contempt for the uses of modern natural philosophy. It was very different when the masters of the science sought immortality and power; such views, although futile, were grand: but now the scene was changed. The ambition of the inquirer seemed to limit itself to the annihilation of those visions on which my interest in science was chiefly founded. I was required to exchange chimeras of boundless grandeur for realities of little worth.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "14",
+   1350
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "modern",
+  "science",
+  "natural",
+  "inclined"
+ ],
+ "spans": [
+  [
+   0,
+   215
+  ],
+  [
+   215,
+   218
+  ],
+  [
+   218,
+   370
+  ],
+  [
+   370,
+   525
+  ],
+  [
+   525,
+   631
+  ],
+  [
+   631,
+   876
+  ],
+  [
+   876,
+   894
+  ],
+  [
+   894,
+   963
+  ],
+  [
+   963,
+   1119
+  ],
+  [
+   1119,
+   1261
+  ],
+  [
+   1261,
+   1350
+  ]
+ ],
+ "center": [
+  0,
+  215
+ ],
+ "quote": "I returned home, not disappointed, for I have said that I had long considered those authors useless whom the professor reprobated; but I returned, not at all the more inclined to recur to these studies in any shape.",
+ "contrast": " I was required to exchange chimeras of boundless grandeur for realities of little worth.",
+ "previous": 0.6103731393814087,
+ "link": 107,
+ "similarity": 0.7978,
+ "note": "邻段对照，线索「but」。跨章 107，共词 science, natural, studies, philosophy。",
+ "ask": "结合「modern」，转变之前的必要条件是什么？",
+ "interpretation": "作者归家后并未感到沮丧，因为他早前已明确表示，对教授所贬斥的那些作者并不重视。这一态度并非出于认同教授的评价，而是源于他自身早年对现代科学的失望。他年轻时曾因缺乏引导而误入歧途，转而崇拜古代炼金术士的幻想。此处“not disappointed”是明示情绪状态，但“long considered”暗示其立场早已形成，与后文对现代科学的批判形成因果呼应。未解问题：作者为何在明知教授不认同这些作者的情况下，仍选择不重拾相关研究？",
+ "anchor": "I returned home, not disappointed, for I have said that I had long con",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 129,
+  "prompt_tokens": 403,
+  "total_tokens": 532,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": 1827,
+ "text": "“Here we are, once more on land,” said Conseil.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "30",
+   47
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "once",
+  "land",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "“Here we are, once more on land,” said Conseil.",
+ "contrast": "",
+ "previous": 0.5295419096946716,
+ "link": 372,
+ "similarity": 0.7624,
+ "note": "邻段对照。跨章 372，共词 conseil。",
+ "ask": "结合「once」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil的这句话表明他们刚刚结束一段水下旅程，重新踏上陆地，语气中带点重复的感慨，暗示此前曾多次经历类似场景。此语是场景转换的标志，连接前文的水下状态与后文的陆地活动。它未解释为何“再次”上岸，也未说明Conseil情绪的深层原因，仅明示位置变化，但未交代动机或后续行动。",
+ "anchor": "“Here we are, once more on land,” said Conseil.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 128,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "再次"
+ ]
+}

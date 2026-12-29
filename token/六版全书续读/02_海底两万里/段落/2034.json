@@ -1,0 +1,56 @@
+{
+ "id": 2034,
+ "text": "“What is the matter?” said I, at once.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "4",
+   38
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "matter",
+  "once"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   38
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“What is the matter?”",
+ "contrast": " said I, at once.",
+ "previous": 0.43535149097442627,
+ "link": 1270,
+ "similarity": 0.699,
+ "note": "邻段对照。跨章 1270，向量相近，未命中共词。",
+ "ask": "结合「matter」，答复改变了先前哪项要求？",
+ "interpretation": "“what is the matter”是说话人即时回应他人异常状态的直接询问，体现其对当前情境的警觉与介入意图。该短语结构简洁，常用于打断或确认突发状况，此处“at once”强化其即时性，暗示说话人未加思索便作出反应。未说明对方具体异常，仅通过提问引导后续信息。问题在于：说话人如何判断对方状态异常？是否基于视觉、听觉或其他线索？",
+ "anchor": "“What is the matter?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 116,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what is the matter"
+ ]
+}

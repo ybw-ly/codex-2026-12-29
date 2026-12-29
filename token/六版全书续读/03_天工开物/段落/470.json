@@ -1,0 +1,49 @@
+{
+ "id": 470,
+ "text": "附：胡粉",
+ "chapter": "鉛",
+ "source": [
+  [
+   "OEBPS/6272271799654352539_25273-0-2.txt.html",
+   "id00470",
+   4
+  ]
+ ],
+ "heading": false,
+ "role": "史料事例",
+ "alternative": "定义分类",
+ "terms": [
+  "胡粉"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ]
+ ],
+ "center": [
+  0,
+  4
+ ],
+ "quote": "附：胡粉",
+ "contrast": "",
+ "previous": 0.35975411534309387,
+ "link": 525,
+ "similarity": 0.6004,
+ "note": "与上段关联较弱。跨章 525，共词 胡粉。",
+ "ask": "结合「胡粉」，记载来自亲历还是转述？",
+ "interpretation": "“附：胡粉”为文末附录标题，表明下文将补充说明胡粉这一物质。胡粉即铅粉，古人用以制化妆品或药剂，此处或为技术性补充。该短语与前文无直接论证关联，仅作资料附注。未说明胡粉具体用途或制法，亦未解释为何置于文末。其“附”字暗示非正文核心，但未交代附录内容与正文逻辑关系，读者仍不知其必要性。",
+ "anchor": "附：胡粉",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 109,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": 576,
+ "text": "Almost spent, as I was, by fatigue, and the dreadful suspense I endured for several hours, this sudden certainty of life rushed like a flood of warm joy to my heart, and tears gushed from my eyes.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "28",
+   196
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "gushed",
+  "suspense",
+  "certainty",
+  "flood"
+ ],
+ "spans": [
+  [
+   0,
+   196
+  ]
+ ],
+ "center": [
+  0,
+  196
+ ],
+ "quote": "Almost spent, as I was, by fatigue, and the dreadful suspense I endured for several hours, this sudden certainty of life rushed like a flood of warm joy to my heart, and tears gushed from my eyes.",
+ "contrast": "",
+ "previous": 0.5007094144821167,
+ "link": 296,
+ "similarity": 0.7117,
+ "note": "邻段对照。跨章 296，向量相近，未命中共词。",
+ "ask": "结合「gushed」，动机来自自述还是旁观推断？",
+ "interpretation": "作者因极度疲惫与漫长恐惧的煎熬而濒临崩溃，此时生命确认带来的狂喜如暖流般涌来，形成强烈情绪反差。短语“almost spent”与“dreadful suspense”共同构成生理与心理双重耗竭状态，为后文“warm joy”的爆发提供情感张力。未解问题：作者如何在如此极端状态下仍能瞬间感知“生命确证”？是否暗示其意识已接近崩溃边缘？",
+ "anchor": "Almost spent, as I was, by fatigue, and the dreadful suspense I endure",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 160,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "almost spent",
+  "生命确证"
+ ]
+}

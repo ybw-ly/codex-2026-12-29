@@ -1,0 +1,88 @@
+{
+ "id": 101,
+ "text": "CAPTAIN FARRAGUT WAS A good seaman, worthy of the frigate he commanded. His vessel and he were one. He was the soul of it. On the question of the cetacean there was no doubt in his mind, and he would not allow the existence of the animal to be disputed on board. He believed in it as certain good women believe in the leviathan—by faith, not by reason. The monster did exist, and he had sworn to rid the seas of it. He was a kind of Knight of Rhodes, a second Dieudonné de Gozon, going to meet the serpent which desolated the island. Either Captain Farragut would kill the narwhal, or the narwhal would kill the captain. There was no third course.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "3",
+   647
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "kill",
+  "farragut",
+  "narwhal",
+  "disputed"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ],
+  [
+   71,
+   99
+  ],
+  [
+   99,
+   122
+  ],
+  [
+   122,
+   262
+  ],
+  [
+   262,
+   352
+  ],
+  [
+   352,
+   415
+  ],
+  [
+   415,
+   533
+  ],
+  [
+   533,
+   620
+  ],
+  [
+   620,
+   647
+  ]
+ ],
+ "center": [
+  533,
+  620
+ ],
+ "quote": " Either Captain Farragut would kill the narwhal, or the narwhal would kill the captain.",
+ "contrast": " His vessel and he were one.",
+ "previous": 0.4821946322917938,
+ "link": 1935,
+ "similarity": 0.7791,
+ "note": "邻段对照。跨章 1935，共词 cetacean。",
+ "ask": "结合「kill」，动机来自自述还是旁观推断？",
+ "interpretation": "该句以排比式二元对立结构，强调法拉格特与独角鲸之间非生即死的宿命对抗。他视鲸为必须清除的威胁，其信念源于宗教般的信仰而非理性，故“杀死”或“被杀”是唯一结局。此结构强化了他作为决绝战士的形象，也暗示任务的不可逆性。但原文未说明：为何他不尝试驯服、研究或撤离，而必须以“杀死”为唯一选项？",
+ "anchor": "Either Captain Farragut would kill the narwhal, or the narwhal would k",
+ "offset": 534,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 281,
+  "total_tokens": 387,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "杀死",
+  "被杀",
+  "杀死"
+ ]
+}

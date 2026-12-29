@@ -1,0 +1,63 @@
+{
+ "id": 404,
+ "text": "Time was getting on, and we were fearfully hungry; and this time the steward did not appear. It was rather too long to leave us, if they really had good intentions toward us. Ned Land, tormented by the cravings of hunger, got still more angry; and notwithstanding his promise, I dreaded an explosion when he found himself with one of the crew.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "23",
+   343
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "angry",
+  "fearfully",
+  "intentions",
+  "dreaded"
+ ],
+ "spans": [
+  [
+   0,
+   92
+  ],
+  [
+   92,
+   174
+  ],
+  [
+   174,
+   343
+  ]
+ ],
+ "center": [
+  0,
+  92
+ ],
+ "quote": "Time was getting on, and we were fearfully hungry; and this time the steward did not appear.",
+ "contrast": " It was rather too long to leave us, if they really had good intentions toward us.",
+ "previous": 0.5326734781265259,
+ "link": 2342,
+ "similarity": 0.7209,
+ "note": "邻段对照，线索「if」。跨章 2342，共词 land。",
+ "ask": "结合「angry」，动机来自自述还是旁观推断？",
+ "interpretation": "时间已晚，我们极度饥饿，而这次管家竟未出现。此句点明环境紧迫与生理需求的矛盾，暗示团队对管家缺席的担忧。饥饿加剧了尼德·兰的怒气，为后续冲突埋下伏笔。但原文未说明管家为何缺席，也未解释“好意”是否真实，仅从“太久了”推断其可能有隐情，属推测。",
+ "anchor": "Time was getting on, and we were fearfully hungry; and this time the s",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 191,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "好意",
+  "太久了"
+ ]
+}

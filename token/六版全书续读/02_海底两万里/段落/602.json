@@ -1,0 +1,54 @@
+{
+ "id": 602,
+ "text": "“Then the cost of this vessel is great?”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "41",
+   40
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "cost",
+  "vessel",
+  "great"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ]
+ ],
+ "center": [
+  0,
+  40
+ ],
+ "quote": "“Then the cost of this vessel is great?”",
+ "contrast": "",
+ "previous": 0.3374837040901184,
+ "link": 2328,
+ "similarity": 0.6801,
+ "note": "与上段关联较弱。跨章 2328，共词 vessel。",
+ "ask": "结合「cost」，答复改变了先前哪项要求？",
+ "interpretation": "该句为对话中一方对前文提及的“船”或“器物”成本的确认性提问，语气略带惊讶或质疑。它承接上文可能关于船体材料、建造工艺或用途的描述，暗示成本超预期。短语“vessel”在此泛指容器或船只，非特指某类器物。未明确成本数值或对比基准，故“great”属主观判断。原文未解释“为何认为贵”，亦未说明成本是否合理或是否可接受。",
+ "anchor": "“Then the cost of this vessel is great?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 121,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "器物",
+  "为何认为贵"
+ ]
+}

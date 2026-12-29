@@ -1,0 +1,88 @@
+{
+ "id": 567,
+ "text": "All was again silent; but his words rung in my ears. I burned with rage to pursue the murderer of my peace and precipitate him into the ocean. I walked up and down my room hastily and perturbed, while my imagination conjured up a thousand images to torment and sting me. Why had I not followed him, and closed with him in mortal strife? But I had suffered him to depart, and he had directed his course towards the main land. I shuddered to think who might be the next victim sacrificed to his insatiate revenge. And then I thought again of his words—“I will be with you on your wedding-night.” That then was the period fixed for the fulfillment of my destiny. In that hour I should die, and at once satisfy and extinguish his malice. The prospect did not move me to fear; yet when I thought of my beloved Elizabeth,—of her tears and endless sorrow, when she should find her lover so barbarously snatched from her,—tears, the first I had shed for many months, streamed from my eyes, and I resolved not to fall before my enemy without a bitter struggle.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "19",
+   1051
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "precipitate",
+  "conjured",
+  "main",
+  "sacrificed"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   142
+  ],
+  [
+   142,
+   270
+  ],
+  [
+   270,
+   336
+  ],
+  [
+   336,
+   424
+  ],
+  [
+   424,
+   511
+  ],
+  [
+   511,
+   659
+  ],
+  [
+   659,
+   733
+  ],
+  [
+   733,
+   978
+  ],
+  [
+   978,
+   1051
+  ]
+ ],
+ "center": [
+  52,
+  142
+ ],
+ "quote": " I burned with rage to pursue the murderer of my peace and precipitate him into the ocean.",
+ "contrast": "All was again silent; but his words rung in my ears.",
+ "previous": 0.662481427192688,
+ "link": 287,
+ "similarity": 0.8215,
+ "note": "延续上段，线索「but」。跨章 287，共词 extinguish, malice, thought, revenge。",
+ "ask": "结合「precipitate」，动机来自自述还是旁观推断？",
+ "interpretation": "我因愤怒而渴望追捕那个破坏我安宁的凶手，并将其投入大海。此句明示“我”情绪激烈，欲以暴力终结仇敌，体现“murderer of my peace”与“precipitate”的直接关联——前者是动机，后者是手段。但原文未说明“我”为何未立即行动，也未解释“precipitate”是否指实际投海，还是象征性毁灭。此矛盾尚未解决。",
+ "anchor": "I burned with rage to pursue the murderer of my peace and precipitate ",
+ "offset": 53,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 350,
+  "total_tokens": 448,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

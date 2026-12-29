@@ -1,0 +1,82 @@
+{
+ "id": 698,
+ "text": "“It is to use the Rouquayrol apparatus, invented by two of your own countrymen, which I have brought to perfection for my own use, and which will allow you to risk yourself under these new physiological conditions, without any organ whatever suffering. It consists of a reservoir of thick iron plates, in which I store the air under a pressure of fifty atmospheres. This reservoir is fixed on the back by means of braces, like a soldier’s knapsack. Its upper part forms a box in which the air is kept by means of a bellows, and therefore cannot escape unless at its normal tension. In the Rouquayrol apparatus such as we use, two India-rubber pipes leave this box and join a sort of tent which holds the nose and mouth; one is to introduce fresh air, the other to let out the foul, and the tongue closes one or the other according to the wants of the respirator. But I, in encountering great pressures at the bottom of the sea, was obliged to shut my head, like that of a diver, in a ball of copper, and it is to this ball of copper that the two pipes, the inspirator and the expirator, open.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "51",
+   1093
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "ball",
+  "rouquayrol",
+  "pipes",
+  "reservoir"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   252
+  ],
+  [
+   252,
+   365
+  ],
+  [
+   365,
+   448
+  ],
+  [
+   448,
+   581
+  ],
+  [
+   581,
+   826
+  ],
+  [
+   826,
+   862
+  ],
+  [
+   862,
+   1093
+  ]
+ ],
+ "center": [
+  862,
+  1093
+ ],
+ "quote": " But I, in encountering great pressures at the bottom of the sea, was obliged to shut my head, like that of a diver, in a ball of copper, and it is to this ball of copper that the two pipes, the inspirator and the expirator, open.”",
+ "contrast": " Its upper part forms a box in which the air is kept by means of a bellows, and therefore cannot escape unless at its normal tension.",
+ "previous": 0.3471774160861969,
+ "link": 735,
+ "similarity": 0.7303,
+ "note": "与上段关联较弱，线索「therefore」。跨章 735，共词 rouquayrol, copper, apparatus, upper。",
+ "ask": "结合「ball」，动机来自自述还是旁观推断？",
+ "interpretation": "该句说明说话者在深海高压环境下，为防止压力损伤，不得不将头部置于铜制球体中，以替代原装置的开放式呼吸结构。此设计使呼吸管必须接入铜球，从而实现密封呼吸。该短语与前文“Rouquayrol装置”形成对比，强调其原始版本不适用于极端压力环境。未解决的问题：为何铜球未被更早设计或改进？是否因材料限制或当时认知不足？",
+ "anchor": "But I, in encountering great pressures at the bottom of the sea, was o",
+ "offset": 863,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 362,
+  "total_tokens": 465,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Rouquayrol装置"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": 650,
+ "text": "“You well know, Victor, that our union had been the favourite plan of your parents ever since our infancy. We were told this when young, and taught to look forward to it as an event that would certainly take place. We were affectionate playfellows during childhood, and, I believe, dear and valued friends to one another as we grew older. But as brother and sister often entertain a lively affection towards each other without desiring a more intimate union, may not such also be our case? Tell me, dearest Victor. Answer me, I conjure you, by our mutual happiness, with simple truth—Do you not love another?",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "15",
+   608
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "union",
+  "victor",
+  "desiring",
+  "valued"
+ ],
+ "spans": [
+  [
+   0,
+   106
+  ],
+  [
+   106,
+   214
+  ],
+  [
+   214,
+   338
+  ],
+  [
+   338,
+   489
+  ],
+  [
+   489,
+   514
+  ],
+  [
+   514,
+   608
+  ]
+ ],
+ "center": [
+  0,
+  106
+ ],
+ "quote": "“You well know, Victor, that our union had been the favourite plan of your parents ever since our infancy.",
+ "contrast": " But as brother and sister often entertain a lively affection towards each other without desiring a more intimate union, may not such also be our case?",
+ "previous": 0.5499317049980164,
+ "link": 506,
+ "similarity": 0.7518,
+ "note": "邻段对照，线索「But」。跨章 506，共词 victor, conjure, tell, answer。",
+ "ask": "结合「union」，答复改变了先前哪项要求？",
+ "interpretation": "该短语表明说话者（即克莱尔）认为维克多早已知晓两人自幼被安排结合的计划，此计划由父母早年设定，且双方曾被教导视其为必然发生之事。这与后文“我们曾是亲密玩伴”形成对比，暗示情感并非完全由理性或安排驱动。但未说明维克多是否曾质疑此计划，亦未明确克莱尔是否在暗示其感情已变。原文未解决的核心问题是：维克多是否真正认同此计划，或是否已因情感变化而拒绝它。",
+ "anchor": "“You well know, Victor, that our union had been the favourite plan of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 247,
+  "total_tokens": 369,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们曾是亲密玩伴"
+ ]
+}

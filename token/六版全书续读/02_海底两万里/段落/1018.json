@@ -1,0 +1,52 @@
+{
+ "id": 1018,
+ "text": "“Savages.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "20",
+   10
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "savages"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ]
+ ],
+ "center": [
+  0,
+  10
+ ],
+ "quote": "“Savages.”",
+ "contrast": "",
+ "previous": 0.4617401659488678,
+ "link": 822,
+ "similarity": 0.6209,
+ "note": "邻段对照。跨章 822，向量相近，未命中共词。",
+ "ask": "结合「savages」，观察者看不到什么？",
+ "interpretation": "“Savages.” 是一个带有强烈贬义的标签，用于指代被殖民者或征服者视为野蛮、未开化的群体。该词在语境中常作为权力话语的工具，强化征服者的优越感，同时贬低被征服者的文化与行为。它与其他细节如“文明”“秩序”形成对比，暗示价值判断的不平等。但原文未解释为何特定群体被如此定义，也未说明该词在不同语境中的演变或接受度。",
+ "anchor": "“Savages.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 110,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "文明",
+  "秩序"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 1905,
+ "text": "“Ah!” exclaimed the Canadian, whose eyes had never left the ocean. “They are coming nearer; they are in the same water as the Nautilus!”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "43",
+   136
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "nearer",
+  "coming",
+  "exclaimed",
+  "left"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   66
+  ],
+  [
+   66,
+   136
+  ]
+ ],
+ "center": [
+  5,
+  66
+ ],
+ "quote": " exclaimed the Canadian, whose eyes had never left the ocean.",
+ "contrast": " “They are coming nearer; they are in the same water as the Nautilus!”",
+ "previous": 0.5145213007926941,
+ "link": 1055,
+ "similarity": 0.7911,
+ "note": "邻段对照。跨章 1055，向量相近，未命中共词。",
+ "ask": "结合「nearer」，答复改变了先前哪项要求？",
+ "interpretation": "加拿大人突然惊呼，目光始终未离海洋，表明他持续观察并捕捉到关键变化——远处船只正逼近并进入鹦鹉螺号所在水域。此短语强调其专注与即时反应，凸显其作为目击者的角色。未说明他为何如此激动，也未解释船只是否构成威胁或机遇，这一情绪反应的动机仍属原文未解之谜。",
+ "anchor": "exclaimed the Canadian, whose eyes had never left the ocean.",
+ "offset": 6,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 146,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

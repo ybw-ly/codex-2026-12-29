@@ -1,0 +1,56 @@
+{
+ "id": 1930,
+ "text": "“Well, Master Land?” said he.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "68",
+   29
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "master",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   29
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“Well, Master Land?”",
+ "contrast": " said he.",
+ "previous": 0.4425150454044342,
+ "link": 1746,
+ "similarity": 0.8028,
+ "note": "邻段对照。跨章 1746，向量相近，未命中共词。",
+ "ask": "结合「master」，答复改变了先前哪项要求？",
+ "interpretation": "“well”在此处为语气词，用于缓和提问语气，暗示说话人对“Master Land”有某种期待或试探性态度。该短语直接引出对话，表明说话人正转向对方，可能预示后续提问或互动。其结构“Master Land?”暗示称呼中带有尊称或特定关系，但未明确该称呼是否正式或是否被对方认可。原文未说明“Master Land”是否为真实身份或临时称呼，亦未解释为何此刻突然提及。",
+ "anchor": "“Well, Master Land?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 113,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "well"
+ ]
+}

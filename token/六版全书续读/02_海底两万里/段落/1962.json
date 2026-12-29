@@ -1,0 +1,52 @@
+{
+ "id": 1962,
+ "text": "“Just so, sir—just so,” I replied, getting animated.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "27",
+   52
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "animated",
+  "just",
+  "getting",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ]
+ ],
+ "center": [
+  0,
+  52
+ ],
+ "quote": "“Just so, sir—just so,” I replied, getting animated.",
+ "contrast": "",
+ "previous": 0.17951029539108276,
+ "link": 572,
+ "similarity": 0.6976,
+ "note": "与上段关联较弱。跨章 572，共词 just。",
+ "ask": "结合「animated」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明说话者在确认对方观点后情绪激动，用重复“just so”强化认同，同时“getting animated”暗示他即将展开更热烈的回应。短语中的“sir”显示对对方的尊重，而“just so”结构则体现口语中强调的语气。未解决的问题：为何他如此激动？是否与后续内容相关？",
+ "anchor": "“Just so, sir—just so,” I replied, getting animated.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 130,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

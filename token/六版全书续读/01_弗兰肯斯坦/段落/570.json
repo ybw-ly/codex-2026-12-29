@@ -1,0 +1,75 @@
+{
+ "id": 570,
+ "text": "The sun had far descended, and I still sat on the shore, satisfying my appetite, which had become ravenous, with an oaten cake, when I saw a fishing-boat land close to me, and one of the men brought me a packet; it contained letters from Geneva, and one from Clerval, entreating me to join him. He said that he was wearing away his time fruitlessly where he was; that letters from the friends he had formed in London desired his return to complete the negotiation they had entered into for his Indian enterprise. He could not any longer delay his departure; but as his journey to London might be followed, even sooner than he now conjectured, by his longer voyage, he entreated me to bestow as much of my society on him as I could spare. He besought me, therefore, to leave my solitary isle, and to meet him at Perth, that we might proceed southwards together. This letter in a degree recalled me to life, and I determined to quit my island at the expiration of two days.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "22",
+   971
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "london",
+  "letters",
+  "longer",
+  "entreating"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   294
+  ],
+  [
+   294,
+   512
+  ],
+  [
+   512,
+   737
+  ],
+  [
+   737,
+   860
+  ],
+  [
+   860,
+   971
+  ]
+ ],
+ "center": [
+  860,
+  971
+ ],
+ "quote": " This letter in a degree recalled me to life, and I determined to quit my island at the expiration of two days.",
+ "contrast": " He could not any longer delay his departure; but as his journey to London might be followed, even sooner than he now conjectured, by his longer voyage, he entreated me to bestow as much of my society on him as I could spare.",
+ "previous": 0.5881015658378601,
+ "link": 754,
+ "similarity": 0.7703,
+ "note": "邻段对照，线索「but」。跨章 754，共词 voyage, letter, entered, therefore。",
+ "ask": "结合「london」，答复改变了先前哪项要求？",
+ "interpretation": "这封信在一定程度上唤醒了我沉寂的心，促使我决定离开孤岛。信中克莱尔的恳求与对未来的期待，打破了我此前的孤寂状态，使“我”从麻木中重新获得行动意愿。但原文未说明“唤醒”的具体心理机制——是情感共鸣？还是对责任的重新认知？这种“程度”的唤醒是否足以支撑“我”在两天内做出如此决断？",
+ "anchor": "This letter in a degree recalled me to life, and I determined to quit ",
+ "offset": 861,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 332,
+  "total_tokens": 426,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "唤醒",
+  "程度"
+ ]
+}

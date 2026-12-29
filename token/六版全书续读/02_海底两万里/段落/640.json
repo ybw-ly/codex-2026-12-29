@@ -1,0 +1,74 @@
+{
+ "id": 640,
+ "text": "We know the transparency of the sea, and that its clearness is far beyond that of rock water. The mineral and organic substances which it holds in suspension heighten its transparency. In certain parts of the ocean at the Antilles, under seventy-five fathoms of water, can be seen with surprising clearness a bed of sand. The penetrating power of the solar rays does not seem to cease for a depth of one hundred and fifty fathoms. But in this middle fluid traveled over by the Nautilus the electric brightness was produced even in the bosom of the waves. It was no longer luminous water, but liquid light.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "32",
+   605
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "clearness",
+  "transparency",
+  "fathoms",
+  "holds"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   184
+  ],
+  [
+   184,
+   321
+  ],
+  [
+   321,
+   430
+  ],
+  [
+   430,
+   554
+  ],
+  [
+   554,
+   605
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "We know the transparency of the sea, and that its clearness is far beyond that of rock water.",
+ "contrast": " But in this middle fluid traveled over by the Nautilus the electric brightness was produced even in the bosom of the waves.",
+ "previous": 0.7770319581031799,
+ "link": 740,
+ "similarity": 0.8342,
+ "note": "延续上段，线索「But」。跨章 740，共词 solar, water, beyond, sand。",
+ "ask": "结合「clearness」，观察者看不到什么？",
+ "interpretation": "该段落开篇明示人类对海水透明度的认知，强调其远超淡水。后文通过安的列斯群岛深海可见沙床、阳光穿透至150英寻等实例，佐证海水透明度之高。短语“far beyond that of rock water”与后文“mineral and organic substances...heighten its transparency”形成因果：悬浮物反而增强透明，实为反常识现象。未解问题：为何悬浮物不散射光线，反而提升能见度？此属物理机制未明。",
+ "anchor": "We know the transparency of the sea, and that its clearness is far bey",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 245,
+  "total_tokens": 364,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "mineral and organic substances...heighten its transparency"
+ ]
+}

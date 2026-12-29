@@ -1,0 +1,51 @@
+{
+ "id": 2071,
+ "text": "“But what is the matter, my boy?”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "41",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "matter"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  33
+ ],
+ "quote": "“But what is the matter, my boy?”",
+ "contrast": "",
+ "previous": 0.35613226890563965,
+ "link": 1034,
+ "similarity": 0.6562,
+ "note": "与上段关联较弱，线索「But」。跨章 1034，共词 matter。",
+ "ask": "结合「matter」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对年轻男性角色的直接询问，语气带关切或惊讶，暗示对方可能遭遇了某种突发状况或情绪波动。短语中的“my boy”体现亲密或权威关系，可能用于安抚或引导对方开口。该句未说明具体事件，仅设下对话情境，后续需由对方回应展开情节。原文未解决“为何说话者如此关切”这一动机问题。",
+ "anchor": "“But what is the matter, my boy?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 119,
+  "total_tokens": 206,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何说话者如此关切"
+ ]
+}

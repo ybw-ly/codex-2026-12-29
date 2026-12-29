@@ -1,0 +1,62 @@
+{
+ "id": 111,
+ "text": "WHEN I HAD ATTAINED the age of seventeen, my parents resolved that I should become a student at the university of Ingolstadt I had hitherto attended the schools of Geneva; but my father thought it necessary, for the completion of my education, that I should be made acquainted with other customs than those of my native country. My departure was therefore fixed at an early date; but before the day resolved upon could arrive, the first misfortune of my life occurred—an omen, as it were, of my future misery.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "2",
+   509
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "schools",
+  "customs",
+  "resolved",
+  "student"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   328
+  ],
+  [
+   328,
+   509
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "WHEN I HAD ATTAINED the age of seventeen, my parents resolved that I should become a student at the university of Ingolstadt I had hitherto attended the schools of Geneva; but my father thought it necessary, for the completion of my education, t",
+ "contrast": " My departure was therefore fixed at an early date; but before the day resolved upon could arrive, the first misfortune of my life occurred—an omen, as it were, of my future misery.",
+ "previous": 0.42941564321517944,
+ "link": 454,
+ "similarity": 0.7221,
+ "note": "邻段对照，线索「but」。跨章 454，共词 resolved, native, geneva, country。",
+ "ask": "结合「schools」，行动改变了谁的处境？",
+ "interpretation": "十七岁那年，我父母决定让我进入因戈尔施塔特大学深造。此前我曾在日内瓦求学，父亲认为我需接触异国文化以完善教育。此决定为后续离家埋下伏笔，也暗示家庭对学术与身份的重视。但“十七岁”这一年龄点尚未解释为何此时选择迁移，也未说明父母是否曾讨论过其他选项。原文未解答：为何父亲坚持此决定，而非更早或更晚？",
+ "anchor": "WHEN I HAD ATTAINED the age of seventeen, my parents resolved that I s",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 227,
+  "total_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "十七岁"
+ ]
+}

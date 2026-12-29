@@ -1,0 +1,53 @@
+{
+ "id": 734,
+ "text": "“You shall see.”",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "18",
+   16
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   16
+  ]
+ ],
+ "center": [
+  0,
+  16
+ ],
+ "quote": "“You shall see.”",
+ "contrast": "",
+ "previous": 0.4192593991756439,
+ "link": 1097,
+ "similarity": 0.7553,
+ "note": "邻段对照。跨章 1097，向量相近，未命中共词。",
+ "ask": "结合「“You shall see.”」，观察者看不到什么？",
+ "interpretation": "“你将看到”是作者在关键时刻的断言，暗示后续将有视觉或认知上的揭示。它与前文铺垫的悬念形成呼应，强化读者期待。该短语具有承诺性质，但未说明“看到”的具体内容或时间点，也未交代“看到”是否必然发生。其语气坚定，却未提供执行路径或条件，留下“如何看到”“何时看到”的未解疑问。",
+ "anchor": "“You shall see.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 108,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你将看到",
+  "看到",
+  "看到",
+  "如何看到",
+  "何时看到"
+ ]
+}

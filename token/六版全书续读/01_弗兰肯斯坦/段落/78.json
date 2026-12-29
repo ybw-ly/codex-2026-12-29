@@ -1,0 +1,62 @@
+{
+ "id": 78,
+ "text": "You may easily imagine that I was much gratified by the offered communication; yet I could not endure that he should renew his grief by a recital of his misfortunes. I felt the greatest eagerness to hear the promised narrative, partly from curiosity, and partly from a strong desire to ameliorate his fate, if it were in my power. I expressed these feelings in my answer.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "85",
+   371
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "partly",
+  "gratified",
+  "offered",
+  "communication"
+ ],
+ "spans": [
+  [
+   0,
+   165
+  ],
+  [
+   165,
+   330
+  ],
+  [
+   330,
+   371
+  ]
+ ],
+ "center": [
+  0,
+  165
+ ],
+ "quote": "You may easily imagine that I was much gratified by the offered communication; yet I could not endure that he should renew his grief by a recital of his misfortunes.",
+ "contrast": " I felt the greatest eagerness to hear the promised narrative, partly from curiosity, and partly from a strong desire to ameliorate his fate, if it were in my power.",
+ "previous": 0.6695639491081238,
+ "link": 641,
+ "similarity": 0.7514,
+ "note": "延续上段，线索「yet」。跨章 641，共词 desire。",
+ "ask": "结合「partly」，答复改变了先前哪项要求？",
+ "interpretation": "作者因对方主动提供沟通机会而感到欣慰，这是明示情绪。这种欣慰与后文“不愿对方重述悲惨遭遇”形成对比，暗示作者虽感激但更重视对方情绪状态。欣慰源于对方的善意举动，而非内容本身。未解决的问题：作者为何在表达感激的同时，又拒绝对方倾诉？这是否与作者性格或当时情境有关？",
+ "anchor": "You may easily imagine that I was much gratified by the offered commun",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 195,
+  "total_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不愿对方重述悲惨遭遇"
+ ]
+}

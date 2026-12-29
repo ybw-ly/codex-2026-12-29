@@ -1,0 +1,70 @@
+{
+ "id": 349,
+ "text": "“I had admired the perfect forms of my cottagers—their grace, beauty, and delicate complexions: but how was I terrified when I viewed myself in a transparent pool! At first I started back, unable to believe that it was indeed I who was reflected in the mirror; and when I became fully convinced that I was in reality the monster that I am, I was filled with the bitterest sensations of despondence and mortification. Alas! I did not yet entirely know the fatal effects of this miserable deformity.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "14",
+   497
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "delicate",
+  "terrified",
+  "pool",
+  "despondence"
+ ],
+ "spans": [
+  [
+   0,
+   163
+  ],
+  [
+   163,
+   408
+  ],
+  [
+   408,
+   416
+  ],
+  [
+   416,
+   422
+  ],
+  [
+   422,
+   497
+  ]
+ ],
+ "center": [
+  0,
+  163
+ ],
+ "quote": "“I had admired the perfect forms of my cottagers—their grace, beauty, and delicate complexions: but how was I terrified when I viewed myself in a transparent pool!",
+ "contrast": " Alas!",
+ "previous": 0.68131023645401,
+ "link": 408,
+ "similarity": 0.7785,
+ "note": "延续上段，线索「but」。跨章 408，共词 monster。",
+ "ask": "结合「delicate」，观察者看不到什么？",
+ "interpretation": "作者曾赞美乡邻的体态优雅、容貌美丽，这构成他早期对“美”的认知基准。对比之下，镜中倒影的恐怖突显其自我认知的崩塌，形成强烈反差。此句明示作者曾有审美标准，但未说明为何他未早察觉自身异变，也未解释“完美”如何具体影响其心理预期。原文未解答：为何“美”的参照物未提前预警其变形？",
+ "anchor": "“I had admired the perfect forms of my cottagers—their grace, beauty, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 224,
+  "total_tokens": 323,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "完美"
+ ]
+}

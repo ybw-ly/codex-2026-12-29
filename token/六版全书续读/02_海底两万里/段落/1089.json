@@ -1,0 +1,56 @@
+{
+ "id": 1089,
+ "text": "“The Papuans?” answered Captain Nemo, slightly shrugging his shoulders.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "91",
+   71
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "shrugging",
+  "papuans",
+  "shoulders",
+  "slightly"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   71
+  ]
+ ],
+ "center": [
+  14,
+  71
+ ],
+ "quote": " answered Captain Nemo, slightly shrugging his shoulders.",
+ "contrast": "“The Papuans?”",
+ "previous": 0.7160176634788513,
+ "link": 1264,
+ "similarity": 0.773,
+ "note": "延续上段。跨章 1264，共词 nemo。",
+ "ask": "结合「shrugging」，答复改变了先前哪项要求？",
+ "interpretation": "这句话中，Captain Nemo 以轻微耸肩的姿态回应“Papuans?”，表明他对这一提问持轻蔑或漠不关心的态度。耸肩动作强化了他言语中的疏离感，暗示他视该问题为无足轻重或不值得认真对待。此细节与前文提问形成语义张力，凸显角色间认知或立场差异。但原文未说明他为何如此反应，也未解释“Papuans”在上下文中的具体指涉。",
+ "anchor": "answered Captain Nemo, slightly shrugging his shoulders.",
+ "offset": 15,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 127,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

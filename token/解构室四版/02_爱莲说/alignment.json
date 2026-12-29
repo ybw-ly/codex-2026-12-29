@@ -1,0 +1,26 @@
+{
+  "key": "34a4ce61b2c91f99cfe4c6753cd906ed2b5e92bcf870eb94b045d7fb5be3e944",
+  "method": "本机 18237 · Qwen3 Embedding · 余弦最近句，只用于回查",
+  "links": [
+    {
+      "id": 1,
+      "match": "水陆草木之花，可爱者甚蕃。",
+      "begin": 0,
+      "score": 0.5706,
+      "mechanism": "予独爱莲之出淤泥而不染，濯清涟而不妖，中通外直，不蔓不枝，香远益清，亭亭净植，可远观而不可亵玩焉。",
+      "at": 33,
+      "related": 2,
+      "cosine": 0.6587
+    },
+    {
+      "id": 2,
+      "match": "予谓菊，花之隐逸者也。",
+      "begin": 0,
+      "score": 0.7289,
+      "mechanism": "莲，花之君子者也。",
+      "at": 21,
+      "related": 1,
+      "cosine": 0.6587
+    }
+  ]
+}

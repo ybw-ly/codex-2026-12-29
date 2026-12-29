@@ -1,0 +1,60 @@
+{
+ "id": 217,
+ "text": "The Abraham Lincoln, propelled by her powerful screw, went straight at the animal. The latter allowed it to come within half a cable’s length; then, as if disdaining to dive, it took a little turn, and stopped a short distance off.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "42",
+   231
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "propelled",
+  "dive",
+  "latter",
+  "cable"
+ ],
+ "spans": [
+  [
+   0,
+   82
+  ],
+  [
+   82,
+   231
+  ]
+ ],
+ "center": [
+  0,
+  82
+ ],
+ "quote": "The Abraham Lincoln, propelled by her powerful screw, went straight at the animal.",
+ "contrast": " The latter allowed it to come within half a cable’s length; then, as if disdaining to dive, it took a little turn, and stopped a short distance off.",
+ "previous": 0.5258104801177979,
+ "link": 87,
+ "similarity": 0.7781,
+ "note": "邻段对照，线索「if」。跨章 87，共词 abraham, lincoln。",
+ "ask": "结合「propelled」，转变之前的必要条件是什么？",
+ "interpretation": "“the Abraham Lincoln, propelled by her powerful screw, went straight at” 描述了这艘船依靠螺旋桨动力，以直线姿态主动向目标逼近。此句强调动力来源（螺旋桨）与运动方式（直冲），暗示其攻击性或主动性。与后文“动物”（鲸）的回避行为形成对比，凸显船与动物间力量与意图的张力。未解决的问题：为何选择“直冲”而非迂回？是否因船速或战术考量？",
+ "anchor": "The Abraham Lincoln, propelled by her powerful screw, went straight at",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 165,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Abraham Lincoln, propelled by her powerful screw, went straight at",
+  "动物",
+  "直冲"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": 673,
+ "text": "“A hunt!” exclaimed Ned.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "26",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "hunt",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   24
+  ]
+ ],
+ "center": [
+  9,
+  24
+ ],
+ "quote": " exclaimed Ned.",
+ "contrast": "“A hunt!”",
+ "previous": 0.43966105580329895,
+ "link": 132,
+ "similarity": 0.8462,
+ "note": "邻段对照。跨章 132，共词 exclaimed。",
+ "ask": "结合「hunt」，答复改变了先前哪项要求？",
+ "interpretation": "Ned突然喊出“A hunt!”，表明他情绪激动或反应迅速，此句以“exclaimed Ned.”收尾，强调动作由他主动发出，非旁白或他人引述。该短语凸显其即时性与情绪强度，暗示场景中可能有突发刺激或行动号召。但原文未说明他为何如此反应，也未交代“hunt”的具体对象或背景，使读者无法判断其动机或后果。",
+ "anchor": "exclaimed Ned.",
+ "offset": 10,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 110,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

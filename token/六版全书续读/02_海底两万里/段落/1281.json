@@ -1,0 +1,56 @@
+{
+ "id": 1281,
+ "text": "“Branch of molluska,” said Conseil, “class of acephali, order of testacea.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "32",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "testacea",
+  "molluska",
+  "acephali",
+  "branch"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "“Branch of molluska,” said Conseil, “class of acephali, order of testacea.”",
+ "contrast": "",
+ "previous": 0.4710988998413086,
+ "link": 1372,
+ "similarity": 0.6931,
+ "note": "邻段对照。跨章 1372，共词 class, order, conseil。",
+ "ask": "结合「testacea」，转变之前的必要条件是什么？",
+ "interpretation": "康塞尔指出软体动物门下的一个分类层级，明确“无头类”和“有壳类”的归属，体现当时生物分类学的层级结构。他用“branch”“class”“order”等术语，显示分类体系的严谨性，但“testacea”属古语，现代已不常用，暗示分类法的时滞性。原文未解释为何他如此精确分类，也未说明此分类是否仍被沿用。",
+ "anchor": "“Branch of molluska,” said Conseil, “class of acephali, order of testa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 145,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无头类",
+  "有壳类",
+  "branch"
+ ]
+}

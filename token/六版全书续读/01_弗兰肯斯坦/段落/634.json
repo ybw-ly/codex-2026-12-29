@@ -1,0 +1,72 @@
+{
+ "id": 634,
+ "text": "Yet one duty remained to me, the recollection of which finally triumphed over my selfish despair. It was necessary that I should return without delay to Geneva, there to watch over the lives of those I so fondly loved; and to lie in wait for the murderer, that if any chance led me to the place of his concealment, or if he dared again to blast me by his presence, I might, with unfailing aim, put an end to the existence of the monstrous image which I had endued with the mockery of a soul still more monstrous. My father still desired to delay our departure, fearful that I could not sustain the fatigues of a journey: for I was a shattered wreck—the shadow of a human being. My strength was gone. I was a mere skeleton; and fever night and day preyed upon my wasted frame.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "48",
+   775
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "monstrous",
+  "delay",
+  "finally",
+  "triumphed"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ],
+  [
+   97,
+   342
+  ],
+  [
+   342,
+   512
+  ],
+  [
+   512,
+   677
+  ],
+  [
+   677,
+   699
+  ],
+  [
+   699,
+   775
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "Yet one duty remained to me, the recollection of which finally triumphed over my selfish despair.",
+ "contrast": " I was a mere skeleton; and fever night and day preyed upon my wasted frame.",
+ "previous": 0.7497590184211731,
+ "link": 500,
+ "similarity": 0.8331,
+ "note": "延续上段，线索「Yet」。跨章 500，共词 delay, geneva, return, place。",
+ "ask": "结合「monstrous」，动机来自自述还是旁观推断？",
+ "interpretation": "尽管身体已如枯骨、高烧日夜折磨，但“我”仍被一项责任所驱使——必须立即返回日内瓦，守护所爱之人，并伺机猎杀凶手。这一责任最终压倒了“我”的自私绝望，成为行动的唯一动力。它与“我”对复仇的执念直接相连，也与父亲担忧“我”无法承受旅途形成对比。原文未解决的问题是：为何“我”在如此虚弱状态下仍坚持此行？是否另有未言明的动机？",
+ "anchor": "Yet one duty remained to me, the recollection of which finally triumph",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 287,
+  "total_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

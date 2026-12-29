@@ -1,0 +1,56 @@
+{
+ "id": 857,
+ "text": "I hastened to the aperture, and under the crustations of coral, covered with fungi, syphonules, alcyons, madrepores, through myriads of charming fish—girelles, glyphisidri, pompherides, diacopes, and holocentres—I recognized certain debris that the drags had not been able to tear up: iron stirrups, anchors, cannons, bullets, capstan-fittings, the stem of a ship—all objects clearly proving the wreck of some vessel, and now carpeted with living flowers.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "50",
+   455
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "aperture",
+  "girelles",
+  "fittings",
+  "proving"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   455
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I hastened to the aperture, and under the crustations of coral, covered with fungi, syphonules, alcyons, madrepores, through myriads of charming fish—girelles, glyphisidri, pompherides, diacopes, and holocentres—I recognized certain debris that ",
+ "contrast": "the drags had not been able to tear up: iron stirrups, anchors, cannons, bullets, capstan-fittings, the stem of a ship—all objects clearly proving the wreck of some vessel, and now carpeted with living flowers.",
+ "previous": 0.5035368800163269,
+ "link": 873,
+ "similarity": 0.7674,
+ "note": "邻段对照。跨章 873，共词 coral, fish。",
+ "ask": "结合「aperture」，观察者看不到什么？",
+ "interpretation": "作者迅速抵达开口处，眼前是被珊瑚、菌类与软体生物覆盖的海底遗迹。这些生物附着在铁制残骸上，如马蹄铁、锚、炮管等，证明曾有船只沉没。珊瑚与生物的覆盖暗示沉船已静置多年，自然已将其包裹。但作者未说明这些生物是否在沉船沉没后才附着，还是沉没前已存在——这一时间顺序尚无明确交代。",
+ "anchor": "I hastened to the aperture, and under the crustations of coral, covere",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 234,
+  "total_tokens": 336,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

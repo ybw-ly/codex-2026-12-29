@@ -1,0 +1,53 @@
+{
+ "id": 1599,
+ "text": "“Why not, M. Aronnax?”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "68",
+   22
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   22
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“Why not, M.",
+ "contrast": " Aronnax?”",
+ "previous": 0.5434213876724243,
+ "link": 1163,
+ "similarity": 0.8462,
+ "note": "邻段对照，线索「Why」。跨章 1163，共词 aronnax。",
+ "ask": "结合「aronnax」，答复改变了先前哪项要求？",
+ "interpretation": "“Why not, M. Aronnax?” 是一句直接回应的反问句，语气中带点鼓励或质疑，暗示对方的提议或想法是可行的。它与前文的对话情境紧密相连，表明说话者对阿龙纳斯先生的建议持开放态度，但未明确表态支持或反对。该短语未解决的问题是：说话者是否真正认同此提议，还是仅在试探对方反应？",
+ "anchor": "“Why not, M.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 117,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

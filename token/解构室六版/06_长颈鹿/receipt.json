@@ -1,0 +1,23 @@
+{
+  "source": "skin.glb",
+  "source_sha": "e31462740816865c8855752a9c2dd658ac6adc3b92a82724f47cf58f9ce12efb",
+  "operations": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 0.8,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 06_长颈鹿",
+    "id": "made:a8f6684161a84e0a88d610c94484812d",
+    "version": "78d7f4fcd47c2a44"
+  },
+  "output": "forward.glb",
+  "sha": "0106559177b4c2824c8e58a7550c2ceba5941bbf30a6a2d00482b2622b81d4f4"
+}

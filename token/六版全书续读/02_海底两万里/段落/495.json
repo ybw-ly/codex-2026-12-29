@@ -1,0 +1,60 @@
+{
+ "id": 495,
+ "text": "“Not any,” answered the captain. “Accept this cigar, M. Aronnax; and though it does not come from Havana, you will be pleased with it, if you are a connoisseur.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "85",
+   161
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "connoisseur",
+  "havana",
+  "pleased",
+  "cigar"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   55
+  ],
+  [
+   55,
+   161
+  ]
+ ],
+ "center": [
+  55,
+  161
+ ],
+ "quote": " Aronnax; and though it does not come from Havana, you will be pleased with it, if you are a connoisseur.”",
+ "contrast": "“Not any,” answered the captain.",
+ "previous": 0.5751693248748779,
+ "link": 1965,
+ "similarity": 0.7168,
+ "note": "邻段对照，线索「if」。跨章 1965，共词 aronnax, will。",
+ "ask": "结合「connoisseur」，行动改变了谁的处境？",
+ "interpretation": "船长向阿龙纳斯提供雪茄，虽非古巴产，却声称其品质足以令鉴赏家满意。此语暗示船长对雪茄来源的自信，也暗含对阿龙纳斯品味的试探或尊重。雪茄非古巴产，却仍被推荐，说明其品质或独特性足以弥补产地劣势。但原文未说明该雪茄为何如此特别，亦未解释船长为何如此笃定其风味。",
+ "anchor": "Aronnax; and though it does not come from Havana, you will be pleased ",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 162,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

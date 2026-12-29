@@ -1,0 +1,23 @@
+{
+  "source": "skin.glb",
+  "source_sha": "151a97df1e2a24dea85cfa5aa9671ba148a75f491116795f1e399a0ed6ebfa87",
+  "operations": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.25,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 05_兔子",
+    "id": "made:2c4b4866abfdce16ce32182522329551",
+    "version": "b21455eb0067fe6b"
+  },
+  "output": "forward.glb",
+  "sha": "59f94b2b394b31f424babb5e81f13439faa91074688b5a4a61db82ed46f45325"
+}

@@ -1,0 +1,150 @@
+{
+ "id": 1845,
+ "text": "At every turn of the path we were following, the lake appeared in all its length and breadth. The lantern lit up the whole of its peaceable surface which knew neither ripple nor wave. The Nautilus remained perfectly immovable. On the platform, and on the mountain, the ship’s crew were working like black shadows clearly carved against the luminous atmosphere. We were now going round the highest crest of the first layers of rock which upheld the roof. I then saw that bees were not the only representatives of the animal kingdom in the interior of this volcano. Birds of prey hovered here and there in the shadows, or fled from their nests on the top of the rocks. There were sparrow-hawks with white breasts, and kestrels, and down the slopes scampered, with their long legs, several fine fat bustards. I leave anyone to imagine the covetousness of the Canadian at the sight of this savory game, and whether he did not regret having no gun. But he did his best to replace the lead by stones, and after several fruitless attempts, he succeeded in wounding a magnificent bird. To say that he risked his life twenty times before reaching it, is but the truth; but he managed so well that the creature joined the honey cakes in his bag. We were now obliged to descend toward the shore, the crest becoming impracticable. Above us the crater seemed to gape like the mouth of a well. From this place the sky could be clearly seen, and clouds, dissipated by the west wind, leaving behind them, even on the summit of the mountain, their misty remnants—certain proof that they were only moderately high, for the volcano did not rise more than eight hundred feet above the level of the ocean. Half an hour after the Canadian’s last exploit we had regained the inner shore. Here the flora was represented by large carpets of marine crystal, a little umbelliferous plant very good to pickle, which also bears the name of pierce-stone and sea-fennel. Conseil gathered some bundles of it. As to the fauna, it might be counted by thousands of crustacea of all sorts, lobsters, crabs, palæmons, spider crabs, chameleon shrimps, and a large number of shells, rockfish, and limpets. Three-quarters of an hour later, we had finished our circuitous walk, and were on board. The crew had just finished loading the sodium, and the Nautilus could have left that instant. But Captain Nemo gave no order. Did he wish to wait until night, and leave the submarine passage secretly? Perhaps so. Whatever it might be, the next day, the Nautilus, having left its port, steered clear of all land at a few yards beneath the waves of the Atlantic.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "48",
+   2616
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "crest",
+  "crabs",
+  "volcano",
+  "shadows"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   183
+  ],
+  [
+   183,
+   226
+  ],
+  [
+   226,
+   360
+  ],
+  [
+   360,
+   453
+  ],
+  [
+   453,
+   563
+  ],
+  [
+   563,
+   666
+  ],
+  [
+   666,
+   805
+  ],
+  [
+   805,
+   943
+  ],
+  [
+   943,
+   1077
+  ],
+  [
+   1077,
+   1235
+  ],
+  [
+   1235,
+   1318
+  ],
+  [
+   1318,
+   1379
+  ],
+  [
+   1379,
+   1624
+  ],
+  [
+   1624,
+   1684
+  ],
+  [
+   1684,
+   1764
+  ],
+  [
+   1764,
+   1939
+  ],
+  [
+   1939,
+   1976
+  ],
+  [
+   1976,
+   2166
+  ],
+  [
+   2166,
+   2255
+  ],
+  [
+   2255,
+   2349
+  ],
+  [
+   2349,
+   2381
+  ],
+  [
+   2381,
+   2456
+  ],
+  [
+   2456,
+   2468
+  ],
+  [
+   2468,
+   2616
+  ]
+ ],
+ "center": [
+  2468,
+  2616
+ ],
+ "quote": " Whatever it might be, the next day, the Nautilus, having left its port, steered clear of all land at a few yards beneath the waves of the Atlantic.",
+ "contrast": " But he did his best to replace the lead by stones, and after several fruitless attempts, he succeeded in wounding a magnificent bird.",
+ "previous": 0.49717506766319275,
+ "link": 2159,
+ "similarity": 0.8839,
+ "note": "邻段对照，线索「But」。跨章 2159，共词 crabs, shadows, clearly, misty。",
+ "ask": "结合「crest」，观察者看不到什么？",
+ "interpretation": "“Whatever it might be”表明作者对前文未明示的动机保持开放态度，未确认船长是否为夜间秘密离港。该短语承接前文“Captain Nemo gave no order”，暗示延迟行动的意图不明。后文“the next day... steered clear of all land”证实行动最终发生，但未解释为何延迟。原文未解决的问题是：船长为何选择在次日而非当时启程？是否与夜间行动有关？此为明示事实，但动机未明。",
+ "anchor": "Whatever it might be, the next day, the Nautilus, having left its port",
+ "offset": 2469,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 692,
+  "total_tokens": 805,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the next day... steered clear of all land"
+ ]
+}

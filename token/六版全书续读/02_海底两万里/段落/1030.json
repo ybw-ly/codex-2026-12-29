@@ -1,0 +1,57 @@
+{
+ "id": 1030,
+ "text": "So that, on that day, the boat did not push off, to the great displeasure of Master Land, who could not complete his provisions.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "32",
+   128
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "displeasure",
+  "push",
+  "provisions",
+  "complete"
+ ],
+ "spans": [
+  [
+   0,
+   128
+  ]
+ ],
+ "center": [
+  0,
+  128
+ ],
+ "quote": "So that, on that day, the boat did not push off, to the great displeasure of Master Land, who could not complete his provisions.",
+ "contrast": "",
+ "previous": 0.4677068293094635,
+ "link": 404,
+ "similarity": 0.6554,
+ "note": "邻段对照。跨章 404，共词 land。",
+ "ask": "结合「displeasure」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“船未离岸”是“陆主极度不满”的直接结果，暗示其未完成补给任务。短语“so that”表明因果关系，船未离岸导致陆主不满，但未说明陆主为何如此在意，也未解释船为何未离岸——是人为延误还是客观原因？原文未解决“船未离岸”的具体动因与陆主情绪的深层关联。",
+ "anchor": "So that, on that day, the boat did not push off, to the great displeas",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 149,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船未离岸",
+  "陆主极度不满",
+  "so that",
+  "船未离岸"
+ ]
+}

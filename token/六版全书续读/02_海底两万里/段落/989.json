@@ -1,0 +1,71 @@
+{
+ "id": 989,
+ "text": "This bird belonged to the most beautiful of the eight species that are found in Papua and in the neighboring islands. It was the “large emerald bird, the most rare kind.” It measured three feet in length. Its head was comparatively small, its eyes placed near the opening of the beak, and also small. But the shades of color were beautiful, having a yellow beak, brown feet and claws, nut-colored wings with purple tips, pale yellow at the back of the neck and head, and emerald color at the throat, chestnut on the breast and belly. Two horned downy nets rose from below the tail, that prolonged the long light feathers of admirable fineness, and they completed the whole of this marvelous bird, that the natives have poetically named the “bird of the sun.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "72",
+   758
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "bird",
+  "emerald",
+  "beak",
+  "yellow"
+ ],
+ "spans": [
+  [
+   0,
+   117
+  ],
+  [
+   117,
+   204
+  ],
+  [
+   204,
+   300
+  ],
+  [
+   300,
+   533
+  ],
+  [
+   533,
+   758
+  ]
+ ],
+ "center": [
+  0,
+  117
+ ],
+ "quote": "This bird belonged to the most beautiful of the eight species that are found in Papua and in the neighboring islands.",
+ "contrast": " But the shades of color were beautiful, having a yellow beak, brown feet and claws, nut-colored wings with purple tips, pale yellow at the back of the neck and head, and emerald color at the throat, chestnut on the breast and belly.",
+ "previous": 0.6429252624511719,
+ "link": 1228,
+ "similarity": 0.7074,
+ "note": "邻段对照，线索「But」。跨章 1228，共词 wings, large, long。",
+ "ask": "结合「bird」，观察者看不到什么？",
+ "interpretation": "该段落明确指出，这只鸟是巴布亚及其邻近岛屿八种鸟类中最美的一个物种。这一表述直接确立了其在地域物种中的审美优先地位，为后文详述其外貌特征（如三英尺长、羽色斑斓）提供等级依据。但原文未解释为何“最美丽”这一评价标准，也未说明其他七种鸟类的外观或生态差异，因此无法判断“最美丽”是否基于视觉、稀有性或文化象征。",
+ "anchor": "This bird belonged to the most beautiful of the eight species that are",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 277,
+  "total_tokens": 384,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最美丽",
+  "最美丽"
+ ]
+}

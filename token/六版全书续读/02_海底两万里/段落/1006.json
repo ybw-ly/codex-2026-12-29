@@ -1,0 +1,58 @@
+{
+ "id": 1006,
+ "text": "“To the boat!” I said, hurrying to the sea.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "8",
+   43
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "hurrying",
+  "boat"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   43
+  ]
+ ],
+ "center": [
+  14,
+  43
+ ],
+ "quote": " I said, hurrying to the sea.",
+ "contrast": "“To the boat!”",
+ "previous": 0.3370417356491089,
+ "link": 2245,
+ "similarity": 0.7256,
+ "note": "与上段关联较弱。跨章 2245，向量相近，未命中共词。",
+ "ask": "结合「hurrying」，行动改变了谁的处境？",
+ "interpretation": "“我喊道，匆匆奔向海边。”此句中，“hurrying to the sea”表明说话人动作急促，意图明确，与前文“to the boat!”形成动作衔接，暗示其目标是赶往船上。此短语强化了紧迫感，与“to the boat!”构成因果关系：因要登船，故急奔海边。未解问题：为何如此急切？是否有外部威胁或时间限制？原文未明示。",
+ "anchor": "I said, hurrying to the sea.",
+ "offset": 15,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 122,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我喊道，匆匆奔向海边。",
+  "to the boat!",
+  "to the boat!"
+ ]
+}

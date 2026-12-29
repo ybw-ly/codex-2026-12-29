@@ -1,0 +1,68 @@
+{
+ "id": 2163,
+ "text": "I end here this catalogue, which is somewhat dry, perhaps, but very exact, with a series of bony fish that I observed in passing, belonging to the apteronotes, and whose snout is white as snow, the body of a beautiful black, marked with a very long loose fleshy strip; odontognathes, armed with spikes; sardines, nine inches long, glittering with a bright silver light; a species of mackerel provided with two anal fins; centronotes of a blackish tint, that are fished for with torches, long fish, two yards in length, with fat flesh, white and firm, which, when they are fresh, taste like eel, and when dry, like smoked salmon; labres, half red, covered with scales only at the bottom of the dorsal and anal fins; chrysoptera, on which gold and silver blend their brightness with that of the ruby and topaz; golden-tailed spares, the flesh of which is extremely delicate, and whose phosphorescent properties betray them in the midst of the waters; orange-colored spares with a long tongue; maigres, with gold caudal fins, dark thorn-tails, anableps of Surinam, etc.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "18",
+   1066
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "spares",
+  "fins",
+  "anal",
+  "silver"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   490
+  ],
+  [
+   490,
+   735
+  ],
+  [
+   735,
+   980
+  ],
+  [
+   980,
+   1066
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I end here this catalogue, which is somewhat dry, perhaps, but very exact, with a series of bony fish that I observed in passing, belonging to the apteronotes, and whose snout is white as snow, the body of a beautiful black, marked with a very l",
+ "contrast": "ng tongue; maigres, with gold caudal fins, dark thorn-tails, anableps of Surinam, etc.",
+ "previous": 0.7104945182800293,
+ "link": 1801,
+ "similarity": 0.757,
+ "note": "延续上段，线索「but」。跨章 1801，共词 long, whose, tongue, species。",
+ "ask": "结合「spares」，观察者看不到什么？",
+ "interpretation": "作者在此处收束其物种清单，承认描述略显枯燥，但强调其精确性。该短语为段落收尾，暗示前文详尽罗列的鱼类观察记录虽无文采，却具科学价值。其“dry”与“very exact”形成对比，凸显作者对客观记录的坚持。未解决的问题：为何作者不补充主观感受或生态背景，仅聚焦形态与实用特性？",
+ "anchor": "I end here this catalogue, which is somewhat dry, perhaps, but very ex",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 380,
+  "total_tokens": 473,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

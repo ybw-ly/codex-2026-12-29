@@ -1,0 +1,56 @@
+{
+ "id": 2265,
+ "text": "“At liberty?” said the captain, rising.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "30",
+   39
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "liberty",
+  "rising"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   39
+  ]
+ ],
+ "center": [
+  13,
+  39
+ ],
+ "quote": " said the captain, rising.",
+ "contrast": "“At liberty?”",
+ "previous": 0.4502367377281189,
+ "link": 2044,
+ "similarity": 0.7017,
+ "note": "邻段对照。跨章 2044，向量相近，未命中共词。",
+ "ask": "结合「liberty」，答复改变了先前哪项要求？",
+ "interpretation": "“said the captain, rising”表明船长在说话时起身，动作与话语同步，暗示其情绪或态度的转变。此细节强化了他从被动到主动的姿态，可能预示权威的恢复或对当前状况的不满。但原文未说明他为何起身，也未交代“at liberty?”这一提问的具体语境，因此无法判断其真实意图或后续发展。",
+ "anchor": "said the captain, rising.",
+ "offset": 14,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 115,
+  "total_tokens": 199,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "at liberty?"
+ ]
+}

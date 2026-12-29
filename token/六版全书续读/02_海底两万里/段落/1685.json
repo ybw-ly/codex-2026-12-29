@@ -1,0 +1,69 @@
+{
+ "id": 1685,
+ "text": "“Let us see,” I continued; “we need not despair yet. We are going up the coast of Portugal again; France and England are not far off, where we can easily find refuge. Now, if the Nautilus, on leaving the Straits of Gibraltar, had gone to the south, if it had carried us toward regions where there were no continents, I should share your uneasiness. But we know now that Captain Nemo does not fly from civilized seas, and in some days I think you can act with security.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "9",
+   469
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "civilized",
+  "england",
+  "gibraltar",
+  "portugal"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   166
+  ],
+  [
+   166,
+   348
+  ],
+  [
+   348,
+   469
+  ]
+ ],
+ "center": [
+  348,
+  469
+ ],
+ "quote": " But we know now that Captain Nemo does not fly from civilized seas, and in some days I think you can act with security.”",
+ "contrast": "“Let us see,” I continued; “we need not despair yet.",
+ "previous": 0.4235577881336212,
+ "link": 2159,
+ "similarity": 0.8026,
+ "note": "邻段对照，线索「yet」。跨章 2159，共词 coast, going, toward, nemo。",
+ "ask": "结合「civilized」，动机来自自述还是旁观推断？",
+ "interpretation": "当前段落中，说话者基于对“鹦鹉螺号”航向的判断，明确指出：既然船未向南驶入无陆地的海域，而选择沿葡萄牙海岸北上，靠近法国与英国——即“文明海域”——那么此前的担忧可缓解。此处“我们如今知道尼莫船长不逃避文明海域”是明示结论，与前文“若向南则令人不安”形成对比，凸显航向选择的合理性。未解决的问题：尼莫船长为何仍选择绕行欧洲海岸？其动机是否与政治或个人原因相关？原文未作解释。",
+ "anchor": "But we know now that Captain Nemo does not fly from civilized seas, an",
+ "offset": 349,
+ "usage": {
+  "completion_tokens": 134,
+  "prompt_tokens": 225,
+  "total_tokens": 359,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "文明海域",
+  "我们如今知道尼莫船长不逃避文明海域",
+  "若向南则令人不安"
+ ]
+}

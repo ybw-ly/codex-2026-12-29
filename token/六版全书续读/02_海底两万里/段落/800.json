@@ -1,0 +1,56 @@
+{
+ "id": 800,
+ "text": "“Will master come here a moment?” he said in a curious voice.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "25",
+   61
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "voice",
+  "curious",
+  "come",
+  "master"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ],
+  [
+   33,
+   61
+  ]
+ ],
+ "center": [
+  0,
+  33
+ ],
+ "quote": "“Will master come here a moment?”",
+ "contrast": " he said in a curious voice.",
+ "previous": 0.25201112031936646,
+ "link": 1930,
+ "similarity": 0.7375,
+ "note": "与上段关联较弱。跨章 1930，共词 master。",
+ "ask": "结合「voice」，答复改变了先前哪项要求？",
+ "interpretation": "该句为人物直接提问，语气带“curious”，暗示说话者对“Will master”的到来存疑或期待。短语“Will master come here a moment?”结构上属将来疑问句，但“a moment”暗示时间极短，可能隐含催促或试探。此句与“curious voice”形成语义关联：说话者或因不确定对方是否真会来，或因对方身份特殊而心存疑虑。未解问题：为何说话者如此措辞？是否预设“Will master”会拒绝？",
+ "anchor": "“Will master come here a moment?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 123,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

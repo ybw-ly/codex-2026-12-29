@@ -1,0 +1,62 @@
+{
+ "id": 874,
+ "text": "Two days after crossing the coral sea, January 4, we sighted the Papuan coasts. On this occasion, Captain Nemo informed me that his intention was to get into the Indian Ocean by the Strait of Torres. His communication ended there.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "10",
+   230
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "occasion",
+  "informed",
+  "papuan",
+  "intention"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   199
+  ],
+  [
+   199,
+   230
+  ]
+ ],
+ "center": [
+  79,
+  199
+ ],
+ "quote": " On this occasion, Captain Nemo informed me that his intention was to get into the Indian Ocean by the Strait of Torres.",
+ "contrast": "Two days after crossing the coral sea, January 4, we sighted the Papuan coasts.",
+ "previous": 0.5998695492744446,
+ "link": 1382,
+ "similarity": 0.8044,
+ "note": "邻段对照。跨章 1382，共词 january, indian, ocean, nemo。",
+ "ask": "结合「occasion」，行动改变了谁的处境？",
+ "interpretation": "在抵达巴布亚海岸当日，尼莫船长向我说明其计划经托雷斯海峡进入印度洋，此为明确宣告。该陈述与前文“穿越珊瑚海”形成地理衔接，暗示其航行路线已进入新区域。但未说明为何选择此路径，亦未提及海峡内潜在风险或补给需求，此为原文未解答之具体问题。",
+ "anchor": "On this occasion, Captain Nemo informed me that his intention was to g",
+ "offset": 80,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 166,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "穿越珊瑚海"
+ ]
+}

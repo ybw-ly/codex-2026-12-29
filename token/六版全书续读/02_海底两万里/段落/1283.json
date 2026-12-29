@@ -1,0 +1,55 @@
+{
+ "id": 1283,
+ "text": "“Mussels too?” asked the Canadian.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "34",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "mussels",
+  "asked",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   34
+  ]
+ ],
+ "center": [
+  14,
+  34
+ ],
+ "quote": " asked the Canadian.",
+ "contrast": "“Mussels too?”",
+ "previous": 0.31274527311325073,
+ "link": 2198,
+ "similarity": 0.771,
+ "note": "与上段关联较弱。跨章 2198，共词 asked, canadian。",
+ "ask": "结合「mussels」，答复改变了先前哪项要求？",
+ "interpretation": "“asked the Canadian”表明说话者是加拿大人，其提问带有地域身份特征，暗示对话中存在跨文化或跨地域互动。该短语承接前文“Mussels too?”，说明提问者在延续或扩展前一个话题，可能涉及饮食偏好或选择。但原文未说明提问者是否已知对方立场，也未交代对方是否回应，因此无法判断对话是否继续或是否达成共识。",
+ "anchor": "asked the Canadian.",
+ "offset": 15,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 114,
+  "total_tokens": 206,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,57 @@
+{
+ "id": 1790,
+ "text": "Rapid currents bearing all these gases in diffusion, and torrents of lava, slid to the bottom of the mountain like an eruption of Vesuvius on another Terra del Greco.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "48",
+   166
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "eruption",
+  "terra",
+  "torrents",
+  "slid"
+ ],
+ "spans": [
+  [
+   0,
+   166
+  ]
+ ],
+ "center": [
+  0,
+  166
+ ],
+ "quote": "Rapid currents bearing all these gases in diffusion, and torrents of lava, slid to the bottom of the mountain like an eruption of Vesuvius on another Terra del Greco.",
+ "contrast": "",
+ "previous": 0.6779265403747559,
+ "link": 1833,
+ "similarity": 0.5768,
+ "note": "延续上段。跨章 1833，共词 mountain。",
+ "ask": "结合「eruption」，行动改变了谁的处境？",
+ "interpretation": "该短语描述火山喷发时气体与熔岩流的动态：气流携带着扩散的气体，熔岩如洪流般滑落山底，类比维苏威火山在“另一个希腊土地”上的爆发。其中“rapid currents”与“torrents of lava”并列，强调运动速度与规模，而“in diffusion”暗示气体非集中喷发，而是弥散状态。未解问题：为何作者用“Terra del Greco”这一特定地理隐喻，而非更通用的“意大利”或“地中海”？",
+ "anchor": "Rapid currents bearing all these gases in diffusion, and torrents of l",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 150,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "另一个希腊土地",
+  "rapid currents",
+  "意大利",
+  "地中海"
+ ]
+}

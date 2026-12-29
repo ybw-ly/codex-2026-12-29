@@ -1,0 +1,52 @@
+{
+ "id": 966,
+ "text": "“Friend Conseil,” said Ned gravely, “the parrot is like pheasant to those who have nothing else.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "49",
+   97
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "gravely",
+  "parrot",
+  "else",
+  "pheasant"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "“Friend Conseil,” said Ned gravely, “the parrot is like pheasant to those who have nothing else.”",
+ "contrast": "",
+ "previous": 0.7550803422927856,
+ "link": 1078,
+ "similarity": 0.7091,
+ "note": "延续上段。跨章 1078，共词 friend, conseil。",
+ "ask": "结合「gravely」，答复改变了先前哪项要求？",
+ "interpretation": "Ned以严肃语气对Conseil称，鹦鹉对无他物可食者如雉鸡般重要，暗示鹦鹉是稀缺或珍贵之物。此比喻强调资源匮乏时对替代品的依赖，将动物价值与生存需求挂钩。但原文未说明Conseil是否认同此观点，亦未交代鹦鹉为何稀缺或其实际用途，故其象征意义与现实处境的关联尚不明。",
+ "anchor": "“Friend Conseil,” said Ned gravely, “the parrot is like pheasant to th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 147,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

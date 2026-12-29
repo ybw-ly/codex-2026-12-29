@@ -1,0 +1,21 @@
+{
+  "domain": "13_并排",
+  "project": "pa692e098776e4961",
+  "node": "n1e25db147cf447b4",
+  "rev": 4,
+  "trial": "解构室 · 13_并排",
+  "card": "item:311530ced39592ed53ec433f94614919",
+  "asset": "made:1f4e046293d6575b78fdc3e6c4693d1e",
+  "sha": "7138fedfcba43323e5b6c8687e1144d772b27a847ac64729b36aa96c97c18921",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

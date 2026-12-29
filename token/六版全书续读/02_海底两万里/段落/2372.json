@@ -1,0 +1,66 @@
+{
+ "id": 2372,
+ "text": "It was then half-past nine. I held my head between my hands to keep it from bursting. I closed my eyes, I would not think any longer. There was another half-hour to wait, another half-hour of a nightmare, which might drive me mad.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "20",
+   230
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "bursting",
+  "nightmare",
+  "half",
+  "another"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ],
+  [
+   27,
+   85
+  ],
+  [
+   85,
+   133
+  ],
+  [
+   133,
+   230
+  ]
+ ],
+ "center": [
+  133,
+  230
+ ],
+ "quote": " There was another half-hour to wait, another half-hour of a nightmare, which might drive me mad.",
+ "contrast": " I closed my eyes, I would not think any longer.",
+ "previous": 0.6226679682731628,
+ "link": 1701,
+ "similarity": 0.7577,
+ "note": "邻段对照。跨章 1701，向量相近，未命中共词。",
+ "ask": "结合「bursting」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语强调主角仍需忍受半小时的煎熬，将其比作“噩梦”，凸显心理煎熬的持续性与痛苦感。前文“half-past nine”点明时间紧迫，“I would not think any longer”暗示精神崩溃边缘，而“nightmare”与“drive me mad”形成因果呼应，强化绝望。未解决的问题：为何主角明知噩梦将至仍无行动？是否暗示其无力改变处境？",
+ "anchor": "There was another half-hour to wait, another half-hour of a nightmare,",
+ "offset": 134,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 169,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "噩梦"
+ ]
+}

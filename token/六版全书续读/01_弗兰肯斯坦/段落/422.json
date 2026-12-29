@@ -1,0 +1,58 @@
+{
+ "id": 422,
+ "text": "“ ‘No; but I was educated by a French family, and understand that language only. I am now going to claim the protection of some friends, whom I sincerely love, and of whose favour I have some hopes.’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "23",
+   199
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "educated",
+  "protection",
+  "french",
+  "favour"
+ ],
+ "spans": [
+  [
+   0,
+   80
+  ],
+  [
+   80,
+   199
+  ]
+ ],
+ "center": [
+  0,
+  80
+ ],
+ "quote": "“ ‘No; but I was educated by a French family, and understand that language only.",
+ "contrast": " I am now going to claim the protection of some friends, whom I sincerely love, and of whose favour I have some hopes.’",
+ "previous": 0.6394704580307007,
+ "link": 25,
+ "similarity": 0.6735,
+ "note": "邻段对照，线索「but」。跨章 25，共词 educated, whose。",
+ "ask": "结合「educated」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示说话者受法国家庭教育，仅通晓法语，暗示其文化背景与语言能力受限于特定环境。此细节与后文“欲求友人庇护”形成因果：因语言障碍，其社交圈或政治资源受限，故需依赖他人。未解问题：为何仅提法语而未提其他语言能力？是否暗示其无法融入主流社会？",
+ "anchor": "“ ‘No; but I was educated by a French family, and understand that lang",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 163,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "欲求友人庇护"
+ ]
+}

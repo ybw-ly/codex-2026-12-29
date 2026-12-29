@@ -1,0 +1,91 @@
+{
+ "id": 655,
+ "text": "This letter revived in my memory what I had before forgotten, the threat of the fiend—“I will be with you on your wedding-night!” Such was my sentence, and on that night would the daemon employ every art to destroy me, and tear me from the glimpse of happiness which promised partly to console my sufferings. On that night he had determined to consummate his crimes by my death. Well, be it so; a deadly struggle would then assuredly take place, in which if he were victorious I should be at peace, and his power over me be at an end. If he were vanquished I should be a free man. Alas! what freedom? such as the peasant enjoys when his family have been massacred before his eyes, his cottage burnt, his lands laid waste, and he is turned adrift, homeless, penniless, and alone, but free. Such would be my liberty except that in my Elizabeth I possessed a treasure; alas! balanced by those horrors of remorse and guilt which would pursue me until death.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "21",
+   953
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "alas",
+  "free",
+  "employ",
+  "consummate"
+ ],
+ "spans": [
+  [
+   0,
+   129
+  ],
+  [
+   129,
+   308
+  ],
+  [
+   308,
+   378
+  ],
+  [
+   378,
+   534
+  ],
+  [
+   534,
+   580
+  ],
+  [
+   580,
+   586
+  ],
+  [
+   586,
+   600
+  ],
+  [
+   600,
+   788
+  ],
+  [
+   788,
+   871
+  ],
+  [
+   871,
+   953
+  ]
+ ],
+ "center": [
+  0,
+  129
+ ],
+ "quote": "This letter revived in my memory what I had before forgotten, the threat of the fiend—“I will be with you on your wedding-night!”",
+ "contrast": " Well, be it so; a deadly struggle would then assuredly take place, in which if he were victorious I should be at peace, and his power over me be at an end.",
+ "previous": 0.3042059540748596,
+ "link": 786,
+ "similarity": 0.8059,
+ "note": "与上段关联较弱，线索「if」。跨章 786，共词 consummate, death, crimes, remorse。",
+ "ask": "结合「alas」，动机来自自述还是旁观推断？",
+ "interpretation": "这封信唤醒了我遗忘的威胁——“我将在你婚礼之夜与你同在！”此句是作者曾下的诅咒，而魔鬼确已计划在那夜终结作者生命，以完成其罪孽。作者承认自己将面临生死对决：若死，恶魔得逞，作者得解脱；若活，虽“自由”，实则如被屠戮后流离失所的农夫，仅余空壳自由。但作者仍拥有伊丽莎白，此为珍宝，却无法抵消罪孽与悔恨的追索。未解之问：作者为何仍愿赴死？是因恐惧恶魔，还是因对伊丽莎白的执念？",
+ "anchor": "This letter revived in my memory what I had before forgotten, the thre",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 151,
+  "prompt_tokens": 328,
+  "total_tokens": 479,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我将在你婚礼之夜与你同在！",
+  "自由"
+ ]
+}

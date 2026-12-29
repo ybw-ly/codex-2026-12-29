@@ -1,0 +1,70 @@
+{
+ "id": 599,
+ "text": "“Each separate portion, M. Aronnax, was brought from different parts of the globe. The keel was forged at Creusot, the shaft of the screw at Penn & Co.’s, London, the iron plates of the hull at Laird’s of Liverpool, the screw itself at Scott’s at Glasgow. The reservoirs were made by Cail & Co. at Paris, the engine by Krupp in Prussia, its beak in Motala’s workshop in Sweden, its mathematical instruments by Hart Brothers, of New York, etc.; and each of these people had my orders under different names.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "38",
+   506
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "different",
+  "screw",
+  "scott",
+  "glasgow"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   82
+  ],
+  [
+   82,
+   255
+  ],
+  [
+   255,
+   294
+  ],
+  [
+   294,
+   506
+  ]
+ ],
+ "center": [
+  82,
+  255
+ ],
+ "quote": " The keel was forged at Creusot, the shaft of the screw at Penn & Co.’s, London, the iron plates of the hull at Laird’s of Liverpool, the screw itself at Scott’s at Glasgow.",
+ "contrast": " Aronnax, was brought from different parts of the globe.",
+ "previous": 0.4257446229457855,
+ "link": 708,
+ "similarity": 0.6215,
+ "note": "邻段对照。跨章 708，向量相近，未命中共词。",
+ "ask": "结合「different」，行动改变了谁的处境？",
+ "interpretation": "该句列举了潜艇各部件的制造地，明确指出船体龙骨在法国克鲁索锻造，螺旋桨轴在英国伦敦的彭恩公司制造。这些细节强调了全球协作与精密分工，也暗示制造者被匿名委托，以规避政治或商业风险。未解决的问题是：为何作者特意强调“不同名字”下的委托，是否隐含对跨国合作的隐忧或对制造者身份的保护？",
+ "anchor": "The keel was forged at Creusot, the shaft of the screw at Penn & Co.’s",
+ "offset": 83,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 247,
+  "total_tokens": 342,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不同名字"
+ ]
+}

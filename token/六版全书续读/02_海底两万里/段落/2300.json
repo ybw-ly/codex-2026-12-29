@@ -1,0 +1,100 @@
+{
+ "id": 2300,
+ "text": "THE WAY OF DESCRIBING this unlooked-for scene, the history of the patriot ship, told at first so coldly, and the emotion with which this strange man pronounced the last words, the name of the Avenger, the significance of which could not escape me, all impressed itself deeply on my mind. My eyes did not leave the captain, who, with his hand stretched out to sea, was watching with a glowing eye the glorious wreck. Perhaps I was never to know who he was, from whence he came, or where he was going to, but I saw the man move, and apart from the savant. It was no common misanthropy which had shut Captain Nemo and his companions within the Nautilus, but a hatred, either monstrous or sublime, which time could never weaken. Did this hatred still seek for vengeance? The future would soon teach me that. But the Nautilus was rising slowly to the surface of the sea, and the form of the Avenger disappeared by degrees from my sight. Soon a slight rolling told me that we were in the open air. At that moment a dull boom was heard. I looked at the captain. He did not move.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "3",
+   1071
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "avenger",
+  "hatred",
+  "move",
+  "told"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   287
+  ],
+  [
+   287,
+   415
+  ],
+  [
+   415,
+   553
+  ],
+  [
+   553,
+   724
+  ],
+  [
+   724,
+   766
+  ],
+  [
+   766,
+   803
+  ],
+  [
+   803,
+   931
+  ],
+  [
+   931,
+   991
+  ],
+  [
+   991,
+   1029
+  ],
+  [
+   1029,
+   1054
+  ],
+  [
+   1054,
+   1071
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "THE WAY OF DESCRIBING this unlooked-for scene, the history of the patriot ship, told at first so coldly, and the emotion with which this strange man pronounced the last words, the name of the Avenger, the significance of which could not escape m",
+ "contrast": " Perhaps I was never to know who he was, from whence he came, or where he was going to, but I saw the man move, and apart from the savant.",
+ "previous": 0.522904634475708,
+ "link": 2355,
+ "similarity": 0.8263,
+ "note": "邻段对照，线索「but」。跨章 2355，共词 vengeance, scene, within, shut。",
+ "ask": "结合「avenger」，行动改变了谁的处境？",
+ "interpretation": "作者以“描述方式”强调对意外场景的刻画，尤其聚焦于“爱国者号”沉船的历史叙述，这种叙述起初冷淡，却因船长的举动与情绪而变得深刻。作者通过视觉细节（如船长凝视残骸）强化了场景的戏剧性，暗示其背后有未解的仇恨。但“描述方式”本身未解释为何此历史叙述会引发作者强烈共鸣，也未说明船长沉默是否预示其复仇计划的终结——这一动机仍悬而未决。",
+ "anchor": "THE WAY OF DESCRIBING this unlooked-for scene, the history of the patr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 363,
+  "total_tokens": 478,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "描述方式",
+  "爱国者号",
+  "描述方式"
+ ]
+}

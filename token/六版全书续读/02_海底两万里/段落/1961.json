@@ -1,0 +1,52 @@
+{
+ "id": 1961,
+ "text": "“It could even seek at greater depths that uniform temperature of seawater, and there brave with impunity the thirty or forty degrees of surface cold.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "26",
+   151
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "seawater",
+  "uniform",
+  "impunity",
+  "seek"
+ ],
+ "spans": [
+  [
+   0,
+   151
+  ]
+ ],
+ "center": [
+  0,
+  151
+ ],
+ "quote": "“It could even seek at greater depths that uniform temperature of seawater, and there brave with impunity the thirty or forty degrees of surface cold.”",
+ "contrast": "",
+ "previous": 0.18163436651229858,
+ "link": 1114,
+ "similarity": 0.6695,
+ "note": "与上段关联较弱。跨章 1114，共词 temperature, degrees。",
+ "ask": "结合「seawater」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语描述生物可能深入海水中温度恒定的深层区域，避开表层剧烈温差。此处“uniform temperature”与“greater depths”形成因果关系，暗示深层水温稳定，利于生存。但原文未明确说明为何“uniform temperature”能提供庇护，也未解释生物如何感知或选择该深度，这些机制尚待补充。",
+ "anchor": "“It could even seek at greater depths that uniform temperature of seaw",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 140,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

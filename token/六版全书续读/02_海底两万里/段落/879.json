@@ -1,0 +1,55 @@
+{
+ "id": 879,
+ "text": "“The captain must be very sure of his route, for I see there pieces of coral that would do for its keel if it only touched them slightly.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "15",
+   138
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "route",
+  "sure",
+  "keel",
+  "pieces"
+ ],
+ "spans": [
+  [
+   0,
+   138
+  ]
+ ],
+ "center": [
+  0,
+  138
+ ],
+ "quote": "“The captain must be very sure of his route, for I see there pieces of coral that would do for its keel if it only touched them slightly.”",
+ "contrast": "",
+ "previous": 0.5381190776824951,
+ "link": 1420,
+ "similarity": 0.6555,
+ "note": "邻段对照，线索「if」。跨章 1420，向量相近，未命中共词。",
+ "ask": "结合「route」，转变之前的必要条件是什么？",
+ "interpretation": "该句强调船长需精准导航，因珊瑚碎片若被船体轻触即足以损毁船底。此语暗示航行区域存在危险地形，需高度谨慎。短语“the captain must be very sure of his route”与“pieces of coral”构成因果：珊瑚是潜在威胁，故需确保航线安全。未解决的问题：为何仅“轻触”即致毁？未说明珊瑚硬度或船体材质，属明示事实外的推断。",
+ "anchor": "“The captain must be very sure of his route, for I see there pieces of",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 147,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the captain must be very sure of his route",
+  "轻触"
+ ]
+}

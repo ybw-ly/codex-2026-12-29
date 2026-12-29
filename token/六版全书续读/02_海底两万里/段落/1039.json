@@ -1,0 +1,52 @@
+{
+ "id": 1039,
+ "text": "“Yes, Conseil; but instead of being rolled from right to left, this olive turns from left to right.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "41",
+   100
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "right",
+  "left",
+  "olive",
+  "turns"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "“Yes, Conseil; but instead of being rolled from right to left, this olive turns from left to right.”",
+ "contrast": "",
+ "previous": 0.4786394238471985,
+ "link": 1757,
+ "similarity": 0.566,
+ "note": "邻段对照，线索「but」。跨章 1757，共词 conseil。",
+ "ask": "结合「right」，转变之前的必要条件是什么？",
+ "interpretation": "这句话明确指出橄榄滚动方向与预期相反，从左向右而非右向左，暗示观察者对运动方向的预判被打破。此描述可能用于强调视觉错觉或物理现象的反常性，与前文对滚动机制的假设形成对比。未说明为何方向逆转，也未解释其是否具有象征意义或科学依据。",
+ "anchor": "“Yes, Conseil; but instead of being rolled from right to left, this ol",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 77,
+  "prompt_tokens": 140,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

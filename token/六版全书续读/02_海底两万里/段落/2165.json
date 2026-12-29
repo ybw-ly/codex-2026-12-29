@@ -1,0 +1,54 @@
+{
+ "id": 2165,
+ "text": "“Oh, master, master! Come to me!”",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "20",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "master",
+  "come"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“Oh, master, master!",
+ "contrast": " Come to me!”",
+ "previous": 0.33079856634140015,
+ "link": 285,
+ "similarity": 0.6674,
+ "note": "与上段关联较弱。跨章 285，共词 master。",
+ "ask": "结合「master」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为呼喊式重复，体现说话者对“master”的极度依赖或情感投射，重复“master”强化情感强度，暗示其身份地位或心理依附。明示为情绪激动的呼求，猜测可能隐含对权威的服从或对拯救的渴望。未解决的问题：为何仅用“master”而不提具体身份或情境？是否因文化语境中“master”已隐含特定角色？",
+ "anchor": "“Oh, master, master!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 117,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

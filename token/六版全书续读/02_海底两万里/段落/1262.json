@@ -1,0 +1,54 @@
+{
+ "id": 1262,
+ "text": "“Sharks!” exclaimed I.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "13",
+   22
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "sharks",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   22
+  ]
+ ],
+ "center": [
+  0,
+  9
+ ],
+ "quote": "“Sharks!”",
+ "contrast": " exclaimed I.",
+ "previous": 0.5596336126327515,
+ "link": 2296,
+ "similarity": 0.8112,
+ "note": "邻段对照。跨章 2296，共词 exclaimed。",
+ "ask": "结合「sharks」，答复改变了先前哪项要求？",
+ "interpretation": "“Sharks!”是说话者突然发出的惊呼，表明他目睹了鲨鱼的出现，情绪上带有震惊或恐惧。该短语作为直接引语，强调事件的突发性，与后文可能描述的危险或反应形成因果联系。明示的是情绪反应和事件触发，但未说明为何看到鲨鱼、是否在特定场景（如海中或岸边），以及后续行动如何展开，这些细节原文未解决。",
+ "anchor": "“Sharks!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 111,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

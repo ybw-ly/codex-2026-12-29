@@ -1,0 +1,21 @@
+{
+  "source": "timeline.json",
+  "source_sha": "52b4c40f202aa8ec513ad03ddf413f222af4feb6e92d5531d5134d95a9242fc6",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 14_技术演示",
+    "id": "made:78f0ca10111d91832e1ade4f94ab46b4",
+    "version": "b66da90251785149"
+  },
+  "output": "forward.txt",
+  "sha": "20a7f5f6f6304f6cbc09c105499d5f476fde2b9481725af1c647be7db74ee4a6"
+}

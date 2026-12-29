@@ -1,0 +1,56 @@
+{
+ "id": 239,
+ "text": "“We do also, unfortunately,” replied my father; “for indeed I had rather have been for ever ignorant than have discovered so much depravity and ingratitude in one I valued so highly.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "45",
+   183
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "unfortunately",
+  "valued",
+  "ingratitude",
+  "highly"
+ ],
+ "spans": [
+  [
+   0,
+   183
+  ]
+ ],
+ "center": [
+  0,
+  183
+ ],
+ "quote": "“We do also, unfortunately,” replied my father; “for indeed I had rather have been for ever ignorant than have discovered so much depravity and ingratitude in one I valued so highly.”",
+ "contrast": "",
+ "previous": 0.593245267868042,
+ "link": 101,
+ "similarity": 0.6743,
+ "note": "邻段对照。跨章 101，共词 father。",
+ "ask": "结合「unfortunately」，转变之前的必要条件是什么？",
+ "interpretation": "父亲回应时承认自己也遭遇了不幸，明确表达宁愿永远无知，也不愿发现所珍视之人竟有如此道德败坏与忘恩负义。此句承接前文的负面情绪，强化其情感冲击。他“宁愿无知”与“发现堕落”形成对比，凸显认知带来的痛苦。但原文未解释为何“所珍视之人”会突然背叛，也未说明父亲是否已采取行动应对。",
+ "anchor": "“We do also, unfortunately,” replied my father; “for indeed I had rath",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 155,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "宁愿无知",
+  "发现堕落",
+  "所珍视之人"
+ ]
+}

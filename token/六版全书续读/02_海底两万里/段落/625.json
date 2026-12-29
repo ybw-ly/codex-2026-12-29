@@ -1,0 +1,64 @@
+{
+ "id": 625,
+ "text": "“And now, sir, I leave you to your studies,” added the captain; “our course is E.N.E., our depth is twenty-six fathoms. Here are maps on a large scale by which you may follow it. The saloon is at your disposal, and with your permission I will retire.” Captain Nemo bowed, and I remained alone, lost in thoughts all bearing on the commander of the Nautilus.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "17",
+   356
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "maps",
+  "scale",
+  "disposal",
+  "studies"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   178
+  ],
+  [
+   178,
+   356
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "“And now, sir, I leave you to your studies,” added the captain; “our course is E.N.E., our depth is twenty-six fathoms.",
+ "contrast": " The saloon is at your disposal, and with your permission I will retire.” Captain Nemo bowed, and I remained alone, lost in thoughts all bearing on the commander of the Nautilus.",
+ "previous": 0.5493428707122803,
+ "link": 876,
+ "similarity": 0.7778,
+ "note": "邻段对照。跨章 876，共词 course, nemo, nautilus。",
+ "ask": "结合「maps」，观察者看不到什么？",
+ "interpretation": "船长以“现在，先生，我让您专心学习”为由，正式结束对主角的陪伴，同时交代航向与水深，提供大比例地图，并主动退入休息室。此语既具仪式感，又隐含权力移交之意，暗示船长对主角的尊重与信任。但未说明为何此刻必须“让其学习”，也未解释“学习”与后续任务的关联，这使读者困惑：学习是否为必要准备？还是仅为过渡性安排？",
+ "anchor": "“And now, sir, I leave you to your studies,” added the captain; “our c",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 205,
+  "total_tokens": 312,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "现在，先生，我让您专心学习",
+  "让其学习",
+  "学习"
+ ]
+}

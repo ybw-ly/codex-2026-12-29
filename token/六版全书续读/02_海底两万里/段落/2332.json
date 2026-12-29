@@ -1,0 +1,66 @@
+{
+ "id": 2332,
+ "text": "I reached my room. The captain and his second had remained on the platform. The screw was set in motion, and the Nautilus, moving with speed, was soon beyond the reach of the ship’s guns. But the pursuit continued, and Captain Nemo contented himself with keeping his distance.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "35",
+   276
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "keeping",
+  "pursuit",
+  "contented",
+  "motion"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   75
+  ],
+  [
+   75,
+   187
+  ],
+  [
+   187,
+   276
+  ]
+ ],
+ "center": [
+  187,
+  276
+ ],
+ "quote": " But the pursuit continued, and Captain Nemo contented himself with keeping his distance.",
+ "contrast": " The screw was set in motion, and the Nautilus, moving with speed, was soon beyond the reach of the ship’s guns.",
+ "previous": 0.6533064246177673,
+ "link": 2217,
+ "similarity": 0.8352,
+ "note": "邻段对照，线索「But」。跨章 2217，共词 soon, room, nemo, nautilus。",
+ "ask": "结合「keeping」，行动改变了谁的处境？",
+ "interpretation": "尽管追击仍在继续，尼莫船长选择保持距离，未主动攻击或缩短距离，表明他有意控制局势而非急于决战。此行为暗示其战术保守或有其他目的，如避免暴露弱点或等待时机。但原文未说明他为何不反击，也未解释其“保持距离”的具体战略意图，这一动机仍属未解之谜。",
+ "anchor": "But the pursuit continued, and Captain Nemo contented himself with kee",
+ "offset": 188,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 175,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "保持距离"
+ ]
+}

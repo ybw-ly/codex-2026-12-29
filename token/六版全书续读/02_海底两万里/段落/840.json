@@ -1,0 +1,56 @@
+{
+ "id": 840,
+ "text": "They sought in vain. The Esperance and the Récherché passed before Vanikoro without stopping there, and in fact this voyage was most disastrous, as it cost D’Entrecasteaux his life, and those of two of his lieutenants, besides several of his crew.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "33",
+   247
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "esperance",
+  "disastrous",
+  "entrecasteaux",
+  "cherch"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   247
+  ]
+ ],
+ "center": [
+  20,
+  247
+ ],
+ "quote": " The Esperance and the Récherché passed before Vanikoro without stopping there, and in fact this voyage was most disastrous, as it cost D’Entrecasteaux his life, and those of two of his lieutenants, besides several of his crew.",
+ "contrast": "They sought in vain.",
+ "previous": 0.5964287519454956,
+ "link": 156,
+ "similarity": 0.6532,
+ "note": "邻段对照。跨章 156，共词 crew。",
+ "ask": "结合「esperance」，转变之前的必要条件是什么？",
+ "interpretation": "两艘船“Esperance”与“Récherché”在未停靠万尼科罗岛的情况下驶过，说明该岛未被纳入此次航行的补给或探索计划。此行为与后续灾难性后果形成对比，暗示决策失误或情报缺失。但原文未解释为何两船选择绕过该岛，也未说明是否因天气、导航或战略调整所致，这一动机仍属未解之谜。",
+ "anchor": "The Esperance and the Récherché passed before Vanikoro without stoppin",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 175,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

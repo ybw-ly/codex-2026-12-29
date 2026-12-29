@@ -1,0 +1,54 @@
+{
+ "id": 441,
+ "text": "“You said that we should be free on board.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "31",
+   43
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "free",
+  "board"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "“You said that we should be free on board.”",
+ "contrast": "",
+ "previous": 0.48743411898612976,
+ "link": 2216,
+ "similarity": 0.6797,
+ "note": "邻段对照。跨章 2216，共词 free。",
+ "ask": "结合「free」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是对话中一方对另一方先前主张的直接引用，强调“交货时货物应处于自由状态”，即货物在装船时未被任何第三方控制，可自由转移。该短语与贸易术语中的“FOB”（离岸价）相关，暗示交货责任划分。但原文未说明此主张是否被接受或后续如何执行，也未解释“自由”在法律或实务中的具体界定，存在未解决的执行争议。",
+ "anchor": "“You said that we should be free on board.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 120,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "交货时货物应处于自由状态",
+  "FOB",
+  "自由"
+ ]
+}

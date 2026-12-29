@@ -1,0 +1,57 @@
+{
+ "id": 352,
+ "text": "“Go on in your turn,” I said to the harpooner; “speak your best Anglo-Saxon, and try to do better than I.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "29",
+   106
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "anglo",
+  "saxon",
+  "best",
+  "turn"
+ ],
+ "spans": [
+  [
+   0,
+   106
+  ]
+ ],
+ "center": [
+  0,
+  106
+ ],
+ "quote": "“Go on in your turn,” I said to the harpooner; “speak your best Anglo-Saxon, and try to do better than I.”",
+ "contrast": "",
+ "previous": 0.5009253025054932,
+ "link": 724,
+ "similarity": 0.7087,
+ "note": "邻段对照。跨章 724，共词 harpooner。",
+ "ask": "结合「anglo」，答复改变了先前哪项要求？",
+ "interpretation": "我命令捕鲸手继续发言，要求他用最地道的盎格鲁-撒克逊语表达，暗示我本人的表达不够理想。此语境中，“Anglo-Saxon”并非指古英语，而是泛指英语的“正宗”或“纯正”形式，隐含对语言纯度的推崇。但为何我主动要求对方“做得更好”，却未说明我自己的表达有何缺陷？原文未解释我为何如此评价自己，也未说明“更好”具体指什么标准。",
+ "anchor": "“Go on in your turn,” I said to the harpooner; “speak your best Anglo-",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 154,
+  "total_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "正宗",
+  "纯正",
+  "做得更好",
+  "更好"
+ ]
+}

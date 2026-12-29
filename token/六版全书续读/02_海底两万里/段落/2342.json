@@ -1,0 +1,68 @@
+{
+ "id": 2342,
+ "text": "Part of the night passed without any incident. We watched the opportunity for action. We spoke little, for we were too much moved. Ned Land would have thrown himself into the sea, but I forced him to wait. According to my idea, the Nautilus would attack the ship at her water-line, and then it would not only be possible, but easy to fly.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "45",
+   338
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "forced",
+  "action",
+  "incident",
+  "spoke"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   85
+  ],
+  [
+   85,
+   130
+  ],
+  [
+   130,
+   205
+  ],
+  [
+   205,
+   338
+  ]
+ ],
+ "center": [
+  205,
+  338
+ ],
+ "quote": " According to my idea, the Nautilus would attack the ship at her water-line, and then it would not only be possible, but easy to fly.",
+ "contrast": " Ned Land would have thrown himself into the sea, but I forced him to wait.",
+ "previous": 0.8398274779319763,
+ "link": 2355,
+ "similarity": 0.8501,
+ "note": "延续上段，线索「but」。跨章 2355，共词 thrown, watched, part, night。",
+ "ask": "结合「forced」，行动改变了谁的处境？",
+ "interpretation": "根据我的设想，鹦鹉螺号将从水线高度发起攻击，这样不仅可行，而且容易实现。这一策略依赖于潜艇在水面以下隐蔽接近目标，再从水线处突袭，以确保攻击的突然性和有效性。但原文未说明为何选择水线高度，也未解释如何确保攻击时机与位置精准无误，这仍是未解的技术细节。",
+ "anchor": "According to my idea, the Nautilus would attack the ship at her water-",
+ "offset": 206,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 191,
+  "total_tokens": 274,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

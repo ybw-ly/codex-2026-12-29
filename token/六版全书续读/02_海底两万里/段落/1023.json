@@ -1,0 +1,62 @@
+{
+ "id": 1023,
+ "text": "“M. Aronnax,” replied Captain Nemo, placing his fingers on the organ stops, “when all the natives of Papua are assembled on this shore, the Nautilus will have nothing to fear from their attacks.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "25",
+   195
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "stops",
+  "placing",
+  "assembled",
+  "attacks"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   195
+  ]
+ ],
+ "center": [
+  3,
+  195
+ ],
+ "quote": " Aronnax,” replied Captain Nemo, placing his fingers on the organ stops, “when all the natives of Papua are assembled on this shore, the Nautilus will have nothing to fear from their attacks.”",
+ "contrast": "“M.",
+ "previous": 0.41295236349105835,
+ "link": 2267,
+ "similarity": 0.8029,
+ "note": "邻段对照。跨章 2267，共词 aronnax, will, nautilus。",
+ "ask": "结合「stops」，动机来自自述还是旁观推断？",
+ "interpretation": "当阿龙纳斯询问时，尼摩船长以手指触碰风琴琴键，这一动作象征他正掌控某种“声音”或“力量”来威慑潜在威胁。他声称当巴布亚全境土著集结时，鹦鹉螺号将无惧攻击，暗示其船体或武器系统具备压倒性防御力。但“风琴琴键”与“防御”无直接关联，属明示动作，其象征意义未被证实。原文未解释为何琴键动作能代表威慑，亦未说明“土著集结”是否真实存在。",
+ "anchor": "Aronnax,” replied Captain Nemo, placing his fingers on the organ stops",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 162,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "声音",
+  "力量",
+  "风琴琴键",
+  "防御",
+  "土著集结"
+ ]
+}

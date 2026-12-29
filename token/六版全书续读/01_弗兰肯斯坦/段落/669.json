@@ -1,0 +1,64 @@
+{
+ "id": 669,
+ "text": "In the meantime I took every precaution to defend my person in case the fiend should openly attack me. I carried pistols and a dagger constantly about me, and was ever on the watch to prevent artifice; and by these means gained a greater degree of tranquillity. Indeed, as the period approached, the threat appeared more as a delusion, not to be regarded as worthy to disturb my peace, while the happiness I hoped for in my marriage wore a greater appearance of certainty as the day fixed for its solemnisation drew nearer and I heard it continually spoken of as an occurrence which no accident could possibly prevent.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "35",
+   618
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "prevent",
+  "greater",
+  "defend",
+  "pistols"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   261
+  ],
+  [
+   261,
+   506
+  ],
+  [
+   506,
+   618
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "In the meantime I took every precaution to defend my person in case the fiend should openly attack me.",
+ "contrast": "tion drew nearer and I heard it continually spoken of as an occurrence which no accident could possibly prevent.",
+ "previous": 0.5691719055175781,
+ "link": 512,
+ "similarity": 0.7635,
+ "note": "邻段对照。跨章 512，共词 period, fiend。",
+ "ask": "结合「prevent」，行动改变了谁的处境？",
+ "interpretation": "作者在这一阶段为防备可能的袭击，采取了切实的自我保护措施，包括随身携带手枪与匕首，并保持高度警觉。这些行动直接回应了“fiend”可能的公开攻击威胁，构成其心理安全感的物质基础。然而，作者并未说明这些措施是否实际有效，也未解释为何“fiend”威胁在临近婚期时被他视为幻觉，这仍是一个未解决的矛盾点。",
+ "anchor": "In the meantime I took every precaution to defend my person in case th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 238,
+  "total_tokens": 336,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

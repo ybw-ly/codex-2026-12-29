@@ -1,0 +1,68 @@
+{
+ "id": 751,
+ "text": "WE HAD AT LAST arrived on the borders of this forest, doubtless one of the finest of Captain Nemo’s immense domains. He looked upon it as his own, and considered he had the same right over it that the first men had in the first days of the world. And, indeed, who would have disputed with him the possession of this submarine property? What other hardier pioneer would come, hatchet in hand, to cut down the dark copses?",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "3",
+   420
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "disputed",
+  "property",
+  "domains",
+  "hatchet"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ],
+  [
+   116,
+   246
+  ],
+  [
+   246,
+   335
+  ],
+  [
+   335,
+   420
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "WE HAD AT LAST arrived on the borders of this forest, doubtless one of the finest of Captain Nemo’s immense domains.",
+ "contrast": " And, indeed, who would have disputed with him the possession of this submarine property?",
+ "previous": 0.5500648617744446,
+ "link": 2159,
+ "similarity": 0.7393,
+ "note": "邻段对照。跨章 2159，共词 finest, world, submarine, nemo。",
+ "ask": "结合「disputed」，观察者看不到什么？",
+ "interpretation": "我们终于抵达这片森林边缘，无疑属于尼莫船长广袤领地之一。此句明示旅程终点与森林位置，暗示其重要性。\"doubtless\" 表达作者对森林价值的肯定，与后文“船长视其为己有”形成因果。但未说明为何“终于”抵达，也未解释“森林边缘”是否象征权力边界或地理转折。",
+ "anchor": "WE HAD AT LAST arrived on the borders of this forest, doubtless one of",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 212,
+  "total_tokens": 302,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长视其为己有",
+  "终于",
+  "森林边缘"
+ ]
+}

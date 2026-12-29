@@ -1,0 +1,72 @@
+{
+ "id": 387,
+ "text": "“Safie related that her mother was a Christian Arab, seized and made a slave by the Turks; recommended by her beauty, she had won the heart of the father of Safie, who married her. The young girl spoke in high and enthusiastic terms of her mother, who, born in freedom, spurned the bondage to which she was now reduced. She instructed her daughter in the tenets of her religion, and taught her to aspire to higher powers of intellect, and an independence of spirit, forbidden to the female followers of Mahomet. This lady died; but her lessons were indelibly impressed on the mind of Safie, who sickened at the prospect of again returning to Asia and being immured within the walls of a harem, allowed only to occupy herself with infantile amusements, ill suited to the temper of her soul, now accustomed to grand ideas and a noble emulation for virtue. The prospect of marrying a Christian, and remaining in a country where women were allowed to take a rank in society, was enchanting to her.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "9",
+   993
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "christian",
+  "safie",
+  "prospect",
+  "allowed"
+ ],
+ "spans": [
+  [
+   0,
+   180
+  ],
+  [
+   180,
+   319
+  ],
+  [
+   319,
+   511
+  ],
+  [
+   511,
+   756
+  ],
+  [
+   756,
+   853
+  ],
+  [
+   853,
+   993
+  ]
+ ],
+ "center": [
+  0,
+  180
+ ],
+ "quote": "“Safie related that her mother was a Christian Arab, seized and made a slave by the Turks; recommended by her beauty, she had won the heart of the father of Safie, who married her.",
+ "contrast": " This lady died; but her lessons were indelibly impressed on the mind of Safie, who sickened at the prospect of again returning to Asia and being immured within the walls of a harem, allowed only to occupy herself with infantile amusements, ill ",
+ "previous": 0.3784782886505127,
+ "link": 90,
+ "similarity": 0.6961,
+ "note": "与上段关联较弱，线索「but」。跨章 90，共词 mother, married, born, daughter。",
+ "ask": "结合「christian」，动机来自自述还是旁观推断？",
+ "interpretation": "Safie叙述其母为被土耳其人掳掠的基督教阿拉伯女子，此事件构成她母亲命运转折点。该短语明示母亲身份与遭遇，暗示其母因美貌被掳后获土耳其人收养并嫁入家庭，为后文母亲教化女儿埋下伏笔。母亲自由出身与被迫为奴的对比，强化了Safie对压迫性东方社会的抗拒。原文未解决的问题是：母亲如何在被掳后仍能保持信仰并影响女儿？",
+ "anchor": "“Safie related that her mother was a Christian Arab, seized and made a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 333,
+  "total_tokens": 443,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,60 @@
+{
+ "id": 515,
+ "text": "“You will find these same instruments in my own room, professor, where I shall have much pleasure in explaining their use to you. But first come and inspect the cabin which is set apart for your own use. You must see how you will be accommodated on board the Nautilus.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "105",
+   269
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "apart",
+  "explaining",
+  "inspect",
+  "accommodated"
+ ],
+ "spans": [
+  [
+   0,
+   129
+  ],
+  [
+   129,
+   203
+  ],
+  [
+   203,
+   269
+  ]
+ ],
+ "center": [
+  0,
+  129
+ ],
+ "quote": "“You will find these same instruments in my own room, professor, where I shall have much pleasure in explaining their use to you.",
+ "contrast": " But first come and inspect the cabin which is set apart for your own use.",
+ "previous": 0.7128130197525024,
+ "link": 561,
+ "similarity": 0.7228,
+ "note": "延续上段，线索「But」。跨章 561，共词 will, professor, come, nautilus。",
+ "ask": "结合「apart」，观察者看不到什么？",
+ "interpretation": "这句话表明说话者已提前在自己房间布置好相关仪器，暗示其对教授的到访早有准备。短语“these same instruments”指代前文提及的设备，强调其重复性与重要性，暗示这些仪器是核心工具。此句与后文“inspect the cabin”形成空间转换，暗示房间与舱室功能不同。未解决的问题：为何说话者特意强调“in my own room”，而非公共区域？是否暗示私人用途或保密性？",
+ "anchor": "“You will find these same instruments in my own room, professor, where",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 171,
+  "total_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

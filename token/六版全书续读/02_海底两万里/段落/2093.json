@@ -1,0 +1,58 @@
+{
+ "id": 2093,
+ "text": "“Yes, sir. The iceberg has shifted, and closed every outlet.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "63",
+   61
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "outlet",
+  "shifted",
+  "iceberg",
+  "closed"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   61
+  ]
+ ],
+ "center": [
+  10,
+  61
+ ],
+ "quote": " The iceberg has shifted, and closed every outlet.”",
+ "contrast": "“Yes, sir.",
+ "previous": 0.5102630853652954,
+ "link": 1980,
+ "similarity": 0.6888,
+ "note": "邻段对照。跨章 1980，共词 iceberg。",
+ "ask": "结合「outlet」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示冰山已移动并封堵所有出口，暗示系统或通道被彻底阻断。\"shifted\" 表示物理位移，\"closed every outlet\" 强调全面封锁，二者共同构成不可逆的阻塞状态。但原文未说明冰山移动的动因、封堵的“出口”具体指什么（如水流、通道或象征性路径），也未交代此状态对后续事件的影响。",
+ "anchor": "The iceberg has shifted, and closed every outlet.”",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 124,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "出口"
+ ]
+}

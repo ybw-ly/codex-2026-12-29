@@ -1,0 +1,72 @@
+{
+ "id": 876,
+ "text": "Profiting by this, I and my two companions went up on to the deserted platform. Before us was the steersman’s cage, and I expected that Captain Nemo was there directing the course of the Nautilus. I had before me the excellent charts of the Strait of Torres, made out by the hydrographical engineer Vincendon Dumoulin. These and Captain King’s are the best charts that clear the intricacies of this strait, and I consulted them attentively. Round the Nautilus the sea dashed furiously. The course of the waves, that went from southeast to northwest at the rate of two and a half miles, broke on the coral that showed itself here and there.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "12",
+   639
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "charts",
+  "strait",
+  "profiting",
+  "directing"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   196
+  ],
+  [
+   196,
+   318
+  ],
+  [
+   318,
+   440
+  ],
+  [
+   440,
+   485
+  ],
+  [
+   485,
+   639
+  ]
+ ],
+ "center": [
+  79,
+  196
+ ],
+ "quote": " Before us was the steersman’s cage, and I expected that Captain Nemo was there directing the course of the Nautilus.",
+ "contrast": " The course of the waves, that went from southeast to northwest at the rate of two and a half miles, broke on the coral that showed itself here and there.",
+ "previous": 0.7408761978149414,
+ "link": 1852,
+ "similarity": 0.8351,
+ "note": "延续上段。跨章 1852，共词 deserted, waves, nautilus, nemo。",
+ "ask": "结合「charts」，动机来自自述还是旁观推断？",
+ "interpretation": "我与同伴登上废弃平台，眼前是舵手笼，我原以为尼莫船长正在此操控鹦鹉螺号航向。此句明示我预期尼莫在笼内指挥，暗示其可能不在或未现身，与后文我查阅海图、观察海浪冲击珊瑚的细节形成对照——我专注导航而非确认船长位置。未解决的问题：为何我如此笃定尼莫在笼内？是否有视觉或逻辑依据？",
+ "anchor": "Before us was the steersman’s cage, and I expected that Captain Nemo w",
+ "offset": 80,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 260,
+  "total_tokens": 360,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

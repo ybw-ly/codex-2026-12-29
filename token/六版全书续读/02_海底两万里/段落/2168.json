@@ -1,0 +1,86 @@
+{
+ "id": 2168,
+ "text": "However, without disputing these theories, the crew of the Nautilus took possession of half a dozen manatees. They provisioned the larders with excellent flesh, superior to beef and veal. This sport was not interesting. The manatees allowed themselves to be hit without defending themselves. Several thousand pounds of meat were stored up on board to be dried, On this day, a successful haul of fish increased the stores of the Nautilus, so full of game were these seas. They were echeneides belonging to the third family of the malacopterygiens ; their flattened disks were composed of transverse movable cartilaginous plates, by which the animal was enabled to create a vacuum, and so to adhere to any object like a cupping-glass. The remora that I had observed in the Mediterranean belongs to this species. But the one of which we are speaking was the echeneis osteochera, peculiar to this sea.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "23",
+   897
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "manatees",
+  "themselves",
+  "theories",
+  "beef"
+ ],
+ "spans": [
+  [
+   0,
+   109
+  ],
+  [
+   109,
+   187
+  ],
+  [
+   187,
+   219
+  ],
+  [
+   219,
+   291
+  ],
+  [
+   291,
+   470
+  ],
+  [
+   470,
+   715
+  ],
+  [
+   715,
+   732
+  ],
+  [
+   732,
+   809
+  ],
+  [
+   809,
+   897
+  ]
+ ],
+ "center": [
+  0,
+  109
+ ],
+ "quote": "However, without disputing these theories, the crew of the Nautilus took possession of half a dozen manatees.",
+ "contrast": " But the one of which we are speaking was the echeneis osteochera, peculiar to this sea.",
+ "previous": 0.6180759072303772,
+ "link": 2172,
+ "similarity": 0.7966,
+ "note": "邻段对照，线索「However」。跨章 2172，共词 possession, pounds, belonging, interesting。",
+ "ask": "结合「manatees」，行动改变了谁的处境？",
+ "interpretation": "尽管未否定前述理论，鹦鹉螺号船员仍捕获了数头海牛，将其肉作为优质补给，优于牛肉与小牛肉。此行为非出于狩猎乐趣，因海牛毫无抵抗。该段明示船员行动与理论无关，强调实际收获。但未说明为何“不争理论”仍执行捕猎，亦未解释理论与捕猎行为间潜在关联，此为原文未解之点。",
+ "anchor": "However, without disputing these theories, the crew of the Nautilus to",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 311,
+  "total_tokens": 409,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不争理论"
+ ]
+}

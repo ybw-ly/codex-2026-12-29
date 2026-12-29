@@ -1,0 +1,65 @@
+{
+ "id": 2297,
+ "text": "“Yes, sir, the Avenger! A good name!” muttered Captain Nemo, crossing his arms.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "19",
+   79
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "muttered",
+  "avenger",
+  "crossing",
+  "arms"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   37
+  ],
+  [
+   37,
+   79
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "“Yes, sir, the Avenger!",
+ "contrast": " muttered Captain Nemo, crossing his arms.",
+ "previous": 0.6893903017044067,
+ "link": 1955,
+ "similarity": 0.7736,
+ "note": "延续上段。跨章 1955，共词 nemo。",
+ "ask": "结合「muttered」，动机来自自述还是旁观推断？",
+ "interpretation": "“yes, sir, the Avenger!”是尼摩船长对“复仇者号”舰名的确认，语气中带敬意与隐含的认同。他交叉双臂的姿态暗示其沉思或权威感，表明他认可该舰名的象征意义。此语与“复仇者”一词的军事或历史背景相关，但原文未说明他为何如此评价，也未解释“复仇者号”与他本人或潜艇的关联，这构成一个未解的细节问题：他为何对这艘船如此重视？",
+ "anchor": "“Yes, sir, the Avenger!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 129,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes, sir, the Avenger!",
+  "复仇者号",
+  "复仇者",
+  "复仇者号"
+ ]
+}

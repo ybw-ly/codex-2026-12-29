@@ -1,0 +1,112 @@
+{
+ "id": 1985,
+ "text": "About ten miles south, a solitary island rose to a height of one hundred and four yards. We made for it, but carefully, for the sea might be strewn with banks. One hour afterward we had reached it, two hours later we had made the round of it. It measured four or five miles in circumference. A narrow canal separated it from a considerable stretch of land, perhaps a continent, for we could not see its limits. The existence of this land seemed to give some color to Maury’s hypothesis. The ingenious American has remarked that between the South Pole and the sixtieth parallel, the sea is covered with floating ice of enormous size, which is never met with in the North Atlantic. From this fact he has drawn the conclusion that the Antarctic Circle incloses considerable continents, as icebergs cannot form in open sea, but only on the coasts. According to these calculations, the mass of ice surrounding the southern pole forms a vast cap, the circumference of which must be, at least, 2,500 miles. But the Nautilus, for fear of running aground, had stopped about three cables’ length from a strand over which reared a superb heap of rocks. The boat was launched; the captain, two of his men bearing instruments, Conseil, and myself were in it. It was ten in the morning. I had not seen Ned Land. Doubtless the Canadian did not wish to admit the presence of the South Pole. A few strokes of the oar brought us to the sand, where we ran ashore. Conseil was going to jump on to the land, when I held him back.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "8",
+   1508
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "circumference",
+  "pole",
+  "considerable",
+  "south"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ],
+  [
+   88,
+   159
+  ],
+  [
+   159,
+   242
+  ],
+  [
+   242,
+   291
+  ],
+  [
+   291,
+   410
+  ],
+  [
+   410,
+   486
+  ],
+  [
+   486,
+   679
+  ],
+  [
+   679,
+   843
+  ],
+  [
+   843,
+   999
+  ],
+  [
+   999,
+   1141
+  ],
+  [
+   1141,
+   1245
+  ],
+  [
+   1245,
+   1272
+  ],
+  [
+   1272,
+   1297
+  ],
+  [
+   1297,
+   1374
+  ],
+  [
+   1374,
+   1444
+  ],
+  [
+   1444,
+   1508
+  ]
+ ],
+ "center": [
+  0,
+  88
+ ],
+ "quote": "About ten miles south, a solitary island rose to a height of one hundred and four yards.",
+ "contrast": " We made for it, but carefully, for the sea might be strewn with banks.",
+ "previous": 0.47087639570236206,
+ "link": 1681,
+ "similarity": 0.819,
+ "note": "邻段对照，线索「but」。跨章 1681，共词 miles, land, seen, conseil。",
+ "ask": "结合「circumference」，观察者看不到什么？",
+ "interpretation": "约十英里南面，一座孤岛拔地而起，高一百零四码。此岛为航行者主动接近，因海域可能布满暗礁。抵达后，他们绕岛一周，确认其周长约四至五英里。岛与陆地间有窄水道隔开，陆地范围未知，似大陆。此发现支持马里亚的假说——南极圈内存在大陆，因冰山只能在近岸形成。但船长为避搁浅，未靠岸，仅派小艇登陆，且未见加拿大人内德·兰德。此处未解之谜：为何船长刻意回避登陆？是否因未知危险？",
+ "anchor": "About ten miles south, a solitary island rose to a height of one hundr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 148,
+  "prompt_tokens": 453,
+  "total_tokens": 601,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

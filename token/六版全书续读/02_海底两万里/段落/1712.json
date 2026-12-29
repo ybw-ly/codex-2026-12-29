@@ -1,0 +1,55 @@
+{
+ "id": 1712,
+ "text": "Now, one might know the history of one’s own country by heart; but in the condition I was at the time, with troubled mind and head quite lost, I could not have said a word of it.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "36",
+   178
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "condition",
+  "troubled",
+  "history",
+  "country"
+ ],
+ "spans": [
+  [
+   0,
+   178
+  ]
+ ],
+ "center": [
+  0,
+  178
+ ],
+ "quote": "Now, one might know the history of one’s own country by heart; but in the condition I was at the time, with troubled mind and head quite lost, I could not have said a word of it.",
+ "contrast": "",
+ "previous": 0.4495316445827484,
+ "link": 461,
+ "similarity": 0.6013,
+ "note": "邻段对照，线索「but」。跨章 461，向量相近，未命中共词。",
+ "ask": "结合「condition」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语通过对比强调认知状态的差异：即便某人熟记本国历史，但在“我”当时精神混乱、思维失焦的状态下，也完全无法表达。此句明示“记忆能力”与“心理状态”的关联，暗示认知功能受情绪干扰。未解决的问题是：为何“我”的心理状态如此混乱？是否与外部事件或内在情绪直接相关？",
+ "anchor": "Now, one might know the history of one’s own country by heart; but in ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 161,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "记忆能力",
+  "心理状态"
+ ]
+}

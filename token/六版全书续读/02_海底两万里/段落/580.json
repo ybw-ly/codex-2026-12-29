@@ -1,0 +1,64 @@
+{
+ "id": 580,
+ "text": "“When you are about 1,000 feet deep, the walls of the Nautilus bear a pressure of 100 atmospheres. If, then, just now you were to empty the supplementary reservoirs, to lighten the vessel, and to go up to the surface, the pumps must overcome the pressure of 100 atmospheres, which is 1,500 lbs. per square inch. From that a power ”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "19",
+   331
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "atmospheres",
+  "pressure",
+  "supplementary",
+  "lighten"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   294
+  ],
+  [
+   294,
+   311
+  ],
+  [
+   311,
+   331
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "“When you are about 1,000 feet deep, the walls of the Nautilus bear a pressure of 100 atmospheres.",
+ "contrast": " If, then, just now you were to empty the supplementary reservoirs, to lighten the vessel, and to go up to the surface, the pumps must overcome the pressure of 100 atmospheres, which is 1,500 lbs.",
+ "previous": 0.28260108828544617,
+ "link": 125,
+ "similarity": 0.8126,
+ "note": "与上段关联较弱，线索「If」。跨章 125，共词 atmospheres, pressure, inch, bear。",
+ "ask": "结合「atmospheres」，动机来自自述还是旁观推断？",
+ "interpretation": "在约一千英尺深时，鹦鹉螺号船体承受一百个大气压。此压力值直接关联后续泵系统需克服的阻力，即每平方英寸1500磅。明示的是深度与压力的正比关系，以及压力对机械系统的影响。未解决的问题是：为何此处未说明泵的功率需求或材料强度是否足以应对？",
+ "anchor": "“When you are about 1,000 feet deep, the walls of the Nautilus bear a ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 214,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

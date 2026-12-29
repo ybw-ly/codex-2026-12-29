@@ -1,0 +1,50 @@
+{
+ "id": 445,
+ "text": "附：硃砂銀",
+ "chapter": "銀",
+ "source": [
+  [
+   "OEBPS/6272271799654352539_25273-0-2.txt.html",
+   "id00445",
+   5
+  ]
+ ],
+ "heading": false,
+ "role": "史料事例",
+ "alternative": "推理辨误",
+ "terms": [
+  "砂銀",
+  "硃砂"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ]
+ ],
+ "center": [
+  0,
+  5
+ ],
+ "quote": "附：硃砂銀",
+ "contrast": "",
+ "previous": 0.5812714695930481,
+ "link": 513,
+ "similarity": 0.7338,
+ "note": "邻段对照。跨章 513，共词 硃砂。",
+ "ask": "结合「砂銀」，记载来自亲历还是转述？",
+ "interpretation": "“附：硃砂銀”为文档附加项标识，表明其内容非正文主体，而是补充材料。该短语暗示后续内容可能涉及硃砂与银的组合物或工艺，如颜料、合金或传统配方。其“附”字说明该部分可独立阅读，但需结合前文理解。未说明具体用途或来源，亦未解释为何并列“硃砂”与“银”。原文未解决此组合是否具功能性或象征性。",
+ "anchor": "附：硃砂銀",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 113,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

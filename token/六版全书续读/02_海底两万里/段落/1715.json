@@ -1,0 +1,64 @@
+{
+ "id": 1715,
+ "text": "“Well, here are learned men having to learn,” said the captain. “Come, sit down, and I will tell you a curious episode in this history. Sir, listen well,” said he; “this history will interest you on one side, for it will answer a question which doubtless you have not been able to solve.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "39",
+   288
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "history",
+  "learn",
+  "episode",
+  "solve"
+ ],
+ "spans": [
+  [
+   0,
+   63
+  ],
+  [
+   63,
+   135
+  ],
+  [
+   135,
+   288
+  ]
+ ],
+ "center": [
+  135,
+  288
+ ],
+ "quote": " Sir, listen well,” said he; “this history will interest you on one side, for it will answer a question which doubtless you have not been able to solve.”",
+ "contrast": "“Well, here are learned men having to learn,” said the captain.",
+ "previous": 0.3368767499923706,
+ "link": 561,
+ "similarity": 0.6684,
+ "note": "与上段关联较弱。跨章 561，共词 learn, will, come。",
+ "ask": "结合「history」，答复改变了先前哪项要求？",
+ "interpretation": "“Sir, listen well”是船长对听众的直接指令，意在强调后续讲述的重要性。他称这段历史“会从一个方面吸引你”，暗示其内容能解答听众尚未解决的疑问，从而建立期待。此句与前文“learned men having to learn”形成对比，凸显历史叙述的特殊价值。但原文未说明“一个方面”具体指什么，也未明确“疑问”是什么，使听众动机与内容关联性存疑。",
+ "anchor": "Sir, listen well,” said he; “this history will interest you on one sid",
+ "offset": 136,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 184,
+  "total_tokens": 287,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "会从一个方面吸引你",
+  "一个方面",
+  "疑问"
+ ]
+}

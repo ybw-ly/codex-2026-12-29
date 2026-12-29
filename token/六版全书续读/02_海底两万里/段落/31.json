@@ -1,0 +1,56 @@
+{
+ "id": 31,
+ "text": "There remained then only two possible solutions of the question, which created two distinct parties: on one side, those who were for a monster of colossal strength; on the other, those who were for a submarine vessel of enormous motive power.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "7",
+   242
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "distinct",
+  "created",
+  "colossal",
+  "motive"
+ ],
+ "spans": [
+  [
+   0,
+   242
+  ]
+ ],
+ "center": [
+  0,
+  242
+ ],
+ "quote": "There remained then only two possible solutions of the question, which created two distinct parties: on one side, those who were for a monster of colossal strength; on the other, those who were for a submarine vessel of enormous motive power.",
+ "contrast": "",
+ "previous": 0.5160155296325684,
+ "link": 2319,
+ "similarity": 0.5759,
+ "note": "邻段对照。跨章 2319，共词 monster, submarine, vessel。",
+ "ask": "结合「distinct」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语表明在前文讨论中，问题已发展至仅剩两种可选方案，暗示此前存在多种设想或争议，但最终被归约为二元对立。它连接“问题”与“两种方案”，强调决策的二分性。明示的是选项的穷尽性，但未说明为何其他方案被排除，也未解释“问题”具体指什么，这仍是未解之点。",
+ "anchor": "There remained then only two possible solutions of the question, which",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 159,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "问题",
+  "两种方案",
+  "问题"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": 473,
+ "text": "“The greater part of these dishes are unknown to you,” he said to me. “However, you may partake of them without fear. They are wholesome and nourishing. For a long time I have renounced the food of the earth, and I am never ill now. My crew, who are healthy, are fed on the same food.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "63",
+   285
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "food",
+  "wholesome",
+  "healthy",
+  "dishes"
+ ],
+ "spans": [
+  [
+   0,
+   69
+  ],
+  [
+   69,
+   117
+  ],
+  [
+   117,
+   152
+  ],
+  [
+   152,
+   232
+  ],
+  [
+   232,
+   285
+  ]
+ ],
+ "center": [
+  152,
+  232
+ ],
+ "quote": " For a long time I have renounced the food of the earth, and I am never ill now.",
+ "contrast": " “However, you may partake of them without fear.",
+ "previous": 0.3923541307449341,
+ "link": 909,
+ "similarity": 0.6691,
+ "note": "邻段对照，线索「However」。跨章 909，向量相近，未命中共词。",
+ "ask": "结合「food」，观察者看不到什么？",
+ "interpretation": "说话者长期放弃陆地食物，却保持健康无病，以此证明其饮食方式有效。他将自身状态与船员的健康并列，强化说服力。此句与前文“食物无害”形成因果支撑，暗示非传统饮食的益处。但原文未说明“放弃陆地食物”具体指什么，也未解释为何“不生病”与“饮食”必然相关，存在因果未证之疑。",
+ "anchor": "For a long time I have renounced the food of the earth, and I am never",
+ "offset": 153,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 188,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "食物无害",
+  "放弃陆地食物",
+  "不生病",
+  "饮食"
+ ]
+}

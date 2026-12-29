@@ -1,0 +1,21 @@
+{
+  "source": "timeline.json",
+  "source_sha": "f6d477fdfe51fc6d212d822b0e693c9a8ab0960602d2b9495d89afc61bdca199",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 15_访谈",
+    "id": "made:fe0f9842e832925167b1b870a560160f",
+    "version": "a632d6e7fb088282"
+  },
+  "output": "forward.txt",
+  "sha": "995fdc6c80155b5fbbfb793262c562b2436f8bd2f7d9df914ca3cc281c141c74"
+}

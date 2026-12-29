@@ -1,0 +1,53 @@
+{
+ "id": 2078,
+ "text": "“And then?”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "48",
+   11
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   11
+  ]
+ ],
+ "center": [
+  0,
+  11
+ ],
+ "quote": "“And then?”",
+ "contrast": "",
+ "previous": 0.36942270398139954,
+ "link": 558,
+ "similarity": 0.768,
+ "note": "与上段关联较弱。跨章 558，向量相近，未命中共词。",
+ "ask": "结合「“And then?”」，答复改变了先前哪项要求？",
+ "interpretation": "“and then?” 是一个转折性疑问句，暗示前文所述事件或结论之后尚有未完成或未预期的后续。它常用于推动对话或叙事继续，表达对下一步发展的期待或质疑。该短语本身无具体事件，但其存在表明前文存在一个“节点”或“停顿”，需后续补充。原文未说明“然后”发生什么，仅留下悬念，未解决“之后如何”的具体问题。",
+ "anchor": "“And then?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 107,
+  "total_tokens": 204,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "and then?",
+  "节点",
+  "停顿",
+  "然后",
+  "之后如何"
+ ]
+}

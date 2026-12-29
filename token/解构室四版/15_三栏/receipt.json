@@ -1,0 +1,21 @@
+{
+  "source": "timeline.json",
+  "source_sha": "831077998ea881629879e886021490e53874ac55a02f7e60139890b692af0c1f",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 15_三栏",
+    "id": "made:6c5f79b05433d146fd00127cf04ca350",
+    "version": "d4452791c5b6144d"
+  },
+  "output": "forward.txt",
+  "sha": "8d3038cec746c6d07c5fde92416bd9bfa9fbfd59c843f3399162aa9b5c0f1f55"
+}

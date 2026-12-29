@@ -1,0 +1,64 @@
+{
+ "id": 755,
+ "text": "These plants are self-propagated, and the principle of their existence is in the water, which upholds and nourishes them. The greater number, instead of leaves, shoot forth blades of capricious shapes comprised within a scale of colors—pink, carmine, green, olive, fawn, and brown. I saw there (but not dried up, as our specimens of the Nautilus are) pavonari spread like a fan as if to catch the breeze; scarlet ceramies, whose laminaries extended their edible shoots of fern-shaped nereocysti, which grow to a height of fifteen feet; clusters of acetabuli, whose stems increase in size upward; and numbers of other marine plants, all devoid of flowers!",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "7",
+   654
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "plants",
+  "principle",
+  "pavonari",
+  "ceramies"
+ ],
+ "spans": [
+  [
+   0,
+   121
+  ],
+  [
+   121,
+   281
+  ],
+  [
+   281,
+   526
+  ],
+  [
+   526,
+   654
+  ]
+ ],
+ "center": [
+  526,
+  654
+ ],
+ "quote": "een feet; clusters of acetabuli, whose stems increase in size upward; and numbers of other marine plants, all devoid of flowers!",
+ "contrast": " The greater number, instead of leaves, shoot forth blades of capricious shapes comprised within a scale of colors—pink, carmine, green, olive, fawn, and brown.",
+ "previous": 0.6197540760040283,
+ "link": 745,
+ "similarity": 0.7068,
+ "note": "邻段对照，线索「instead」。跨章 745，共词 plants, spread, green, brown。",
+ "ask": "结合「plants」，观察者看不到什么？",
+ "interpretation": "文中描述的“acetabuli”植物，其茎干自下而上逐渐增粗，形成向上扩展的形态。这一特征与前文提到的“scarlet ceramies”和“pavonari”形成对比，后者分别以扇形展开或高耸蕨状结构为特点，暗示不同植物的生长策略。但原文未说明这种向上增粗的机制是否与水压、光照或营养分布相关，也未解释为何该形态在海洋环境中具有优势，这仍是未解之谜。",
+ "anchor": "een feet; clusters of acetabuli, whose stems increase in size upward; ",
+ "offset": 526,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 270,
+  "total_tokens": 384,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

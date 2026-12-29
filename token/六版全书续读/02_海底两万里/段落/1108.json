@@ -1,0 +1,64 @@
+{
+ "id": 1108,
+ "text": "THE FOLLOWING DAY, 10TH of January, the Nautilus continued her course between two seas, but with such remarkable speed that I could not estimate it at less than thirty-five miles an hour. The rapidity of her screw was such that I could neither follow nor count its evolutions. When I reflected that this marvelous electric agent, after having afforded motion, heat, and light to the Nautilus, still protected her from outward attack, and transformed her into an ark of safety which no profane hand might touch without being thunder-stricken, my admiration was unbounded, and from the structure it extended to the engineer who had called it into existence.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "3",
+   655
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "evolutions",
+  "afforded",
+  "transformed",
+  "outward"
+ ],
+ "spans": [
+  [
+   0,
+   187
+  ],
+  [
+   187,
+   276
+  ],
+  [
+   276,
+   521
+  ],
+  [
+   521,
+   655
+  ]
+ ],
+ "center": [
+  0,
+  187
+ ],
+ "quote": "THE FOLLOWING DAY, 10TH of January, the Nautilus continued her course between two seas, but with such remarkable speed that I could not estimate it at less than thirty-five miles an hour.",
+ "contrast": "ng thunder-stricken, my admiration was unbounded, and from the structure it extended to the engineer who had called it into existence.",
+ "previous": 0.4094269275665283,
+ "link": 1233,
+ "similarity": 0.7848,
+ "note": "邻段对照，线索「but」。跨章 1233，共词 january, follow, course, electric。",
+ "ask": "结合「evolutions」，转变之前的必要条件是什么？",
+ "interpretation": "次日一月十日，鹦鹉螺号继续航行于两海之间，速度惊人，达每小时三十五英里以上。作者强调其航速之快，连螺旋桨的旋转都无法看清，凸显其动力系统的非凡。此句为后续对电能多用途的赞叹铺垫，明示时间与状态，暗示技术已超越常规认知。未解决的问题：为何作者未说明航行方向或目标海域？",
+ "anchor": "THE FOLLOWING DAY, 10TH of January, the Nautilus continued her course ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 253,
+  "total_tokens": 347,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

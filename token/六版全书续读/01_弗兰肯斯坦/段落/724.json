@@ -1,0 +1,63 @@
+{
+ "id": 724,
+ "text": "As I still pursued my journey to the northward, the snows thickened and the cold increased in a degree almost too severe to support. The peasants were shut up in their hovels, and only a few of the most hardy ventured forth to seize the animals whom starvation had forced from their hiding-places to seek for prey. The rivers were covered with ice and no fish could be procured; and thus I was cut off from my chief article of maintenance.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "16",
+   439
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "hardy",
+  "starvation",
+  "maintenance",
+  "northward"
+ ],
+ "spans": [
+  [
+   0,
+   132
+  ],
+  [
+   132,
+   314
+  ],
+  [
+   314,
+   439
+  ]
+ ],
+ "center": [
+  314,
+  439
+ ],
+ "quote": " The rivers were covered with ice and no fish could be procured; and thus I was cut off from my chief article of maintenance.",
+ "contrast": "As I still pursued my journey to the northward, the snows thickened and the cold increased in a degree almost too severe to support.",
+ "previous": 0.40063729882240295,
+ "link": 324,
+ "similarity": 0.7527,
+ "note": "邻段对照。跨章 324，共词 covered, seek, cold。",
+ "ask": "结合「hardy」，观察者看不到什么？",
+ "interpretation": "河流封冻导致无法捕鱼，这是作者物资匮乏的直接原因。冰层阻断了他赖以维生的鱼源，与前文“雪厚、寒冷加剧”“农人闭户”形成环境恶化与生存资源断绝的连锁反应。明示的是冰封与无鱼，隐含的是生存危机加剧。但原文未解释作者如何应对这一困境，也未说明是否还有其他替代食物来源。",
+ "anchor": "The rivers were covered with ice and no fish could be procured; and th",
+ "offset": 315,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 212,
+  "total_tokens": 305,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "雪厚、寒冷加剧",
+  "农人闭户"
+ ]
+}

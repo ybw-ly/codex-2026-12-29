@@ -1,0 +1,52 @@
+{
+ "id": 1102,
+ "text": "“I am struck by a thunderbolt,” cried he, with an oath.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "104",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "thunderbolt",
+  "oath",
+  "cried",
+  "struck"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "“I am struck by a thunderbolt,” cried he, with an oath.",
+ "contrast": "",
+ "previous": 0.43552258610725403,
+ "link": 1503,
+ "similarity": 0.6769,
+ "note": "邻段对照。跨章 1503，共词 cried。",
+ "ask": "结合「thunderbolt」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示人物因突发惊雷而受惊，伴随咒骂，暗示其情绪剧烈波动。短语“I am struck by a thunderbolt”为比喻，非字面遭雷击，而是形容震惊或震撼。与“with an oath”结合，强化其情绪失控的戏剧性。未解决的问题：为何此比喻未被其他角色察觉或回应？是否暗示人物孤立或场景特殊？",
+ "anchor": "“I am struck by a thunderbolt,” cried he, with an oath.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 130,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

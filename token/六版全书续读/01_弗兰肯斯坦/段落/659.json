@@ -1,0 +1,65 @@
+{
+ "id": 659,
+ "text": "The tranquillity which I now enjoyed did not endure. Memory brought madness with it; and when I thought of what had passed a real insanity possessed me; sometimes I was furious and burnt with rage; sometimes low and despondent. I neither spoke nor looked at any one, but sat motionless, bewildered by the multitude of miseries that overcame me.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "25",
+   344
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "furious",
+  "insanity",
+  "burnt",
+  "bewildered"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   227
+  ],
+  [
+   227,
+   344
+  ]
+ ],
+ "center": [
+  52,
+  227
+ ],
+ "quote": " Memory brought madness with it; and when I thought of what had passed a real insanity possessed me; sometimes I was furious and burnt with rage; sometimes low and despondent.",
+ "contrast": " I neither spoke nor looked at any one, but sat motionless, bewildered by the multitude of miseries that overcame me.",
+ "previous": 0.583846926689148,
+ "link": 217,
+ "similarity": 0.8012,
+ "note": "邻段对照，线索「but」。跨章 217，共词 multitude, overcame, passed。",
+ "ask": "结合「furious」，转变之前的必要条件是什么？",
+ "interpretation": "记忆的回溯触发了疯狂，过去经历的重演直接导致精神崩溃，情绪在狂怒与沮丧间剧烈波动。此短语明确指出“记忆”是引发“疯狂”的直接诱因，与后文“我既不说话也不看任何人”的行为形成因果链。但原文未解释为何仅“回忆过去”就足以引发如此剧烈的精神状态，也未说明记忆内容是否具特定触发性。",
+ "anchor": "Memory brought madness with it; and when I thought of what had passed ",
+ "offset": 53,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 190,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "记忆",
+  "疯狂",
+  "我既不说话也不看任何人",
+  "回忆过去"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": 646,
+ "text": "Our imagination was kept at its height; interjections followed quickly on each other. Ned named the fish, and Conseil classed them. I was in ecstasies with the vivacity of their movements and the beauty of their forms. Never had it been given to me to surprise these animals, alive and at liberty, in their natural element. I will not mention all the varieties which passed before my dazzled eyes, all the collection of the seas of China and Japan. These fish, more numerous than the birds of the air, came, attracted, no doubt, by the brilliant focus of the electric light.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "38",
+   574
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "vivacity",
+  "focus",
+  "beauty",
+  "alive"
+ ],
+ "spans": [
+  [
+   0,
+   85
+  ],
+  [
+   85,
+   131
+  ],
+  [
+   131,
+   218
+  ],
+  [
+   218,
+   323
+  ],
+  [
+   323,
+   448
+  ],
+  [
+   448,
+   574
+  ]
+ ],
+ "center": [
+  448,
+  574
+ ],
+ "quote": " These fish, more numerous than the birds of the air, came, attracted, no doubt, by the brilliant focus of the electric light.",
+ "contrast": " Ned named the fish, and Conseil classed them.",
+ "previous": 0.6902301907539368,
+ "link": 1649,
+ "similarity": 0.7577,
+ "note": "延续上段。跨章 1649，共词 beauty, fish, quickly, birds。",
+ "ask": "结合「vivacity」，观察者看不到什么？",
+ "interpretation": "这些鱼比空中飞鸟更密集，被电光吸引而来。作者通过对比鱼群密度与鸟类数量，强调其视觉冲击力，同时暗示电光作为诱因。明示的是鱼群受光吸引，未明示的是为何电光能吸引如此多鱼种，是否所有鱼都如此反应，或仅特定种类。此句未解释电光机制或生态学原理，仅陈述现象。",
+ "anchor": "These fish, more numerous than the birds of the air, came, attracted, ",
+ "offset": 449,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 242,
+  "total_tokens": 333,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

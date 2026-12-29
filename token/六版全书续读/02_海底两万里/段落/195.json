@@ -1,0 +1,85 @@
+{
+ "id": 195,
+ "text": "The crew were on their feet all night. No one thought of sleep. The Abraham Lincoln, not being able to struggle with such velocity, had moderated its pace, and sailed at half speed. For its part, the narwhal, imitating the frigate, let the waves rock it at will, and seemed decided not to leave the scene of the struggle. Toward midnight, however, it disappeared, or, to use a more appropriate term, it “died out” like a large glow-worm. Had it fled? One could only fear, not hope it. But at seven minutes to one o’clock in the morning a deafening whistling was heard, like that produced by a body of water rushing with great violence.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "20",
+   635
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "struggle",
+  "appropriate",
+  "worm",
+  "midnight"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   63
+  ],
+  [
+   63,
+   181
+  ],
+  [
+   181,
+   321
+  ],
+  [
+   321,
+   437
+  ],
+  [
+   437,
+   450
+  ],
+  [
+   450,
+   484
+  ],
+  [
+   484,
+   635
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "The crew were on their feet all night.",
+ "contrast": " Toward midnight, however, it disappeared, or, to use a more appropriate term, it “died out” like a large glow-worm.",
+ "previous": 0.5015225410461426,
+ "link": 2355,
+ "similarity": 0.8317,
+ "note": "邻段对照，线索「however」。跨章 2355，共词 scene, sleep, morning, crew。",
+ "ask": "结合「struggle」，行动改变了谁的处境？",
+ "interpretation": "船员整夜未眠，全神贯注于海面的激烈对峙。此句明示了人类一方的警觉状态，与后文“亚伯拉罕·林肯号”减速、“独角鲸”沉寂形成对比，暗示人类在被动中仍保持高度戒备。该短语与“独角鲸消失”“水声轰鸣”等细节构成时间与态势的张力：人类未眠，但敌方动作神秘，最终爆发声暗示冲突未止。未解决的问题：为何船员未眠却无进一步行动？是否因缺乏武器或信息？",
+ "anchor": "The crew were on their feet all night.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 261,
+  "total_tokens": 391,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号",
+  "独角鲸",
+  "独角鲸消失",
+  "水声轰鸣"
+ ]
+}

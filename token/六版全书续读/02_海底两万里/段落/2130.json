@@ -1,0 +1,49 @@
+{
+ "id": 2130,
+ "text": "“Let us try it,” I said resolutely.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "35",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "resolutely"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  35
+ ],
+ "quote": "“Let us try it,” I said resolutely.",
+ "contrast": "",
+ "previous": 0.3783153295516968,
+ "link": 1974,
+ "similarity": 0.7268,
+ "note": "与上段关联较弱。跨章 1974，向量相近，未命中共词。",
+ "ask": "结合「resolutely」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明说话者已下定决心采取行动，语气坚定，暗示此前可能有犹豫或反对意见。\"resolutely\" 强调其意志力，与“Let us try it”这一提议形成行动导向的结合。该短语是明示的决策节点，但未说明“它”指代何事，亦未交代为何此前犹豫，故原文未解释“它”的具体内容及决策背景。",
+ "anchor": "“Let us try it,” I said resolutely.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 122,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

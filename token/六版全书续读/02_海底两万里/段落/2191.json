@@ -1,0 +1,82 @@
+{
+ "id": 2191,
+ "text": "“Nothing, my friends; at least of that which passes the limit of truth to get to fable or legend. Nevertheless, there must be some ground for the imagination of the story-tellers. One cannot deny that poulps and cuttle-fish exist of a large species, inferior, however, to the cetaceans. Aristotle has stated the dimensions of a cuttle-fish as five cubits, or nine feet two inches. Our fishermen frequently see some that are more than four feet long. Some skeletons of poulps are preserved in the museums of Trieste and Montpellier, that measure two yards in length. Besides, according to the calculations of some naturalists, one of these animals, only six feet long, would have tentacles twenty-seven feet long. That would suffice to make a formidable monster.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "22",
+   762
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "cuttle",
+  "poulps",
+  "feet",
+  "legend"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ],
+  [
+   97,
+   179
+  ],
+  [
+   179,
+   286
+  ],
+  [
+   286,
+   380
+  ],
+  [
+   380,
+   449
+  ],
+  [
+   449,
+   565
+  ],
+  [
+   565,
+   712
+  ],
+  [
+   712,
+   762
+  ]
+ ],
+ "center": [
+  565,
+  712
+ ],
+ "quote": " Besides, according to the calculations of some naturalists, one of these animals, only six feet long, would have tentacles twenty-seven feet long.",
+ "contrast": " One cannot deny that poulps and cuttle-fish exist of a large species, inferior, however, to the cetaceans.",
+ "previous": 0.488857626914978,
+ "link": 5,
+ "similarity": 0.7195,
+ "note": "邻段对照，线索「however」。跨章 5，共词 feet, exist, dimensions, length。",
+ "ask": "结合「cuttle」，观察者看不到什么？",
+ "interpretation": "该短语引出自然学家对章鱼或乌贼体型的推算，强调其触手长度远超身体，从而为“怪物”形象提供科学依据。前文提及真实生物存在，此句则用数据强化想象基础，暗示体型比例的夸张性。但原文未说明这些计算是否基于现存标本或理论模型，亦未解释为何仅六英尺体长对应二十七英尺触手，此比例是否合理存疑。",
+ "anchor": "Besides, according to the calculations of some naturalists, one of the",
+ "offset": 566,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 281,
+  "total_tokens": 382,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怪物"
+ ]
+}

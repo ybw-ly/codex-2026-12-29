@@ -1,0 +1,96 @@
+{
+ "id": 2281,
+ "text": "IN CONSEQUENCE OF THE storm, we had been thrown eastward once more. All hope of escape on the shores of New York or St. Lawrence had faded away; and poor Ned, in despair, had isolated himself like Captain Nemo. Conseil and I, however, never left each other. I said that the Nautilus had gone aside to the east. I should have said (to be more exact) the northeast. For some days it wandered, first on the surface and then beneath it, amid those fogs so dreaded by sailors. What accidents are due to these thick fogs! What shocks upon these reefs when the wind drowns the breaking of the waves! What collisions between vessels, in spite of their warning lights, whistles, and alarm-bells! And the bottoms of these seas look like a field of battle, where still lie all the conquered of the ocean; some old and already incrusted, others fresh and reflecting from their iron bands and copper plates the brilliancy of our lantern.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "3",
+   924
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "fogs",
+  "eastward",
+  "wandered",
+  "accidents"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   119
+  ],
+  [
+   119,
+   210
+  ],
+  [
+   210,
+   257
+  ],
+  [
+   257,
+   310
+  ],
+  [
+   310,
+   363
+  ],
+  [
+   363,
+   471
+  ],
+  [
+   471,
+   515
+  ],
+  [
+   515,
+   592
+  ],
+  [
+   592,
+   686
+  ],
+  [
+   686,
+   924
+  ]
+ ],
+ "center": [
+  0,
+  67
+ ],
+ "quote": "IN CONSEQUENCE OF THE storm, we had been thrown eastward once more.",
+ "contrast": " Conseil and I, however, never left each other.",
+ "previous": 0.385508269071579,
+ "link": 2242,
+ "similarity": 0.865,
+ "note": "邻段对照，线索「however」。跨章 2242，共词 york, escape, shores, hope。",
+ "ask": "结合「fogs」，转变之前的必要条件是什么？",
+ "interpretation": "风暴导致潜艇再次向东漂移，这是自然力量对航向的强制改变。作者强调“once more”，暗示此前已有类似情况，形成重复性灾难。此短语与后文“希望在纽约或圣劳伦斯海岸逃生”被破灭直接关联，说明风暴是导致绝望的直接原因。明示的是风暴后的地理位移，猜测的是为何“再次”向东——是否因洋流或风向持续作用？原文未解释“再次”的具体机制或频率。",
+ "anchor": "IN CONSEQUENCE OF THE storm, we had been thrown eastward once more.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 325,
+  "total_tokens": 432,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "希望在纽约或圣劳伦斯海岸逃生",
+  "再次",
+  "再次"
+ ]
+}

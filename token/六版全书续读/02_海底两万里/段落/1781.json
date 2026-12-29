@@ -1,0 +1,79 @@
+{
+ "id": 1781,
+ "text": "But Captain Nemo was still mounting. I could not stay behind. I followed boldly. My stick gave me good help. A false step would have been dangerous on the narrow passes sloping down to the sides of the gulfs; but I walked with firm step, without feeling any giddiness. Now I jumped a crevice the depth of which would have made me hesitate had it been among the glaciers on the land; now I ventured on the unsteady trunk of a tree, thrown across from one abyss to the other, without looking under my feet, having only eyes to admire the wild sights of this region.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "39",
+   563
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "step",
+  "giddiness",
+  "mounting",
+  "false"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   61
+  ],
+  [
+   61,
+   80
+  ],
+  [
+   80,
+   108
+  ],
+  [
+   108,
+   268
+  ],
+  [
+   268,
+   513
+  ],
+  [
+   513,
+   563
+  ]
+ ],
+ "center": [
+  108,
+  268
+ ],
+ "quote": " A false step would have been dangerous on the narrow passes sloping down to the sides of the gulfs; but I walked with firm step, without feeling any giddiness.",
+ "contrast": "But Captain Nemo was still mounting.",
+ "previous": 0.7461168169975281,
+ "link": 2011,
+ "similarity": 0.8063,
+ "note": "延续上段，线索「But」。跨章 2011，共词 narrow, behind, eyes, nemo。",
+ "ask": "结合「step」，行动改变了谁的处境？",
+ "interpretation": "该短语强调地形险峻：狭窄陡坡处稍有不慎即危及安全。作者用“false step”暗示动作需精准，而“dangerous”点明后果严重。后文“without feeling any giddiness”与之形成对比，凸显其心理镇定。但原文未解释为何作者在如此危险处仍“boldly followed”，也未说明“my stick gave me good help”如何具体支撑其行动，这构成未解细节。",
+ "anchor": "A false step would have been dangerous on the narrow passes sloping do",
+ "offset": 109,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 239,
+  "total_tokens": 341,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "boldly followed",
+  "my stick gave me good help"
+ ]
+}

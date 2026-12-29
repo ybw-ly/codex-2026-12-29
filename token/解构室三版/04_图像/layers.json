@@ -1,0 +1,58 @@
+{
+  "source": [
+    {
+      "name": "1_围合与地面.png",
+      "sha": "a3b15ac29e0c5ddf8f6194417a24d3eccb9c351192fc3a28a12e830066931093"
+    },
+    {
+      "name": "2_外挂结构.png",
+      "sha": "d1ef14adb4e27ba123b160268a7a727a790a72970b7ef2ebd1a408c80b01d6dd"
+    },
+    {
+      "name": "3_街道道具.png",
+      "sha": "cc191ef29c58dec1f3fb3dc3b4dcf78c56616dd9bb3b864a7f31988e18f0d153"
+    },
+    {
+      "name": "4_完整场景.png",
+      "sha": "d345897d5e465c54195e69902fd324602d1beea69fbfd9a3f3862cb56bf0af6b"
+    }
+  ],
+  "mode": "同机位阶段图差分，含阴影反射等伴随变化",
+  "width": 1032,
+  "height": 580,
+  "layers": [
+    {
+      "name": "围合与地面",
+      "file": "layer_0.png",
+      "pixels": 598560,
+      "sha": "1f09aaab041ecc9d28cf63a3f2237bda2b1cbf4d0e147e17fe582f2fae547c85"
+    },
+    {
+      "name": "外挂结构",
+      "file": "layer_1.png",
+      "pixels": 222590,
+      "sha": "5d0a9dc484b9b1ed0ae1c444929af4b8a50cddaefff65dc51649ef4d071093c7"
+    },
+    {
+      "name": "街道道具",
+      "file": "layer_2.png",
+      "pixels": 48327,
+      "sha": "b4854ad45c574efcd19c7fa123ad98694f9337cab4dfaf1fc46ce7a047ac9945"
+    },
+    {
+      "name": "完整场景新增",
+      "file": "layer_3.png",
+      "pixels": 71127,
+      "sha": "d1cd24eefed681b3bbcba580a4e0d35a9557daf03874696e3c576d6402ad7df3"
+    },
+    {
+      "name": "细微差异补偿",
+      "file": "layer_4.png",
+      "pixels": 485013,
+      "sha": "e46a76d163752c621c8f01c0a3be907f9e8b7b9a8126e61f79b46e4ac4d4d41f"
+    }
+  ],
+  "reload_max_error": 0,
+  "noResidualMAE": 4.716950124743829,
+  "omitPropsMAE": 8.20325392052036
+}

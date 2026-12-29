@@ -1,0 +1,64 @@
+{
+ "id": 1742,
+ "text": "Captain Nemo stopped at these last words, regretting perhaps that he had spoken so much. But I had guessed that, whatever the motive which had forced him to seek independence under the sea, it had left him still a man, that his heart still beat for the sufferings of humanity, and that his immense charity was for oppressed races as well as individuals. And I then understood for whom those millions were destined, which were forwarded by Captain Nemo when the Nautilus was cruising in the waters of Crete.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "66",
+   506
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "humanity",
+  "races",
+  "cruising",
+  "guessed"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ],
+  [
+   88,
+   333
+  ],
+  [
+   333,
+   353
+  ],
+  [
+   353,
+   506
+  ]
+ ],
+ "center": [
+  353,
+  506
+ ],
+ "quote": " And I then understood for whom those millions were destined, which were forwarded by Captain Nemo when the Nautilus was cruising in the waters of Crete.",
+ "contrast": " But I had guessed that, whatever the motive which had forced him to seek independence under the sea, it had left him still a man, that his heart still beat for the sufferings of humanity, and that his immense charity was for oppressed races as ",
+ "previous": 0.6069042086601257,
+ "link": 2239,
+ "similarity": 0.7899,
+ "note": "邻段对照，线索「But」。跨章 2239，共词 individuals, heart, nemo, last。",
+ "ask": "结合「humanity」，动机来自自述还是旁观推断？",
+ "interpretation": "我此时明白了那些被送往克里特海域时由尼莫船长转交的百万资金，其受惠对象是谁。这揭示了尼莫虽追求海底独立，却仍怀有对受压迫族群的悲悯。资金流向暗示其援助对象非个人，而是群体。但原文未明确说明这些资金具体援助了哪些族群或如何分配，也未交代尼莫是否亲自监督使用。",
+ "anchor": "And I then understood for whom those millions were destined, which wer",
+ "offset": 354,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 217,
+  "total_tokens": 306,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

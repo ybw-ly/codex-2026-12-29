@@ -1,0 +1,49 @@
+{
+ "id": 274,
+ "text": "“Broken?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "21",
+   9
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "broken"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ]
+ ],
+ "center": [
+  0,
+  9
+ ],
+ "quote": "“Broken?”",
+ "contrast": "",
+ "previous": 0.40886053442955017,
+ "link": 1091,
+ "similarity": 0.6147,
+ "note": "邻段对照。跨章 1091，向量相近，未命中共词。",
+ "ask": "结合「broken」，转变之前的必要条件是什么？",
+ "interpretation": "“Broken?” 是一个疑问句，用于质疑某物是否损坏或失效。它常出现在对话或叙述中，暗示说话者对当前状态的不确定或惊讶。该短语本身无完整语境，需结合前后文判断其指向对象（如设备、关系、规则等）及语气意图。原文未说明“Broken?”所指何物，也未解释为何提出此疑问，故其具体语境与动机尚待补充。",
+ "anchor": "“Broken?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 107,
+  "total_tokens": 204,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

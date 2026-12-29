@@ -1,0 +1,41 @@
+{
+  "sha": "95e24409d7035fc4590783e3262ada36c05f97a37be7c99d72c2e32999d999e7",
+  "rig": [
+    {
+      "id": 3,
+      "name": "frame",
+      "parent": "Controls",
+      "vertices": 1256
+    },
+    {
+      "id": 0,
+      "name": "clamp",
+      "parent": "frame",
+      "vertices": 664
+    },
+    {
+      "id": 2,
+      "name": "dial",
+      "parent": "frame",
+      "vertices": 143
+    },
+    {
+      "id": 1,
+      "name": "bar",
+      "parent": "dial",
+      "vertices": 182
+    }
+  ],
+  "vertices": 2245,
+  "weightError": 0,
+  "clips": [
+    {
+      "name": "Controls",
+      "index": 0,
+      "duration": 1.25,
+      "channels": 12,
+      "keys": 118
+    }
+  ],
+  "meshes": 4
+}

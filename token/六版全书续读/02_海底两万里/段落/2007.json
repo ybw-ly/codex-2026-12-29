@@ -1,0 +1,55 @@
+{
+ "id": 2007,
+ "text": "“They are either fighting or playing.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "30",
+   38
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "fighting",
+  "playing",
+  "either"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "“They are either fighting or playing.”",
+ "contrast": "",
+ "previous": 0.7664867639541626,
+ "link": 2226,
+ "similarity": 0.5661,
+ "note": "延续上段。跨章 2226，向量相近，未命中共词。",
+ "ask": "结合「fighting」，行动改变了谁的处境？",
+ "interpretation": "该句明示两种可能状态：战斗或玩耍，暗示观察者对行为动机的二元判断。短语结构“either...or...”强调非此即彼，排除中间状态，但未说明判断依据，也未解释为何仅限这两种行为。猜测：作者可能隐含对儿童或动物行为的观察，但未提供上下文支撑。未解决的问题：如何界定“战斗”与“玩耍”的边界？是否存在第三种状态？",
+ "anchor": "“They are either fighting or playing.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 114,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "either...or...",
+  "战斗",
+  "玩耍"
+ ]
+}

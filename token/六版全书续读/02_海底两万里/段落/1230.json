@@ -1,0 +1,80 @@
+{
+ "id": 1230,
+ "text": "I shall notice chiefly ostracions peculiar to the Red Sea, the Indian Ocean, and that part which washes the coast of tropical America. These fishes, like the tortoise, the armadillo, the sea hedgehog, and the crustacea, are protected by a breastplate which is neither chalky nor stony, but real bone. In some it takes the form of a solid triangle, in others of a solid quadrangle. Among the triangular I saw some an inch and a half in length, with wholesome flesh and a delicious flavor; they are brown at the tail and yellow at the fins, and I recommend their introduction into fresh water, to which a certain number of sea-fish easily accustom themselves. I would also mention quadrangular ostracions, having on the back four large tubercles; some dotted over with white spots on the lower part of the body, and which may be tamed like birds; trigons provided with spikes formed by the lengthening of their bony shell, and which from their strange gruntings are called “sea-pigs”; also dromedaries with large humps in the shape of a cone, whose flesh is very tough and leathery.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "13",
+   1080
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "ostracions",
+  "solid",
+  "flesh",
+  "tortoise"
+ ],
+ "spans": [
+  [
+   0,
+   134
+  ],
+  [
+   134,
+   300
+  ],
+  [
+   300,
+   380
+  ],
+  [
+   380,
+   625
+  ],
+  [
+   625,
+   657
+  ],
+  [
+   657,
+   902
+  ],
+  [
+   902,
+   1080
+  ]
+ ],
+ "center": [
+  902,
+  1080
+ ],
+ "quote": " their bony shell, and which from their strange gruntings are called “sea-pigs”; also dromedaries with large humps in the shape of a cone, whose flesh is very tough and leathery.",
+ "contrast": " These fishes, like the tortoise, the armadillo, the sea hedgehog, and the crustacea, are protected by a breastplate which is neither chalky nor stony, but real bone.",
+ "previous": 0.5744574069976807,
+ "link": 2241,
+ "similarity": 0.7809,
+ "note": "邻段对照，线索「but」。跨章 2241，共词 triangular, part, large, bony。",
+ "ask": "结合「ostracions」，观察者看不到什么？",
+ "interpretation": "这些鱼类的骨质外壳因形态与发声特征而得名“海猪”，其外壳因骨质延长形成尖刺，发声怪异。名称“海猪”源于其声音而非外形，暗示命名依据非视觉特征。原文未解释为何“gruntings”与“海猪”关联，亦未说明是否所有此类鱼皆具此声，或是否仅特定个体如此。",
+ "anchor": "their bony shell, and which from their strange gruntings are called “s",
+ "offset": 903,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 364,
+  "total_tokens": 450,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海猪",
+  "海猪",
+  "海猪"
+ ]
+}

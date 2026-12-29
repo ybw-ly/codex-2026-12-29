@@ -1,0 +1,56 @@
+{
+ "id": 142,
+ "text": "I knew well, therefore, what would be my father’s feelings; but I could not tear my thoughts from my employment, loathsome in itself, but which had taken an irresistible hold of my imagination. I wished, as it were, to procrastinate all that related to my feelings of affection until the great object, which swallowed up every habit of my nature, should be completed.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "12",
+   367
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "habit",
+  "irresistible",
+  "completed",
+  "employment"
+ ],
+ "spans": [
+  [
+   0,
+   193
+  ],
+  [
+   193,
+   367
+  ]
+ ],
+ "center": [
+  0,
+  193
+ ],
+ "quote": "I knew well, therefore, what would be my father’s feelings; but I could not tear my thoughts from my employment, loathsome in itself, but which had taken an irresistible hold of my imagination.",
+ "contrast": " I wished, as it were, to procrastinate all that related to my feelings of affection until the great object, which swallowed up every habit of my nature, should be completed.",
+ "previous": 0.6745070815086365,
+ "link": 633,
+ "similarity": 0.7216,
+ "note": "延续上段，线索「therefore」。跨章 633，共词 feelings, affection, nature, father。",
+ "ask": "结合「habit」，动机来自自述还是旁观推断？",
+ "interpretation": "作者清楚父亲会因自己当前行为而感到不满，但无法摆脱对任务的执着。此行为虽令人厌恶，却已占据其想象，使其将情感压抑至任务完成之后。此处“knew well”表明作者对父亲反应有明确预判，与后文“irresistible hold”形成对比——明知后果仍无法抗拒。未解问题：作者为何将情感推迟至任务完成？是出于理性控制，还是潜意识逃避？",
+ "anchor": "I knew well, therefore, what would be my father’s feelings; but I coul",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 196,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

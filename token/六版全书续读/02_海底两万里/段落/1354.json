@@ -1,0 +1,67 @@
+{
+ "id": 1354,
+ "text": "I can still see Captain Nemo’s position. Holding himself well together, he waited for the shark with admirable coolness; and, when it rushed at him, threw himself on one side with wonderful quickness, avoiding the shock, and burying his dagger deep into its side. But it was not all over. A terrible combat ensued.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "44",
+   314
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "avoiding",
+  "burying",
+  "side",
+  "quickness"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ],
+  [
+   40,
+   263
+  ],
+  [
+   263,
+   288
+  ],
+  [
+   288,
+   314
+  ]
+ ],
+ "center": [
+  0,
+  40
+ ],
+ "quote": "I can still see Captain Nemo’s position.",
+ "contrast": " But it was not all over.",
+ "previous": 0.8370283246040344,
+ "link": 1935,
+ "similarity": 0.8038,
+ "note": "延续上段，线索「But」。跨章 1935，共词 side, nemo。",
+ "ask": "结合「avoiding」，行动改变了谁的处境？",
+ "interpretation": "“我仍能看见尼莫船长的位置”表明叙述者对当时场景有清晰视觉记忆，强调其冷静应对鲨鱼攻击的姿态。此句为明示，与后文“他迅速侧身躲开并刺入鲨鱼”形成因果衔接，凸显其临危不乱。但原文未说明叙述者为何能如此清晰回忆，也未交代该场景是否真实发生或为幻觉，此为未解之点。",
+ "anchor": "I can still see Captain Nemo’s position.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 179,
+  "total_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我仍能看见尼莫船长的位置",
+  "他迅速侧身躲开并刺入鲨鱼"
+ ]
+}

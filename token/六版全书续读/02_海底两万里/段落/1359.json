@@ -1,0 +1,71 @@
+{
+ "id": 1359,
+ "text": "The waves were impregnated with a mass of blood. They rocked under the shark’s movements, which beat them with indescribable fury. Ned Land had not missed his aim. It was the monster’s death-rattle. Struck to the heart, it struggled in dreadful convulsions, the shock of which overthrew Conseil.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "49",
+   295
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "convulsions",
+  "overthrew",
+  "rocked",
+  "missed"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   130
+  ],
+  [
+   130,
+   163
+  ],
+  [
+   163,
+   198
+  ],
+  [
+   198,
+   295
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "The waves were impregnated with a mass of blood.",
+ "contrast": " It was the monster’s death-rattle.",
+ "previous": 0.77581787109375,
+ "link": 2232,
+ "similarity": 0.7945,
+ "note": "延续上段。跨章 2232，共词 blood, monster, waves, land。",
+ "ask": "结合「convulsions」，动机来自自述还是旁观推断？",
+ "interpretation": "浪花中浸染着大量鲜血，暗示鲨鱼被击中后血流不止，血已混入海水，形成视觉冲击。此句强调血量之多与场景之惨烈，与后文“鲨鱼挣扎”“康塞尔被震倒”形成因果呼应。但原文未说明血为何如此集中——是鲨鱼心脏被击穿所致？还是水流将血冲积于此？这一细节未解释其物理成因。",
+ "anchor": "The waves were impregnated with a mass of blood.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 183,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鲨鱼挣扎",
+  "康塞尔被震倒"
+ ]
+}

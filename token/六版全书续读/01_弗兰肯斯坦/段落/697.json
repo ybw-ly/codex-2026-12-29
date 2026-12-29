@@ -1,0 +1,56 @@
+{
+ "id": 697,
+ "text": "Nor did my hate long confine itself to useless wishes; I began to reflect on the best means of securing him; and for this purpose, about a month after my release, I repaired to a criminal judge in the town, and told him that I had an accusation to make; that I knew the destroyer of my family; and that I required him to exert his whole authority for the apprehension of the murderer.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "20",
+   384
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "confine",
+  "release",
+  "repaired",
+  "exert"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   384
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Nor did my hate long confine itself to useless wishes; I began to reflect on the best means of securing him; and for this purpose, about a month after my release, I repaired to a criminal judge in the town, and told him that I had an accusation ",
+ "contrast": "to make; that I knew the destroyer of my family; and that I required him to exert his whole authority for the apprehension of the murderer.",
+ "previous": 0.666696310043335,
+ "link": 567,
+ "similarity": 0.7297,
+ "note": "延续上段。跨章 567，共词 murderer。",
+ "ask": "结合「confine」，动机来自自述还是旁观推断？",
+ "interpretation": "恨意未久即超越空泛愿望，主角转而谋划实际复仇手段。约一个月后，他主动前往当地刑事法官处，明确陈述自己掌握凶手线索，并要求法官动用全部职权缉拿凶手。此行为体现从情绪宣泄转向理性行动的转变，但未说明法官是否受理或主角如何获知凶手信息，亦未交代后续行动是否成功。",
+ "anchor": "Nor did my hate long confine itself to useless wishes; I began to refl",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 200,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

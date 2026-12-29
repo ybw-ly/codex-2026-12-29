@@ -1,0 +1,79 @@
+{
+ "id": 353,
+ "text": "“My thoughts now became more active, and I longed to discover the motives and feelings of these lovely creatures; I was inquisitive to know why Felix appeared so miserable and Agatha so sad. I thought (foolish wretch!) that it might be in my power to restore happiness to these deserving people. When I slept, or was absent, the forms of the venerable blind father, the gentle Agatha, and the excellent Felix flitted before me. I looked upon them as superior beings, who would be the arbiters of my future destiny. I formed in my imagination a thousand pictures of presenting myself to them, and their reception of me. I imagined that they would be disgusted, until, by my gentle demeanour and conciliating words, I should first win their favour, and afterwards their love.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "18",
+   773
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "agatha",
+  "inquisitive",
+  "conciliating",
+  "active"
+ ],
+ "spans": [
+  [
+   0,
+   190
+  ],
+  [
+   190,
+   217
+  ],
+  [
+   217,
+   295
+  ],
+  [
+   295,
+   427
+  ],
+  [
+   427,
+   514
+  ],
+  [
+   514,
+   618
+  ],
+  [
+   618,
+   773
+  ]
+ ],
+ "center": [
+  0,
+  190
+ ],
+ "quote": "“My thoughts now became more active, and I longed to discover the motives and feelings of these lovely creatures; I was inquisitive to know why Felix appeared so miserable and Agatha so sad.",
+ "contrast": " I imagined that they would be disgusted, until, by my gentle demeanour and conciliating words, I should first win their favour, and afterwards their love.",
+ "previous": 0.6761424541473389,
+ "link": 375,
+ "similarity": 0.7743,
+ "note": "延续上段，线索「why」。跨章 375，共词 agatha, gentle, felix, wretch。",
+ "ask": "结合「agatha」，动机来自自述还是旁观推断？",
+ "interpretation": "作者此刻思绪活跃，渴望探究盲父、阿加莎与费利克斯的情感与动机，尤其关注他们为何悲苦。这种“渴望发现动机”的心理驱动其后续幻想，使他将三人视为命运主宰者。明示的是其主观愿望与想象构建，猜测的是他是否真能改变他人命运。原文未解决的问题是：他为何如此执着于“动机”，而未考虑自身行为可能带来的后果？",
+ "anchor": "“My thoughts now became more active, and I longed to discover the moti",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 283,
+  "total_tokens": 376,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "渴望发现动机",
+  "动机"
+ ]
+}

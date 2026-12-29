@@ -1,0 +1,68 @@
+{
+ "id": 781,
+ "text": "I reckoned that the haul had brought in more than nine hundredweight of fish. It was a fine haul, but not to be wondered at. Indeed, the nets are let down for several hours, and inclose in their meshes an infinite variety. We had no lack of excellent food, and the rapidity of the Nautilus and the attraction of the electric light could always renew our supply. These several productions of the sea were immediately lowered through the panel to the steward’s room, some to be eaten fresh, and others pickled.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "6",
+   508
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "haul",
+  "hundredweight",
+  "wondered",
+  "pickled"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ],
+  [
+   77,
+   124
+  ],
+  [
+   124,
+   222
+  ],
+  [
+   222,
+   361
+  ],
+  [
+   361,
+   508
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "I reckoned that the haul had brought in more than nine hundredweight of fish.",
+ "contrast": " It was a fine haul, but not to be wondered at.",
+ "previous": 0.7353834509849548,
+ "link": 2169,
+ "similarity": 0.7433,
+ "note": "延续上段，线索「but」。跨章 2169，共词 several, excellent, fresh, brought。",
+ "ask": "结合「haul」，转变之前的必要条件是什么？",
+ "interpretation": "作者估算捕获量超过九百磅，此为具体数据，反映捕捞成果之丰。结合后文“nets are let down for several hours”可知，捕捞效率高，且“infinite variety”暗示种类丰富。此估算支撑“no lack of excellent food”之结论。未解问题：为何作者仅凭经验即断定“more than nine hundredweight”，未提及称重或记录方式。",
+ "anchor": "I reckoned that the haul had brought in more than nine hundredweight o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 224,
+  "total_tokens": 316,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": 1183,
+ "text": "I gave a last look at the wounded man.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "31",
+   38
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "wounded",
+  "look",
+  "gave",
+  "last"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "I gave a last look at the wounded man.",
+ "contrast": "",
+ "previous": 0.3628588020801544,
+ "link": 1094,
+ "similarity": 0.6161,
+ "note": "与上段关联较弱。跨章 1094，向量相近，未命中共词。",
+ "ask": "结合「wounded」，观察者看不到什么？",
+ "interpretation": "这句话描述了叙述者对伤者做了一次最终的注视，暗示其可能即将离开或无法再行动。动作“gave a last look”带有终结意味，与“wounded man”形成对比——伤者是被动承受者，而“last”强调时间点的不可逆性。此句未说明注视的动机或后续发展，仅明示动作与对象，未解释为何是“最后”一次，也未交代伤者状态是否稳定。",
+ "anchor": "I gave a last look at the wounded man.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 120,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最后"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": 1950,
+ "text": "“To the pole!” I exclaimed, unable to repress a gesture of incredulity.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "15",
+   71
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "incredulity",
+  "repress",
+  "unable",
+  "gesture"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   71
+  ]
+ ],
+ "center": [
+  14,
+  71
+ ],
+ "quote": " I exclaimed, unable to repress a gesture of incredulity.",
+ "contrast": "“To the pole!”",
+ "previous": 0.6117588877677917,
+ "link": 1839,
+ "similarity": 0.767,
+ "note": "邻段对照。跨章 1839，共词 incredulity, gesture。",
+ "ask": "结合「incredulity」，行动改变了谁的处境？",
+ "interpretation": "“我惊呼道，无法抑制自己表示难以置信的举动。”此句描述说话者在听到“前往极地”时的即时反应，其“无法抑制”表明情绪强烈，而“表示难以置信”则暗示事件超乎常理或令人震惊。该短语与“to the pole”形成因果：后者触发前者的情绪反应。未解决的问题：为何说话者如此震惊？是否有更深层背景未被揭示？",
+ "anchor": "I exclaimed, unable to repress a gesture of incredulity.",
+ "offset": 15,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 132,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我惊呼道，无法抑制自己表示难以置信的举动。",
+  "前往极地",
+  "无法抑制",
+  "表示难以置信",
+  "to the pole"
+ ]
+}

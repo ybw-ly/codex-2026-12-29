@@ -1,0 +1,111 @@
+{
+ "id": 1972,
+ "text": "The preparations for this audacious attempt now began. The powerful pumps of the Nautilus were working air into the reservoirs and storing it at high pressure. About four o’clock, Captain Nemo announced the closing of the panels on the platform. I threw one last look at the massive iceberg which we were going to cross. The weather was clear, the atmosphere was pure enough, the cold very great, being twelve degrees below zero; but the wind having gone down, this temperature was not so unbearable. About ten men mounted the sides of the Nautilus, armed with pickaxes to break the ice around the vessel, which was soon free. The operation was quickly performed, for the fresh ice was still very thin. We all went below. The usual reservoirs were filled with the newly liberated water, and the Nautilus soon descended. I had taken my place with Conseil in the saloon; through the open window we could see the lower beds of the Southern Ocean. The thermometer went up, the needle of the compass deviated on the dial. At about 900 feet, as Captain Nemo had foreseen, we were floating beneath the undulating bottom of the iceberg. But the Nautilus went lower still—it went to the depth of four hundred fathoms. The temperature of the water at the surface showed twelve degrees, it was now only ten; we had gained two. I need not say the temperature of the Nautilus was raised by its heating apparatus to a much higher degree; every maneuver was accomplished with wonderful precision.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "37",
+   1481
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "temperature",
+  "iceberg",
+  "twelve",
+  "lower"
+ ],
+ "spans": [
+  [
+   0,
+   54
+  ],
+  [
+   54,
+   159
+  ],
+  [
+   159,
+   245
+  ],
+  [
+   245,
+   320
+  ],
+  [
+   320,
+   500
+  ],
+  [
+   500,
+   626
+  ],
+  [
+   626,
+   702
+  ],
+  [
+   702,
+   721
+  ],
+  [
+   721,
+   819
+  ],
+  [
+   819,
+   943
+  ],
+  [
+   943,
+   1016
+  ],
+  [
+   1016,
+   1128
+  ],
+  [
+   1128,
+   1208
+  ],
+  [
+   1208,
+   1315
+  ],
+  [
+   1315,
+   1481
+  ]
+ ],
+ "center": [
+  1315,
+  1481
+ ],
+ "quote": " I need not say the temperature of the Nautilus was raised by its heating apparatus to a much higher degree; every maneuver was accomplished with wonderful precision.",
+ "contrast": " The weather was clear, the atmosphere was pure enough, the cold very great, being twelve degrees below zero; but the wind having gone down, this temperature was not so unbearable.",
+ "previous": 0.5162013173103333,
+ "link": 2112,
+ "similarity": 0.8538,
+ "note": "邻段对照，线索「but」。跨章 2112，共词 iceberg, twelve, lower, reservoirs。",
+ "ask": "结合「temperature」，行动改变了谁的处境？",
+ "interpretation": "该句明示Nautilus内部温度由其加热装置提升，以应对外部水温下降。前文提到下潜至四百英寻时水温从十二度降至十度，而Nautilus内部温度更高，说明其加热系统维持舱内环境。此操作与前文“储气加压”“破冰下潜”形成技术闭环，体现机械控制的精密性。未解决的问题：加热装置如何在高压深海环境中稳定运行？原文未提及能源或散热机制。",
+ "anchor": "I need not say the temperature of the Nautilus was raised by its heati",
+ "offset": 1316,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 429,
+  "total_tokens": 538,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "储气加压",
+  "破冰下潜"
+ ]
+}

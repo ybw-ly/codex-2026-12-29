@@ -1,0 +1,54 @@
+{
+ "id": 1733,
+ "text": "“I knew,” I answered, “that they value the money held in suspension in these waters at two millions.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "57",
+   101
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "suspension",
+  "money",
+  "value",
+  "held"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "“I knew,” I answered, “that they value the money held in suspension in these waters at two millions.”",
+ "contrast": "",
+ "previous": 0.4701913893222809,
+ "link": 1603,
+ "similarity": 0.6256,
+ "note": "邻段对照。跨章 1603，向量相近，未命中共词。",
+ "ask": "结合「suspension」，动机来自自述还是旁观推断？",
+ "interpretation": "我回应时明确表示自己知道对方对悬浮于水中的资金估值为两百万。此句为直接引语，表明说话人确知该数值，且“held in suspension in these waters”暗示资金非实体存于水中，而是某种隐喻或技术状态。未说明“这些水”具体指代何物，亦未解释为何悬浮资金会被估值。",
+ "anchor": "“I knew,” I answered, “that they value the money held in suspension in",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 138,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这些水"
+ ]
+}

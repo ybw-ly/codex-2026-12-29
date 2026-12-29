@@ -1,0 +1,58 @@
+{
+ "id": 1289,
+ "text": "“A hundred and fifty sharks!” exclaimed Ned Land.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "40",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "sharks",
+  "fifty",
+  "exclaimed",
+  "hundred"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ],
+  [
+   29,
+   49
+  ]
+ ],
+ "center": [
+  0,
+  29
+ ],
+ "quote": "“A hundred and fifty sharks!”",
+ "contrast": " exclaimed Ned Land.",
+ "previous": 0.6133875846862793,
+ "link": 877,
+ "similarity": 0.8008,
+ "note": "邻段对照。跨章 877，共词 land。",
+ "ask": "结合「sharks」，行动改变了谁的处境？",
+ "interpretation": "“一百五十条鲨鱼！”是内德·兰德在目睹大量鲨鱼群时的惊呼，凸显其对数量之庞大的直观反应。该短语作为情绪爆发点，强化了场景的紧迫感与危险性，暗示鲨鱼群正逼近或已包围目标。其数字具体化，使读者感知到威胁规模。但原文未说明这些鲨鱼为何聚集于此，亦未交代它们是否受某种诱因驱动，这一生态动因尚无解释。",
+ "anchor": "“A hundred and fifty sharks!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 116,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "一百五十条鲨鱼！"
+ ]
+}

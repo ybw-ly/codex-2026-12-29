@@ -1,0 +1,54 @@
+{
+ "id": 692,
+ "text": "“Be kind enough to listen, and you will then see whether you have any cause to accuse me of folly and contradiction.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "45",
+   117
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "folly",
+  "accuse",
+  "contradiction",
+  "listen"
+ ],
+ "spans": [
+  [
+   0,
+   117
+  ]
+ ],
+ "center": [
+  0,
+  117
+ ],
+ "quote": "“Be kind enough to listen, and you will then see whether you have any cause to accuse me of folly and contradiction.”",
+ "contrast": "",
+ "previous": 0.3496567904949188,
+ "link": 528,
+ "similarity": 0.6378,
+ "note": "与上段关联较弱。跨章 528，共词 listen, kind, enough, will。",
+ "ask": "结合「folly」，转变之前的必要条件是什么？",
+ "interpretation": "该短语是作者对听众的恳请，意在降低对方批判的立场，强调倾听后方能判断其言辞是否矛盾或荒谬。它与后文“whether you have any cause to accuse me”形成因果关系：先听，再判。明示的是作者对理性对话的期待，暗示其言辞可能被误解。未解决的问题是：作者为何如此强调“倾听”而非直接回应质疑？是否因预判对方会先入为主？",
+ "anchor": "“Be kind enough to listen, and you will then see whether you have any ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 142,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "倾听"
+ ]
+}

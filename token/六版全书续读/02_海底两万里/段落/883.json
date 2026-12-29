@@ -1,0 +1,58 @@
+{
+ "id": 883,
+ "text": "When I rose, I perceived Captain Nemo and his lieutenant on the platform. They were examining the situation of the vessel, and exchanging words in their incomprehensible dialect.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "19",
+   178
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "dialect",
+  "examining",
+  "incomprehensible",
+  "exchanging"
+ ],
+ "spans": [
+  [
+   0,
+   73
+  ],
+  [
+   73,
+   178
+  ]
+ ],
+ "center": [
+  0,
+  73
+ ],
+ "quote": "When I rose, I perceived Captain Nemo and his lieutenant on the platform.",
+ "contrast": " They were examining the situation of the vessel, and exchanging words in their incomprehensible dialect.",
+ "previous": 0.6235464811325073,
+ "link": 779,
+ "similarity": 0.8422,
+ "note": "邻段对照。跨章 779，共词 platform, nemo。",
+ "ask": "结合「dialect」，答复改变了先前哪项要求？",
+ "interpretation": "我起身时，便看见尼莫船长与他的副手站在平台上，正审视船只状况并用听不懂的语言交谈。此句明示“我”起身的动作触发了视觉感知，暗示观察者视角的转换。平台位置与“审视”行为关联，暗示他们正评估船况。未解决的问题：为何“我”刚起身就恰好看到他们？是否暗示某种预设或巧合？",
+ "anchor": "When I rose, I perceived Captain Nemo and his lieutenant on the platfo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 151,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "审视"
+ ]
+}

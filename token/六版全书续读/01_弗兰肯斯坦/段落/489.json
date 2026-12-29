@@ -1,0 +1,63 @@
+{
+ "id": 489,
+ "text": "His words had a strange effect upon me. I compassionated him, and sometimes felt a wish to console him; but when I looked upon him, when I saw the filthy mass that moved and talked, my heart sickened, and my feelings were altered to those of horror and hatred. I tried to stifle these sensations; I thought that, as I could not sympathise with him, I had no right to withhold from him the small portion of happiness which was yet in my power to bestow.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "13",
+   452
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "stifle",
+  "sympathise",
+  "filthy",
+  "talked"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   260
+  ],
+  [
+   260,
+   452
+  ]
+ ],
+ "center": [
+  39,
+  260
+ ],
+ "quote": " I compassionated him, and sometimes felt a wish to console him; but when I looked upon him, when I saw the filthy mass that moved and talked, my heart sickened, and my feelings were altered to those of horror and hatred.",
+ "contrast": " I tried to stifle these sensations; I thought that, as I could not sympathise with him, I had no right to withhold from him the small portion of happiness which was yet in my power to bestow.",
+ "previous": 0.6579205989837646,
+ "link": 287,
+ "similarity": 0.7551,
+ "note": "邻段对照，线索「but」。跨章 287，共词 hatred, happiness, thought。",
+ "ask": "结合「stifle」，动机来自自述还是旁观推断？",
+ "interpretation": "作者起初对对方产生同情，甚至想安慰他，但视觉上的冲击——“污秽之物”——瞬间逆转情绪，引发厌恶与憎恨。这种心理转变凸显了“我”的道德挣扎：虽无共情能力，仍试图施予善意。然而，为何仅凭外貌就足以摧毁同情？原文未解释“污秽”如何具体触发生理与心理反应，也未说明“我”是否意识到自己行为的矛盾性。",
+ "anchor": "I compassionated him, and sometimes felt a wish to console him; but wh",
+ "offset": 40,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 218,
+  "total_tokens": 317,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "污秽之物",
+  "污秽"
+ ]
+}

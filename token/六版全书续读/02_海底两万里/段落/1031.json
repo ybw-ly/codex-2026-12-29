@@ -1,0 +1,76 @@
+{
+ "id": 1031,
+ "text": "This adroit Canadian employed his time in preparing the viands and meat that he had brought off the island. As for the savages, they returned to the shore about eleven o’clock in the morning, as soon as the coral tops began to disappear under the rising tide; but I saw their numbers had increased considerably on the shore. Probably they came from the neighboring islands, or very likely from Papua. However, I had not seen a single native canoe. Having nothing better to do, I thought of dragging these beautiful limpid waters, under which I saw a profusion of shells, zoöphytes, and marine plants. Moreover, it was the last day that the Nautilus would pass in these parts, if it float in open sea the next day, according to Captain Nemo’s promise.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "33",
+   750
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "shore",
+  "dragging",
+  "profusion",
+  "considerably"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   324
+  ],
+  [
+   324,
+   400
+  ],
+  [
+   400,
+   447
+  ],
+  [
+   447,
+   600
+  ],
+  [
+   600,
+   750
+  ]
+ ],
+ "center": [
+  600,
+  750
+ ],
+ "quote": " Moreover, it was the last day that the Nautilus would pass in these parts, if it float in open sea the next day, according to Captain Nemo’s promise.",
+ "contrast": " As for the savages, they returned to the shore about eleven o’clock in the morning, as soon as the coral tops began to disappear under the rising tide; but I saw their numbers had increased considerably on the shore.",
+ "previous": 0.5983854532241821,
+ "link": 2159,
+ "similarity": 0.8326,
+ "note": "邻段对照，线索「but」。跨章 2159，共词 native, phytes, beautiful, coral。",
+ "ask": "结合「shore」，行动改变了谁的处境？",
+ "interpretation": "“Moreover, it was the last day that the Nautilus would pass in these parts”表明潜艇即将离开当前海域，暗示后续行动将不再在此区域展开。此句与前文“若次日浮于公海，按尼摩船长承诺”形成时间与空间上的收束感，强化了“最后”的紧迫性。但原文未说明尼摩船长为何承诺次日浮于公海，也未解释为何“最后一天”需如此强调，其决策依据尚不明确。",
+ "anchor": "Moreover, it was the last day that the Nautilus would pass in these pa",
+ "offset": 601,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 279,
+  "total_tokens": 388,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若次日浮于公海，按尼摩船长承诺",
+  "最后",
+  "最后一天"
+ ]
+}

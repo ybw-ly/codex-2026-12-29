@@ -1,0 +1,93 @@
+{
+ "id": 325,
+ "text": "“It was about seven in the morning, and I longed to obtain food and shelter; at length I perceived a small hut, on a rising ground, which had doubtless been built for the convenience of some shepherd. This was a new sight to me; and I examined the structure with great curiosity. Finding the door open, I entered. An old man sat in it, near a fire, over which he was preparing his breakfast. He turned on hearing a noise; and, perceiving me, shrieked loudly, and, quitting the hut, ran across the fields with a speed of which his debilitated form hardly appeared capable. His appearance, different from any I had ever before seen, and his flight, somewhat surprised me. But I was enchanted by the appearance of the hut: here the snow and rain could not penetrate; the ground was dry; and it presented to me then as exquisite and divine a retreat as Pandæmonium appeared to the daemons of hell after their sufferings in the lake of fire. I greedily devoured the remnants of the shepherd’s breakfast, which consisted of bread, cheese, milk, and wine; the latter, however, I did not like. Then, overcome by fatigue, I lay down among some straw, and fell asleep.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "10",
+   1158
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "breakfast",
+  "shepherd",
+  "fire",
+  "ground"
+ ],
+ "spans": [
+  [
+   0,
+   200
+  ],
+  [
+   200,
+   279
+  ],
+  [
+   279,
+   313
+  ],
+  [
+   313,
+   391
+  ],
+  [
+   391,
+   571
+  ],
+  [
+   571,
+   669
+  ],
+  [
+   669,
+   914
+  ],
+  [
+   914,
+   936
+  ],
+  [
+   936,
+   1085
+  ],
+  [
+   1085,
+   1158
+  ]
+ ],
+ "center": [
+  0,
+  200
+ ],
+ "quote": "“It was about seven in the morning, and I longed to obtain food and shelter; at length I perceived a small hut, on a rising ground, which had doubtless been built for the convenience of some shepherd.",
+ "contrast": " But I was enchanted by the appearance of the hut: here the snow and rain could not penetrate; the ground was dry; and it presented to me then as exquisite and divine a retreat as Pandæmonium appeared to the daemons of hell after their suffering",
+ "previous": 0.7857918739318848,
+ "link": 445,
+ "similarity": 0.7948,
+ "note": "延续上段，线索「But」。跨章 445，共词 finding, food, ever。",
+ "ask": "结合「breakfast」，观察者看不到什么？",
+ "interpretation": "七点左右，叙述者因饥饿与无处栖身而迫切渴望食物与庇护。这一状态直接推动他发现并进入小屋，凸显其生存需求的紧迫性。时间点“七点”暗示黎明后不久，环境尚冷，强化其处境的脆弱。此短语为后续行为（如进入小屋、偷食）提供动机基础，也与“雪雨不能侵入”的屋内温暖形成对比。未解问题：为何他“渴望”而非“需要”？是否暗示心理层面的饥渴？",
+ "anchor": "“It was about seven in the morning, and I longed to obtain food and sh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 378,
+  "total_tokens": 496,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "七点",
+  "雪雨不能侵入",
+  "渴望",
+  "需要"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 1187,
+ "text": "Captain Nemo’s hand contracted, and some tears glistened in his eyes, which I thought incapable of shedding any.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "35",
+   112
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "incapable",
+  "shedding",
+  "contracted",
+  "tears"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "Captain Nemo’s hand contracted, and some tears glistened in his eyes, which I thought incapable of shedding any.",
+ "contrast": "",
+ "previous": 0.3416977822780609,
+ "link": 785,
+ "similarity": 0.7571,
+ "note": "与上段关联较弱。跨章 785，共词 nemo。",
+ "ask": "结合「incapable」，动机来自自述还是旁观推断？",
+ "interpretation": "尼摩船长的手指收紧，眼中竟泛起泪光——这与他此前被描述为“无法流泪”的形象形成强烈反差。这一动作暗示他正经历强烈情绪冲击，而“泪光闪烁”则具象化其内心波动。但原文未说明触发此反应的具体事件，也未解释为何他“无法流泪”这一设定在此刻失效，留下情绪动因与性格矛盾未解之谜。",
+ "anchor": "Captain Nemo’s hand contracted, and some tears glistened in his eyes, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 143,
+  "total_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法流泪",
+  "泪光闪烁",
+  "无法流泪"
+ ]
+}

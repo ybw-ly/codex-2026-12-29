@@ -1,0 +1,78 @@
+{
+ "id": 438,
+ "text": "“At that instant the cottage door was opened, and Felix, Safie, and Agatha entered. Who can describe their horror and consternation on beholding me? Agatha fainted; and Safie, unable to attend to her friend, rushed out of the cottage. Felix darted forward, and with supernatural force tore me from his father, to whose knees I clung: in a transport of fury, he dashed me to the ground and struck me violently with a stick. I could have torn him limb from limb, as the lion rends the antelope. But my heart sunk within me as with bitter sickness, and I refrained. I saw him on the point of repeating his blow, when, overcome by pain and anguish, I quitted the cottage and in the general tumult escaped unperceived to my hovel.”",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "39",
+   726
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "limb",
+  "cottage",
+  "agatha",
+  "safie"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   148
+  ],
+  [
+   148,
+   234
+  ],
+  [
+   234,
+   422
+  ],
+  [
+   422,
+   492
+  ],
+  [
+   492,
+   562
+  ],
+  [
+   562,
+   726
+  ]
+ ],
+ "center": [
+  562,
+  726
+ ],
+ "quote": " I saw him on the point of repeating his blow, when, overcome by pain and anguish, I quitted the cottage and in the general tumult escaped unperceived to my hovel.”",
+ "contrast": " But my heart sunk within me as with bitter sickness, and I refrained.",
+ "previous": 0.4556390047073364,
+ "link": 160,
+ "similarity": 0.7469,
+ "note": "邻段对照，线索「But」。跨章 160，共词 darted, door。",
+ "ask": "结合「limb」，动机来自自述还是旁观推断？",
+ "interpretation": "我目睹他即将再次挥下重击，此时因剧痛与痛苦而退却。此句明示主角在承受身体与心理双重折磨后选择逃离，而非反击。其“痛”与“ anguish”暗示身体伤痛与精神崩溃并存，但未说明为何“痛”能压倒复仇冲动——是生理极限？还是道德约束？原文未解释主角为何在“即将再次挥击”时选择退避，而非继续对抗或求救。",
+ "anchor": "I saw him on the point of repeating his blow, when, overcome by pain a",
+ "offset": 563,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 287,
+  "total_tokens": 390,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "即将再次挥击"
+ ]
+}

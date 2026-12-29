@@ -1,0 +1,60 @@
+{
+ "id": 2389,
+ "text": "“The Maëlstrom! The Maëlstrom!” I exclaimed.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "37",
+   44
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "lstrom",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   31
+  ],
+  [
+   31,
+   44
+  ]
+ ],
+ "center": [
+  15,
+  31
+ ],
+ "quote": " The Maëlstrom!”",
+ "contrast": " I exclaimed.",
+ "previous": 0.5177525877952576,
+ "link": 1445,
+ "similarity": 0.7657,
+ "note": "邻段对照。跨章 1445，共词 exclaimed。",
+ "ask": "结合「lstrom」，动机来自自述还是旁观推断？",
+ "interpretation": "“the Maëlstrom”是角色在危急时刻的呼喊，指代一个具体危险区域，暗示其具有毁灭性力量。该短语重复出现，强化紧迫感，也表明角色对这一地点的熟悉与恐惧。它与前文“我”所处的险境直接关联，但未说明“Maëlstrom”为何如此致命，也未解释角色为何如此惊慌。原文未解答“Maëlstrom”是否为真实存在或虚构名称，以及其命名来源。",
+ "anchor": "The Maëlstrom!”",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 118,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Maëlstrom"
+ ]
+}

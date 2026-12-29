@@ -1,0 +1,95 @@
+{
+ "id": 227,
+ "text": "Day dawned; and I directed my steps towards the town. The gates were open, and I hastened to my father’s house. My first thought was to discover what I knew of the murderer, and cause instant pursuit to be made. But I paused when I reflected on the story that I had to tell. A being whom I myself had formed, and endued with life, had met me at midnight among the precipices of an inaccessible mountain. I remembered also the nervous fever with which I had been seized just at the time that I dated my creation, and which would give an air of delirium to a tale otherwise so utterly improbable. I well knew that if any other had communicated such a relation to me, I should have looked upon it as the ravings of insanity. Besides, the strange nature of the animal would elude all pursuit, even if I were so far credited as to persuade my relatives to commence it. And then of what use would be pursuit? Who could arrest a creature capable of scaling the overhanging sides of Mont Salêve? These reflections determined me, and I resolved to remain silent.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "33",
+   1053
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "pursuit",
+  "relatives",
+  "knew",
+  "dated"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ],
+  [
+   53,
+   111
+  ],
+  [
+   111,
+   211
+  ],
+  [
+   211,
+   274
+  ],
+  [
+   274,
+   403
+  ],
+  [
+   403,
+   594
+  ],
+  [
+   594,
+   721
+  ],
+  [
+   721,
+   863
+  ],
+  [
+   863,
+   902
+  ],
+  [
+   902,
+   987
+  ],
+  [
+   987,
+   1053
+  ]
+ ],
+ "center": [
+  0,
+  53
+ ],
+ "quote": "Day dawned; and I directed my steps towards the town.",
+ "contrast": " But I paused when I reflected on the story that I had to tell.",
+ "previous": 0.6715649962425232,
+ "link": 444,
+ "similarity": 0.7861,
+ "note": "延续上段，线索「But」。跨章 444，共词 resolved, father。",
+ "ask": "结合「pursuit」，动机来自自述还是旁观推断？",
+ "interpretation": "黎明到来，我朝城镇走去。这一句标志着叙述者从夜间惊魂的遭遇中恢复行动，开始回归现实社会。他选择主动前往父亲家，意图揭露凶手并启动追捕，但随即因回忆自身制造怪物的经历而犹豫。此句为后续心理挣扎设下行动起点，暗示其“主动”行为实则充满矛盾。未解决的问题：为何他选择“朝城镇”而非直接报警或求助？是否暗示他对社会信任的动摇？",
+ "anchor": "Day dawned; and I directed my steps towards the town.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 343,
+  "total_tokens": 445,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "主动",
+  "朝城镇"
+ ]
+}

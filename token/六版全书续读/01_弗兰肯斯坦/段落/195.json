@@ -1,0 +1,60 @@
+{
+ "id": 195,
+ "text": "Henry rejoiced in my gaiety, and sincerely sympathised in my feelings: he exerted himself to amuse me, while he expressed the sensations that filled his soul. The resources of his mind on this occasion were truly astonishing: his conversation was full of imagination; and very often, in imitation of the Persian and Arabic writers, he invented tales of wonderful fancy and passion. At other times he repeated my favourite poems, or drew me out into arguments, which he supported with great ingenuity.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "24",
+   500
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "exerted",
+  "amuse",
+  "persian",
+  "arabic"
+ ],
+ "spans": [
+  [
+   0,
+   158
+  ],
+  [
+   158,
+   381
+  ],
+  [
+   381,
+   500
+  ]
+ ],
+ "center": [
+  0,
+  158
+ ],
+ "quote": "Henry rejoiced in my gaiety, and sincerely sympathised in my feelings: he exerted himself to amuse me, while he expressed the sensations that filled his soul.",
+ "contrast": " At other times he repeated my favourite poems, or drew me out into arguments, which he supported with great ingenuity.",
+ "previous": 0.6140217781066895,
+ "link": 71,
+ "similarity": 0.6737,
+ "note": "邻段对照。跨章 71，共词 passion, expressed, feelings, mind。",
+ "ask": "结合「exerted」，答复改变了先前哪项要求？",
+ "interpretation": "亨利因我的欢乐而感到愉悦，并真诚地与我共感情绪，这表明他不仅享受我的情绪状态，更主动投入情感共鸣。他随后的行为——设法逗我开心、表达内心感受——正是这种共鸣的延伸。明示的是他情绪上的同步与参与，暗示他可能刻意调整自身状态以匹配我。未解决的问题：为何他如此主动？是否出于社交策略，还是纯粹出于性格？",
+ "anchor": "Henry rejoiced in my gaiety, and sincerely sympathised in my feelings:",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 218,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

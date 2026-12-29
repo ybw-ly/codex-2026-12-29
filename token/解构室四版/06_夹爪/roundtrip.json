@@ -1,0 +1,23 @@
+{
+  "domain": "06_夹爪",
+  "project": "p494fc577a1144c2b",
+  "node": "n1ae816a465064883",
+  "rev": 4,
+  "trial": "解构室 · 06_夹爪",
+  "card": "item:54aaa68a052e7d7e467071839f35e514",
+  "asset": "made:2d3710f68bdbb9fa96d0dfed19823a4c",
+  "sha": "809137098d8776e9506d5c66c2cd2ee5a27faaa871e15b2e31968fffe4ce0b19",
+  "ops": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.6,
+        "reverse": true
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

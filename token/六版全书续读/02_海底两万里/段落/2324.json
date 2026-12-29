@@ -1,0 +1,52 @@
+{
+ "id": 2324,
+ "text": "“Sir,” I exclaimed, “are you going to attack this vessel?”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "27",
+   58
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "attack",
+  "exclaimed",
+  "going",
+  "vessel"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "“Sir,” I exclaimed, “are you going to attack this vessel?”",
+ "contrast": "",
+ "previous": 0.4968721270561218,
+ "link": 1045,
+ "similarity": 0.6914,
+ "note": "邻段对照。跨章 1045，共词 attack。",
+ "ask": "结合「attack」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者突然质问对方是否将发动攻击，语气急促且带有质疑，表明其对当前局势的紧张感知。短语“are you going to attack this vessel?”直指军事行动意图，与前文“Sir,”的称呼形成正式与突发的对比，暗示说话者可能处于指挥或对抗情境中。但原文未说明对方身份或舰船背景，无法判断其是否真有攻击意图，亦未交代为何说话者如此反应。",
+ "anchor": "“Sir,” I exclaimed, “are you going to attack this vessel?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 131,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

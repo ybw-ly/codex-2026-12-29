@@ -1,0 +1,90 @@
+{
+ "id": 2161,
+ "text": "This speed was kept up for several days, and in the evening of the 9th of April we sighted the most easterly point of South America that forms Cape San Roque. But then the Nautilus swerved again, and sought the lowest depth of a submarine valley, which is between this cape and Sierra Leone on the African coast. This valley bifurcates to the parallel of the Antilles, and terminates at the north by the enormous depression of 9,000 yards. In this place, the geological basin of the ocean forms, as far as the Lesser Antilles, a cliff of three and a half miles perpendicular in height, and at the parallel of the Cape Verde Islands, another wall not less considerable, that incloses thus all the sunk continent of the Atlantic. The bottom of this immense valley is dotted with some mountains, that give to these submarine places a picturesque aspect. I speak, moreover, from the manuscript charts that were in the library of the Nautilus-charts evidently due to Captain Nemo’s hand, and made after his personal observations. For two days the desert and deep waters were visited by means of the inclined planes. The Nautilus was furnished with long diagonal broadsides, which carried it to all elevations. But, on the 11th of April, it rose suddenly, and land appeared at the mouth of the Amazon River, a vast estuary, the embouchure of which is so considerable that it freshens the sea-water for the distance of several leagues.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "16",
+   1428
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "valley",
+  "charts",
+  "antilles",
+  "parallel"
+ ],
+ "spans": [
+  [
+   0,
+   158
+  ],
+  [
+   158,
+   312
+  ],
+  [
+   312,
+   439
+  ],
+  [
+   439,
+   684
+  ],
+  [
+   684,
+   727
+  ],
+  [
+   727,
+   850
+  ],
+  [
+   850,
+   1024
+  ],
+  [
+   1024,
+   1110
+  ],
+  [
+   1110,
+   1204
+  ],
+  [
+   1204,
+   1428
+  ]
+ ],
+ "center": [
+  0,
+  158
+ ],
+ "quote": "This speed was kept up for several days, and in the evening of the 9th of April we sighted the most easterly point of South America that forms Cape San Roque.",
+ "contrast": " But then the Nautilus swerved again, and sought the lowest depth of a submarine valley, which is between this cape and Sierra Leone on the African coast.",
+ "previous": 0.7979615330696106,
+ "link": 797,
+ "similarity": 0.8162,
+ "note": "延续上段，线索「But」。跨章 797，共词 parallel, several, sighted, mountains。",
+ "ask": "结合「valley」，观察者看不到什么？",
+ "interpretation": "这段文字明确指出，潜艇“鹦鹉螺号”在四月九日晚上抵达南美最东端的圣罗克角，此前已维持高速航行数日。该短语强调航行节奏与地理节点的衔接，暗示速度是实现连续探索的关键。但未说明为何选择此速度，亦未解释为何在抵达圣罗克角后转向，这构成原文尚未解答的具体问题。",
+ "anchor": "This speed was kept up for several days, and in the evening of the 9th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 430,
+  "total_tokens": 518,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

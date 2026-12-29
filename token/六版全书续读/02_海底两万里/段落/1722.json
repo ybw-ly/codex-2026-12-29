@@ -1,0 +1,59 @@
+{
+ "id": 1722,
+ "text": "“You are following the chain of events?” asked Captain Nemo.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "46",
+   60
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "chain",
+  "events",
+  "following",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ],
+  [
+   40,
+   60
+  ]
+ ],
+ "center": [
+  40,
+  60
+ ],
+ "quote": " asked Captain Nemo.",
+ "contrast": "“You are following the chain of events?”",
+ "previous": 0.34749099612236023,
+ "link": 1855,
+ "similarity": 0.8177,
+ "note": "与上段关联较弱。跨章 1855，共词 nemo。",
+ "ask": "结合「chain」，答复改变了先前哪项要求？",
+ "interpretation": "“asked Captain Nemo.”表明说话者正以直接提问方式确认对方是否在追踪事件脉络，凸显角色间互动的紧张感。此句为对话收尾，暗示前文有“你是否在追踪事件”的语境，但未明确说明提问者身份或动机。该短语与“you are following the chain of events?”构成完整问句，但未交代为何此时提问，也未说明Nemo是否期待对方回应，留下行为动机未解。",
+ "anchor": "asked Captain Nemo.",
+ "offset": 41,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 119,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你是否在追踪事件",
+  "you are following the chain of events?"
+ ]
+}

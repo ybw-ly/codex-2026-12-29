@@ -1,0 +1,60 @@
+{
+ "id": 1762,
+ "text": "That night, about eleven o’clock, I received a most unexpected visit from Captain Nemo. He asked me very graciously if I felt fatigued from my watch of the preceding night. I answered in the negative.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "20",
+   200
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "graciously",
+  "fatigued",
+  "unexpected",
+  "negative"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   172
+  ],
+  [
+   172,
+   200
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "That night, about eleven o’clock, I received a most unexpected visit from Captain Nemo.",
+ "contrast": " He asked me very graciously if I felt fatigued from my watch of the preceding night.",
+ "previous": 0.5237531661987305,
+ "link": 686,
+ "similarity": 0.7689,
+ "note": "邻段对照，线索「if」。跨章 686，共词 answered, asked, nemo。",
+ "ask": "结合「graciously」，答复改变了先前哪项要求？",
+ "interpretation": "当晚十一点左右，我意外收到尼莫船长的来访，这一时间点暗示事件突发且非计划内。船长主动关心我前夜值班是否疲惫，体现其礼貌与掌控欲。此细节与后文“graciously”形成对比——表面礼节下藏有压迫感。未解问题：为何尼莫选择深夜造访？是否与潜艇行动或内部矛盾有关？",
+ "anchor": "That night, about eleven o’clock, I received a most unexpected visit f",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 162,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

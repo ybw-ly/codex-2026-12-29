@@ -1,0 +1,60 @@
+{
+ "id": 134,
+ "text": "“Why!” exclaimed Ned Land. “They must be made of iron plates eight inches thick, like the armored frigates.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "36",
+   108
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "frigates",
+  "armored",
+  "inches",
+  "plates"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   26
+  ],
+  [
+   26,
+   108
+  ]
+ ],
+ "center": [
+  26,
+  108
+ ],
+ "quote": " “They must be made of iron plates eight inches thick, like the armored frigates.”",
+ "contrast": "“Why!”",
+ "previous": 0.5275236368179321,
+ "link": 1890,
+ "similarity": 0.7803,
+ "note": "邻段对照，线索「Why」。跨章 1890，共词 plates, exclaimed, land。",
+ "ask": "结合「frigates」，答复改变了先前哪项要求？",
+ "interpretation": "尼德·兰惊叹于某种结构的坚固，推断其由八英寸厚的铁板构成，类比装甲舰。此推断基于视觉或触觉感知，暗示该结构具有类似军舰的防御性设计。但原文未说明该结构实际材质或厚度，仅是推测。未解决的问题：为何仅凭外观就断定铁板厚度？是否排除其他材料或工艺？",
+ "anchor": "“They must be made of iron plates eight inches thick, like the armored",
+ "offset": 27,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 140,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

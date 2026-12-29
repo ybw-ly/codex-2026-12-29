@@ -1,0 +1,56 @@
+{
+ "id": 365,
+ "text": "“Good! And from what country?”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "42",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "country",
+  "good"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   30
+  ]
+ ],
+ "center": [
+  6,
+  30
+ ],
+ "quote": " And from what country?”",
+ "contrast": "“Good!",
+ "previous": 0.33783403038978577,
+ "link": 2361,
+ "similarity": 0.7157,
+ "note": "与上段关联较弱。跨章 2361，共词 country。",
+ "ask": "结合「country」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是对话中承接前文“Good!”的追问，意在确认对方国籍，体现交流中对身份背景的进一步探询。其“and”暗示与前文存在逻辑延续，可能前文涉及评价或初步认同。短语结构简洁，属日常口语，但“what country”凸显对地域身份的关注。未明示为何突然关心国籍，或是否隐含偏见，原文未解答此动机。",
+ "anchor": "And from what country?”",
+ "offset": 7,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 114,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "and"
+ ]
+}

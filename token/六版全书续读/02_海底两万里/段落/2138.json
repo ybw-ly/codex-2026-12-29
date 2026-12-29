@@ -1,0 +1,67 @@
+{
+ "id": 2138,
+ "text": "All this time no one prolonged his voluntary task beyond the prescribed time. His task accomplished, each one handed in turn to his panting companions the apparatus that supplied him with life. Captain Nemo set the example, and submitted first to this severe discipline. When the time came he gave up his apparatus to another, and returned to the vitiated air on board, calm, unflinching, unmurmuring.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "43",
+   401
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "task",
+  "apparatus",
+  "handed",
+  "vitiated"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ],
+  [
+   77,
+   193
+  ],
+  [
+   193,
+   270
+  ],
+  [
+   270,
+   401
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "All this time no one prolonged his voluntary task beyond the prescribed time.",
+ "contrast": " When the time came he gave up his apparatus to another, and returned to the vitiated air on board, calm, unflinching, unmurmuring.",
+ "previous": 0.5899313688278198,
+ "link": 2217,
+ "similarity": 0.6896,
+ "note": "邻段对照。跨章 2217，共词 time, nemo。",
+ "ask": "结合「task」，行动改变了谁的处境？",
+ "interpretation": "在整段中，该短语强调所有参与者严格遵守时间限制，无人擅自延长自愿任务。这与后文“每人依次交接呼吸装置”形成因果关系：纪律性保障了轮换机制的顺利执行。队长尼摩率先示范，强化了规则的严肃性。但原文未解释为何“规定时间”如此设定，也未说明若有人违规会如何处理，这些细节未被提及。",
+ "anchor": "All this time no one prolonged his voluntary task beyond the prescribe",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 196,
+  "total_tokens": 286,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "每人依次交接呼吸装置",
+  "规定时间"
+ ]
+}

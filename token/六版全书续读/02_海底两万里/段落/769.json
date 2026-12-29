@@ -1,0 +1,71 @@
+{
+ "id": 769,
+ "text": "On this occasion I was witness to one of the finest gunshots which ever made the nerves of a hunter thrill. A large bird of great breadth of wing, clearly visible, approached, hovering over us. Captain Nemo’s companion shouldered his gun and fired, when it was only a few yards above the waves. The creature fell stunned, and the force of its fall brought it within the reach of the dexterous hunter’s grasp. It was an albatross of the finest kind.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "21",
+   448
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "hunter",
+  "finest",
+  "grasp",
+  "occasion"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   193
+  ],
+  [
+   193,
+   294
+  ],
+  [
+   294,
+   408
+  ],
+  [
+   408,
+   448
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "On this occasion I was witness to one of the finest gunshots which ever made the nerves of a hunter thrill.",
+ "contrast": " A large bird of great breadth of wing, clearly visible, approached, hovering over us.",
+ "previous": 0.5980808734893799,
+ "link": 236,
+ "similarity": 0.7534,
+ "note": "邻段对照。跨章 236，向量相近，未命中共词。",
+ "ask": "结合「hunter」，行动改变了谁的处境？",
+ "interpretation": "该句明示作者亲历一次极佳的射击，强调其震撼力与精准度。短语“one of the finest gunshots”与后文“stunned”“within reach”形成因果：射击成功致鸟坠落，凸显枪法之妙。但原文未解释为何作者称其“最精彩”，亦未说明“最”是否基于个人经验或普遍标准，此为未解之点。",
+ "anchor": "On this occasion I was witness to one of the finest gunshots which eve",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 215,
+  "total_tokens": 307,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "within reach",
+  "最精彩"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": 235,
+ "text": "The engineer obeyed. The manometer showed ten degrees. But the cetacean grew warm itself, no doubt; for, without straining itself, it made 19miles.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "60",
+   147
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "obeyed",
+  "itself",
+  "warm",
+  "straining"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   54
+  ],
+  [
+   54,
+   147
+  ]
+ ],
+ "center": [
+  20,
+  54
+ ],
+ "quote": " The manometer showed ten degrees.",
+ "contrast": " But the cetacean grew warm itself, no doubt; for, without straining itself, it made 19miles.",
+ "previous": 0.44645431637763977,
+ "link": 2132,
+ "similarity": 0.7561,
+ "note": "邻段对照，线索「But」。跨章 2132，共词 degrees。",
+ "ask": "结合「obeyed」，行动改变了谁的处境？",
+ "interpretation": "该句明示工程师遵从指令后，压力计显示十度，暗示环境或系统温度变化。此读数与后文“鲸类自行升温”形成对比：若鲸类未耗力即行进19英里，其体温升高应非由外部温度所致，而可能源于体内代谢。但原文未解释“十度”具体指代何种温标或参照点，亦未说明该数值如何与鲸类体温变化相关联，此为未解之问。",
+ "anchor": "The manometer showed ten degrees.",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 146,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鲸类自行升温",
+  "十度"
+ ]
+}

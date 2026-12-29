@@ -1,0 +1,79 @@
+{
+ "id": 1009,
+ "text": "Ned Land had not wished to leave his provisions; and, in spite of his imminent danger, his pig on one side, and kangaroos on the other, he went tolerably fast. In two minutes we were on the shore. To load the boat with provisions and arms, to push it out to sea, and ship the oars, was the work of an instant. We had not gone two cables’ lengths when a hundred savages, howling and gesticulating, entered the water up to their waists. I watched to see if their apparition would attract some men from the Nautilus on to the platform. But no. The enormous machine, lying off, was absolutely deserted.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "11",
+   598
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "provisions",
+  "kangaroos",
+  "load",
+  "imminent"
+ ],
+ "spans": [
+  [
+   0,
+   159
+  ],
+  [
+   159,
+   196
+  ],
+  [
+   196,
+   309
+  ],
+  [
+   309,
+   434
+  ],
+  [
+   434,
+   532
+  ],
+  [
+   532,
+   540
+  ],
+  [
+   540,
+   598
+  ]
+ ],
+ "center": [
+  0,
+  159
+ ],
+ "quote": "Ned Land had not wished to leave his provisions; and, in spite of his imminent danger, his pig on one side, and kangaroos on the other, he went tolerably fast.",
+ "contrast": " I watched to see if their apparition would attract some men from the Nautilus on to the platform.",
+ "previous": 0.7328435182571411,
+ "link": 2355,
+ "similarity": 0.8483,
+ "note": "延续上段，线索「if」。跨章 2355，共词 deserted, instant, watched, hundred。",
+ "ask": "结合「provisions」，行动改变了谁的处境？",
+ "interpretation": "Ned Land不愿舍弃物资，即便面临危险，仍执意携带猪与袋鼠前行，显示其物资优先于安全的矛盾心理。此短语强调他行为的非理性，与后文众人迅速登岸、装备就绪形成对比。其“不顾危险”与“快速行动”构成矛盾，暗示他可能被物资牵制。原文未解释为何他如此执着，亦未说明这些动物是否影响逃生效率，此点尚待澄清。",
+ "anchor": "Ned Land had not wished to leave his provisions; and, in spite of his ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 261,
+  "total_tokens": 362,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不顾危险",
+  "快速行动"
+ ]
+}

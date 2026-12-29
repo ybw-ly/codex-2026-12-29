@@ -1,0 +1,57 @@
+{
+ "id": 1090,
+ "text": "“Will they not come inside the Nautilus?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "92",
+   41
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "inside",
+  "come",
+  "will",
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "“Will they not come inside the Nautilus?”",
+ "contrast": "",
+ "previous": 0.5486178398132324,
+ "link": 2050,
+ "similarity": 0.7195,
+ "note": "邻段对照。跨章 2050，共词 nautilus。",
+ "ask": "结合「inside」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是角色对潜艇“鹦鹉螺号”是否会被他人进入的质疑，隐含对封闭空间安全性的担忧。它与前文提到的“无人能轻易进入”形成对比，暗示外部威胁仍存。明示的是对入侵可能性的怀疑，但未说明“他们”具体指谁，也未解释为何担忧。原文未解决“他们”是谁，以及为何不主动阻止潜在入侵者。",
+ "anchor": "“Will they not come inside the Nautilus?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 121,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "无人能轻易进入",
+  "他们",
+  "他们"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 440,
+ "text": "“Speak, sir.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "30",
+   13
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "speak"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ]
+ ],
+ "center": [
+  0,
+  13
+ ],
+ "quote": "“Speak, sir.”",
+ "contrast": "",
+ "previous": 0.49769431352615356,
+ "link": 572,
+ "similarity": 0.7737,
+ "note": "邻段对照。跨章 572，向量相近，未命中共词。",
+ "ask": "结合「speak」，答复改变了先前哪项要求？",
+ "interpretation": "“Speak, sir.” 是一句直接命令式短语，用于要求对方开口说话，带有权威或催促意味。其结构由动词“speak”和尊称“sir”组成，暗示说话者地位较高或场景正式。该短语未说明说话者身份或语境，仅传达“请说话”的指令。未解决的问题：为何使用“sir”而非其他称谓？是否暗示特定社会关系？",
+ "anchor": "“Speak, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 110,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "speak",
+  "请说话"
+ ]
+}

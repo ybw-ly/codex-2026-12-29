@@ -1,0 +1,53 @@
+{
+ "id": 1523,
+ "text": "“Now,” said Captain Nemo, “let us try to make our passage.”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "61",
+   59
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "passage",
+  "make",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ]
+ ],
+ "center": [
+  0,
+  59
+ ],
+ "quote": "“Now,” said Captain Nemo, “let us try to make our passage.”",
+ "contrast": "",
+ "previous": 0.43261095881462097,
+ "link": 540,
+ "similarity": 0.807,
+ "note": "邻段对照。跨章 540，共词 nemo。",
+ "ask": "结合「passage」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是尼摩船长在关键时刻下达的行动指令，表明他决定立即执行航行计划。其中“now”强调紧迫性，“make our passage”指开辟或完成航程，暗示此前可能有延误或障碍。该句连接前文的准备状态与后文的实际行动，但未说明具体障碍或目标地点，也未解释为何此刻必须出发，这使读者无法判断其决策的充分性。",
+ "anchor": "“Now,” said Captain Nemo, “let us try to make our passage.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 134,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "now"
+ ]
+}

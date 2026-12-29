@@ -1,0 +1,75 @@
+{
+ "id": 206,
+ "text": "“Come, dearest Victor; you alone can console Elizabeth. She weeps continually, and accuses herself unjustly as the cause of his death; her words pierce my heart. We are all unhappy; but will not that be an additional motive for you, my son, to return and be our comforter? Your dear mother! Alas, Victor! I now say, Thank God she did not live to witness the cruel, miserable death of her youngest darling!",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "11",
+   405
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "victor",
+  "unjustly",
+  "motive",
+  "comforter"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   161
+  ],
+  [
+   161,
+   272
+  ],
+  [
+   272,
+   290
+  ],
+  [
+   290,
+   304
+  ],
+  [
+   304,
+   405
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "“Come, dearest Victor; you alone can console Elizabeth.",
+ "contrast": " We are all unhappy; but will not that be an additional motive for you, my son, to return and be our comforter?",
+ "previous": 0.6248522400856018,
+ "link": 279,
+ "similarity": 0.7815,
+ "note": "邻段对照，线索「but」。跨章 279，共词 unhappy, dear, heart, elizabeth。",
+ "ask": "结合「victor」，答复改变了先前哪项要求？",
+ "interpretation": "此句明示母亲恳请维克多返回，因他唯一能安抚悲痛的伊丽莎白。母亲强调“你 alone”凸显维克多无可替代的角色，暗示其情感价值与责任。此请求与后文“我们皆不幸”形成情感张力，强化维克多的道德义务。但原文未解释为何维克多此前拒绝归家，亦未说明伊丽莎白的悲痛是否源于维克多的缺席，此为未解之点。",
+ "anchor": "“Come, dearest Victor; you alone can console Elizabeth.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 208,
+  "total_tokens": 316,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你 alone",
+  "我们皆不幸"
+ ]
+}

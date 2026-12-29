@@ -1,0 +1,63 @@
+{
+ "id": 407,
+ "text": "Just then a noise was heard outside. Steps sounded on the metal flags. The locks were turned, the door opened, and the steward appeared.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "26",
+   136
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "flags",
+  "sounded",
+  "locks",
+  "metal"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   70
+  ],
+  [
+   70,
+   136
+  ]
+ ],
+ "center": [
+  0,
+  36
+ ],
+ "quote": "Just then a noise was heard outside.",
+ "contrast": " The locks were turned, the door opened, and the steward appeared.",
+ "previous": 0.48002538084983826,
+ "link": 369,
+ "similarity": 0.7236,
+ "note": "邻段对照。跨章 369，共词 steward, door, opened。",
+ "ask": "结合「flags」，行动改变了谁的处境？",
+ "interpretation": "“Just then”表明动作发生于当前叙述的即时转折点，强调事件的突发性。它与后文“steps sounded”“locks turned”等动作形成因果链，暗示外部干扰打断了当前场景。该短语为后续人物登场（steward）埋下伏笔，但未说明是谁制造噪音或为何在此时出现，原文未解释噪音来源与场景中断的直接关联。",
+ "anchor": "Just then a noise was heard outside.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 137,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "steps sounded",
+  "locks turned"
+ ]
+}

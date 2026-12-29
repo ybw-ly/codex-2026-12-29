@@ -1,0 +1,62 @@
+{
+ "id": 1008,
+ "text": "Our boat was moored about sixty feet from us. The savages approached us, not running, but making hostile demonstrations. Stones and arrows fell thickly.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "10",
+   152
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "moored",
+  "hostile",
+  "demonstrations",
+  "thickly"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   120
+  ],
+  [
+   120,
+   152
+  ]
+ ],
+ "center": [
+  45,
+  120
+ ],
+ "quote": " The savages approached us, not running, but making hostile demonstrations.",
+ "contrast": "Our boat was moored about sixty feet from us.",
+ "previous": 0.7010866403579712,
+ "link": 1492,
+ "similarity": 0.7563,
+ "note": "延续上段，线索「but」。跨章 1492，共词 approached, boat。",
+ "ask": "结合「moored」，行动改变了谁的处境？",
+ "interpretation": "该句描述敌方逼近时未奔跑，而是以敌意姿态逼近，暗示其有策略性威慑意图。\"not running\" 表明其行动克制，非仓促攻击；\"hostile demonstrations\" 暗示非直接暴力，而是通过投掷石箭制造压迫感。两者结合体现其战术性威慑，而非单纯暴力。未解决的问题：为何选择“演示”而非直接攻击？是否因观察我方反应？",
+ "anchor": "The savages approached us, not running, but making hostile demonstrati",
+ "offset": 46,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 146,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "演示"
+ ]
+}

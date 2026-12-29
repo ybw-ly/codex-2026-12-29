@@ -1,0 +1,67 @@
+{
+ "id": 594,
+ "text": "Several other men were examined concerning my landing; and they agreed that, with the strong north wind that had arisen during the night, it was very probable that I had beaten about for many hours, and had been obliged to return nearly to the same spot from which I had departed. Besides, they observed that it appeared that I had brought the body from another place, and it was likely that, as I did not appear to know the shore, I might have put into the harbour ignorant of the distance of the town of from the place where I had deposited the corpse.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "8",
+   554
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "landing",
+  "beaten",
+  "harbour",
+  "probable"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   280
+  ],
+  [
+   280,
+   525
+  ],
+  [
+   525,
+   554
+  ]
+ ],
+ "center": [
+  280,
+  525
+ ],
+ "quote": " Besides, they observed that it appeared that I had brought the body from another place, and it was likely that, as I did not appear to know the shore, I might have put into the harbour ignorant of the distance of the town of from the place wher",
+ "contrast": "Several other men were examined concerning my landing; and they agreed that, with the strong north wind that had arisen during the night, it was very probable that I had beaten about for many hours, and had been obliged to return nearly to the s",
+ "previous": 0.6141180396080017,
+ "link": 574,
+ "similarity": 0.7628,
+ "note": "邻段对照。跨章 574，共词 north, wind, hours, know。",
+ "ask": "结合「landing」，行动改变了谁的处境？",
+ "interpretation": "该句指出，旁观者注意到我携带尸体的迹象，暗示尸体并非来自当前登陆点。这一观察与前文“我因强北风被迫返回近处”形成空间关联，暗示我可能在别处处理尸体后才抵达此处。但原文未说明尸体如何被搬运、为何选择此处抛下，也未解释为何我“不知海岸距离”，这些细节仍存疑。",
+ "anchor": "Besides, they observed that it appeared that I had brought the body fr",
+ "offset": 281,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 228,
+  "total_tokens": 315,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我因强北风被迫返回近处",
+  "不知海岸距离"
+ ]
+}

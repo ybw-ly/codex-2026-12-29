@@ -1,0 +1,23 @@
+{
+  "source": "source.glb",
+  "source_sha": "5d0403432231a3ccd3a16ca762cbf67e6b2486fbd3b5bcc8631193ffd3cfe2fe",
+  "operations": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.6,
+        "reverse": true
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 06_夹爪",
+    "id": "made:2d3710f68bdbb9fa96d0dfed19823a4c",
+    "version": "e14bd781c4d37137"
+  },
+  "output": "forward.glb",
+  "sha": "809137098d8776e9506d5c66c2cd2ee5a27faaa871e15b2e31968fffe4ce0b19"
+}

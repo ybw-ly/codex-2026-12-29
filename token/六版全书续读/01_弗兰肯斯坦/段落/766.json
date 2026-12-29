@@ -1,0 +1,63 @@
+{
+ "id": 766,
+ "text": "“Alas! yes; I cannot withstand their demands. I cannot lead them unwillingly to danger, and I must return.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "62",
+   107
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "withstand",
+  "cannot",
+  "demands",
+  "unwillingly"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   45
+  ],
+  [
+   45,
+   107
+  ]
+ ],
+ "center": [
+  45,
+  107
+ ],
+ "quote": " I cannot lead them unwillingly to danger, and I must return.”",
+ "contrast": "“Alas!",
+ "previous": 0.48090651631355286,
+ "link": 312,
+ "similarity": 0.6946,
+ "note": "邻段对照。跨章 312，向量相近，未命中共词。",
+ "ask": "结合「withstand」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明说话者虽不愿冒险，却不得不服从群体压力或外部要求，被迫带领他人进入危险境地。后半句“我必须返回”暗示任务或行程有强制性终点，可能受制于时间、资源或权威。前后分句构成矛盾：前者强调主观抗拒，后者体现客观约束。未解决的问题是：为何“必须返回”？是否有更高指令或不可抗力？",
+ "anchor": "I cannot lead them unwillingly to danger, and I must return.”",
+ "offset": 46,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 140,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我必须返回",
+  "必须返回"
+ ]
+}

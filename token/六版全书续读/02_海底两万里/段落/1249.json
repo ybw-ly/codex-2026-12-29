@@ -1,0 +1,61 @@
+{
+ "id": 1249,
+ "text": "“Yes, my boy; and you need not try to compute the number of these infusoria. You will not be able; for, if I am not mistaken, ships have floated on these milk seas for more than forty miles.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "32",
+   191
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "infusoria",
+  "milk",
+  "compute",
+  "need"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ],
+  [
+   76,
+   191
+  ]
+ ],
+ "center": [
+  76,
+  191
+ ],
+ "quote": " You will not be able; for, if I am not mistaken, ships have floated on these milk seas for more than forty miles.”",
+ "contrast": "“Yes, my boy; and you need not try to compute the number of these infusoria.",
+ "previous": 0.448771208524704,
+ "link": 2406,
+ "similarity": 0.6481,
+ "note": "邻段对照，线索「if」。跨章 2406，向量相近，未命中共词。",
+ "ask": "结合「infusoria」，答复改变了先前哪项要求？",
+ "interpretation": "该句强调“你无法计算这些原生动物的数量”，理由是“若我没记错，船只曾漂浮在这些乳海之上超过四十英里”。此处“你无法计算”与“船只漂浮四十英里”构成因果：因水域规模巨大，故数量无法估算。后者为明示事实，前者为推论。未解决的问题：为何船只漂浮四十英里能证明原生动物数量无法计算？此逻辑链条尚缺明确关联。",
+ "anchor": "You will not be able; for, if I am not mistaken, ships have floated on",
+ "offset": 77,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 165,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你无法计算这些原生动物的数量",
+  "若我没记错，船只曾漂浮在这些乳海之上超过四十英里",
+  "你无法计算",
+  "船只漂浮四十英里"
+ ]
+}

@@ -1,0 +1,364 @@
+{
+  "delivery": [
+    {
+      "name": "01_弗兰肯斯坦",
+      "sha": "796d72275286f70454266790e19058d06c4978b0af1e96d576941132d9c42988",
+      "project": "pbfc327fb5a0e4624",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "02_海底两万里",
+      "sha": "2d3bbb64128d94382ba6bcf26297613fb9b6bb2a781ac32e207c04a761b43e1d",
+      "project": "p86ce18d3468b44bf",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "03_天工开物",
+      "sha": "3082bd43f4bf7540cae8de10aeed717d2ab02e483703ec8c93e08ac16fa16d4b",
+      "project": "pf5cbf965a85144d8",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "04_梦溪笔谈",
+      "sha": "6e219dabe831cdc5dc1ab680bfdbebbfa0355b2c4ce435cb0cc240ea1e2d6783",
+      "project": "p424696cfce15421b",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "05_人形",
+      "sha": "e4d310b730492a01b80eebf1b84c7ce2ea91176f9c91431370b999db743fbc81",
+      "project": "p5645700805ab4c4c",
+      "op": [
+        [
+          "clip",
+          {
+            "clip": 0,
+            "start": 0,
+            "end": 100,
+            "speed": 1.25,
+            "reverse": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "06_长颈鹿",
+      "sha": "0106559177b4c2824c8e58a7550c2ceba5941bbf30a6a2d00482b2622b81d4f4",
+      "project": "p1bff108972bb439e",
+      "op": [
+        [
+          "clip",
+          {
+            "clip": 0,
+            "start": 0,
+            "end": 100,
+            "speed": 0.8,
+            "reverse": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "07_奶牛",
+      "sha": "bf470825184001993eaa3e45bbd944826b2f4ae0b776520b8697c316013c5d56",
+      "project": "p396c19f466604117",
+      "op": [
+        [
+          "clip",
+          {
+            "clip": 0,
+            "start": 0,
+            "end": 100,
+            "speed": 1.5,
+            "reverse": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "08_几何工作室",
+      "sha": "99f054233f3a3df410896f2289ad8019256c0677f4faceb91bd62d642da3f35a",
+      "project": "pea07c563a9ec49a5",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "09_写作工作室",
+      "sha": "2f7d77fde9948e56c5d193b1d773c82b8f650372501a81348780a5a182037ceb",
+      "project": "p258b1515bd264ce8",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "10_素材管理器",
+      "sha": "c1335038db6a278a60e7891eb142d28c5a00481f7b23b0801a1a7da407b5e3fb",
+      "project": "p37efc29978ac49e1",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "11_界面排版",
+      "sha": "40d31c4c0ff4a87d89992a1dd468c8d495bfb3c1b47c864b7f61820b7f9b9ef3",
+      "project": "p640bdf6473d842c1",
+      "op": [
+        [
+          "resize",
+          {
+            "width": 960,
+            "height": 540,
+            "fit": "fill"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "12_讲座画面",
+      "sha": "7d6e9db2739d5142e1f06c61ece61bbb14032c6b65ad6d488ef7f4c86836197d",
+      "project": "p61c9fc0036554ce2",
+      "op": [
+        [
+          "resize",
+          {
+            "width": 960,
+            "height": 540,
+            "fit": "fill"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "13_演示标题",
+      "sha": "98375c43af77e09c5694127d894554c8098d020c1a92da62da65cee9af15805c",
+      "project": "p2dc4ae128d2c47b7",
+      "op": [
+        [
+          "resize",
+          {
+            "width": 960,
+            "height": 540,
+            "fit": "fill"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "14_技术演示",
+      "sha": "20a7f5f6f6304f6cbc09c105499d5f476fde2b9481725af1c647be7db74ee4a6",
+      "project": "p20ed0d961c4343cb",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "15_访谈",
+      "sha": "995fdc6c80155b5fbbfb793262c562b2436f8bd2f7d9df914ca3cc281c141c74",
+      "project": "p97c706a157694ea9",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "16_专题节目",
+      "sha": "8a4e1c3a43d84f8b3d0ec789e6e794e5c83bc6d449b3c2d94f30459017570a8d",
+      "project": "p2f5bc74a821147de",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    },
+    {
+      "name": "17_茶经",
+      "sha": "2fe9625750ba5ab3ef57afe0a83e686eabc992b35fdae4ea693e305504590d70",
+      "project": "pf0ac947cf1e84f29",
+      "op": [
+        [
+          "tidy",
+          {
+            "gaps": 1,
+            "left": false,
+            "cjk": false
+          }
+        ]
+      ]
+    }
+  ],
+  "host": {
+    "backup": "E:\\agentworkplace3\\creation-base\\backups\\reverse-20261229-152116",
+    "md5": {
+      "main.js": {
+        "original": "d3685d68e79b141b471c852d7bac1cfb",
+        "installed": "06530e4f2d3c633ba55843e52098bcb1"
+      }
+    },
+    "count": 45,
+    "unchanged": true
+  },
+  "observations": {
+    "test": [
+      "loaded 17",
+      "0 弗兰肯斯坦",
+      "forward tidy",
+      "1 海底两万里",
+      "forward tidy",
+      "2 天工开物",
+      "forward tidy",
+      "3 梦溪笔谈",
+      "forward tidy",
+      "4 茶经",
+      "forward tidy",
+      "5 人形",
+      "forward clip",
+      "6 长颈鹿",
+      "forward clip",
+      "7 奶牛",
+      "forward clip",
+      "8 几何工作室",
+      "forward tidy",
+      "9 写作工作室",
+      "forward tidy",
+      "10 素材管理器",
+      "forward tidy",
+      "11 界面排版",
+      "forward tidy",
+      "12 讲座画面",
+      "forward tidy",
+      "13 演示标题",
+      "forward tidy",
+      "14 技术演示",
+      "forward tidy",
+      "15 访谈",
+      "forward tidy",
+      "16 专题节目",
+      "forward tidy",
+      "errors [] post 17"
+    ],
+    "finalLive": [
+      "loaded 17",
+      "0 弗兰肯斯坦",
+      "1 海底两万里",
+      "2 天工开物",
+      "3 梦溪笔谈",
+      "4 茶经",
+      "5 人形",
+      "6 长颈鹿",
+      "7 奶牛",
+      "8 几何工作室",
+      "9 写作工作室",
+      "10 素材管理器",
+      "11 界面排版",
+      "12 讲座画面",
+      "13 演示标题",
+      "14 技术演示",
+      "15 访谈",
+      "16 专题节目",
+      "errors [] post 0"
+    ],
+    "wristlive": [
+      "loaded 17",
+      "5 人形",
+      "errors [] post 0"
+    ],
+    "operate": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "17",
+      "14",
+      "15",
+      "16",
+      "errors []"
+    ],
+    "repeat2": [
+      "8 html 57b48e768e00233491a74b5690fc2f96e47d21908c5de87b43b509f57e0d5b24",
+      "9 html 0f2d3cac8e58d5b441feeb4ea044625114d164072ef206dca249ebdbe4118612",
+      "10 html 81c349631a9899b0c06aa947ee6b54a38d6ece3a5b5ae06da4b173559e8e170a",
+      "11 svg 81e2373aa163018cb9db77c9b406aff115041cd761bd9490c8afdba9c298cc34",
+      "12 svg 0dad9beaa5d72905f08baa180ffe7f3db1467e0e28e9d1fbbe3d77b723c765cf",
+      "13 svg cf33c235669e557751bae2800ae65b8d2d3728b20ea498af6868529c32a29af0",
+      "14 mp4 85e282a887c3ce694b5b4c5876055a8c29fdd22dc3156f0281fc59ace9213ffa",
+      "15 mp4 232476034985868f0e5ef62c460c64260334e1a65720be46ad1406f19aee97aa",
+      "16 mp4 69598c05b7704f49a0894b4988ea89accbb862f2cb55595a1b89476c1644ed29"
+    ]
+  }
+}

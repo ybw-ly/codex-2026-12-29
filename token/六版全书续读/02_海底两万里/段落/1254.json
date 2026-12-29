@@ -1,0 +1,60 @@
+{
+ "id": 1254,
+ "text": "Captain Nemo and his second appeared at this moment. The captain glanced at the map. Then, turning to me, said:",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "4",
+   111
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "glanced",
+  "turning",
+  "second",
+  "appeared"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   84
+  ],
+  [
+   84,
+   111
+  ]
+ ],
+ "center": [
+  0,
+  52
+ ],
+ "quote": "Captain Nemo and his second appeared at this moment.",
+ "contrast": " The captain glanced at the map.",
+ "previous": 0.5411895513534546,
+ "link": 1606,
+ "similarity": 0.8454,
+ "note": "邻段对照。跨章 1606，共词 moment, nemo。",
+ "ask": "结合「glanced」，行动改变了谁的处境？",
+ "interpretation": "此时，尼莫船长与他的副手现身。此句明示两人同时登场，暗示场景转换或情节推进的关键节点。其“appeared at this moment”强调时机巧合，与后文船长查看地图、转向说话形成因果衔接。但未说明为何此刻出现，亦未交代副手角色在此刻的具体作用，此为原文未解之谜。",
+ "anchor": "Captain Nemo and his second appeared at this moment.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 137,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

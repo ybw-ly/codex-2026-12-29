@@ -1,0 +1,52 @@
+{
+ "id": 1164,
+ "text": "I so little expected such a question that I stared some time at him without answering.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "12",
+   86
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "stared",
+  "answering",
+  "expected",
+  "question"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ]
+ ],
+ "center": [
+  0,
+  86
+ ],
+ "quote": "I so little expected such a question that I stared some time at him without answering.",
+ "contrast": "",
+ "previous": 0.335122674703598,
+ "link": 2220,
+ "similarity": 0.6391,
+ "note": "与上段关联较弱。跨章 2220，向量相近，未命中共词。",
+ "ask": "结合「stared」，答复改变了先前哪项要求？",
+ "interpretation": "作者因未料到对方提出如此问题，一时无言，凝视对方良久。此句通过“so little expected”强调心理落差，“stared some time”体现沉默的肢体反应，二者构成因果链：惊讶→失语→凝视。未解问题：为何作者未即时回应，是语言障碍、情绪冲击，还是社交习惯所致？",
+ "anchor": "I so little expected such a question that I stared some time at him wi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 132,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

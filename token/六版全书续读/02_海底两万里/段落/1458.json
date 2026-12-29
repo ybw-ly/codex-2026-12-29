@@ -1,0 +1,60 @@
+{
+ "id": 1458,
+ "text": "“Yes; a subterranean passage, which I have named the Arabian Tunnel. It takes us beneath Suez, and opens into the Gulf of Pelusium.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "81",
+   132
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "pelusium",
+  "opens",
+  "subterranean",
+  "named"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   132
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "“Yes; a subterranean passage, which I have named the Arabian Tunnel.",
+ "contrast": " It takes us beneath Suez, and opens into the Gulf of Pelusium.”",
+ "previous": 0.42034614086151123,
+ "link": 1518,
+ "similarity": 0.6726,
+ "note": "邻段对照。跨章 1518，共词 tunnel, suez。",
+ "ask": "结合「pelusium」，行动改变了谁的处境？",
+ "interpretation": "该句明示说话者确认存在一条地下通道，命名为“阿拉伯隧道”，并指出其穿越苏伊士、通向佩鲁西姆湾。此命名暗示其地理或历史关联性，但未说明命名依据。隧道功能与路径明确，但未解释为何选择“阿拉伯”之名，亦未交代其建造者或目的。原文未解决“为何命名‘阿拉伯’”这一具体问题。",
+ "anchor": "“Yes; a subterranean passage, which I have named the Arabian Tunnel.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 149,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "阿拉伯隧道",
+  "阿拉伯",
+  "为何命名‘阿拉伯"
+ ]
+}

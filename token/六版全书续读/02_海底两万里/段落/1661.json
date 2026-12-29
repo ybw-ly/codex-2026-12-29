@@ -1,0 +1,53 @@
+{
+ "id": 1661,
+ "text": "“It is not probable, Conseil.”",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "20",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "probable",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“It is not probable, Conseil.”",
+ "contrast": "",
+ "previous": 0.3410607576370239,
+ "link": 2038,
+ "similarity": 0.7811,
+ "note": "与上段关联较弱。跨章 2038，共词 conseil。",
+ "ask": "结合「probable」，转变之前的必要条件是什么？",
+ "interpretation": "这句话是说话者对康塞尔表达的主观判断，意为“不太可能”，语气带轻描淡写但暗含否定。它出现在对话中，暗示说话者对某件事持怀疑态度，但未明确指出具体事件。该短语与后续行动或康塞尔的反应形成潜在张力，但原文未展开后续发展，因此无法判断其是否影响决策。未说明“为什么”不概率，也未解释康塞尔的后续反应。",
+ "anchor": "“It is not probable, Conseil.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 116,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不太可能",
+  "为什么"
+ ]
+}

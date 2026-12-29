@@ -1,0 +1,58 @@
+{
+ "id": 1406,
+ "text": "Rays of a red-brick color, with bodies marked with blue spots, and easily recognizable by their double spikes; some superb caranxes, marked with seven transverse bands of jet-black, blue and yellow fins, and gold and silver scales; mullets with yellow heads; gobies, and a thousand other species, common to the ocean which we had just traversed.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "29",
+   345
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "blue",
+  "yellow",
+  "marked",
+  "brick"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   345
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Rays of a red-brick color, with bodies marked with blue spots, and easily recognizable by their double spikes; some superb caranxes, marked with seven transverse bands of jet-black, blue and yellow fins, and gold and silver scales; mullets with ",
+ "contrast": "yellow heads; gobies, and a thousand other species, common to the ocean which we had just traversed.",
+ "previous": 0.5528297424316406,
+ "link": 2241,
+ "similarity": 0.7796,
+ "note": "邻段对照。跨章 2241，共词 blue, yellow, gobies, scales。",
+ "ask": "结合「blue」，观察者看不到什么？",
+ "interpretation": "该段落明示描述了某种鳐鱼的外观特征：体色为红砖色，身体布满蓝色斑点，且具双刺，便于识别。此短语与其他细节（如七条横纹、金银鳞片等）共同构成对海洋生物多样性的视觉列举，突出其辨识度与色彩对比。未解决的问题：为何仅描述“双刺”而未说明其功能或生态意义？",
+ "anchor": "Rays of a red-brick color, with bodies marked with blue spots, and eas",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 195,
+  "total_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "双刺"
+ ]
+}

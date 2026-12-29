@@ -1,0 +1,53 @@
+{
+ "id": 834,
+ "text": "“Only what everyone knows, captain,” I replied.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "27",
+   47
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "everyone",
+  "knows",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "“Only what everyone knows, captain,” I replied.",
+ "contrast": "",
+ "previous": 0.5416013598442078,
+ "link": 1608,
+ "similarity": 0.7102,
+ "note": "邻段对照。跨章 1608，向量相近，未命中共词。",
+ "ask": "结合「everyone」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明说话者仅承认普遍认知的内容，暗示其拒绝透露非共识信息，可能出于谨慎或服从。称呼“captain”显示对话对象具有权威性，而“only...everyone knows”结构强调信息的公共性与无争议性。未说明为何仅限于此，也未解释“everyone”是否确指所有在场者或泛指公众，此限定范围未被证实。",
+ "anchor": "“Only what everyone knows, captain,” I replied.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 122,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "only...everyone knows"
+ ]
+}

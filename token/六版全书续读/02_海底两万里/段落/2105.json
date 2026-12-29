@@ -1,0 +1,58 @@
+{
+ "id": 2105,
+ "text": "“Sound will tell us. I am going to run the Nautilus aground on the lower bank, and my men will attack the iceberg on the side that is least thick.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "10",
+   147
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "aground",
+  "sound",
+  "iceberg",
+  "lower"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   147
+  ]
+ ],
+ "center": [
+  20,
+  147
+ ],
+ "quote": " I am going to run the Nautilus aground on the lower bank, and my men will attack the iceberg on the side that is least thick.”",
+ "contrast": "“Sound will tell us.",
+ "previous": 0.46430617570877075,
+ "link": 2319,
+ "similarity": 0.7374,
+ "note": "邻段对照。跨章 2319，共词 will, least, nautilus。",
+ "ask": "结合「aground」，行动改变了谁的处境？",
+ "interpretation": "尼摩船长计划将鹦鹉螺号故意搁浅在低处河岸，同时命令手下从冰山较薄一侧发起攻击。此举结合了地形利用与战术协同，通过搁浅制造掩护或干扰，使攻击更有效。但原文未说明为何选择“低处河岸”，也未解释冰山厚度如何影响攻击效率，这些细节尚待补充。",
+ "anchor": "I am going to run the Nautilus aground on the lower bank, and my men w",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 155,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "低处河岸"
+ ]
+}

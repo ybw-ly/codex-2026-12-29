@@ -1,0 +1,51 @@
+{
+ "id": 202,
+ "text": "“And mine too,” simply said the harpooner.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "27",
+   42
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "mine",
+  "simply",
+  "harpooner"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ]
+ ],
+ "center": [
+  0,
+  42
+ ],
+ "quote": "“And mine too,” simply said the harpooner.",
+ "contrast": "",
+ "previous": 0.37192651629447937,
+ "link": 964,
+ "similarity": 0.7252,
+ "note": "与上段关联较弱。跨章 964，共词 harpooner。",
+ "ask": "结合「mine」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是捕鲸手的简短回应，表明他同样拥有某种物品或权利，语气平淡无华。它与前文形成对话呼应，暗示双方在争夺或确认某物归属。短语中的“simply”强调其态度的克制，未附加情绪或解释。但原文未说明“mine”具体指代何物，也未交代捕鲸手为何如此回应，其动机与语境仍存疑。",
+ "anchor": "“And mine too,” simply said the harpooner.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 122,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

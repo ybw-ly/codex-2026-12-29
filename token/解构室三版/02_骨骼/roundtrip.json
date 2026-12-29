@@ -1,0 +1,31 @@
+{
+  "domain": "骑士走跳衔接",
+  "project": "pfdfc26c7885f448b",
+  "node": "n7041e5ce1e474f49",
+  "rev": 4,
+  "trial": "解构室 · 骑士走跳衔接",
+  "card": "item:d666c278d4478e783529a84ee130aa8f",
+  "asset": "made:733c1decd61437fff71a61cd5de14c4c",
+  "sha": "d69b27a603a60171321dc6e5a987732834c9054c78e01ccf640aceac295b7244",
+  "ops": [
+    [
+      "sequence",
+      {
+        "clip": 72,
+        "second": 39,
+        "fade": 0.25
+      }
+    ],
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.25,
+        "reverse": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

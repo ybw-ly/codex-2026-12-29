@@ -1,0 +1,757 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 0001",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 1 章 · 3 THE YEAR 1866 WA",
+     "e": "THE YEAR 1866 WAS signalized by a remarkable incident, a mysterious and inexplicable phenomenon, which doubtless no one has yet forgotten. Not to mention rumors which agitated the maritime population, and excited the public mind, even in the interior of continents, seafaring men were particularly excited. Merchants, common sailors, captains of vessels, skippers, both of Europe and America, naval officers of all countries, and the governments of several states on the two continents, were deeply interested in the matter.",
+     "loc": "第 1 章 · 3 · 模型定位",
+     "n": "‘signalized’ 一词以正式、历史性的语态确立1866年为关键转折点，非偶然事件，而是被赋予‘标志’意义的异常。‘remarkable incident’ 与 ‘mysterious and inexplicable phenomenon’ 的并置，暗示事件本身具双重性：既具外在轰动性，又内含认知断层。‘doubtless no one has yet forgotten’ 以绝对化语气强化其记忆烙印，但‘yet’暗示尚未被解释，为后续悬疑埋下伏笔。此句结构上先定时空，再铺陈影响范围，以‘not to mention’引出更广的受众，实则通过‘seafaring men were particularly excited’的限定，将焦点收束于航海群体，暗示事件核心与海洋相关，且其影响已超越地域与阶层，形成自下而上的集体关注。但‘doubtless’一词虽强化确定性，却未提供任何证据，仅是作者预设的共识，其可信度有待后续文本验证。",
+     "role": "原文",
+     "match": "THE YEAR 1866 WAS signalized by a remarkable incident, a mysterious and inexplicable phenomenon, which doubtless no one has yet forgotten.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　标志 / not to mention"
+    },
+    {
+     "t": "第 1 章 · 4 For some time pa",
+     "e": "For some time past, vessels had been met by “an enormous thing,” a long object spindle-shaped, occasionally phosphorescent, and infinitely larger and more rapid in its movements than a whale.",
+     "loc": "第 1 章 · 4 · 模型定位",
+     "n": "该句以‘for some time past’确立时间跨度，暗示非偶然事件，强化‘被遇见’的重复性与权威性。‘an enormous thing’的模糊称谓先制造悬念，后以‘spindle-shaped’‘phosphorescent’等具象词限定形态，‘infinitely larger and more rapid than a whale’则通过与鲸鱼的对比，既赋予其超自然尺度，又暗含技术认知框架——鲸鱼是当时海洋最大生物，此物超越其极限，迫使读者质疑人类对海洋的掌控力。但‘infinitely’一词未提供测量基准，‘phosphorescent’未说明频率或持续性，使‘超自然’仍存疑，未解其材质或动力来源。",
+     "role": "原文",
+     "match": "For some time past, vessels had been met by “an enormous thing,” a long object spindle-shaped, occasionally phosphorescent, and infinitely larger and more rapid in its movements than a whale.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　for some time past / 被遇见 / infinitely larger and more rapid than a whale / 超自然"
+    },
+    {
+     "t": "第 1 章 · 5 Taking into cons",
+     "e": "The facts relating to this apparition (entered in various log-books) agreed in most respects as to the shape of the object or creature in question, the untiring rapidity of its movements, its surprising power of locomotion, and the peculiar life with which it seemed endowed. If it was a cetacean, it surpassed in size all those hitherto classified in science. Taking into consideration the mean of observations made at divers times—rejecting the timid estimate of those who assigned to this object a length of two hundred feet, equally with the exaggerated opinions which set it down as a mile in width and three in length—we might fairly conclude that this mysterious being surpassed greatly all dimensions admitted by the ichthyologists of the day, if it existed at all. And that it did exist was an undeniable fact; and, with that tendency which disposes the human mind in favor of the marvelous, we can understand the excitement produced in the entire world by this supernatural apparition . As to classing it in the list of fables, the idea was out of the question.",
+     "loc": "第 1 章 · 5 · 模型定位",
+     "n": "该句通过‘mean of observations’与‘rejecting’的并置，构建出一种科学理性与民间传说间的张力：它既非全盘否定目击者，亦非盲目采信夸张数据，而是以‘平均值’为锚点，剥离极端认知。‘two hundred feet’与‘a mile in width’的并列，暗示观测者群体内部已存在认知裂痕，而‘equally with’的对称结构，更强化了‘非理性’的集体性。这种措辞使‘科学’成为调和矛盾的工具，而非绝对权威——它既承认‘神秘生物’的存在（‘undeniable fact’），又以‘mean’为手段，将‘超自然’转化为可量化的‘异常’，从而在叙事上将‘奇迹’降维为‘数据异常’，却未消解其震撼力。疑点在于：‘mean’是否真能平抑极端？若观测者皆有主观偏见，‘mean’是否仍具客观性？",
+     "role": "原文",
+     "match": "Taking into consideration the mean of observations made at divers times—rejecting the timid estimate of those who assigned to this object a length of two hundred feet, equally with the exaggerated opinions which set it down as a mile in width and three in length—",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　平均值 / 非理性 / 科学 / 神秘生物 / 超自然 / 异常 / 奇迹 / 数据异常"
+    },
+    {
+     "t": "第 1 章 · 6 Now, unless the ",
+     "e": "On the 20th of July, 1866, the steamer Governor Higginson, of the Calcutta and Burnach Steam Navigation Company, had met this moving mass five miles off the east coast of Australia. Captain Baker thought at first that he was in the presence of an unknown sand-bank; he even prepared to determine its exact position, when two columns of water, projected by the inexplicable object, shot with a hissing noise a hundred and fifty feet up into the air. Now, unless the sand-bank had been submitted to the intermittent eruption of a geyser, the Governor Higginson had to do neither more nor less than with an aquatic mammal, unknown till then, which threw up from its blow-holes columns of water mixed with air and vapor.",
+     "loc": "第 1 章 · 6 · 模型定位",
+     "n": "该句以‘除非’为转折，将‘沙洲受间歇泉喷发’这一荒谬假设置于否定位置，迫使读者接受‘未知海洋哺乳动物’的唯一合理解释。‘一百五十英尺’与‘喷口喷出水汽混合物’的细节，既具物理精确性，又强化了‘非自然’的叙事张力——若非生物体，何以精准喷射并混合空气与水汽？此句通过否定排除法，将‘超自然现象’的解释权转为‘生物学未知体’，重构了因果链：目击者行为（准备测绘）被‘喷水柱’现象颠覆，最终导向‘哺乳动物’的结论。但‘喷口’与‘水汽混合物’的描述，未说明该生物如何维持喷射机制，亦未解释为何‘沙洲’被排除，留下技术解释的空白。",
+     "role": "原文",
+     "match": "Now, unless the sand-bank had been submitted to the intermittent eruption of a geyser, the Governor Higginson had to do neither more nor less than with an aquatic mammal, unknown till then, which threw up from its blow-holes columns of water mixed with air and vapor.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　除非 / 沙洲受间歇泉喷发 / 未知海洋哺乳动物 / 一百五十英尺 / 喷口喷出水汽混合物 / 非自然 / 超自然现象 / 生物学未知体 / 喷水柱 / 哺乳动物 / 喷口 / 水汽混合物 / 沙洲"
+    },
+    {
+     "t": "第 1 章 · 7 in an interval o",
+     "e": "Similar facts were observed on the 23d of July in the same year, in the Pacific Ocean, by the Columbus, of the West India and Pacific Steam Navigation Company. But this extraordinary cetaceous creature could transport itself from one place to another with surprising velocity; as, in an interval of three days, the Governor Higginson and the Columbus had observed it at two different points of the chart, separated by a distance of more than seven hundred nautical leagues.",
+     "loc": "第 1 章 · 7 · 模型定位",
+     "n": "‘七百海里’这一具体数字，将‘惊人速度’从模糊印象转化为可量化的移动能力，迫使读者重新评估该生物的生理极限——在无现代交通工具的19世纪，七百海里三日内移动，意味着其速度远超任何已知海洋哺乳动物。‘Governor Higginson’与‘Columbus’两艘船的交叉观测，构成独立目击证据链，强化了事件的客观性。但‘不同点’未说明是否为同一生物，亦未交代观测方式（目视？仪器？），使‘速度’与‘身份’仍存疑。数字的精确性反而凸显了叙述者对‘可证伪性’的刻意强调，却未解决‘为何未被其他船只记录’这一关键空白。",
+     "role": "原文",
+     "match": "in an interval of three days, the Governor Higginson and the Columbus had observed it at two different points of the chart, separated by a distance of more than seven hundred nautical leagues.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　七百海里 / 惊人速度 / 不同点 / 速度 / 身份 / 可证伪性 / 为何未被其他船只记录"
+    },
+    {
+     "t": "第 1 章 · 8 In these simulta",
+     "e": "Fifteen days later, two thousand miles further off, the Helvetia, of the Compagnie-Nationale, and the Shannon, of the Royal Mail Steamship Company, sailing to windward in that portion of the Atlantic lying between the United States and Europe, respectively signaled the monster to each other in 42° 15’ N. lat. and 60° 35’ W. long. In these simultaneous observations, they thought themselves justified in estimating the minimum length of the mammal at more than three hundred and fifty feet, as the Shannon and Helvetia were of smaller dimensions than it, though they measured three hundred feet over all.",
+     "loc": "第 1 章 · 8 · 模型定位",
+     "n": "‘三百年’（300英尺）是两艘船的总长，而‘三百五十英尺以上’是它们对怪物的推算下限，说明怪物比船大得多。‘同时观测’（simultaneous observations）强调两船在同纬度、同经度、同时间目击，强化了目击的可信度。‘更小尺寸’（smaller dimensions）暗示怪物体积远超船体，但‘虽测三百年’（though they measured three hundred feet over all）的转折，使‘三百五十英尺’成为相对推算，非绝对测量。此句通过数字对比与观察条件，将‘目击’转化为‘推算’，使叙事从‘亲眼所见’转向‘逻辑推断’，但未说明如何测量或为何‘最小长度’，留下‘如何得此数’的疑点。",
+     "role": "原文",
+     "match": "In these simultaneous observations, they thought themselves justified in estimating the minimum length of the mammal at more than three hundred and fifty feet, as the Shannon and Helvetia were of smaller dimensions than it, though they measured three hundred feet over all.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　三百年 / 三百五十英尺以上 / 同时观测 / 更小尺寸 / 虽测三百年 / 三百五十英尺 / 目击 / 推算 / 亲眼所见 / 逻辑推断 / 最小长度 / 如何得此数"
+    },
+    {
+     "t": "第 1 章 · 9 Now the largest ",
+     "e": "Now the largest whales, those which frequent those parts of the sea round the Aleutian, Kulammak, and Umgullich Islands, have never exceeded the length of sixty yards, if they attain that.",
+     "loc": "第 1 章 · 9 · 模型定位",
+     "n": "此句以‘Now’转折，将前文‘三百五十英尺’的巨鲸与‘六十码’（约180英尺）的极限作对比，通过‘if they attain that’的条件句，暗示‘六十码’是罕见上限，非普遍事实。数字‘sixty yards’与前文‘three hundred and fifty feet’（约107码）形成强烈反差，迫使读者重新评估‘最大鲸鱼’的地理分布与体型标准。但‘round the Aleutian, Kulammak, and Umgullich Islands’三地名未被前文提及，缺乏地理连贯性，且‘never exceeded’的绝对化表述未提供实测数据支撑，使该断言在技术条件上存疑。",
+     "role": "原文",
+     "match": "Now the largest whales, those which frequent those parts of the sea round the Aleutian, Kulammak, and Umgullich Islands, have never exceeded the length of sixty yards, if they attain that.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　三百五十英尺 / 六十码 / 六十码 / three hundred and fifty feet / 最大鲸鱼"
+    },
+    {
+     "t": "第 1 章 · 10 These reports ar",
+     "e": "These reports arriving one after the other, with fresh observations made on board the transatlantic ship Pereira, a collision which occurred between the Etna of the Inman line and the monster, a proces verbal directed by the officers of the French frigate Normandie, a very accurate survey made by the staff of Commodore Fitz-James on board the Lord Clyde greatly influenced public opinion. Light-thinking people jested upon the phenomenon, but grave, practical countries, such as England, America, and Germany, treated the matter more seriously.",
+     "loc": "第 1 章 · 10 · 模型定位",
+     "n": "段落以‘one after the other’强调信息的累积性，暗示‘碰撞’与‘调查’非孤立事件，而是逐步强化的证据链。‘Pereira’‘Etna’‘Normandie’‘Lord Clyde’等船名并列，构成多国、多船、多视角的交叉验证，使‘怪物’从传闻升格为可证伪的客观对象。‘proces verbal’与‘very accurate survey’的并置，凸显官方文书与科学测量的权威性，暗示叙事从民间传说转向制度化认知。但‘greatly influenced public opinion’未说明影响程度，亦未交代各国反应的差异，使‘严肃对待’的断言缺乏量化支撑，留下‘为何仅英美德三国’的悬疑。",
+     "role": "原文",
+     "match": "These reports arriving one after the other, with fresh observations made on board the transatlantic ship Pereira, a collision which occurred between the Etna of the Inman line and the monster, a proces verbal directed by the officers of the French frigate Normandie, a very accurate survey made by the staff of Commodore Fitz-James on board the Lord Clyde greatly influenced public opinion.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　碰撞 / 调查 / 怪物 / 严肃对待 / 为何仅英美德三国"
+    },
+    {
+     "t": "第 1 章 · 11 In every place o",
+     "e": "In every place of great resort the monster was the fashion. They sang of it in the cafés, ridiculed it in the papers, and represented it on the stage. All kinds of stories were circulated regarding it. There appeared in the papers caricatures of every gigantic and imaginary creature, from the white whale, the terrible “Moby Dick” of hyperborean regions, to the immense kraken whose tentacles could entangle a ship of five hundred tons, and hurry it into the abyss of the ocean. The legends of ancient times were even resuscitated, and the opinions of Aristotle and Pliny revived, who admitted the existence of these monsters, as well as the Norwegian tales of Bishop Pontoppidan, the accounts of Paul Heggede, and, last of all, the reports of Mr. Harrington (whose good faith no one could suspect), who affirmed that, being on board the Castillan, in 1857, he had seen this enormous serpent, which had never until that time frequented any other seas but those of the ancient “Constitutionnel.”",
+     "loc": "第 1 章 · 11 · 另取原句，模型引语未核中",
+     "n": "该段以‘古代传说被重新激活’为起点，通过并列‘亚里士多德与普林尼’的权威背书，将‘怪物’从民间传闻升格为跨文明的‘科学共识’。次序上，作者刻意以‘最后’引出‘哈灵顿’的报告，其‘好心’的道德担保与‘1857年’的精确时间，使叙事从泛泛的传说转向可考的个体经验。但‘Constitutionnel’的拼写错误（应为‘Constitutionnel’？）与‘从未在其他海域出现’的地理排他性，暗示其为虚构的‘限定性神话’——证据链的薄弱反而强化了叙事的荒诞性。此段未解释‘为何选择哈灵顿’，亦未说明‘Constitutionnel’的语义，留下‘为何此海域成为唯一栖息地’的未解疑点。",
+     "role": "原文",
+     "match": "In every place of great resort the monster was the fashion.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　古代传说被重新激活 / 亚里士多德与普林尼 / 怪物 / 科学共识 / 最后 / 哈灵顿 / 好心 / 1857年 / 从未在其他海域出现 / 限定性神话 / 为何选择哈灵顿 / 为何此海域成为唯一栖息地"
+    },
+    {
+     "t": "第 1 章 · 12 Then burst forth",
+     "e": "Then burst forth the interminable controversy between the credulous and the incredulous in the societies of savants and scientific journals. “The question of the monster” inflamed all minds. Editors of scientific journals, quarreling with believers in the supernatural, spilled seas of ink during this memorable campaign, some even drawing blood; for, from the sea-serpent, they came to direct personalities.",
+     "loc": "第 1 章 · 12 · 另取原句，模型引语未核中",
+     "n": "‘burst forth’ 一词暗示争议非渐进而是突然爆发，赋予事件戏剧性转折，将‘海蛇’从自然现象升格为社会冲突导火索。‘spilled seas of ink’ 用夸张数字强化论战规模，暗示科学话语体系内部已分裂为‘信者’与‘疑者’两派，而‘some even drawing blood’ 则将抽象争论具象化为人身攻击，揭示科学权威对‘超自然’的敌意已激化至个人层面。但‘direct personalities’ 未说明具体对象，仅暗示争议已从现象转向对‘人’的指控，使叙事从客观观察转向道德审判——然而，未交代‘海蛇’是否被证伪或证真，故争议本质仍悬而未决。",
+     "role": "原文",
+     "match": "Then burst forth the interminable controversy between the credulous and the incredulous in the societies of savants and scientific journals.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　海蛇 / 信者 / 疑者 / 超自然 / 海蛇"
+    },
+    {
+     "t": "第 1 章 · 13 Wit had conquere",
+     "e": "For six months war was waged with various fortune in the leading articles of the Geographical Institution of Brazil, the Royal Academy of Science of Berlin, the British Association, the Smithsonian Institution of Washington, in the discussions of the “Indian Archipelago,” of the Cosmos of the Abbé Moigno, in the Mittheilungen of Petermann, in the scientific chronicles of the great journals of France and other countries. The cheaper journals replied keenly and with inexhaustible zest. These satirical writers parodied a remark of Linnæus, quoted by the adversaries of the monster, maintaining that “nature did not make fools,” and adjured their contemporaries not to give the lie to nature, by admitting the existence of krakens, sea-serpents, “Moby Dicks,” and other lucubrations of delirious sailors. At length an article in a well-known satirical journal by a favorite contributor, the chief of the staff, settled the monster, like Hippolytus, giving it the death-blow amid a universal burst of laughter. Wit had conquered science.",
+     "loc": "第 1 章 · 13 · 模型定位",
+     "n": "此句以‘wit’（机智、讽刺）战胜‘science’（科学）收束，颠覆了传统认知中科学理性应主导认知的叙事。前文详述六个月内各权威机构（如柏林科学院、史密森学会）与廉价期刊间激烈论战，讽刺作家借林奈名言‘自然不造愚人’反讽‘海怪’之荒谬，最终‘首席撰稿人’以幽默文章终结争议——‘如希波吕托斯般给予海怪致命一击’，暗示科学权威被讽刺文学击溃。‘conquered’一词强调非理性力量对理性体系的胜利，但其‘死亡’是笑声中的终结，非科学失败，而是公众认知被幽默重构。疑点：‘首席撰稿人’身份是否暗示作者自身？‘海怪’是否真被‘消灭’？抑或仅被公众接受为玩笑？",
+     "role": "原文",
+     "match": "Wit had conquered science.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自然不造愚人 / 海怪 / 首席撰稿人 / 如希波吕托斯般给予海怪致命一击 / 死亡 / 首席撰稿人 / 海怪 / 消灭"
+    },
+    {
+     "t": "第 1 章 · 14 The monster beca",
+     "e": "During the first months of the year 1867, the question seemed buried never to revive, when new facts were brought before the public. It was then no longer a scientific problem to be solved, but a real danger seriously to be avoided. The question took quite another shape. The monster became a small island, a rock, a reef, but a reef of indefinite and shifting proportions.",
+     "loc": "第 1 章 · 14 · 模型定位",
+     "n": "此句将‘怪物’从抽象科学谜题转化为具象地理实体——‘礁石’，并强调其‘不定形、易变’的物理特性，使叙事从‘智力战胜科学’的胜利转向‘现实威胁’的紧迫性。‘indefinite and shifting proportions’的并列结构，暗示其不可控性，迫使读者从‘解决’转向‘规避’，重构了因果链：科学无法再‘征服’，只能‘回避’。但‘小岛’‘礁石’等词未说明其规模或位置，也未交代‘新事实’如何导致形态转变，使‘威胁’的具象化缺乏地理或时间锚点，留下‘为何突然变化’的悬疑。",
+     "role": "原文",
+     "match": "The monster became a small island, a rock, a reef, but a reef of indefinite and shifting proportions.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怪物 / 礁石 / 不定形、易变 / 智力战胜科学 / 现实威胁 / 解决 / 规避 / 征服 / 回避 / 小岛 / 礁石 / 新事实 / 威胁 / 为何突然变化"
+    },
+    {
+     "t": "第 1 章 · 15 On the 5th of Ma",
+     "e": "On the 5th of March, 1867, the Moravian, of the Montreal Ocean Company, finding herself during the night in 27° 30’ lat. and 72° 15’ long., struck on her starboard quarter a rock, marked in no chart for that part of the sea. Under the combined efforts of the wind and its four hundred horsepower, it was going at the rate of thirteen knots. Had it not been for the superior strength of the hull of the Moravian, she would have been broken by the shock, and gone down with the 237 passengers she was bringing home from Canada.",
+     "loc": "第 1 章 · 15 · 另取原句，模型引语未核中",
+     "n": "此句以‘Had it not been for...’的虚拟语气，将‘船体强度’确立为唯一避免灾难的因果条件，暗示此前所有航海数据（如经纬度、航速）均未预判风险。‘237乘客’的数字被置于句末，非为强调人数，而是通过具体化‘生命数量’强化‘若无船体强度则全数丧生’的后果权重。此结构使‘船体强度’从技术参数升格为叙事核心，将事故归因于‘未被标记的礁石’与‘船体强度’的对抗，而非人为疏忽或导航失误。但‘四百马力’与‘十三节’的航速数据未被用于推演风险，暗示作者有意忽略动力与阻力的物理关系，仅用‘船体强度’作为唯一解释变量——此设定虽强化戏剧性，却削弱了事故的可预测性，值得追问：为何未用风速、航速、礁石深度等数据构建风险模型？",
+     "role": "原文",
+     "match": "On the 5th of March, 1867, the Moravian, of the Montreal Ocean Company, finding herself during the night in 27° 30’ lat.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Had it not been for... / 船体强度 / 237乘客 / 生命数量 / 若无船体强度则全数丧生 / 船体强度 / 未被标记的礁石 / 船体强度 / 四百马力 / 十三节 / 船体强度"
+    },
+    {
+     "t": "第 1 章 · 16 They saw nothing",
+     "e": "The accident happened about five o’clock in the morning, as the day was breaking. The officers of the quarter-deck hurried to the after-part of the vessel. They examined the sea with the most scrupulous attention. They saw nothing but a strong eddy about three cables’ length distant, as if the surface had been violently agitated. The bearings of the place were taken exactly, and the Moravian continued its route without apparent damage. Had it struck on a submerged rock, or on an enormous wreck? They could not tell; but on examination of the ship’s bottom when undergoing repairs, it was found that part of her keel was broken.",
+     "loc": "第 1 章 · 16 · 模型定位",
+     "n": "‘三缆之距’是航海中精确的距离单位，约等于150米，暗示目击者仅在视觉范围内捕捉到水面扰动，却未见实体障碍物。此数字强化了‘无目击’的悬疑感，使‘撞击’成为隐性因果——船体损伤非来自可见物，而是潜伏于水下。‘scrupulous attention’与‘exact bearings’的并置，凸显船员对细节的执着，却反衬出他们对‘不可见之物’的无力。‘keel broken’的发现，将‘无损航行’的表象撕开，使‘撞击’从假设转为确证，但未说明撞击点与损伤位置的对应关系，留下‘为何仅破龙骨’的未解疑点。",
+     "role": "原文",
+     "match": "They saw nothing but a strong eddy about three cables’ length distant, as if the surface had been violently agitated.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　三缆之距 / 无目击 / 撞击 / exact bearings / 不可见之物 / keel broken / 无损航行 / 撞击 / 为何仅破龙骨"
+    },
+    {
+     "t": "第 1 章 · 17 This fact, so gr",
+     "e": "This fact, so grave in itself, might perhaps have been forgotten like many others, if, three weeks after, it had not been re-enacted under similar circumstances. But, thanks to the nationality of the victim of the shock, thanks to the reputation of the company to which the vessel belonged, the circumstance became extensively circulated.",
+     "loc": "第 1 章 · 17 · 模型定位",
+     "n": "‘re-enacted under similar circumstances’ 是关键转折，它并非单纯重复事件，而是强调两次损伤在时间（三周后）、结构（船底龙骨断裂）与性质（冲击）上的高度相似性，暗示非偶然。‘might perhaps have been forgotten’ 与 ‘re-enacted’ 形成因果链：若无重复，事件或被淹没；但重复触发公众记忆，使‘grave’（严重）的初始事实被赋予新意义。‘thanks to the nationality...’ 说明社会属性（国籍、公司声誉）是传播动力，非技术因素。但‘re-enacted’未说明是否同一艘船或同一冲击源，证据未排除人为或自然因素，仅指出重复性引发关注，未证明确为事故征兆。",
+     "role": "原文",
+     "match": "This fact, so grave in itself, might perhaps have been forgotten like many others, if, three weeks after, it had not been re-enacted under similar circumstances.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　thanks to the nationality..."
+    },
+    {
+     "t": "第 1 章 · 18 The 13th of Apri",
+     "e": "The 13th of April, 1867, the sea being beautiful, the breeze favorable, the Scotia, of the Cunard Company’s line, found herself in 15° 12’ long. and 45° 37’ lat. She was going at the speed of thirteen knots and a half.",
+     "loc": "第 1 章 · 18 · 模型定位",
+     "n": "此段以精确经纬度与速度数字构建时空坐标，将叙事从抽象‘震惊事件’拉回具体航海场景。‘13th of April, 1867’与‘thirteen knots and a half’非装饰性描述，而是技术性锚点，暗示事故前船况正常、航程可控，反衬后续异常的突兀性。‘15° 12’ long. and 45° 37’ lat.’的经纬度位置（近赤道以南、南半球）与‘Cunard Company’的声誉形成张力——若船公司声誉能‘传播’，则此坐标应被公众视为‘安全区’，其后发生事故更显悖论。但未说明该坐标是否为事故现场或航程中点，故‘正常’与‘异常’的因果链仍悬而未决。",
+     "role": "原文",
+     "match": "The 13th of April, 1867, the sea being beautiful, the breeze favorable, the Scotia, of the Cunard Company’s line, found herself in 15° 12’ long. and 45° 37’ lat. She was going at the speed of thirteen knots and a half.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　震惊事件 / 传播 / 安全区 / 正常 / 异常"
+    },
+    {
+     "t": "第 1 章 · 19 At seventeen min",
+     "e": "At seventeen minutes past four in the afternoon, while the passengers were assembled at lunch in the great saloon, a slight shock was felt on the hull of the Scotia, on her quarter, a little aft of the port paddle.",
+     "loc": "第 1 章 · 19 · 模型定位",
+     "n": "‘十七分过四点’精确到分钟，暗示事件发生在午后常规用餐时段，非紧急或异常时刻，强化‘轻微震动’的非灾难性叙事。‘在大客厅用餐’与‘船体后方’形成空间对照，使读者感知震动来自船体而非内部，暗示结构问题。‘略在左舷桨轮后方’的方位词精准到局部结构，暗示震动源与动力系统相关，而非随机撞击。但未说明震动是否持续、是否伴随声响或乘客反应，无法判断是否为机械故障或自然现象，亦无后续动作衔接，使因果链断裂，技术条件未被验证。",
+     "role": "原文",
+     "match": "At seventeen minutes past four in the afternoon, while the passengers were assembled at lunch in the great saloon, a slight shock was felt on the hull of the Scotia, on her quarter, a little aft of the port paddle.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　十七分过四点 / 轻微震动 / 在大客厅用餐 / 船体后方 / 略在左舷桨轮后方"
+    },
+    {
+     "t": "第 1 章 · 20 The Scotia had n",
+     "e": "The Scotia had not struck, but she had been struck, and seemingly by something rather sharp and penetrating than blunt. The shock had been so light that no one had been alarmed, had it not been for the shouts of the carpenter’s watch, who rushed on to the bridge, exclaiming, “We are sinking! We are sinking!” At first the passengers were much frightened, but Captain Anderson hastened to reassure them. The danger could not be imminent. The Scotia, divided into seven compartments by strong partitions, could brave with impunity any leak. Captain Anderson went down immediately into the hold. He found that the sea was pouring into the fifth compartment; and the rapidity of the influx proved that the force of the water was considerable. Fortunately this compartment did not hold the boilers, or the fires would have been immediately extinguished. Captain Anderson ordered the engines to be stopped at once, and one of the men went down to ascertain the extent of the injury. Some minutes afterward they discovered the existence of a large hole, of two yards in diameter, in the ship’s bottom. Such a leak could not be stopped, and the Scotia, her paddles half submerged, was obliged to continue her course. She was then three hundred miles from Cape Clear, and after three days’ delay, which caused great uneasiness in Liverpool, she entered the basin of the company.",
+     "loc": "第 1 章 · 20 · 模型定位",
+     "n": "此句以‘未撞但被撞’的悖论式表述，颠覆传统海难叙事中‘撞击即沉没’的因果链。‘sharp and penetrating’强调损伤源非钝器，暗示可能是锚链、铁锚或金属碎片——这使事故性质从‘意外碰撞’转向‘结构性破坏’，并预示后续‘两码直径破洞’的严重性。‘not struck but struck’的语法结构，使读者从被动承受者视角转为主动观察者，突显船体被‘穿透’的物理现实。但未说明撞击方向、时间点或是否伴随声响，使‘穿透’的精确性存疑，且未解释为何‘轻震’却导致‘两码破洞’，技术上缺乏对船体材料或冲击力的量化支撑。",
+     "role": "原文",
+     "match": "The Scotia had not struck, but she had been struck, and seemingly by something rather sharp and penetrating than blunt.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未撞但被撞 / 撞击即沉没 / 意外碰撞 / 结构性破坏 / 两码直径破洞 / not struck but struck / 穿透 / 穿透 / 轻震 / 两码破洞"
+    },
+    {
+     "t": "第 1 章 · 21 at two yards and",
+     "e": "The engineers visited the Scotia, which was put in dry-dock. They could scarcely believe it possible; at two yards and a half below water-mark was a regular rent, in the form of an isosceles triangle. The broken place in the iron plates was so perfectly defined that it could not have been more neatly done by a punch. It was clear, then, that the instrument producing the perforation was not of a common stamp; and after having been driven with prodigious strength, and piercing an iron plate one and three-eighth inches thick, had withdrawn itself by a retrograde motion truly inexplicable.",
+     "loc": "第 1 章 · 21 · 模型定位",
+     "n": "这段文字通过精确的尺寸（两英尺半水线以下）、几何形态（等腰三角形）与工艺细节（如‘punch’的对比），将破损呈现为‘非自然’的机械痕迹，从而颠覆了‘事故’的常规因果链。‘prodigious strength’与‘retrograde motion’的并置，暗示工具行为的反常性，使读者从‘意外破坏’转向‘有目的性干预’的推测。但‘inexplicable’一词未提供任何解释机制，也未说明工具来源或操作者身份，使证据停留在‘现象描述’层面，无法支撑任何结论，留下‘谁、何时、何物’的悬疑未解。",
+     "role": "原文",
+     "match": "at two yards and a half below water-mark was a regular rent, in the form of an isosceles triangle. The broken place in the iron plates was so perfectly defined that it could not have been more neatly done by a punch. It was clear, then, that the instrument producing the perforation was not of a common stamp; and after having been driven with prodigious strength, and piercing an iron plate one and three-eighth inches thick, had withdrawn itself by a retrograde motion truly inexplicable.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　非自然 / 事故 / 意外破坏 / 有目的性干预 / 现象描述 / 谁、何时、何物"
+    },
+    {
+     "t": "第 1 章 · 22 Such was the las",
+     "e": "Such was the last fact, which resulted in exciting once more the torrent of public opinion. From this moment all unlucky casualties which could not be otherwise accounted for were put down to the monster.",
+     "loc": "第 1 章 · 22 · 模型定位",
+     "n": "‘Such was the last fact’以总结性语态收束前文，将‘穿铁板’的超常事件定性为公众认知的转折点。‘exciting once more the torrent of public opinion’中‘once more’暗示此前已有舆论波动，但此事件重新引爆了公众情绪，说明其叙事功能是‘重启’而非‘首次’。‘put down to the monster’的被动结构，表明公众认知已从理性解释转向归因于‘怪物’，即技术解释失效后，舆论转向非理性归因。但‘could not be otherwise accounted for’的限定，暗示并非所有事故都自动归因，仅‘无法解释者’才被归为‘怪物’，这为后续归因机制留下操作空间，也暗示公众认知的非绝对性。",
+     "role": "原文",
+     "match": "Such was the last fact, which resulted in exciting once more the torrent of public opinion. From this moment all unlucky casualties which could not be otherwise accounted for were put down to the monster.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　穿铁板 / 重启 / 首次 / 怪物 / 无法解释者 / 怪物"
+    },
+    {
+     "t": "第 1 章 · 23 for of three tho",
+     "e": "Upon this imaginary creature rested the responsibility of all these shipwrecks, which unfortunately were considerable; for of three thousand ships whose loss was annually recorded at Lloyd’s, the number of sailing and steamships supposed to be totally lost, from the absence of all news, amounted to not less than two hundred.",
+     "loc": "第 1 章 · 23 · 模型定位",
+     "n": "该句以‘三干艘’与‘二百艘’的数字对比，揭示当时航海事故的统计逻辑：‘失踪’非因沉没，而是‘无消息’所致。‘not less than two hundred’的措辞强化了‘不可解释之损失’的规模，使‘怪物’成为唯一可归因的解释。数字的精确性（三干、二百）暗示统计制度的客观性，却反衬出‘无消息’这一主观判断的荒谬性——它将技术性缺失（通讯中断）转化为超自然归因。但‘Lloyd’s’的记录机制是否涵盖所有‘无消息’案例？‘supposed to be totally lost’是否包含未确认沉没的船？这些未被质疑的假设，正是‘怪物’叙事得以成立的技术前提。",
+     "role": "原文",
+     "match": "for of three thousand ships whose loss was annually recorded at Lloyd’s, the number of sailing and steamships supposed to be totally lost, from the absence of all news, amounted to not less than two hundred.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　三干艘 / 二百艘 / 失踪 / 无消息 / 不可解释之损失 / 怪物 / 无消息 / 无消息 / 怪物"
+    },
+    {
+     "t": "第 1 章 · 24 Now, it was the ",
+     "e": "Now, it was the “monster” who, justly or unjustly, was accused of their disappearance, and, thanks to it, communication between the different continents became more and more dangerous. The public demanded peremptorily that the seas should at any price be relieved from this formidable cetacean.",
+     "loc": "第 1 章 · 24 · 模型定位",
+     "n": "‘monster’一词在句中既是指控对象，也是叙事转折点：它被‘归咎’于两百艘船的失踪，却未说明‘归咎’是否合理——‘justly or unjustly’的悬置，使读者被迫接受‘因果链’的断裂：船失并非必然由‘monster’造成，但公众已将之视为唯一解释。‘thanks to it’的因果倒置更强化了叙事扭曲：‘monster’的存在反而加剧了海路危险，使‘通信’成为‘更危险’的命题。‘peremptorily’与‘at any price’的并置，暗示公众情绪已从理性转向暴力，而‘formidable cetacean’的修辞，将自然生物转化为政治威胁。但‘monster’是否真为‘罪魁’？其‘数量’与‘破坏力’是否被夸大？文本未提供数据或证据，仅以情绪驱动叙事，留下关键疑点：为何公众如此急迫？是否另有隐情？",
+     "role": "原文",
+     "match": "Now, it was the “monster” who, justly or unjustly, was accused of their disappearance, and, thanks to it, communication between the different continents became more and more dangerous. The public demanded peremptorily that the seas should at any price be relieved from this formidable cetacean.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　归咎 / 归咎 / 因果链 / 通信 / 更危险 / 罪魁 / 数量 / 破坏力"
+    },
+    {
+     "t": "第 2 章 · 27 AT THE PERIOD WH",
+     "e": "AT THE PERIOD WHEN these events took place, I had just returned from a scientific research in the disagreeable territory of Nebraska, in the United States. In virtue of my office as Assistant Professor in the Museum of Natural History in Paris, the French government had attached me to that expedition. After six months in Nebraska, I arrived in New York toward the end of March, laden with a precious collection. My departure for France was fixed for the first days in May. Meanwhile, I was occupying myself in classifying my mineralogical, botanical, and zoological riches, when the accident happened to the Scotia.",
+     "loc": "第 2 章 · 27 · 先定位原文再独立生成",
+     "n": "在事件发生时，作者刚从美国内布拉斯加州的科研任务返回。这段话明示了作者的近期行程和身份——作为巴黎自然历史博物馆助理教授，受法国政府派遣参与该次考察。此短语为后续叙述（如抵达纽约、准备返法、事故发生）设定了时间与背景框架。未解决的问题是：为何作者在返回后立即面临“Scotia”号事故？这是否与他的科研任务或行程安排有关？",
+     "role": "原文",
+     "match": "AT THE PERIOD WHEN these events took place, I had just returned from a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 2 章 · 28 That there reall",
+     "e": "I was perfectly up in the subject which was the question of the day. How could I be otherwise? I had read and reread all the American and European papers without being any nearer a conclusion. This mystery puzzled me. Under the impossibility of forming an opinion, I jumped from one extreme to the other. That there really was something could not be doubted, and the incredulous were invited to put their finger on the wound of the Scotia.",
+     "loc": "第 2 章 · 28 · 先定位原文再独立生成",
+     "n": "作者承认自己无法形成明确结论，但强调“确实存在某物”这一判断不可动摇，此句与前文“无法接近结论”的矛盾形成张力。后半句“不确信者请触摸 Scotia 的伤口”是具象化呼吁，暗示证据具可感知性。但“Scotia”指代不明，未说明其为何成为证据载体，也未解释为何“触摸伤口”能证伪怀疑者——此为原文未解之谜。",
+     "role": "原文",
+     "match": "That there really was something could not be doubted, and the incredul",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　确实存在某物 / 无法接近结论 / 不确信者请触摸 Scotia 的伤口 / 触摸伤口"
+    },
+    {
+     "t": "第 2 章 · 29 The hypothesis o",
+     "e": "On my arrival at New York, the question was at its height. The hypothesis of the floating island, and the unapproachable sand-bank, supported by minds little competent to form a judgment, was abandoned. And, indeed, unless this shoal had a machine in its stomach, how could it change its position with such astonishing rapidity?",
+     "loc": "第 2 章 · 29 · 先定位原文再独立生成",
+     "n": "作者抵达纽约时，关于“浮岛”与“不可接近的沙洲”的假说正备受争议，但因支持者缺乏判断力，该假说已被放弃。作者质疑：若沙洲无内部机械装置，如何能在极短时间内移动？此句明示沙洲移动之谜与假说相关，但未解释“机器在胃里”是否为真实机制，亦未说明为何“无机器”就不可能移动——这是原文未解决的矛盾。",
+     "role": "原文",
+     "match": "The hypothesis of the floating island, and the unapproachable sand-ban",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　浮岛 / 不可接近的沙洲 / 机器在胃里 / 无机器"
+    },
+    {
+     "t": "第 2 章 · 30 From the same ca",
+     "e": "From the same cause, the idea of a floating hull of an enormous wreck was given up.",
+     "loc": "第 2 章 · 30 · 先定位原文再独立生成",
+     "n": "该短语表明，先前关于“巨大残骸浮体”的设想被放弃，其直接原因与前文所述一致。此处“same cause”指代前文已解释的某种不可行因素，如结构稳定性或环境影响。浮体设想的放弃与残骸规模“enormous”形成矛盾，暗示其物理或工程不可行。原文未说明该“原因”具体为何，亦未解释为何“enormous”使设想失效，此为未解之点。",
+     "role": "原文",
+     "match": "From the same cause, the idea of a floating hull of an enormous wreck ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　巨大残骸浮体 / 原因"
+    },
+    {
+     "t": "第 2 章 · 31 There remained t",
+     "e": "There remained then only two possible solutions of the question, which created two distinct parties: on one side, those who were for a monster of colossal strength; on the other, those who were for a submarine vessel of enormous motive power.",
+     "loc": "第 2 章 · 31 · 先定位原文再独立生成",
+     "n": "该短语表明在前文讨论中，问题已发展至仅剩两种可选方案，暗示此前存在多种设想或争议，但最终被归约为二元对立。它连接“问题”与“两种方案”，强调决策的二分性。明示的是选项的穷尽性，但未说明为何其他方案被排除，也未解释“问题”具体指什么，这仍是未解之点。",
+     "role": "原文",
+     "match": "There remained then only two possible solutions of the question, which",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　问题 / 两种方案 / 问题"
+    },
+    {
+     "t": "第 2 章 · 32 That a private g",
+     "e": "But this last hypothesis, plausible as it was, could not stand against inquiries made in both worlds. That a private gentleman should have such a machine at his command was not likely. Where, when, and how was it built? And how could its construction have been kept secret? Certainly a government might possess such a destructive machine. And in these disastrous times, when the ingenuity of man has multiplied the power of weapons of war, it was possible that, without the knowledge of others, a state might try to work such a formidable engine. After the chassepots came the torpedoes, after the torpedoes the submarine rams, then—the reaction. At least, I hope so.",
+     "loc": "第 2 章 · 32 · 先定位原文再独立生成",
+     "n": "该短语指出，私人绅士拥有如此机器在现实中极不可能。作者以此质疑前文提出的“私人制造”假设，强调其与机器的破坏性、复杂性及保密性矛盾。政府拥有此类武器更合理，尤其在战争技术迅速发展的背景下。但作者未明确说明为何“私人”假设必然被证伪，也未解释为何“政府”假设就更可信，仅提出可能性。",
+     "role": "原文",
+     "match": "That a private gentleman should have such a machine at his command was",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　私人制造 / 私人 / 政府"
+    },
+    {
+     "t": "第 2 章 · 33 For a private ge",
+     "e": "But the hypothesis of a war-machine fell before the declaration of governments. As public interest was in question, and transatlantic communications suffered, their veracity could not be doubted. But, how admit that the construction of this submarine boat had escaped the public eye? For a private gentleman to keep the secret under such circumstances would be very difficult, and for a state whose every act is persistently watched by powerful rivals, certainly impossible.",
+     "loc": "第 2 章 · 33 · 先定位原文再独立生成",
+     "n": "该短语指出，私人人士在通讯受阻、公众关注的环境下难以保守秘密。前文提到政府声明可信，但潜艇建造未被公众察觉，这与私人难守秘密的现实矛盾。作者明示此矛盾，暗示国家更不可能隐匿。未解决的问题是：若非国家主导，是否有其他实体能如此隐秘地完成建造？",
+     "role": "原文",
+     "match": "For a private gentleman to keep the secret under such circumstances wo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 2 章 · 34 After inquiries ",
+     "e": "After inquiries made in England, France, Russia, Prussia, Spain, Italy, and America, even in Turkey, the hypothesis of a submarine monitor was definitely rejected.",
+     "loc": "第 2 章 · 34 · 先定位原文再独立生成",
+     "n": "该短语表明，为验证“水下监控器”假说，调查已覆盖多个主要国家，包括英法俄普西意等，显示其评估范围广泛且具权威性。这些国家的调查结果共同否定了该假说，暗示其缺乏可行性或证据支持。但原文未说明调查具体如何执行，亦未解释为何这些国家的结论具决定性，仍存疑其调查方法是否全面或中立。",
+     "role": "原文",
+     "match": "After inquiries made in England, France, Russia, Prussia, Spain, Italy",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　水下监控器"
+    },
+    {
+     "t": "第 2 章 · 35 Upon my arrival ",
+     "e": "Upon my arrival in New York several persons did me the honor of consulting me on the phenomenon in question. I had published in France a work in quarto, in two volumes, entitled “Mysteries of the Great Submarine Grounds.” This book, highly approved of in the learned world, gained for me a special reputation in this rather obscure branch of Natural History. My advice was asked. As long as I could deny the reality of the fact, I confined myself to a decided negative. But soon finding myself driven into a corner, I was obliged to explain myself categorically. And even “the Honorable Pierre Aronnax, Professor in the Museum of Paris,” was called upon by the New York Herald to express a definite opinion of some sort. I did something. I spoke for want of power to hold my tongue. I discussed the question in all its forms, politically and scientifically; and I give here an extract from a carefully studied article which I published in the number of the 30th of April. It ran as follows:",
+     "loc": "第 2 章 · 35 · 先定位原文再独立生成",
+     "n": "抵达纽约后，数人主动征询我关于某现象的意见，这表明我在相关领域已具权威性。我此前在法国出版的《海底神秘之地》获得学界认可，使我在自然历史的冷门分支中声名鹊起。他们“征询”我，实为倚重我的专业判断。但此时我尚可否认事实，故仅持否定立场；直至被逼无奈，才被迫公开表态。此“征询”行为与我的学术声誉直接关联，也暗示公众对科学权威的期待。未解问题：为何这些“征询”者未直接引用我的著作，反而要求我“明确表态”？",
+     "role": "原文",
+     "match": "Upon my arrival in New York several persons did me the honor of consul",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　征询 / 征询 / 征询 / 明确表态"
+    },
+    {
+     "t": "第 2 章 · 36 “After examining",
+     "e": "“After examining one by one the different hypotheses, rejecting all other suggestions, it becomes necessary to admit the existence of a marine animal of enormous power.",
+     "loc": "第 2 章 · 36 · 先定位原文再独立生成",
+     "n": "该段落明示作者已逐一审查并排除所有其他解释，暗示当前唯一未被排除的选项是海洋生物的存在。此过程体现排除法的逻辑，强调“必须承认”的结论具有唯一性。但原文未说明为何这些假设可被排除，也未解释“巨大力量”如何被定义或验证，这构成一个未解决的具体问题：如何确证该生物的存在及其能力？",
+     "role": "原文",
+     "match": "“After examining one by one the different hypotheses, rejecting all ot",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　必须承认 / 巨大力量"
+    },
+    {
+     "t": "第 2 章 · 37 “The great depth",
+     "e": "“The great depths of the ocean are entirely unknown to us. Soundings cannot reach them. What passes in those remote depths—what beings live, or can live, twelve or fifteen miles beneath the surface of the waters—what is the organization of these animals—we can scarcely conjecture. However, the solution of the problem submitted to me may modify the form of the dilemma. Either we do know all the varieties of beings which people our planet, or we do not. If we do not know them all, if Nature still has secrets in ichthyology for us, nothing is more conformable to reason than to admit the existence of fishes, or cetaceans of other kinds, or even of new species, of an organization formed to inhabit the strata inaccessible to soundings, and which an accident of some sort, either fantastical or capricious, has brought at long intervals to the upper level of the ocean.",
+     "loc": "第 2 章 · 37 · 先定位原文再独立生成",
+     "n": "该短语明示人类对深海缺乏认知，因声波测深无法抵达，且无直接观测手段。其与后文“我们几乎无法推测”形成因果：未知导致无法推断生物存在。作者进一步提出“若未知则存在新物种”的假设，暗示认知局限与自然秘密并存。未解决的问题：为何“声波无法抵达”就必然意味着“完全未知”，是否可能有其他探测方式？",
+     "role": "原文",
+     "match": "“The great depths of the ocean are entirely unknown to us.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们几乎无法推测 / 若未知则存在新物种 / 声波无法抵达 / 完全未知"
+    },
+    {
+     "t": "第 2 章 · 38 “If, on the cont",
+     "e": "“If, on the contrary, we do know all living kinds, we must necessarily seek for the animal in question among those marine beings already classed; and, in that case, I should be disposed to admit the existence of a gigantic narwhal.",
+     "loc": "第 2 章 · 38 · 先定位原文再独立生成",
+     "n": "若我们确已掌握所有现存物种，则该动物必存在于已分类的海洋生物中。此句设定了前提：物种清单完整时，新发现必属已有类群之变体或特例。作者由此推导出“巨鲸”可能为已知物种的极端形态，暗示分类体系可容纳异常个体。但未说明“已分类”是否包含未被观察到的亚种或未被命名的物种，此前提是否成立尚存疑问。",
+     "role": "原文",
+     "match": "“If, on the contrary, we do know all living kinds, we must necessarily",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　巨鲸 / 已分类"
+    },
+    {
+     "t": "第 2 章 · 39 “The common narw",
+     "e": "“The common narwhal, or unicorn of the sea, often attains a length of sixty feet. Increase its size fivefold or tenfold, give it strength proportionate to its size, lengthen its destructive weapons, and you obtain the animal required. It will have the proportions determined by the officers of the Shannon, the instrument required by the perforation of the Scotia, and the power necessary to pierce the hull of the steamer.",
+     "loc": "第 2 章 · 39 · 先定位原文再独立生成",
+     "n": "该段落以“普通独角鲸”为起点，指出其自然长度可达六十英尺，作为后续改造的基准。作者通过“增加五至十倍”暗示规模放大，将生物体尺寸与武器效能挂钩，隐含工程化改造逻辑。明示的是尺寸与力量的正比关系，但未说明如何实现“武器延长”与“穿透力”的技术路径。原文未解决：如何将生物结构转化为可操作的机械武器系统？",
+     "role": "原文",
+     "match": "“The common narwhal, or unicorn of the sea, often attains a length of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　普通独角鲸 / 增加五至十倍 / 武器延长 / 穿透力"
+    },
+    {
+     "t": "第 2 章 · 40 “Indeed the narw",
+     "e": "“Indeed the narwhal is armed with a sort of ivory sword, a halberd, according to the expression of certain naturalists. The principal tusk has the hardness of steel. Some of these tusks have been found buried in the bodies of whales, which the unicorn always attacks with success. Others have been drawn out, not without trouble, from the bottoms of ships, which they had pierced through and through, as a gimlet pierces a barrel. The Museum of the Faculty of Medicine of Paris possesses one of these defensive weapons, two yards and a quarter in length, and fifteen inches in diameter at the base.",
+     "loc": "第 2 章 · 40 · 先定位原文再独立生成",
+     "n": "该段明示narwhal拥有类似象牙剑的主獠牙，自然学家称其为“halberd”（戟），强调其硬度如钢。此獠牙常被发现插在鲸鱼体内或穿破船体，暗示其攻击性。巴黎医学院博物馆藏有一件两英尺余长、基部十五英寸宽的獠牙，佐证其作为武器的实物存在。未解决的问题：为何narwhal选择攻击鲸鱼而非其他猎物？其攻击行为是否具规律性？",
+     "role": "原文",
+     "match": "“Indeed the narwhal is armed with a sort of ivory sword, a halberd, ac",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 2 章 · 41 Suppose this wea",
+     "e": "“Very well! Suppose this weapon to be six times stronger, and the animal ten times more powerful, launch it at the rate of twenty miles an hour, and you obtain a shock capable of producing the catastrophe required. Until further information, therefore, I shall maintain it to be a sea-unicorn of colossal dimensions, armed, not with a halberd, but with a real spur, as the armored frigates, or the ‘rams’ of war, whose massiveness and motive power it would possess at the same time. Thus may this inexplicable phenomenon be explained, unless there be something over and above all that one has ever conjectured, seen, perceived, or experienced; which is just within the bounds of possibility.”",
+     "loc": "第 2 章 · 41 · 先定位原文再独立生成",
+     "n": "该段落假设武器强度提升六倍、动物力量增强十倍，以此推算冲击力足以引发灾难。此假设用于解释海中“独角兽”现象，将之类比为战舰的撞角，强调其质量与动力的结合。明示的是物理推演与类比模型，暗示若无超常因素，此解释可成立。未解决的问题是：为何该生物能同时具备如此极端的力量与速度，且未被历史或科学记录？",
+     "role": "原文",
+     "match": "Suppose this weapon to be six times stronger, and the animal ten times",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　独角兽"
+    },
+    {
+     "t": "第 2 章 · 42 These last words",
+     "e": "These last words were cowardly on my part, but, up to a certain point, I wished to shelter my dignity as professor, and not give too much cause for laughter to the Americans, who laugh well when they do laugh. I reserved for myself a way of escape. In effect, however, I admitted the existence of the “monster.” My article was warmly discussed, which procured it a high reputation. It rallied round it a certain number of partisans. The solution it proposed gave, at least, full liberty to the imagination. The human mind delights in grand conceptions of supernatural beings. And the sea is precisely their best vehicle, the only medium through which these giants (against which terrestrial animals, such as elephants or rhinoceroses, are as nothing) can be produced or developed.",
+     "loc": "第 2 章 · 42 · 先定位原文再独立生成",
+     "n": "作者承认自己最后的言论是怯懦的，但出于维护教授尊严和避免被美国人嘲笑的考虑，他选择保留退路。这表明他虽有保留，但最终仍让“怪物”概念被接受。该短语揭示其行为动机：自我保护与社会形象兼顾。未解决的问题是：为何他如此在意美国人的反应？是否暗示当时文化或学术环境存在某种偏见？",
+     "role": "原文",
+     "match": "These last words were cowardly on my part, but, up to a certain point,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怪物"
+    },
+    {
+     "t": "第 2 章 · 43 It had been so m",
+     "e": "The industrial and commercial papers treated the question chiefly from this point of view. The Shipping and Mercantile Gazette, the Lloyds’ List, the Packet-Boat and the Maritime and Colonial Review, all papers devoted to insurance companies which threatened to raise their rates of premium, were unanimous on this point. Public opinion had been pronounced. The United States was the first in the field; and in New York they made preparations for an expedition destined to pursue this narwhal. A frigate of great speed, the Abraham Lincoln, was put in commission, as soon as possible. The arsenals were opened to Commander Farragut, who hastened the arming of his frigate; but, as it always happens, the moment it was decided to pursue the monster, the monster did not appear. For two months no one heard it spoken of. No ship met with it. It seemed as if this unicorn knew of the plots weaving around it. It had been so much talked of, even through the Atlantic cable, that jesters pretended that this slender fly had stopped a telegram on its passage, and was making the most of it.",
+     "loc": "第 2 章 · 43 · 先定位原文再独立生成",
+     "n": "该短语表明，这只“独角鲸”（即鲸鱼）因被过度热议，其名声甚至通过大西洋电报线传播，连玩笑都调侃它能阻断电报。这暗示公众对鲸鱼的狂热已超越现实，形成一种文化现象。电报线的提及强化了信息传播速度之快，但未解释为何鲸鱼未被实际发现，也未说明“玩笑”是否真实存在。原文未解决：为何鲸鱼在被追捕前突然消失，且“玩笑”是否反映当时社会心理。",
+     "role": "原文",
+     "match": "It had been so much talked of, even through the Atlantic cable, that j",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　独角鲸 / 玩笑 / 玩笑"
+    },
+    {
+     "t": "第 2 章 · 44 So when the frig",
+     "e": "So when the frigate had been armed for a long campaign, and provided with formidable fishing apparatus, no one could tell what course to pursue. Impatience grew apace, when, on the 2d of June, they learned that a steamer of the line of San Francisco, from California to Shanghai, had seen the animal three weeks before in the North Pacific Ocean. The excitement caused by this news was extreme. The ship was revictualed and well stocked with coal.",
+     "loc": "第 2 章 · 44 · 先定位原文再独立生成",
+     "n": "该段落明示：护卫舰为长期作战配备武器并装设捕鲸装置，导致其行动方向不明。此状态与后文“六月二日得知蒸汽船曾目击鲸鱼”形成对比——前者是被动等待，后者是主动触发行动。船员因消息激动，遂补给煤炭，暗示行动即将展开。未解决的问题：为何“武装长期作战”与“捕鲸装置”并存？是否暗示任务性质已转变？",
+     "role": "原文",
+     "match": "So when the frigate had been armed for a long campaign, and provided w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　六月二日得知蒸汽船曾目击鲸鱼 / 武装长期作战 / 捕鲸装置"
+    },
+    {
+     "t": "第 2 章 · 45 Three hours befo",
+     "e": "Three hours before the Abraham Lincoln left Brooklyn pier, I received a letter worded as follows:",
+     "loc": "第 2 章 · 45 · 先定位原文再独立生成",
+     "n": "该句明示作者在亚伯拉罕·林肯号离港前三个小时收到一封信，暗示时间紧迫与事件关联性。此短语作为时间锚点，将信件接收与船离港绑定，强化叙事张力。但未说明信件内容或作者是否已读，亦未交代为何此时间点收信具特殊意义，故原文未解其信件目的与作者反应。",
+     "role": "原文",
+     "match": "Three hours before the Abraham Lincoln left Brooklyn pier, I received ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 2 章 · 46 ARONNAX, PROFESS",
+     "e": "To M. ARONNAX, PROFESSOR IN THE MUSEUM OF PARIS,",
+     "loc": "第 2 章 · 46 · 先定位原文再独立生成",
+     "n": "ARONNAX 是巴黎博物馆的教授，这一头衔表明他具备学术权威与官方身份，暗示其在科学或自然历史领域受认可。该短语作为信件抬头，强调收件人地位，强化后续内容的严肃性。但未说明他为何收到此信，也未解释“教授”头衔与当前事件的直接关联，其具体职责或参与角色仍不明确。",
+     "role": "原文",
+     "match": "ARONNAX, PROFESSOR IN THE MUSEUM OF PARIS,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　教授"
+    },
+    {
+     "t": "第 2 章 · 47 FIFTH AVENUE HOT",
+     "e": "FIFTH AVENUE HOTEL, NEW YORK.",
+     "loc": "第 2 章 · 47 · 先定位原文再独立生成",
+     "n": "该短语明确指出地点为纽约第五大道酒店，是文本中唯一具象化的地理标识，暗示事件或叙述发生于此。它与后续内容形成空间锚点，但未说明具体活动或人物。原文未解释为何聚焦此酒店，亦未交代其在整体语境中的功能或象征意义。未解决的问题：作者为何选择此处作为叙述起点？是否与后续情节有直接关联？",
+     "role": "原文",
+     "match": "FIFTH AVENUE HOTEL, NEW YORK.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 2 章 · 48 SIR:",
+     "e": "SIR:",
+     "loc": "第 2 章 · 48 · 先定位原文再独立生成",
+     "n": "“SIR”在此处为英文敬语，意为“先生”，用于正式书信或公文中对收件人的尊称。其后无具体人名或称谓，表明该信件尚未明确收件人身份，或为模板性开头。此短语与后文内容无直接逻辑关联，仅具格式功能。未解决的问题：为何在无收件人姓名的情况下仍使用“SIR”，是否为默认格式或临时占位？",
+     "role": "原文",
+     "match": "SIR:",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　先生"
+    },
+    {
+     "t": "第 2 章 · 49 If you will cons",
+     "e": "If you will consent to join the Abraham Lincoln in this expedition, the government of the United States will with pleasure see France represented in the enterprise. Commander Farragut has a cabin at your disposal.",
+     "loc": "第 2 章 · 49 · 先定位原文再独立生成",
+     "n": "该句明示邀请对方参与“阿伯拉罕·林肯号”舰船的远征行动，前提是对方“同意”。政府将乐见法国参与，暗示外交或军事合作意图。此句与后文“Farragut提供舱房”形成行动支持的逻辑链。未解决的问题：为何特别指定“阿伯拉罕·林肯号”而非其他舰船？是否因该舰具象征性或战略地位？",
+     "role": "原文",
+     "match": "If you will consent to join the Abraham Lincoln in this expedition, th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　阿伯拉罕·林肯号 / 同意 / Farragut提供舱房 / 阿伯拉罕·林肯号"
+    },
+    {
+     "t": "第 2 章 · 50 VERY CORDIALLY Y",
+     "e": "VERY CORDIALLY YOURS,",
+     "loc": "第 2 章 · 50 · 先定位原文再独立生成",
+     "n": "“VERY CORDIALLY YOURS,” 是一封正式书信结尾的敬语，表明写信人以诚挚、礼貌的态度收尾，常用于商务或官方场合。它比“Yours sincerely”更显热情，但不如“Yours faithfully”普遍。该短语与信件整体正式语体一致，暗示写信人重视礼仪。但原文未说明收信人身份或信件具体目的，无法判断此敬语是否恰当或是否符合文化惯例。",
+     "role": "原文",
+     "match": "VERY CORDIALLY YOURS,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Yours sincerely / Yours faithfully"
+    },
+    {
+     "t": "第 2 章 · 51 HOBSON",
+     "e": "J. B. HOBSON",
+     "loc": "第 2 章 · 51 · 先定位原文再独立生成",
+     "n": "HOBSON是作者姓名，全称J. B. HOBSON，表明该段落出自其著作或论述。文中未直接引用其观点，但署名暗示其学术立场或研究背景。该短语与上下文无直接论证关联，仅作作者标识。未解决的问题：为何仅以姓名署名，而非书名或主题词？是否暗示作者身份对内容权威性有影响？",
+     "role": "原文",
+     "match": "HOBSON",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 2 章 · 52 SECRETARY OF MAR",
+     "e": "SECRETARY OF MARINE",
+     "loc": "第 2 章 · 52 · 先定位原文再独立生成",
+     "n": "“SECRETARY OF MARINE”是美国历史上曾设的一个政府职位，负责管理海军陆战队相关事务。该职位在1834年至1947年间存在，后被并入国防部体系。其设立背景与当时军事组织架构调整有关，但原文未说明为何该职位在1947年被撤销，也未提及它与现役海军陆战队指挥体系的关联性。",
+     "role": "原文",
+     "match": "SECRETARY OF MARINE",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 55 Hobson’s letter,",
+     "e": "THREE SECONDS BEFORE THE arrival of J. B. Hobson’s letter, I no more thought of pursuing the unicorn than of attempting the passage of the North Sea. Three seconds after reading the letter of the Honorable Secretary of Marine, I felt that my true vocation, the sole end of my life, was to chase this disturbing monster, and purge it from the world.",
+     "loc": "第 3 章 · 55 · 先定位原文再独立生成",
+     "n": "在Hobson的信件抵达前三秒，作者对追捕独角兽毫无兴趣，甚至比渡北海还不可能。此句通过“no more...than...”结构，将“追独角兽”与“渡北海”并置，凸显前者在作者心中完全不可想象。后者是地理上不可能之事，前者则象征性地代表荒谬目标。但为何仅三秒后态度骤变？原文未解释信件内容如何触发如此剧烈转变，也未说明“独角兽”具体指代何物。",
+     "role": "原文",
+     "match": "Hobson’s letter, I no more thought of pursuing the unicorn than of att",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　no more...than... / 追独角兽 / 渡北海 / 独角兽"
+    },
+    {
+     "t": "第 3 章 · 56 I forgot all—fat",
+     "e": "But I had just returned from a fatiguing journey, weary, and longing for repose. I aspired to nothing more than again seeing my country, my friends, my little lodging by the Jardin des Plantes, my dear and precious collections. But nothing could keep me back! I forgot all—fatigue, friends, and collections—and accepted without hesitation the offer of the American government.",
+     "loc": "第 3 章 · 56 · 先定位原文再独立生成",
+     "n": "作者刚经历疲惫旅程，渴望休憩与故土，却因美国政府的邀请，主动放弃所有个人牵挂。此处“forgot all—fatigue, friends, and collections”明示其选择的优先级，凸显其行动的决绝。但为何如此轻易放弃？原文未解释其动机或心理转折，仅陈述结果，留下“为何接受邀请”的未解疑问。",
+     "role": "原文",
+     "match": "I forgot all—fatigue, friends, and collections—and accepted without he",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何接受邀请"
+    },
+    {
+     "t": "第 3 章 · 57 “Besides,” thoug",
+     "e": "“Besides,” thought I, “all roads lead back to Europe; and the unicorn may be amiable enough to hurry me toward the coast of France. This worthy animal may allow itself to be caught in the seas of Europe (for my particular benefit), and I will not bring back less than half a yard of his ivory halberd to the Museum of Natural History.” But in the meanwhile I must seek this narwhal in the North Pacific Ocean, which, to return to France, was taking the road to the antipodes.",
+     "loc": "第 3 章 · 57 · 先定位原文再独立生成",
+     "n": "“Besides,” thought I，表明作者在权衡多个选项后仍坚持核心目标——欧洲。此处“all roads lead back to Europe”是明示的逻辑推断，暗示无论路径如何，最终都会回归欧洲。独角兽作为象征性目标，被作者赋予实际功能：引导其前往法国海岸。此句将神话生物与现实地理目标绑定，强化了“独角兽”作为导航工具的隐喻。未解决的问题：作者为何认定独角兽会主动配合其计划？其行为动机是否合理？",
+     "role": "原文",
+     "match": "“Besides,” thought I, “all roads lead back to Europe; and the unicorn ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　独角兽"
+    },
+    {
+     "t": "第 3 章 · 58 “Conseil,” I cal",
+     "e": "“Conseil,” I called in an impatient voice.",
+     "loc": "第 3 章 · 58 · 先定位原文再独立生成",
+     "n": "这句话是说话者对“Conseil”的直接呼唤，语气急切，带有不耐烦情绪，表明说话者正试图引起对方注意或催促其行动。短语中的“impatient voice”暗示当前情境紧迫或对方反应迟缓，但未说明为何如此急切或Conseil是否在场。原文未解释“Conseil”身份或为何说话者如此反应，也未交代后续动作或对话内容。",
+     "role": "原文",
+     "match": "“Conseil,” I called in an impatient voice.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 59 Conseil was my s",
+     "e": "Conseil was my servant, a true, devoted Flemish boy, who had accompanied me in all my travels. I liked him, and he returned the liking well. He was phlegmatic by nature, regular from principle, zealous from habit, evincing little disturbance at the different surprises of life, very quick with his hands, and apt at any service required of him, and, despite his name, never giving advice—even when asked for it.",
+     "loc": "第 3 章 · 59 · 先定位原文再独立生成",
+     "n": "该句明示Conseil是作者的仆人，出身佛兰德，忠诚可靠，曾随作者经历所有旅行。其“true, devoted”强调忠诚度，“Flemish boy”暗示地域背景与性格特质。后文“accompanied me in all my travels”强化其长期陪伴的可靠性。此短语为后续描述其性格（如沉稳、勤勉、不擅言辞）提供基础。未解决的问题：为何作者特别强调“Flemish boy”而非其他国籍？是否与当时社会对佛兰德人的刻板印象有关？",
+     "role": "原文",
+     "match": "Conseil was my servant, a true, devoted Flemish boy, who had accompani",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 60 Conseil had foll",
+     "e": "Conseil had followed me for the last ten years wherever science led. Never once did he complain of the length or fatigue of a journey, never make an objection to pack his portmanteau for whatever country it might be, or however far away, whether China or Congo. Besides all this, he had good health, which defied all sickness, and solid muscles, but no nerves; good morals are understood. This boy was thirty years old, and his age to that of his master as fifteen to twenty. May I be excused for saying that I was forty years old?",
+     "loc": "第 3 章 · 60 · 先定位原文再独立生成",
+     "n": "Conseil 十年来始终追随作者，无论科学探索指向何方，他从未推辞或抱怨。此句明示其忠诚与服从，强调“科学”作为行动导向，暗示作者的探索具有权威性与不可抗拒性。Conseil 的无条件跟随与作者的“科学使命”形成紧密绑定，凸显其角色的工具性与奉献性。但原文未说明 Conseil 是否自愿追随，或其动机是否纯粹出于信念，而非被迫或出于其他隐性原因。",
+     "role": "原文",
+     "match": "Conseil had followed me for the last ten years wherever science led.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　科学 / 科学使命"
+    },
+    {
+     "t": "第 3 章 · 61 But Conseil had ",
+     "e": "But Conseil had one fault—he was ceremonious to a degree, and would never speak to me but in the third person, which was sometimes provoking.",
+     "loc": "第 3 章 · 61 · 先定位原文再独立生成",
+     "n": "Conseil 的一个缺点是他过分拘谨，总用第三人称称呼我，这令人恼火。此处“ceremonious to a degree”明确指他行为拘谨的程度，与“would never speak to me but in the third person”形成因果关系——拘谨导致他回避直接称呼。未解决的问题：为何他坚持第三人称？是否有更深层原因未被提及？",
+     "role": "原文",
+     "match": "But Conseil had one fault—he was ceremonious to a degree, and would ne",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 62 “Conseil,” said ",
+     "e": "“Conseil,” said I again, beginning with feverish hands to make preparations for my departure.",
+     "loc": "第 3 章 · 62 · 先定位原文再独立生成",
+     "n": "“Conseil”是说话者再次呼唤助手的名字，表明他正试图唤起对方注意。伴随“feverish hands”（发烧般的手）的动作，暗示其身体状态不佳或情绪焦躁，正着手准备离场。此短语连接了人物状态与行为意图，但未说明为何此时需离场，也未解释“Conseil”为何被重复呼唤，其背后动机仍存疑。",
+     "role": "原文",
+     "match": "“Conseil,” said I again, beginning with feverish hands to make prepara",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 63 As a rule, I nev",
+     "e": "Certainly, I was sure of this devoted boy. As a rule, I never asked him if it were convenient for him or not to follow me in my travels; but this time the expedition in question might be prolonged, and the enterprise might be hazardous in pursuit of an animal capable of sinking a frigate as easily as a nutshell. Here there was matter for reflection even to the most impassive man in the world. What would Conseil say?",
+     "loc": "第 3 章 · 63 · 先定位原文再独立生成",
+     "n": "通常，我从不询问他是否方便随我旅行，这表明他对我的行程一贯支持且无异议。但此次探险可能漫长且危险，目标是能轻易击沉战舰的生物，因此需重新评估他的意愿。此处“as a rule”与“this time”的对比，凸显出当前情境的特殊性。未解决的问题：为何作者未说明Conseil是否已表达过担忧？",
+     "role": "原文",
+     "match": "As a rule, I never asked him if it were convenient for him or not to f",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　as a rule"
+    },
+    {
+     "t": "第 3 章 · 64 “Conseil,” I cal",
+     "e": "“Conseil,” I called a third time.",
+     "loc": "第 3 章 · 64 · 先定位原文再独立生成",
+     "n": "“Conseil,”我第三次呼喊，表明说话者已连续三次呼唤同一个人，暗示此前两次未获回应，第三次呼喊带有紧迫或情绪强化的意味。此句为动作描写，聚焦于呼喊行为本身，未说明对象是否在场或回应。未解决的问题：为何三次呼喊？是否因对象缺席、听不见，或说话者情绪失控？原文未交代具体情境或动机。",
+     "role": "原文",
+     "match": "“Conseil,” I called a third time.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 65 Conseil appeared",
+     "e": "Conseil appeared.",
+     "loc": "第 3 章 · 65 · 先定位原文再独立生成",
+     "n": "“Conseil appeared.” 明示康塞尔突然现身，暗示此前他可能隐匿或未被注意。此句为场景转换节点，通过“appeared”强调其进入画面的动态性，与前文环境或人物状态形成对比。未说明为何他出现、为何此刻现身，亦未交代其动作或表情，故其动机与时机仍属未解之谜。",
+     "role": "原文",
+     "match": "Conseil appeared.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 66 “Did you call, s",
+     "e": "“Did you call, sir?” said he, entering.",
+     "loc": "第 3 章 · 66 · 先定位原文再独立生成",
+     "n": "“Did you call, sir?” 是仆人进入房间后主动询问的礼貌用语，暗示他刚被召唤或正等待指令。此句结构为一般疑问句，语气恭敬，体现仆人对主人身份的尊重。它与“entering”形成动作衔接，表明仆人进入后立即确认主人意图。未解决的问题：仆人如何得知主人“呼叫”？是否通过其他方式（如铃声）触发？原文未明示触发机制。",
+     "role": "原文",
+     "match": "“Did you call, sir?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　呼叫"
+    },
+    {
+     "t": "第 3 章 · 67 We leave in two ",
+     "e": "“Yes, my boy, make preparations for me and yourself too. We leave in two hours.”",
+     "loc": "第 3 章 · 67 · 先定位原文再独立生成",
+     "n": "这句话是说话者对听者下达的明确指令，强调即将发生的行动——离开，且时间紧迫，仅剩两小时。它与前文“make preparations”形成因果关系：因需离开，故须准备。此句明示时间约束与行动目标，但未说明目的地或交通工具，亦未解释为何如此急迫，这些细节原文未提供。",
+     "role": "原文",
+     "match": "We leave in two hours.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 68 “As you please, ",
+     "e": "“As you please, sir,” replied Conseil quietly.",
+     "loc": "第 3 章 · 68 · 先定位原文再独立生成",
+     "n": "这句话是 Conseil 对某人命令或要求的回应，语气平静，表明他服从但保持克制。短语“As you please, sir”体现他对权威的尊重与顺从，而“quietly”则暗示他可能内心有情绪或保留，但选择不表露。此回应未揭示他是否真正认同对方，仅显示表面服从。原文未说明他为何如此安静地回应，也未解释其后续行动。",
+     "role": "原文",
+     "match": "“As you please, sir,” replied Conseil quietly.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 69 “Not an instant ",
+     "e": "“Not an instant to lose; lock in my trunk all traveling utensils, coats, shirts, and stockings—without counting—as many as you can, and make haste.”",
+     "loc": "第 3 章 · 69 · 先定位原文再独立生成",
+     "n": "“Not an instant to lose”强调紧迫性，暗示即将启程或时间紧迫。“lock in my trunk all traveling utensils, coat”是具体行动指令，要求将旅行必需品打包入箱，体现准备的彻底性。此句明示打包动作与时间压力的关联，但未说明为何如此急迫，也未交代“coat”是否为唯一衣物，或是否有其他物品被排除在外，这些细节原文未解答。",
+     "role": "原文",
+     "match": "“Not an instant to lose; lock in my trunk all traveling utensils, coat",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 70 “And your collec",
+     "e": "“And your collections, sir?” observed Conseil.",
+     "loc": "第 3 章 · 70 · 先定位原文再独立生成",
+     "n": "这句话是康塞尔对尼摩船长的直接提问，意在确认船长是否拥有个人收藏品。从语境看，康塞尔此前可能已观察到船长的物品或行为，暗示其收藏可能具有特殊价值或意义。此句以礼貌的“sir”称呼，体现康塞尔的谨慎与尊重，同时暗含对船长身份或动机的探究。但原文未说明康塞尔为何特别关注“collections”，也未揭示尼摩船长对此的反应或收藏内容，这一动机与后续发展仍存疑。",
+     "role": "原文",
+     "match": "“And your collections, sir?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 71 “We will think o",
+     "e": "“We will think of them by and by.”",
+     "loc": "第 3 章 · 71 · 先定位原文再独立生成",
+     "n": "该句表明说话人将稍后处理或考虑某事，暗示当前无暇深究，但承诺后续跟进。“by and by”强调时间上的延迟而非永久搁置，体现一种轻描淡写的态度。此短语与上下文中的拖延或回避行为相关，但未说明“他们”具体指谁，也未明确“稍后”何时发生，使读者无法判断其实际执行可能性。",
+     "role": "原文",
+     "match": "“We will think of them by and by.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们 / 稍后"
+    },
+    {
+     "t": "第 3 章 · 72 the archiotheriu",
+     "e": "“What! the archiotherium, the hyracotherium, the oreodons, the cheropotamus, and the other skins?”",
+     "loc": "第 3 章 · 72 · 先定位原文再独立生成",
+     "n": "这些是古生物学术语，指代已灭绝的史前哺乳动物，如“拱齿兽”“河马兽”“奥氏兽”“象鼩兽”，在文中被并列列举，暗示它们的皮毛或遗骸曾被人类利用或发现。它们的并列结构表明作者在强调物种多样性，但未说明为何这些动物被特别提及，也未解释其与当前语境（如狩猎、贸易或考古）的直接关联。原文未解决这些动物为何在此处被并列，以及它们是否具有象征意义。",
+     "role": "原文",
+     "match": "the archiotherium, the hyracotherium, the oreodons, the cheropotamus, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　拱齿兽 / 河马兽 / 奥氏兽 / 象鼩兽"
+    },
+    {
+     "t": "第 3 章 · 73 “They will keep ",
+     "e": "“They will keep them at the hotel.”",
+     "loc": "第 3 章 · 73 · 先定位原文再独立生成",
+     "n": "该句明示“他们将把他们留在酒店”，暗示某人或某物（“them”）被安排住宿，且“they”具有控制权。短语“at the hotel”限定地点，说明安排非临时性，可能涉及住宿、看管或暂留。未解决的问题：未说明“they”是谁，“them”指何人或物，以及为何选择酒店而非其他场所，缺乏上下文支撑。",
+     "role": "原文",
+     "match": "“They will keep them at the hotel.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们将把他们留在酒店 / they / they"
+    },
+    {
+     "t": "第 3 章 · 74 “And your live B",
+     "e": "“And your live Babiroussa, sir?”",
+     "loc": "第 3 章 · 74 · 先定位原文再独立生成",
+     "n": "这句话是询问对方是否拥有活体的“Babiroussa”，即长牙野猪，一种现实中不存在的虚构动物。该短语以礼貌的“sir”结尾，暗示对话者身份尊贵或场景正式，但“live Babiroussa”本身是荒谬的，可能用于讽刺或营造奇幻氛围。未解释为何此动物被特别提及，也未说明其在对话中的实际作用或象征意义。",
+     "role": "原文",
+     "match": "“And your live Babiroussa, sir?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 75 “They will feed ",
+     "e": "“They will feed it during our absence; besides, I will give orders to forward our menagerie to France.”",
+     "loc": "第 3 章 · 75 · 先定位原文再独立生成",
+     "n": "该句明示说话人将委托他人照料动物，且主动安排动物迁往法国。\"They will feed it during our absence\"表明责任转移给他人，\"besides\"暗示补充性措施，\"I will give orders to\"则体现说话人掌控权。未解决的问题是：为何迁往法国？是否与政治或安全有关？原文未说明动机或目的地的合理性。",
+     "role": "原文",
+     "match": "“They will feed it during our absence; besides, I will give orders to ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 76 “We are not retu",
+     "e": "“We are not returning to Paris, then?” said Conseil.",
+     "loc": "第 3 章 · 76 · 先定位原文再独立生成",
+     "n": "这句话是Conseil在确认当前行程是否已决定不返回巴黎，语气中带疑问与轻微失望。它暗示此前可能有返回巴黎的计划，但现已被否决。此句作为对话转折点，推动情节发展，凸显角色对行程变化的反应。未解决的问题：Conseil为何如此在意返回巴黎？是否有更深层动机或未言明的背景？",
+     "role": "原文",
+     "match": "“We are not returning to Paris, then?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 77 Certainly,” I an",
+     "e": "“Oh! Certainly,” I answered evasively, “by making a curve.”",
+     "loc": "第 3 章 · 77 · 先定位原文再独立生成",
+     "n": "“Certainly,”我含糊地回答，“通过画个弧线。”此句中“evasively”表明说话者回避直接回答，用“画弧线”这一模糊动作转移焦点，暗示其真实意图未明。该短语与“by making a curve”构成表面合理但实质回避的回应，暴露对话者不愿正面交涉。未解决的问题：为何“画弧线”被选作回避手段？是否隐含特定语境或文化暗示？",
+     "role": "原文",
+     "match": "Certainly,” I answered evasively, “by making a curve.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　通过画个弧线。 / 画弧线 / 画弧线"
+    },
+    {
+     "t": "第 3 章 · 78 “Will the curve ",
+     "e": "“Will the curve please you, sir?”",
+     "loc": "第 3 章 · 78 · 先定位原文再独立生成",
+     "n": "这句话是服务人员对顾客询问曲线（如酒杯或器皿）是否合意的礼貌用语，暗示产品设计或形态需符合顾客审美。其中“curve”指物体的弧度，“please you”表达是否令人满意，“sir”体现服务场景的正式性。该短语关联服务礼仪与产品形态评价，但未说明顾客如何回应或服务人员如何调整设计，其互动机制未被展开。",
+     "role": "原文",
+     "match": "“Will the curve please you, sir?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 79 We take our pass",
+     "e": "“Oh! It will be nothing, not quite so direct a road, that is all. We take our passage in the Abraham Lincoln.”",
+     "loc": "第 3 章 · 79 · 先定位原文再独立生成",
+     "n": "该句表明说话人将乘坐名为“亚伯拉罕·林肯号”的船只，暗示行程非直航，路线稍绕。短语“take our passage”为明示动作，指登船启程；“Abraham Lincoln”为具体船名，与前文“not quite so direct a road”形成因果——因路线绕行，故改乘此船。未解决的问题：为何选择此船而非其他？是否因船速或舱位限制？",
+     "role": "原文",
+     "match": "We take our passage in the Abraham Lincoln.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚伯拉罕·林肯号"
+    },
+    {
+     "t": "第 3 章 · 80 “As you think pr",
+     "e": "“As you think proper, sir,” coolly replied Conseil.",
+     "loc": "第 3 章 · 80 · 先定位原文再独立生成",
+     "n": "Conseil以冷静语气回应，表明他尊重对方的决定，但态度中隐含疏离。此句体现其服从性与克制，同时暗示他不认同对方的意图。短语“as you think proper”是正式且略带礼貌的让步，与“coolly replied”形成语义张力：表面顺从，实则保留立场。未解决的问题：Conseil为何如此冷静？是否因他预知后果？",
+     "role": "原文",
+     "match": "“As you think proper, sir,” coolly replied Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　as you think proper"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

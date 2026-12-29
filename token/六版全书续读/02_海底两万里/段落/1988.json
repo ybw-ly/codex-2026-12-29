@@ -1,0 +1,66 @@
+{
+ "id": 1988,
+ "text": "Saying this, he jumped lightly on to the sand. His heart beat with emotion. He climbed a rock, sloping to a little promontory, and there, with his arms crossed, mute and motionless, and with an eager look, he seemed to take possession of these southern regions. After five minutes passed in this ecstasy, he turned to us.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "11",
+   321
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "eager",
+  "sloping",
+  "promontory",
+  "jumped"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   75
+  ],
+  [
+   75,
+   261
+  ],
+  [
+   261,
+   321
+  ]
+ ],
+ "center": [
+  75,
+  261
+ ],
+ "quote": " He climbed a rock, sloping to a little promontory, and there, with his arms crossed, mute and motionless, and with an eager look, he seemed to take possession of these southern regions.",
+ "contrast": " After five minutes passed in this ecstasy, he turned to us.",
+ "previous": 0.43590086698532104,
+ "link": 1796,
+ "similarity": 0.7002,
+ "note": "邻段对照。跨章 1796，共词 ecstasy, mute, motionless, look。",
+ "ask": "结合「eager」，行动改变了谁的处境？",
+ "interpretation": "他攀上一块斜坡延伸至小岬角的岩石，在那里双臂交叉、静默不动，却眼神炽热，仿佛占据这片南方土地。此动作与“with his”构成视觉焦点，强调其姿态的静态与内在激情的张力。明示其征服感与仪式性，但未说明为何选择此特定地点或是否预设此行为。原文未解释他“占据”的具体象征意义或是否为临时行为。",
+ "anchor": "He climbed a rock, sloping to a little promontory, and there, with his",
+ "offset": 76,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 193,
+  "total_tokens": 291,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "占据"
+ ]
+}

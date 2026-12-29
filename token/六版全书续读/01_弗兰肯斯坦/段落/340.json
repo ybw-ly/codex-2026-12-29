@@ -1,0 +1,91 @@
+{
+ "id": 340,
+ "text": "“They were not entirely happy. The young man and his companion often went apart, and appeared to weep. I saw no cause for their unhappiness ; but I was deeply affected by it. If such lovely creatures were miserable, it was less strange that I, an imperfect and solitary being, should be wretched. Yet why were these gentle beings unhappy? They possessed a delightful house (for such it was in my eyes) and every luxury; they had a fire to warm them when chill, and delicious viands when hungry; they were dressed in excellent clothes; and, still more, they enjoyed one another’s company and speech, interchanging each day looks of affection and kindness. What did their tears imply? Did they really express pain? I was at first unable to solve these questions; but perpetual attention and time explained to me many appearances which were at first enigmatic.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "5",
+   857
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "apart",
+  "imperfect",
+  "hungry",
+  "solve"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   102
+  ],
+  [
+   102,
+   174
+  ],
+  [
+   174,
+   296
+  ],
+  [
+   296,
+   338
+  ],
+  [
+   338,
+   583
+  ],
+  [
+   583,
+   654
+  ],
+  [
+   654,
+   682
+  ],
+  [
+   682,
+   712
+  ],
+  [
+   712,
+   857
+  ]
+ ],
+ "center": [
+  102,
+  174
+ ],
+ "quote": " I saw no cause for their unhappiness ; but I was deeply affected by it.",
+ "contrast": " The young man and his companion often went apart, and appeared to weep.",
+ "previous": 0.6489660739898682,
+ "link": 412,
+ "similarity": 0.7362,
+ "note": "邻段对照，线索「but」。跨章 412，共词 looks, attention, creatures, lovely。",
+ "ask": "结合「apart」，答复改变了先前哪项要求？",
+ "interpretation": "作者明确表示自己并未发现年轻人及其同伴悲伤的合理原因，但内心却被其痛苦深深触动。这种“无因之感”与后文列举的丰裕生活形成鲜明对比，凸显作者对“幸福与痛苦并存”的困惑。他并未质疑他们是否真的痛苦，而是被情绪本身感染。未解决的问题是：为何作者能被无理由的悲伤打动，而自己却未因物质丰足而感到同等痛苦？",
+ "anchor": "I saw no cause for their unhappiness ; but I was deeply affected by it",
+ "offset": 103,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 293,
+  "total_tokens": 389,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无因之感",
+  "幸福与痛苦并存"
+ ]
+}

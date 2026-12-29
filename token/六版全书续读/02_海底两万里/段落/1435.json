@@ -1,0 +1,49 @@
+{
+ "id": 1435,
+ "text": "“What is it?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "58",
+   13
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   13
+  ]
+ ],
+ "center": [
+  0,
+  13
+ ],
+ "quote": "“What is it?”",
+ "contrast": "",
+ "previous": 0.30544015765190125,
+ "link": 2069,
+ "similarity": 0.893,
+ "note": "与上段关联较弱。跨章 2069，向量相近，未命中共词。",
+ "ask": "结合「“What is it?”」，答复改变了先前哪项要求？",
+ "interpretation": "“what is it?” 是一个直接询问事物性质或身份的疑问句，常用于初次接触或不确定情境中。它不包含复杂逻辑，仅要求对方说明当前对象是什么。该短语在对话中常作为转折点，引导后续解释或描述。但原文未说明提问者身份、语境或对方反应，无法判断其意图是否真诚或是否带有试探性。",
+ "anchor": "“What is it?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 109,
+  "total_tokens": 193,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what is it?"
+ ]
+}

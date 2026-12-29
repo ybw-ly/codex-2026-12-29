@@ -1,0 +1,72 @@
+{
+ "id": 459,
+ "text": "“This was then the reward of my benevolence! I had saved a human being from destruction, and, as a recompense, I now writhed under the miserable pain of a wound, which shattered the flesh and bone. The feelings of kindness and gentleness which I had entertained but a few moments before gave place to hellish rage and gnashing of teeth. Inflamed by pain, I vowed eternal hatred and vengeance to all mankind. But the agony of my wound overcame me; my pulses paused, and I fainted.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "21",
+   479
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "wound",
+  "pain",
+  "recompense",
+  "writhed"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ],
+  [
+   44,
+   197
+  ],
+  [
+   197,
+   336
+  ],
+  [
+   336,
+   407
+  ],
+  [
+   407,
+   479
+  ]
+ ],
+ "center": [
+  44,
+  197
+ ],
+ "quote": " I had saved a human being from destruction, and, as a recompense, I now writhed under the miserable pain of a wound, which shattered the flesh and bone.",
+ "contrast": " The feelings of kindness and gentleness which I had entertained but a few moments before gave place to hellish rage and gnashing of teeth.",
+ "previous": 0.633338987827301,
+ "link": 282,
+ "similarity": 0.8014,
+ "note": "邻段对照，线索「but」。跨章 282，共词 kindness, human, feelings。",
+ "ask": "结合「wound」，转变之前的必要条件是什么？",
+ "interpretation": "作者曾以善意拯救一人，却换来自身肉体被毁的剧痛，这种“报偿”形成强烈反差。善意与暴怒、救赎与复仇在瞬间逆转，凸显其情感崩溃。但原文未解释为何“报偿”会如此残酷，也未说明该“报偿”是否具必然性或是否可被他人理解，仅明示情绪转变，未揭示动机或社会语境。",
+ "anchor": "I had saved a human being from destruction, and, as a recompense, I no",
+ "offset": 45,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 230,
+  "total_tokens": 322,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "报偿",
+  "报偿",
+  "报偿"
+ ]
+}

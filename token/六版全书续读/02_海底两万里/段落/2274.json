@@ -1,0 +1,54 @@
+{
+ "id": 2274,
+ "text": "I was silenced; Captain Nemo rose.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "39",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "silenced",
+  "rose",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "I was silenced; Captain Nemo rose.",
+ "contrast": "",
+ "previous": 0.4449614882469177,
+ "link": 785,
+ "similarity": 0.8259,
+ "note": "邻段对照。跨章 785，共词 nemo。",
+ "ask": "结合「silenced」，动机来自自述还是旁观推断？",
+ "interpretation": "“我被压制了；尼莫船长起身。”此句明示主角遭遇压制，尼莫船长随即起身，暗示权力或话语权的转移。动作“rise”与“silenced”形成对比，凸显尼莫的权威性。但未说明压制原因、尼莫为何此时起身，以及“silenced”是否指物理或言语压制，这些细节原文未展开。",
+ "anchor": "I was silenced; Captain Nemo rose.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 118,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我被压制了；尼莫船长起身。",
+  "rise"
+ ]
+}

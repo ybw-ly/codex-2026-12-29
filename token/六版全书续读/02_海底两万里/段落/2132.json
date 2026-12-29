@@ -1,0 +1,88 @@
+{
+ "id": 2132,
+ "text": "The thermometer then stood at seven degrees outside. Captain Nemo took me to the galleys, where the vast distillatory machines stood that furnished the drinkable water by evaporation. They filled these with water, and all the electric heat from the piles was thrown through the worms bathed in the liquid. In a few minutes this water reached a hundred degrees. It was directed toward the pumps, while fresh water replaced it in proportion. The heat developed by the troughs was such that cold water, drawn up from the sea, after only having gone through the machines, came boiling into the body of the pump. The injection was begun, and three hours after the thermometer marked six degrees below zero outside. One degree was gained. Two hours later, the thermometer only marked four degrees.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "37",
+   791
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "machines",
+  "thermometer",
+  "degrees",
+  "outside"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   183
+  ],
+  [
+   183,
+   305
+  ],
+  [
+   305,
+   360
+  ],
+  [
+   360,
+   439
+  ],
+  [
+   439,
+   607
+  ],
+  [
+   607,
+   709
+  ],
+  [
+   709,
+   732
+  ],
+  [
+   732,
+   791
+  ]
+ ],
+ "center": [
+  0,
+  52
+ ],
+ "quote": "The thermometer then stood at seven degrees outside.",
+ "contrast": " Captain Nemo took me to the galleys, where the vast distillatory machines stood that furnished the drinkable water by evaporation.",
+ "previous": 0.4326102137565613,
+ "link": 1972,
+ "similarity": 0.8135,
+ "note": "邻段对照。跨章 1972，共词 thermometer, degrees, water, gained。",
+ "ask": "结合「machines」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示当时外部气温为七度，是后续降温过程的起点。后文通过对比“三小时后降至零下一度”“两小时后降至零下四度”，说明降温速率不均，暗示系统存在热管理问题。但原文未解释为何降温速率突然加快，也未说明为何“冷海水进入泵体后沸腾”，这与蒸发器工作原理存在矛盾，需进一步澄清热力学机制。",
+ "anchor": "The thermometer then stood at seven degrees outside.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 268,
+  "total_tokens": 362,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "三小时后降至零下一度",
+  "两小时后降至零下四度",
+  "冷海水进入泵体后沸腾"
+ ]
+}

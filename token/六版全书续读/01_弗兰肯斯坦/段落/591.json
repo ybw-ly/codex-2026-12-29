@@ -1,0 +1,56 @@
+{
+ "id": 591,
+ "text": "The son confirmed his father’s account: but when Daniel Nugent was called, he swore positively that, just before the fall of his companion, he saw a boat, with a single man in it, at a short distance from the shore; and, as far as he could judge by the light of a few stars, it was the same boat in which I had just landed.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "5",
+   323
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "boat",
+  "just",
+  "nugent",
+  "daniel"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   323
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The son confirmed his father’s account: but when Daniel Nugent was called, he swore positively that, just before the fall of his companion, he saw a boat, with a single man in it, at a short distance from the shore; and, as far as he could judge",
+ "contrast": " by the light of a few stars, it was the same boat in which I had just landed.",
+ "previous": 0.48834851384162903,
+ "link": 49,
+ "similarity": 0.6868,
+ "note": "邻段对照，线索「but」。跨章 49，共词 light。",
+ "ask": "结合「boat」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示儿子印证了父亲的说法，但丹尼尔·纳金特的证词却与之矛盾：他明确指出，在同伴坠海前，他亲眼看见一艘单人小船靠近岸边，且在星光下确认是“我”刚登岸的同一艘船。此矛盾凸显证词的冲突性，但原文未解释为何丹尼尔能如此确定船的归属，也未说明“我”登岸时是否确实有船在场。",
+ "anchor": "The son confirmed his father’s account: but when Daniel Nugent was cal",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 192,
+  "total_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

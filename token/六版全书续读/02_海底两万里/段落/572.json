@@ -1,0 +1,49 @@
+{
+ "id": 572,
+ "text": "“Just so, sir.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "11",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "just"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“Just so, sir.”",
+ "contrast": "",
+ "previous": 0.33100154995918274,
+ "link": 1960,
+ "similarity": 0.7808,
+ "note": "与上段关联较弱。跨章 1960，向量相近，未命中共词。",
+ "ask": "结合「just」，答复改变了先前哪项要求？",
+ "interpretation": "“Just so, sir.” 是一种简短的确认性回应，常用于表示完全理解或赞同对方所述内容。它在对话中起到承上启下的作用，既确认了前文信息，又隐含对对方话语的尊重。该短语结构简单，语气谦和，常用于正式或礼貌场合。其未解决的问题是：为何说话者选择如此克制的表达，而非更明确的肯定词？这暗示了语境中可能存在的社交距离或心理状态。",
+ "anchor": "“Just so, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 112,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

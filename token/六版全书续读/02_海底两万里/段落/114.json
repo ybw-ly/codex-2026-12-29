@@ -1,0 +1,63 @@
+{
+ "id": 114,
+ "text": "Seated on the poop, Ned Land and I were chatting of one thing and another as we looked at this mysterious sea, whose great depths had up to this time been inaccessible to the eye of man. I naturally led up the conversation to the giant unicorn, and examined the various chances of success or failure of the expedition. But seeing that Ned Land let me speak without saying too much himself, I pressed him more closely.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "16",
+   417
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "naturally",
+  "chatting",
+  "giant",
+  "success"
+ ],
+ "spans": [
+  [
+   0,
+   186
+  ],
+  [
+   186,
+   318
+  ],
+  [
+   318,
+   417
+  ]
+ ],
+ "center": [
+  0,
+  186
+ ],
+ "quote": "Seated on the poop, Ned Land and I were chatting of one thing and another as we looked at this mysterious sea, whose great depths had up to this time been inaccessible to the eye of man.",
+ "contrast": " But seeing that Ned Land let me speak without saying too much himself, I pressed him more closely.",
+ "previous": 0.7369427680969238,
+ "link": 1468,
+ "similarity": 0.791,
+ "note": "延续上段，线索「But」。跨章 1468，共词 thing, another, land。",
+ "ask": "结合「naturally」，答复改变了先前哪项要求？",
+ "interpretation": "两人坐于舰尾甲板，闲聊之际眺望未知深海，自然引出对“巨独角兽”的讨论与探险成败的评估。此场景为后续对话铺垫，暗示主角主动引导话题，而 Ned Land 则保持沉默，形成对比。但未说明为何此时选择此地交谈，亦未解释“巨独角兽”如何关联当前海况，仍存疑点：为何此地适合讨论深海生物？",
+ "anchor": "Seated on the poop, Ned Land and I were chatting of one thing and anot",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 203,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "巨独角兽",
+  "巨独角兽"
+ ]
+}

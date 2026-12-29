@@ -1,0 +1,52 @@
+{
+ "id": 1530,
+ "text": "At thirty-five minutes past ten, Captain Nemo quitted the helm; and, turning to me, said:",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "68",
+   89
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "quitted",
+  "helm",
+  "turning",
+  "past"
+ ],
+ "spans": [
+  [
+   0,
+   89
+  ]
+ ],
+ "center": [
+  0,
+  89
+ ],
+ "quote": "At thirty-five minutes past ten, Captain Nemo quitted the helm; and, turning to me, said:",
+ "contrast": "",
+ "previous": 0.2692021131515503,
+ "link": 1606,
+ "similarity": 0.7634,
+ "note": "与上段关联较弱。跨章 1606，共词 nemo。",
+ "ask": "结合「quitted」，答复改变了先前哪项要求？",
+ "interpretation": "十点三十五分，尼莫船长离开舵盘，转向说话。此句明示时间与动作，暗示他主动结束操控，可能因任务完成或准备下一步。\"quitted the helm\" 表明他放弃指挥权，与后文转向说话形成行为转换。未说明为何此时交接，也未交代是否有人接替，此为原文未解之点。",
+ "anchor": "At thirty-five minutes past ten, Captain Nemo quitted the helm; and, t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 141,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

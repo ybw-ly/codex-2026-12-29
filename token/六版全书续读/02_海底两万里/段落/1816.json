@@ -1,0 +1,63 @@
+{
+ "id": 1816,
+ "text": "“Certainly,” I replied, “you are in safety here, Captain Nemo. Who could reach you in the heart of a volcano? But did I not see an opening at its summit?”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "19",
+   154
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "volcano",
+  "safety",
+  "summit",
+  "reach"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   109
+  ],
+  [
+   109,
+   154
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "“Certainly,” I replied, “you are in safety here, Captain Nemo.",
+ "contrast": " But did I not see an opening at its summit?”",
+ "previous": 0.6425224542617798,
+ "link": 1267,
+ "similarity": 0.698,
+ "note": "邻段对照，线索「But」。跨章 1267，共词 nemo。",
+ "ask": "结合「volcano」，动机来自自述还是旁观推断？",
+ "interpretation": "我明确回应了尼摩船长，确认他身处安全之地，此语是基于我观察到的火山内部环境。我强调“安全”，暗示火山内部无外敌可及，但随即转折质疑火山口是否真无威胁。该句明示我对当前处境的判断，却未解释为何火山口可能构成风险，也未说明我如何评估“安全”的标准。原文未解决：我如何确信火山内部无外敌？",
+ "anchor": "“Certainly,” I replied, “you are in safety here, Captain Nemo.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 157,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "安全",
+  "安全"
+ ]
+}

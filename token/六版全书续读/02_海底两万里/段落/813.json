@@ -1,0 +1,52 @@
+{
+ "id": 813,
+ "text": "“The earth does not want new continents, but new men.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "6",
+   54
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "want",
+  "continents",
+  "earth",
+  "does"
+ ],
+ "spans": [
+  [
+   0,
+   54
+  ]
+ ],
+ "center": [
+  0,
+  54
+ ],
+ "quote": "“The earth does not want new continents, but new men.”",
+ "contrast": "",
+ "previous": 0.33055296540260315,
+ "link": 480,
+ "similarity": 0.5691,
+ "note": "与上段关联较弱，线索「but」。跨章 480，共词 does。",
+ "ask": "结合「want」，行动改变了谁的处境？",
+ "interpretation": "该短语以隐喻方式强调地球不需地理扩张，而需人类精神与文明的革新。\"new continents\"象征物质扩张，\"new men\"则指向道德与思想的进化。两者对比凸显作者对进步本质的判断：非领土征服，而是内在变革。但未说明“new men”具体指何种品质，亦未解释为何地理扩张被否定，其价值判断依据尚不明确。",
+ "anchor": "“The earth does not want new continents, but new men.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 124,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

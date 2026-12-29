@@ -1,0 +1,57 @@
+{
+ "id": 1389,
+ "text": "“I suppose that after visiting the curious coasts of Arabia and Egypt, the Nautilus will go down the Indian Ocean again, perhaps cross the Channel of Mozambique, perhaps off the Mascarenhas, so as to gain the Cape of Good Hope.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "12",
+   228
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "visiting",
+  "channel",
+  "perhaps",
+  "arabia"
+ ],
+ "spans": [
+  [
+   0,
+   228
+  ]
+ ],
+ "center": [
+  0,
+  228
+ ],
+ "quote": "“I suppose that after visiting the curious coasts of Arabia and Egypt, the Nautilus will go down the Indian Ocean again, perhaps cross the Channel of Mozambique, perhaps off the Mascarenhas, so as to gain the Cape of Good Hope.”",
+ "contrast": "",
+ "previous": 0.27204036712646484,
+ "link": 1111,
+ "similarity": 0.778,
+ "note": "与上段关联较弱。跨章 1111，共词 hope, cape, indian, good。",
+ "ask": "结合「visiting」，动机来自自述还是旁观推断？",
+ "interpretation": "作者推测“鹦鹉螺号”在游览阿拉伯与埃及奇特海岸后，将再次下潜印度洋。此短语为作者主观推断，非确凿事实，其后“或许穿越莫桑比克海峡”等描述皆属推测性路线规划。该句与后文“好望角”目标形成地理逻辑链，暗示航行目的性。未解决的问题：作者为何仅推测“阿拉伯与埃及”，未提及其他已知海岸？",
+ "anchor": "“I suppose that after visiting the curious coasts of Arabia and Egypt,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 164,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "或许穿越莫桑比克海峡",
+  "好望角",
+  "阿拉伯与埃及"
+ ]
+}

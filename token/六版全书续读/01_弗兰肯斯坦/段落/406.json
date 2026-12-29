@@ -1,0 +1,102 @@
+{
+ "id": 406,
+ "text": "“The volume of Plutarch’s Lives, which I possessed, contained the histories of the first founders of the ancient republics. This book had a far different effect upon me from the Sorrows of Werter. I learned from Werter’s imaginations despondency and gloom: but Plutarch taught me high thoughts; he elevated me above the wretched sphere of my own reflections to admire and love the heroes of past ages. Many things I read surpassed my understanding and experience. I had a very confused knowledge of kingdoms, wide extents of country, mighty rivers, and boundless seas. But I was perfectly unacquainted with towns, and large assemblages of men. The cottage of my protectors had been the only school in which I had studied human nature; but this book developed new and mightier scenes of action. I read of men concerned in public affairs, governing or massacring their species. I felt the greatest ardour for virtue rise within me, and abhorrence for vice, as far as I understood the signification of those terms, relative as they were, as I applied them, to pleasure and pain alone. Induced by these feelings, I was of course led to admire peaceable lawgivers, Numa, Solon, and Lycurgus, in preference to Romulus and Theseus. The patriarchal lives of my protectors caused these impressions to take a firm hold on my mind; perhaps, if my first introduction to humanity had been made by a young soldier, burning for glory and slaughter, I should have been imbued with different sensations.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "7",
+   1486
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "plutarch",
+  "book",
+  "werter",
+  "admire"
+ ],
+ "spans": [
+  [
+   0,
+   123
+  ],
+  [
+   123,
+   196
+  ],
+  [
+   196,
+   401
+  ],
+  [
+   401,
+   463
+  ],
+  [
+   463,
+   568
+  ],
+  [
+   568,
+   643
+  ],
+  [
+   643,
+   793
+  ],
+  [
+   793,
+   875
+  ],
+  [
+   875,
+   1081
+  ],
+  [
+   1081,
+   1224
+  ],
+  [
+   1224,
+   1469
+  ],
+  [
+   1469,
+   1486
+  ]
+ ],
+ "center": [
+  0,
+  123
+ ],
+ "quote": "“The volume of Plutarch’s Lives, which I possessed, contained the histories of the first founders of the ancient republics.",
+ "contrast": " I learned from Werter’s imaginations despondency and gloom: but Plutarch taught me high thoughts; he elevated me above the wretched sphere of my own reflections to admire and love the heroes of past ages.",
+ "previous": 0.6366057395935059,
+ "link": 128,
+ "similarity": 0.7319,
+ "note": "邻段对照，线索「but」。跨章 128，共词 public, terms, ancient, greatest。",
+ "ask": "结合「plutarch」，观察者看不到什么？",
+ "interpretation": "该段落开篇明示“我所拥有的普鲁塔克《名人传》卷册，包含古代共和国奠基者的历史”。此短语确立了文本核心对象——一本特定书籍及其内容。它与后文“对英雄的崇敬”“对公共事务的向往”形成因果：因阅读此书，作者从乡村经验跃入宏大政治叙事。但原文未解释为何“我所拥有的”这本卷册恰好包含“共和国奠基者”，而非其他主题，亦未说明其版本或来源。",
+ "anchor": "“The volume of Plutarch’s Lives, which I possessed, contained the hist",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 442,
+  "total_tokens": 558,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我所拥有的普鲁塔克《名人传》卷册，包含古代共和国奠基者的历史",
+  "对英雄的崇敬",
+  "对公共事务的向往",
+  "我所拥有的",
+  "共和国奠基者"
+ ]
+}

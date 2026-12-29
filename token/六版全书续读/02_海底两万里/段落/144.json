@@ -1,0 +1,54 @@
+{
+ "id": 144,
+ "text": "Decidedly, if the monster ever had to do with Ned Land’s harpoon, I would not bet in its favor.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "5",
+   95
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "decidedly",
+  "favor",
+  "ever",
+  "harpoon"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "Decidedly, if the monster ever had to do with Ned Land’s harpoon, I would not bet in its favor.",
+ "contrast": "",
+ "previous": 0.572741687297821,
+ "link": 1337,
+ "similarity": 0.6869,
+ "note": "邻段对照，线索「if」。跨章 1337，共词 harpoon, land。",
+ "ask": "结合「decidedly」，动机来自自述还是旁观推断？",
+ "interpretation": "作者明确表示，若怪物与内德·兰德的鱼叉有关联，他绝不会下注支持这种可能性。此语暗示作者对怪物与人类武器存在因果关系持强烈怀疑态度，体现出对事件因果链条的否定立场。但作者未说明为何如此断言，也未解释“鱼叉”是否曾被怪物使用或接触，这一因果关系仍存疑。",
+ "anchor": "Decidedly, if the monster ever had to do with Ned Land’s harpoon, I wo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 146,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鱼叉"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": 24,
+ "text": "How slowly the time passes here, encompassed as I am by frost and snow! yet a second step is taken towards my enterprise. I have hired a vessel, and am occupied in collecting my sailors; those whom I have already engaged appear to be men on whom I can depend, and are certainly possessed of dauntless courage.",
+ "chapter": "Letter II",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "27",
+   309
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "passes",
+  "depend",
+  "dauntless",
+  "slowly"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ],
+  [
+   71,
+   121
+  ],
+  [
+   121,
+   309
+  ]
+ ],
+ "center": [
+  121,
+  309
+ ],
+ "quote": " I have hired a vessel, and am occupied in collecting my sailors; those whom I have already engaged appear to be men on whom I can depend, and are certainly possessed of dauntless courage.",
+ "contrast": " yet a second step is taken towards my enterprise.",
+ "previous": 0.4531015455722809,
+ "link": 15,
+ "similarity": 0.7233,
+ "note": "邻段对照，线索「yet」。跨章 15，共词 second, hired, sailors, enterprise。",
+ "ask": "结合「passes」，行动改变了谁的处境？",
+ "interpretation": "作者已租下船只，正忙于招募船员；目前已签约者看似可靠，且具无畏之勇。此句明示行动进展，与前文“时间缓慢”形成对比，暗示其虽受环境阻滞，仍推进计划。未解之问：作者如何确保后续招募者同样可靠？此为明示事实，但未说明筛选标准或信任来源。",
+ "anchor": "I have hired a vessel, and am occupied in collecting my sailors; those",
+ "offset": 122,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 182,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "时间缓慢"
+ ]
+}

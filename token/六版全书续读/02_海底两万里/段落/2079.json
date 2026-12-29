@@ -1,0 +1,60 @@
+{
+ "id": 2079,
+ "text": "“Then,” said 1, “the working is easy. We must go back again, and go out at the southern opening. That is all.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "49",
+   110
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "working",
+  "easy",
+  "opening",
+  "southern"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   96
+  ],
+  [
+   96,
+   110
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“Then,” said 1, “the working is easy.",
+ "contrast": " We must go back again, and go out at the southern opening.",
+ "previous": 0.4383273124694824,
+ "link": 1582,
+ "similarity": 0.6583,
+ "note": "邻段对照。跨章 1582，向量相近，未命中共词。",
+ "ask": "结合「working」，行动改变了谁的处境？",
+ "interpretation": "“Then,” said 1, “the working is easy.” 表明说话者认为当前任务已进入简单阶段，无需复杂操作。此语承接前文可能已完成的准备工作，暗示后续只需重复先前路径——返回并从南口出发。该短语与“go back again, and go out at the southern opening”形成因果关系：因路径明确，故工作简化。未解决的问题：为何此前工作不简单？是否因地形或资源限制？",
+ "anchor": "“Then,” said 1, “the working is easy.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 144,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,60 @@
+{
+ "id": 228,
+ "text": "It was about five in the morning when I entered my father’s house. I told the servants not to disturb the family, and went into the library to attend their usual hour of rising.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "34",
+   177
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "library",
+  "servants",
+  "usual",
+  "disturb"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ],
+  [
+   66,
+   177
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "It was about five in the morning when I entered my father’s house.",
+ "contrast": " I told the servants not to disturb the family, and went into the library to attend their usual hour of rising.",
+ "previous": 0.6091288328170776,
+ "link": 446,
+ "similarity": 0.5963,
+ "note": "邻段对照。跨章 446，共词 hour, family。",
+ "ask": "结合「library」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示作者清晨五点左右抵达父亲宅邸，暗示其行为具有仪式性或守时性。结合后文“未惊动仆人”与“赴图书馆晨起”可知，作者刻意避开日常干扰，强调其对家族作息的尊重。但未说明作者为何选择此时间点，亦未解释其“通常时辰”的具体含义，此为原文未解决之细节。",
+ "anchor": "It was about five in the morning when I entered my father’s house.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 153,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未惊动仆人",
+  "赴图书馆晨起",
+  "通常时辰"
+ ]
+}

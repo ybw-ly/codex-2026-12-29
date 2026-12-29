@@ -1,0 +1,64 @@
+{
+ "id": 667,
+ "text": "Five days sped thus, without any change in our situation. Every morning I mounted the platform. The same phrase was pronounced by the same individual. But Captain Nemo did not appear.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "18",
+   183
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "sped",
+  "phrase",
+  "individual",
+  "change"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   95
+  ],
+  [
+   95,
+   150
+  ],
+  [
+   150,
+   183
+  ]
+ ],
+ "center": [
+  0,
+  57
+ ],
+ "quote": "Five days sped thus, without any change in our situation.",
+ "contrast": " But Captain Nemo did not appear.",
+ "previous": 0.6154313087463379,
+ "link": 2217,
+ "similarity": 0.7939,
+ "note": "邻段对照，线索「But」。跨章 2217，共词 nemo。",
+ "ask": "结合「sped」，行动改变了谁的处境？",
+ "interpretation": "这五天毫无变化，时间在静止中流逝，暗示众人处境未变，情绪或心理状态可能随之凝滞。作者用“sped thus”强调时间虽过，却无实质进展，与后文“Captain Nemo did not appear”形成呼应——时间流逝与人物缺席并置，强化了被囚禁感。未解决的问题：为何时间流逝而无变化？是环境使然，还是叙事刻意制造悬置？",
+ "anchor": "Five days sped thus, without any change in our situation.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 149,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

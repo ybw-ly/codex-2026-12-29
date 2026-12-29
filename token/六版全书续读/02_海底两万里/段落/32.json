@@ -1,0 +1,84 @@
+{
+ "id": 32,
+ "text": "But this last hypothesis, plausible as it was, could not stand against inquiries made in both worlds. That a private gentleman should have such a machine at his command was not likely. Where, when, and how was it built? And how could its construction have been kept secret? Certainly a government might possess such a destructive machine. And in these disastrous times, when the ingenuity of man has multiplied the power of weapons of war, it was possible that, without the knowledge of others, a state might try to work such a formidable engine. After the chassepots came the torpedoes, after the torpedoes the submarine rams, then—the reaction. At least, I hope so.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "8",
+   667
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "torpedoes",
+  "machine",
+  "private",
+  "destructive"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   184
+  ],
+  [
+   184,
+   219
+  ],
+  [
+   219,
+   273
+  ],
+  [
+   273,
+   338
+  ],
+  [
+   338,
+   546
+  ],
+  [
+   546,
+   646
+  ],
+  [
+   646,
+   667
+  ]
+ ],
+ "center": [
+  101,
+  184
+ ],
+ "quote": " That a private gentleman should have such a machine at his command was not likely.",
+ "contrast": "But this last hypothesis, plausible as it was, could not stand against inquiries made in both worlds.",
+ "previous": 0.6445101499557495,
+ "link": 2319,
+ "similarity": 0.7017,
+ "note": "邻段对照，线索「But」。跨章 2319，共词 engine, formidable, against, least。",
+ "ask": "结合「torpedoes」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语指出，私人绅士拥有如此机器在现实中极不可能。作者以此质疑前文提出的“私人制造”假设，强调其与机器的破坏性、复杂性及保密性矛盾。政府拥有此类武器更合理，尤其在战争技术迅速发展的背景下。但作者未明确说明为何“私人”假设必然被证伪，也未解释为何“政府”假设就更可信，仅提出可能性。",
+ "anchor": "That a private gentleman should have such a machine at his command was",
+ "offset": 102,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 255,
+  "total_tokens": 345,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "私人制造",
+  "私人",
+  "政府"
+ ]
+}

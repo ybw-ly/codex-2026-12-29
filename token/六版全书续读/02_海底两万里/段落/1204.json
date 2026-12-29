@@ -1,0 +1,60 @@
+{
+ "id": 1204,
+ "text": "Captain Nemo had stopped. I and my companions halted, and turning round, I saw his men were forming a semicircle round their chief. Watching attentively, I observed that four of them carried on their shoulders an object of an oblong shape.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "52",
+   239
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "halted",
+  "semicircle",
+  "round",
+  "chief"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   131
+  ],
+  [
+   131,
+   239
+  ]
+ ],
+ "center": [
+  25,
+  131
+ ],
+ "quote": " I and my companions halted, and turning round, I saw his men were forming a semicircle round their chief.",
+ "contrast": "Captain Nemo had stopped.",
+ "previous": 0.5261091589927673,
+ "link": 779,
+ "similarity": 0.7733,
+ "note": "邻段对照。跨章 779，共词 nemo。",
+ "ask": "结合「halted」，行动改变了谁的处境？",
+ "interpretation": "我与同伴停下脚步，转身时看见尼莫船长手下正围成半圆。此动作表明观察者正从静止状态转向主动观察，暗示即将发生重要事件。半圆队形与四人肩扛长形物形成视觉焦点，暗示仪式或搬运行为。但原文未说明为何众人围成半圆，也未解释该物体用途，其与船长权威或当前情境的关联尚不明确。",
+ "anchor": "I and my companions halted, and turning round, I saw his men were form",
+ "offset": 26,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 168,
+  "total_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

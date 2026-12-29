@@ -1,0 +1,83 @@
+{
+ "id": 2239,
+ "text": "I have said that Captain Nemo wept while watching the waves; his grief was great. It was the second companion he had lost since our arrival on board, and what a death! That friend, crushed, stifled, bruised by the dreadful arms of a poulp, pounded by his iron jaws, would not rest with his comrades in the peaceful coral cemetery! In the midst of the struggle, it was the despairing cry uttered by the unfortunate man that had torn my heart. The poor Frenchman, forgetting his conventional language, had taken to his own mother tongue, to utter a last appeal! Among the crew of the Nautilus, associated with the body and soul of the captain, recoiling like him from all contact with men, I had a fellow-countryman. Did he alone represent France in this mysterious association, evidently composed of individuals of divers nationalities? It was one of these insoluble problems that rose up unceasingly before my mind!",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "4",
+   915
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "grief",
+  "bruised",
+  "contact",
+  "association"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   167
+  ],
+  [
+   167,
+   330
+  ],
+  [
+   330,
+   441
+  ],
+  [
+   441,
+   559
+  ],
+  [
+   559,
+   714
+  ],
+  [
+   714,
+   835
+  ],
+  [
+   835,
+   915
+  ]
+ ],
+ "center": [
+  0,
+  81
+ ],
+ "quote": "I have said that Captain Nemo wept while watching the waves; his grief was great.",
+ "contrast": " It was the second companion he had lost since our arrival on board, and what a death!",
+ "previous": 0.5797586441040039,
+ "link": 1742,
+ "similarity": 0.7899,
+ "note": "邻段对照。跨章 1742，共词 individuals, heart, last, nemo。",
+ "ask": "结合「grief」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话明示了尼莫船长在凝视海浪时落泪，其悲伤程度显著。此情状与前文“失去第二位同伴”直接关联，构成情感高潮：同伴之死非自然，而是被章鱼吞噬，死状惨烈，且未得安葬，加剧船长之痛。同时，船长与法籍船员的情感纽带暗示其悲痛具个人性。但原文未解释为何“凝视海浪”这一动作触发其情绪，亦未说明该场景是否具象征意义，或是否为唯一一次公开流露情感。",
+ "anchor": "I have said that Captain Nemo wept while watching the waves; his grief",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 127,
+  "prompt_tokens": 313,
+  "total_tokens": 440,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "失去第二位同伴",
+  "凝视海浪"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 135,
+ "text": "Remember, I am not recording the vision of a madman. The sun does not more certainly shine in the heavens, than that which I now affirm is true. Some miracle might have produced it, yet the stages of the discovery were distinct and probable. After days and nights of incredible labour and fatigue, I succeeded in discovering the cause of generation and life; nay, more, I became myself capable of bestowing animation upon lifeless matter.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "5",
+   438
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "incredible",
+  "generation",
+  "recording",
+  "vision"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   144
+  ],
+  [
+   144,
+   241
+  ],
+  [
+   241,
+   438
+  ]
+ ],
+ "center": [
+  241,
+  438
+ ],
+ "quote": " After days and nights of incredible labour and fatigue, I succeeded in discovering the cause of generation and life; nay, more, I became myself capable of bestowing animation upon lifeless matter.",
+ "contrast": " Some miracle might have produced it, yet the stages of the discovery were distinct and probable.",
+ "previous": 0.7293667793273926,
+ "link": 77,
+ "similarity": 0.6958,
+ "note": "延续上段，线索「yet」。跨章 77，向量相近，未命中共词。",
+ "ask": "结合「incredible」，观察者看不到什么？",
+ "interpretation": "该句明示叙述者历经漫长艰辛后达成关键突破，强调“incredible labour and fatigue”体现过程之艰难，与后文“succeeded in discovering the cause of generation and life”形成因果关联，凸显其成就的不可替代性。但原文未说明其如何具体操作或验证发现，亦未解释“animation upon lifeless matter”是否可复现，此为未解决之技术性疑问。",
+ "anchor": "After days and nights of incredible labour and fatigue, I succeeded in",
+ "offset": 242,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 203,
+  "total_tokens": 294,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

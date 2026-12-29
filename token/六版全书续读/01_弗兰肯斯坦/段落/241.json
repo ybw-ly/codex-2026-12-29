@@ -1,0 +1,56 @@
+{
+ "id": 241,
+ "text": "“If she is, God forbid that she should suffer as guilty. She is to be tried to-day, and I hope, I sincerely hope, that she will be acquitted.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "47",
+   142
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "forbid",
+  "acquitted",
+  "hope",
+  "sincerely"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   142
+  ]
+ ],
+ "center": [
+  56,
+  142
+ ],
+ "quote": " She is to be tried to-day, and I hope, I sincerely hope, that she will be acquitted.”",
+ "contrast": "“If she is, God forbid that she should suffer as guilty.",
+ "previous": 0.4143691658973694,
+ "link": 255,
+ "similarity": 0.6407,
+ "note": "邻段对照，线索「If」。跨章 255，共词 hope。",
+ "ask": "结合「forbid」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明说话者确知“她”将在当天受审，且表达强烈希望其被无罪释放。其中“to be tried to-day”是明示的未来安排，与“sincerely hope”构成情感诉求，暗示说话者对审判结果有主观期待。但原文未说明为何如此希望，也未交代审判的公正性或证据情况，因此无法判断其希望是否基于事实或偏见。",
+ "anchor": "She is to be tried to-day, and I hope, I sincerely hope, that she will",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 154,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,68 @@
+{
+ "id": 1513,
+ "text": "From eight to nine o’clock the Nautilus remained some fathoms under the water. According to my calculation we must have been very near Suez. Through the panel of the saloon I saw the bottom of the rocks brilliantly lit up by our electric lamp. We seemed to be leaving the straits behind us more and more.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "51",
+   304
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "brilliantly",
+  "lamp",
+  "calculation",
+  "suez"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   140
+  ],
+  [
+   140,
+   243
+  ],
+  [
+   243,
+   304
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "From eight to nine o’clock the Nautilus remained some fathoms under the water.",
+ "contrast": " According to my calculation we must have been very near Suez.",
+ "previous": 0.7740775346755981,
+ "link": 1976,
+ "similarity": 0.8398,
+ "note": "延续上段。跨章 1976，共词 according, eight, electric, bottom。",
+ "ask": "结合「brilliantly」，动机来自自述还是旁观推断？",
+ "interpretation": "八点至九点间，鹦鹉螺号保持在数英寻水下，此为航行状态的明示。结合“靠近苏伊士”的推算，说明其正穿越狭窄水道，而“岩石底部被电灯照亮”暗示水深适中、地形清晰。但原文未说明为何选择此深度，亦未解释“数英寻”是否为战术或技术必要，此为未解细节。",
+ "anchor": "From eight to nine o’clock the Nautilus remained some fathoms under th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 185,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "靠近苏伊士",
+  "岩石底部被电灯照亮",
+  "数英寻"
+ ]
+}

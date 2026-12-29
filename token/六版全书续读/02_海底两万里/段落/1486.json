@@ -1,0 +1,54 @@
+{
+ "id": 1486,
+ "text": "“You are not coming, captain?” I asked.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "24",
+   39
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "coming",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   39
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“You are not coming, captain?”",
+ "contrast": " I asked.",
+ "previous": 0.4524120092391968,
+ "link": 2120,
+ "similarity": 0.7984,
+ "note": "邻段对照。跨章 2120，共词 asked。",
+ "ask": "结合「coming」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对船长的直接提问，语气中带有一丝惊讶或确认的意味。它表明说话者原本预期船长会同行，但现发现对方并未参与。短语中的“captain”是尊称，暗示说话者与船长关系非平等，可能为下属或乘客。此句未说明为何船长不前往，也未解释说话者的动机，仅呈现一个未完成的互动场景。未解决的问题：说话者为何如此关切船长是否同行？",
+ "anchor": "“You are not coming, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 117,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

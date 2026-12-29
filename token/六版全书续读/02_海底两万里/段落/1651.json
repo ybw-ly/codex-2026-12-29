@@ -1,0 +1,58 @@
+{
+ "id": 1651,
+ "text": "As to marine mammals, I thought, in passing the entrance of the Adriatic, that I saw two or three cachalots, furnished with one dorsal fin, of the genus physetera, some dolphins of the genus globicephala, peculiar to the Mediterranean, the back part of the head being marked like a zebra with small lines; also, a dozen of seals, with white bellies and black hair, known by the name of monks, and which really have the air of a Dominican; they are about three yards in length.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "10",
+   476
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "genus",
+  "dolphins",
+  "zebra",
+  "mammals"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   476
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "As to marine mammals, I thought, in passing the entrance of the Adriatic, that I saw two or three cachalots, furnished with one dorsal fin, of the genus physetera, some dolphins of the genus globicephala, peculiar to the Mediterranean, the back ",
+ "contrast": "part of the head being marked like a zebra with small lines; also, a dozen of seals, with white bellies and black hair, known by the name of monks, and which really have the air of a Dominican; they are about three yards in length.",
+ "previous": 0.5169177055358887,
+ "link": 1998,
+ "similarity": 0.6828,
+ "note": "邻段对照。跨章 1998，共词 mammals, three, seals, length。",
+ "ask": "结合「genus」，观察者看不到什么？",
+ "interpretation": "作者在经过亚得里亚海入口时，观察到多种海洋哺乳动物，包括齿鲸、地中海特有的海豚及僧海豹。此短语点明观察场景与主体，为后续具体物种描述设下背景。明示其观察行为与地点，暗示作者正航行中。未解决的问题：为何作者仅在“经过入口”时才记录这些动物，是否因航程短暂或视线受限？",
+ "anchor": "As to marine mammals, I thought, in passing the entrance of the Adriat",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 227,
+  "total_tokens": 319,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "经过入口"
+ ]
+}

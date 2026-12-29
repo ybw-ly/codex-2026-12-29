@@ -1,0 +1,63 @@
+{
+ "id": 1380,
+ "text": "IN THE COURSE OF the day of the 29th of January, the island of Ceylon disappeared under the horizon, and the Nautilus, at a speed of twenty miles an hour, slid into the labyrinth of canals which separate the Maldives from the Laccadives. It coasted even the island of Kiltan, a land originally madreporic, discovered by Vasco da Gama in 1499, and one of the nineteen principal islands of the Laccadive Archipelago, situated between 10° and 14° 30’ north latitude, and 69° 50’ 72” east longitude.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "3",
+   495
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "coasted",
+  "originally",
+  "separate",
+  "nineteen"
+ ],
+ "spans": [
+  [
+   0,
+   237
+  ],
+  [
+   237,
+   482
+  ],
+  [
+   482,
+   495
+  ]
+ ],
+ "center": [
+  0,
+  237
+ ],
+ "quote": "IN THE COURSE OF the day of the 29th of January, the island of Ceylon disappeared under the horizon, and the Nautilus, at a speed of twenty miles an hour, slid into the labyrinth of canals which separate the Maldives from the Laccadives.",
+ "contrast": " It coasted even the island of Kiltan, a land originally madreporic, discovered by Vasco da Gama in 1499, and one of the nineteen principal islands of the Laccadive Archipelago, situated between 10° and 14° 30’ north latitude, and 69° 50’ 72” ea",
+ "previous": 0.5916677713394165,
+ "link": 1233,
+ "similarity": 0.7673,
+ "note": "邻段对照。跨章 1233，共词 island, longitude, january, latitude。",
+ "ask": "结合「coasted」，行动改变了谁的处境？",
+ "interpretation": "该短语表明故事发生在一月二十九日当天，此时锡兰岛（今斯里兰卡）已从地平线消失，暗示潜艇“鹦鹉螺号”正从锡兰以西海域向东南方向航行。此时间点为航行的起始背景，与后文进入马尔代夫与拉克沙群岛之间的运河系统形成空间过渡。未说明为何锡兰岛此时“消失”，仅属地理视角的自然现象，但未解释其对航行路线的决策影响。",
+ "anchor": "IN THE COURSE OF the day of the 29th of January, the island of Ceylon ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 266,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "消失"
+ ]
+}

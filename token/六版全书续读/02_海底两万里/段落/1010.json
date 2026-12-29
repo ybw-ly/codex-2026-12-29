@@ -1,0 +1,60 @@
+{
+ "id": 1010,
+ "text": "Twenty minutes later we were on board. The panels were open. After making the boat fast, we entered into the interior of the Nautilus.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "12",
+   134
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "fast",
+  "later",
+  "making",
+  "interior"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   60
+  ],
+  [
+   60,
+   134
+  ]
+ ],
+ "center": [
+  60,
+  134
+ ],
+ "quote": " After making the boat fast, we entered into the interior of the Nautilus.",
+ "contrast": "Twenty minutes later we were on board.",
+ "previous": 0.722617506980896,
+ "link": 1528,
+ "similarity": 0.792,
+ "note": "延续上段。跨章 1528，共词 nautilus。",
+ "ask": "结合「fast」，行动改变了谁的处境？",
+ "interpretation": "在完成系泊动作后，众人进入鹦鹉螺号内部，此句明确交代了登船后的关键动作顺序：先固定船只，再进入舱内，体现操作的严谨性。\"making the boat fast\"是登船前的必要安全步骤，与\"entered into the interior\"构成因果关系。但原文未说明进入时是否有人引导或内部结构如何，具体空间过渡过程仍存疑。",
+ "anchor": "After making the boat fast, we entered into the interior of the Nautil",
+ "offset": 61,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 144,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

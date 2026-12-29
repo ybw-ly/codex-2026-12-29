@@ -1,0 +1,82 @@
+{
+ "id": 304,
+ "text": "As I said this, I suddenly beheld the figure of a man, at some distance, advancing towards me with superhuman speed. He bounded over the crevices in the ice, among which I had walked with caution; his stature, also, as he approached, seemed to exceed that of man. I was troubled: a mist came over my eyes, and I felt a faintness seize me; but I was quickly restored by the cold gale of the mountains. I perceived, as the shape came nearer (sight tremendous and abhorred!) that it was the wretch whom I had created. I trembled with rage and horror, resolving to wait his approach, and then close with him in mortal combat. He approached; his countenance bespoke bitter anguish, combined with disdain and malignity, while its unearthly ugliness rendered it almost too horrible for human eyes. But I scarcely observed this; rage and hatred had at first deprived me of utterance, and I recovered only to overwhelm him with words expressive of furious detestation and contempt.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "8",
+   972
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "approached",
+  "rage",
+  "combat",
+  "ugliness"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ],
+  [
+   116,
+   263
+  ],
+  [
+   263,
+   400
+  ],
+  [
+   400,
+   470
+  ],
+  [
+   470,
+   514
+  ],
+  [
+   514,
+   621
+  ],
+  [
+   621,
+   790
+  ],
+  [
+   790,
+   972
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "As I said this, I suddenly beheld the figure of a man, at some distance, advancing towards me with superhuman speed.",
+ "contrast": " I was troubled: a mist came over my eyes, and I felt a faintness seize me; but I was quickly restored by the cold gale of the mountains.",
+ "previous": 0.6542662978172302,
+ "link": 224,
+ "similarity": 0.7598,
+ "note": "邻段对照，线索「but」。跨章 224，共词 shape, stature, figure, quickly。",
+ "ask": "结合「approached」，观察者看不到什么？",
+ "interpretation": "当说话者正言及此事时，他突然看见远处一个男人的身影正以超人速度向他逼近。这一视觉触发点直接关联后续的感官与情绪反应，如眩晕、寒冷恢复意识、确认对象为造物。该短语是事件的起点，引出后续心理与物理冲击。未解决的问题：为何说话者在叙述中突然“看见”，是否暗示其精神状态已受干扰？",
+ "anchor": "As I said this, I suddenly beheld the figure of a man, at some distanc",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 333,
+  "total_tokens": 425,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "看见"
+ ]
+}

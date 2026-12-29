@@ -1,0 +1,56 @@
+{
+ "id": 393,
+ "text": "“He did not succeed. They remained confined for five months before the trial took place; the result of which deprived them of their fortune, and condemned them to a perpetual exile from their native country.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "15",
+   207
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "result",
+  "perpetual",
+  "exile",
+  "succeed"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   207
+  ]
+ ],
+ "center": [
+  20,
+  207
+ ],
+ "quote": " They remained confined for five months before the trial took place; the result of which deprived them of their fortune, and condemned them to a perpetual exile from their native country.",
+ "contrast": "“He did not succeed.",
+ "previous": 0.5990734696388245,
+ "link": 84,
+ "similarity": 0.6301,
+ "note": "邻段对照。跨章 84，共词 took, months。",
+ "ask": "结合「result」，转变之前的必要条件是什么？",
+ "interpretation": "他们被监禁五个月，直至审判开始；这一延迟直接导致审判结果更糟——财产被剥夺，被迫流放。此处“remained confined”是明示状态，与“before the trial took place”构成时间因果链，暗示司法程序拖延加剧了后果。但原文未说明为何监禁期如此之长，也未解释审判为何如此严苛，这些是未解决的细节。",
+ "anchor": "They remained confined for five months before the trial took place; th",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 152,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

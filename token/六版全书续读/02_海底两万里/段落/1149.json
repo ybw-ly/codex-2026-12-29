@@ -1,0 +1,52 @@
+{
+ "id": 1149,
+ "text": "This argument cut short the harpooner’s recriminations.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "44",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "argument",
+  "recriminations",
+  "short",
+  "harpooner"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "This argument cut short the harpooner’s recriminations.",
+ "contrast": "",
+ "previous": 0.3397861421108246,
+ "link": 998,
+ "similarity": 0.7512,
+ "note": "与上段关联较弱。跨章 998，共词 short, harpooner。",
+ "ask": "结合「argument」，转变之前的必要条件是什么？",
+ "interpretation": "该句表明，某个论点或反驳直接终止了捕鲸手的责备。其中“cut short”意为打断或终止，“recriminations”指相互指责或怨怼。此短语暗示说话者以有力回应压制了对方情绪，凸显对话中权力或逻辑的转折。但未说明是谁提出此论点，也未交代捕鲸手为何开始指责，这些细节原文未展开。",
+ "anchor": "This argument cut short the harpooner’s recriminations.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 126,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

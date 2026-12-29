@@ -1,0 +1,71 @@
+{
+ "id": 60,
+ "text": "Conseil had followed me for the last ten years wherever science led. Never once did he complain of the length or fatigue of a journey, never make an objection to pack his portmanteau for whatever country it might be, or however far away, whether China or Congo. Besides all this, he had good health, which defied all sickness, and solid muscles, but no nerves; good morals are understood. This boy was thirty years old, and his age to that of his master as fifteen to twenty. May I be excused for saying that I was forty years old?",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "8",
+   531
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "years",
+  "wherever",
+  "objection",
+  "morals"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   261
+  ],
+  [
+   261,
+   388
+  ],
+  [
+   388,
+   475
+  ],
+  [
+   475,
+   531
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "Conseil had followed me for the last ten years wherever science led.",
+ "contrast": " Never once did he complain of the length or fatigue of a journey, never make an objection to pack his portmanteau for whatever country it might be, or however far away, whether China or Congo.",
+ "previous": 0.7099134922027588,
+ "link": 283,
+ "similarity": 0.6626,
+ "note": "延续上段，线索「however」。跨章 283，共词 fatigue, conseil。",
+ "ask": "结合「years」，答复改变了先前哪项要求？",
+ "interpretation": "Conseil 十年来始终追随作者，无论科学探索指向何方，他从未推辞或抱怨。此句明示其忠诚与服从，强调“科学”作为行动导向，暗示作者的探索具有权威性与不可抗拒性。Conseil 的无条件跟随与作者的“科学使命”形成紧密绑定，凸显其角色的工具性与奉献性。但原文未说明 Conseil 是否自愿追随，或其动机是否纯粹出于信念，而非被迫或出于其他隐性原因。",
+ "anchor": "Conseil had followed me for the last ten years wherever science led.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 234,
+  "total_tokens": 343,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "科学",
+  "科学使命"
+ ]
+}

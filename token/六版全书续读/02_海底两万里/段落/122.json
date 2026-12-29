@@ -1,0 +1,56 @@
+{
+ "id": 122,
+ "text": "“Hum!” said the harpooner, shaking his head with the air of a man who would not be convinced.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "24",
+   93
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "shaking",
+  "convinced",
+  "harpooner",
+  "head"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   93
+  ]
+ ],
+ "center": [
+  6,
+  93
+ ],
+ "quote": " said the harpooner, shaking his head with the air of a man who would not be convinced.",
+ "contrast": "“Hum!”",
+ "previous": 0.4387610852718353,
+ "link": 208,
+ "similarity": 0.7388,
+ "note": "邻段对照。跨章 208，共词 harpooner。",
+ "ask": "结合「shaking」，答复改变了先前哪项要求？",
+ "interpretation": "捕鲸手发出“哼”声，同时摇头，姿态显露出他不愿被说服。此动作与声音共同构成一种抗拒态度，暗示他对当前情境或他人观点持否定立场。其“air of a man who would not be convinced”强调主观情绪而非客观事实，属明示。但未说明他反对的具体内容，此问题原文未解答。",
+ "anchor": "said the harpooner, shaking his head with the air of a man who would n",
+ "offset": 7,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 142,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

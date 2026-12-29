@@ -1,0 +1,67 @@
+{
+ "id": 259,
+ "text": "I passed a night of unmingled wretchedness. In the morning I went to the court; my lips and throat were parched. I dared not ask the fatal question; but I was known, and the officer guessed the cause of my visit. The ballots had been thrown; they were all black, and Justine was condemned.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "13",
+   289
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "guessed",
+  "unmingled",
+  "throat",
+  "parched"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   112
+  ],
+  [
+   112,
+   212
+  ],
+  [
+   212,
+   289
+  ]
+ ],
+ "center": [
+  43,
+  112
+ ],
+ "quote": " In the morning I went to the court; my lips and throat were parched.",
+ "contrast": " I dared not ask the fatal question; but I was known, and the officer guessed the cause of my visit.",
+ "previous": 0.7238046526908875,
+ "link": 638,
+ "similarity": 0.7235,
+ "note": "延续上段，线索「but」。跨章 638，向量相近，未命中共词。",
+ "ask": "结合「guessed」，答复改变了先前哪项要求？",
+ "interpretation": "作者清晨赴法庭，口唇干裂，喉咙干涩，暗示其经历一夜煎熬，身体与心理双重疲惫。此状态非偶然，而是因“我”目睹或预知判决结果后情绪崩溃所致。干渴象征精神枯竭，与后文“不敢问致命问题”形成因果呼应。但原文未解释为何“我”在明知结果后仍坚持前往，亦未说明“干渴”是否源于环境或心理作用，此点尚无明确答案。",
+ "anchor": "In the morning I went to the court; my lips and throat were parched.",
+ "offset": 44,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 186,
+  "total_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不敢问致命问题",
+  "干渴"
+ ]
+}

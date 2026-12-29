@@ -1,0 +1,49 @@
+{
+ "id": 466,
+ "text": "“I am at your service, captain.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "56",
+   32
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "service"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ]
+ ],
+ "center": [
+  0,
+  32
+ ],
+ "quote": "“I am at your service, captain.”",
+ "contrast": "",
+ "previous": 0.6081742644309998,
+ "link": 2255,
+ "similarity": 0.7762,
+ "note": "邻段对照。跨章 2255，向量相近，未命中共词。",
+ "ask": "结合「service」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是仆从或下属对上级的正式回应，表达服从与随时待命的态度。其中“I am at your service”是固定礼貌用语，常用于服务或服从场景；“captain”则明确身份层级，暗示说话者处于从属地位。该短语强化了权力结构中的角色分工。但原文未说明说话者为何在此刻说出此语，也未交代其与对方互动的具体背景。",
+ "anchor": "“I am at your service, captain.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 116,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

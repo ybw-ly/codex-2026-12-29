@@ -1,0 +1,60 @@
+{
+ "id": 521,
+ "text": "“Be so good as to sit down,” he said. I seated myself, and he began thus:",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "111",
+   73
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "seated",
+  "began",
+  "good",
+  "down"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   73
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“Be so good as to sit down,” he said.",
+ "contrast": " I seated myself, and he began thus:",
+ "previous": 0.39653289318084717,
+ "link": 1085,
+ "similarity": 0.6651,
+ "note": "邻段对照。跨章 1085，向量相近，未命中共词。",
+ "ask": "结合「seated」，行动改变了谁的处境？",
+ "interpretation": "该句为正式礼貌用语，意为“请坐”，体现说话者对听者的尊重与客气。其结构“Be so good as to”属古雅表达，现代英语中已罕见，暗示语境具时代感或书面语色彩。此句后接“我坐下”，说明听者顺从，强化了礼节性互动。未解决的问题：为何说话者特意使用如此正式的措辞，而非更自然的“请坐”？",
+ "anchor": "“Be so good as to sit down,” he said.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 133,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "请坐",
+  "我坐下",
+  "请坐"
+ ]
+}

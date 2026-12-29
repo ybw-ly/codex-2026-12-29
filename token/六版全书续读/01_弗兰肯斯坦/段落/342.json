@@ -1,0 +1,62 @@
+{
+ "id": 342,
+ "text": "“This trait of kindness moved me sensibly. I had been accustomed, during the night, to steal a part of their store for my own consumption; but when I found that in doing this I inflicted pain on the cottagers, I abstained, and satisfied myself with berries, nuts, and roots, which I gathered from a neighbouring wood.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "7",
+   317
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "trait",
+  "consumption",
+  "nuts",
+  "sensibly"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ],
+  [
+   42,
+   287
+  ],
+  [
+   287,
+   317
+  ]
+ ],
+ "center": [
+  42,
+  287
+ ],
+ "quote": " I had been accustomed, during the night, to steal a part of their store for my own consumption; but when I found that in doing this I inflicted pain on the cottagers, I abstained, and satisfied myself with berries, nuts, and roots, which I gath",
+ "contrast": "“This trait of kindness moved me sensibly.",
+ "previous": 0.6401944160461426,
+ "link": 412,
+ "similarity": 0.7314,
+ "note": "邻段对照，线索「but」。跨章 412，共词 cottagers, kindness。",
+ "ask": "结合「trait」，行动改变了谁的处境？",
+ "interpretation": "该句明示叙述“我”过去夜间常偷取 cottagers 的食物以自用，此行为与后文“因觉痛苦而停止”形成因果转折。短语“had been accustomed”表明习惯性行为，与“during the night”限定时间，与“steal a part of their store”构成具体动作。未解决的问题：为何“我”未被发现或未受惩罚？此细节未在原文中解释。",
+ "anchor": "I had been accustomed, during the night, to steal a part of their stor",
+ "offset": 43,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 185,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "因觉痛苦而停止"
+ ]
+}

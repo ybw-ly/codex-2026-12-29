@@ -1,0 +1,54 @@
+{
+ "id": 967,
+ "text": "“And” I added, “this bird, suitably prepared, is worth knife and fork.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "50",
+   71
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "fork",
+  "knife",
+  "suitably",
+  "worth"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ]
+ ],
+ "center": [
+  0,
+  71
+ ],
+ "quote": "“And” I added, “this bird, suitably prepared, is worth knife and fork.”",
+ "contrast": "",
+ "previous": 0.49545785784721375,
+ "link": 677,
+ "similarity": 0.5919,
+ "note": "邻段对照。跨章 677，向量相近，未命中共词。",
+ "ask": "结合「fork」，观察者看不到什么？",
+ "interpretation": "“and”我补充道，“这只鸟，若处理得当，配得上刀叉。”此句明示说话者对鸟类料理价值的认可，强调“suitably prepared”是前提，暗示烹饪技艺决定食用体验。“worth knife and fork”隐含对美食的推崇，将鸟肉提升至正式餐宴级别。未解决的问题：何谓“suitably prepared”？文中未定义具体做法或标准，仅留模糊判断。",
+ "anchor": "“And” I added, “this bird, suitably prepared, is worth knife and fork.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 138,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这只鸟，若处理得当，配得上刀叉。"
+ ]
+}

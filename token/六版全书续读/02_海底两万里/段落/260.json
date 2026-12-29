@@ -1,0 +1,57 @@
+{
+ "id": 260,
+ "text": "I was sinking! I was suffocating!",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "7",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "suffocating",
+  "sinking"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  14
+ ],
+ "quote": "I was sinking!",
+ "contrast": " I was suffocating!",
+ "previous": 0.6008878946304321,
+ "link": 2145,
+ "similarity": 0.8201,
+ "note": "邻段对照。跨章 2145，共词 suffocating。",
+ "ask": "结合「suffocating」，转变之前的必要条件是什么？",
+ "interpretation": "“我正在下沉！”描述角色在物理空间中失去控制、逐渐没入水中的危急状态，与“我正在窒息！”形成双重危机感。该短语强调身体被水压迫的无力感，暗示环境危险且无法自救。明示角色处于溺水边缘，但未说明为何下沉——是被推、被拉，还是自身失衡？此问题原文未解答。",
+ "anchor": "I was sinking!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 114,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我正在下沉！",
+  "我正在窒息！"
+ ]
+}

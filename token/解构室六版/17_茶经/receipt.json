@@ -1,0 +1,21 @@
+{
+  "source": "reading.json",
+  "source_sha": "e377ba4493e8ed1fdfd7779065740667201e4f55134cf7489b2178d20b042bb4",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 17_茶经",
+    "id": "made:b60d128447644c99012acc60fb9a1bad",
+    "version": "e46ac503a7784c43"
+  },
+  "output": "forward.txt",
+  "sha": "2fe9625750ba5ab3ef57afe0a83e686eabc992b35fdae4ea693e305504590d70"
+}

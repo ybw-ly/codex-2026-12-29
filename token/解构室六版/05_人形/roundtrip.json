@@ -1,0 +1,23 @@
+{
+  "domain": "05_人形",
+  "project": "p5645700805ab4c4c",
+  "node": "nbb011721ca2c4c6a",
+  "rev": 4,
+  "trial": "解构室 · 05_人形",
+  "card": "item:1e2ff47e1699ea9d81035602bfdef2ee",
+  "asset": "made:3b37598243fcaeb7994d1531ad5f66ee",
+  "sha": "e4d310b730492a01b80eebf1b84c7ce2ea91176f9c91431370b999db743fbc81",
+  "ops": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.25,
+        "reverse": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

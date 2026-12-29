@@ -1,0 +1,64 @@
+{
+ "id": 1043,
+ "text": "Conseil and I were absorbed in the contemplation of our treasure, and I was promising myself to enrich the museum with it, when a stone, unfortunately thrown by a native, struck against and broke the precious object in Conseil’s hand. I uttered a cry of despair! Conseil took up his gun, and aimed at a savage who was poising his sling at ten yards from him. I would have stopped him, but his blow took effect, and broke the bracelet of amulets which encircled the arm of the savage.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "45",
+   483
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "savage",
+  "broke",
+  "treasure",
+  "aimed"
+ ],
+ "spans": [
+  [
+   0,
+   234
+  ],
+  [
+   234,
+   262
+  ],
+  [
+   262,
+   358
+  ],
+  [
+   358,
+   483
+  ]
+ ],
+ "center": [
+  0,
+  234
+ ],
+ "quote": "Conseil and I were absorbed in the contemplation of our treasure, and I was promising myself to enrich the museum with it, when a stone, unfortunately thrown by a native, struck against and broke the precious object in Conseil’s hand.",
+ "contrast": " I would have stopped him, but his blow took effect, and broke the bracelet of amulets which encircled the arm of the savage.",
+ "previous": 0.38774794340133667,
+ "link": 2231,
+ "similarity": 0.6872,
+ "note": "邻段对照，线索「but」。跨章 2231，共词 blow, conseil, against。",
+ "ask": "结合「savage」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil和我正专注凝视宝藏，表明我们当时沉浸于对珍贵物品的欣赏与占有欲中，尚未意识到潜在危险。这一状态与后文石块意外击碎宝物形成因果：因专注而疏忽，导致损失。同时，它与Conseil随后的激烈反应形成对比——从沉醉到暴怒。原文未说明我们为何如此专注，也未解释为何未提前防范，这仍是未解之谜。",
+ "anchor": "Conseil and I were absorbed in the contemplation of our treasure, and ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 228,
+  "total_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": 1638,
+ "text": "“We can remain no longer in this boiling water,” said I to the captain.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "107",
+   71
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "boiling",
+  "remain",
+  "longer",
+  "water"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ]
+ ],
+ "center": [
+  0,
+  71
+ ],
+ "quote": "“We can remain no longer in this boiling water,” said I to the captain.",
+ "contrast": "",
+ "previous": 0.5976127982139587,
+ "link": 2245,
+ "similarity": 0.7605,
+ "note": "邻段对照。跨章 2245，向量相近，未命中共词。",
+ "ask": "结合「boiling」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是叙述者对船长的直接引语，表达当前处境极度危险，比喻“沸水”象征紧迫或毁灭性危机。说话者用“no longer”强调忍耐极限已到，暗示必须立即行动。此语与上下文中的环境压力直接关联，但未说明“沸水”具体指什么——是自然灾难、政治迫害，还是隐喻性表达？原文未解释该比喻的来源或确切语境。",
+ "anchor": "“We can remain no longer in this boiling water,” said I to the captain",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 131,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "沸水",
+  "沸水"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": 1680,
+ "text": "The Nautilus was piercing the water with its sharp spur, after having accomplished nearly ten thousand leagues in three months and a half, a distance greater than the great circle of the earth. Where were we going now, and what was reserved for the future? The Nautilus, leaving the Straits of Gibraltar, had gone far out. It returned to the surface of the waves, and our daily walks on the platform were restored to us.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "4",
+   420
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "walks",
+  "restored",
+  "reserved",
+  "gibraltar"
+ ],
+ "spans": [
+  [
+   0,
+   193
+  ],
+  [
+   193,
+   256
+  ],
+  [
+   256,
+   322
+  ],
+  [
+   322,
+   420
+  ]
+ ],
+ "center": [
+  0,
+  193
+ ],
+ "quote": "The Nautilus was piercing the water with its sharp spur, after having accomplished nearly ten thousand leagues in three months and a half, a distance greater than the great circle of the earth.",
+ "contrast": " It returned to the surface of the waves, and our daily walks on the platform were restored to us.",
+ "previous": 0.603219211101532,
+ "link": 1845,
+ "similarity": 0.8322,
+ "note": "邻段对照。跨章 1845，共词 leaving, platform, going, three。",
+ "ask": "结合「walks」，转变之前的必要条件是什么？",
+ "interpretation": "“the Nautilus was piercing the water with its sharp spur” 描述潜艇破水前行的姿态，强调其速度与力量。“after having” 表示此前已完成“近一万海里”的航行，这一距离超过地球大圆周，凸显其航行效率与突破性。两者结合，暗示潜艇在极短时间内完成超远距离移动，但未说明其动力来源或导航方式。原文未解释为何能如此快速且精准航行，亦未提及“尖刺”是否为设计特征或比喻。",
+ "anchor": "The Nautilus was piercing the water with its sharp spur, after having ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 203,
+  "total_tokens": 312,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Nautilus was piercing the water with its sharp spur",
+  "近一万海里",
+  "尖刺"
+ ]
+}

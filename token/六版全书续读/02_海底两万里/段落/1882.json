@@ -1,0 +1,56 @@
+{
+ "id": 1882,
+ "text": "“Or,” I continued, “the size of the Nautilus being 1,500 tons, and one ton holding 200 gallons, it contains 300,000 gallons of air, which, divided by 480, gives a quotient of 625. Which means to say, strictly speaking, that the air contained in the Nautilus would suffice for 625 men for twenty-four hours.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "20",
+   307
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "gallons",
+  "strictly",
+  "suffice",
+  "divided"
+ ],
+ "spans": [
+  [
+   0,
+   179
+  ],
+  [
+   179,
+   307
+  ]
+ ],
+ "center": [
+  0,
+  179
+ ],
+ "quote": "“Or,” I continued, “the size of the Nautilus being 1,500 tons, and one ton holding 200 gallons, it contains 300,000 gallons of air, which, divided by 480, gives a quotient of 625.",
+ "contrast": " Which means to say, strictly speaking, that the air contained in the Nautilus would suffice for 625 men for twenty-four hours.”",
+ "previous": 0.24753078818321228,
+ "link": 2101,
+ "similarity": 0.6823,
+ "note": "与上段关联较弱。跨章 2101，共词 hours, nautilus。",
+ "ask": "结合「gallons」，答复改变了先前哪项要求？",
+ "interpretation": "“Or,” I continued，表明作者在提供另一种计算方式或补充说明。短语“the size of the Nautilus being 1,500 tons”明示了潜艇的重量数据，作为后续空气容量计算的起点。此数据与“one ton holding 200 gallons”构成换算基础，最终推导出空气总量与人均耗氧量的关系。但原文未说明“480”代表什么单位或标准，是猜测其为人均每日耗氧量，但未明确解释。",
+ "anchor": "“Or,” I continued, “the size of the Nautilus being 1,500 tons, and one",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 217,
+  "total_tokens": 330,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

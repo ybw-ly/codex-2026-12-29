@@ -1,0 +1,54 @@
+{
+ "id": 1569,
+ "text": "“It will be that which, on a dark night, will bring the Nautilus a short distance from some European coast.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "37",
+   108
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "european",
+  "bring",
+  "short",
+  "dark"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ]
+ ],
+ "center": [
+  0,
+  108
+ ],
+ "quote": "“It will be that which, on a dark night, will bring the Nautilus a short distance from some European coast.”",
+ "contrast": "",
+ "previous": 0.40411263704299927,
+ "link": 901,
+ "similarity": 0.748,
+ "note": "邻段对照。跨章 901，共词 will, nautilus。",
+ "ask": "结合「european」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述一种自然现象将引导鹦鹉螺号在黑夜中靠近欧洲海岸。短语“it will be that which”指代前文所述的某种自然力量或现象，其作用是使船只在无光条件下被牵引至近岸。此机制依赖环境条件（如暗夜），暗示其非主动操控。但原文未说明该现象具体为何，亦未解释为何仅在欧洲海岸有效，存在未解之谜。",
+ "anchor": "“It will be that which, on a dark night, will bring the Nautilus a sho",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 142,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "it will be that which"
+ ]
+}

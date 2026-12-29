@@ -1,0 +1,66 @@
+{
+ "id": 737,
+ "text": "But this state of things was provided for. I felt myself being pushed into a little room contiguous to the wardrobe-room. My companions followed, towed along in the same way. I heard a water-tight door, furnished with stopper-plates, close upon us, and we were wrapped in profound darkness.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "21",
+   290
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "contiguous",
+  "wardrobe",
+  "towed",
+  "wrapped"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ],
+  [
+   42,
+   121
+  ],
+  [
+   121,
+   174
+  ],
+  [
+   174,
+   290
+  ]
+ ],
+ "center": [
+  174,
+  290
+ ],
+ "quote": " I heard a water-tight door, furnished with stopper-plates, close upon us, and we were wrapped in profound darkness.",
+ "contrast": "But this state of things was provided for.",
+ "previous": 0.617035448551178,
+ "link": 774,
+ "similarity": 0.7574,
+ "note": "邻段对照，线索「But」。跨章 774，共词 door, felt, heard, water。",
+ "ask": "结合「contiguous」，观察者看不到什么？",
+ "interpretation": "该短语描述门关闭时的物理状态，强调其密封性与操作方式——“water-tight”表明门具备防水功能，“stopper-plates”暗示通过插板或塞子实现密闭。门“close upon”我们，说明关闭动作迅速且直接压迫感强，与前文“被推入房间”形成空间压迫的延续。未解决的问题：为何门需如此设计？是否为紧急逃生或隔离用途？原文未说明其功能目的。",
+ "anchor": "I heard a water-tight door, furnished with stopper-plates, close upon ",
+ "offset": 175,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 181,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被推入房间"
+ ]
+}

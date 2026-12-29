@@ -1,0 +1,82 @@
+{
+ "id": 745,
+ "text": "All these wonders I saw in the space of a quarter of a mile, scarcely stopping, and following Captain Nemo, who beckoned me on by signs. Soon the nature of the soil changed; to the sandy plain succeeded an extent of slimy mud, which the Americans call “ooze,” composed of equal parts of silicious and calcareous shells. We then traveled over a plain of seaweed of wild and luxuriant vegetation. This sward was of close texture, and soft to the feet, and rivaled the softest carpet woven by the hand of man. But while verdure was spread at our feet, it did not abandon our heads. A light network of marine plants, of that inexhaustible family of seaweeds of which more than two thousand kinds are known, grew on the surface of the water. I saw long ribbons of fucus floating, some globular, others tuberous; laurenciæ and cladostephi of most delicate foliage, and some rhodomeniæ palmatæ resembling the fan of a cactus. I noticed that the green plants kept nearer the top of the sea, while the red were at a greater depth, leaving to the black or brown hydrophytes the care of forming gardens and parterres in the remote beds of the ocean.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "29",
+   1138
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "plain",
+  "plants",
+  "slimy",
+  "luxuriant"
+ ],
+ "spans": [
+  [
+   0,
+   136
+  ],
+  [
+   136,
+   319
+  ],
+  [
+   319,
+   394
+  ],
+  [
+   394,
+   506
+  ],
+  [
+   506,
+   578
+  ],
+  [
+   578,
+   736
+  ],
+  [
+   736,
+   918
+  ],
+  [
+   918,
+   1138
+  ]
+ ],
+ "center": [
+  918,
+  1138
+ ],
+ "quote": " I noticed that the green plants kept nearer the top of the sea, while the red were at a greater depth, leaving to the black or brown hydrophytes the care of forming gardens and parterres in the remote beds of the ocean.",
+ "contrast": " But while verdure was spread at our feet, it did not abandon our heads.",
+ "previous": 0.7639836072921753,
+ "link": 1340,
+ "similarity": 0.8245,
+ "note": "延续上段，线索「But」。跨章 1340，共词 carpet, succeeded, feet, soil。",
+ "ask": "结合「plain」，观察者看不到什么？",
+ "interpretation": "我注意到绿色植物更靠近海面，而红色植物则分布更深。这一观察揭示了海洋植物在垂直空间上的分布规律，暗示光合作用与水深相关。绿色植物依赖更多光照，故居浅层；红色植物适应低光环境，可深入水下。但原文未解释为何黑色或棕色植物能“形成花园与花坛”，也未说明这种分层是否受物种竞争或环境压力驱动，其生态机制尚不明确。",
+ "anchor": "I noticed that the green plants kept nearer the top of the sea, while ",
+ "offset": 919,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 386,
+  "total_tokens": 487,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "形成花园与花坛"
+ ]
+}

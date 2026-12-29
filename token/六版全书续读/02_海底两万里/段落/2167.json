@@ -1,0 +1,72 @@
+{
+ "id": 2167,
+ "text": "“And do you know,” I added, “what has been the result since men have almost entirely annihilated this useful race? That the putrified weeds have poisoned the air, and the poisoned air causes the yellow fever, that desolates these beautiful countries. Enormous vegetations are multiplied under the torrid seas, and the evil is irresistibly developed from the mouth of the Rio de la Plata to Florida. If we are to believe Toussenel, this plague is nothing to what it would be if the seas were cleared of whales and seals. Then, infested with poulps, medusæ, and cuttle-fish, they would become immense centers of infection, since their waves would not possess ‘these vast stomachs that God had charged to infest the surface of the seas.’ ”",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "22",
+   736
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "poisoned",
+  "since",
+  "seas",
+  "annihilated"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   250
+  ],
+  [
+   250,
+   398
+  ],
+  [
+   398,
+   519
+  ],
+  [
+   519,
+   736
+  ]
+ ],
+ "center": [
+  519,
+  736
+ ],
+ "quote": " Then, infested with poulps, medusæ, and cuttle-fish, they would become immense centers of infection, since their waves would not possess ‘these vast stomachs that God had charged to infest the surface of the seas.’ ”",
+ "contrast": " If we are to believe Toussenel, this plague is nothing to what it would be if the seas were cleared of whales and seals.",
+ "previous": 0.6692760586738586,
+ "link": 1919,
+ "similarity": 0.7033,
+ "note": "延续上段，线索「If」。跨章 1919，共词 useful, know。",
+ "ask": "结合「poisoned」，转变之前的必要条件是什么？",
+ "interpretation": "该短语描述若海洋失去鲸类与海豹的“净化”作用，将被章鱼、水母和乌贼等生物占据，从而成为巨大传染源。作者借“上帝赋予巨胃以污染海面”之说，暗示海洋生物的生态功能被破坏后，其污染能力将失控。此推论依赖于对海洋生态链的假设性重构，但未说明为何这些生物比鲸类更具传染性，亦未解释“巨胃”如何具体导致污染。",
+ "anchor": "Then, infested with poulps, medusæ, and cuttle-fish, they would become",
+ "offset": 520,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 290,
+  "total_tokens": 399,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "净化",
+  "上帝赋予巨胃以污染海面",
+  "巨胃"
+ ]
+}

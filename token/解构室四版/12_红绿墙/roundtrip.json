@@ -1,0 +1,21 @@
+{
+  "domain": "12_红绿墙",
+  "project": "pb32070f162254085",
+  "node": "n9fdf9f51cc194497",
+  "rev": 4,
+  "trial": "解构室 · 12_红绿墙",
+  "card": "item:aa0e22d65b9bdd71978e02ba1ec16d96",
+  "asset": "made:bb9ab6fa55f9db21152a05966c6b8069",
+  "sha": "fd448c5b0bb87e6b60a582117bba5ada3cf3d90940ada51c94c164b31d2d38b3",
+  "ops": [
+    [
+      "resize",
+      {
+        "width": 192,
+        "height": 192,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

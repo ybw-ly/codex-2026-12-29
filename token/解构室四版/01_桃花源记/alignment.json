@@ -1,0 +1,56 @@
+{
+  "key": "cbca07f8cb30b919557fe65b3e62d754d456a60cb6fba204b0881abe01f56a20",
+  "method": "本机 18237 · Qwen3 Embedding · 余弦最近句，只用于回查",
+  "links": [
+    {
+      "id": 1,
+      "match": "晋太元中，武陵人捕鱼为业。",
+      "begin": 0,
+      "score": 0.7894,
+      "mechanism": "缘溪行，忘路之远近。",
+      "at": 13,
+      "related": 2,
+      "cosine": 0.7339
+    },
+    {
+      "id": 2,
+      "match": "林尽水源，便得一山，山有小口，仿佛若有光。",
+      "begin": 0,
+      "score": 0.5815,
+      "mechanism": "其中往来种作，男女衣着，悉如外人。",
+      "at": 80,
+      "related": 1,
+      "cosine": 0.7339
+    },
+    {
+      "id": 3,
+      "match": "见渔人，乃大惊，问所从来。",
+      "begin": 0,
+      "score": 0.6589,
+      "mechanism": "自云先世避秦时乱，率妻子邑人来此绝境，不复出焉，遂与外人间隔。",
+      "at": 41,
+      "related": 4,
+      "cosine": 0.7252
+    },
+    {
+      "id": 4,
+      "match": "太守即遣人随其往，寻向所志，遂迷，不复得路。",
+      "begin": 29,
+      "score": 0.623,
+      "mechanism": "既出，得其船，便扶向路，处处志之。",
+      "at": 0,
+      "related": 2,
+      "cosine": 0.7258
+    },
+    {
+      "id": 5,
+      "match": "南阳刘子骥，高尚士也，闻之，欣然规往。",
+      "begin": 0,
+      "score": 0.7984,
+      "mechanism": "未果，寻病终。",
+      "at": 19,
+      "related": 4,
+      "cosine": 0.5627
+    }
+  ]
+}

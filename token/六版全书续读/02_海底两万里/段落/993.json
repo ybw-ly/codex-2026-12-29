@@ -1,0 +1,81 @@
+{
+ "id": 993,
+ "text": "I think that, in the excess of his joy, the Canadian, if he had not talked so much, would have killed them all. But he contented himself with a single dozen of these interesting marsupians. These animals were small. They were a species of those “kangaroo rabbits” that live habitually in the hollows of trees, and whose speed is extreme; but they are moderately fat, and furnish, at least, estimable food. We were very satisfied with the results of the hunt. Happy Ned proposed to return to this enchanting island the next day, for he wished to depopulate it of all the eatable quadrupeds. But he reckoned without his host.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "76",
+   623
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "kangaroo",
+  "moderately",
+  "enchanting",
+  "talked"
+ ],
+ "spans": [
+  [
+   0,
+   111
+  ],
+  [
+   111,
+   189
+  ],
+  [
+   189,
+   215
+  ],
+  [
+   215,
+   405
+  ],
+  [
+   405,
+   458
+  ],
+  [
+   458,
+   589
+  ],
+  [
+   589,
+   623
+  ]
+ ],
+ "center": [
+  0,
+  111
+ ],
+ "quote": "I think that, in the excess of his joy, the Canadian, if he had not talked so much, would have killed them all.",
+ "contrast": " But he contented himself with a single dozen of these interesting marsupians.",
+ "previous": 0.662814199924469,
+ "link": 1031,
+ "similarity": 0.7384,
+ "note": "延续上段，线索「if」。跨章 1031，共词 single, next, island, canadian。",
+ "ask": "结合「kangaroo」，动机来自自述还是旁观推断？",
+ "interpretation": "作者推测，若加拿大人未因兴奋而多言，他本可能因过度激动而失控。此句暗示情绪驱动行为，且“未说话”是避免后果的关键条件。该推测与后文“只取一打”形成对比，说明其克制源于理性而非冲动。但原文未解释为何“多言”会引发危险，也未说明“杀戮”是否真有发生，仅属推测。",
+ "anchor": "I think that, in the excess of his joy, the Canadian, if he had not ta",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 263,
+  "total_tokens": 355,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未说话",
+  "只取一打",
+  "多言",
+  "杀戮"
+ ]
+}

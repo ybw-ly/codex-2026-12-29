@@ -1,0 +1,67 @@
+{
+  "parts": {
+    "Skin": [
+      2266,
+      4232
+    ],
+    "Mouth": [
+      1053,
+      1696
+    ],
+    "Sclera": [
+      290,
+      528
+    ],
+    "HairBase": [
+      700,
+      1296
+    ],
+    "Hair": [
+      15082,
+      18934
+    ],
+    "Iris": [
+      240,
+      426
+    ],
+    "Highlights": [
+      197,
+      301
+    ],
+    "Brows": [
+      54,
+      64
+    ],
+    "Lashes": [
+      70,
+      76
+    ],
+    "Liner": [
+      170,
+      224
+    ]
+  },
+  "triangles": 27777,
+  "bones": 49,
+  "morphs": {
+    "Fcl_EYE_Close": 1346,
+    "Fcl_EYE_Close_R": 693,
+    "Fcl_EYE_Close_L": 696,
+    "Fcl_EYE_Joy": 908,
+    "Fcl_EYE_Surprised": 1012,
+    "Fcl_BRW_Angry": 150,
+    "Fcl_BRW_Sorrow": 114,
+    "Fcl_BRW_Joy": 114,
+    "Fcl_MTH_A": 1436,
+    "Fcl_MTH_I": 1337,
+    "Fcl_MTH_U": 1429,
+    "Fcl_MTH_E": 1523,
+    "Fcl_MTH_O": 1460,
+    "Fcl_MTH_Up": 1407,
+    "Fcl_MTH_Down": 1464,
+    "Fcl_ALL_Angry": 1497,
+    "Fcl_ALL_Joy": 2451,
+    "Fcl_ALL_Sorrow": 2233,
+    "Fcl_ALL_Surprised": 2628
+  }
+}

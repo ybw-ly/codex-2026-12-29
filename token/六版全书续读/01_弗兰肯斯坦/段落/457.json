@@ -1,0 +1,75 @@
+{
+ "id": 457,
+ "text": "“I generally rested during the day, and travelled only when I was secured by night from the view of man. One morning, however, finding that my path lay through a deep wood, I ventured to continue my journey after the sun had risen; the day, which was one of the first of spring, cheered even me by the loveliness of its sunshine and the balminess of the air. I felt emotions of gentleness and pleasure, that had long appeared dead, revive within me. Half surprised by the novelty of these sensations, I allowed myself to be borne away by them; and, forgetting my solitude and deformity, dared to be happy. Soft tears again bedewed my cheeks, and I even raised my humid eyes with thankfulness towards the blessed sun which bestowed such joy upon me.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "19",
+   748
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "secured",
+  "cheered",
+  "novelty",
+  "ventured"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ],
+  [
+   104,
+   349
+  ],
+  [
+   349,
+   358
+  ],
+  [
+   358,
+   449
+  ],
+  [
+   449,
+   605
+  ],
+  [
+   605,
+   748
+  ]
+ ],
+ "center": [
+  0,
+  104
+ ],
+ "quote": "“I generally rested during the day, and travelled only when I was secured by night from the view of man.",
+ "contrast": " One morning, however, finding that my path lay through a deep wood, I ventured to continue my journey after the sun had risen; the day, which was one of the first of spring, cheered even me by the loveliness of its sunshine and the balminess of",
+ "previous": 0.8011736273765564,
+ "link": 319,
+ "similarity": 0.8242,
+ "note": "延续上段，线索「however」。跨章 319，共词 path, pleasure, felt, eyes。",
+ "ask": "结合「secured」，观察者看不到什么？",
+ "interpretation": "该句明示作者日常作息模式：白日休憩，仅在夜间无人可见时行动，体现其对人类注视的恐惧与自我保护机制。此习惯与后文“我冒险在日出后前行”形成对比，凸显其心理转变——从谨慎回避到主动拥抱自然之美的突破。未解决的问题：为何作者在夜间行动时仍需“无人可见”？是否暗示其行动受限于特定环境或感知能力？",
+ "anchor": "“I generally rested during the day, and travelled only when I was secu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 277,
+  "total_tokens": 374,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我冒险在日出后前行",
+  "无人可见"
+ ]
+}

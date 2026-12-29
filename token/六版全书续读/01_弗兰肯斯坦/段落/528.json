@@ -1,0 +1,90 @@
+{
+ "id": 528,
+ "text": "But in Clerval I saw the image of my former self; he was inquisitive, and anxious to gain experience and instruction. The difference of manners which he observed was to him an inexhaustible source of instruction and amusement. He was also pursuing an object he had long had in view. His design was to visit India, in the belief that he had in his knowledge of its various languages, and in the views he had taken of its society, the means of materially assisting the progress of European colonisation and trade. In Britain only could he further the execution of his plan. He was for ever busy; and the only check to his enjoyments was my sorrowful and dejected mind. I tried to conceal this as much as possible, that I might not debar him from the pleasures natural to one who was entering on a new scene of life, undisturbed by any care of bitter recollection. I often refused to accompany him, alleging another engagement, that I might remain alone. I now also began to collect the materials necessary for my new creation, and this was to me like the torture of single drops of water continually falling on the head. Every thought that was devoted to it was an extreme anguish, and every word that I spoke in allusion to it caused my lips to quiver, and my heart to palpitate.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "4",
+   1278
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "instruction",
+  "inquisitive",
+  "inexhaustible",
+  "european"
+ ],
+ "spans": [
+  [
+   0,
+   117
+  ],
+  [
+   117,
+   226
+  ],
+  [
+   226,
+   282
+  ],
+  [
+   282,
+   511
+  ],
+  [
+   511,
+   571
+  ],
+  [
+   571,
+   666
+  ],
+  [
+   666,
+   861
+  ],
+  [
+   861,
+   951
+  ],
+  [
+   951,
+   1118
+  ],
+  [
+   1118,
+   1278
+  ]
+ ],
+ "center": [
+  0,
+  117
+ ],
+ "quote": "But in Clerval I saw the image of my former self; he was inquisitive, and anxious to gain experience and instruction.",
+ "contrast": " He was for ever busy; and the only check to his enjoyments was my sorrowful and dejected mind.",
+ "previous": 0.7293714880943298,
+ "link": 188,
+ "similarity": 0.8558,
+ "note": "延续上段，线索「But」。跨章 188，共词 alleging, recollection, torture, view。",
+ "ask": "结合「instruction」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在克尔维尔身上看到了自己过去的影子，此人充满求知欲，渴望积累经验与知识。这种特质使他乐于观察并从中获得乐趣，也推动他追求远赴印度的计划。作者借此对比，暗示自己曾与克尔维尔相似，但如今却因内心痛苦而压抑自我。克尔维尔的积极状态反衬出作者的沉郁，也解释了为何作者刻意回避陪伴。然而，作者为何在克尔维尔身上看到“过去的自己”，而未提及克尔维尔是否曾经历类似痛苦，仍属未解之谜。",
+ "anchor": "But in Clerval I saw the image of my former self; he was inquisitive, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 392,
+  "total_tokens": 518,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "过去的自己"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": 2178,
+ "text": "“You saw that?” said the Canadian.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "9",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   34
+  ]
+ ],
+ "center": [
+  15,
+  34
+ ],
+ "quote": " said the Canadian.",
+ "contrast": "“You saw that?”",
+ "previous": 0.3980879485607147,
+ "link": 2384,
+ "similarity": 0.7769,
+ "note": "邻段对照。跨章 2384，共词 canadian。",
+ "ask": "结合「canadian」，答复改变了先前哪项要求？",
+ "interpretation": "“said the Canadian”表明说话者身份，是对话中明确标注的叙述性插入，用于区分发言者国籍或背景，强化场景真实感。该短语与前文“你看到那了吗？”构成完整对话单位，暗示加拿大人正在回应某视觉事件。但原文未说明“那”指何物，也未交代听者反应，故“那”具体所指仍属未解细节。",
+ "anchor": "said the Canadian.",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 112,
+  "total_tokens": 203,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你看到那了吗？"
+ ]
+}

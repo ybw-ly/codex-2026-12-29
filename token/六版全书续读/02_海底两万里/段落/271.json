@@ -1,0 +1,62 @@
+{
+ "id": 271,
+ "text": "“The frigate?” replied Conseil, turning on his back. “I think that master had better not count too much on her.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "18",
+   112
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "count",
+  "turning",
+  "better",
+  "frigate"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   52
+  ],
+  [
+   52,
+   112
+  ]
+ ],
+ "center": [
+  14,
+  52
+ ],
+ "quote": " replied Conseil, turning on his back.",
+ "contrast": " “I think that master had better not count too much on her.”",
+ "previous": 0.6620451807975769,
+ "link": 905,
+ "similarity": 0.7508,
+ "note": "延续上段。跨章 905，共词 master, conseil。",
+ "ask": "结合「count」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil以背对答，暗示他对“护卫舰”一事持怀疑态度，动作与语调共同强化其不信任感。此姿态非单纯回避，而是表达轻蔑或不屑，与后文“master had better not count too much on her”形成语义呼应。动作与言语结合，凸显其判断的坚定性。但原文未说明他为何如此反应，也未交代“master”是否真依赖该舰，此因果关系尚待澄清。",
+ "anchor": "replied Conseil, turning on his back.",
+ "offset": 15,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 137,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "护卫舰"
+ ]
+}

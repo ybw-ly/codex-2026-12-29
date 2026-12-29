@@ -1,0 +1,62 @@
+{
+ "id": 1707,
+ "text": "At a few minutes to nine, I put my ear to the captain’s door. No noise. I left my room and returned to the saloon, which was half in obscurity, but deserted.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "31",
+   157
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "obscurity",
+  "deserted",
+  "nine",
+  "noise"
+ ],
+ "spans": [
+  [
+   0,
+   61
+  ],
+  [
+   61,
+   71
+  ],
+  [
+   71,
+   157
+  ]
+ ],
+ "center": [
+  0,
+  61
+ ],
+ "quote": "At a few minutes to nine, I put my ear to the captain’s door.",
+ "contrast": " I left my room and returned to the saloon, which was half in obscurity, but deserted.",
+ "previous": 0.6779576539993286,
+ "link": 2043,
+ "similarity": 0.7544,
+ "note": "延续上段，线索「but」。跨章 2043，共词 noise, minutes, returned, left。",
+ "ask": "结合「obscurity」，观察者看不到什么？",
+ "interpretation": "在九点前几分钟，我贴耳倾听船长房门，表明我刻意确认内部动静，暗示对船长状态的关切或潜伏的不安。此动作与后文“无声音”形成因果，强化环境静谧与潜在危险的张力。但未说明我为何此时行动，也未交代是否曾怀疑船长，这些动机仍悬而未决。",
+ "anchor": "At a few minutes to nine, I put my ear to the captain’s door.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 158,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无声音"
+ ]
+}

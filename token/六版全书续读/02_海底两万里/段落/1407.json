@@ -1,0 +1,54 @@
+{
+ "id": 1407,
+ "text": "The 9th of February, the Nautilus floated in the broadest part of the Red Sea, which is comprised between Souakin, on the west coast, and Koomfidah, on the east coast, with a diameter of ninety miles.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "30",
+   200
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "comprised",
+  "ninety",
+  "coast",
+  "diameter"
+ ],
+ "spans": [
+  [
+   0,
+   200
+  ]
+ ],
+ "center": [
+  0,
+  200
+ ],
+ "quote": "The 9th of February, the Nautilus floated in the broadest part of the Red Sea, which is comprised between Souakin, on the west coast, and Koomfidah, on the east coast, with a diameter of ninety miles.",
+ "contrast": "",
+ "previous": 0.41525423526763916,
+ "link": 797,
+ "similarity": 0.6896,
+ "note": "邻段对照。跨章 797，共词 west, february, part, miles。",
+ "ask": "结合「comprised」，转变之前的必要条件是什么？",
+ "interpretation": "二月九日，鹦鹉螺号航行于红海最宽处，该区域西起苏阿金，东至库姆菲达，直径约九十里。此句明示时间、船名与地理范围，强调“最宽部分”以突出航行环境的开阔性。未说明为何选择此处，亦未交代该区域的航行目的或潜在风险，属原文未解之点。",
+ "anchor": "The 9th of February, the Nautilus floated in the broadest part of the ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 170,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最宽部分"
+ ]
+}

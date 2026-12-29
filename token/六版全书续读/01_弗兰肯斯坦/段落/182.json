@@ -1,0 +1,70 @@
+{
+ "id": 182,
+ "text": "“I must say also a few words to you, my dear cousin, of little darling William. I wish you could see him; he is very tall of his age, with sweet laughing blue eyes, dark eyelashes, and curling hair. When he smiles, two little dimples appear on each cheek, which are rosy with health. He has already had one or two little wives, but Louisa Biron is his favourite, a pretty little girl of five years of age.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "10",
+   405
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "little",
+  "laughing",
+  "curling",
+  "tall"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   198
+  ],
+  [
+   198,
+   283
+  ],
+  [
+   283,
+   405
+  ]
+ ],
+ "center": [
+  283,
+  405
+ ],
+ "quote": " He has already had one or two little wives, but Louisa Biron is his favourite, a pretty little girl of five years of age.",
+ "contrast": "“I must say also a few words to you, my dear cousin, of little darling William.",
+ "previous": 0.5346131920814514,
+ "link": 215,
+ "similarity": 0.6557,
+ "note": "邻段对照，线索「but」。跨章 215，共词 little, william, words, dear。",
+ "ask": "结合「little」，观察者看不到什么？",
+ "interpretation": "该句明示威廉已与数名幼女有过“婚姻”关系，但Louisa Biron是他最钟爱者。此“小妻子”非正式婚姻，实为当时社会对幼童婚配的模糊称谓，暗示作者对这种习俗的隐含批判。Louisa五岁，与威廉年龄差距悬殊，凸显其“小”之意味。原文未解释为何“小妻子”数量仅“一或两个”，亦未说明作者对“最钟爱”是否持正面或中立态度。",
+ "anchor": "He has already had one or two little wives, but Louisa Biron is his fa",
+ "offset": 284,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 217,
+  "total_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "婚姻",
+  "小妻子",
+  "小妻子",
+  "一或两个",
+  "最钟爱"
+ ]
+}

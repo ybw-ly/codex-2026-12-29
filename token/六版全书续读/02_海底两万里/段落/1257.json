@@ -1,0 +1,67 @@
+{
+ "id": 1257,
+ "text": "“Well, the thing is easy. Though if we see the fisheries, we shall not see the fishermen. The annual exportation has not yet begun. Never mind, I will give orders to make for the Gulf of Manaar, where we shall arrive in the night.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "8",
+   231
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "fisheries",
+  "manaar",
+  "annual",
+  "exportation"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   89
+  ],
+  [
+   89,
+   131
+  ],
+  [
+   131,
+   231
+  ]
+ ],
+ "center": [
+  131,
+  231
+ ],
+ "quote": " Never mind, I will give orders to make for the Gulf of Manaar, where we shall arrive in the night.”",
+ "contrast": " Though if we see the fisheries, we shall not see the fishermen.",
+ "previous": 0.4644336402416229,
+ "link": 1329,
+ "similarity": 0.7395,
+ "note": "邻段对照，线索「if」。跨章 1329，共词 will。",
+ "ask": "结合「fisheries」，行动改变了谁的处境？",
+ "interpretation": "“Never mind”表明说话人对前文所述渔业或渔民问题不以为意，转而聚焦行动指令。他决定下令驶向马纳尔湾，暗示该地是当前任务的核心目标，可能因安全、补给或战略原因。此句连接了“未见渔民”与“即将启程”的行动，显示其优先处理航行而非观察。未解决的问题：为何选择马纳尔湾？是否有预设风险或情报支持此决定？",
+ "anchor": "Never mind, I will give orders to make for the Gulf of Manaar, where w",
+ "offset": 132,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 172,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未见渔民",
+  "即将启程"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": 1173,
+ "text": "“Come then.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "21",
+   12
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "come"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“Come then.”",
+ "contrast": "",
+ "previous": 0.6364345550537109,
+ "link": 1317,
+ "similarity": 0.7276,
+ "note": "邻段对照。跨章 1317，向量相近，未命中共词。",
+ "ask": "结合「come」，行动改变了谁的处境？",
+ "interpretation": "“Come then.” 是一个简洁的指令性短语，明示说话者在召唤对方行动，语气带点急促或不容推辞。它与上下文中的角色互动相关，暗示对话者正被要求立即响应。该短语无修饰，无情感色彩，仅传达行动指令，与其他细节（如角色身份或情境）无直接因果联系。未解决的问题：为何说话者如此急切？是否隐含威胁或紧迫情境？",
+ "anchor": "“Come then.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 108,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

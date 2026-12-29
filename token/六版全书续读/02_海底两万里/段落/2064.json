@@ -1,0 +1,95 @@
+{
+ "id": 2064,
+ "text": "We were in open sea; but at a distance of about ten yards, on either side of the Nautilus, rose a dazzling wall of ice. Above and beneath the same wall: above, because the lower surface of the iceberg stretched over us like an immense ceiling: beneath, because the overturned block, having slid by degrees, had found a resting-place on the lateral walls, which kept it in that position. The Nautilus was really imprisoned in a perfect tunnel of ice more than twenty yards in breadth, filled with quiet water. It was easy to get out of it by going either forward or backward, and then make a free passage under the iceberg, some hundreds of yards deeper. The luminous ceiling had been extinguished, but the saloon was still resplendent with intense light. It was the powerful reflection from the glass partition sent violently back to the sheets of the lantern. I cannot describe the effect of the voltaic rays upon the great blocks so capriciously cut; upon every angle, every ridge, every facet, was thrown a different light, according to the nature of the veins running through the ice; a dazzling mine of gems, particularly of sapphires, their blue rays crossing with the green of the emerald. Here and there were opal shades of wonderful softness, running through bright spots like diamonds of fire, the brilliancy of which the eye could not bear. The power of the lantern seemed increased a hundredfold, like a lamp through the lenticular plates of a first-class lighthouse.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "34",
+   1479
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "dazzling",
+  "ceiling",
+  "wall",
+  "running"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   364
+  ],
+  [
+   364,
+   386
+  ],
+  [
+   386,
+   508
+  ],
+  [
+   508,
+   653
+  ],
+  [
+   653,
+   754
+  ],
+  [
+   754,
+   860
+  ],
+  [
+   860,
+   1105
+  ],
+  [
+   1105,
+   1196
+  ],
+  [
+   1196,
+   1351
+  ],
+  [
+   1351,
+   1479
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "We were in open sea; but at a distance of about ten yards, on either side of the Nautilus, rose a dazzling wall of ice.",
+ "contrast": " The power of the lantern seemed increased a hundredfold, like a lamp through the lenticular plates of a first-class lighthouse.",
+ "previous": 0.5579164028167725,
+ "link": 1845,
+ "similarity": 0.8336,
+ "note": "邻段对照，线索「but」。跨章 1845，共词 lantern, beneath, yards, above。",
+ "ask": "结合「dazzling」，观察者看不到什么？",
+ "interpretation": "我们身处开阔海域，但左右各约十码处，冰山如墙耸立。此句明示环境突变：看似自由的海面，实已被冰墙围困。冰墙结构由冰山倒伏后倚靠侧壁形成，构成封闭隧道。该短语为后续“被困”与“光效奇观”铺垫，暗示空间受限与视觉颠覆。未解问题：为何冰墙仅十码外即形成完整隧道？是否因冰山特殊形态或水流作用？",
+ "anchor": "We were in open sea; but at a distance of about ten yards, on either s",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 430,
+  "total_tokens": 543,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被困",
+  "光效奇观"
+ ]
+}

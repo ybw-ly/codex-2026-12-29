@@ -1,0 +1,58 @@
+{
+ "id": 2086,
+ "text": "“I should think so, sir. It is your own book you are reading.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "56",
+   62
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "reading",
+  "book",
+  "think"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   62
+  ]
+ ],
+ "center": [
+  24,
+  62
+ ],
+ "quote": " It is your own book you are reading.”",
+ "contrast": "“I should think so, sir.",
+ "previous": 0.5366241931915283,
+ "link": 2028,
+ "similarity": 0.6741,
+ "note": "邻段对照。跨章 2028，向量相近，未命中共词。",
+ "ask": "结合「reading」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是对方对“我应该这么想，先生”这一判断的补充，强调读者正在阅读的是自己写的书，暗示其内容或立场具有自我指涉性。该短语通过“your own”强化归属感，与“sir”形成礼貌中的反讽张力。但原文未说明“书”的具体内容或读者为何会读它，也未解释“我应该这么想”是否基于事实或主观推断。",
+ "anchor": "It is your own book you are reading.”",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 125,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我应该这么想，先生",
+  "我应该这么想"
+ ]
+}

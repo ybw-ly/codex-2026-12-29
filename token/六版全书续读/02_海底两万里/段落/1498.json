@@ -1,0 +1,56 @@
+{
+ "id": 1498,
+ "text": "The latter came now and then to the surface to breathe. Its wound had not weakened it, for it shot onward with great rapidity.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "36",
+   126
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "weakened",
+  "onward",
+  "latter",
+  "wound"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   126
+  ]
+ ],
+ "center": [
+  55,
+  126
+ ],
+ "quote": " Its wound had not weakened it, for it shot onward with great rapidity.",
+ "contrast": "The latter came now and then to the surface to breathe.",
+ "previous": 0.5639902353286743,
+ "link": 188,
+ "similarity": 0.7484,
+ "note": "邻段对照。跨章 188，共词 rapidity。",
+ "ask": "结合「weakened」，行动改变了谁的处境？",
+ "interpretation": "该句说明生物虽有伤口，却未影响其行动能力，反而以极快速度前进。伤口与行动力之间形成反差，暗示其生命力顽强或伤势非致命。\"shot onward with great rapidity\" 作为结果补足了前半句，构成因果关系。但原文未解释伤口具体位置或为何未致其衰弱，亦未说明其运动方式是否受环境影响。",
+ "anchor": "Its wound had not weakened it, for it shot onward with great rapidity.",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 144,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,160 @@
+{
+  "frames": 496,
+  "rate": 16,
+  "voice": 1,
+  "bed": 0.43,
+  "clips": [
+    {
+      "start": 0,
+      "end": 129,
+      "gain": 1.0,
+      "lift": 0
+    },
+    {
+      "start": 129,
+      "end": 318,
+      "gain": 1.07,
+      "lift": 0
+    },
+    {
+      "start": 318,
+      "end": 410,
+      "gain": 1.0,
+      "lift": 0
+    },
+    {
+      "start": 410,
+      "end": 449,
+      "gain": 1.0,
+      "lift": 0
+    },
+    {
+      "start": 449,
+      "end": 471,
+      "gain": 1.0,
+      "lift": 0
+    },
+    {
+      "start": 471,
+      "end": 496,
+      "gain": 1.0,
+      "lift": 0
+    }
+  ],
+  "transitions": [
+    {
+      "at": 129,
+      "width": 3,
+      "amount": 0.72,
+      "tone": 255,
+      "score": 94.41
+    },
+    {
+      "at": 318,
+      "width": 3,
+      "amount": 0.35,
+      "tone": 255,
+      "score": 44.25
+    },
+    {
+      "at": 410,
+      "width": 3,
+      "amount": 0.35,
+      "tone": 255,
+      "score": 78.78
+    },
+    {
+      "at": 449,
+      "width": 3,
+      "amount": 0.35,
+      "tone": 255,
+      "score": 32.87
+    },
+    {
+      "at": 471,
+      "width": 3,
+      "amount": 0.35,
+      "tone": 255,
+      "score": 32.38
+    }
+  ],
+  "keep": [
+    [
+      0,
+      7.5
+    ]
+  ],
+  "band": [
+    90,
+    366,
+    675,
+    426
+  ],
+  "insert": null,
+  "cleanBand": true,
+  "captions": [
+    {
+      "start": 1.39,
+      "end": 3.91,
+      "text": "欢迎使用百度网盘同步空间"
+    },
+    {
+      "start": 3.91,
+      "end": 7.41,
+      "text": "一起来体验文件多端同步效率神器吧"
+    },
+    {
+      "start": 8.21,
+      "end": 10.31,
+      "text": "首先进行初始化设置"
+    },
+    {
+      "start": 10.71,
+      "end": 12.83,
+      "text": "在百度网盘Windows客户端内"
+    },
+    {
+      "start": 12.83,
+      "end": 14.65,
+      "text": "点击进入同步空间"
+    },
+    {
+      "start": 15.13,
+      "end": 17.41,
+      "text": "设置电脑本地同步目录"
+    },
+    {
+      "start": 18.63,
+      "end": 19.65,
+      "text": "设置完成后"
+    },
+    {
+      "start": 19.65,
+      "end": 22.41,
+      "text": "将在您的桌面创建快捷方式"
+    },
+    {
+      "start": 22.41,
+      "end": 24.91,
+      "text": "在百度网盘Mac客户端内"
+    },
+    {
+      "start": 24.91,
+      "end": 26.79,
+      "text": "点击进入同步空间"
+    },
+    {
+      "start": 26.79,
+      "end": 28.25,
+      "text": "选择一个文件夹"
+    },
+    {
+      "start": 28.25,
+      "end": 30.87,
+      "text": "设置为电脑本地同步目录"
+    }
+  ],
+  "fontSize": 22,
+  "color": "#a4ffea",
+  "burn": true
+}

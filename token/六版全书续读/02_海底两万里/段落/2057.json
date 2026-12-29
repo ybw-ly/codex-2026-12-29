@@ -1,0 +1,52 @@
+{
+ "id": 2057,
+ "text": "“But can we not get the Nautilus off by emptying its reservoirs, that it may regain its equilibrium?”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "27",
+   101
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "emptying",
+  "regain",
+  "equilibrium",
+  "reservoirs"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "“But can we not get the Nautilus off by emptying its reservoirs, that it may regain its equilibrium?”",
+ "contrast": "",
+ "previous": 0.446220725774765,
+ "link": 570,
+ "similarity": 0.7066,
+ "note": "邻段对照，线索「But」。跨章 570，共词 reservoirs, nautilus。",
+ "ask": "结合「emptying」，转变之前的必要条件是什么？",
+ "interpretation": "该短语提出一个具体方案：通过排空潜艇的储水舱使其恢复平衡。这暗示潜艇因吸水而下沉，排空可使其上浮，属于物理原理的直接应用。但原文未说明储水舱是否真的能被快速排空，也未验证此操作是否安全或可行，因此存在技术实现的不确定性。",
+ "anchor": "“But can we not get the Nautilus off by emptying its reservoirs, that ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 76,
+  "prompt_tokens": 142,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,64 @@
+{
+ "id": 1297,
+ "text": "“What does one risk in such a calling?” said Ned Land. “The swallowing of some mouthfuls of sea-water?”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "48",
+   103
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "mouthfuls",
+  "calling",
+  "swallowing",
+  "risk"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   54
+  ],
+  [
+   54,
+   103
+  ]
+ ],
+ "center": [
+  0,
+  39
+ ],
+ "quote": "“What does one risk in such a calling?”",
+ "contrast": " said Ned Land.",
+ "previous": 0.4086263179779053,
+ "link": 726,
+ "similarity": 0.7868,
+ "note": "邻段对照。跨章 726，共词 risk。",
+ "ask": "结合「mouthfuls」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是内德·兰德对“从事这种职业”所冒风险的质疑，他以轻蔑口吻将风险归结为“吞下几口海水”，暗示他认为潜水或深海活动并无真正危险。此短语作为设问，引出后文的反讽式回应，凸显角色对职业危险的轻视。但原文未解释“这种职业”具体指什么，也未说明为何兰德如此评价，这使读者无法判断其态度是真实无知还是刻意嘲讽。",
+ "anchor": "“What does one risk in such a calling?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 135,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "从事这种职业",
+  "吞下几口海水",
+  "这种职业"
+ ]
+}

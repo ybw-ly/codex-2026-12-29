@@ -1,0 +1,52 @@
+{
+ "id": 2257,
+ "text": "This reception was not encouraging; but I was determined to hear and answer everything.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "22",
+   87
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "determined",
+  "reception",
+  "encouraging",
+  "hear"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "This reception was not encouraging; but I was determined to hear and answer everything.",
+ "contrast": "",
+ "previous": 0.41239553689956665,
+ "link": 1168,
+ "similarity": 0.6324,
+ "note": "邻段对照，线索「but」。跨章 1168，共词 answer。",
+ "ask": "结合「determined」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示作者面对冷淡回应仍坚持倾听并回应，体现其意志力。\"not encouraging\"指现场氛围消极，与\"was determined\"形成转折，凸显其主动应对态度。但原文未说明“everything”具体指何内容，亦未交代为何如此坚定，此为未解之点。",
+ "anchor": "This reception was not encouraging; but I was determined to hear and a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 70,
+  "prompt_tokens": 130,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

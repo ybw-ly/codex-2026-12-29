@@ -1,0 +1,100 @@
+{
+ "id": 133,
+ "text": "As I applied so closely, it may be easily conceived that my progress was rapid. My ardour was indeed the astonishment of the students, and my proficiency that of the masters. Professor Krempe often asked me, with a sly smile, how Cornelius Agrippa went on? whilst M. Waldman expressed the most heartfelt exultation in my progress. Two years passed in this manner, during which I paid no visit to Geneva, but was engaged, heart and soul, in the pursuit of some discoveries, which I hoped to make. None but those who have experienced them can conceive of the enticements of science. In other studies you go as far as others have gone before you, and there is nothing more to know; but in a scientific pursuit there is continual food for discovery and wonder. A mind of moderate capacity, which closely pursues one study, must infallibly arrive at great proficiency in that study; and I, who continually sought the attainment of one object of pursuit, and was solely wrapt up in this, improved so rapidly that, at the end of two years, I made some discoveries in the improvement of some chemical instruments which procured me great esteem and admiration at the university. When I had arrived at this point, and had become as well acquainted with the theory and practice of natural philosophy as depended on the lessons of any of the professors at Ingolstadt, my residence there being no longer conducive to my improvement, I thought of returning to my friends and my native town, when an incident happened that protracted my stay.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "3",
+   1527
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "pursuit",
+  "improvement",
+  "closely",
+  "proficiency"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   174
+  ],
+  [
+   174,
+   256
+  ],
+  [
+   256,
+   266
+  ],
+  [
+   266,
+   330
+  ],
+  [
+   330,
+   495
+  ],
+  [
+   495,
+   580
+  ],
+  [
+   580,
+   756
+  ],
+  [
+   756,
+   1001
+  ],
+  [
+   1001,
+   1169
+  ],
+  [
+   1169,
+   1414
+  ],
+  [
+   1414,
+   1527
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "As I applied so closely, it may be easily conceived that my progress was rapid.",
+ "contrast": " Two years passed in this manner, during which I paid no visit to Geneva, but was engaged, heart and soul, in the pursuit of some discoveries, which I hoped to make.",
+ "previous": 0.7754329442977905,
+ "link": 128,
+ "similarity": 0.796,
+ "note": "延续上段，线索「but」。跨章 128，共词 cornelius, agrippa, paid, great。",
+ "ask": "结合「pursuit」，转变之前的必要条件是什么？",
+ "interpretation": "作者强调自己专注投入的程度，由此自然推导出进步迅速。这一表述与后文“教授的惊讶”“两年内掌握化学仪器改进”形成因果支撑，凸显其专注带来的成果。但原文未解释为何“如此专注”——是内在驱动力，还是外部压力？此点未明示，属推测。",
+ "anchor": "As I applied so closely, it may be easily conceived that my progress w",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 72,
+  "prompt_tokens": 434,
+  "total_tokens": 506,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "教授的惊讶",
+  "两年内掌握化学仪器改进",
+  "如此专注"
+ ]
+}

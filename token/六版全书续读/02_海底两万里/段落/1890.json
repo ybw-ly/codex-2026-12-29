@@ -1,0 +1,70 @@
+{
+ "id": 1890,
+ "text": "“Ah!” exclaimed Ned Land, “if I was on board a whaler now, such a meeting would give me pleasure. It is one of large size. See with what strength its blow-holes throw up columns of air and steam! Confound it, why am I bound to these steel plates?”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "28",
+   247
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "columns",
+  "confound",
+  "whaler",
+  "meeting"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   97
+  ],
+  [
+   97,
+   122
+  ],
+  [
+   122,
+   195
+  ],
+  [
+   195,
+   247
+  ]
+ ],
+ "center": [
+  5,
+  97
+ ],
+ "quote": " exclaimed Ned Land, “if I was on board a whaler now, such a meeting would give me pleasure.",
+ "contrast": " See with what strength its blow-holes throw up columns of air and steam!",
+ "previous": 0.5994659662246704,
+ "link": 992,
+ "similarity": 0.7992,
+ "note": "邻段对照，线索「if」。跨章 992，共词 board, land。",
+ "ask": "结合「columns」，观察者看不到什么？",
+ "interpretation": "尼德·兰感叹若此刻身处捕鲸船，目睹这庞然巨物喷出的水柱与蒸汽，会令他愉悦。此语明示他渴望参与捕鲸活动，暗含对自由行动的渴望。他将眼前巨兽与捕鲸船的遭遇联想，凸显其航海经验与猎鲸本能。但原文未解释为何他“被束缚于钢铁甲板”，此矛盾尚未解决。",
+ "anchor": "exclaimed Ned Land, “if I was on board a whaler now, such a meeting wo",
+ "offset": 6,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 183,
+  "total_tokens": 275,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被束缚于钢铁甲板"
+ ]
+}

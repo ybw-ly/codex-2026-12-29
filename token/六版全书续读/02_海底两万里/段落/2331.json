@@ -1,0 +1,71 @@
+{
+ "id": 2331,
+ "text": "“Strike, mad vessel! Shower your useless shot! And then, you will not escape the spur of the Nautilus. But it is not here that you shall perish! I would not have your ruins mingle with those of the Avenger!”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "34",
+   207
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "shower",
+  "ruins",
+  "avenger",
+  "mingle"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   46
+  ],
+  [
+   46,
+   102
+  ],
+  [
+   102,
+   144
+  ],
+  [
+   144,
+   207
+  ]
+ ],
+ "center": [
+  46,
+  102
+ ],
+ "quote": " And then, you will not escape the spur of the Nautilus.",
+ "contrast": " But it is not here that you shall perish!",
+ "previous": 0.6953791379928589,
+ "link": 2406,
+ "similarity": 0.7569,
+ "note": "延续上段，线索「But」。跨章 2406，共词 vessel, nautilus。",
+ "ask": "结合「shower」，转变之前的必要条件是什么？",
+ "interpretation": "这句话明确宣告潜艇“鹦鹉螺号”即将发动致命攻击，强调其武器的不可逃避性。“spur”在此处为比喻，指代其尖锐、迅疾的攻击手段，暗示攻击将如刺击般精准而致命。前文“Strike, mad vessel!”与后文“you will not escape”形成递进，强化威胁语气。但原文未说明“spur”具体指何种武器或攻击方式，亦未解释为何“不在此处毁灭”，留下技术与战术意图的未解之问。",
+ "anchor": "And then, you will not escape the spur of the Nautilus.",
+ "offset": 47,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 164,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "不在此处毁灭"
+ ]
+}

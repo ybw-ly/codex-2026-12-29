@@ -1,0 +1,52 @@
+{
+ "id": 618,
+ "text": "I went to the central staircase which opened on to the platform, clambered up the iron steps, and found myself on the upper part of the Nautilus.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "10",
+   145
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "clambered",
+  "central",
+  "staircase",
+  "steps"
+ ],
+ "spans": [
+  [
+   0,
+   145
+  ]
+ ],
+ "center": [
+  0,
+  145
+ ],
+ "quote": "I went to the central staircase which opened on to the platform, clambered up the iron steps, and found myself on the upper part of the Nautilus.",
+ "contrast": "",
+ "previous": 0.36335355043411255,
+ "link": 660,
+ "similarity": 0.7466,
+ "note": "与上段关联较弱。跨章 660，共词 central, staircase, steps, platform。",
+ "ask": "结合「clambered」，行动改变了谁的处境？",
+ "interpretation": "作者描述自己前往中央楼梯，该楼梯通向平台，随后攀爬铁梯抵达鹦鹉螺号上层。此动作序列体现空间转换，强调“central staircase”作为垂直通道的功能，与“platform”形成层级关系。动作“clambered”暗示攀登的费力性，暗示环境非日常。未说明为何选择此路径，亦未解释上层用途。",
+ "anchor": "I went to the central staircase which opened on to the platform, clamb",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 148,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

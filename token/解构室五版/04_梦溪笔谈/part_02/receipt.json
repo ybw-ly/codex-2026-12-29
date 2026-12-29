@@ -1,0 +1,21 @@
+{
+  "source": "reading.json",
+  "source_sha": "2cb81de4ff118256c17c67119710e737084a3b7d9070f034a9b508503ae8345e",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 04_梦溪笔谈2",
+    "id": "made:1e3b50f9676159c574e26ee4b11e5133",
+    "version": "9d032badf9693ce4"
+  },
+  "output": "forward.txt",
+  "sha": "2cb81de4ff118256c17c67119710e737084a3b7d9070f034a9b508503ae8345e"
+}

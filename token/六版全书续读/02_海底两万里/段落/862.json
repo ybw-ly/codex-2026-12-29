@@ -1,0 +1,56 @@
+{
+ "id": 862,
+ "text": "Captain Nemo showed me a tin-plate box, stamped with the French arms, and corroded by the salt water. He opened it, and I saw a bundle of papers, yellow but still readable.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "55",
+   172
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "stamped",
+  "papers",
+  "corroded",
+  "bundle"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   172
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "Captain Nemo showed me a tin-plate box, stamped with the French arms, and corroded by the salt water.",
+ "contrast": " He opened it, and I saw a bundle of papers, yellow but still readable.",
+ "previous": 0.47967544198036194,
+ "link": 1600,
+ "similarity": 0.7402,
+ "note": "邻段对照，线索「but」。跨章 1600，共词 plate, nemo。",
+ "ask": "结合「stamped」，观察者看不到什么？",
+ "interpretation": "尼莫船长展示了一个铁皮盒，盒上印有法国国徽，表明其来源或历史与法国相关。盒体因海水腐蚀而受损，暗示长期置于海洋环境中，可能经历战乱或流亡。盒内文件虽泛黄但可读，说明其保存状态尚可，内容或具重要性。未说明盒内文件为何物，也未解释为何尼莫船长特意展示此物，其象征意义或用途仍待厘清。",
+ "anchor": "Captain Nemo showed me a tin-plate box, stamped with the French arms, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 160,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

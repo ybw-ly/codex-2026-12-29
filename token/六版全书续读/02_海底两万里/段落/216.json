@@ -1,0 +1,62 @@
+{
+ "id": 216,
+ "text": "Three hurrahs greeted this order. The time for the struggle had arrived. Some moments after, the two funnels of the frigate vomited torrents of black smoke, and the bridge quaked under the trembling of the boilers.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "41",
+   214
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "vomited",
+  "boilers",
+  "funnels",
+  "trembling"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ],
+  [
+   33,
+   72
+  ],
+  [
+   72,
+   214
+  ]
+ ],
+ "center": [
+  72,
+  214
+ ],
+ "quote": " Some moments after, the two funnels of the frigate vomited torrents of black smoke, and the bridge quaked under the trembling of the boilers.",
+ "contrast": "Three hurrahs greeted this order.",
+ "previous": 0.5382620692253113,
+ "link": 2278,
+ "similarity": 0.7275,
+ "note": "邻段对照。跨章 2278，向量相近，未命中共词。",
+ "ask": "结合「vomited」，转变之前的必要条件是什么？",
+ "interpretation": "“Some moments after”表明动作紧随前文“三声欢呼”之后，暗示情绪高涨后迅速转入行动。“vomited torrents of”以拟人化手法强调烟囱喷出浓烟的猛烈与不可控，凸显舰船即将开火或加速的紧迫感。此短语与“bridge quaked”形成因果关联——烟雾喷发引发震动，暗示引擎或锅炉压力剧增。未解问题：为何“vomited”被用于描述烟囱？是否隐含对舰船状态的负面预示？",
+ "anchor": "Some moments after, the two funnels of the frigate vomited torrents of",
+ "offset": 73,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 163,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "三声欢呼"
+ ]
+}

@@ -1,0 +1,38 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>工作台 · 导航试验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f2;color:#172f30;font:15px/1.65 "Microsoft Yahei",sans-serif}button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #cdd6d3;border-radius:7px;padding:8px 14px;background:white}button:hover,select:hover{border-color:#098170;background:#eaf6ef;color:#123}button:focus-visible,select:focus-visible{outline:3px solid #c27a34}header,footer,.row{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header{background:#163838;color:white;padding:14px 3vw}header button,header select{background:#234646;border-color:#507070;color:white}option{color:#123;background:white}b{font-size:17px}.grow{flex:1}aside{background:#ebece6;padding:32px 16px;min-height:calc(100vh - 74px)}aside button,nav button{display:block;text-align:left;width:100%;background:none;border-color:transparent;margin:4px 0}button.on{background:white;font-weight:bold;color:#056857}main{display:grid;grid-template-columns:196px 1fr}article{width:min(100%,1120px);margin:auto;padding:32px 4vw;align-self:start;margin-top:0}small,.muted,footer{color:#526963;font-size:14px}small{letter-spacing:1px}h1{font-size:31px;margin:22px 0 4px}h2{font-size:20px;margin:6px 0 12px}p{margin:6px 0 20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0}section{border:1px solid #dce1da;border-radius:12px;background:white;padding:24px;overflow-wrap:anywhere}section.pick{border:2px solid #067561;padding:23px}.primary{background:#066c5c;color:white;border-color:#066c5c}footer{padding:18px 0;border-top:1px solid #d8ded9;margin-top:26px}svg{width:100%;display:block;margin-bottom:17px;border-radius:6px}.band{border-left:4px solid #b67831;padding:12px 16px;background:#fcf1dc;margin:18px 0}nav{display:flex;flex-wrap:wrap;border-bottom:1px solid #d8ded9;margin:14px 0}nav button{width:auto}summary{cursor:pointer}details{margin:16px 0}.tag{color:#096959;background:#dbefe4;padding:4px 10px;border-radius:5px}aside small{padding-left:12px}button:disabled{opacity:.6;cursor:default}@media(max-width:800px){main,.grid{grid-template-columns:1fr}aside{min-height:auto;padding:6px}aside button{display:inline-block;width:auto}aside small{display:none}header{gap:6px}button,select{padding:7px 9px}article{padding:16px}h1{font-size:25px}}
+</style><div id="app"></div><script>
+const names=['写作','工坊','检索'], data=[['听潮书','第一章 · 渡口','参考图','写作画布','雾中渡口','潮汐码头','插入引用'],['沿岸小镇','西岸 · 场景','场景件','三维工坊','石拱桥','木栈桥','放入场景'],['海岸研究','专题 · 水文','文献','项目书库','潮汐观测笔记','港湾测绘手册','加入专题']]
+const pages=['工作区','资源库','流程','任务','成果']
+let sceneIndex=0,tab=1,full=true,historyStack=[],issue=0
+const fresh=()=>({sel:0,state:0,num:0,writes:0,rev:1,events:[],result:''})
+const states=data.map(fresh)
+function jump(n){if(tab!==n){historyStack.push(tab);tab=n}render()}
+function btn(t,code,c=''){return '<button class="'+c+'" onclick="'+code+'">'+t+'</button>'}
+function act(a){
+ const s=states[sceneIndex],d=data[sceneIndex]
+ if(a==='try'&&!s.state){s.num++;s.item=d[4+s.sel];s.base=s.rev;s.state=issue===1?1:2;s.events.push(s.state===1?'工具离线 · 尚未写入':'试用副本已生成');if(issue===2)s.rev++;s.lost=issue===3;issue=0}
+ else if(a==='retry'&&s.state===1){s.state=2;s.events.push('原单恢复 · 试用副本已生成')}
+ else if(a==='refresh'&&s.state===2){s.base=s.rev;s.events.push('已在新版重新试用')}
+ else if(a==='accept'&&s.state===2&&s.base===s.rev){s.rev++;s.writes++;s.result=s.item;s.state=s.lost?3:4;s.events.push(s.lost?'回执丢失 · 禁止重送':'已采用 · 重新打开核对一致')}
+ else if(a==='check'&&s.state===3){s.state=4;s.events.push('查到原单 · 重新打开核对一致')}
+ else if(a==='drop'&&[1,2].includes(s.state)){s.state=0;s.events.push('已撤回试用 · 原稿保留')}
+ else return
+ jump(s.state===4?4:s.state===0?1:3)
+}
+function art(i){return '<svg viewBox="0 0 400 142" aria-hidden="true"><rect width="400" height="142" fill="'+(i?'#eee1cc':'#dce9e5')+'"/><circle cx="'+(i?275:120)+'" cy="52" r="29" fill="#fff9e9"/><path d="M0 85Q80 20 160 74T400 40V142H0" fill="#97b6b0"/><path d="M0 60Q120 130 300 65T400 74V142H0" fill="#497b79"/><path d="M0 98H400V142H0" fill="#bcd3cb"/><path d="M0 116H120M190 124H320M208 109H390" stroke="white" stroke-width="2"/><g stroke="#213e40" stroke-width="5" fill="none">'+(sceneIndex===1?'<path d="M64 109 Q200 '+(i?70:2)+' 336 109"/>':sceneIndex===2?'<path d="M163 28H238V119H163Z M174 49H224M174 62H214M174 75H221" fill="#f8f3e7"/>':i?'<path d="M210 88H400M232 88V114M330 88V114M270 88V53"/>':'<path d="M114 100H190L177 109H125Z M146 100V57L169 87H146" fill="#f9efd9"/>')+'</g></svg>'}
+function render(){
+ const s=states[sceneIndex],d=data[sceneIndex],k=s.state,nav=pages.map((p,i)=>btn(p+(i===3&&k>0&&k<4?' •':''),'jump('+i+')',i===tab?'on':'')).join('')
+ const status=['未投递','工具离线','等待采用','待核对','已采用'][k],go=btn('查看任务','jump(3)','primary')
+ let body=''
+ if(tab===1)body='<h1>为'+d[1]+'选'+d[2]+'</h1><p class=muted>先在副本中查看效果。采用后才会写入'+d[3]+'。</p><div class=grid>'+[0,1].map(i=>'<section class="'+(i===s.sel?'pick':'')+'">'+art(i)+'<div class=row><b class=grow>'+d[4+i]+'</b>'+btn(i===s.sel?'✓ 已选':'选择','states[sceneIndex].sel='+i+';render()')+'</div></section>').join('')+'</div><div class=row><span class=grow>'+d[4+s.sel]+'　→　'+d[3]+'</span>'+(k?go:btn('送到'+d[3]+'试用',"act(\'try\')",'primary'))+'</div>'
+ if(tab===0)body='<h1>'+d[3]+'</h1><p>'+d[1]+' · 版本 '+s.rev+'</p><section>'+(s.result?art(d.indexOf(s.result)-4)+'<h2>'+d[6]+' · '+s.result+'</h2>':'<p>当前项目尚未采用'+d[2]+'。</p>')+(k&&k!==4?go:btn('浏览资源库','jump(1)'))+'</section>'
+ if(tab===2)body='<h1>流程</h1><section><h2>'+d[6]+'</h2><p>选'+d[2]+' → 送到'+d[3]+'试用 → 核对版本 → 采用 → 回到原处</p>'+(k?go:btn('去选'+d[2],'jump(1)','primary'))+'</section>'
+ if(tab===3)body='<h1>任务</h1><section><span class=tag>'+status+'</span><h2>'+(k?s.item+' → '+d[3]:'没有待处理任务')+'</h2>'+(k?'<p>单号 '+(sceneIndex+1)+'-'+s.num+'　·　目标 '+d[1]+'　·　当前版本 '+s.rev+'</p>':'')+(k===2?'<div style="max-width:390px">'+art(d.indexOf(s.item)-4)+'</div>'+(s.base!==s.rev?'<div class=band>原稿已从版本 '+s.base+' 变为 '+s.rev+'，旧副本不能覆盖新版。</div>'+btn('在新版重新试用',"act(\'refresh\')"):btn('采用并写入'+d[3],"act(\'accept\')",'primary')):k===1?btn('模拟恢复并重试原单',"act(\'retry\')"):k===3?btn('查询原单结果',"act(\'check\')",'primary'):k===4?btn('查看成果','jump(4)'):btn('去选资源','jump(1)'))+' '+([1,2].includes(k)?btn('撤回试用',"act(\'drop\')"):'')+'</section>'
+ if(tab===4)body='<h1>成果</h1><section>'+(k===4?'<h2>'+s.result+' · 已采用</h2><p>'+d[1]+' 已更新到版本 '+s.rev+'，回读一致。</p>'+btn('回到'+d[3]+'原处','jump(0)','primary'):k?go:'采用后可在这里重开。')+'</section>'
+ app.innerHTML='<header><b>◫　'+(full?'统一工作台':d[3])+'</b><span class=grow>离线试验 · 模拟数据</span><select aria-label="场景" onchange="sceneIndex=+this.value;issue=0;historyStack=[];tab=1;render()">'+names.map((n,i)=>'<option value='+i+(sceneIndex===i?' selected':'')+'>'+n+' / '+data[i][0]+'</option>').join('')+'</select>'+btn(full?'切到嵌入导航':'切到统一工作台','full=!full;render()')+'</header><main '+(full?'':'style="display:block"')+'>'+(full?'<aside><small>项目导航</small>'+nav+'</aside>':'')+'<article><div class=row>'+btn('← 返回','tab=historyStack.pop()??0;render()')+'<span class=grow>'+d[0]+'　/　'+d[1]+'</span><span class=tag>'+status+'</span></div>'+(full?'':'<nav>'+nav+'</nav>')+body+'<footer><span class=grow>模拟写入 '+s.writes+' 次　·　刷新清空全部演示</span>'+btn('重置此场景','states[sceneIndex]=fresh();issue=0;historyStack=[];tab=1;render()')+'</footer><details '+(issue?'open':'')+'><summary>故障演练与操作记录</summary><p>投递前选择，下一单生效。</p><select aria-label="故障" onchange="issue=+this.value">'+['正常','目标离线','原稿被别人更新','写入后丢失回执'].map((n,i)=>'<option value='+i+(issue===i?' selected':'')+'>'+n+'</option>').join('')+'</select><p>'+s.events.join(' → ')+'</p></details></article></main>'
+}
+render()
+</script></html>
+
+

@@ -1,0 +1,23 @@
+{
+  "domain": "05_兔子",
+  "project": "p881b24aee83d4877",
+  "node": "n847c77dd48a44781",
+  "rev": 4,
+  "trial": "解构室 · 05_兔子",
+  "card": "item:a65a61c37d0abaf0b8645442fe5e5943",
+  "asset": "made:2c4b4866abfdce16ce32182522329551",
+  "sha": "59f94b2b394b31f424babb5e81f13439faa91074688b5a4a61db82ed46f45325",
+  "ops": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.25,
+        "reverse": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

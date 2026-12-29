@@ -1,0 +1,26 @@
+{
+  "source": [
+    {
+      "name": "4_完整场景.png",
+      "sha": "d345897d5e465c54195e69902fd324602d1beea69fbfd9a3f3862cb56bf0af6b"
+    }
+  ],
+  "mode": "单图 GrabCut，仅保留可见像素",
+  "width": 1032,
+  "height": 580,
+  "layers": [
+    {
+      "name": "可见背景",
+      "file": "layer_0.png",
+      "pixels": 442428,
+      "sha": "ebbfa9149f03aba4aea8db12a73d282847dcd3f71a13a6fa3c7987b9599628e3"
+    },
+    {
+      "name": "候选前景",
+      "file": "layer_1.png",
+      "pixels": 156132,
+      "sha": "0b4a9339449d2b3d4cafabfaa90c24a89889871dc5149429293c22cb10e50fd6"
+    }
+  ],
+  "reload_max_error": 0
+}

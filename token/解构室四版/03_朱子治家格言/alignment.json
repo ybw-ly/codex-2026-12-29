@@ -1,0 +1,56 @@
+{
+  "key": "f6c9ebcdcff9a1e7b1bd3600e9f8f84d756b0c1f4a0e8864099c19d9a812bc24",
+  "method": "本机 18237 · Qwen3 Embedding · 余弦最近句，只用于回查",
+  "links": [
+    {
+      "id": 1,
+      "match": "黎明即起，洒扫庭除，要内外整洁。",
+      "begin": 0,
+      "score": 0.6004,
+      "mechanism": "自奉必须俭约，宴客切勿流连。",
+      "at": 70,
+      "related": 2,
+      "cosine": 0.6603
+    },
+    {
+      "id": 2,
+      "match": "居身务期质朴，教子要有义方。",
+      "begin": 70,
+      "score": 0.5922,
+      "mechanism": "居身务期质朴，教子要有义方。",
+      "at": 70,
+      "related": 1,
+      "cosine": 0.6603
+    },
+    {
+      "id": 3,
+      "match": "与肩挑贸易，毋占便宜；见贫苦亲邻，须加温恤。",
+      "begin": 0,
+      "score": 0.7131,
+      "mechanism": "刻薄成家，理无久享；伦常乖舛，立见消亡。",
+      "at": 22,
+      "related": 4,
+      "cosine": 0.5995
+    },
+    {
+      "id": 4,
+      "match": "见富贵而生谄容者，最可耻；遇贫穷而作骄态者，贱莫甚。",
+      "begin": 0,
+      "score": 0.8496,
+      "mechanism": "毋恃势力而凌逼孤寡，毋贪口腹而恣杀生禽。",
+      "at": 48,
+      "related": 3,
+      "cosine": 0.5995
+    },
+    {
+      "id": 5,
+      "match": "施惠无念，受恩莫忘。",
+      "begin": 0,
+      "score": 0.6676,
+      "mechanism": "善欲人见，不是真善；恶恐人知，便是大恶。",
+      "at": 48,
+      "related": 3,
+      "cosine": 0.5602
+    }
+  ]
+}

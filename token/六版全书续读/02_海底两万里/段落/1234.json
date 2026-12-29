@@ -1,0 +1,68 @@
+{
+ "id": 1234,
+ "text": "From Keeling Island our course was slower and more variable, often taking us into great depths. Several times they made use of the inclined planes, which certain internal levers placed obliquely to the water-line. In that way we went about two miles, but without ever obtaining the greatest depths of the Indian Sea, which soundings of seven thousand fathoms have never reached. As to the temperature of the lower strata, the thermometer invariably indicated 4° above zero. I only observed that, in the upper regions, the water was always colder in the high levels than at the surface of the sea.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "17",
+   596
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "depths",
+  "keeling",
+  "slower",
+  "levels"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   213
+  ],
+  [
+   213,
+   378
+  ],
+  [
+   378,
+   473
+  ],
+  [
+   473,
+   596
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "From Keeling Island our course was slower and more variable, often taking us into great depths.",
+ "contrast": " In that way we went about two miles, but without ever obtaining the greatest depths of the Indian Sea, which soundings of seven thousand fathoms have never reached.",
+ "previous": 0.6606677174568176,
+ "link": 796,
+ "similarity": 0.7525,
+ "note": "延续上段，线索「but」。跨章 796，共词 planes, thermometer, inclined, indicated。",
+ "ask": "结合「depths」，观察者看不到什么？",
+ "interpretation": "从基林岛出发后航程变缓且路径多变，常深入海底。团队多次使用斜坡装置，借助内部斜置杠杆推动船体下潜，行进约两英里，但未触及印度洋最深处（七千英寻未达）。温度方面，底层恒定四度，上层高处水温低于表层。未解决的问题：为何斜坡装置无法突破七千英寻？是否因设备限制或洋流影响？",
+ "anchor": "From Keeling Island our course was slower and more variable, often tak",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 238,
+  "total_tokens": 341,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

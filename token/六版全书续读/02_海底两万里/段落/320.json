@@ -1,0 +1,60 @@
+{
+ "id": 320,
+ "text": "Daybreak appeared. The morning mists surrounded us, but they soon cleared off. I was about to examine the hull, which formed on deck a kind of horizontal platform, when I felt it gradually sinking.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "68",
+   197
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "daybreak",
+  "cleared",
+  "horizontal",
+  "gradually"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   78
+  ],
+  [
+   78,
+   197
+  ]
+ ],
+ "center": [
+  0,
+  18
+ ],
+ "quote": "Daybreak appeared.",
+ "contrast": " The morning mists surrounded us, but they soon cleared off.",
+ "previous": 0.6248571872711182,
+ "link": 1976,
+ "similarity": 0.7892,
+ "note": "邻段对照，线索「but」。跨章 1976，共词 morning, appeared。",
+ "ask": "结合「daybreak」，行动改变了谁的处境？",
+ "interpretation": "黎明出现，标志着时间从夜晚过渡到白昼，为后续场景提供时间锚点。此时雾气弥漫，但迅速消散，暗示环境变化与观察者状态的转变。主角即将检查船体结构，但感知到下沉，暗示危险临近。黎明的出现与下沉的感知形成时间与物理状态的对比，但未解释为何黎明出现时下沉感才被察觉，这一因果关系尚不明确。",
+ "anchor": "Daybreak appeared.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 146,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

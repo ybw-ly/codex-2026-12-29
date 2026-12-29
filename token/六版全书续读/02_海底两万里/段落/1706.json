@@ -1,0 +1,71 @@
+{
+ "id": 1706,
+ "text": "I returned to my room, clothed myself warmly—sea boots, an otterskin cap, a great-coat of byssus, lined with sealskin; I was ready, I was waiting. The vibration of the screw alone broke the deep silence which reigned on board. I listened attentively. Would no loud voice suddenly inform me that Ned Land had been surprised in his projected flight? A mortal dread hung over me, and I vainly tried to regain my accustomed coolness.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "30",
+   429
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "lined",
+  "boots",
+  "vibration",
+  "warmly"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   226
+  ],
+  [
+   226,
+   250
+  ],
+  [
+   250,
+   347
+  ],
+  [
+   347,
+   429
+  ]
+ ],
+ "center": [
+  0,
+  146
+ ],
+ "quote": "I returned to my room, clothed myself warmly—sea boots, an otterskin cap, a great-coat of byssus, lined with sealskin; I was ready, I was waiting.",
+ "contrast": " Would no loud voice suddenly inform me that Ned Land had been surprised in his projected flight?",
+ "previous": 0.618183970451355,
+ "link": 2370,
+ "similarity": 0.8299,
+ "note": "邻段对照。跨章 2370，共词 listened, room。",
+ "ask": "结合「lined」，动机来自自述还是旁观推断？",
+ "interpretation": "作者返回房间后迅速穿戴厚重装备，包括海靴、海獭皮帽与byssus大衣，暗示即将面对严寒或危险环境。此行为与后文“等待”形成张力，表明其心理状态已高度紧张。装备细节（如海獭皮、海豹皮内衬）强化生存准备的紧迫性，也暗示环境极端。但未说明为何如此着装，也未解释“等待”对象是谁或为何如此恐惧——这仍是未解之谜。",
+ "anchor": "I returned to my room, clothed myself warmly—sea boots, an otterskin c",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 219,
+  "total_tokens": 326,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "等待",
+  "等待"
+ ]
+}

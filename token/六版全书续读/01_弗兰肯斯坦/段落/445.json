@@ -1,0 +1,65 @@
+{
+ "id": 445,
+ "text": "“These thoughts calmed me, and in the afternoon I sank into a profound sleep; but the fever of my blood did not allow me to be visited by peaceful dreams. The horrible scene of the preceding day was for ever acting before my eyes; the females were flying, and the enraged Felix tearing me from his father’s feet. I awoke exhausted; and, finding that it was already night, I crept forth from my hiding-place, and went in search of food.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "7",
+   435
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "afternoon",
+  "flying",
+  "enraged",
+  "tearing"
+ ],
+ "spans": [
+  [
+   0,
+   154
+  ],
+  [
+   154,
+   312
+  ],
+  [
+   312,
+   435
+  ]
+ ],
+ "center": [
+  0,
+  154
+ ],
+ "quote": "“These thoughts calmed me, and in the afternoon I sank into a profound sleep; but the fever of my blood did not allow me to be visited by peaceful dreams.",
+ "contrast": " I awoke exhausted; and, finding that it was already night, I crept forth from my hiding-place, and went in search of food.",
+ "previous": 0.7027651071548462,
+ "link": 325,
+ "similarity": 0.7948,
+ "note": "延续上段，线索「but」。跨章 325，共词 finding, food, ever。",
+ "ask": "结合「afternoon」，动机来自自述还是旁观推断？",
+ "interpretation": "“这些思绪让我平静”表明主角在心理上获得短暂安宁，但“午后陷入深沉睡眠”暗示生理状态因病痛或疲惫而崩溃。两者形成矛盾：精神安抚未能抵消身体虚弱。此句与后文“高烧阻断美梦”形成因果链，说明平静是假象，实则病态。未解决的问题：为何“思绪”能短暂安抚，却无法对抗生理本能？是否暗示心理依赖的脆弱性？",
+ "anchor": "“These thoughts calmed me, and in the afternoon I sank into a profound",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 211,
+  "total_tokens": 312,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这些思绪让我平静",
+  "午后陷入深沉睡眠",
+  "高烧阻断美梦",
+  "思绪"
+ ]
+}

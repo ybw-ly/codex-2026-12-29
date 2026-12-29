@@ -1,0 +1,94 @@
+{
+ "id": 188,
+ "text": "We gasped for breath. Stupefaction more than fear made us dumb and motionless. The animal gained on us, sporting with the waves. It made the round of the frigate, which was then making fourteen knots, and enveloped it with its electric rings like luminous dust. Then it moved away two or three miles, leaving a phosphorescent track, like those volumes of steam that the express trains leave behind. All at once from the dark line of the horizon whither it retiredto gain its momentum, the monster rushed suddenly toward the Abraham Lincoln with alarming rapidity, stopped suddenly about twenty feet from the hull, and died out—not diving under the water, for its brilliancy did not abate—but suddenly, and as if the source of this brilliant emanation was exhausted. Then it reappeared on the other side of the vessel, as if it had turned and slid under the hull. Any moment a collision might have occurred which would have been fatal to us. However, I was astonished at the maneuvers of the frigate. She fled and did not attack.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "13",
+   1028
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "suddenly",
+  "hull",
+  "sporting",
+  "momentum"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   78
+  ],
+  [
+   78,
+   128
+  ],
+  [
+   128,
+   261
+  ],
+  [
+   261,
+   398
+  ],
+  [
+   398,
+   643
+  ],
+  [
+   643,
+   765
+  ],
+  [
+   765,
+   862
+  ],
+  [
+   862,
+   940
+  ],
+  [
+   940,
+   999
+  ],
+  [
+   999,
+   1028
+  ]
+ ],
+ "center": [
+  940,
+  999
+ ],
+ "quote": " However, I was astonished at the maneuvers of the frigate.",
+ "contrast": " the water, for its brilliancy did not abate—but suddenly, and as if the source of this brilliant emanation was exhausted.",
+ "previous": 0.7347273826599121,
+ "link": 2349,
+ "similarity": 0.8307,
+ "note": "延续上段，线索「but」。跨章 2349，共词 suddenly, vessel。",
+ "ask": "结合「suddenly」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示作者对战舰行为的惊讶，因战舰未主动攻击，反而逃离。前文描述怪物逼近并突然熄灭，战舰却未反击，暗示其行为违背常理或战术逻辑。作者的“astonishment”源于战舰的被动反应，与怪物的主动攻击形成对比。但原文未解释战舰为何不攻击，也未说明其是否因恐惧或战术判断，此问题尚未解决。",
+ "anchor": "However, I was astonished at the maneuvers of the frigate.",
+ "offset": 941,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 333,
+  "total_tokens": 429,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "astonishment"
+ ]
+}

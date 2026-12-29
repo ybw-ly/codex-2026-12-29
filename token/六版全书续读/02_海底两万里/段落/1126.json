@@ -1,0 +1,59 @@
+{
+ "id": 1126,
+ "text": "The lieutenant had taken up the glass and examined the horizon steadfastly, going and coming, stamping his foot and showing more nervous agitation than his superior officer. Besides, this mystery must necessarily be solved, and before long; for, upon an order from Captain Nemo, the engine, increasing its propelling power, made the screw turn more rapidly.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "21",
+   357
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "solved",
+  "propelling",
+  "officer",
+  "increasing"
+ ],
+ "spans": [
+  [
+   0,
+   173
+  ],
+  [
+   173,
+   357
+  ]
+ ],
+ "center": [
+  0,
+  173
+ ],
+ "quote": "The lieutenant had taken up the glass and examined the horizon steadfastly, going and coming, stamping his foot and showing more nervous agitation than his superior officer.",
+ "contrast": " Besides, this mystery must necessarily be solved, and before long; for, upon an order from Captain Nemo, the engine, increasing its propelling power, made the screw turn more rapidly.",
+ "previous": 0.5117220282554626,
+ "link": 2112,
+ "similarity": 0.7185,
+ "note": "邻段对照。跨章 2112，共词 examined, engine, foot, lieutenant。",
+ "ask": "结合「solved」，动机来自自述还是旁观推断？",
+ "interpretation": "副官拿起望远镜，专注地观察地平线，来回移动，跺脚，比上级军官更显焦躁。这一行为暗示他对未知状况的焦虑，与后文潜艇引擎加速形成因果关联——引擎提速是为解决“谜题”，而副官的观察正是为寻找线索。但原文未说明他为何如此紧张，也未交代“谜题”具体内容，其情绪动机仍属未解之谜。",
+ "anchor": "The lieutenant had taken up the glass and examined the horizon steadfa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 184,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "谜题",
+  "谜题"
+ ]
+}

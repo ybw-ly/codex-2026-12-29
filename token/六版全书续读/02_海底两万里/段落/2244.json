@@ -1,0 +1,52 @@
+{
+ "id": 2244,
+ "text": "“What is to be done, Ned, since flight is impracticable just now?”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "9",
+   66
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "impracticable",
+  "done",
+  "flight",
+  "since"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "“What is to be done, Ned, since flight is impracticable just now?”",
+ "contrast": "",
+ "previous": 0.49589648842811584,
+ "link": 1077,
+ "similarity": 0.6817,
+ "note": "邻段对照。跨章 1077，向量相近，未命中共词。",
+ "ask": "结合「impracticable」，行动改变了谁的处境？",
+ "interpretation": "这句话是说话者在确认当前处境下逃跑不可行后，向奈德提出行动建议的直接询问。其中“flight is impracticable just now”明示当前逃亡方案不可行，暗示局势紧迫或被严密监视。“What is to be done, Ned”则表明说话者期待奈德给出应对方案，体现决策压力。未解决的问题是：说话者是否已掌握所有可行方案，或是否隐含其他未言明的限制条件。",
+ "anchor": "“What is to be done, Ned, since flight is impracticable just now?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 135,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

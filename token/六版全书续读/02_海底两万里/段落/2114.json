@@ -1,0 +1,60 @@
+{
+ "id": 2114,
+ "text": "I did not tell my companions of this new danger. What was the good of damping the energy they displayed in the painful work of escape? But when I went on board again, I told Captain Nemo of this grave complication.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "19",
+   214
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "complication",
+  "displayed",
+  "energy",
+  "damping"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   134
+  ],
+  [
+   134,
+   214
+  ]
+ ],
+ "center": [
+  134,
+  214
+ ],
+ "quote": " But when I went on board again, I told Captain Nemo of this grave complication.",
+ "contrast": "I did not tell my companions of this new danger.",
+ "previous": 0.6059457659721375,
+ "link": 2319,
+ "similarity": 0.706,
+ "note": "邻段对照，线索「But」。跨章 2319，共词 board, nemo。",
+ "ask": "结合「complication」，动机来自自述还是旁观推断？",
+ "interpretation": "作者返回船上后选择向船长尼莫通报新危机，而非告知同伴，因后者正全力脱险，作者认为无需削弱其士气。此行为凸显作者对尼莫的服从与对危机的重视，也暗示尼莫掌握全局。但未说明尼莫是否已知此危险，或为何作者未同步信息给同伴，这仍是原文未解之谜。",
+ "anchor": "But when I went on board again, I told Captain Nemo of this grave comp",
+ "offset": 135,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 163,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

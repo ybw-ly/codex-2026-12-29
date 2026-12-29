@@ -1,0 +1,68 @@
+{
+ "id": 1833,
+ "text": "“Most probably, Conseil, because some convulsion beneath the ocean produced that very opening which has served as a passage for the Nautilus. Then the waters of the Atlantic rushed into the interior of the mountain. There must have been a terrible struggle between the two elements, a struggle which ended in the victory of Neptune. But many ages have run out since then, and the submerged volcano is now a peaceable grotto.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "36",
+   425
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "struggle",
+  "victory",
+  "grotto",
+  "convulsion"
+ ],
+ "spans": [
+  [
+   0,
+   141
+  ],
+  [
+   141,
+   215
+  ],
+  [
+   215,
+   332
+  ],
+  [
+   332,
+   425
+  ]
+ ],
+ "center": [
+  0,
+  141
+ ],
+ "quote": "“Most probably, Conseil, because some convulsion beneath the ocean produced that very opening which has served as a passage for the Nautilus.",
+ "contrast": " But many ages have run out since then, and the submerged volcano is now a peaceable grotto.”",
+ "previous": 0.5368490219116211,
+ "link": 2240,
+ "similarity": 0.7447,
+ "note": "邻段对照，线索「because」。跨章 2240，共词 struggle, atlantic, waters, ocean。",
+ "ask": "结合「struggle」，转变之前的必要条件是什么？",
+ "interpretation": "“Most probably, Conseil, because some convulsion beneath the ocean produced that very opening” 表示作者推测海底地震或火山活动导致了通道形成，这是对当前地质现象的因果解释。该短语与后文“Atlantic waters rushed in”直接关联，说明通道是水体涌入的直接原因。但原文未说明“convulsion”的具体类型或时间尺度，也未解释为何“most probably”而非“certainly”，这是未解决的细节问题。",
+ "anchor": "“Most probably, Conseil, because some convulsion beneath the ocean pro",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 202,
+  "total_tokens": 306,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Atlantic waters rushed in",
+  "most probably",
+  "certainly"
+ ]
+}

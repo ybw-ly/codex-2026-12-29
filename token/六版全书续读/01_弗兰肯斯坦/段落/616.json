@@ -1,0 +1,56 @@
+{
+ "id": 616,
+ "text": "“This suspense is a thousand times worse than the most horrible event: tell me what new scene of death has been acted, and whose murder I am now to lament?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "30",
+   156
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "lament",
+  "suspense",
+  "worse",
+  "acted"
+ ],
+ "spans": [
+  [
+   0,
+   156
+  ]
+ ],
+ "center": [
+  0,
+  156
+ ],
+ "quote": "“This suspense is a thousand times worse than the most horrible event: tell me what new scene of death has been acted, and whose murder I am now to lament?”",
+ "contrast": "",
+ "previous": 0.3547409474849701,
+ "link": 714,
+ "similarity": 0.6242,
+ "note": "与上段关联较弱。跨章 714，共词 scene。",
+ "ask": "结合「lament」，转变之前的必要条件是什么？",
+ "interpretation": "此句强调“悬而未决”的心理折磨远超任何已发生的惨剧，凸显主角对真相的迫切渴望。悬疑状态本身成为比死亡更可怕的体验，因未知引发的焦虑压倒具体事件的冲击。该短语与后文“新死亡场景”“我该哀悼谁”形成对比：前者是抽象恐惧，后者是具象悲剧。未解决的问题是：为何主角如此恐惧未知，而非已知的死亡？这暗示其心理机制，但原文未解释。",
+ "anchor": "“This suspense is a thousand times worse than the most horrible event:",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 147,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "悬而未决",
+  "新死亡场景",
+  "我该哀悼谁"
+ ]
+}

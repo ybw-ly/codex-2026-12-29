@@ -1,0 +1,63 @@
+{
+ "id": 1745,
+ "text": "THE NEXT MORNING, THE 19th of February, I saw the Canadian enter my room. I expected this visit. He looked very disappointed.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "3",
+   125
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "disappointed",
+  "enter",
+  "expected",
+  "visit"
+ ],
+ "spans": [
+  [
+   0,
+   73
+  ],
+  [
+   73,
+   96
+  ],
+  [
+   96,
+   125
+  ]
+ ],
+ "center": [
+  0,
+  73
+ ],
+ "quote": "THE NEXT MORNING, THE 19th of February, I saw the Canadian enter my room.",
+ "contrast": " He looked very disappointed.",
+ "previous": 0.4432041645050049,
+ "link": 2369,
+ "similarity": 0.6987,
+ "note": "邻段对照。跨章 2369，共词 room, canadian。",
+ "ask": "结合「disappointed」，行动改变了谁的处境？",
+ "interpretation": "次日清晨，二月十九日，我目睹加拿大人进入我的房间，此行我早有预料。该短语明确标示事件发生的时间与具体动作，暗示叙述者对来访者身份与行为早有心理准备。时间点与“我看见”构成视觉见证，强化事件真实性。但未说明为何“我”预期其来访，亦未解释加拿大人“失望”的具体缘由，此为原文未解之谜。",
+ "anchor": "THE NEXT MORNING, THE 19th of February, I saw the Canadian enter my ro",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 151,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我看见",
+  "失望"
+ ]
+}

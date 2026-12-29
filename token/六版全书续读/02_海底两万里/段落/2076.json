@@ -1,0 +1,55 @@
+{
+ "id": 2076,
+ "text": "“We are going backward?” said Conseil.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "46",
+   38
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "backward",
+  "going",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   38
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“We are going backward?”",
+ "contrast": " said Conseil.",
+ "previous": 0.4713422656059265,
+ "link": 76,
+ "similarity": 0.8266,
+ "note": "邻段对照。跨章 76，共词 conseil。",
+ "ask": "结合「backward」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil的疑问表明他察觉到航向或进程出现逆转，暗示此前前进的态势被打破。该短语以疑问形式表达，说明他并非确信，而是基于观察提出疑虑。其与上下文的联系在于，若前文提及前行或探索，此句即构成转折信号。未解决的问题是：为何突然转向？是否有外部因素或内部决策导致？此为明示疑问，但原因未在句中说明。",
+ "anchor": "“We are going backward?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 114,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

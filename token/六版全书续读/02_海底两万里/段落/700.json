@@ -1,0 +1,62 @@
+{
+ "id": 700,
+ "text": "“Right! But I told you, M. Aronnax, that the pumps of the Nautilus allow me to store the air under considerable pressure; and on those conditions, the reservoir of the apparatus can furnish breathable air for nine or ten hours.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "53",
+   228
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "breathable",
+  "store",
+  "furnish",
+  "reservoir"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   26
+  ],
+  [
+   26,
+   228
+  ]
+ ],
+ "center": [
+  26,
+  228
+ ],
+ "quote": " Aronnax, that the pumps of the Nautilus allow me to store the air under considerable pressure; and on those conditions, the reservoir of the apparatus can furnish breathable air for nine or ten hours.”",
+ "contrast": " But I told you, M.",
+ "previous": 0.6157066226005554,
+ "link": 2267,
+ "similarity": 0.7585,
+ "note": "邻段对照，线索「But」。跨章 2267，共词 aronnax, nautilus。",
+ "ask": "结合「breathable」，答复改变了先前哪项要求？",
+ "interpretation": "Aronnax，潜艇“鹦鹉螺号”的泵系统能将空气压缩储存，使呼吸装置可持续供气九至十小时。此能力依赖于泵的储气机制与压力控制，确保舱内空气循环。但原文未说明压缩空气如何避免氧气耗尽或二氧化碳积聚，也未提及系统是否需定期补充或监测气体成分。",
+ "anchor": "Aronnax, that the pumps of the Nautilus allow me to store the air unde",
+ "offset": 27,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 170,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

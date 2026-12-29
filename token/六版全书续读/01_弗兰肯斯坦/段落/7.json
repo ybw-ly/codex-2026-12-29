@@ -1,0 +1,50 @@
+{
+ "id": 7,
+ "text": "MARLOW, September 1817.",
+ "chapter": "序与书信",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "8",
+   23
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "marlow",
+  "september"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "MARLOW, September 1817.",
+ "contrast": "",
+ "previous": 0.284887433052063,
+ "link": 76,
+ "similarity": 0.5437,
+ "note": "与上段关联较弱。跨章 76，向量相近，未命中共词。",
+ "ask": "结合「marlow」，行动改变了谁的处境？",
+ "interpretation": "该短语标明事件发生的具体地点与时间，即1817年9月，位于MARLOW。作为时间标记，它为后文叙述提供历史坐标，暗示事件发生在英国工业革命后期，可能涉及社会或经济变迁。但原文未说明MARLOW为何重要，也未解释为何选在此时，其地理或社会背景未被展开，导致读者无法判断该地点与事件的关联性。",
+ "anchor": "MARLOW, September 1817.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 120,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

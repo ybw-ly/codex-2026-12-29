@@ -1,0 +1,21 @@
+{
+  "source": "reading.md",
+  "source_sha": "47273743d379d670381ac6e38a23c50d4d915926447541a4a9040d939ee4c823",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 16_茶经",
+    "id": "made:7f4415db32f9ccff6a6bbaa9b4c85d33",
+    "version": "b5a7630d8635596f"
+  },
+  "output": "forward.md",
+  "sha": "5158094cd22c1ab816a6a15f8f22d7f2812c943e6825420f4a17e9a5e8a89cdc"
+}

@@ -1,0 +1,60 @@
+{
+ "id": 853,
+ "text": "But the French government, fearing that Dumont d’Urville was not acquainted with Dillon’s movements, had sent the sloop Bayonnaise, commanded by Legoarant de Tromelin, to Vanikoro, which had been stationed on the west coast of America. The Bayonnaise cast her anchor before Vanikoro some months after the departure of the Astrolabe, but found no new document; but stated that the savages had respected the monument to La Perouse. That is the substance of what I told to Captain Nemo.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "46",
+   483
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "bayonnaise",
+  "vanikoro",
+  "acquainted",
+  "stated"
+ ],
+ "spans": [
+  [
+   0,
+   235
+  ],
+  [
+   235,
+   429
+  ],
+  [
+   429,
+   483
+  ]
+ ],
+ "center": [
+  0,
+  235
+ ],
+ "quote": "But the French government, fearing that Dumont d’Urville was not acquainted with Dillon’s movements, had sent the sloop Bayonnaise, commanded by Legoarant de Tromelin, to Vanikoro, which had been stationed on the west coast of America.",
+ "contrast": " That is the substance of what I told to Captain Nemo.",
+ "previous": 0.681073784828186,
+ "link": 2319,
+ "similarity": 0.7144,
+ "note": "延续上段，线索「But」。跨章 2319，共词 nemo。",
+ "ask": "结合「bayonnaise」，动机来自自述还是旁观推断？",
+ "interpretation": "法国政府担忧杜蒙·德·乌尔维尔对迪隆动向不熟，遂派“ Bayonnaise”号护卫舰赴万尼科罗岛，该舰原驻美洲西岸。舰船抵达后数月未获新情报，但确认当地土著仍敬重拉佩鲁兹纪念碑。此行动旨在补足情报缺口，却未解决为何政府未提前知会乌尔维尔或迪隆的行踪，其决策逻辑尚不明确。",
+ "anchor": "But the French government, fearing that Dumont d’Urville was not acqua",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 228,
+  "total_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

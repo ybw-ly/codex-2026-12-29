@@ -1,0 +1,56 @@
+{
+ "id": 1945,
+ "text": "“So, M. Aronnax, you really think that the Nautilus cannot disengage itself?”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "10",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "disengage",
+  "really",
+  "cannot",
+  "itself"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   77
+  ]
+ ],
+ "center": [
+  7,
+  77
+ ],
+ "quote": " Aronnax, you really think that the Nautilus cannot disengage itself?”",
+ "contrast": "“So, M.",
+ "previous": 0.4880426526069641,
+ "link": 1599,
+ "similarity": 0.7805,
+ "note": "邻段对照。跨章 1599，共词 aronnax。",
+ "ask": "结合「disengage」，答复改变了先前哪项要求？",
+ "interpretation": "该句是尼摩船长对阿龙纳斯的质问，意在挑战其对鹦鹉螺号脱困能力的质疑。短语“you really think”带有反讽语气，暗示阿龙纳斯的判断可能过于轻率。后半句“the Nautilus cannot disengage itself”强调船体的机械特性与环境限制，暗示其行动受物理法则约束。未解决的问题：尼摩为何如此笃定？是否基于对海水密度或机械结构的精确计算？",
+ "anchor": "Aronnax, you really think that the Nautilus cannot disengage itself?”",
+ "offset": 8,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 138,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

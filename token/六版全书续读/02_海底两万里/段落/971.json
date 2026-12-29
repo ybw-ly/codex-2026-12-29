@@ -1,0 +1,57 @@
+{
+ "id": 971,
+ "text": "“Birds of paradise!” I exclaimed.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "54",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "paradise",
+  "birds",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“Birds of paradise!”",
+ "contrast": " I exclaimed.",
+ "previous": 0.6076570749282837,
+ "link": 2337,
+ "similarity": 0.801,
+ "note": "邻段对照。跨章 2337，共词 exclaimed。",
+ "ask": "结合「paradise」，观察者看不到什么？",
+ "interpretation": "“Birds of paradise!” 是说话者在目睹某种鸟类时的惊叹，表明其视觉冲击力或稀有性。该短语本身是拟声或感叹式表达，非字面指代天堂鸟，而是强调所见之物令人震撼。其后无具体描述，故无法确认是否真为天堂鸟或仅泛指艳丽鸟类。未说明为何如此惊叹，也未交代观察者身份或环境，留下“为何如此反应”的未解疑问。",
+ "anchor": "“Birds of paradise!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 115,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何如此反应"
+ ]
+}

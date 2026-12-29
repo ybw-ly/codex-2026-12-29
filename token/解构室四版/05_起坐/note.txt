@@ -1,0 +1,1 @@
+从发行 GLB 读出蒙皮和动作，Sit_Chair_Down 接 Sit_Chair_StandUp，过渡 0.4 秒，0.85 倍速。仅保留烘焙关节。

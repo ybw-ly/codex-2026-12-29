@@ -1,0 +1,74 @@
+{
+ "id": 475,
+ "text": "“Yes, professor, the sea supplies all my wants. Sometimes I cast my nets in tow, and I draw them in ready to break. Sometimes I hunt in the midst of this element, which appears to be inaccessible to man, and quarry the game which dwells in my submarine forests. My flocks, like those of Neptune’s old shepherds, graze fearlessly in the immense prairies of the ocean. I have a vast property there, which I cultivate myself, and which is always sown by the hand of the Creator of all things.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "65",
+   490
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "sometimes",
+  "appears",
+  "graze",
+  "property"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   115
+  ],
+  [
+   115,
+   261
+  ],
+  [
+   261,
+   366
+  ],
+  [
+   366,
+   490
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "“Yes, professor, the sea supplies all my wants.",
+ "contrast": " Sometimes I cast my nets in tow, and I draw them in ready to break.",
+ "previous": 0.6148425936698914,
+ "link": 1343,
+ "similarity": 0.7307,
+ "note": "邻段对照。跨章 1343，共词 sometimes, hand。",
+ "ask": "结合「sometimes」，观察者看不到什么？",
+ "interpretation": "说话者明确承认海洋满足其一切需求，此句为整段的起点与核心主张。后文列举捕鱼、狩猎、放牧等行为，皆为“供给”之具体体现，强化“自给自足”的意象。其“亲手耕耘”与“造物主播种”之语，暗示自然与人力的协作。未解问题：为何说话者不提及海洋资源的有限性或生态代价？此句未解释其“供给”是否依赖掠夺或可持续方式。",
+ "anchor": "“Yes, professor, the sea supplies all my wants.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 225,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "供给",
+  "自给自足",
+  "亲手耕耘",
+  "造物主播种",
+  "供给"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": 15,
+ "text": "Six years have passed since I resolved on my present undertaking. I can, even now, remember the hour from which I dedicated myself to this great enterprise. I commenced by inuring my body to hardship. I accompanied the whale-fishers on several expeditions to the North Sea; I voluntarily endured cold, famine, thirst, and want of sleep; I often worked harder than the common sailors during the day, and devoted my nights to the study of mathematics, the theory of medicine, and those branches of physical science from which a naval adventurer might derive the greatest practical advantage. Twice I actually hired myself as an under-mate in a Greenland whaler, and acquitted myself to admiration. I must own I felt a little proud when my captain offered me the second dignity in the vessel, and entreated me to remain with the greatest earnestness; so valuable did he consider my services.",
+ "chapter": "Letter I",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "17",
+   888
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "hardship",
+  "famine",
+  "derive",
+  "twice"
+ ],
+ "spans": [
+  [
+   0,
+   65
+  ],
+  [
+   65,
+   156
+  ],
+  [
+   156,
+   200
+  ],
+  [
+   200,
+   445
+  ],
+  [
+   445,
+   589
+  ],
+  [
+   589,
+   695
+  ],
+  [
+   695,
+   888
+  ]
+ ],
+ "center": [
+  695,
+  888
+ ],
+ "quote": " I must own I felt a little proud when my captain offered me the second dignity in the vessel, and entreated me to remain with the greatest earnestness; so valuable did he consider my services.",
+ "contrast": "Six years have passed since I resolved on my present undertaking.",
+ "previous": 0.6133719682693481,
+ "link": 500,
+ "similarity": 0.7557,
+ "note": "邻段对照。跨章 500，共词 undertaking, study, several, little。",
+ "ask": "结合「hardship」，行动改变了谁的处境？",
+ "interpretation": "作者承认自己曾因船长提拔他为副船长而感到些许自豪，这表明他当时已因能力出众获得认可。此句与前文“自愿忍受艰苦”“夜以继日学习科学”形成因果关系，说明其努力换来了实际回报。但原文未解释为何船长如此重视他——是因他技术专长，还是性格特质？这一动机尚无明确说明。",
+ "anchor": "I must own I felt a little proud when my captain offered me the second",
+ "offset": 696,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 293,
+  "total_tokens": 382,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自愿忍受艰苦",
+  "夜以继日学习科学"
+ ]
+}

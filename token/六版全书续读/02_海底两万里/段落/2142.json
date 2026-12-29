@@ -1,0 +1,76 @@
+{
+ "id": 2142,
+ "text": "Just then all the crew came on board, and the double door of communication was shut. The Nautilus then rested on the bed of ice, which was not one yard thick, and which the sounding leads had perforated in a thousand places. The taps of the reservoirs were then opened, and a hundred cubic yards of water was let in, increasing the weight of the Nautilus to 1,800 tons. We waited, we listened, forgetting our sufferings in hope. Our safety depended on this last chance. Notwithstanding the buzzing in my head, I soon heard the humming sound under the hull of the Nautilus. The ice cracked with a singular noise, like tearing paper, and the Nautilus sank.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "47",
+   654
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "cracked",
+  "tearing",
+  "sounding",
+  "sufferings"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ],
+  [
+   84,
+   224
+  ],
+  [
+   224,
+   369
+  ],
+  [
+   369,
+   428
+  ],
+  [
+   428,
+   469
+  ],
+  [
+   469,
+   572
+  ],
+  [
+   572,
+   654
+  ]
+ ],
+ "center": [
+  84,
+  224
+ ],
+ "quote": " The Nautilus then rested on the bed of ice, which was not one yard thick, and which the sounding leads had perforated in a thousand places.",
+ "contrast": "Just then all the crew came on board, and the double door of communication was shut.",
+ "previous": 0.6743469834327698,
+ "link": 1852,
+ "similarity": 0.8397,
+ "note": "延续上段。跨章 1852，共词 sank, hull, hope, nautilus。",
+ "ask": "结合「cracked」，转变之前的必要条件是什么？",
+ "interpretation": "此时鹦鹉螺号停驻在冰层之上，冰层厚度不足一码，此前探针已在千处穿孔。为求沉降，船体注入百立方码水，总重增至1800吨。冰层在压力下发出撕纸般裂响，最终沉没。冰层薄而多孔，是沉降的必要前提，但未说明为何如此薄的冰层仍能支撑船体至注水前。原文未解释冰层结构如何抵抗初始重量，亦未说明为何裂冰声预示沉没而非缓冲。",
+ "anchor": "The Nautilus then rested on the bed of ice, which was not one yard thi",
+ "offset": 85,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 264,
+  "total_tokens": 389,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

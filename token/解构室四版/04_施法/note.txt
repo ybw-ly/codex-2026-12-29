@@ -1,0 +1,1 @@
+从发行 GLB 读出蒙皮和动作，Spellcast_Raise 接 Spellcast_Shoot，过渡 0.2 秒，1.1 倍速。仅保留烘焙关节。

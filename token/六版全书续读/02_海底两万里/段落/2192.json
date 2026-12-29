@@ -1,0 +1,59 @@
+{
+ "id": 2192,
+ "text": "“Do they fish for them in these days?” asked Ned.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "23",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "days",
+  "fish",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   49
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "“Do they fish for them in these days?”",
+ "contrast": " asked Ned.",
+ "previous": 0.4155418872833252,
+ "link": 1893,
+ "similarity": 0.7884,
+ "note": "邻段对照。跨章 1893，向量相近，未命中共词。",
+ "ask": "结合「days」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是Ned提出的疑问，询问当前是否仍有人捕捞“它们”（指代前文提及的某种生物）。该句以现在时态“do they fish”暗示对当下行为的质疑，隐含对传统捕捞方式或生态现状的反思。“in these days”强调时间对比，暗示与过去形成对照。但原文未明确“它们”具体为何物，也未说明Ned为何对此提问，其背后动机或语境未被解答。",
+ "anchor": "“Do they fish for them in these days?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 123,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "它们",
+  "do they fish",
+  "它们"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 230,
+ "text": "The speed of the Abraham Lincoln increased. Its masts trembled down to their stepping-holes, and the clouds of smoke could hardly find way out of the narrow funnels.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "55",
+   165
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "funnels",
+  "trembled",
+  "stepping",
+  "masts"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   165
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "The speed of the Abraham Lincoln increased.",
+ "contrast": " Its masts trembled down to their stepping-holes, and the clouds of smoke could hardly find way out of the narrow funnels.",
+ "previous": 0.3668816387653351,
+ "link": 87,
+ "similarity": 0.7385,
+ "note": "与上段关联较弱。跨章 87，共词 abraham, lincoln, speed。",
+ "ask": "结合「funnels」，行动改变了谁的处境？",
+ "interpretation": "该句明示“亚伯拉罕·林肯号”速度提升，是段落核心事件。其后“桅杆震颤”“烟雾难出烟囱”为速度加快引发的物理后果，构成因果链。速度增快导致结构受力与排气受阻，暗示引擎功率激增。但原文未解释为何速度骤升——是人为操控？机械故障？还是外部因素？此因果起点未明，是当前未解问题。",
+ "anchor": "The speed of the Abraham Lincoln increased.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 144,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号",
+  "桅杆震颤",
+  "烟雾难出烟囱"
+ ]
+}

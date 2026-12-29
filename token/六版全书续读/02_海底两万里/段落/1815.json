@@ -1,0 +1,69 @@
+{
+ "id": 1815,
+ "text": "“In the very heart of an extinct volcano, the interior of which has been invaded by the sea, after some great convulsion of the earth. While you were sleeping, professor, the Nautilus penetrated to this lagoon by a natural canal, which opens about ten yards beneath the surface of the ocean. This is its harbor of refuge, a sure, commodious, and mysterious one, sheltered from all gales. Show me, if you can, on the coasts of any of your continents or islands, a road which can give such perfect refuge from all storms.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "18",
+   520
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "refuge",
+  "extinct",
+  "lagoon",
+  "gales"
+ ],
+ "spans": [
+  [
+   0,
+   134
+  ],
+  [
+   134,
+   291
+  ],
+  [
+   291,
+   387
+  ],
+  [
+   387,
+   520
+  ]
+ ],
+ "center": [
+  0,
+  134
+ ],
+ "quote": "“In the very heart of an extinct volcano, the interior of which has been invaded by the sea, after some great convulsion of the earth.",
+ "contrast": " Show me, if you can, on the coasts of any of your continents or islands, a road which can give such perfect refuge from all storms.”",
+ "previous": 0.3399484157562256,
+ "link": 2242,
+ "similarity": 0.7323,
+ "note": "与上段关联较弱，线索「if」。跨章 2242，共词 refuge, coasts, yards, nautilus。",
+ "ask": "结合「refuge」，观察者看不到什么？",
+ "interpretation": "该短语描述“已灭火山的内部”，强调其地理特殊性：火山已停止活动，其空腔被海水入侵，形成独特水下避风港。此结构与后文“自然运河”“十码深”“无风避难所”直接关联，凸显其天然防护优势。原文未解决的问题是：为何该火山未被现代地质活动重新激活，或其内部结构如何长期保持稳定以容纳潜艇通行。",
+ "anchor": "“In the very heart of an extinct volcano, the interior of which has be",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 231,
+  "total_tokens": 329,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "已灭火山的内部",
+  "自然运河",
+  "十码深",
+  "无风避难所"
+ ]
+}

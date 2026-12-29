@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>紫藤 · 动漫头雕工艺</title>
+<style>
+*{box-sizing:border-box}body{max-width:1110px;margin:auto;padding:3vw;color:#302c40;background:#f7f5fa;font:16px/1.85 system-ui,"Microsoft YaHei"}header,nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center}header{justify-content:space-between;letter-spacing:2px;border-bottom:1px solid #cfc7dd;padding-bottom:12px}a{color:#5b398c;text-underline-offset:4px}h1,h2{font-family:SimSun,serif;line-height:1.2}h1{font-size:clamp(34px,5vw,58px)}h2{margin-top:42px;font-size:30px}small,b{color:#76497e}main,.row,.strip{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;align-items:center}.row{grid-template-columns:repeat(3,1fr)}.strip{grid-template-columns:repeat(4,1fr)}figure{margin:0;background:#ebe6f1;border-radius:12px;text-align:center;overflow:hidden}img{display:block;width:100%}figcaption{font-size:14px;padding:6px;background:#e4ddec}button,.go{cursor:pointer;border-radius:7px;padding:7px 12px;border:1px solid #c1b4d3;background:transparent;color:inherit;font:inherit;text-decoration:none}.on,.go,button:hover{color:white;background:#583688}section{padding:18px 24px;background:white;border-radius:12px;margin:16px 0}p{margin:10px 0}details{border-bottom:1px solid #ddd2e8;padding:14px 0}summary{font-weight:bold;cursor:pointer}code{overflow-wrap:anywhere}#caption{min-height:85px} @media(max-width:730px){main{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.row{gap:4px}figcaption{font-size:12px}section{padding:14px}button{padding:5px 9px}#hero{max-height:350px;object-fit:contain}}
+</style>
+<header>FIGURE STUDY　/　02<nav><a href="#face">脸与眼</a><a href="#hair">发束</a><a href="#paint">试贴</a><a href="#run">复跑</a></nav></header>
+<main><figure><img id="hero" src="front.png" alt="紫藤头雕"></figure><div><small>VRoid 12　·　短发造型研究</small><h1>紫藤｜美少女头雕</h1><nav id="modes"></nav><p id="caption"></p><nav><a class="go" href="Anime.blend" download>取 Blender 工程</a><a href="Face.stl" download>素面练习块</a><a href="eyes.svg">眼贴试样</a></nav></div></main>
+<h2 id="face">先把头发拿掉，检查脸</h2>
+<div class="row"><figure><img src="bare.png"><figcaption>眼轴、颊宽与鼻尖</figcaption></figure><figure><img src="fringe.png"><figcaption>加回侧发与后发</figcaption></figure><figure><img src="front.png"><figcaption>最后检查遮眼量</figcaption></figure></div>
+<section><b>01　先定角色和视角</b><p>把正面、侧面、左右斜面画到同一高度。标出下巴、鼻尖、瞳心、眉峰、耳根和发旋。另留一张角色最常出现的表情作验收。正面先看眼尾倾角与脸颊留白，别把透视造成的近大远小雕成永久不对称。</p>
+<b>02　按轮廓修大形</b><p>先看光头剪影。额头接圆颅，颧区留柔和宽度，面颊向下巴连续收拢。斜面检查远眼外角是否越出脸缘。侧面要看见鼻尖、短口鼻段和下巴三个转折。下巴像针就先补两侧弧线，别只把尖端磨圆。</p>
+<b>03　眼睛决定神态</b><p>先画两条上睑弧线，再放虹膜，最后补下睑和高光。两眼同时看向一个目标。上眼皮压住一部分虹膜，确认露白与眼尾关系后再画双眼皮。小比例脸保留鼻尖受光和短口线，削弱写实鼻翼沟、眼袋和唇周沟。灰模看转面，平光看眼神。</p>
+<b>04　选择眼部结构</b><p>数字版保留分层眼白、虹膜、高光、睫毛、眼线、眉毛与口腔。彩绘版在眼窝处接连续曲面，留出贴花和细笔移动空间。若改装实体眼珠，先定球径、视线和后装路径，再开眼洞、做睑缘与托座。此包未制作眼珠机构。</p></section>
+<h2>表情要连着眉眼和嘴一起验</h2>
+<div class="strip"><figure><img src="e1.png"><figcaption>怒 · 眉心下压</figcaption></figure><figure><img src="e2.png"><figcaption>笑 · 合眼张口</figcaption></figure><figure><img src="e3.png"><figcaption>忧 · 眉头上提</figcaption></figure><figure><img src="e4.png"><figcaption>惊 · 露白与口型</figcaption></figure></div>
+<section>在 Blender 选中「脸」，打开物体数据 → 形态键。将 Angry、Joy、Sorrow、Surprised 中一项从 0 调到 1，其余归零。先停在 0.5 检查睫毛、虹膜和嘴角，再看终点。若笑时眼线离开眼皮，先查关联键。默认四项为零，终点已逐个复开渲染，混合表情留待逐个审看。</section>
+<h2 id="hair">刘海、侧发与后发</h2>
+<section><p>先做后脑总体积和发旋，再用侧发框出脸宽。刘海按大束、中束、碎束拆，根部有重叠，发梢错开。把高光当成一条跨发束的带子检查。正面看瞳孔是否被挡，斜面看刘海离额间距，侧面看鼻尖与发梢是否相切。</p>
+<p>本例按连通区域和位置将 317 片发网格归入刘海 116、侧发 73、后发 128，另有后脑发底。在大纲视图关闭对应集合可逐层检查。现有刘海压到画面右侧上眼睑，想强化眼神先移这一束。</p>
+<p><b>转实体时</b>　把细发片合并为有厚度的大束。藏缝在发根与叠压处，先试脸向前取出，再排侧发、刘海的装拆次序。试装发现发尖刮眼贴，退回分件和插入方向。倒扣、榫位、销孔与发尖承力需按工艺重新验证。本包发片仅供数字编辑。</p></section>
+<h2 id="paint">素面练习块与眼贴</h2>
+<div class="row"><figure><img src="white.png"><figcaption>封眼、闭口后的素面</figcaption></figure><figure><img src="oblique.png"><figcaption>平背练习块 · 斜面</figcaption></figure><figure><img src="guide.png"><figcaption>正投影眼妆层</figcaption></figure></div>
+<section><p>Face.stl 按毫米导入，宽 31.60、深 16.43、高 35.50。只截取前脸，背面平整，供测试底色、瞳心距离和贴花服帖度。没有后脑、耳朵、颈孔或换脸卡榫。原睑缘与口缝已抹平，鼻尖较柔和，口线需要另画。</p>
+<p>先用纸试印 <a href="eyes.svg">三档眼贴 SVG</a>，关掉适应页面，按实际大小打印。用尺核对 10 mm 标线。三行只改变横向比例。沿眼周分别剪开左右眼，勿把两眼当整张贴，否则眼距也会被放大。以脸中线和下巴定位，先比对原宽，再试 107% 和 113%。眼区一条横截线投影 10.82 mm、曲面弧长 12.26 mm，只能估计本处拉伸。眉尾与眼角要看实物。</p>
+<p>确认底材、底漆、贴花和保护层在废片上相容，再薄铺肤色、少量颊红。用浅色细线定位眼头、眼尾和瞳心。手涂先眼白、上睑、虹膜暗环、瞳孔、下部透色，最后高光。贴花按耗材说明施工，观察边缘起皱与白底透色。口角比中央略淡，戴回刘海再核对视线和眉峰。记录材料、档位、左右偏移与正斜照片。未做实体打印和试贴。</p></section>
+<h2 id="run">工程复用与验证</h2>
+<details open><summary>重跑方式</summary>整包解压后双击 run.cmd，使用本机 Blender 5.2.4，在新 trial 目录复开随包工程，渲染四种表情、生成素面 STL 和两张回读图。<a href="face.json">查看尺寸与网格检查</a>。脚本依赖当前对象名、比例与中性表情。眼贴为本版固定试样，换角色需重新投影。页面展示交付快照。</details>
+<details><summary>样件来源与边界</summary>本机模型数字图书馆 07-VRoid自产 / vroid-gen-12。make.py 读取本机原 VRM，按本例材质序号、位置和表情索引提取并打包贴图，使用近似漫反射显示。用于本机工艺研究，未核对外发或商用授权。未复刻原 MToon 着色、骨架或全套表情。脚本不通用于其他角色。</details>
+<details><summary>返修记录</summary>初次四键全开导致表情叠加，现已归零。自动探测边界把眼洞当成外缘，导致背面相交。改用本角色轮廓后，网格检查正常但眼角有凸刺。最终从眼区上下插值重建，在斜视图中复查。回读未检出非流形或方向异常边及非共顶点三角形相交。未测量实体公差和耗材收缩。</details></html>
+<script>
+let data=[['正面','front','看瞳孔与上睑露出多少。先确认眼神，再调整碎发。'],['斜面','45','看远眼、鼻尖和颊部的转折。侧发遮住一部分脸时，切到去刘海对照。'],['侧面','90','看发顶高度、耳根和下巴。此视角侧发遮眼，重点读外轮廓。'],['背面','180','沿发旋追到后颈，检查发梢的疏密和重叠。'],['去刘海','fringe','检查眉峰和眼尾。侧发仍在，可判断脸宽是由轮廓还是发束决定。'],['裸脸','bare','关闭全部头发，核对眼距、颧区留白与下巴宽度。']]
+for(let [name,key,note] of data){let b=document.createElement('button');b.textContent=name;b.onclick=()=>{document.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));document.querySelector('#hero').src=key+'.png';document.querySelector('#caption').textContent=note};document.querySelector('#modes').append(b)}document.querySelector('button').click()
+</script>

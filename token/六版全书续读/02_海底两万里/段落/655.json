@@ -1,0 +1,63 @@
+{
+ "id": 655,
+ "text": "The whole day passed without my being honored by a visit from Captain Nemo. The panels of the saloon did not open. Perhaps they did not wish us to tire of these beautiful things.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "6",
+   178
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "tire",
+  "honored",
+  "things",
+  "visit"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ],
+  [
+   75,
+   114
+  ],
+  [
+   114,
+   178
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "The whole day passed without my being honored by a visit from Captain Nemo.",
+ "contrast": " The panels of the saloon did not open.",
+ "previous": 0.4203747510910034,
+ "link": 1081,
+ "similarity": 0.7501,
+ "note": "邻段对照。跨章 1081，共词 nemo。",
+ "ask": "结合「tire」，观察者看不到什么？",
+ "interpretation": "整日过去，尼莫船长未现身，暗示其刻意回避或掌控节奏。此句强调“未被拜访”的被动状态，与后文“舱门未开”形成行为呼应，暗示船长对访客的疏离或控制。明示的是时间流逝与缺席，猜测其动机。未解决的问题：为何船长选择不主动接触？是否因安全、实验或情绪原因？",
+ "anchor": "The whole day passed without my being honored by a visit from Captain ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 153,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未被拜访",
+  "舱门未开"
+ ]
+}

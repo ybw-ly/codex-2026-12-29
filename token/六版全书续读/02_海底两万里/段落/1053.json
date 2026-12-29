@@ -1,0 +1,56 @@
+{
+ "id": 1053,
+ "text": "“That is true, M. Aronnax,” replied the captain; “but I think you have serious reasons for wishing to see me?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "55",
+   110
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "reasons",
+  "wishing",
+  "serious",
+  "true"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   110
+  ]
+ ],
+ "center": [
+  17,
+  110
+ ],
+ "quote": " Aronnax,” replied the captain; “but I think you have serious reasons for wishing to see me?”",
+ "contrast": "“That is true, M.",
+ "previous": 0.4756869077682495,
+ "link": 1965,
+ "similarity": 0.8141,
+ "note": "邻段对照，线索「but」。跨章 1965，共词 wishing, aronnax, replied。",
+ "ask": "结合「reasons」，动机来自自述还是旁观推断？",
+ "interpretation": "船长回应阿龙纳斯时，暗示对方有重要目的，语气中带试探与警觉。此短语“you have serious reasons”表明船长已察觉阿龙纳斯的意图非偶然，但未明确其动机，仅以“serious”一词暗示其可能涉及危险或不可告人的秘密。船长的“but”转折显示他虽承认对方陈述，却保留立场。未解决的问题：船长为何如此谨慎？是否因过往经验或当前局势？",
+ "anchor": "Aronnax,” replied the captain; “but I think you have serious reasons f",
+ "offset": 18,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 147,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

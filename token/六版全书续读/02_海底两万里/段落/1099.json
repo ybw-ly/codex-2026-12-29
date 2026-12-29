@@ -1,0 +1,64 @@
+{
+ "id": 1099,
+ "text": "The port lids were pulled down outside. Twenty horrible faces appeared. But the first native who placed his hand on the stair-rail, struck from behind by some invisible force, I know not what, fled, uttering the most fearful cries, and making the wildest contortions.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "101",
+   267
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "faces",
+  "pulled",
+  "rail",
+  "invisible"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   71
+  ],
+  [
+   71,
+   267
+  ]
+ ],
+ "center": [
+  71,
+  267
+ ],
+ "quote": " But the first native who placed his hand on the stair-rail, struck from behind by some invisible force, I know not what, fled, uttering the most fearful cries, and making the wildest contortions.",
+ "contrast": "The port lids were pulled down outside.",
+ "previous": 0.6214082837104797,
+ "link": 2231,
+ "similarity": 0.729,
+ "note": "邻段对照，线索「But」。跨章 2231，共词 horrible。",
+ "ask": "结合「faces」，行动改变了谁的处境？",
+ "interpretation": "当第一位原住民触碰楼梯扶手时，他被某种无形力量从背后击中，随即惊恐逃窜。此句强调“触碰扶手”是触发事件的明确动作，而“被击中”暗示存在超自然或不可见的威胁。该动作与前文“恐怖面孔出现”形成因果关联，暗示楼梯区域成为危险焦点。未解决的问题：为何仅此人遭击？是否扶手本身具有特殊意义？",
+ "anchor": "But the first native who placed his hand on the stair-rail, struck fro",
+ "offset": 72,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 174,
+  "total_tokens": 274,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "触碰扶手",
+  "被击中",
+  "恐怖面孔出现"
+ ]
+}

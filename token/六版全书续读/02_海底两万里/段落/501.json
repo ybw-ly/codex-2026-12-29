@@ -1,0 +1,54 @@
+{
+ "id": 501,
+ "text": "“Professor,” said this strange man, “you must excuse the unceremonious way in which I receive you, and the disorder of this room.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "91",
+   130
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "excuse",
+  "receive",
+  "disorder",
+  "unceremonious"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ]
+ ],
+ "center": [
+  0,
+  130
+ ],
+ "quote": "“Professor,” said this strange man, “you must excuse the unceremonious way in which I receive you, and the disorder of this room.”",
+ "contrast": "",
+ "previous": 0.38952142000198364,
+ "link": 827,
+ "similarity": 0.6503,
+ "note": "邻段对照。跨章 827，共词 professor。",
+ "ask": "结合「excuse」，答复改变了先前哪项要求？",
+ "interpretation": "该句中“unceremonious”意为“不礼貌的、粗鲁的”，用于描述陌生人接待教授的方式，暗示其行为虽无恶意，但缺乏礼节。此词与“you must excuse”构成礼貌性道歉，体现人物虽处境混乱，仍试图维持基本尊重。原文未说明“unceremonious”具体指何行为，仅暗示场景混乱，未解释为何此人如此接待教授。",
+ "anchor": "“Professor,” said this strange man, “you must excuse the unceremonious",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 148,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不礼貌的、粗鲁的"
+ ]
+}

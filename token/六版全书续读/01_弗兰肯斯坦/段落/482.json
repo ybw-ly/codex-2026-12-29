@@ -1,0 +1,98 @@
+{
+ "id": 482,
+ "text": "“You are in the wrong,” replied the fiend; “and, instead of threatening, I am content to reason with you. I am malicious because I am miserable. Am I not shunned and hated by all mankind? You, my creator, would tear me to pieces, and triumph; remember that, and tell me why I should pity man more than he pities me? You would not call it murder if you could precipitate me into one of those ice-rifts, and destroy my frame, the work of your own hands. Shall I respect man when he con temns me? Let him live with me in the interchange of kindness; and, instead of injury, I would bestow every benefit upon him with tears of gratitude at his acceptance. But that cannot be; the human senses are insurmountable barriers to our union. Yet mine shall not be the submission of abject slavery. I will revenge my injuries: if I cannot inspire love, I will cause fear; and chiefly towards you my arch-enemy, because my creator, do I swear inextinguishable hatred. Have a care: I will work at your destruction, nor finish until I desolate your heart, so that you shall curse the hour of your birth.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "6",
+   1089
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "instead",
+  "because",
+  "creator",
+  "precipitate"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ],
+  [
+   105,
+   144
+  ],
+  [
+   144,
+   187
+  ],
+  [
+   187,
+   315
+  ],
+  [
+   315,
+   451
+  ],
+  [
+   451,
+   493
+  ],
+  [
+   493,
+   651
+  ],
+  [
+   651,
+   730
+  ],
+  [
+   730,
+   786
+  ],
+  [
+   786,
+   954
+  ],
+  [
+   954,
+   1089
+  ]
+ ],
+ "center": [
+  0,
+  105
+ ],
+ "quote": "“You are in the wrong,” replied the fiend; “and, instead of threatening, I am content to reason with you.",
+ "contrast": " Have a care: I will work at your destruction, nor finish until I desolate your heart, so that you shall curse the hour of your birth.”",
+ "previous": 0.7851186990737915,
+ "link": 312,
+ "similarity": 0.8815,
+ "note": "延续上段，线索「instead」。跨章 312，共词 creator, work, mankind, will。",
+ "ask": "结合「instead」，动机来自自述还是旁观推断？",
+ "interpretation": "该句是怪物对造物主的直接反驳，明确否定对方的道德立场。它以“你错了”开篇，随即转向理性辩论，而非暴力威胁，凸显其从愤怒转向逻辑对抗的意图。此短语与后文“我因痛苦而恶意”形成因果：怪物的“错误”在于人类的排斥与造物主的冷酷。明示的是其理性姿态，猜测的是其是否真愿妥协。未解决的问题：为何怪物选择“理性”而非“复仇”作为第一回应？",
+ "anchor": "“You are in the wrong,” replied the fiend; “and, instead of threatenin",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 373,
+  "total_tokens": 487,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你错了",
+  "我因痛苦而恶意",
+  "错误",
+  "理性",
+  "复仇"
+ ]
+}

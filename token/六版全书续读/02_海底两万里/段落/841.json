@@ -1,0 +1,70 @@
+{
+ "id": 841,
+ "text": "Captain Dillon, a shrewd old Pacific sailor, was the first to find unmistakable traces of the wrecks. On the 15th of May,1824, his vessel, the St. Patrick, passed close to Tikopia, one of the New Hebrides. There a Lascar came alongside in a canoe, sold him the handle of a sword in silver, that bore the print of characters engraved on the hilt. The Lascar pretended that six years before, during a stay at Vanikoro, he had seen two Europeans that belonged to some vessels that had run aground on the reefs some years ago.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "34",
+   522
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "lascar",
+  "years",
+  "unmistakable",
+  "tikopia"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   146
+  ],
+  [
+   146,
+   205
+  ],
+  [
+   205,
+   345
+  ],
+  [
+   345,
+   522
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "Captain Dillon, a shrewd old Pacific sailor, was the first to find unmistakable traces of the wrecks.",
+ "contrast": " On the 15th of May,1824, his vessel, the St.",
+ "previous": 0.5907440185546875,
+ "link": 797,
+ "similarity": 0.6878,
+ "note": "邻段对照。跨章 797，共词 pacific, during, came。",
+ "ask": "结合「lascar」，行动改变了谁的处境？",
+ "interpretation": "Captain Dillon，这位经验丰富的太平洋老水手，是首位发现沉船确凿痕迹的人。1824年5月15日，他的船“圣帕特里克号”靠近提科皮亚岛时，一名本地船工用独木舟靠近，出售给他一把银柄剑，剑柄上有刻字。该船工声称六年前在万尼科罗岛见过两名欧洲人，他们属于当年触礁沉没的船只。此事件为沉船提供关键线索，但未说明剑柄刻字内容或沉船确切位置，亦未证实该船工是否可信。",
+ "anchor": "Captain Dillon, a shrewd old Pacific sailor, was the first to find unm",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 133,
+  "prompt_tokens": 248,
+  "total_tokens": 381,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "圣帕特里克号"
+ ]
+}

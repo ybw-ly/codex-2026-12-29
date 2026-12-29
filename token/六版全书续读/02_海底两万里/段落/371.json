@@ -1,0 +1,59 @@
+{
+ "id": 371,
+ "text": "“Bah,” said the rancorous harpooner, “what do you suppose they eat here? Tortoise liver, filleted shark, and beefsteaks from sea dogs.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "48",
+   135
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "tortoise",
+  "liver",
+  "dogs",
+  "rancorous"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   135
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "“Bah,” said the rancorous harpooner, “what do you suppose they eat here?",
+ "contrast": " Tortoise liver, filleted shark, and beefsteaks from sea dogs.”",
+ "previous": 0.3565790057182312,
+ "link": 477,
+ "similarity": 0.733,
+ "note": "与上段关联较弱。跨章 477，向量相近，未命中共词。",
+ "ask": "结合「tortoise」，答复改变了先前哪项要求？",
+ "interpretation": "该句中“Bah”为轻蔑的语气词，配合“rancorous”（愤世嫉俗的）修饰harpooner，暗示说话者情绪负面。后文以反问句“what do you suppose they eat here?”引出对食谱的荒谬想象，列举“tortoise liver”“filleted shark”“beefsteaks from sea dogs”三样非人食用之物，强化其讽刺意味。但原文未说明“they”指代何方，亦未解释为何用“sea dogs”而非“sea lions”等更合理词，此为未解之谜。",
+ "anchor": "“Bah,” said the rancorous harpooner, “what do you suppose they eat her",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 135,
+  "prompt_tokens": 157,
+  "total_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "tortoise liver",
+  "sea lions"
+ ]
+}

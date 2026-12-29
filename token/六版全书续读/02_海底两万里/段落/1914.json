@@ -1,0 +1,52 @@
+{
+ "id": 1914,
+ "text": "Captain Nemo watched the troop of cetacea playing on the waters about a mile from the Nautilus.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "52",
+   95
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "playing",
+  "troop",
+  "cetacea",
+  "mile"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "Captain Nemo watched the troop of cetacea playing on the waters about a mile from the Nautilus.",
+ "contrast": "",
+ "previous": 0.4854142963886261,
+ "link": 520,
+ "similarity": 0.7801,
+ "note": "邻段对照。跨章 520，共词 nemo。",
+ "ask": "结合「playing」，行动改变了谁的处境？",
+ "interpretation": "尼莫船长注视着约一英里外海面上一群鲸类嬉戏。此句明示他正观察远处海洋生物活动，\"about a mile\" 界定距离，暗示他未介入，保持距离。\"watched\" 表被动观察，非干预。未说明他为何注视，是否出于兴趣或隐含目的，原文未解。",
+ "anchor": "Captain Nemo watched the troop of cetacea playing on the waters about ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 136,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

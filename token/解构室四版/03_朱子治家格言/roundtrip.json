@@ -1,0 +1,21 @@
+{
+  "domain": "03_朱子治家格言",
+  "project": "p6174d35152284e54",
+  "node": "nb1484b2943544d9a",
+  "rev": 4,
+  "trial": "解构室 · 03_朱子治家格言",
+  "card": "item:f1fbdd17e75bbcec1176bbd36d91c09f",
+  "asset": "made:4efa815b19108cd16de0fbb81bd8c59a",
+  "sha": "f4506d21be9ff85a02af6df0b9986fef00cb6fc92651c3600cfdb2290f249180",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

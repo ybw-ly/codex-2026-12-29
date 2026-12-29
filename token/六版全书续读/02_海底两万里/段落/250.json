@@ -1,0 +1,56 @@
+{
+ "id": 250,
+ "text": "The narwhal seemed motionless; perhaps, tired with its day’s work, it slept, letting itself float with the undulation of the waves. Now was a chance of which the captain resolved to take advantage.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "75",
+   197
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "letting",
+  "undulation",
+  "float",
+  "tired"
+ ],
+ "spans": [
+  [
+   0,
+   131
+  ],
+  [
+   131,
+   197
+  ]
+ ],
+ "center": [
+  0,
+  131
+ ],
+ "quote": "The narwhal seemed motionless; perhaps, tired with its day’s work, it slept, letting itself float with the undulation of the waves.",
+ "contrast": " Now was a chance of which the captain resolved to take advantage.",
+ "previous": 0.5578919649124146,
+ "link": 2341,
+ "similarity": 0.7531,
+ "note": "邻段对照。跨章 2341，共词 resolved。",
+ "ask": "结合「letting」，行动改变了谁的处境？",
+ "interpretation": "该句描述独角鲸表面静止，似因劳作后疲惫而休憩，随波浮沉。此“motionless”状态暗示其无防备，为船长制造行动良机。作者通过“perhaps”弱化判断，保留不确定性，使场景更具悬念。但未明确鲸是否真睡或仅假寐，亦未说明船长如何判断时机，此为原文未解之疑。",
+ "anchor": "The narwhal seemed motionless; perhaps, tired with its day’s work, it ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 163,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

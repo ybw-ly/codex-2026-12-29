@@ -1,0 +1,76 @@
+{
+ "id": 484,
+ "text": "It was a library. High pieces of furniture, of black violet ebony inlaid with brass, supported upon their wide shelves a great number of books uniformly bound. They followed the shape of the room, terminating at the lower part in huge divans, covered with brown leather, which were curved, to afford the greatest comfort. Light movable desks, made to slide in and out at will, allowed one to rest one’s book while reading. In the center stood an immense table, covered with pamphlets, among which were some newspapers, already of old date. The electric light flooded everything; it was shed from four unpolished globes half sunk in the volutes of the ceiling. I looked with real admiration at this room, so ingeniously fitted up, and I could scarcely believe my eyes.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "74",
+   767
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "covered",
+  "ebony",
+  "inlaid",
+  "brass"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   159
+  ],
+  [
+   159,
+   321
+  ],
+  [
+   321,
+   422
+  ],
+  [
+   422,
+   539
+  ],
+  [
+   539,
+   659
+  ],
+  [
+   659,
+   767
+  ]
+ ],
+ "center": [
+  17,
+  159
+ ],
+ "quote": " High pieces of furniture, of black violet ebony inlaid with brass, supported upon their wide shelves a great number of books uniformly bound.",
+ "contrast": " I looked with real admiration at this room, so ingeniously fitted up, and I could scarcely believe my eyes.",
+ "previous": 0.5665374994277954,
+ "link": 334,
+ "similarity": 0.6705,
+ "note": "邻段对照。跨章 334，共词 table, great。",
+ "ask": "结合「covered」，观察者看不到什么？",
+ "interpretation": "这段文字描述的是一个图书馆内高大家具的细节，其材质为黑紫乌木并镶嵌黄铜，结构稳固且装饰考究。这些家具不仅支撑书架，还与房间形状协调，末端延伸为弧形皮质沙发，体现功能与舒适兼顾的设计。电灯从天花板球形灯罩投射，营造明亮氛围。作者对空间布局的精巧感到惊叹，暗示其非日常所见。未解决的问题：为何选择黑紫乌木与黄铜的组合？是否暗示某种象征意义？",
+ "anchor": "High pieces of furniture, of black violet ebony inlaid with brass, sup",
+ "offset": 18,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 278,
+  "total_tokens": 394,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

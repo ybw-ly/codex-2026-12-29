@@ -1,0 +1,56 @@
+{
+ "id": 186,
+ "text": "These orders were executed, and the frigate moved rapidly from the burning light.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "11",
+   81
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "burning",
+  "executed",
+  "moved",
+  "orders"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ]
+ ],
+ "center": [
+  0,
+  81
+ ],
+ "quote": "These orders were executed, and the frigate moved rapidly from the burning light.",
+ "contrast": "",
+ "previous": 0.42100465297698975,
+ "link": 257,
+ "similarity": 0.6494,
+ "note": "邻段对照。跨章 257，共词 frigate。",
+ "ask": "结合「burning」，行动改变了谁的处境？",
+ "interpretation": "命令被执行后，护卫舰迅速脱离了燃烧的光源。此处“这些命令”指前文下达的撤离或规避指令，“迅速移动”表明行动果断，而“从燃烧的光”暗示舰船正远离火源或危险区域。未明示的是：为何火光如此关键，是否另有隐情或战术考量。",
+ "anchor": "These orders were executed, and the frigate moved rapidly from the bur",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 73,
+  "prompt_tokens": 130,
+  "total_tokens": 203,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这些命令",
+  "迅速移动",
+  "从燃烧的光"
+ ]
+}

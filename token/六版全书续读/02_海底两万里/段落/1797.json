@@ -1,0 +1,60 @@
+{
+ "id": 1797,
+ "text": "We descended the mountain rapidly, and the mineral forest once passed, I saw the lantern of the Nautilus shining like a star. The captain walked straight to it, and we got on board as the first rays of light whitened the surface of the ocean.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "59",
+   242
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "star",
+  "whitened",
+  "mineral",
+  "shining"
+ ],
+ "spans": [
+  [
+   0,
+   125
+  ],
+  [
+   125,
+   242
+  ]
+ ],
+ "center": [
+  0,
+  125
+ ],
+ "quote": "We descended the mountain rapidly, and the mineral forest once passed, I saw the lantern of the Nautilus shining like a star.",
+ "contrast": " The captain walked straight to it, and we got on board as the first rays of light whitened the surface of the ocean.",
+ "previous": 0.7112868428230286,
+ "link": 1845,
+ "similarity": 0.8033,
+ "note": "延续上段。跨章 1845，共词 lantern, mountain, board, ocean。",
+ "ask": "结合「star」，观察者看不到什么？",
+ "interpretation": "我们迅速下山，刚经过那片矿物森林，便看见鹦鹉螺号的灯光如星辰般闪耀。此句明示“下山”与“经过森林”为连续动作，暗示场景转换之快，为后文登船埋下视觉伏笔。但未说明为何“矿物森林”会突然消失或被忽略，也未解释灯光为何在下山途中突然出现，这构成原文未解的空间逻辑断层。",
+ "anchor": "We descended the mountain rapidly, and the mineral forest once passed,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 165,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "下山",
+  "经过森林",
+  "矿物森林"
+ ]
+}

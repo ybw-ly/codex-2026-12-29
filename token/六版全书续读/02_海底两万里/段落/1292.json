@@ -1,0 +1,78 @@
+{
+ "id": 1292,
+ "text": "“They proceed in various ways. When they adhere to the shell, the fishermen often pull them off with pinchers; but the most common way is to lay the pintadines on mats of the seaweed which covers the banks. Thus they die in the open air; and at the end of ten days they are in a forward state of decomposition. They are then plunged into large reservoirs of seawater; then they are opened and washed. Now begins the double work of the sorters. First they separate the layers of pearls, known in commerce by the name of bastard whites and bastard blacks, which are delivered in boxes of two hundred and fifty and three hundred pounds each. Then they take the parenchyma of the oyster, boil it, and pass it through a sieve in order to extract the very smallest pearls.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "43",
+   767
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "bastard",
+  "pearls",
+  "ways",
+  "pull"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   206
+  ],
+  [
+   206,
+   310
+  ],
+  [
+   310,
+   400
+  ],
+  [
+   400,
+   443
+  ],
+  [
+   443,
+   638
+  ],
+  [
+   638,
+   767
+  ]
+ ],
+ "center": [
+  638,
+  767
+ ],
+ "quote": " Then they take the parenchyma of the oyster, boil it, and pass it through a sieve in order to extract the very smallest pearls.”",
+ "contrast": " When they adhere to the shell, the fishermen often pull them off with pinchers; but the most common way is to lay the pintadines on mats of the seaweed which covers the banks.",
+ "previous": 0.5376814603805542,
+ "link": 2169,
+ "similarity": 0.6689,
+ "note": "邻段对照，线索「but」。跨章 2169，共词 large。",
+ "ask": "结合「bastard」，行动改变了谁的处境？",
+ "interpretation": "此段描述珍珠加工中对牡蛎内脏组织的处理：工人取出牡蛎的“parenchyma”（实质组织），煮沸后筛滤，以提取微小珍珠。该工艺与前文“分离珍珠层”并列，构成双重筛选工序，体现对不同尺寸珍珠的系统性处理。但原文未说明“parenchyma”具体指哪部分组织，亦未解释为何煮沸筛滤能有效分离微小珍珠，此工艺原理尚存疑问。",
+ "anchor": "Then they take the parenchyma of the oyster, boil it, and pass it thro",
+ "offset": 639,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 287,
+  "total_tokens": 396,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "分离珍珠层"
+ ]
+}

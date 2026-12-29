@@ -1,0 +1,58 @@
+{
+ "id": 566,
+ "text": "I would have seized him; but he eluded me, and quitted the house with precipitation. In a few moments I saw him in his boat, which shot across the waters with an arrowy swiftness, and was soon lost amidst the waves.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "18",
+   215
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "eluded",
+  "swiftness",
+  "precipitation",
+  "shot"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ],
+  [
+   84,
+   215
+  ]
+ ],
+ "center": [
+  84,
+  215
+ ],
+ "quote": " In a few moments I saw him in his boat, which shot across the waters with an arrowy swiftness, and was soon lost amidst the waves.",
+ "contrast": "I would have seized him; but he eluded me, and quitted the house with precipitation.",
+ "previous": 0.44854629039764404,
+ "link": 458,
+ "similarity": 0.7223,
+ "note": "邻段对照，线索「but」。跨章 458，共词 swiftness。",
+ "ask": "结合「eluded」，行动改变了谁的处境？",
+ "interpretation": "“in a few moments I saw him in his boat”表明观察者迅速捕捉到目标的移动轨迹，强调时间之短与视觉之清晰。后接“which shot across the waters with an arrowy swiftness”通过比喻强化速度感，暗示逃逸者技艺高超或处境紧急。此句承接前文“quitted the house with precipitation”，形成动作连贯性。未解问题：为何观察者未尝试追击？是否因力量或工具限制？",
+ "anchor": "In a few moments I saw him in his boat, which shot across the waters w",
+ "offset": 85,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 170,
+  "total_tokens": 275,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "in a few moments I saw him in his boat"
+ ]
+}

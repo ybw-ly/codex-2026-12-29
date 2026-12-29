@@ -1,0 +1,70 @@
+{
+ "id": 63,
+ "text": "Certainly, I was sure of this devoted boy. As a rule, I never asked him if it were convenient for him or not to follow me in my travels; but this time the expedition in question might be prolonged, and the enterprise might be hazardous in pursuit of an animal capable of sinking a frigate as easily as a nutshell. Here there was matter for reflection even to the most impassive man in the world. What would Conseil say?",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "11",
+   419
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "rule",
+  "devoted",
+  "convenient",
+  "travels"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ],
+  [
+   42,
+   287
+  ],
+  [
+   287,
+   313
+  ],
+  [
+   313,
+   395
+  ],
+  [
+   395,
+   419
+  ]
+ ],
+ "center": [
+  42,
+  287
+ ],
+ "quote": " As a rule, I never asked him if it were convenient for him or not to follow me in my travels; but this time the expedition in question might be prolonged, and the enterprise might be hazardous in pursuit of an animal capable of sinking a frigat",
+ "contrast": "Certainly, I was sure of this devoted boy.",
+ "previous": 0.5368685126304626,
+ "link": 1887,
+ "similarity": 0.7406,
+ "note": "邻段对照，线索「if」。跨章 1887，共词 conseil。",
+ "ask": "结合「rule」，答复改变了先前哪项要求？",
+ "interpretation": "通常，我从不询问他是否方便随我旅行，这表明他对我的行程一贯支持且无异议。但此次探险可能漫长且危险，目标是能轻易击沉战舰的生物，因此需重新评估他的意愿。此处“as a rule”与“this time”的对比，凸显出当前情境的特殊性。未解决的问题：为何作者未说明Conseil是否已表达过担忧？",
+ "anchor": "As a rule, I never asked him if it were convenient for him or not to f",
+ "offset": 43,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 208,
+  "total_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "as a rule"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": 1200,
+ "text": "The light produced a thousand charming varieties, playing in the midst of the branches that were so vividly colored. I seemed to see the membranous and cylindrical tubes tremble beneath the undulation of the waters. I was tempted to gather their fresh petals, ornamented with delicate tentacles, some just blown, the others budding, while small fish, swimming swiftly, touched them slightly like flights of birds. But if my hand approached these living flowers, these animated sensitive plants, the whole colony took alarm. The white petals reentered their red cases, the flowers faded as I looked, and the bush changed into a block of stony knobs.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "48",
+   648
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "petals",
+  "flowers",
+  "membranous",
+  "undulation"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ],
+  [
+   116,
+   215
+  ],
+  [
+   215,
+   413
+  ],
+  [
+   413,
+   523
+  ],
+  [
+   523,
+   648
+  ]
+ ],
+ "center": [
+  523,
+  648
+ ],
+ "quote": " The white petals reentered their red cases, the flowers faded as I looked, and the bush changed into a block of stony knobs.",
+ "contrast": " But if my hand approached these living flowers, these animated sensitive plants, the whole colony took alarm.",
+ "previous": 0.5859746336936951,
+ "link": 744,
+ "similarity": 0.7352,
+ "note": "邻段对照，线索「But」。跨章 744，共词 flowers, tentacles, produced, others。",
+ "ask": "结合「petals」，观察者看不到什么？",
+ "interpretation": "该句描述生物反应：当观察者靠近时，白色花瓣缩回红色管状结构，花朵瞬间褪色，植物形态由柔美转为坚硬。此现象与前文“活体花朵”“敏感植物”形成呼应，暗示其具应激性。但原文未解释为何花瓣缩回机制存在，也未说明“石质块状”是否为永久状态，其生理机制与触发阈值仍属未解之谜。",
+ "anchor": "The white petals reentered their red cases, the flowers faded as I loo",
+ "offset": 524,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 246,
+  "total_tokens": 345,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "活体花朵",
+  "敏感植物",
+  "石质块状"
+ ]
+}

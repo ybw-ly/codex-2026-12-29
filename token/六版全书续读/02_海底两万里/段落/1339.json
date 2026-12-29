@@ -1,0 +1,64 @@
+{
+ "id": 1339,
+ "text": "Over our feet, like coveys of snipe in a bog, rose shoals of fish, of the genus monoptera, which have no other fins but their tail. I recognized the Javanese, a real serpent two and a half feet long, of a livid color underneath, and which might easily be mistaken for a conger eel if it was not for the golden stripes on its sides. In the genus stromateus, whose bodies are very flat and oval, I saw some of the most brilliant colors, carrying their dorsal fin like a scythe; an excellent eating fish, which, dried and pickled, is known by the name of karawade; then some tranquebars, belonging to the genus apsiphoroides, whose body is covered with a shell cuirass of eight longitudinal plates.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "29",
+   695
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "genus",
+  "pickled",
+  "longitudinal",
+  "shoals"
+ ],
+ "spans": [
+  [
+   0,
+   131
+  ],
+  [
+   131,
+   331
+  ],
+  [
+   331,
+   576
+  ],
+  [
+   576,
+   695
+  ]
+ ],
+ "center": [
+  0,
+  131
+ ],
+ "quote": "Over our feet, like coveys of snipe in a bog, rose shoals of fish, of the genus monoptera, which have no other fins but their tail.",
+ "contrast": " In the genus stromateus, whose bodies are very flat and oval, I saw some of the most brilliant colors, carrying their dorsal fin like a scythe; an excellent eating fish, which, dried and pickled, is known by the name of karawade; then some tran",
+ "previous": 0.40624359250068665,
+ "link": 1231,
+ "similarity": 0.7688,
+ "note": "邻段对照，线索「but」。跨章 1231，共词 genus, longitudinal, fish, colors。",
+ "ask": "结合「genus」，观察者看不到什么？",
+ "interpretation": "该短语以比喻手法描绘鱼群跃出水面的动态，将鱼群比作沼泽中成群的鹬鸟，强调其数量之多与上升之迅疾。此比喻强化视觉冲击力，暗示鱼群密集且具突发性。短语后接“of the genus monoptera”，明确物种归属，使比喻具科学依据。未解决的问题：为何作者用“coveys of snipe”而非其他鸟类比喻？是否因鹬鸟与鱼群在形态或行为上有相似性？",
+ "anchor": "Over our feet, like coveys of snipe in a bog, rose shoals of fish, of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 296,
+  "total_tokens": 410,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,122 @@
+{
+ "id": 2210,
+ "text": "I looked in my turn, and could not repress a gesture of disgust. Before my eyes was a horrible monster, worthy to figure in the legends of the marvelous. It was an immense cuttle-fish, being eight yards long. It swam crossways in the direction of the Nautilus with great speed, watching us with its enormous staring green eyes. Its eight arms, or rather feet, fixed to its head, that have given the name of cephalopod to these animals, were twice as long as its body, and were twisted like the Furies’ hair. One could see the 250 air-holes on the inner side of the tentacles. The monster’s mouth, a horned beak like a parrot’s, opened and shut vertically. Its tongue, a horned substance, furnished with several rows of pointed teeth, came out quivering from this veritable pair of shears. What a freak of nature—a bird’s beak on a mollusk! Its spindle-like body formed a fleshy mass that might weigh 4,000 to 5,000 lbs.; the varying color changing with great rapidity, according to the irritation of the animal, passed successively from livid gray to reddish-brown. What irritated this mollusk? No doubt the presence of the Nautilus, more formidable than itself, and on which its suckers or its jaws had no hold. Yet, what monsters these poulps are! What vitality the Creator has given them! What vigor in their movements! And they possess three hearts! Chance had brought us in presence of this cuttle-fish, and I did not wish to lose the opportunity of carefully studying this specimen of cephalopods. I overcame the horror that inspired me; and, taking a pencil, began to draw it.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "41",
+   1583
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "horned",
+  "beak",
+  "mollusk",
+  "cuttle"
+ ],
+ "spans": [
+  [
+   0,
+   64
+  ],
+  [
+   64,
+   153
+  ],
+  [
+   153,
+   208
+  ],
+  [
+   208,
+   327
+  ],
+  [
+   327,
+   507
+  ],
+  [
+   507,
+   575
+  ],
+  [
+   575,
+   655
+  ],
+  [
+   655,
+   788
+  ],
+  [
+   788,
+   839
+  ],
+  [
+   839,
+   1065
+  ],
+  [
+   1065,
+   1094
+  ],
+  [
+   1094,
+   1212
+  ],
+  [
+   1212,
+   1249
+  ],
+  [
+   1249,
+   1291
+  ],
+  [
+   1291,
+   1322
+  ],
+  [
+   1322,
+   1353
+  ],
+  [
+   1353,
+   1503
+  ],
+  [
+   1503,
+   1583
+  ]
+ ],
+ "center": [
+  64,
+  153
+ ],
+ "quote": " Before my eyes was a horrible monster, worthy to figure in the legends of the marvelous.",
+ "contrast": " Yet, what monsters these poulps are!",
+ "previous": 0.5841621160507202,
+ "link": 1929,
+ "similarity": 0.8036,
+ "note": "邻段对照，线索「Yet」。跨章 1929，共词 monster, eight, body, quivering。",
+ "ask": "结合「horned」，动机来自自述还是旁观推断？",
+ "interpretation": "作者目睹一只八码长的巨型乌贼，其外形骇人，眼睛巨大、触手扭曲如复仇女神之发，口部如鹦鹉喙，舌带尖牙，体色随情绪瞬变。此描述呼应“worthy to figure in the legends”，强调其超自然的恐怖与奇异，使读者感知其非现实之感。但原文未解释为何作者称其“horrible monster”却仍愿研究，亦未说明“legendary”是否因人类认知局限所致。",
+ "anchor": "Before my eyes was a horrible monster, worthy to figure in the legends",
+ "offset": 65,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 491,
+  "total_tokens": 600,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "legendary"
+ ]
+}

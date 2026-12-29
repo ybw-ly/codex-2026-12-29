@@ -1,0 +1,78 @@
+{
+ "id": 148,
+ "text": "How can I describe my emotions at this catastrophe, or how delineate the wretch whom with such infinite pains and care I had endeavoured to form? His limbs were in proportion, and I had selected his features as beautiful. Beautiful!—Great God! His yellow skin scarcely covered the work of muscles and arteries beneath; his hair was of a lustrous black, and flowing; his teeth of a pearly whiteness; but these luxuriances only formed a more horrid contrast with his watery eyes, that seemed almost of the same colour as the dun white sockets in which they were set, his shrivelled complexion and straight black lips.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "3",
+   615
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "black",
+  "skin",
+  "lustrous",
+  "watery"
+ ],
+ "spans": [
+  [
+   0,
+   145
+  ],
+  [
+   145,
+   221
+  ],
+  [
+   221,
+   232
+  ],
+  [
+   232,
+   243
+  ],
+  [
+   243,
+   488
+  ],
+  [
+   488,
+   615
+  ]
+ ],
+ "center": [
+  0,
+  145
+ ],
+ "quote": "How can I describe my emotions at this catastrophe, or how delineate the wretch whom with such infinite pains and care I had endeavoured to form?",
+ "contrast": " His yellow skin scarcely covered the work of muscles and arteries beneath; his hair was of a lustrous black, and flowing; his teeth of a pearly whiteness; but these luxuriances only formed a more horrid contrast with his watery eyes, that seeme",
+ "previous": 0.6325134038925171,
+ "link": 349,
+ "similarity": 0.7254,
+ "note": "邻段对照，线索「but」。跨章 349，向量相近，未命中共词。",
+ "ask": "结合「black」，观察者看不到什么？",
+ "interpretation": "作者以反问句式表达对造物失败的震惊与无力，强调“描述”与“勾勒”之难，暗示其情感已超语言可承载。此短语与后文对怪物外貌的细致描写形成对照：越是详尽刻画，越显其“恐怖”与“反差”，强化作者的失控感。未解问题：为何作者称其为“catastrophe”，却未说明“失败”的具体后果或责任归属？",
+ "anchor": "How can I describe my emotions at this catastrophe, or how delineate t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 250,
+  "total_tokens": 353,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "描述",
+  "勾勒",
+  "恐怖",
+  "反差",
+  "失败"
+ ]
+}

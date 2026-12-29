@@ -1,0 +1,72 @@
+{
+ "id": 1731,
+ "text": "I understood now. This was the scene of the battle of the 22d of October, 1702. Here on this very spot the galleons laden for the Spanish government had sunk. Here Captain Nemo came, according to his wants, to pack up those millions with which he burdened the Nautilus. It was for him and him alone America had given up her precious metals. He was heir direct, without anyone to share in those treasures torn from the Incas and from the conquered of Ferdinand Cortez.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "55",
+   467
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "metals",
+  "pack",
+  "anyone",
+  "october"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   79
+  ],
+  [
+   79,
+   158
+  ],
+  [
+   158,
+   269
+  ],
+  [
+   269,
+   340
+  ],
+  [
+   340,
+   467
+  ]
+ ],
+ "center": [
+  79,
+  158
+ ],
+ "quote": " Here on this very spot the galleons laden for the Spanish government had sunk.",
+ "contrast": " This was the scene of the battle of the 22d of October, 1702.",
+ "previous": 0.654927670955658,
+ "link": 1851,
+ "similarity": 0.6805,
+ "note": "邻段对照。跨章 1851，共词 nemo, nautilus。",
+ "ask": "结合「metals」，行动改变了谁的处境？",
+ "interpretation": "此处明确指出沉船位置与历史事件的重合，强调西班牙运银船在此处沉没，与后文尼莫船长劫掠宝藏形成因果关联。该短语将地理坐标与历史事实绑定，为后续解释尼莫行为提供背景依据。但原文未说明为何沉船恰好在此处，亦未解释尼莫如何精准定位此地，此为未解之谜。",
+ "anchor": "Here on this very spot the galleons laden for the Spanish government h",
+ "offset": 80,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 224,
+  "total_tokens": 312,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

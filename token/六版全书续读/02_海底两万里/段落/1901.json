@@ -1,0 +1,56 @@
+{
+ "id": 1901,
+ "text": "“Are these cetacea as large as those of the northern seas?” asked he.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "39",
+   69
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "cetacea",
+  "northern",
+  "seas",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   69
+  ]
+ ],
+ "center": [
+  0,
+  59
+ ],
+ "quote": "“Are these cetacea as large as those of the northern seas?”",
+ "contrast": " asked he.",
+ "previous": 0.3729935884475708,
+ "link": 94,
+ "similarity": 0.7059,
+ "note": "与上段关联较弱。跨章 94，共词 asked。",
+ "ask": "结合「cetacea」，答复改变了先前哪项要求？",
+ "interpretation": "该句为直接引语，提问者在比较当前观察到的鲸类体型与北海水域鲸类的体型。短语“cetacea”指鲸目动物，“northern seas”暗示地理参照点，构成对比结构。提问者未说明观察对象或数据来源，仅设问，未提供判断依据。未解决的问题是：提问者如何得知北海水域鲸类体型？是否基于经验、文献或他人报告？",
+ "anchor": "“Are these cetacea as large as those of the northern seas?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 131,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

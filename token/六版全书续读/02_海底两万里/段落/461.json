@@ -1,0 +1,72 @@
+{
+ "id": 461,
+ "text": "These words of the commander had a great effect upon me. I cannot deny it. My weak point was touched; and I forgot, for a moment, that the contemplation of these sublime subjects was not worth the loss of liberty. Besides, I trusted to the future to decide this grave question. So I contented myself with saying:",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "51",
+   312
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "forgot",
+  "subjects",
+  "contemplation",
+  "sublime"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   74
+  ],
+  [
+   74,
+   213
+  ],
+  [
+   213,
+   277
+  ],
+  [
+   277,
+   312
+  ]
+ ],
+ "center": [
+  74,
+  213
+ ],
+ "quote": " My weak point was touched; and I forgot, for a moment, that the contemplation of these sublime subjects was not worth the loss of liberty.",
+ "contrast": "These words of the commander had a great effect upon me.",
+ "previous": 0.6491273641586304,
+ "link": 1693,
+ "similarity": 0.7506,
+ "note": "邻段对照。跨章 1693，共词 future, words。",
+ "ask": "结合「forgot」，转变之前的必要条件是什么？",
+ "interpretation": "指挥官的话触动了我内心的软肋，使我短暂忘却了沉思崇高理念所付出的自由代价。此处“my weak point was touched”直指作者情感上的脆弱处，使理性让位于情绪，从而暂时放弃对自由的坚持。该短语与后文“forgot...loss of liberty”形成因果：情绪波动导致价值判断失衡。未解问题：作者为何在“未来会决定”这一理性预期下仍选择妥协？",
+ "anchor": "My weak point was touched; and I forgot, for a moment, that the contem",
+ "offset": 75,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 186,
+  "total_tokens": 286,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "my weak point was touched",
+  "forgot...loss of liberty",
+  "未来会决定"
+ ]
+}

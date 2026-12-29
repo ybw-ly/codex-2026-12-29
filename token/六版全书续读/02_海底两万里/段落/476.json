@@ -1,0 +1,59 @@
+{
+ "id": 476,
+ "text": "“I can understand perfectly, sir, that your nets furnish excellent fish for your table; I can understand also that you hunt aquatic game in your submarine forests; but I cannot understand at all how a particle of meat, no matter how small, can figure in your bill of fare.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "66",
+   273
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "understand",
+  "particle",
+  "fare",
+  "figure"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   273
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“I can understand perfectly, sir, that your nets furnish excellent fish for your table; I can understand also that you hunt aquatic game in your submarine forests; but I cannot understand at all how a particle of meat, no matter how small, can f",
+ "contrast": "igure in your bill of fare.”",
+ "previous": 0.6756081581115723,
+ "link": 909,
+ "similarity": 0.6886,
+ "note": "延续上段，线索「but」。跨章 909，共词 meat, game, fish。",
+ "ask": "结合「understand」，观察者看不到什么？",
+ "interpretation": "该句明示说话者承认对方捕鱼工具高效，鱼质优良，属事实性认可。其与后文“无法理解肉如何入菜单”形成对比，凸显逻辑转折：前半句为铺垫，后半句为质疑核心。但未解释“为何肉不能入菜单”，也未说明“肉”与“鱼”的语义边界，此问题原文未解决。",
+ "anchor": "“I can understand perfectly, sir, that your nets furnish excellent fis",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 169,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法理解肉如何入菜单",
+  "为何肉不能入菜单"
+ ]
+}

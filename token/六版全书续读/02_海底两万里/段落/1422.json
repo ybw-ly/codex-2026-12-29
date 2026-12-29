@@ -1,0 +1,63 @@
+{
+ "id": 1422,
+ "text": "“There exist several explanations on the subject, M. Aronnax. Would you like to know the opinion of a chronicler of the fourteenth century?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "45",
+   140
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "explanations",
+  "century",
+  "chronicler",
+  "fourteenth"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   61
+  ],
+  [
+   61,
+   140
+  ]
+ ],
+ "center": [
+  61,
+  140
+ ],
+ "quote": " Would you like to know the opinion of a chronicler of the fourteenth century?”",
+ "contrast": " Aronnax.",
+ "previous": 0.4476895332336426,
+ "link": 2267,
+ "similarity": 0.6894,
+ "note": "邻段对照。跨章 2267，共词 aronnax。",
+ "ask": "结合「explanations」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语是叙述者向阿龙纳斯提出的邀请式提问，暗示存在多个解释，而“十四世纪编年史家”的意见是其中之一，可能用于对比或增添历史维度。此短语与前文“存在若干解释”形成衔接，暗示后续将引入非现代视角。但原文未说明为何选择十四世纪编年史家，也未交代其观点内容，故其选择依据与实际观点仍属未解之谜。",
+ "anchor": "Would you like to know the opinion of a chronicler of the fourteenth c",
+ "offset": 62,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 148,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "十四世纪编年史家",
+  "存在若干解释"
+ ]
+}

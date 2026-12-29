@@ -1,0 +1,52 @@
+{
+ "id": 1269,
+ "text": "“Faith, sir,” said Ned Land, “your Captain Nemo—the devil take him—has just made us a very pleasant offer!”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "20",
+   107
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "devil",
+  "faith",
+  "pleasant",
+  "offer"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "“Faith, sir,” said Ned Land, “your Captain Nemo—the devil take him—has just made us a very pleasant offer!”",
+ "contrast": "",
+ "previous": 0.37524718046188354,
+ "link": 1561,
+ "similarity": 0.7818,
+ "note": "与上段关联较弱。跨章 1561，共词 offer, nemo。",
+ "ask": "结合「devil」，答复改变了先前哪项要求？",
+ "interpretation": "陆地人用“Faith, sir”开头，语气带讽刺，表明他虽表面接受，实则不满。他称“Captain Nemo”为“the devil take him”，直指其敌意，暗示此人虽提供“pleasant offer”，却令人不齿。此语既表态度，也暗含对诺第留斯号行为的质疑。未解问题：为何陆地人明知对方是敌人，仍接受其提议？是否另有隐情？",
+ "anchor": "“Faith, sir,” said Ned Land, “your Captain Nemo—the devil take him—has",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 151,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

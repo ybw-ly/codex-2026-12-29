@@ -1,0 +1,85 @@
+{
+ "id": 248,
+ "text": "WE PASSED A FEW sad hours, until eleven o‘clock, when the trial was to commence. My father and the rest of the family being obliged to attend as witnesses, I accompanied them to the court. During the whole of this wretched mockery of justice I suffered living torture. It was to be decided, whether the result of my curiosity and lawless devices would cause the death of two of my fellow-beings: one a smiling babe, full of innocence and joy; the other far more dreadfully murdered, with every aggravation of infamy that could make the murder memorable in horror. Justine also was a girl of merit, and possessed qualities which promised to render her life happy: now all was to be obliterated in an ignominious grave; and I the cause! A thousand times rather would I have confessed myself guilty of the crime ascribed to Justine; but I was absent when it was committed, and such a declaration would have been considered as the ravings of a madman, and would not have exculpated her who suffered through me.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "2",
+   1006
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "suffered",
+  "memorable",
+  "ascribed",
+  "cause"
+ ],
+ "spans": [
+  [
+   0,
+   80
+  ],
+  [
+   80,
+   188
+  ],
+  [
+   188,
+   268
+  ],
+  [
+   268,
+   513
+  ],
+  [
+   513,
+   563
+  ],
+  [
+   563,
+   734
+  ],
+  [
+   734,
+   979
+  ],
+  [
+   979,
+   1006
+  ]
+ ],
+ "center": [
+  0,
+  80
+ ],
+ "quote": "WE PASSED A FEW sad hours, until eleven o‘clock, when the trial was to commence.",
+ "contrast": " A thousand times rather would I have confessed myself guilty of the crime ascribed to Justine; but I was absent when it was committed, and such a declaration would have been considered as the ravings of a madman, and would not have exculpated h",
+ "previous": 0.50224369764328,
+ "link": 289,
+ "similarity": 0.7698,
+ "note": "邻段对照，线索「until」。跨章 289，共词 suffered, justine, guilty, committed。",
+ "ask": "结合「suffered」，转变之前的必要条件是什么？",
+ "interpretation": "作者与家人在庭审前等待数小时，时间拖至十一点，审判即将开始。这段描写强调等待的“悲伤”与“漫长”，暗示心理煎熬。作者未直接说明为何“悲伤”，但结合后文可知，他因自身罪行可能致人死亡而恐惧。此处“sad hours”与后文“living torture”形成情绪铺垫，但未解释为何“sad”——是因审判的荒谬？还是因自身罪责？原文未解答“悲伤”的具体来源。",
+ "anchor": "WE PASSED A FEW sad hours, until eleven o‘clock, when the trial was to",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 340,
+  "total_tokens": 450,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "悲伤",
+  "漫长",
+  "悲伤",
+  "悲伤"
+ ]
+}

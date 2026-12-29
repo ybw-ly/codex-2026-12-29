@@ -1,0 +1,61 @@
+{
+ "id": 1616,
+ "text": "“But where does he take his millions to?” asked Ned Land.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "85",
+   57
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "millions",
+  "does",
+  "take",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   57
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "“But where does he take his millions to?”",
+ "contrast": " asked Ned Land.",
+ "previous": 0.2816629111766815,
+ "link": 2041,
+ "similarity": 0.8302,
+ "note": "与上段关联较弱，线索「But」。跨章 2041，共词 land。",
+ "ask": "结合「millions」，行动改变了谁的处境？",
+ "interpretation": "这句话是尼德·兰对某人巨额财富去向的质疑，隐含对经济行为或道德动机的怀疑。短语“where does he take his millions to”通过“take...to”结构，暗示财富被转移、使用或隐藏的目的地，而非单纯询问金额归属。此句未明示具体用途，但暗示了对财富流动的不信任。未解决的问题是：此人是否真的在“使用”财富，还是在“隐藏”或“非法转移”？",
+ "anchor": "“But where does he take his millions to?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 122,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "take...to",
+  "使用",
+  "隐藏",
+  "非法转移"
+ ]
+}

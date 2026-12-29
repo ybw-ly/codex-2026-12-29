@@ -1,0 +1,156 @@
+{
+ "id": 797,
+ "text": "At three o‘clock on the morning of the 26th of November, the Nautilus crossed the Tropic of Cancer at 172° longitude. On the 27th instant it sighted the Sandwich Islands, where Cook died, February 14, 1779. We had then gone 4,860 leagues from our starting-point. In the morning, when I went on the platform, I saw, two miles to windward, Hawaii, the largest of the seven islands that form the group. I saw clearly the cultivated ranges, and the several mountain-chains that run parallel with the side, and the volcanoes that overtop Mouna-Rea, which rise 5,000 yards above the level of the sea. Besides other things the nets brought up were several flabellariæ and graceful polypi, that are peculiar to that part of the ocean. The direction of the Nautilus was still to the southeast. It crossed the equator December 1, in 142° longitude; and on the 4th of the same month, after crossing rapidly and without anything particular occurring, we sighted the Marquesas group. I saw, three miles off, at 8° 57’ latitude south, and 139° 32’ west longitude, Martin’s peak in Nouka-Hiva, the largest of the group that belongs to France. I only saw the woody mountains against the horizon, because Captain Nemo did not wish to bring the ship to the wind. There the nets brought up beautiful specimens of fish: choryphenes, with azure fins and tails like gold, the flesh of which is unrivaled; hologymnoses, nearly destitute of scales, but of exquisite flavor; ostorhyncs, with bony jaws, and yellow-tinged thasards, as good as bonitos; all fish that would be of use to us. After leaving these charming islands protected by the French flag, from the 4th to the 11 th of December the Nautilus sailed over about 2,000 miles. This navigation was remarkable for the meeting with an immense shoal of calmars, near neighbors to the cuttle. The French fishermen call them hornets; they belong to the cephalopod class, and to the dibranchial family, that comprehends the cuttles and the argonauts. These animals were particularly studied by students of antiquity, and they furnished numerous metaphors to the popular orators, as well as excellent dishes for the tables of the rich citizens, if one can believe Athenæus, a Greek doctor, who lived before Galen. It was during the night of the 9th or 10th of December that the Nautilus came across this shoal of mollusks, that are peculiarly nocturnal. One could count them by millions. They emigrate from the temperate to the warmer zones, following the track of herrings and sardines. We watched them through the thick crystal panes, swimming down the wind with great rapidity, moving by means of their locomotive tube, pursuing fish and mollusks, eating the little ones, eaten by the big ones, and tossing about in indescribable confusion the ten arms that nature has placed on their heads like a crest of pneumatic serpents. The Nautilus, in spite of its speed, sailed for several hours in the midst of these animals, and its nets brought in an enormous quantity, among which I recognized the nine species that D’Orbigny classed for the Pacific. One saw, while crossing, that the sea displays the most wonderful sights. They were in endless variety. The scene changed continually, and we were called upon not only to contemplate the works of the Creator in the midst of the liquid element, but to penetrate the awful mysteries of the ocean.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "22",
+   3372
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "december",
+  "group",
+  "nets",
+  "largest"
+ ],
+ "spans": [
+  [
+   0,
+   117
+  ],
+  [
+   117,
+   206
+  ],
+  [
+   206,
+   262
+  ],
+  [
+   262,
+   399
+  ],
+  [
+   399,
+   594
+  ],
+  [
+   594,
+   726
+  ],
+  [
+   726,
+   784
+  ],
+  [
+   784,
+   970
+  ],
+  [
+   970,
+   1127
+  ],
+  [
+   1127,
+   1244
+  ],
+  [
+   1244,
+   1489
+  ],
+  [
+   1489,
+   1562
+  ],
+  [
+   1562,
+   1711
+  ],
+  [
+   1711,
+   1822
+  ],
+  [
+   1822,
+   1978
+  ],
+  [
+   1978,
+   2223
+  ],
+  [
+   2223,
+   2240
+  ],
+  [
+   2240,
+   2380
+  ],
+  [
+   2380,
+   2414
+  ],
+  [
+   2414,
+   2514
+  ],
+  [
+   2514,
+   2759
+  ],
+  [
+   2759,
+   2856
+  ],
+  [
+   2856,
+   3077
+  ],
+  [
+   3077,
+   3151
+  ],
+  [
+   3151,
+   3181
+  ],
+  [
+   3181,
+   3372
+  ]
+ ],
+ "center": [
+  0,
+  117
+ ],
+ "quote": "At three o‘clock on the morning of the 26th of November, the Nautilus crossed the Tropic of Cancer at 172° longitude.",
+ "contrast": " I only saw the woody mountains against the horizon, because Captain Nemo did not wish to bring the ship to the wind.",
+ "previous": 0.7478956580162048,
+ "link": 1233,
+ "similarity": 0.8816,
+ "note": "延续上段，线索「because」。跨章 1233，共词 nets, longitude, brought, fish。",
+ "ask": "结合「december」，观察者看不到什么？",
+ "interpretation": "该句明示“鹦鹉螺号”于11月26日凌晨三点穿越北回归线，经纬度为172°，是航行进程中的地理坐标节点。此事件为后续观测夏威夷群岛、计算航程（4,860海里）提供时间与空间基准。其与后文“见夏威夷”“过赤道”等事件形成连续航程链条，暗示航行节奏与地理目标的精确性。未解决的问题：为何选择凌晨三点穿越北回归线？是否与天文观测或规避洋流有关？原文未作说明。",
+ "anchor": "At three o‘clock on the morning of the 26th of November, the Nautilus ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 129,
+  "prompt_tokens": 936,
+  "total_tokens": 1065,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "见夏威夷",
+  "过赤道"
+ ]
+}

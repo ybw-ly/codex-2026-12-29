@@ -1,0 +1,52 @@
+{
+ "id": 1906,
+ "text": "Then returning to the conversation, he said:",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "44",
+   44
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "returning",
+  "conversation"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ]
+ ],
+ "center": [
+  0,
+  44
+ ],
+ "quote": "Then returning to the conversation, he said:",
+ "contrast": "",
+ "previous": 0.3987848162651062,
+ "link": 418,
+ "similarity": 0.6806,
+ "note": "邻段对照。跨章 418，共词 conversation。",
+ "ask": "结合「returning」，答复改变了先前哪项要求？",
+ "interpretation": "该短语表明说话人此前曾中断对话，现重新参与其中，暗示有短暂离场或插话。其结构“Then returning to...”强调回归动作，暗示时间顺序与语境衔接。与后文“he said”结合，说明回归后立即发言，可能带有承接或补充性质。未说明他为何中断、中断时长或发言内容，故无法判断其回归是否主动或是否引发新话题。",
+ "anchor": "Then returning to the conversation, he said:",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 118,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Then returning to..."
+ ]
+}

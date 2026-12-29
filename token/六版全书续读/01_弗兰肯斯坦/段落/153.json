@@ -1,0 +1,66 @@
+{
+ "id": 153,
+ "text": "I continued walking in this manner for some time, endeavouring, by bodily exercise, to ease the load that weighed upon my mind. I traversed the streets, without any clear conception of where I was, or what I was doing. My heart palpitated in the sickness of fear; and I hurried on with irregular steps, not daring to look about me:—",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "8",
+   332
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "irregular",
+  "ease",
+  "load",
+  "bodily"
+ ],
+ "spans": [
+  [
+   0,
+   127
+  ],
+  [
+   127,
+   218
+  ],
+  [
+   218,
+   332
+  ]
+ ],
+ "center": [
+  0,
+  127
+ ],
+ "quote": "I continued walking in this manner for some time, endeavouring, by bodily exercise, to ease the load that weighed upon my mind.",
+ "contrast": " My heart palpitated in the sickness of fear; and I hurried on with irregular steps, not daring to look about me:—",
+ "previous": 0.6126057505607605,
+ "link": 217,
+ "similarity": 0.7404,
+ "note": "邻段对照。跨章 217，共词 fear, mind, time。",
+ "ask": "结合「irregular」，行动改变了谁的处境？",
+ "interpretation": "作者持续以这种状态前行，试图通过身体活动缓解心理重负。此行为是其应对内心恐惧的直接手段，与后文“心悸”“不敢环顾”形成因果呼应。明示其行动目的为“减轻心载”，但未说明为何“身体运动”能缓解心理压力，亦未解释“此方式”具体指何——是无目的乱走？还是有意识的自我调节？",
+ "anchor": "I continued walking in this manner for some time, endeavouring, by bod",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 190,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "心悸",
+  "不敢环顾",
+  "减轻心载",
+  "身体运动",
+  "此方式"
+ ]
+}

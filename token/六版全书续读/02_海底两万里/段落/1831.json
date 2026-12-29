@@ -1,0 +1,54 @@
+{
+ "id": 1831,
+ "text": "“Picture to yourselves,” said I, “what this crater must have been when filled with boiling lava, and when the level of the incandescent liquid rose to the orifice of the mountain, as though melted on the top of a hot plate.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "34",
+   224
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "yourselves",
+  "orifice",
+  "melted",
+  "picture"
+ ],
+ "spans": [
+  [
+   0,
+   224
+  ]
+ ],
+ "center": [
+  0,
+  224
+ ],
+ "quote": "“Picture to yourselves,” said I, “what this crater must have been when filled with boiling lava, and when the level of the incandescent liquid rose to the orifice of the mountain, as though melted on the top of a hot plate.”",
+ "contrast": "",
+ "previous": 0.5369468331336975,
+ "link": 1789,
+ "similarity": 0.7187,
+ "note": "邻段对照。跨章 1789，共词 crater, lava, liquid。",
+ "ask": "结合「yourselves」，观察者看不到什么？",
+ "interpretation": "“Picture to yourselves”是作者引导读者想象的指令，旨在唤起视觉与感官体验。其后“what this crater must have been when”强调对过去状态的推测，结合“filled with boiling lava”和“level rose to the orifice”，构建出火山喷发时熔岩充盈、逼近出口的动态场景。该短语与后续细节形成因果关系：因熔岩上升至口部，故推断其曾具爆炸性。未解决的问题：作者如何确保读者能准确还原这一视觉？是否依赖共同经验？",
+ "anchor": "“Picture to yourselves,” said I, “what this crater must have been when",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 167,
+  "total_tokens": 286,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "level rose to the orifice"
+ ]
+}

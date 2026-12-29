@@ -1,0 +1,47 @@
+{
+ "id": 1062,
+ "text": "“What is that, sir?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "64",
+   20
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   20
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“What is that, sir?”",
+ "contrast": "",
+ "previous": 0.46069008111953735,
+ "link": 579,
+ "similarity": 0.8876,
+ "note": "邻段对照。跨章 579，向量相近，未命中共词。",
+ "ask": "结合「“What is that, sir?”」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是直接引语，表明说话者对某物或某事感到困惑或质疑，带有礼貌的敬语“sir”显示说话者可能地位较低或对对方身份有所尊重。此句常用于对话中引发后续解释或澄清，其功能是开启信息交流。未说明说话者所指对象，也未交代对方反应，因此无法判断对话背景或意图。",
+ "anchor": "“What is that, sir?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 113,
+  "total_tokens": 199,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

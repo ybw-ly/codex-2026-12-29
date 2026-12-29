@@ -1,0 +1,58 @@
+{
+ "id": 1059,
+ "text": "“Nothing can be more simple,” said Captain Nemo. And pressing an electric button, he transmitted an order to the ship’s crew.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "61",
+   125
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "transmitted",
+  "pressing",
+  "button",
+  "simple"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   125
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "“Nothing can be more simple,” said Captain Nemo.",
+ "contrast": " And pressing an electric button, he transmitted an order to the ship’s crew.",
+ "previous": 0.3407111167907715,
+ "link": 725,
+ "similarity": 0.7542,
+ "note": "与上段关联较弱。跨章 725，共词 nemo。",
+ "ask": "结合「transmitted」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是尼莫船长在操作电钮前的陈述，强调他即将执行的动作极其简单直接。此语与后文“按电钮发令”形成因果呼应，凸显其技术操作的高效与权威。明示的是动作的简易性，但未说明为何他如此强调，也未解释该操作在整体计划中的作用，这使读者无法判断其背后的战略意图。",
+ "anchor": "“Nothing can be more simple,” said Captain Nemo.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 140,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "按电钮发令"
+ ]
+}

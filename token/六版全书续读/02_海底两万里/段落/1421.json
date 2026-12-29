@@ -1,0 +1,61 @@
+{
+ "id": 1421,
+ "text": "“I agree with you,” said I; “and steam seems to have killed all gratitude in the hearts of sailors. But, captain, since you seem to have especially studied this sea, can you tell me the origin of its name?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "44",
+   206
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "gratitude",
+  "studied",
+  "agree",
+  "hearts"
+ ],
+ "spans": [
+  [
+   0,
+   99
+  ],
+  [
+   99,
+   206
+  ]
+ ],
+ "center": [
+  0,
+  99
+ ],
+ "quote": "“I agree with you,” said I; “and steam seems to have killed all gratitude in the hearts of sailors.",
+ "contrast": " But, captain, since you seem to have especially studied this sea, can you tell me the origin of its name?”",
+ "previous": 0.6411224007606506,
+ "link": 479,
+ "similarity": 0.6399,
+ "note": "邻段对照，线索「But」。跨章 479，向量相近，未命中共词。",
+ "ask": "结合「gratitude」，动机来自自述还是旁观推断？",
+ "interpretation": "说话者先认同对方观点，随即转折指出蒸汽动力削弱了水手们的感恩之心，暗示技术进步改变了人与自然的关系。此句承接前文对航海变迁的讨论，将“蒸汽”与“感恩”并置，形成隐喻性批判。但未解释“蒸汽如何杀死感恩”，也未说明“感恩”具体指什么，其因果机制原文未展开。",
+ "anchor": "“I agree with you,” said I; “and steam seems to have killed all gratit",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 166,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "蒸汽",
+  "感恩",
+  "蒸汽如何杀死感恩",
+  "感恩"
+ ]
+}

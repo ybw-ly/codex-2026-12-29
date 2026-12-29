@@ -1,0 +1,70 @@
+{
+ "id": 1907,
+ "text": "“You spoke of the cachalot as a small creature. I have heard of gigantic ones. They are intelligent cetacea. It is said of some that they cover themselves with seaweed and fucus, and then are taken for islands. People encamp upon them, and settle there; light a fire—”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "45",
+   268
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "cover",
+  "settle",
+  "cachalot",
+  "intelligent"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   78
+  ],
+  [
+   78,
+   108
+  ],
+  [
+   108,
+   210
+  ],
+  [
+   210,
+   268
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "“You spoke of the cachalot as a small creature.",
+ "contrast": " It is said of some that they cover themselves with seaweed and fucus, and then are taken for islands.",
+ "previous": 0.3308110237121582,
+ "link": 1998,
+ "similarity": 0.7599,
+ "note": "与上段关联较弱。跨章 1998，共词 ones。",
+ "ask": "结合「cover」，观察者看不到什么？",
+ "interpretation": "该句为反驳性陈述，直接回应前文对“ cachalot ”（抹香鲸）体型的轻描淡写。说话者强调其实际可巨大，暗示前文认知有误。此短语作为转折点，引出后文对抹香鲸智慧与伪装行为的描述，形成认知升级。但原文未说明“小”这一说法的来源，亦未解释为何说话者坚持“巨大”之说，其依据是否来自目击或传说，尚无明示。",
+ "anchor": "“You spoke of the cachalot as a small creature.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 175,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "巨大"
+ ]
+}

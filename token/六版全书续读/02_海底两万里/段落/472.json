@@ -1,0 +1,58 @@
+{
+ "id": 472,
+ "text": "Captain Nemo looked at me. I asked him no questions, but he guessed my thoughts, and answered of his own accord the questions which I was burning to address to him.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "62",
+   164
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "questions",
+  "guessed",
+  "address",
+  "thoughts"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   164
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "Captain Nemo looked at me.",
+ "contrast": " I asked him no questions, but he guessed my thoughts, and answered of his own accord the questions which I was burning to address to him.",
+ "previous": 0.41605836153030396,
+ "link": 1067,
+ "similarity": 0.7692,
+ "note": "邻段对照，线索「but」。跨章 1067，共词 asked, nemo。",
+ "ask": "结合「questions」，答复改变了先前哪项要求？",
+ "interpretation": "Captain Nemo looked at me——这一动作暗示他洞察力极强，能感知对方未言之思。此句为后续“他主动回答我心中所想”埋下伏笔，表明其观察力与心理预判能力。明示的是视觉接触，暗示的是心理互动。未解决的问题是：他如何在无对话前提下精准捕捉对方思维？",
+ "anchor": "Captain Nemo looked at me.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 143,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他主动回答我心中所想"
+ ]
+}

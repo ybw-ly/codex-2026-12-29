@@ -1,0 +1,94 @@
+{
+ "id": 287,
+ "text": "At these moments I wept bitterly, and wished that peace would revisit my mind only that I might afford them consolation and happiness. But that could not be. Remorse extinguished every hope. I had been the author of unalterable evils; and I lived in daily fear, lest the monster whom I had created should perpetrate some new wickedness. I had an obscure feeling that all was not over, and that he would still commit some signal crime, which by its enormity should almost efface the recollection of the past. There was always scope for fear, so long as anything I loved remained behind. My abhorrence of this fiend cannot be conceived. When I thought of him, I gnashed my teeth, my eyes became inflamed, and I ardently wished to extinguish that life which I had so thoughtlessly bestowed. When I reflected on his crimes and malice, my hatred and revenge burst all bounds of moderation. I would have made a pilgrimage to the highest peak of the Andes, could I, when there, have precipitated him to their base. I wished to see him again, that I might wreak the utmost extent of abhorrence on his head, and avenge the deaths of William and Justine.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "7",
+   1144
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "abhorrence",
+  "wished",
+  "revisit",
+  "signal"
+ ],
+ "spans": [
+  [
+   0,
+   134
+  ],
+  [
+   134,
+   157
+  ],
+  [
+   157,
+   190
+  ],
+  [
+   190,
+   336
+  ],
+  [
+   336,
+   507
+  ],
+  [
+   507,
+   585
+  ],
+  [
+   585,
+   634
+  ],
+  [
+   634,
+   787
+  ],
+  [
+   787,
+   884
+  ],
+  [
+   884,
+   1007
+  ],
+  [
+   1007,
+   1144
+  ]
+ ],
+ "center": [
+  1007,
+  1144
+ ],
+ "quote": " I wished to see him again, that I might wreak the utmost extent of abhorrence on his head, and avenge the deaths of William and Justine.",
+ "contrast": " But that could not be.",
+ "previous": 0.7037405967712402,
+ "link": 567,
+ "similarity": 0.8215,
+ "note": "延续上段，线索「But」。跨章 567，共词 fear, extinguish, malice, revenge。",
+ "ask": "结合「abhorrence」，动机来自自述还是旁观推断？",
+ "interpretation": "作者渴望再次见到自己创造的怪物，目的是彻底报复，将仇恨发挥到极致。这一愿望与前文所述的恐惧、悔恨和复仇欲直接相连，体现其心理已从被动恐惧转向主动追杀。明示的是复仇动机，猜测的是作者是否真有行动能力。原文未解决的问题是：作者为何明知怪物可能已逃逸，仍执着于“再次相见”？这是否暗示他仍存幻想或精神崩溃？",
+ "anchor": "I wished to see him again, that I might wreak the utmost extent of abh",
+ "offset": 1008,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 372,
+  "total_tokens": 470,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "再次相见"
+ ]
+}

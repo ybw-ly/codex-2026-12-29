@@ -1,0 +1,70 @@
+{
+ "id": 539,
+ "text": "I visited Edinburgh with languid eyes and mind; and yet that city might have interested the most unfortunate being. Clerval did not like it so well as Oxford: for the antiquity of the latter city was more pleasing to him. But the beauty and regularity of the new town of Edinburgh, its romantic castle, and its environs, the most delightful in the world, Arthur’s Seat, St. Bernard’s Well, and the Pentland Hills, compensated him for the change, and filled him with cheerfulness and admiration. But I was impatient to arrive at the termination of my journey.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "15",
+   558
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "edinburgh",
+  "city",
+  "languid",
+  "castle"
+ ],
+ "spans": [
+  [
+   0,
+   115
+  ],
+  [
+   115,
+   221
+  ],
+  [
+   221,
+   373
+  ],
+  [
+   373,
+   494
+  ],
+  [
+   494,
+   558
+  ]
+ ],
+ "center": [
+  0,
+  115
+ ],
+ "quote": "I visited Edinburgh with languid eyes and mind; and yet that city might have interested the most unfortunate being.",
+ "contrast": " Clerval did not like it so well as Oxford: for the antiquity of the latter city was more pleasing to him.",
+ "previous": 0.6524937748908997,
+ "link": 515,
+ "similarity": 0.7447,
+ "note": "邻段对照，线索「yet」。跨章 515，共词 clerval。",
+ "ask": "结合「edinburgh」，观察者看不到什么？",
+ "interpretation": "作者以“languid eyes and mind”形容自己游览爱丁堡时的精神状态，暗示其倦怠或缺乏热情，但随即转折指出，即便如此，这座城市仍足以吸引最不幸的人。这一对比凸显爱丁堡本身的魅力，与作者主观状态形成张力。明示的是作者的主观感受与城市客观吸引力的矛盾；猜测的是为何作者如此倦怠，是否与前文旅程有关。原文未解释作者“不耐烦”的具体原因。",
+ "anchor": "I visited Edinburgh with languid eyes and mind; and yet that city migh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 237,
+  "total_tokens": 340,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不耐烦"
+ ]
+}

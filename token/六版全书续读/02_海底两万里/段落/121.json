@@ -1,0 +1,56 @@
+{
+ "id": 121,
+ "text": "“Well, Ned, I repeat it with a conviction resting on the logic of facts. I believe in the existence of a mammal powerfully organized, belonging to the branch of vertebrata, like the whales, the cachalots, or the dolphins, and furnished with a horn of defense of great penetrating power.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "23",
+   287
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "logic",
+  "dolphins",
+  "conviction",
+  "mammal"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   287
+  ]
+ ],
+ "center": [
+  72,
+  287
+ ],
+ "quote": " I believe in the existence of a mammal powerfully organized, belonging to the branch of vertebrata, like the whales, the cachalots, or the dolphins, and furnished with a horn of defense of great penetrating power.”",
+ "contrast": "“Well, Ned, I repeat it with a conviction resting on the logic of facts.",
+ "previous": 0.4938962757587433,
+ "link": 2176,
+ "similarity": 0.6426,
+ "note": "邻段对照。跨章 2176，共词 believe。",
+ "ask": "结合「logic」，动机来自自述还是旁观推断？",
+ "interpretation": "作者明确表达对某种哺乳动物存在的信念，该动物组织结构强大，属于脊椎动物门，与鲸类、抹香鲸或海豚同支。此信念基于事实逻辑，非主观臆断。短语“belonging”将该动物与已知脊椎动物类群关联，强化其科学合理性。但原文未说明该动物为何未被发现，亦未解释“角”的功能或演化来源，此为未解之谜。",
+ "anchor": "I believe in the existence of a mammal powerfully organized, belonging",
+ "offset": 73,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 178,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,59 @@
+{
+ "id": 1760,
+ "text": "An hour after, upon consulting the chart, I saw the position of the Nautilus was marked at 16° 17’ longitude, and 33° 22’ latitude, at 150 leagues from the nearest coast. There was no means of flight, and I leave you to imagine the rage of the Canadian, when I informed him of our situation.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "18",
+   291
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "consulting",
+  "nearest",
+  "informed",
+  "rage"
+ ],
+ "spans": [
+  [
+   0,
+   170
+  ],
+  [
+   170,
+   291
+  ]
+ ],
+ "center": [
+  0,
+  170
+ ],
+ "quote": "An hour after, upon consulting the chart, I saw the position of the Nautilus was marked at 16° 17’ longitude, and 33° 22’ latitude, at 150 leagues from the nearest coast.",
+ "contrast": " There was no means of flight, and I leave you to imagine the rage of the Canadian, when I informed him of our situation.",
+ "previous": 0.5407071709632874,
+ "link": 1382,
+ "similarity": 0.7554,
+ "note": "邻段对照。跨章 1382，共词 canadian, nautilus。",
+ "ask": "结合「consulting」，行动改变了谁的处境？",
+ "interpretation": "一小时后，我查阅海图，发现鹦鹉螺号位于东经16度17分、北纬33度22分，距最近海岸150海里。此句明示作者通过海图确认位置，强调“一小时后”暗示时间紧迫，而“距海岸150海里”暗示孤立无援。未解决的问题是：为何作者未提及如何获取或更新海图，是否依赖仪器或目测？",
+ "anchor": "An hour after, upon consulting the chart, I saw the position of the Na",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 195,
+  "total_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "一小时后",
+  "距海岸150海里"
+ ]
+}

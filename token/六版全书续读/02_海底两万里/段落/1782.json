@@ -1,0 +1,60 @@
+{
+ "id": 1782,
+ "text": "There, monumental rocks, leaning on their regularly cut bases, seemed to defy all laws of equilibrium. From between their stony knees, trees sprang, like a jet under heavy pressure, and upheld others which upheld them. Natural towers, large scarps, cut perpendicularly, like a “curtain,” inclined at an angle which the laws of gravitation could never have tolerated in terrestrial regions.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "40",
+   389
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "upheld",
+  "laws",
+  "sprang",
+  "perpendicularly"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   218
+  ],
+  [
+   218,
+   389
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "There, monumental rocks, leaning on their regularly cut bases, seemed to defy all laws of equilibrium.",
+ "contrast": " Natural towers, large scarps, cut perpendicularly, like a “curtain,” inclined at an angle which the laws of gravitation could never have tolerated in terrestrial regions.",
+ "previous": 0.5752259492874146,
+ "link": 753,
+ "similarity": 0.7378,
+ "note": "邻段对照。跨章 753，共词 trees。",
+ "ask": "结合「upheld」，观察者看不到什么？",
+ "interpretation": "该短语描述巨石以规整切割的基座倾斜支撑，视觉上违背重力平衡。其“leaning”暗示结构非自然稳定，而“regularly cut bases”表明人为加工痕迹，暗示工程干预。与后文“defy all laws of equilibrium”呼应，强化人工改造的违和感。未解问题：为何这些基座切割如此规整？是否为特定文化或技术产物？",
+ "anchor": "There, monumental rocks, leaning on their regularly cut bases, seemed ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 195,
+  "total_tokens": 287,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": 1128,
+ "text": "But my eye was no sooner applied to the glass, than it was quickly snatched out of my hands.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "23",
+   92
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "sooner",
+  "applied",
+  "snatched",
+  "quickly"
+ ],
+ "spans": [
+  [
+   0,
+   92
+  ]
+ ],
+ "center": [
+  0,
+  92
+ ],
+ "quote": "But my eye was no sooner applied to the glass, than it was quickly snatched out of my hands.",
+ "contrast": "",
+ "previous": 0.5065873861312866,
+ "link": 2073,
+ "similarity": 0.6419,
+ "note": "邻段对照，线索「But」。跨章 2073，共词 hands, glass。",
+ "ask": "结合「sooner」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述观察者刚将视线聚焦于玻璃（如镜子或望远镜），动作尚未完成，就被他人迅速夺走。短语“no sooner...than...”强调动作的瞬间性与不可控性，凸显事件的突发性。与“quickly snatched”呼应，强化动作的迅捷与强制性。未解决的问题：夺走者是谁？为何如此突然？原文未交代动机或身份。",
+ "anchor": "But my eye was no sooner applied to the glass, than it was quickly sna",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 139,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "no sooner...than..."
+ ]
+}

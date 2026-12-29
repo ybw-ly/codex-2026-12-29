@@ -1,0 +1,63 @@
+{
+ "id": 552,
+ "text": "I trembled, and my heart failed within me; when, on looking up, I saw, by the light of the moon, the daemon at the casement. A ghastly grin wrinkled his lips as he gazed on me, where I sat fulfilling the task which he had allotted to me. Yes, he had followed me in my travels; he had loitered in forests, hid himself in caves, or taken refuge in wide and desert heaths; and he now came to mark my progress, and claim the fulfilment of my promise.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "4",
+   446
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "ghastly",
+  "loitered",
+  "heaths",
+  "fulfilment"
+ ],
+ "spans": [
+  [
+   0,
+   124
+  ],
+  [
+   124,
+   237
+  ],
+  [
+   237,
+   446
+  ]
+ ],
+ "center": [
+  0,
+  124
+ ],
+ "quote": "I trembled, and my heart failed within me; when, on looking up, I saw, by the light of the moon, the daemon at the casement.",
+ "contrast": " Yes, he had followed me in my travels; he had loitered in forests, hid himself in caves, or taken refuge in wide and desert heaths; and he now came to mark my progress, and claim the fulfilment of my promise.",
+ "previous": 0.5890606641769409,
+ "link": 149,
+ "similarity": 0.7335,
+ "note": "邻段对照。跨章 149，共词 grin, wrinkled, refuge, moon。",
+ "ask": "结合「ghastly」，观察者看不到什么？",
+ "interpretation": "作者描述自己因恐惧而颤抖、心跳停滞，抬头时月光下瞥见窗边的恶魔。此句明示主角生理反应与视觉触发点，暗示恶魔的突然出现是心理崩溃的导火索。月光作为唯一光源，强化了场景的诡异氛围，也暗示恶魔的“窥视”行为具有监视性。未解决的问题：为何主角此前未察觉恶魔跟踪，其“潜伏”方式是否与环境或主角的疏忽有关？",
+ "anchor": "I trembled, and my heart failed within me; when, on looking up, I saw,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 234,
+  "total_tokens": 337,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "窥视",
+  "潜伏"
+ ]
+}

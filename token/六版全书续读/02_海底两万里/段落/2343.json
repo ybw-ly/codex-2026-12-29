@@ -1,0 +1,89 @@
+{
+ "id": 2343,
+ "text": "At three in the morning, full of uneasiness, I mounted the platform. Captain Nemo had not left it. He was standing at the forepart near his flag, which a slight breeze displayed above his head. He did not take his eyes from the vessel. The intensity of his look seemed to attract, and fascinate, and draw it onward more surely than if he had been towing it. The moon was then passing the meridian. Jupiter was rising in the east. Amid this peaceful scene of nature, sky and ocean rivaled each other in tranquillity, the sea offering to the orbs of night the finest mirror they could ever have in which to reflect their image. As I thought of the deep calm of these elements, compared with all those passions brooding imperceptibly within the Nautilus, I shuddered.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "46",
+   764
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "surely",
+  "image",
+  "shuddered",
+  "forepart"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   98
+  ],
+  [
+   98,
+   193
+  ],
+  [
+   193,
+   235
+  ],
+  [
+   235,
+   357
+  ],
+  [
+   357,
+   397
+  ],
+  [
+   397,
+   429
+  ],
+  [
+   429,
+   625
+  ],
+  [
+   625,
+   764
+  ]
+ ],
+ "center": [
+  625,
+  764
+ ],
+ "quote": " As I thought of the deep calm of these elements, compared with all those passions brooding imperceptibly within the Nautilus, I shuddered.",
+ "contrast": " The intensity of his look seemed to attract, and fascinate, and draw it onward more surely than if he had been towing it.",
+ "previous": 0.7582753300666809,
+ "link": 1976,
+ "similarity": 0.8522,
+ "note": "延续上段，线索「if」。跨章 1976，共词 rising, deep, morning, above。",
+ "ask": "结合「surely」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在凌晨三点登上平台，目睹尼摩船长凝视着海面，月光与星象宁静如画，海面如镜映照天穹。此时作者联想到自然界的深沉平静，与“Nautilus”内部潜藏的激烈情绪形成鲜明对比。此句通过“深沉平静”与“内在激情”的对照，强化了自然与人类意志的张力。但原文未解释“这些元素”具体指代哪些自然现象，也未说明“内在激情”究竟源于船长还是船员，留有悬而未决的细节。",
+ "anchor": "As I thought of the deep calm of these elements, compared with all tho",
+ "offset": 626,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 285,
+  "total_tokens": 411,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "深沉平静",
+  "内在激情",
+  "这些元素",
+  "内在激情"
+ ]
+}

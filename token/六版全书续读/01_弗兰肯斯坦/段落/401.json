@@ -1,0 +1,64 @@
+{
+ "id": 401,
+ "text": "SUCH WAS THE HISTORY of my beloved cottagers. It impressed me deeply. I learned, from the views of social life which it developed, to admire their virtues, and to deprecate the vices of mankind.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "2",
+   194
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "developed",
+  "vices",
+  "views",
+  "admire"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   69
+  ],
+  [
+   69,
+   194
+  ]
+ ],
+ "center": [
+  69,
+  194
+ ],
+ "quote": " I learned, from the views of social life which it developed, to admire their virtues, and to deprecate the vices of mankind.",
+ "contrast": "SUCH WAS THE HISTORY of my beloved cottagers.",
+ "previous": 0.4200397729873657,
+ "link": 96,
+ "similarity": 0.6753,
+ "note": "邻段对照。跨章 96，向量相近，未命中共词。",
+ "ask": "结合「developed」，观察者看不到什么？",
+ "interpretation": "作者通过观察这些乡下居民的生活，从他们所展现的社会图景中汲取了认知，从而形成了对美德的欣赏。这种“学习”并非被动接受，而是主动从观察中提炼价值判断，将他们的行为模式与社会整体的缺陷对比，进而产生道德评价。此处“learned...to admire”表明认知转变源于观察，但未说明作者是否曾持有相反看法，亦未解释“社会图景”具体指哪些行为或制度。",
+ "anchor": "I learned, from the views of social life which it developed, to admire",
+ "offset": 70,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 160,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "学习",
+  "learned...to admire",
+  "社会图景"
+ ]
+}

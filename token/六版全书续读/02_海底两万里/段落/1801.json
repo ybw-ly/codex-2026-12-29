@@ -1,0 +1,64 @@
+{
+ "id": 1801,
+ "text": "The species of fishes here did not differ much from those already noticed. There were rays of giant size, five yards long and endowed with great muscular strength, which enabled them to shoot above the waves; sharks of many kinds, among others a glaucus fifteen feet long, with triangular sharp teeth, and whose transparency rendered it almost invisible in the water; brown sagræ; humantins, prism-shaped and clad with a tuberculous hide; sturgeons, resembling their congeners of the Mediterranean; trumpet syngnathes a foot and a half long, furnished with grayish bladders, without teeth or tongue, and as supple as snakes.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "4",
+   624
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "teeth",
+  "differ",
+  "muscular",
+  "rendered"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   319
+  ],
+  [
+   319,
+   564
+  ],
+  [
+   564,
+   624
+  ]
+ ],
+ "center": [
+  319,
+  564
+ ],
+ "quote": "rency rendered it almost invisible in the water; brown sagræ; humantins, prism-shaped and clad with a tuberculous hide; sturgeons, resembling their congeners of the Mediterranean; trumpet syngnathes a foot and a half long, furnished with grayish",
+ "contrast": " There were rays of giant size, five yards long and endowed with great muscular strength, which enabled them to shoot above the waves; sharks of many kinds, among others a glaucus fifteen feet long, with triangular sharp teeth, and whose transpa",
+ "previous": 0.43965238332748413,
+ "link": 1649,
+ "similarity": 0.7965,
+ "note": "邻段对照。跨章 1649，共词 sturgeons, endowed, long, shaped。",
+ "ask": "结合「teeth」，观察者看不到什么？",
+ "interpretation": "该段描述了多种鱼类，其中“transparency rendered it almost invisible in the water”指蓝鲨因透明性在水中几乎隐形，与前文“glaucus fifteen feet long”形成对比，强调其视觉隐蔽性。后文“brown sagræ”和“humantins”为并列物种，前者为褐色鱼，后者具棱形体与粗糙皮质，与前文鲨鱼的形态差异形成对比。原文未解释为何这些鱼种在该海域集中出现，亦未说明其生态功能或与人类活动的关系。",
+ "anchor": "rency rendered it almost invisible in the water; brown sagræ; humantin",
+ "offset": 319,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 253,
+  "total_tokens": 374,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

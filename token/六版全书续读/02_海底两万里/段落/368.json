@@ -1,0 +1,56 @@
+{
+ "id": 368,
+ "text": "“There is the disadvantage of not knowing all languages,” said Conseil, “or the disadvantage of not having one universal language.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "45",
+   131
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "disadvantage",
+  "languages",
+  "universal",
+  "knowing"
+ ],
+ "spans": [
+  [
+   0,
+   131
+  ]
+ ],
+ "center": [
+  0,
+  131
+ ],
+ "quote": "“There is the disadvantage of not knowing all languages,” said Conseil, “or the disadvantage of not having one universal language.”",
+ "contrast": "",
+ "previous": 0.49897992610931396,
+ "link": 2038,
+ "similarity": 0.6378,
+ "note": "邻段对照。跨章 2038，共词 conseil。",
+ "ask": "结合「disadvantage」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil明确指出，不掌握所有语言是一种缺点。此句为直接引语，体现其对语言多样性的认知。他随后提出“或”字转折，暗示“无一通用语”亦是缺点，形成并列结构。该句与后文“无通用语”的假设构成对比，暗示语言差异可能加剧沟通障碍。但原文未说明Conseil是否认为“通用语”更优，也未比较两种缺点的相对严重性。",
+ "anchor": "“There is the disadvantage of not knowing all languages,” said Conseil",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 138,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无一通用语",
+  "无通用语",
+  "通用语"
+ ]
+}

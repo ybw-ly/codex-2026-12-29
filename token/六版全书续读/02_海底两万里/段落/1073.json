@@ -1,0 +1,56 @@
+{
+ "id": 1073,
+ "text": "Having curtly pronounced these words, Captain Nemo bowed slightly. This was to dismiss me, and I went back to my room.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "75",
+   118
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "bowed",
+  "curtly",
+  "dismiss",
+  "pronounced"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ],
+  [
+   66,
+   118
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "Having curtly pronounced these words, Captain Nemo bowed slightly.",
+ "contrast": " This was to dismiss me, and I went back to my room.",
+ "previous": 0.49303457140922546,
+ "link": 787,
+ "similarity": 0.7721,
+ "note": "邻段对照。跨章 787，共词 nemo。",
+ "ask": "结合「bowed」，答复改变了先前哪项要求？",
+ "interpretation": "这句话描述了尼摩船长在说完话后以轻微鞠躬的方式结束对话，动作简短而庄重，暗示他对说话者的态度是冷淡且带有权威性的。这一礼节性动作与“curtly”（简短生硬）形成呼应，表明他并非出于礼貌，而是以命令式姿态结束交流。但未说明他为何如此对待“我”，也未解释“我”是否理解其意图，这使读者无法判断其行为背后的动机。",
+ "anchor": "Having curtly pronounced these words, Captain Nemo bowed slightly.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 140,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,119 @@
+{
+  "sha": "0106559177b4c2824c8e58a7550c2ceba5941bbf30a6a2d00482b2622b81d4f4",
+  "rig": [
+    {
+      "id": 16,
+      "name": "spine",
+      "parent": "Motion",
+      "vertices": 1303
+    },
+    {
+      "id": 2,
+      "name": "neckBase",
+      "parent": "spine",
+      "vertices": 1473
+    },
+    {
+      "id": 1,
+      "name": "neckTop",
+      "parent": "neckBase",
+      "vertices": 7266
+    },
+    {
+      "id": 0,
+      "name": "head",
+      "parent": "neckTop",
+      "vertices": 5938
+    },
+    {
+      "id": 3,
+      "name": "tail",
+      "parent": "spine",
+      "vertices": 3143
+    },
+    {
+      "id": 6,
+      "name": "upperbackL",
+      "parent": "spine",
+      "vertices": 3251
+    },
+    {
+      "id": 5,
+      "name": "lowerbackL",
+      "parent": "upperbackL",
+      "vertices": 3088
+    },
+    {
+      "id": 4,
+      "name": "hoofbackL",
+      "parent": "lowerbackL",
+      "vertices": 1160
+    },
+    {
+      "id": 9,
+      "name": "upperbackR",
+      "parent": "spine",
+      "vertices": 4009
+    },
+    {
+      "id": 8,
+      "name": "lowerbackR",
+      "parent": "upperbackR",
+      "vertices": 4364
+    },
+    {
+      "id": 7,
+      "name": "hoofbackR",
+      "parent": "lowerbackR",
+      "vertices": 1159
+    },
+    {
+      "id": 12,
+      "name": "upperfrontL",
+      "parent": "spine",
+      "vertices": 1016
+    },
+    {
+      "id": 11,
+      "name": "lowerfrontL",
+      "parent": "upperfrontL",
+      "vertices": 1307
+    },
+    {
+      "id": 10,
+      "name": "hooffrontL",
+      "parent": "lowerfrontL",
+      "vertices": 1028
+    },
+    {
+      "id": 15,
+      "name": "upperfrontR",
+      "parent": "spine",
+      "vertices": 1022
+    },
+    {
+      "id": 14,
+      "name": "lowerfrontR",
+      "parent": "upperfrontR",
+      "vertices": 1307
+    },
+    {
+      "id": 13,
+      "name": "hooffrontR",
+      "parent": "lowerfrontR",
+      "vertices": 1028
+    }
+  ],
+  "vertices": 14890,
+  "weightError": 1.7881393432617188e-07,
+  "clips": [
+    {
+      "name": "Motion",
+      "index": 0,
+      "duration": 2.5,
+      "channels": 51,
+      "keys": 854
+    }
+  ],
+  "meshes": 1
+}

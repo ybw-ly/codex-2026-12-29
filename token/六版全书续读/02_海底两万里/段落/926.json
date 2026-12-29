@@ -1,0 +1,55 @@
+{
+ "id": 926,
+ "text": "“I do not think he would, but he would not taste them.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "9",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "taste",
+  "think"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "“I do not think he would, but he would not taste them.”",
+ "contrast": "",
+ "previous": 0.5422887802124023,
+ "link": 330,
+ "similarity": 0.5726,
+ "note": "邻段对照，线索「but」。跨章 330，向量相近，未命中共词。",
+ "ask": "结合「taste」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示两个否定判断：前者表达主观推测“我认为他不会”，后者为客观陈述“他不会品尝它们”。两者并列，暗示说话人对“他”的行为有双重否定认知，但未说明“他”是否真有品尝意图或能力。猜测：为何“不认为他会”与“不会品尝”并列？是否涉及语用上的语义重叠或语境矛盾？原文未解释“他”为何在主观推测与客观事实间存在张力。",
+ "anchor": "“I do not think he would, but he would not taste them.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 128,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我认为他不会",
+  "他不会品尝它们",
+  "不认为他会",
+  "不会品尝"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 397,
+ "text": "“A few days after, the Turk entered his daughter’s apartment, and told her hastily that he had reason to believe that his residence at Leghorn had been divulged, and that he should speedily be delivered up to the French government; he had, consequently, hired a vessel to convey him to Constantinople, for which city he should sail in a few hours. He intended to leave his daughter under the care of a confidential servant, to follow at her leisure with the greater part of his property, which had not yet arrived at Leghorn.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "19",
+   525
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "leghorn",
+  "daughter",
+  "consequently",
+  "constantinople"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   347
+  ],
+  [
+   347,
+   525
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“A few days after, the Turk entered his daughter’s apartment, and told her hastily that he had reason to believe that his residence at Leghorn had been divulged, and that he should speedily be delivered up to the French government; he had, conse",
+ "contrast": " He intended to leave his daughter under the care of a confidential servant, to follow at her leisure with the greater part of his property, which had not yet arrived at Leghorn.",
+ "previous": 0.6142385601997375,
+ "link": 570,
+ "similarity": 0.608,
+ "note": "邻段对照，线索「consequently」。跨章 570，共词 leave, entered, days。",
+ "ask": "结合「leghorn」，行动改变了谁的处境？",
+ "interpretation": "几天后，这位土耳其人进入女儿的公寓，迅速告知她自己在里窝那的住所可能已被泄露，即将被法国政府逮捕，因此已租船前往君士坦丁堡，数小时后启程。他计划将女儿托付给一名可靠仆人照看，自己则稍后携大部分未抵达的财产跟随。此段明示其紧急行动与财产安排，暗示他对女儿的依赖与对局势的掌控力。但未说明女儿对此反应如何，也未交代仆人是否已知悉安排。",
+ "anchor": "“A few days after, the Turk entered his daughter’s apartment, and told",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 225,
+  "total_tokens": 342,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

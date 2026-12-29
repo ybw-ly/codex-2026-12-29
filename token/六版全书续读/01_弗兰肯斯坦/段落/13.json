@@ -1,0 +1,76 @@
+{
+ "id": 13,
+ "text": "These reflections have dispelled the agitation with which I began my letter, and I feel my heart glow with an enthusiasm which elevates me to heaven; for nothing contributes so much to tran quillise the mind as a steady purpose—a point on which the soul may fix its intellectual eye. This expedition has been the favorite dream of my early years. I have read with ardour the accounts of the various voyages which have been made in the prospect of arriving at the North Pacific Ocean through the seas which surround the pole. You may remember that a history of all the voyages made for purposes of discovery composed the whole of our good uncle Thomas’s library. My education was neglected, yet I was passionately fond of reading. These volumes were my study day and night, and my familiarity with them increased that regret which I had felt, as a child, on learning that my father’s dying injunction had forbidden my uncle to allow me to embark in a seafaring life.",
+ "chapter": "Letter I",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "15",
+   965
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "voyages",
+  "uncle",
+  "elevates",
+  "steady"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   283
+  ],
+  [
+   283,
+   346
+  ],
+  [
+   346,
+   524
+  ],
+  [
+   524,
+   661
+  ],
+  [
+   661,
+   729
+  ],
+  [
+   729,
+   965
+  ]
+ ],
+ "center": [
+  729,
+  965
+ ],
+ "quote": " These volumes were my study day and night, and my familiarity with them increased that regret which I had felt, as a child, on learning that my father’s dying injunction had forbidden my uncle to allow me to embark in a seafaring life.",
+ "contrast": " My education was neglected, yet I was passionately fond of reading.",
+ "previous": 0.7097258567810059,
+ "link": 128,
+ "similarity": 0.77,
+ "note": "延续上段，线索「yet」。跨章 128，共词 enthusiasm, dream, felt, night。",
+ "ask": "结合「voyages」，动机来自自述还是旁观推断？",
+ "interpretation": "这些书籍日夜陪伴作者，使其对航海探险的向往日益加深，也强化了他对叔叔藏书的依赖。这种熟悉感直接导致他因父亲遗嘱禁止航海而产生的遗憾情绪。明示的是阅读与情感的关联，猜测的是这种熟悉是否已转化为行动力。原文未解决的问题是：为何作者在明知禁令的情况下仍执着于航海梦想？",
+ "anchor": "These volumes were my study day and night, and my familiarity with the",
+ "offset": 730,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 309,
+  "total_tokens": 390,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,80 @@
+{
+ "id": 143,
+ "text": "I then thought that my father would be unjust if he ascribed my neglect to vice, or faultiness on my part; but I am now convinced that he was justified in conceiving that I should not be altogether free from blame. A human being in perfection ought always to preserve a calm and peaceful mind, and never to allow passion or a transitory desire to disturb his tranquillity. I do not think that the pursuit of knowledge is an exception to this rule. If the study to which you apply yourself has a tendency to weaken your affections, and to destroy your taste for those simple pleasures in which no alloy can possibly mix, then that study is certainly unlawful, that is to say, not befitting the human mind. If this rule were always observed; if no man allowed any pursuit whatsoever to interfere with the tranquillity of his domestic affections, Greece had not been enslaved; Caesar would have spared his country; America would have been discovered more gradually; and the empires of Mexico and Peru had not been destroyed.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "13",
+   1021
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "rule",
+  "affections",
+  "pursuit",
+  "tranquillity"
+ ],
+ "spans": [
+  [
+   0,
+   214
+  ],
+  [
+   214,
+   372
+  ],
+  [
+   372,
+   447
+  ],
+  [
+   447,
+   692
+  ],
+  [
+   692,
+   704
+  ],
+  [
+   704,
+   949
+  ],
+  [
+   949,
+   1021
+  ]
+ ],
+ "center": [
+  0,
+  214
+ ],
+ "quote": "I then thought that my father would be unjust if he ascribed my neglect to vice, or faultiness on my part; but I am now convinced that he was justified in conceiving that I should not be altogether free from blame.",
+ "contrast": " If this rule were always observed; if no man allowed any pursuit whatsoever to interfere with the tranquillity of his domestic affections, Greece had not been enslaved; Caesar would have spared his country; America would have been discovered mo",
+ "previous": 0.606171190738678,
+ "link": 508,
+ "similarity": 0.7072,
+ "note": "邻段对照，线索「if」。跨章 508，共词 destroy, knowledge, country, father。",
+ "ask": "结合「rule」，转变之前的必要条件是什么？",
+ "interpretation": "作者起初认为父亲若将自己疏于家庭归咎于品性缺陷，是不公的。但后来承认父亲有理，因自己确有责任。此短语表明作者曾持主观辩护立场，后转向自我反思。该认知转折与后文“知识追求不应破坏情感安宁”的道德标准直接关联。未解决的问题：作者如何定义“责任”与“情感安宁”的边界？此判断是否基于理性或情感？",
+ "anchor": "I then thought that my father would be unjust if he ascribed my neglec",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 326,
+  "total_tokens": 422,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "知识追求不应破坏情感安宁",
+  "责任",
+  "情感安宁"
+ ]
+}

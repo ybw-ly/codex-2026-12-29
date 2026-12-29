@@ -1,0 +1,62 @@
+{
+ "id": 1644,
+ "text": "THE MEDITERRANEAN, THE BLUE sea par excellence, “the great sea” of the Hebrews, “the sea” of the Greeks, the “mare nostrum” of the Romans, bordered by orange trees, aloes, cacti, and sea-pines, embalmed with the perfume of the myrtle, surrounded by rude mountains, saturated with pure and transparent air, but incessantly worked by underground fires, a perfect battlefield in which Neptune and Pluto still dispute the empire of the world!",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "3",
+   438
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "mare",
+  "romans",
+  "perfume",
+  "battlefield"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   438
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "THE MEDITERRANEAN, THE BLUE sea par excellence, “the great sea” of the Hebrews, “the sea” of the Greeks, the “mare nostrum” of the Romans, bordered by orange trees, aloes, cacti, and sea-pines, embalmed with the perfume of the myrtle, surrounded",
+ "contrast": " by rude mountains, saturated with pure and transparent air, but incessantly worked by underground fires, a perfect battlefield in which Neptune and Pluto still dispute the empire of the world!",
+ "previous": 0.5499334931373596,
+ "link": 2159,
+ "similarity": 0.6787,
+ "note": "邻段对照，线索「but」。跨章 2159，共词 mountains, world, great。",
+ "ask": "结合「mare」，观察者看不到什么？",
+ "interpretation": "该短语强调地中海作为“最蓝的海”，并赋予其多重文化称谓，如希伯来人的“伟大之海”、希腊人的“海”、罗马人的“我们的海”，凸显其在不同文明中的核心地位。这些称谓与后文自然景观和历史冲突形成对比：文化尊崇与地质动荡并存。未解决的问题是：为何作者将“最蓝”与“战场”并置？是否暗示视觉之美与暴力现实的矛盾？",
+ "anchor": "THE MEDITERRANEAN, THE BLUE sea par excellence, “the great sea” of the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 225,
+  "total_tokens": 330,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最蓝的海",
+  "伟大之海",
+  "我们的海",
+  "最蓝",
+  "战场"
+ ]
+}

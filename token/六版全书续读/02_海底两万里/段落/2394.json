@@ -1,0 +1,74 @@
+{
+ "id": 2394,
+ "text": "What a situation to be in! We rocked frightfully. The Nautilus defended itself like a human being. Its steel muscles cracked. Sometimes it seemed to stand upright, and we with it!",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "42",
+   179
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "frightfully",
+  "cracked",
+  "rocked",
+  "defended"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   49
+  ],
+  [
+   49,
+   98
+  ],
+  [
+   98,
+   125
+  ],
+  [
+   125,
+   179
+  ]
+ ],
+ "center": [
+  49,
+  98
+ ],
+ "quote": " The Nautilus defended itself like a human being.",
+ "contrast": " We rocked frightfully.",
+ "previous": 0.7434236407279968,
+ "link": 2349,
+ "similarity": 0.8315,
+ "note": "延续上段。跨章 2349，共词 stand, steel, nautilus。",
+ "ask": "结合「frightfully」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“鹦鹉螺号”在战斗中展现出类似人类的防御姿态，强调其主动、有意识的抵抗行为。前文“我们剧烈摇晃”与后文“它像人一样自卫”形成对比，暗示船体虽非生物却具拟人化动态。钢架断裂与“挺直站立”细节强化其抗争感。未解问题：为何“像人一样”这一拟人化比喻未解释其生理机制或操控逻辑？",
+ "anchor": "The Nautilus defended itself like a human being.",
+ "offset": 50,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 149,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "我们剧烈摇晃",
+  "它像人一样自卫",
+  "挺直站立",
+  "像人一样"
+ ]
+}

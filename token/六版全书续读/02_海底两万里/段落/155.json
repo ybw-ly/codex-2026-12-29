@@ -1,0 +1,60 @@
+{
+ "id": 155,
+ "text": "And truly, reaction soon showed itself. For three months, during which a day seemed an age, the Abraham Lincoln furrowed all the waters of the Northern Pacific, running at whales, making sharp deviations from her course, veering suddenly from one tack to another, stopping suddenly, putting on steam, and backing ever and anon at the risk of deranging her machinery; and not one point of the Japanese or American coast was left unexplored.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "16",
+   439
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "furrowed",
+  "tack",
+  "backing",
+  "suddenly"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   284
+  ],
+  [
+   284,
+   439
+  ]
+ ],
+ "center": [
+  39,
+  284
+ ],
+ "quote": " For three months, during which a day seemed an age, the Abraham Lincoln furrowed all the waters of the Northern Pacific, running at whales, making sharp deviations from her course, veering suddenly from one tack to another, stopping suddenly, p",
+ "contrast": "utting on steam, and backing ever and anon at the risk of deranging her machinery; and not one point of the Japanese or American coast was left unexplored.",
+ "previous": 0.6942390203475952,
+ "link": 44,
+ "similarity": 0.7256,
+ "note": "延续上段。跨章 44，共词 pacific, course, three。",
+ "ask": "结合「furrowed」，行动改变了谁的处境？",
+ "interpretation": "在三月期间，因日复一日如年，亚伯拉罕·林肯号持续高强度搜寻，频繁转向、变速、倒车，甚至冒险干扰机械，几乎覆盖所有日美海岸线。此短语强调时间之漫长与行动之密集，暗示其搜寻范围广、节奏急，但未说明为何如此执着，亦未交代其最终是否发现目标，构成未解之问。",
+ "anchor": "For three months, during which a day seemed an age, the Abraham Lincol",
+ "offset": 40,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 207,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

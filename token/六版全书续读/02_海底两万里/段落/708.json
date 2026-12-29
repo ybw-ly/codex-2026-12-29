@@ -1,0 +1,62 @@
+{
+ "id": 708,
+ "text": "“That would be no difficulty. There exist guns, according to Fulton, perfected in England by Philip Coles and Burley, in France by Furcy, and in Italy by Landi, which are furnished with a peculiar system of closing, which can fire under these conditions. But I repeat, having no powder, I use air under great pressure, which the pumps of the Nautilus furnish abundantly.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "61",
+   371
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "powder",
+  "philip",
+  "abundantly",
+  "italy"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ],
+  [
+   29,
+   254
+  ],
+  [
+   254,
+   371
+  ]
+ ],
+ "center": [
+  29,
+  254
+ ],
+ "quote": " There exist guns, according to Fulton, perfected in England by Philip Coles and Burley, in France by Furcy, and in Italy by Landi, which are furnished with a peculiar system of closing, which can fire under these conditions.",
+ "contrast": " But I repeat, having no powder, I use air under great pressure, which the pumps of the Nautilus furnish abundantly.”",
+ "previous": 0.5786263942718506,
+ "link": 730,
+ "similarity": 0.6801,
+ "note": "邻段对照，线索「But」。跨章 730，共词 nautilus。",
+ "ask": "结合「powder」，行动改变了谁的处境？",
+ "interpretation": "该句明示存在据富尔顿所述、由英国菲利普·科尔斯与伯利改进的火炮，其闭锁机制可适应无火药环境。此细节与后文“我用高压空气”形成技术对照，暗示前人设计可被改造以适配空气动力。但原文未说明富尔顿是否亲自验证该系统，亦未解释为何仅提及英国版本而忽略法意同类技术，其可靠性与实际可行性仍存疑。",
+ "anchor": "There exist guns, according to Fulton, perfected in England by Philip ",
+ "offset": 30,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 195,
+  "total_tokens": 299,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我用高压空气"
+ ]
+}

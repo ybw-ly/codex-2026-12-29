@@ -1,0 +1,92 @@
+{
+ "id": 2091,
+ "text": "Some hours passed. I often looked at the instruments hanging from the partition. The manometer showed that the Nautilus kept at a constant depth of more than three hundred yards; the compass still pointed to the south; the log indicated a speed of twenty miles an hour, which, in such a cramped space, was very great. But Captain Nemo knew that he could not hasten too much, and that minutes were worth ages to us. At twenty-five minutes past eight a second shock took place, this time from behind. I turned pale. My companions were close by my side. I seized Conseil’s hand. Our looks expressed our feelings better than words. At this moment the captain entered the saloon. I went up to him.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "61",
+   692
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "hasten",
+  "minutes",
+  "cramped",
+  "constant"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   80
+  ],
+  [
+   80,
+   317
+  ],
+  [
+   317,
+   414
+  ],
+  [
+   414,
+   498
+  ],
+  [
+   498,
+   513
+  ],
+  [
+   513,
+   550
+  ],
+  [
+   550,
+   575
+  ],
+  [
+   575,
+   627
+  ],
+  [
+   627,
+   674
+  ],
+  [
+   674,
+   692
+  ]
+ ],
+ "center": [
+  80,
+  317
+ ],
+ "quote": " The manometer showed that the Nautilus kept at a constant depth of more than three hundred yards; the compass still pointed to the south; the log indicated a speed of twenty miles an hour, which, in such a cramped space, was very great.",
+ "contrast": " But Captain Nemo knew that he could not hasten too much, and that minutes were worth ages to us.",
+ "previous": 0.49866342544555664,
+ "link": 2217,
+ "similarity": 0.8556,
+ "note": "邻段对照，线索「But」。跨章 2217，共词 entered, looked, passed, went。",
+ "ask": "结合「hasten」，动机来自自述还是旁观推断？",
+ "interpretation": "该段落中，仪表显示鹦鹉螺号维持在三百多英尺恒定深度，说明潜艇具备精确的深度控制能力。这一数据与后文提到的高速航行（每小时二十英里）形成对比，暗示在狭窄空间内高速行驶的危险性。同时，深度恒定与指南针指向南方、速度稳定共同构成航行状态的客观记录。但原文未解释为何在如此深度仍能保持高速，也未说明该深度是否为安全极限，这仍是未解之谜。",
+ "anchor": "The manometer showed that the Nautilus kept at a constant depth of mor",
+ "offset": 81,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 265,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

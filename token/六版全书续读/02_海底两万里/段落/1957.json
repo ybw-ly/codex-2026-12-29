@@ -1,0 +1,68 @@
+{
+ "id": 1957,
+ "text": "“I see we are beginning to understand one another, sir,” said the captain, half smiling. “You begin to see the possibility—I should say the success—of this attempt. That which is impossible for an ordinary vessel, is easy to the Nautilus. If a continent lies before the pole, it must stop before the continent; but, if, on the contrary, the pole is washed by open sea, it will go even to the pole.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "22",
+   398
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "pole",
+  "continent",
+  "possibility",
+  "lies"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ],
+  [
+   88,
+   164
+  ],
+  [
+   164,
+   238
+  ],
+  [
+   238,
+   398
+  ]
+ ],
+ "center": [
+  0,
+  88
+ ],
+ "quote": "“I see we are beginning to understand one another, sir,” said the captain, half smiling.",
+ "contrast": " If a continent lies before the pole, it must stop before the continent; but, if, on the contrary, the pole is washed by open sea, it will go even to the pole.”",
+ "previous": 0.6808220744132996,
+ "link": 633,
+ "similarity": 0.7386,
+ "note": "延续上段，线索「If」。跨章 633，共词 nautilus。",
+ "ask": "结合「pole」，转变之前的必要条件是什么？",
+ "interpretation": "这句话是船长对对方态度的确认，表明双方在认知上逐渐达成共识。他随后强调“不可能对普通船只而言的事，对鹦鹉螺号却轻而易举”，暗示其技术优势。他进一步提出“若大陆在极地前则停泊，若极地被海洋环绕则直抵极点”，这是对航行路线的逻辑推演。但原文未明确说明对方是否已接受此路线，也未解释“理解”具体指代何种认知层面的共识。",
+ "anchor": "“I see we are beginning to understand one another, sir,” said the capt",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 206,
+  "total_tokens": 315,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不可能对普通船只而言的事，对鹦鹉螺号却轻而易举",
+  "若大陆在极地前则停泊，若极地被海洋环绕则直抵极点",
+  "理解"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": 498,
+ "text": "“No!” answered the captain. “This tobacco comes neither from Havana nor from the East. It is a kind of seaweed, rich in nicotine, with which the sea provides me, but somewhat sparingly.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "88",
+   186
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "tobacco",
+  "comes",
+  "havana",
+  "nicotine"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   27
+  ],
+  [
+   27,
+   86
+  ],
+  [
+   86,
+   186
+  ]
+ ],
+ "center": [
+  27,
+  86
+ ],
+ "quote": " “This tobacco comes neither from Havana nor from the East.",
+ "contrast": " It is a kind of seaweed, rich in nicotine, with which the sea provides me, but somewhat sparingly.”",
+ "previous": 0.6097606420516968,
+ "link": 992,
+ "similarity": 0.6549,
+ "note": "邻段对照，线索「but」。跨章 992，向量相近，未命中共词。",
+ "ask": "结合「tobacco」，转变之前的必要条件是什么？",
+ "interpretation": "这句话明确否定烟草来源为古巴或东方，强调其非传统产区，暗示其独特性。结合后文“是一种海藻”，可知作者通过否定常规来源，突出其海洋来源的异常性。但未说明为何“海藻”被称作“烟草”，也未解释“海藻含尼古丁”是否科学合理，此矛盾尚未解决。",
+ "anchor": "“This tobacco comes neither from Havana nor from the East.",
+ "offset": 28,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 153,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "是一种海藻",
+  "海藻",
+  "烟草",
+  "海藻含尼古丁"
+ ]
+}

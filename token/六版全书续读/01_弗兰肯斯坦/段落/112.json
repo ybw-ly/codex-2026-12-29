@@ -1,0 +1,101 @@
+{
+ "id": 112,
+ "text": "Elizabeth had caught the scarlet fever; her illness was severe, and she was in the greatest danger. During her illness, many arguments had been urged to persuade my mother to refrain from attending upon her. She had, at first, yielded to our entreaties; but when she heard that the life of her favourite was menaced, she could no longer control her anxiety. She attended her sick bed—her watchful attentions triumphed over the malignity of the distemper—Elizabeth was saved, but the consequences of this imprudence were fatal to her preserver. On the third day my mother sickened; her fever was accompanied by the most alarming symptoms, and the looks of her medical attendants prognosticated the worst event. On her death-bed the fortitude and benignity of this best of women did not desert her. She joined the hands of Elizabeth and myself: —“My children,” she said, “my firmest hopes of future happiness were placed on the prospect of your union. This expectation will now be the consolation of your father. Elizabeth, my love, you must supply my place to my younger children. Alas! I regret that I am taken from you; and, happy and beloved as I have been, is it not hard to quit you all? But these are not thoughts befitting me; I will endeavour to resign myself cheerfully to death, and will indulge a hope of meeting you in another world.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "3",
+   1345
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "illness",
+  "fever",
+  "children",
+  "mother"
+ ],
+ "spans": [
+  [
+   0,
+   99
+  ],
+  [
+   99,
+   207
+  ],
+  [
+   207,
+   357
+  ],
+  [
+   357,
+   543
+  ],
+  [
+   543,
+   709
+  ],
+  [
+   709,
+   796
+  ],
+  [
+   796,
+   949
+  ],
+  [
+   949,
+   1010
+  ],
+  [
+   1010,
+   1079
+  ],
+  [
+   1079,
+   1085
+  ],
+  [
+   1085,
+   1191
+  ],
+  [
+   1191,
+   1345
+  ]
+ ],
+ "center": [
+  0,
+  99
+ ],
+ "quote": "Elizabeth had caught the scarlet fever; her illness was severe, and she was in the greatest danger.",
+ "contrast": " She had, at first, yielded to our entreaties; but when she heard that the life of her favourite was menaced, she could no longer control her anxiety.",
+ "previous": 0.5528751015663147,
+ "link": 276,
+ "similarity": 0.8264,
+ "note": "邻段对照，线索「but」。跨章 276，共词 elizabeth, consolation, world, hope。",
+ "ask": "结合「illness」，答复改变了先前哪项要求？",
+ "interpretation": "Elizabeth感染了猩红热，病情严重，生命垂危。母亲起初因子女劝阻而退让，但得知爱女性命危在旦夕，便不顾风险亲自照料，最终成功挽救了Elizabeth。然而，母亲因此染病，三日后病逝。此段明示母亲因“不顾风险”而“挽救”爱女，但未说明她是否明知自身健康状况，也未交代她是否曾拒绝过照料，仅暗示其“焦虑”与“冲动”。原文未解决：母亲是否曾被劝阻无效后仍坚持？",
+ "anchor": "Elizabeth had caught the scarlet fever; her illness was severe, and sh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 410,
+  "total_tokens": 531,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不顾风险",
+  "挽救",
+  "焦虑",
+  "冲动"
+ ]
+}

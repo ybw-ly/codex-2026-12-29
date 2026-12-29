@@ -1,0 +1,52 @@
+{
+ "id": 1966,
+ "text": "“Have you any more to make?”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "31",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "make"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“Have you any more to make?”",
+ "contrast": "",
+ "previous": 0.413184255361557,
+ "link": 2215,
+ "similarity": 0.692,
+ "note": "邻段对照。跨章 2215，向量相近，未命中共词。",
+ "ask": "结合「make」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接疑问句，询问对方是否还有更多可制作之物，常用于生产或手工场景中，暗示前文已有制作行为。其“any more”强调数量上的剩余，隐含对资源或进度的关切。“to make”表明动作未完成，需继续操作。未明确是询问材料、时间还是意愿，亦未说明“更多”指何类物品。此句未解决“制作”是否已中断或是否需工具支持。",
+ "anchor": "“Have you any more to make?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 117,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "更多",
+  "制作"
+ ]
+}

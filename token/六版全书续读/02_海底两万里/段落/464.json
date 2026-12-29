@@ -1,0 +1,68 @@
+{
+ "id": 464,
+ "text": "Captain Nemo called. A steward appeared. The captain gave him his orders in that strange language which I did not understand. Then, turning toward the Canadian and Conseil:",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "54",
+   172
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "steward",
+  "orders",
+  "language",
+  "turning"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   40
+  ],
+  [
+   40,
+   125
+  ],
+  [
+   125,
+   172
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "Captain Nemo called.",
+ "contrast": " The captain gave him his orders in that strange language which I did not understand.",
+ "previous": 0.6824253797531128,
+ "link": 1254,
+ "similarity": 0.7853,
+ "note": "延续上段。跨章 1254，共词 turning, appeared, nemo。",
+ "ask": "结合「steward」，答复改变了先前哪项要求？",
+ "interpretation": "“Captain Nemo called”表明船长主动发出指令，暗示其权威地位与行动主导性。此句为场景启动点，后续“侍者出现”与“下达命令”皆依此展开。语言不通的细节强化神秘感，而转向加拿大人与康塞尔则暗示后续互动将聚焦于他们。未解问题：为何仅在此刻“呼叫”侍者，而非直接对他人下达命令？是否因侍者专司传达？",
+ "anchor": "Captain Nemo called.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 140,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "侍者出现",
+  "下达命令",
+  "呼叫"
+ ]
+}

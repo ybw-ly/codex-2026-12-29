@@ -1,0 +1,55 @@
+{
+ "id": 30,
+ "text": "From the same cause, the idea of a floating hull of an enormous wreck was given up.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "6",
+   83
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "wreck",
+  "cause",
+  "hull",
+  "idea"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "From the same cause, the idea of a floating hull of an enormous wreck was given up.",
+ "contrast": "",
+ "previous": 0.6221826076507568,
+ "link": 2284,
+ "similarity": 0.6209,
+ "note": "邻段对照。跨章 2284，向量相近，未命中共词。",
+ "ask": "结合「wreck」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明，先前关于“巨大残骸浮体”的设想被放弃，其直接原因与前文所述一致。此处“same cause”指代前文已解释的某种不可行因素，如结构稳定性或环境影响。浮体设想的放弃与残骸规模“enormous”形成矛盾，暗示其物理或工程不可行。原文未说明该“原因”具体为何，亦未解释为何“enormous”使设想失效，此为未解之点。",
+ "anchor": "From the same cause, the idea of a floating hull of an enormous wreck ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 135,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "巨大残骸浮体",
+  "原因"
+ ]
+}

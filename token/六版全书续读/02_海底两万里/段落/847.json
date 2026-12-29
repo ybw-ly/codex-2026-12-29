@@ -1,0 +1,78 @@
+{
+ "id": 847,
+ "text": "But at the same time, without knowing Dillon’s movements, Dumont d‘Urville had already set out to find the scene of the wreck. And they had learned from a whaler that some medals and a cross of St. Louis had been found in the hands of some savages of Louisiade and New Caledonia. Dumont d’Urville, commander of the Astrolabe, had then sailed, and two months after Dillon had left Vanikoro, he put into Hobart Town. There he learned the results of Dillon’s inquiries, and found that a certain James Hobbs, second lieutenant of the Union, of Calcutta, after landing on an island situated 8° 18’ south latitude, and 156° 30’ east longitude, had seen some iron bars and red stuffs used by the natives of these parts. Dumont d’Urville, much perplexed, and not knowing how to credit the reports of low-class journals, decided to follow Dillon’s track.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "40",
+   845
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "dillon",
+  "dumont",
+  "urville",
+  "knowing"
+ ],
+ "spans": [
+  [
+   0,
+   126
+  ],
+  [
+   126,
+   197
+  ],
+  [
+   197,
+   279
+  ],
+  [
+   279,
+   414
+  ],
+  [
+   414,
+   659
+  ],
+  [
+   659,
+   712
+  ],
+  [
+   712,
+   845
+  ]
+ ],
+ "center": [
+  0,
+  126
+ ],
+ "quote": "But at the same time, without knowing Dillon’s movements, Dumont d‘Urville had already set out to find the scene of the wreck.",
+ "contrast": " Dumont d’Urville, commander of the Astrolabe, had then sailed, and two months after Dillon had left Vanikoro, he put into Hobart Town.",
+ "previous": 0.6517136693000793,
+ "link": 2172,
+ "similarity": 0.6431,
+ "note": "邻段对照，线索「But」。跨章 2172，共词 landing, months, left, island。",
+ "ask": "结合「dillon」，行动改变了谁的处境？",
+ "interpretation": "尽管迪蒙·迪尔维尔尚未掌握迪隆的行踪，他已基于零散情报启程搜寻沉船遗址。他从捕鲸船得知路易西阿德群岛与新喀里多尼亚的土著持有勋章与圣路易十字架，遂率“星盘号”航行，两个月后抵达霍巴特，获知迪隆在范尼科罗岛的调查结果。迪蒙虽困惑于低级报刊的传闻，仍决定沿迪隆路线追踪。此处“without knowing Dillon’s movements”表明其行动独立于迪隆，却因情报碎片被迫同步，凸显探索的偶然性与信息不对称。原文未说明迪蒙为何未直接联系迪隆或验证其报告。",
+ "anchor": "But at the same time, without knowing Dillon’s movements, Dumont d‘Urv",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 158,
+  "prompt_tokens": 329,
+  "total_tokens": 487,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "星盘号"
+ ]
+}

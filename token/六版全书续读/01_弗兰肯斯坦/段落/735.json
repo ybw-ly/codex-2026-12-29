@@ -1,0 +1,90 @@
+{
+ "id": 735,
+ "text": "Oh! when will my guiding spirit, in conducting me to the daemon, allow me the rest I so much desire; or must I die and he yet live? If I do, swear to me, Walton, that he shall not escape; that you will seek him and satisfy my vengeance in his death. And do I dare to ask of you to undertake my pilgrimage, to endure the hardships that I have undergone ? No; I am not so selfish. Yet, when I am dead, if he should appear; if the ministers of vengeance should conduct him to you, swear that he shall not live—swear that he shall not triumph over my accumulated woes, and survive to add to the list of his dark crimes. He is eloquent and persuasive; and once his words had even power over my heart: but trust him not. His soul is as hellish as his form, full of treachery and fiendlike malice. Hear him not; call on the names of William, Justine, Clerval, Elizabeth, my father, and of the wretched Victor, and thrust your sword into his heart. I will hover near and direct the steel aright.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "27",
+   987
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "swear",
+  "vengeance",
+  "live",
+  "guiding"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   131
+  ],
+  [
+   131,
+   249
+  ],
+  [
+   249,
+   353
+  ],
+  [
+   353,
+   378
+  ],
+  [
+   378,
+   615
+  ],
+  [
+   615,
+   714
+  ],
+  [
+   714,
+   790
+  ],
+  [
+   790,
+   940
+  ],
+  [
+   940,
+   987
+  ]
+ ],
+ "center": [
+  131,
+  249
+ ],
+ "quote": " If I do, swear to me, Walton, that he shall not escape; that you will seek him and satisfy my vengeance in his death.",
+ "contrast": " when will my guiding spirit, in conducting me to the daemon, allow me the rest I so much desire; or must I die and he yet live?",
+ "previous": 0.6908955574035645,
+ "link": 655,
+ "similarity": 0.8006,
+ "note": "延续上段，线索「yet」。跨章 655，共词 crimes, will, daemon, power。",
+ "ask": "结合「swear」，答复改变了先前哪项要求？",
+ "interpretation": "该句是弗兰肯斯坦在临终前对沃尔顿的明确要求，他若死后复仇对象未被处决，便要求对方发誓追捕并杀死怪物。此句与后文“若他出现，你须斩杀”形成递进，强化了弗兰肯斯坦对复仇的执念。明示的是死亡后复仇的延续性，但未说明沃尔顿是否具备执行能力或是否愿意承担此责，这是原文未解决的矛盾点。",
+ "anchor": "If I do, swear to me, Walton, that he shall not escape; that you will ",
+ "offset": 132,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 359,
+  "total_tokens": 464,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若他出现，你须斩杀"
+ ]
+}

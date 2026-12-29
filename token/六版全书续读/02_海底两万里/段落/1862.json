@@ -1,0 +1,62 @@
+{
+ "id": 1862,
+ "text": "I had not time to understand why the captain cautioned me thus, when I was thrown forward on to the carpet. At a signal from the captain, its screw was shipped, and its blades raised vertically; the Nautilus shot into the air like a balloon, rising with stunning rapidity, and cutting the mass of waters with a sonorous agitation. Nothing was visible; and in four minutes it had shot through the four leagues which separated it from the ocean, and, after emerging like a flying-fish, fell, making the waves rebound to an enormous height.",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "17",
+   537
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "shot",
+  "rebound",
+  "shipped",
+  "balloon"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   330
+  ],
+  [
+   330,
+   537
+  ]
+ ],
+ "center": [
+  107,
+  330
+ ],
+ "quote": " At a signal from the captain, its screw was shipped, and its blades raised vertically; the Nautilus shot into the air like a balloon, rising with stunning rapidity, and cutting the mass of waters with a sonorous agitation.",
+ "contrast": "I had not time to understand why the captain cautioned me thus, when I was thrown forward on to the carpet.",
+ "previous": 0.3415427803993225,
+ "link": 20,
+ "similarity": 0.7796,
+ "note": "与上段关联较弱，线索「why」。跨章 20，共词 rapidity, minutes。",
+ "ask": "结合「shot」，转变之前的必要条件是什么？",
+ "interpretation": "船长一声令下，潜艇螺旋桨被装上，桨叶竖起，潜艇如气球般腾空，迅猛上升，搅动水面发出轰鸣。此句明示操作指令与机械动作的即时性，桨叶竖起是升空必要条件，暗示潜艇设计可垂直起降。未解问题：为何桨叶需“竖起”而非水平？是否因水下推进器结构限制？",
+ "anchor": "At a signal from the captain, its screw was shipped, and its blades ra",
+ "offset": 108,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 229,
+  "total_tokens": 321,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "竖起"
+ ]
+}

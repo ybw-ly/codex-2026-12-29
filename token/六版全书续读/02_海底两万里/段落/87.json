@@ -1,0 +1,64 @@
+{
+ "id": 87,
+ "text": "The Abraham Lincoln had been well chosen and equipped for her new destination. She was a frigate of great speed, fitted with high-pressure engines which admitted a pressure of seven atmospheres. Under this the Abraham Lincoln attained the mean speed of nearly eighteen knots and a third an hour—a considerable speed, but, nevertheless, insufficient to grapple with this gigantic cetacean.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "35",
+   388
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "speed",
+  "pressure",
+  "equipped",
+  "abraham"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   194
+  ],
+  [
+   194,
+   388
+  ]
+ ],
+ "center": [
+  194,
+  388
+ ],
+ "quote": " Under this the Abraham Lincoln attained the mean speed of nearly eighteen knots and a third an hour—a considerable speed, but, nevertheless, insufficient to grapple with this gigantic cetacean.",
+ "contrast": " She was a frigate of great speed, fitted with high-pressure engines which admitted a pressure of seven atmospheres.",
+ "previous": 0.392927348613739,
+ "link": 217,
+ "similarity": 0.7781,
+ "note": "邻段对照，线索「but」。跨章 217，共词 abraham, lincoln。",
+ "ask": "结合「speed」，行动改变了谁的处境？",
+ "interpretation": "该句说明“亚伯拉罕·林肯号”在七大气压引擎驱动下，平均航速接近十八节，这一数据明确指出其动力性能。但后文“仍不足以应对巨型鲸类”暗示速度与目标威胁不匹配，形成矛盾。原文未解释为何七大气压引擎无法满足任务需求，也未说明“巨型鲸类”具体指代何种生物或战术情境，属于未解决的技术或语境问题。",
+ "anchor": "Under this the Abraham Lincoln attained the mean speed of nearly eight",
+ "offset": 195,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 186,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号",
+  "仍不足以应对巨型鲸类",
+  "巨型鲸类"
+ ]
+}

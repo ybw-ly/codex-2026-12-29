@@ -1,0 +1,21 @@
+{
+  "domain": "03_天工开物",
+  "project": "pfd2ff380fd8a40ce",
+  "node": "n4e85fbacc12a4fee",
+  "rev": 4,
+  "trial": "解构室 · 03_天工开物",
+  "card": "item:4ea73dd0ad259777a29ea53b30973353",
+  "asset": "made:a0c1f008659fa37f69277f1815b725c4",
+  "sha": "6bb7c2107d7ef4b68a3d2d014fe19c6530c6043602519863438442ad59a2399e",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

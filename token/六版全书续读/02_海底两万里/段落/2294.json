@@ -1,0 +1,64 @@
+{
+ "id": 2294,
+ "text": "What was this vessel? Why did the Nautilus visit its tomb? Could it have been aught but a shipwreck which had drawn it under the water? I knew not what to think, when near me in a slow voice I heard Captain Nemo say:",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "16",
+   216
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "shipwreck",
+  "tomb",
+  "aught",
+  "slow"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   58
+  ],
+  [
+   58,
+   135
+  ],
+  [
+   135,
+   216
+  ]
+ ],
+ "center": [
+  21,
+  58
+ ],
+ "quote": " Why did the Nautilus visit its tomb?",
+ "contrast": " I knew not what to think, when near me in a slow voice I heard Captain Nemo say:",
+ "previous": 0.6954823136329651,
+ "link": 1399,
+ "similarity": 0.7533,
+ "note": "延续上段，线索「Why」。跨章 1399，共词 vessel, nemo, nautilus。",
+ "ask": "结合「shipwreck」，动机来自自述还是旁观推断？",
+ "interpretation": "“Why did the Nautilus visit its tomb?” 这句话直指潜艇行为的动机，暗示其探访某处并非偶然，而是有特定目的。前文“vessel”与“tomb”形成对比，暗示该处本为船只，如今已成遗迹。作者未明言动机，仅通过疑问引导读者思考。未解决的问题是：所谓“tomb”是否真为沉船？抑或另有象征意义？",
+ "anchor": "Why did the Nautilus visit its tomb?",
+ "offset": 22,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 163,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,53 @@
+{
+  "context": {
+    "projectPath": "I:/04-AI/codex/2026-12-29/new-chat-4/outputs/Violet05/Unity/Packages",
+    "unityVersion": "6000.3.31f1"
+  },
+  "inputs": [
+    "I:\\04-AI\\codex\\2026-12-29\\new-chat-4\\outputs\\Violet05\\Unity\\Packages\\manifest.json",
+    "I:\\04-AI\\codex\\2026-12-29\\new-chat-4\\outputs\\Violet05\\Unity\\Packages\\packages-lock.json",
+    "E:\\tools\\Unity6000.3.31f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1"
+  ],
+  "outputs": {
+    "com.unity.modules.animation@1.0.0": {
+      "name": "com.unity.modules.animation",
+      "displayName": "Animation",
+      "resolvedPath": "I:\\04-AI\\codex\\2026-12-29\\new-chat-4\\outputs\\Violet05\\Unity\\Library\\PackageCache\\com.unity.modules.animation",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.imageconversion@1.0.0": {
+      "name": "com.unity.modules.imageconversion",
+      "displayName": "Image Conversion",
+      "resolvedPath": "I:\\04-AI\\codex\\2026-12-29\\new-chat-4\\outputs\\Violet05\\Unity\\Library\\PackageCache\\com.unity.modules.imageconversion",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.imgui@1.0.0": {
+      "name": "com.unity.modules.imgui",
+      "displayName": "IMGUI",
+      "resolvedPath": "I:\\04-AI\\codex\\2026-12-29\\new-chat-4\\outputs\\Violet05\\Unity\\Library\\PackageCache\\com.unity.modules.imgui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physics@1.0.0": {
+      "name": "com.unity.modules.physics",
+      "displayName": "Physics",
+      "resolvedPath": "I:\\04-AI\\codex\\2026-12-29\\new-chat-4\\outputs\\Violet05\\Unity\\Library\\PackageCache\\com.unity.modules.physics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.screencapture@1.0.0": {
+      "name": "com.unity.modules.screencapture",
+      "displayName": "Screen Capture",
+      "resolvedPath": "I:\\04-AI\\codex\\2026-12-29\\new-chat-4\\outputs\\Violet05\\Unity\\Library\\PackageCache\\com.unity.modules.screencapture",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    }
+  }
+}

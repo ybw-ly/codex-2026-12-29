@@ -1,0 +1,52 @@
+{
+ "id": 974,
+ "text": "“Now, Ned, what do you miss now?”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "57",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "miss"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  33
+ ],
+ "quote": "“Now, Ned, what do you miss now?”",
+ "contrast": "",
+ "previous": 0.3363589346408844,
+ "link": 1545,
+ "similarity": 0.7763,
+ "note": "与上段关联较弱。跨章 1545，向量相近，未命中共词。",
+ "ask": "结合「miss」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者对Ned的直接质询，意在引导其反思当前缺失之物。短语中的“now”强调当下状态，暗示Ned应聚焦眼前而非过去。提问者通过重复“now”与“what do you miss”形成语义张力，凸显“缺失”与“当下”的矛盾。但未说明缺失的是何物，也未解释为何此刻提问，故其动机与Ned的回应背景仍存疑。",
+ "anchor": "“Now, Ned, what do you miss now?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 123,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "缺失",
+  "当下"
+ ]
+}

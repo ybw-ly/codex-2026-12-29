@@ -1,0 +1,88 @@
+{
+ "id": 2289,
+ "text": "During the whole of the 31st of May, the Nautilus described a series of circles on the water, which greatly interested me. It seemed to be seeking a spot it had some trouble in finding. At noon, Captain Nemo himself came to work the ship’s log. He spoke no word to me, but seemed gloomier than ever. What could sadden him thus? Was it his proximity to European shores? Had he some recollections of his abandoned country? If not, what did he feel? Remorse or regret? For a long while this thought haunted my mind, and I had a kind of presentiment that before long chance would betray the captain’s secrets.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "11",
+   605
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "remorse",
+  "haunted",
+  "betray",
+  "described"
+ ],
+ "spans": [
+  [
+   0,
+   122
+  ],
+  [
+   122,
+   185
+  ],
+  [
+   185,
+   244
+  ],
+  [
+   244,
+   299
+  ],
+  [
+   299,
+   327
+  ],
+  [
+   327,
+   368
+  ],
+  [
+   368,
+   420
+  ],
+  [
+   420,
+   446
+  ],
+  [
+   446,
+   465
+  ],
+  [
+   465,
+   605
+  ]
+ ],
+ "center": [
+  0,
+  122
+ ],
+ "quote": "During the whole of the 31st of May, the Nautilus described a series of circles on the water, which greatly interested me.",
+ "contrast": " He spoke no word to me, but seemed gloomier than ever.",
+ "previous": 0.7036422491073608,
+ "link": 1865,
+ "similarity": 0.8434,
+ "note": "延续上段，线索「but」。跨章 1865，共词 kind, during, came, nautilus。",
+ "ask": "结合「remorse」，动机来自自述还是旁观推断？",
+ "interpretation": "五月三十一日全天，鹦鹉螺号在水面画出一系列圆圈，似在搜寻某个难以定位的地点。这一行为暗示船长有未明之志或隐秘目标。中午船长亲自操弄日志，沉默且情绪低落，与此前行为形成对比。其情绪可能与欧洲海岸相关，或源于过往记忆，但原文未明确原因。问题在于：船长为何执着于该区域？是否与某项计划或创伤有关？",
+ "anchor": "During the whole of the 31st of May, the Nautilus described a series o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 259,
+  "total_tokens": 363,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,71 @@
+{
+ "id": 302,
+ "text": "We rest; a dream has power to poison sleep. We rise; one wandering thought pollutes the day. We feel, conceive, or reason; laugh or weep, Embrace fond woe, or cast our cares away; It is the same: for, be it joy or sorrow, The path of its departure still is free. Man’s yesterday may ne‘er be like his morrow; Nought may endure but mutability!",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "6",
+   342
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "poison",
+  "nought",
+  "laugh",
+  "yesterday"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   92
+  ],
+  [
+   92,
+   262
+  ],
+  [
+   262,
+   342
+  ]
+ ],
+ "center": [
+  43,
+  92
+ ],
+ "quote": " We rise; one wandering thought pollutes the day.",
+ "contrast": " Man’s yesterday may ne‘er be like his morrow; Nought may endure but mutability!",
+ "previous": 0.6833320260047913,
+ "link": 786,
+ "similarity": 0.7118,
+ "note": "延续上段，线索「but」。跨章 786，共词 rest, feel, away。",
+ "ask": "结合「poison」，动机来自自述还是旁观推断？",
+ "interpretation": "“我们起身；一个飘忽的念头便污染了白昼。”此句明示日常活动中思想的无序性如何破坏清醒状态。前句“我们休息”与后句“我们起身”形成对照，暗示无论静止或活动，精神皆易受干扰。“污染”一词强调思想之轻率对现实的侵蚀。该短语与“mutability”呼应，揭示人类状态之易变性。未解问题：为何“飘忽的念头”特指“污染”，而非其他情绪或行为？",
+ "anchor": "We rise; one wandering thought pollutes the day.",
+ "offset": 44,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 201,
+  "total_tokens": 316,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们起身；一个飘忽的念头便污染了白昼。",
+  "我们休息",
+  "我们起身",
+  "污染",
+  "飘忽的念头",
+  "污染"
+ ]
+}

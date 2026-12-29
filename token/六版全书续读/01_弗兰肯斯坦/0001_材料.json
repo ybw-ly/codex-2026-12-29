@@ -1,0 +1,767 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "01_弗兰肯斯坦 · 0001",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "序与书信 · 2 THE EVENT ON WHI",
+     "e": "THE EVENT ON WHICH this fiction is founded has been supposed, by Dr. Darwin, and some of the physiological writers of Germany, as not of impossible occurrence. I shall not be supposed as according the remotest degree of serious faith to such an imagination; yet, in assuming it as the basis of a work of fancy, I have not considered myself as merely weaving a series of supernatural terrors. The event on which the interest of the story depends is exempt from the disadvantages of a mere tale of spectres or enchantment. It was recommended by the novelty of the situations which it developes; and, however impossible as a physical fact, affords a point of view to the imagination for the delineating of human passions more comprehensive and commanding than any which the ordinary relations of existing events can yield.",
+     "loc": "序与书信 · 2 · 先定位原文再独立生成",
+     "n": "该短语表明，作者所构建的虚构作品基础事件，曾被达尔文博士及部分德国生理学家视为在理论上并非完全不可能。这并非作者本人的信念，而是为故事提供一个“可接受的假定前提”。作者借此规避了纯粹超自然题材的局限，强调事件虽违背物理现实，却能激发更宏大的人性描绘。未解决的问题：作者为何选择此特定“假定”而非其他可能的科学或哲学前提？",
+     "role": "原文",
+     "match": "THE EVENT ON WHICH this fiction is founded has been supposed, by Dr.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　可接受的假定前提 / 假定"
+    },
+    {
+     "t": "序与书信 · 3 I have thus ende",
+     "e": "I have thus endeavoured to preserve the truth of the elementary principles of human nature, while I have not scrupled to innovate upon their combinations. The Iliad, the tragic poetry of Greece—Shakespeare, in the Tempest and Midsummer Night’s Dream—and most especially Milton, in Paradise Lost, conform to this rule; and the most humble novelist, who seeks to confer or receive amusement from his labours, may, without presumption, apply to prose fiction a licence, or rather a rule, from the adoption of which so many exquisite combinations of human feeling have resulted in the highest specimens of poetry.",
+     "loc": "序与书信 · 3 · 先定位原文再独立生成",
+     "n": "作者旨在保留人性基本原理的真实性，但不拘泥于其组合方式。此短语表明，他认可人性本质的客观性，但允许在结构与表现上自由创新。举例中，荷马、莎士比亚与弥尔顿的作品均遵循此原则，说明其在艺术形式上可突破传统。但未明确说明“基本原理”具体指哪些内容，亦未解释为何“组合”可被改变而不破坏“真理”。",
+     "role": "原文",
+     "match": "I have thus endeavoured to preserve the truth of the elementary princi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　基本原理 / 组合 / 真理"
+    },
+    {
+     "t": "序与书信 · 4 The circumstance",
+     "e": "The circumstance on which my story rests was suggested in casual conversation. It was commenced partly as a source of amusement, and partly as an expedient for exercising any untried resources of mind. Other motives were mingled with these as the work proceeded. I am by no means indifferent to the manner in which whatever moral tendencies exist in the sentiments or characters it contains shall affect the reader; yet my chief concern in this respect has been limited to the avoiding the enervating effects of the novels of the present day and to the exhibition of the amiableness of domestic affection, and the excellence of universal virtue. The opinions which naturally spring from the character and situation of the hero are by no means to be conceived as existing always in my own conviction; nor is any inference justly to be drawn from the following pages as prejudicing any philosophical doctrine of whatever kind.",
+     "loc": "序与书信 · 4 · 先定位原文再独立生成",
+     "n": "该短语表明故事的核心情境源于一次随意的交谈，非刻意构思，暗示创作动机具有偶然性。作者强调故事起始时仅为消遣或锻炼思维，未预设严肃意图。此“偶然性”与后文“其他动机随写作推进而混入”形成对比，凸显创作过程的动态性。但未说明该情境如何具体影响情节发展，亦未解释为何“随意”反而成为故事根基，此为原文未解之点。",
+     "role": "原文",
+     "match": "The circumstance on which my story rests was suggested in casual conve",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　偶然性 / 其他动机随写作推进而混入 / 随意"
+    },
+    {
+     "t": "序与书信 · 5 It is a subject ",
+     "e": "It is a subject also of additional interest to the author that this story was begun in the majestic region where the scene is principally laid, and in society which cannot cease to be regretted. I passed the summer of 1816 in the environs of Geneva. The season was cold and rainy, and in the evenings we crowded around a blazing wood fire, and occasionally amused ourselves with some German stories of ghosts, which happened to fall into our hands. These tales excited in us a playful desire of imitation. Two other friends (a tale from the pen of one of whom would be far more acceptable to the public than anything I can ever hope to produce) and myself agreed to write each a story founded on some supernatural occurrence.",
+     "loc": "序与书信 · 5 · 先定位原文再独立生成",
+     "n": "作者特别指出，故事的创作始于其主要场景所在的壮丽地区，且发生在令人惋惜的社会环境中。他回忆1816年夏天在日内瓦附近度过，天气阴冷潮湿，夜晚围炉听鬼故事，激发了众人模仿创作的兴致。四人约定各自写一篇超自然题材故事。此处“additional interest”强调作者对创作背景的重视，与地点、社会氛围及创作动机直接相关。未解决的问题：为何作者称“无法停止的遗憾”社会会激发创作？是否暗示其对当时社会的批判？",
+     "role": "原文",
+     "match": "It is a subject also of additional interest to the author that this st",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无法停止的遗憾"
+    },
+    {
+     "t": "序与书信 · 6 The weather, how",
+     "e": "The weather, however, suddenly became serene; and my two friends left me on a journey among the Alps, and lost, in the magnificent scenes which they present, all memory of their ghostly visions. The following tale is the only one which has been completed.",
+     "loc": "序与书信 · 6 · 先定位原文再独立生成",
+     "n": "天气骤然转为宁静，两位朋友就此离我而去，投身阿尔卑斯山的壮丽景色中，先前的幽灵幻象在自然奇观前彻底消散。此句明示环境突变与人物行为转折，暗示自然力量对心理状态的覆盖作用。但未说明为何“幽灵幻象”会因风景而消失，也未解释“完成”的故事是否与朋友离开直接相关。",
+     "role": "原文",
+     "match": "The weather, however, suddenly became serene; and my two friends left ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　幽灵幻象 / 完成"
+    },
+    {
+     "t": "序与书信 · 7 MARLOW, Septembe",
+     "e": "MARLOW, September 1817.",
+     "loc": "序与书信 · 7 · 先定位原文再独立生成",
+     "n": "该短语标明事件发生的具体地点与时间，即1817年9月，位于MARLOW。作为时间标记，它为后文叙述提供历史坐标，暗示事件发生在英国工业革命后期，可能涉及社会或经济变迁。但原文未说明MARLOW为何重要，也未解释为何选在此时，其地理或社会背景未被展开，导致读者无法判断该地点与事件的关联性。",
+     "role": "原文",
+     "match": "MARLOW, September 1817.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter I · 9 PETERSBURGH, DEC",
+     "e": "ST. PETERSBURGH, DEC. 11 TH, 17—",
+     "loc": "Letter I · 9 · 先定位原文再独立生成",
+     "n": "该短语标明事件发生地与日期，即圣彼得堡时间17年12月11日，为具体时间锚点。它与后文内容形成时空框架，暗示事件发生在俄国首都，可能涉及当时政治或社会动态。但原文未说明为何选择此日期或地点，亦未解释事件与该时间点的关联性，因此无法判断其在整体叙事中的功能或意义。",
+     "role": "原文",
+     "match": "PETERSBURGH, DEC.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter I · 10 SAVILLE, ENGLAND",
+     "e": "To MRS. SAVILLE, ENGLAND",
+     "loc": "Letter I · 10 · 先定位原文再独立生成",
+     "n": "SAVILLE, ENGLAND 是收信人地址，表明信件寄往英国萨维尔女士处，暗示收件人身份与地理位置。该短语作为收信人标识，与信件的正式性、国际邮寄背景相关。但原文未说明萨维尔女士与发信人关系，也未解释为何选择此地址而非其他，此点尚待确认。",
+     "role": "原文",
+     "match": "SAVILLE, ENGLAND",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter I · 11 I arrived here y",
+     "e": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday; and my first task is to assure my dear sister of my welfare, and increasing confidence in the success of my undertaking.",
+     "loc": "Letter I · 11 · 先定位原文再独立生成",
+     "n": "作者昨日抵达此处，首要任务是向妹妹报平安并传达自己对事业前景的信心增长。此句承接前文“无灾祸伴随事业开端”，表明作者虽曾担忧，但现状已转好。他强调“首要任务”是安抚妹妹情绪，暗示其担忧曾影响家庭关系。未解决的问题：为何作者选择“报平安”作为第一要务，而非先处理实际事务？",
+     "role": "原文",
+     "match": "I arrived here yesterday; and my first task is to assure my dear siste",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无灾祸伴随事业开端 / 首要任务 / 报平安"
+    },
+    {
+     "t": "Letter I · 12 I am already far",
+     "e": "I am already far north of London; and as I walk in the streets of Petersburgh, I feel a cold northern breeze play upon my cheeks, which braces my nerves, and fills me with delight. Do you understand this feeling? This breeze, which has travelled from the regions towards which I am advancing, gives me a foretaste of those icy climes. Inspirited by this wind of promise, my day dreams become more fervent and vivid. I try in vain to be persuaded that the pole is the seat of frost and desolation; it ever presents itself to my imagination as the region of beauty and delight. There, Margaret, the sun is for ever visible; its broad disk just skirting the horizon, and diffusing a perpetual splendour. There—for with your leave, my sister, I will put some trust in preceding navigators—there snow and frost are banished; and, sailing over a calm sea, we may be wafted to a land surpassing in wonders and in beauty every region hitherto discovered on the habitable globe. Its productions and features may be without example, as the phenomena of the heavenly bodies undoubtedly are in those undiscovered solitudes. What may not be expected in a country of eternal hght? I may there discover the wondrous power which attracts the needle; and may regulate a thousand celestial observations, that require only this voyage to render their seeming eccentricities consistent for ever. I shall satiate my ardent curiosity with the sight of a part of the world never before visited, and may tread a land never before imprinted by the foot of man. These are my enticements, and they are sufficient to conquer all fear of danger or death, and to induce me to commence this laborious voyage with the joy a child feels when he embarks in a little boat, with his holiday mates, on an expedition of discovery up his native river. But, supposing all these conjectures to be false, you cannot contest the inestimable benefit which I shall confer on all mankind to the last generation, by discovering a passage near the pole to those countries, to reach which at present so many months are requisite; or by ascertaining the secret of the magnet, which, if at all possible, can only be effected by an undertaking such as mine.",
+     "loc": "Letter I · 12 · 先定位原文再独立生成",
+     "n": "作者已行至伦敦以北，漫步彼得堡街头，寒风拂面，令其精神振奋、心生愉悦。此风来自他即将抵达的极北之地，预示着冰雪奇境，激发其幻想与探索欲。他将极地想象为光明永恒、无霜无雪、充满奇观之地，甚至可借此破解磁力之谜。虽有风险，但其动机源于对未知的渴望与对人类福祉的贡献。未解问题：作者为何如此笃信极地之美与科学价值，而未考虑实际生存挑战或导航风险？",
+     "role": "原文",
+     "match": "I am already far north of London; and as I walk in the streets of Pete",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter I · 13 These volumes we",
+     "e": "These reflections have dispelled the agitation with which I began my letter, and I feel my heart glow with an enthusiasm which elevates me to heaven; for nothing contributes so much to tran quillise the mind as a steady purpose—a point on which the soul may fix its intellectual eye. This expedition has been the favorite dream of my early years. I have read with ardour the accounts of the various voyages which have been made in the prospect of arriving at the North Pacific Ocean through the seas which surround the pole. You may remember that a history of all the voyages made for purposes of discovery composed the whole of our good uncle Thomas’s library. My education was neglected, yet I was passionately fond of reading. These volumes were my study day and night, and my familiarity with them increased that regret which I had felt, as a child, on learning that my father’s dying injunction had forbidden my uncle to allow me to embark in a seafaring life.",
+     "loc": "Letter I · 13 · 先定位原文再独立生成",
+     "n": "这些书籍日夜陪伴作者，使其对航海探险的向往日益加深，也强化了他对叔叔藏书的依赖。这种熟悉感直接导致他因父亲遗嘱禁止航海而产生的遗憾情绪。明示的是阅读与情感的关联，猜测的是这种熟悉是否已转化为行动力。原文未解决的问题是：为何作者在明知禁令的情况下仍执着于航海梦想？",
+     "role": "原文",
+     "match": "These volumes were my study day and night, and my familiarity with the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter I · 14 These visions fa",
+     "e": "These visions faded when I perused, for the first time, those poets whose effusions entranced my soul, and lifted it to heaven. I also became a poet, and for one year lived in a Paradise of my own creation; I imagined that I also might obtain a niche in the temple where the names of Homer and Shakspeare are consecrated. You are well acquainted with my failure, and how heavily I bore the disappointment. But just at that time I inherited the fortune of my cousin, and my thoughts were turned into the channel of their earlier bent.",
+     "loc": "Letter I · 14 · 先定位原文再独立生成",
+     "n": "当作者首次阅读那些令他灵魂震撼的诗人作品时，他原本的幻想便消散了。这些“vision”指他早前对诗歌与文学殿堂的憧憬，而“perused”表明他主动深入阅读，触发了认知转变。此句明示幻想破灭的转折点，与后文“我成为诗人”“自创天堂”形成因果。未解问题：为何“perused”这一动作直接导致“visions faded”，而非渐进过程？",
+     "role": "原文",
+     "match": "These visions faded when I perused, for the first time, those poets wh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我成为诗人 / 自创天堂"
+    },
+    {
+     "t": "Letter I · 15 I must own I fel",
+     "e": "Six years have passed since I resolved on my present undertaking. I can, even now, remember the hour from which I dedicated myself to this great enterprise. I commenced by inuring my body to hardship. I accompanied the whale-fishers on several expeditions to the North Sea; I voluntarily endured cold, famine, thirst, and want of sleep; I often worked harder than the common sailors during the day, and devoted my nights to the study of mathematics, the theory of medicine, and those branches of physical science from which a naval adventurer might derive the greatest practical advantage. Twice I actually hired myself as an under-mate in a Greenland whaler, and acquitted myself to admiration. I must own I felt a little proud when my captain offered me the second dignity in the vessel, and entreated me to remain with the greatest earnestness; so valuable did he consider my services.",
+     "loc": "Letter I · 15 · 先定位原文再独立生成",
+     "n": "作者承认自己曾因船长提拔他为副船长而感到些许自豪，这表明他当时已因能力出众获得认可。此句与前文“自愿忍受艰苦”“夜以继日学习科学”形成因果关系，说明其努力换来了实际回报。但原文未解释为何船长如此重视他——是因他技术专长，还是性格特质？这一动机尚无明确说明。",
+     "role": "原文",
+     "match": "I must own I felt a little proud when my captain offered me the second",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自愿忍受艰苦 / 夜以继日学习科学"
+    },
+    {
+     "t": "Letter I · 16 And now, dear Ma",
+     "e": "And now, dear Margaret, do I not deserve to accomplish some great purpose? My life might have been passed in ease and luxury; but I preferred glory to every enticement that wealth placed in my path. Oh, that some encouraging voice would answer in the affirmative ! My courage and my resolution is firm; but my hopes fluctuate and my spirits are often depressed. I am about to proceed on a long and difficult voyage, the emergencies of which will demand all my fortitude: I am required not only to raise the spirits of others, but sometimes to sustain my own, when theirs are failing.",
+     "loc": "Letter I · 16 · 先定位原文再独立生成",
+     "n": "作者以“我是否配得上成就伟大事业”开篇，直指自我价值的确认，语气中充满期待与自我质疑。此句为后续自白铺垫，强调他主动选择艰苦而非安逸，将荣耀置于财富之上，形成价值取向的明示。但未说明“伟大事业”具体为何，亦未回应“是否配得上”的客观标准，仅靠主观信念支撑，留下“何谓伟大”与“配不配得上”的悬而未决之问。",
+     "role": "原文",
+     "match": "And now, dear Margaret, do I not deserve to accomplish some great purp",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我是否配得上成就伟大事业 / 伟大事业 / 是否配得上 / 何谓伟大 / 配不配得上"
+    },
+    {
+     "t": "Letter I · 17 This is the most",
+     "e": "This is the most favourable period for travelling in Russia. They fly quickly over the snow in their sledges; the motion is pleasant, and, in my opinion, far more agreeable than that of an English stage-coach. The cold is not excessive, if you are wrapped in furs—a dress which I have already adopted; for there is a great difference between walking the deck and remaining seated motionless for hours, when no exercise prevents the blood from actually freezing in your veins. I have no ambition to lose my life on the post-road between St. Petersburgh and Archangel.",
+     "loc": "Letter I · 17 · 先定位原文再独立生成",
+     "n": "作者明确指出当前是俄罗斯旅行的最佳时机，理由包括雪橇速度快、乘坐舒适、寒冷可御（裹皮草即可），且避免了久坐不动导致血液凝滞的风险。此判断与后文对雪橇与马车的对比、对寒冷的适应性及对生命危险的规避直接相关。未解决的问题：为何此“最有利”时段仅限于特定季节？作者未说明其他时段为何不适宜。",
+     "role": "原文",
+     "match": "This is the most favourable period for travelling in Russia.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最有利"
+    },
+    {
+     "t": "Letter I · 18 I shall depart f",
+     "e": "I shall depart for the latter town in a fortnight or three weeks; and my intention is to hire a ship there, which can easily be done by paying the insurance for the owner, and to engage as many sailors as I think necessary among those who are accustomed to the whale-fishing. I do not intend to sail. until the month of June; and when shall I return? Ah, dear sister, how can I answer this question? If I succeed, many, many months, perhaps years, will pass before you and I may meet. If I fail, you will see me again soon, or never.",
+     "loc": "Letter I · 18 · 先定位原文再独立生成",
+     "n": "作者计划在两周或三周内启程前往另一座城镇，此为明确行动时间节点。该短语与后文“六月才启航”形成时间缓冲，暗示筹备期。同时，启程地点与“雇船”“招募熟悉捕鲸者”直接关联，体现行动逻辑。但原文未说明“后者城镇”具体为何地，亦未解释为何选择此地，属未解答细节。",
+     "role": "原文",
+     "match": "I shall depart for the latter town in a fortnight or three weeks; and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　六月才启航 / 雇船 / 招募熟悉捕鲸者 / 后者城镇"
+    },
+    {
+     "t": "Letter I · 19 Farewell, my dea",
+     "e": "Farewell, my dear, excellent Margaret. Heaven shower down blessings on you, and save me, that I may again and again testify my gratitude for all your love and kindness.—Your affectionate brother,",
+     "loc": "Letter I · 19 · 先定位原文再独立生成",
+     "n": "作者以“Farewell, my dear, excellent Margaret”开篇，明确表达对Margaret的告别与高度评价，其中“dear”体现亲密关系，“excellent”强化敬意。此短语为后续感恩与祈福奠定情感基调，与后文“天降福泽”“再次致谢”形成因果。但原文未说明Margaret为何离开、作者是否曾与之共处、或“excellent”是否含褒义，这些均未明示。",
+     "role": "原文",
+     "match": "Farewell, my dear, excellent Margaret.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　天降福泽 / 再次致谢"
+    },
+    {
+     "t": "Letter I · 20 WALTON.",
+     "e": "R. WALTON.",
+     "loc": "Letter I · 20 · 先定位原文再独立生成",
+     "n": "WALTON是作者署名，表明该段落出自R. WALTON之手，其身份可能为作家、学者或评论者。署名常用于学术或文学文本，暗示作者立场或权威性，但未说明其具体观点或写作目的。该短语与正文内容无直接论证关联，仅作归属标识。未解决的问题：作者为何署名WALTON？是否为化名或笔名？",
+     "role": "原文",
+     "match": "WALTON.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter II · 22 ARCHANGEL, MARCH",
+     "e": "ARCHANGEL, MARCH 28TH, 17—.",
+     "loc": "Letter II · 22 · 先定位原文再独立生成",
+     "n": "该短语为手写体日期标题，表明文档写作于17世纪末的三月二十八日，地点标注为“ARCHANGEL”——即俄罗斯北部的阿尔汉格尔斯克。此标题格式常见于早期航海日志或官方文书，暗示其具有正式记录性质。但“17—.”未完整，推测为“17XX”年份缺失，无法确定具体年份。未解决的问题：为何年份被省略？是否因损毁或故意模糊？",
+     "role": "原文",
+     "match": "ARCHANGEL, MARCH 28TH, 17—.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　17XX"
+    },
+    {
+     "t": "Letter II · 23 SAVILLE, ENGLAND",
+     "e": "To MRS. SAVILLE, ENGLAND",
+     "loc": "Letter II · 23 · 先定位原文再独立生成",
+     "n": "SAVILLE, ENGLAND 是收信人地址，表明信件寄往英国萨维尔女士处，暗示收件人身份与地理位置。此短语为明示信息，无隐含意图或未解问题。原文未说明萨维尔女士与发信人关系，亦未解释为何寄信至此地，此为未解决细节。",
+     "role": "原文",
+     "match": "SAVILLE, ENGLAND",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter II · 24 I have hired a v",
+     "e": "How slowly the time passes here, encompassed as I am by frost and snow! yet a second step is taken towards my enterprise. I have hired a vessel, and am occupied in collecting my sailors; those whom I have already engaged appear to be men on whom I can depend, and are certainly possessed of dauntless courage.",
+     "loc": "Letter II · 24 · 先定位原文再独立生成",
+     "n": "作者已租下船只，正忙于招募船员；目前已签约者看似可靠，且具无畏之勇。此句明示行动进展，与前文“时间缓慢”形成对比，暗示其虽受环境阻滞，仍推进计划。未解之问：作者如何确保后续招募者同样可靠？此为明示事实，但未说明筛选标准或信任来源。",
+     "role": "原文",
+     "match": "I have hired a vessel, and am occupied in collecting my sailors; those",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　时间缓慢"
+    },
+    {
+     "t": "Letter II · 25 You may deem me ",
+     "e": "But I have one want which I have never yet been able to satisfy; and the absence of the object of which I now feel as a most severe evil. I have no friend, Margaret: when I am glowing with the enthusiasm of success, there will be none to participate my joy; if I am assailed by disappointment, no one will endeavour to sustain me in dejection. I shall commit my thoughts to paper, it is true; but that is a poor medium for the communication of feeling. I desire the company of a man who could sympathise with me; whose eyes would reply to mine. You may deem me romantic, my dear sister, but I bitterly feel the want of a friend. I have no one near me, gentle yet courageous, possessed of a cultivated as well as of a capacious mind, whose tastes are like my own, to approve or amend my plans. How would such a friend repair the faults of your poor brother! I am too ardent in execution, and too impatient of difficulties. But it is a still greater evil to me that I am self-educated: for the first fourteen years of my life I ran wild on a common, and read nothing but our uncle Thomas’s books of voyages. At that age I became acquainted with the celebrated poets of our own country; but it was only when it had ceased to be in my power to derive its most important benefits from such a conviction that I perceived the necessity of becoming acquainted with more languages than that of my native country. Now I am twenty-eight, and am in reality more illiterate than many schoolboys of fifteen. It is true that I have thought more, and that my day dreams are more extended and magnificent; but they want (as the painters call it) keeping; and I greatly need a friend who would have sense enough not to despise me as romantic, and affection enough for me to endeavour to regulate my mind.",
+     "loc": "Letter II · 25 · 先定位原文再独立生成",
+     "n": "作者坦言自己虽被妹妹视为“浪漫”，却深切感到缺乏朋友的痛苦。此短语点明其情感核心：表面是“浪漫”的自我认知，实则是对真正理解与陪伴的渴望。他强调“bitterly feel the want”，暗示这种缺失带来实质痛苦，非单纯性格缺陷。前文铺垫其孤独处境，后文则具体描述其教育缺陷与性格弱点，皆因无人纠正。未解问题：为何他不主动寻求朋友，或是否因自我认知偏差导致社交回避？",
+     "role": "原文",
+     "match": "You may deem me romantic, my dear sister, but I bitterly feel the want",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　浪漫 / 浪漫"
+    },
+    {
+     "t": "Letter II · 26 Well, these are ",
+     "e": "Well, these are useless complaints; I shall certainly find no friend on the wide ocean, nor even here in Archangel, among merchants and seamen. Yet some feelings, unallied to the dross of human nature, beat even in these rugged bosoms. My lieutenant, for instance, is a man of wonderful courage and enterprise; he is madly desirous of glory: or rather, to word my phrase more characteristically, of advancement in his profession. He is an Englishman, and in the midst of national and professional prejudices, unsoftened by cultivation, retains some of the noblest endowments of humanity. I first became acquainted with him on board a whale vessel: finding that he was unemployed in this city, I easily engaged him to assist in my enterprise.",
+     "loc": "Letter II · 26 · 先定位原文再独立生成",
+     "n": "作者承认自己在阿纳德尔难以获得支持，直言抱怨无用，暗示孤立无援。此语为情绪铺垫，后接“却仍有未被人性污浊侵蚀的良知”，形成转折。他以副官为例，说明即使在粗粝环境中，仍存崇高品格。副官的“狂热追求荣耀”实为职业晋升，与作者“招募他协助”的动机直接关联。未解问题：作者为何不直接求助于副官，而先强调“无友”？此为明示，但动机未明。",
+     "role": "原文",
+     "match": "Well, these are useless complaints; I shall certainly find no friend o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　却仍有未被人性污浊侵蚀的良知 / 狂热追求荣耀 / 招募他协助 / 无友"
+    },
+    {
+     "t": "Letter II · 27 The master is a ",
+     "e": "The master is a person of an excellent disposition, and is remarkablein the ship for his gentleness and the mildness of his discipline. This circumstance, added to his well known integrity and dauntless courage, made me very desirous to engage him. A youth passed in solitude, my best years spent under your gentle and feminine fosterage, has so refined the groundwork of my character that I cannot overcome an intense distaste to the usual brutality exercised on board ship: I have never believed it to be necessary; and when I heard of a mariner equally noted for his kindliness of heart, and the respect and obedience paid to him by his crew, I felt myself peculiarly fortunate in being able to secure his services. I heard of him first in rather a romantic manner, from a lady who owes to him the happiness of her life. This, briefly, is his story. Some years ago he loved a young Russian lady of moderate fortune; and having amassed a considerable sum in prize-money, the father of the girl consented to the match. He saw his mistress once before the destined ceremony; but she was bathed in tears, and, throwing herself at his feet, entreated him to spare her, confessing at the same time that she loved another, but that he was poor, and that her father would never consent to the union. My generous friend reassured the suppliant, and on being informed of the name of her lover, instantly abandoned his pursuit. He had already bought a farm with his money, on which he had designed to pass the remainder of his life; but he bestowed the whole on his rival, together with the remains of his prize-money to purchase stock, and then himself solicited the young woman’s father to consent to her marriage with her lover. But the old man decidedly refused, thinking himself bound in honour to my friend; who, when he found the father inexorable, quitted his country, nor returned until he heard that his former mistress was married according to her inclinations. “What a noble fellow!” you will exclaim. He is so; but then he is wholly uneducated: he is as silent as a Turk, and a kind of ignorant carelessness attends him, which, while it renders his conduct the more astonishing, detracts from the interest and sympathy which otherwise he would command.",
+     "loc": "Letter II · 27 · 先定位原文再独立生成",
+     "n": "该段落明示“船长性格优良，以温和著称”，此描述与后文其“正直无畏”“赢得船员尊敬”形成支撑，凸显其人格魅力。作者称其“令人渴望追随”，暗示其行为模式具感染力。但原文未解释“温和”如何具体影响船员服从，亦未说明“无教育”与“行为崇高”间是否存在矛盾，此为未解之问。",
+     "role": "原文",
+     "match": "The master is a person of an excellent disposition, and is remarkablei",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船长性格优良，以温和著称 / 正直无畏 / 赢得船员尊敬 / 令人渴望追随 / 温和 / 无教育 / 行为崇高"
+    },
+    {
+     "t": "Letter II · 28 I shall do nothi",
+     "e": "Yet do not suppose, because I complain a little, or because I can conceive a consolation for my toils which I may never know, that I am wavering in my resolutions. Those are as fixed as fate; and my voyage is only now delayed until the weather shall permit my embarkation. The winter has been dreadfully severe; but the spring promises well, and it is considered as a remarkably early season; so that perhaps I may sail sooner than I expected. I shall do nothing rashly: you know me sufficiently to confide in my prudence and con siderateness whenever the safety of others is committed to my care.",
+     "loc": "Letter II · 28 · 先定位原文再独立生成",
+     "n": "作者强调自己行事谨慎，不会轻率行动，同时暗示他人对其判断力的信任。此句承接前文“我决心坚定”，用“你足够了解我”强化其可靠性，将个人意志与责任担当结合。明示的是作者的克制与他人对其的信任，但未解决的问题是：为何作者如此强调“他人托付安全”时的谨慎，而未说明当前处境中具体风险或他人角色？",
+     "role": "原文",
+     "match": "I shall do nothing rashly: you know me sufficiently to confide in my p",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我决心坚定 / 你足够了解我 / 他人托付安全"
+    },
+    {
+     "t": "Letter II · 29 I cannot describ",
+     "e": "I cannot describe to you my sensations on the near prospect of my undertaking. It is impossible to communicate to you a conception of the trembling sensation, half pleasurable and half fearful, with which I am preparing to depart. I am going to unexplored regions, to “the land of mist and snow;” but I shall kill no albatross, therefore do not be alarmed for my safety, or if I should come back to you as worn and woeful as the “Ancient Mariner?” You will smile at my allusion; but I will disclose a secret. I have often attributed my attachment to, my passionate enthusiasm for, the dangerous mysteries of ocean, to that production of the most imaginative of modern poets. There is something at work in my soul which I do not understand. I am practically industrious—painstaking;—a workman to execute with perseverance and labour: —but besides this, there is a love for the marvellous, a belief in the marvellous, intertwined in all my projects, which hurries me out of the common pathways of men, even to the wild sea and unvisited regions I am about to explore.",
+     "loc": "Letter II · 29 · 先定位原文再独立生成",
+     "n": "作者无法向他人传达即将启程时内心的复杂感受，这种感受既紧张又愉悦，源于对未知海域的向往。他强调这种情绪无法言喻，暗示主观体验超越语言表达。此句为段落起点，统领后文对“神秘海洋”的痴迷与行动动机的解释。未解决的问题：为何这种无法言说的“预感”会如此强烈？是否与他人的影响或内在心理机制有关？",
+     "role": "原文",
+     "match": "I cannot describe to you my sensations on the near prospect of my unde",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　神秘海洋 / 预感"
+    },
+    {
+     "t": "Letter II · 30 Shall I meet you",
+     "e": "But to return to dearer considerations. Shall I meet you again, after having traversed immense seas, and returned by the most southern cape of Africa or America? I dare not expect such success, yet I cannot bear to look on the reverse of the picture. Continue for the present to write to me by every opportunity: I may receive your letters on some occasions when I need them most to support my spirits. I love you very tenderly. Remember me with affection, should you never hear from me again.—Your affectionate brother,",
+     "loc": "Letter II · 30 · 先定位原文再独立生成",
+     "n": "作者设想自己穿越浩瀚海洋、绕行非洲或美洲最南端后重逢对方，此句以地理距离隐喻人生分离之遥远。他虽不敢奢望重逢，却无法接受彻底断绝联系的结局，故强调“继续通信”的必要性。该短语与后文“我可能在最需要精神支撑时收到你的信”形成因果：重逢无望，通信成唯一慰藉。未解问题：为何作者明知重逢无望，仍用“穿越海洋”等宏大意象？是情感投射，还是刻意营造悲壮氛围？",
+     "role": "原文",
+     "match": "Shall I meet you again, after having traversed immense seas, and retur",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　继续通信 / 我可能在最需要精神支撑时收到你的信 / 穿越海洋"
+    },
+    {
+     "t": "Letter II · 31 ROBERT WALTON.",
+     "e": "ROBERT WALTON.",
+     "loc": "Letter II · 31 · 先定位原文再独立生成",
+     "n": "该短语为人物姓名，出现在段落开头，表明下文内容将围绕此人展开。其后无其他修饰或说明，暗示该人物在上下文中具有核心地位，可能是叙述主体或关键角色。但原文未说明其身份、背景或所涉事件，仅以姓名作引。未解决的问题是：为何仅以姓名开头？是否暗示其重要性，或仅为过渡性称呼？",
+     "role": "原文",
+     "match": "ROBERT WALTON.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter III · 33 JULY 7TH, 17—.",
+     "e": "JULY 7TH, 17—.",
+     "loc": "Letter III · 33 · 先定位原文再独立生成",
+     "n": "该短语为日期格式，表明事件发生在1777年7月7日，但年份未完整写出，仅以“17—”表示，暗示作者有意省略或模糊具体年份。此写法可能出于笔误、排版疏漏，或为强调日期而非年份。未明确说明为何省略年份，也未解释其与上下文事件的关联，留下“为何仅写‘17—’”这一未解问题。",
+     "role": "原文",
+     "match": "JULY 7TH, 17—.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何仅写‘17—"
+    },
+    {
+     "t": "Letter III · 34 SAVILLE, ENGLAND",
+     "e": "To MRS. SAVILLE, ENGLAND",
+     "loc": "Letter III · 34 · 先定位原文再独立生成",
+     "n": "SAVILLE, ENGLAND 是收信人地址，表明信件寄往英国萨维尔女士处，暗示收件人身份与地理位置。此短语为明示信息，无歧义。但未说明为何选择此地址，是否为正式通信或私人信件，亦未解释萨维尔女士与发信人关系，这些均属原文未解决之问题。",
+     "role": "原文",
+     "match": "SAVILLE, ENGLAND",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter III · 35 My dear Sister, ",
+     "e": "My dear Sister, I write a few lines in haste, to say that I am safe, and well advanced on my voyage. This letter will reach England by a merchantman now on its homeward voyage from Archangel; more fortunate than I, who may not see my native land, perhaps, for many years. I am, however, in good spirits: my men are bold, and apparently firm of purpose; nor do the floating sheets of ice that continually pass us, indicating the dangers of the region towards which we are advancing, appear to dismay them. We have already reached a very high latitude; but it is the height of summer, and although not so warm as in England, the southern gales, which blow us speedily towards those shores which I so ardently desire to attain, breathe a degree of renovating warmth which I had not expected.",
+     "loc": "Letter III · 35 · 先定位原文再独立生成",
+     "n": "作者以“我亲爱的姐姐”开头，表明书信对象为亲密家人，语气亲昵但内容急促，暗示处境紧迫或时间紧迫。“我匆匆写下几行字”说明写作状态仓促，非为详尽叙述，而是传递核心信息——“我安全”。此短语与后文“已行至高纬度”“冰山不断”“风助航速”等细节形成对照：虽环境险恶、航程艰难，但作者强调自身无恙，凸显其乐观与对家人的报平安意图。未解决的问题：为何作者选择“匆忙”写信，是否因担心信件延误或有其他隐忧？",
+     "role": "原文",
+     "match": "My dear Sister, I write a few lines in haste, to say that I am safe, a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我亲爱的姐姐 / 我匆匆写下几行字 / 我安全 / 已行至高纬度 / 冰山不断 / 风助航速 / 匆忙"
+    },
+    {
+     "t": "Letter III · 36 One or two stiff",
+     "e": "No incidents have hitherto befallen us that would make a figure in a letter. One or two stiff gales, and the springing of a leak, are accidents which experienced navigators scarcely remember to record ; and I shall be well content if nothing worse happen to us during our voyage.",
+     "loc": "Letter III · 36 · 先定位原文再独立生成",
+     "n": "作者列举“一两次强风与船体渗漏”作为航海中常见的小事故，强调这些在经验丰富的水手眼中不值得记录，暗示其轻微性。此短语与前文“无重大事件值得书信提及”呼应，构成递进式论证：连轻微事故都无需记录，更遑论严重事件。未解决的问题：作者为何特别强调“经验丰富的水手”视角？是否暗示读者应以同样标准衡量？",
+     "role": "原文",
+     "match": "One or two stiff gales, and the springing of a leak, are accidents whi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　一两次强风与船体渗漏 / 无重大事件值得书信提及 / 经验丰富的水手"
+    },
+    {
+     "t": "Letter III · 37 Be assured that ",
+     "e": "Adieu, my dear Margaret. Be assured that for my own sake, as well as yours, I will not rashly encounter danger. I will be cool, persevering, and prudent.",
+     "loc": "Letter III · 37 · 先定位原文再独立生成",
+     "n": "作者明确表达自己不会轻率冒险，既为自身也为对方考虑，强调冷静、坚持与谨慎。此句将“自身”与“对方”并列，凸显双重责任，同时“rashly”与“cool, persevering, and prudent”形成对比，强化克制态度。未解决的问题：为何作者如此强调“自身”？是否暗示他此前曾轻率行事？",
+     "role": "原文",
+     "match": "Be assured that for my own sake, as well as yours, I will not rashly e",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自身 / 对方 / 自身"
+    },
+    {
+     "t": "Letter III · 38 Thus far I have ",
+     "e": "But success shall crown my endeavours. Wherefore not? Thus far I have gone, tracing a secure way over the pathless seas: the very stars themselves being witnesses and testimonies of my triumph. Why not still proceed over the untamed yet obedient element ? What can stop the determined heart and resolved will of man?",
+     "loc": "Letter III · 38 · 先定位原文再独立生成",
+     "n": "该短语表明说话者已成功开辟出一条安全航道，穿越原本无人涉足的海域，暗示其过往成就具有突破性。其中“secure way”与“pathless seas”形成对比，强调其能力与环境的反差。“the very stars themselves being witnesses”进一步强化其成就的壮丽与不可否认性。但原文未解释“secure way”如何实现，亦未说明为何“pathless seas”在当时被视为可征服，这构成一个未解的技术或历史背景问题。",
+     "role": "原文",
+     "match": "Thus far I have gone, tracing a secure way over the pathless seas: the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter III · 39 My swelling hear",
+     "e": "My swelling heart involuntarily pours itself out thus. But I must finish. Heaven bless my beloved sister!",
+     "loc": "Letter III · 39 · 先定位原文再独立生成",
+     "n": "该句明示说话者因情感激动而无法抑制地倾诉，强调内心情感的强烈与自发性。“swelling heart”象征情感高涨，“involuntarily”表明非自主行为，“pours itself out thus”说明倾诉方式是直接、无修饰的。此句与后文“我必须结束”形成张力，暗示情感未尽却需收束。未解决的问题：为何情感如此强烈却必须终止？是否因外部压力或自我克制？",
+     "role": "原文",
+     "match": "My swelling heart involuntarily pours itself out thus.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我必须结束"
+    },
+    {
+     "t": "Letter III · 40 W.",
+     "e": "R. W.",
+     "loc": "Letter III · 40 · 先定位原文再独立生成",
+     "n": "W. 是 R. W. 的缩写或组成部分，可能代表某人名或机构名，但原文未明确其身份或功能。该短语出现在“R. W.”之后，暗示其为同一实体的简写或附属标识。原文未说明 W. 的具体作用，也未解释其与 R. W. 的关系。未解决的问题：W. 是否独立存在？其缩写逻辑是否具有特定语境？",
+     "role": "原文",
+     "match": "W.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 42 AUGUST 5TH, 17—",
+     "e": "AUGUST 5TH, 17—",
+     "loc": "Letter IV · 42 · 先定位原文再独立生成",
+     "n": "该短语为日期标记，表明事件发生在17世纪8月5日，但未指明具体年份，仅以“17—”形式呈现，暗示年份缺失或被省略。此格式常见于历史文献中，因年代模糊可能影响事件定位。原文未说明为何省略年份，亦未解释该日期与后续内容的关联，导致读者无法判断事件背景或时间线。",
+     "role": "原文",
+     "match": "AUGUST 5TH, 17—",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 43 SAVILLE, ENGLAND",
+     "e": "To MRS. SAVILLE, ENGLAND",
+     "loc": "Letter IV · 43 · 先定位原文再独立生成",
+     "n": "SAVILLE, ENGLAND 是收信人地址，表明信件寄往英国萨维尔女士处，暗示收件人身份与地理位置。该短语为明示信息，无歧义。但未说明萨维尔女士与发信人关系，亦未交代信件主题或背景，故无法判断此信是否正式或私人，以及为何选择此地址而非其他。",
+     "role": "原文",
+     "match": "SAVILLE, ENGLAND",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 44 So strange an ac",
+     "e": "So strange an accident has happened to us that I cannot forbear recording it, although it is very probable that you will see me before these papers can come into your possession.",
+     "loc": "Letter IV · 44 · 先定位原文再独立生成",
+     "n": "作者因一件极为意外之事感到必须记录，尽管预判读者可能在文件送达前便已看到自己。此句强调事件之突兀与作者之紧迫感，“cannot forbear recording”表明其主观上无法抑制记录冲动，暗示该事故具有非同寻常的重要性或情感冲击力。但未说明事故具体为何，亦未解释为何作者认为读者会提前看到此信。",
+     "role": "原文",
+     "match": "So strange an accident has happened to us that I cannot forbear record",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 45 Last Monday (Jul",
+     "e": "Last Monday (July 31 st) , we were nearly surrounded by ice, which closed in the ship on all sides, scarcely leaving her the sea-room in which she floated. Our situation was somewhat dangerous, especially as we were compassed round by a very thick fog. We accordingly lay to, hoping that some change would take place in the atmosphere and weather.",
+     "loc": "Letter IV · 45 · 先定位原文再独立生成",
+     "n": "上周一（七月三十一日），船只几乎被冰围困，冰从四面逼近，仅余极窄水域漂浮。此句明示冰围困之险境，与后文浓雾叠加构成双重威胁。冰围与雾障共同导致能见度极低，迫使船队“抛锚待变”。未解问题：为何冰围与雾障同时出现？是否与特定海域气候机制有关？",
+     "role": "原文",
+     "match": "Last Monday (July 31 st) , we were nearly surrounded by ice, which clo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　抛锚待变"
+    },
+    {
+     "t": "Letter IV · 46 About two o‘cloc",
+     "e": "About two o‘clock the mist cleared away, and we beheld, stretched out in every direction, vast and irregular plains of ice, which seemed to have no end. Some of my comrades groaned, and my own mind began to grow watchful with anxious thoughts, when a strange sight suddenly attracted our attention, and diverted our solicitude from our own situation. We perceived a low carriage, fixed on a sledge and drawn by dogs, pass on towards the north, at the distance of half a mile: a being which had the shape of a man, but apparently of gigantic stature, sat in the sledge, and guided the dogs. We watched the rapid progress of the traveller with our telescopes, until he was lost among the distant inequalities of the ice.",
+     "loc": "Letter IV · 46 · 先定位原文再独立生成",
+     "n": "约两点时雾散，我们目睹冰原向四面延展，无边无际。此句为场景转换起点，视觉焦点从模糊转向清晰，铺垫后续“奇异景象”的出现。冰原的“无边无际”强化环境的荒凉与未知，为后文“人形巨影”的突兀感提供心理与视觉对比。未解问题：为何雾散恰在此时？是否暗示某种预兆或自然规律？",
+     "role": "原文",
+     "match": "About two o‘clock the mist cleared away, and we beheld, stretched out ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　奇异景象 / 无边无际 / 人形巨影"
+    },
+    {
+     "t": "Letter IV · 47 We were, as we b",
+     "e": "This appearance excited our unqualified wonder. We were, as we believed, many hundred miles from any land; but this apparition seemed to denote that it was not, in reality, so distant as we had supposed. Shut in, however, by ice, it was impossible to follow his track, which we had observed with the greatest attention.",
+     "loc": "Letter IV · 47 · 先定位原文再独立生成",
+     "n": "我们当时确信离任何陆地有数百英里之遥，但这一景象却暗示实际距离可能没那么远。此句明示了探险者对地理距离的主观认知与眼前现象的矛盾。冰封环境使追踪变得不可能，凸显自然障碍与认知错位的张力。未解问题：为何该“景象”能推翻距离判断？其具体形态或信号机制未被说明。",
+     "role": "原文",
+     "match": "We were, as we believed, many hundred miles from any land; but this ap",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　景象"
+    },
+    {
+     "t": "Letter IV · 48 About two hours ",
+     "e": "About two hours after this occurrence, we heard the ground sea; and before night the ice broke, and freed our ship. We, however, lay to until the morning, fearing to encounter in the dark those large loose masses which float about after the breaking up of the ice. I profited of this time to rest for a few hours.",
+     "loc": "Letter IV · 48 · 先定位原文再独立生成",
+     "n": "约两小时后，我们听见了“地面海浪”的声音，这表明冰层开始松动并破裂。此现象预示冰面即将解体，为后文“冰裂后船获自由”提供直接因果。作者借此强调环境变化的紧迫性，也解释为何“我们停泊至次日清晨”——因担心夜间浮冰危险。未解决的问题：为何“地面海浪”能被听见？其物理机制未被说明。",
+     "role": "原文",
+     "match": "About two hours after this occurrence, we heard the ground sea; and be",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　地面海浪 / 冰裂后船获自由 / 我们停泊至次日清晨 / 地面海浪"
+    },
+    {
+     "t": "Letter IV · 49 In the morning, ",
+     "e": "In the morning, however, as soon as it was light, I went upon deck, and found all the sailors busy on one side of the vessel, apparently talking to some one in the sea. It was, in fact, a sledge, like that we had seen before, which had drifted towards us in the night, on a large fragment of ice. Only one dog remained alive; but there was a human being within it, whom the sailors were persuading to enter the vessel. He was not, as the other traveller seemed to be, a savage inhabitant of some undiscovered island, but an European. When I appeared on deck, the master said, “Here is our captain, and he will not allow you to perish on the open sea.”",
+     "loc": "Letter IV · 49 · 先定位原文再独立生成",
+     "n": "清晨天刚亮，我登上甲板，发现水手们正忙于一侧，似乎在与海中某人交谈。他们实际在处理一只随冰块漂来的雪橇，上面有一名欧洲人而非原始居民。我现身时，船长主动说明，他不会让此人死于海上。此句明示“我”是观察者，且行动发生在天亮后，与前文“夜间漂流”形成时间衔接，但未解释为何“我”此时才登甲板，也未说明船长为何如此果断介入。",
+     "role": "原文",
+     "match": "In the morning, however, as soon as it was light, I went upon deck, an",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　夜间漂流"
+    },
+    {
+     "t": "Letter IV · 50 On perceiving me",
+     "e": "On perceiving me, the stranger addressed me in English, although with a foreign accent. “Before I come on board your vessel,” said he, “will you have the kindness to inform me whither you are bound?”",
+     "loc": "Letter IV · 50 · 先定位原文再独立生成",
+     "n": "当陌生人注意到我时，他用带外国口音的英语与我交谈，表明他虽非母语者，但具备基本沟通能力。此行为暗示他可能具备跨文化接触经验，或为实用目的而选择英语。口音的存在说明其语言能力非纯正，但足以完成基本交流。未说明他为何选择英语而非其他语言，也未解释其“感知”我的具体方式。",
+     "role": "原文",
+     "match": "On perceiving me, the stranger addressed me in English, although with ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　感知"
+    },
+    {
+     "t": "Letter IV · 51 You may conceive",
+     "e": "You may conceive my astonishment on hearing such a question addressed to me from a man on the brink of destruction, and to whom I should have supposed that my vessel would have been a resource which he would not have exchanged for the most precious wealth the earth can afford. I replied, however, that we were on a voyage of discovery towards the northern pole.",
+     "loc": "Letter IV · 51 · 先定位原文再独立生成",
+     "n": "听到此人从濒临毁灭的境地向我提出如此问题，我感到震惊——他本应视我的船只如救命稻草，而非舍弃。此句明示说话者对对方行为的意外与不解，暗示对方处境危急却仍关注无关紧要之事。未解之问：为何此人明知危险仍执着于提问？其动机是否另有隐情？",
+     "role": "原文",
+     "match": "You may conceive my astonishment on hearing such a question addressed ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 52 We attempted to ",
+     "e": "Upon hearing this he appeared satisfied, and consented to come on board. Good God! Margaret, if you had seen the man who thus capitulated for his safety, your surprise would have been boundless. His limbs were nearly frozen, and his body dreadfully emaciated by fatigue and suffering. I never saw a man in so wretched a condition. We attempted to carry him into the cabin; but as soon as he had quitted the fresh air, he fainted. We accordingly brought him back to the deck, and restored him to animation by rubbing him with brandy, and forcing him to swallow a small quantity. As soon as he showed signs of life we wrapped him up in blankets, and placed him near the chimney of the kitchen stove. By slow degrees he recovered, and ate a little soup, which restored him wonderfully.",
+     "loc": "Letter IV · 52 · 先定位原文再独立生成",
+     "n": "作者描述救援者试图将冻伤濒死之人带入船舱，但此人一离开新鲜空气即昏厥，暗示其身体极度虚弱，对环境变化敏感。此行为与后文用烈酒唤醒、用炉火保暖形成因果链，凸显救援的紧迫性与脆弱性。未解问题：为何舱内空气比甲板更致命？是否舱内温度或湿度导致其昏迷？",
+     "role": "原文",
+     "match": "We attempted to carry him into the cabin; but as soon as he had quitte",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 53 Two days passed ",
+     "e": "Two days passed in this manner before he was able to speak; and I often feared that his sufferings had deprived him of understanding. When he had in some measure recovered, I removed him to my own cabin, and attended on him as much as my duty would permit. I never saw a more interesting creature: his eyes have generally an expression of wildness, and even madness; but there are moments when, if any one performs an act of kindness towards him, or does him any the most trifling service, his whole countenance is lighted up, as it were, with a beam of benevolence and sweetness that I never saw equalled. But he is generally melancholy and despairing; and sometimes he gnashes his teeth, as if impatient of the weight of woes that oppresses him.",
+     "loc": "Letter IV · 53 · 先定位原文再独立生成",
+     "n": "两日间他持续处于沉默与痛苦中，作者多次担忧其心智受损。此短语点明恢复语言能力前的漫长停滞，暗示其身体与精神双重创伤。作者“often feared”表明主观担忧，非客观判断。此阶段未说明是否曾尝试沟通或干预，亦未解释为何“不能说话”与“失去理解”直接关联，是原文未解之点。",
+     "role": "原文",
+     "match": "Two days passed in this manner before he was able to speak; and I ofte",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不能说话 / 失去理解"
+    },
+    {
+     "t": "Letter IV · 54 When my guest wa",
+     "e": "When my guest was a little recovered, I had great trouble to keep off the men, who wished to ask him a thousand questions; but I would not allow him to be tormented by their idle curiosity, in a state of body and mind whose restoration evidently depended upon entire repose. Once, however, the lieutenant asked, Why he had come so far upon the ice in so strange a vehicle?",
+     "loc": "Letter IV · 54 · 先定位原文再独立生成",
+     "n": "当客人稍有恢复时，我费尽周折才阻止众人上前询问，因他身心尚需静养，不容打扰。此句明示“我”为保护客人健康而设防，暗示众人之问属无谓好奇。短语“had great trouble to keep off”强调阻拦之艰难，与后文“lieutenant’s question”形成对比——众人虽被挡，但仍有例外。未解问题：为何“我”如此坚持？是否因客人身份特殊或情境敏感？",
+     "role": "原文",
+     "match": "When my guest was a little recovered, I had great trouble to keep off ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 55 His countenance ",
+     "e": "His countenance instantly assumed an aspect of the deepest gloom; and he replied, “To seek one who fled from me.”",
+     "loc": "Letter IV · 55 · 先定位原文再独立生成",
+     "n": "他面部瞬间陷入最深的阴郁，表明情绪剧烈转折，与后文“去寻找那个逃离我的人”形成心理呼应。此句明示其情绪由平静转为沉重，暗示对方的逃亡触发了他内在的痛苦或愤怒。但未说明为何“逃亡”会引发如此强烈反应，也未交代“他”与“逃亡者”间具体关系，此因果仍属未解之谜。",
+     "role": "原文",
+     "match": "His countenance instantly assumed an aspect of the deepest gloom; and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　去寻找那个逃离我的人 / 逃亡 / 逃亡者"
+    },
+    {
+     "t": "Letter IV · 56 “And did the man",
+     "e": "“And did the man whom you pursued travel in the same fashion?”",
+     "loc": "Letter IV · 56 · 先定位原文再独立生成",
+     "n": "该句为疑问句，询问追捕对象的行进方式是否与当前描述一致。“whom you pursued”明确指代前文提及的被追捕者，“travel in the same fashion”强调动作模式的重复性。此句通过限定从句建立与前文的关联，暗示行为模式可被追踪或复现。未解决的问题：为何特别关注“fashion”？是否隐含对伪装或惯常路径的怀疑？",
+     "role": "原文",
+     "match": "“And did the man whom you pursued travel in the same fashion?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 57 “Yes.”",
+     "e": "“Yes.”",
+     "loc": "Letter IV · 57 · 先定位原文再独立生成",
+     "n": "该短语为简短肯定回应，仅由一个词构成，无附加修饰，表明说话者对前文提问或陈述持明确同意态度。其简洁性暗示语境中可能已存在上下文铺垫，使回应无需展开说明。未揭示具体所答内容，亦未说明回应者身份或情绪。原文未解释“yes”为何在此处出现，亦未说明其在对话或论证中的功能，留下“该回应针对何事”的未解问题。",
+     "role": "原文",
+     "match": "“Yes.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes / 该回应针对何事"
+    },
+    {
+     "t": "Letter IV · 58 “Then I fancy we",
+     "e": "“Then I fancy we have seen him; for the day before we picked you up, we saw some dogs drawing a sledge, with a man in it, across the ice.”",
+     "loc": "Letter IV · 58 · 先定位原文再独立生成",
+     "n": "该句表明说话者推测他们曾见过目标人物，依据是前一天他们看到狗拉雪橇载人过冰面。此推测建立在视觉证据上，但未确认是否为同一人。明示的是观察时间与场景，猜测的是人物身份。未解决的问题是：为何说话者仅凭此模糊影像便断定是“他”，缺乏进一步辨识依据。",
+     "role": "原文",
+     "match": "“Then I fancy we have seen him; for the day before we picked you up, w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 59 This aroused the",
+     "e": "This aroused the stranger’s attention; and he asked a multitude of questions concerning the route which the daemon, as he called him, had pursued. Soon after, when he was alone with me, he said,—“I have, doubtless, excited your curiosity, as well as that of these good people; but you are too considerate to make inquiries.”",
+     "loc": "Letter IV · 59 · 先定位原文再独立生成",
+     "n": "这段文字描述陌生人因某事被吸引注意，随即向作者及旁人大量询问“daemon”行经路线。此行为直接触发后续对话，暗示其动机非偶然，可能与“daemon”身份或事件相关。其“多问”行为与后文“你太体贴”形成反差，暗示他虽表面礼貌，实则刻意试探。未解问题：为何他仅在“独自时”才转向作者，是否因群体在场时不便追问？",
+     "role": "原文",
+     "match": "This aroused the stranger’s attention; and he asked a multitude of que",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　多问 / 你太体贴 / 独自时"
+    },
+    {
+     "t": "Letter IV · 60 “Certainly; it w",
+     "e": "“Certainly; it would indeed be very impertinent and inhuman in me to trouble you with any inquisitiveness of mine.”",
+     "loc": "Letter IV · 60 · 先定位原文再独立生成",
+     "n": "该句明示说话者自认无权或不该主动询问对方，因“impertinent”（无礼）与“inhuman”（非人道）构成双重道德否定，强调其行为的不当性。此表达与后文“trouble you”形成因果：因自认越界，故主动回避。未解决的问题：为何说话者如此自我贬抑？是否因社会角色或情境压力？",
+     "role": "原文",
+     "match": "“Certainly; it would indeed be very impertinent and inhuman in me to t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 61 “And yet you res",
+     "e": "“And yet you rescued me from a strange and perilous situation; you have benevolently restored me to life.”",
+     "loc": "Letter IV · 61 · 先定位原文再独立生成",
+     "n": "“and yet” 表示转折，暗示说话者此前对对方行为有负面预期或不满，但现实是对方救了自己。后半句“rescued me from a strange and perilous situation”明确说明事件：说话者曾陷入危险处境，对方介入使其脱险。此短语与“benevolently restored me to life”形成递进，强调对方行为不仅解危，还赋予其生命。未解决的问题：为何说话者此前态度消极？是否因对方身份或动机存疑？",
+     "role": "原文",
+     "match": "“And yet you rescued me from a strange and perilous situation; you hav",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　and yet"
+    },
+    {
+     "t": "Letter IV · 62 Soon after this ",
+     "e": "Soon after this he inquired if I thought that the breaking up of the ice had destroyed the other sledge? I replied that I could not answer with any degree of certainty; for the ice had not broken until near midnight, and the traveller might have arrived at a place of safety before that time; but of this I could not judge.",
+     "loc": "Letter IV · 62 · 先定位原文再独立生成",
+     "n": "他刚做完某事不久便询问笔者是否认为冰裂导致另一雪橇受损。此问点明冰裂与雪橇损毁的因果关系，但文中未证实冰裂是否实际造成破坏。该短语与后文“我无法确定”形成因果悬疑，暗示冰裂时间（近午夜）与旅人脱险可能性的关联。未解决的问题是：冰裂是否真的导致雪橇损毁？文中未提供任何物理证据或目击描述。",
+     "role": "原文",
+     "match": "Soon after this he inquired if I thought that the breaking up of the i",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我无法确定"
+    },
+    {
+     "t": "Letter IV · 63 He manifested th",
+     "e": "From this time a new spirit of life animated the decaying frame of the stranger. He manifested the greatest eagerness to be upon deck, to watch for the sledge which had before appeared; but I have persuaded him to remain in the cabin, for he is far too weak to sustain the rawness of the atmosphere. I have promised that some one should watch for him, and give him instant notice if any new object should appear in sight.",
+     "loc": "Letter IV · 63 · 先定位原文再独立生成",
+     "n": "他表现出极强的意愿想登上甲板，去观察之前出现的雪橇。这一行为与他此前虚弱衰败的状态形成矛盾，暗示其精神状态被某种刺激激活。作者强调“greatest eagerness”与“too weak to sustain the rawness”形成张力，暗示生理限制与心理渴望的冲突。未解决的问题：为何他如此渴望观察雪橇？是否与雪橇本身或其象征意义有关？",
+     "role": "原文",
+     "match": "He manifested the greatest eagerness to be upon deck, to watch for the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 64 The stranger has",
+     "e": "Such is my journal of what relates to this strange occurrence up to the present day. The stranger has gradually improved in health, but is very silent, and appears uneasy when any one except myself enters his cabin. Yet his manners are so conciliating and gentle that the sailors are all interested in him, although they have had very little communication with him. For my own part, I begin to love him as a brother; and his constant and deep grief fills me with sympathy and compassion. He must have been a noble creature in his better days, being even now in wreck so attractive and amiable.",
+     "loc": "Letter IV · 64 · 先定位原文再独立生成",
+     "n": "该段落明示“陌生人健康渐愈”，但“非常沉默”暗示其心理状态未恢复，与“健康改善”形成矛盾。沉默与“对非我之人进入其舱室的不安”相辅，暗示其社交回避源于创伤或戒备。健康改善与“深沉悲伤”并存，说明生理恢复未消除精神负担。原文未解释沉默是否因语言障碍、文化隔阂或心理创伤，亦未说明“悲伤”是否与“沉船”直接相关。",
+     "role": "原文",
+     "match": "The stranger has gradually improved in health, but is very silent, and",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　陌生人健康渐愈 / 非常沉默 / 健康改善 / 对非我之人进入其舱室的不安 / 深沉悲伤 / 悲伤 / 沉船"
+    },
+    {
+     "t": "Letter IV · 65 I said in one of",
+     "e": "I said in one of my letters, my dear Margaret, that I should find no friend on the wide ocean; yet I have found a man who, before his spirit had been broken by misery, I should have been happy to have possessed as the brother of my heart.",
+     "loc": "Letter IV · 65 · 先定位原文再独立生成",
+     "n": "该句明示说话者曾于书信中向玛格丽特表示，在广阔海洋上将无朋友可寻。此言与后文“却已找到一位”形成转折，凸显其情感转折之强烈。短语“find no friend on the wide ocean”是其先前悲观预期，与后文“已找到一位”构成对比，暗示其处境或心境的转变。但原文未解释为何此前断言“无朋友”，亦未说明“海洋”象征何意，此为未解之点。",
+     "role": "原文",
+     "match": "I said in one of my letters, my dear Margaret, that I should find no f",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　却已找到一位 / 已找到一位 / 无朋友 / 海洋"
+    },
+    {
+     "t": "Letter IV · 66 I shall continue",
+     "e": "I shall continue my journal concerning the stranger at intervals, should I have any fresh incidents to record.",
+     "loc": "Letter IV · 66 · 先定位原文再独立生成",
+     "n": "作者计划不定期续写关于陌生人的日记，表明此事尚有后续发展，且作者有意持续记录。\"at intervals\"暗示非连续性，反映作者对事件的观察是间歇性的，可能因缺乏新进展而暂停。此句明示作者的记录意图，但未说明为何选择“间歇性”而非持续记录，也未解释“陌生人”是否仍具威胁或兴趣。",
+     "role": "原文",
+     "match": "I shall continue my journal concerning the stranger at intervals, shou",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　间歇性 / 陌生人"
+    },
+    {
+     "t": "Letter IV · 67 AUGUST 13TH, 17—",
+     "e": "AUGUST 13TH, 17—",
+     "loc": "Letter IV · 67 · 先定位原文再独立生成",
+     "n": "该短语为日期标注，格式不完整，缺失年份或世纪标识，仅显示“17”可能为笔误或省略，实际应为“1787”或“1797”等。其后“TH”表明是第十三日，暗示事件发生在八月十三日。此标注未说明具体年份，导致无法确定事件历史背景或时间线位置。原文未解释为何省略年份，亦未说明“17”是否为故意模糊处理。",
+     "role": "原文",
+     "match": "AUGUST 13TH, 17—",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　1787 / 1797"
+    },
+    {
+     "t": "Letter IV · 68 He excites at on",
+     "e": "My affection for my guest increases every day. He excites at once my admiration and my pity to an astonishing degree. How can I see so noble a creature destroyed by misery, without feeling the most poignant grief? He is so gentle, yet so wise; his mind is so cultivated; and when he speaks, although his words are culled with the choicest art, yet they flow with rapidity and unparalleled eloquence.",
+     "loc": "Letter IV · 68 · 先定位原文再独立生成",
+     "n": "该句明示作者对客人的双重情感：钦佩与怜悯，且程度“惊人”。前文“affection increases every day”为情感铺垫，后文“noble creature destroyed by misery”解释为何生怜悯，而“gentle yet wise”“cultivated mind”“eloquent speech”则具体支撑“admiration”的来源。未解决的问题：作者为何用“astonishing degree”而非“extreme”或“profound”，是否暗示情感强度超出理性认知？",
+     "role": "原文",
+     "match": "He excites at once my admiration and my pity to an astonishing degree.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　惊人 / affection increases every day / noble creature destroyed by misery / gentle yet wise / cultivated mind / eloquent speech / extreme / profound"
+    },
+    {
+     "t": "Letter IV · 69 He is now much r",
+     "e": "He is now much recovered from his illness, and is continually on the deck, apparently watching for the sledge that preceded his own. Yet, although unhappy, he is not so utterly occupied by his own misery but that he interests himself deeply in the projects of others. He has frequently conversed with me on mine, which I have communicated to him without disguise. He entered attentively into all my arguments in favour of my eventual success, and into every minute detail of the measures I had taken to secure it. I was easily led by the sympathy which he evinced to use the language of my heart; to give utterance to the burning ardour of my soul; and to say, with all the fervour that warmed me, how gladly I would sacrifice my fortune, my existence, my every hope, to the furtherance of my enterprise. One man’s life or death were but a small price to pay for the acquirement of the knowledge which I sought; for the dominion I should acquire and transmit over the elemental foes of our race. As I spoke, a dark gloom spread over my listener’s countenance. At first I perceived that he tried to suppress his emotion ; he placed his hands before his eyes; and my voice quivered and failed me, as I beheld tears trickle fast from between his fingers—a groan burst from his heaving breast. I paused;—at length he spoke, in broken accents:—“Unhappy man! Do you share my madness? Have you drank also of the intoxicating draught? Hear me—let me reveal my tale, and you will dash the cup from your lips! ”",
+     "loc": "Letter IV · 69 · 先定位原文再独立生成",
+     "n": "他已从病中恢复，常在甲板上，似乎在等待先前那架雪橇。此句明示其身体状况改善，行为上却仍执着于过往事件，暗示心理未完全康复。他虽痛苦，仍关心他人计划，尤其对“我”的事业表现出高度投入，甚至被其情感带动说出极端牺牲之语。这与他“等待雪橇”的行为形成矛盾：身体恢复应减少焦虑，但其行为仍受旧事牵制。原文未解释为何他如此执着于雪橇，是否与雪橇象征的过往失败或未竟之志有关？",
+     "role": "原文",
+     "match": "He is now much recovered from his illness, and is continually on the d",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　等待雪橇"
+    },
+    {
+     "t": "Letter IV · 70 Such words, you ",
+     "e": "Such words, you may imagine, strongly excited my curiosity; but the paroxysm of grief that had seized the stranger overcame his weakened powers, and many hours of repose and tranquil conversation were necessary to restore his composure.",
+     "loc": "Letter IV · 70 · 先定位原文再独立生成",
+     "n": "“Such words, you may imagine, strongly excited my curiosity”表明说话者对对方话语产生强烈兴趣，这是情感反应的明示；“but the paroxysm of grief”则转折指出对方情绪崩溃，形成对比。两者并置说明：话语引发好奇，但情绪状态阻碍表达。未解决的问题是：为何“paroxysm of grief”会“overcome his weakened powers”，其生理或心理机制原文未说明。",
+     "role": "原文",
+     "match": "Such words, you may imagine, strongly excited my curiosity; but the pa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　overcome his weakened powers"
+    },
+    {
+     "t": "Letter IV · 71 Having conquered",
+     "e": "Having conquered the violence of his feelings, he appeared to despise himself for being the slave of passion; and quelling the dark tyranny of despair, he led me again to converse concerning myself personally. He asked me the history of my earlier years. The tale was quickly told: but it awakened various trains of reflection. I spoke of my desire of finding a friend—of my thirst for a more intimate sympathy with a fellow mind than had ever fallen to my lot; and expressed my conviction that a man could boast of little happiness, who did not enjoy this blessing.",
+     "loc": "Letter IV · 71 · 先定位原文再独立生成",
+     "n": "他已克服情绪的激烈波动，却因此轻视自己曾被激情奴役的状态。这一“征服”行为暗示他已从情感失控中恢复，但“轻视”一词表明他并非完全接纳自我，而是带着某种自我批判的清醒。此短语与后文他引导“我”谈论自身经历形成对照，显示其心理状态的转变。未解问题：他为何在战胜激情后反而贬低自己？这是否源于道德自省，还是心理创伤的残留？",
+     "role": "原文",
+     "match": "Having conquered the violence of his feelings, he appeared to despise ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　征服 / 轻视"
+    },
+    {
+     "t": "Letter IV · 72 “I agree with yo",
+     "e": "“I agree with you,” replied the stranger; “we are unfashioned creatures, but half made up, if one wiser, better, dearer than ourselves—such a friend ought to be—do not lend his aid to perfec tionate our weak and faulty natures. I once had a friend, the most noble of human creatures, and am entitled, therefore, to judge respecting friendship. You have hope, and the world before you, and have no cause for despair. But I—I have lost everything, and cannot begin life anew.”",
+     "loc": "Letter IV · 72 · 先定位原文再独立生成",
+     "n": "陌生人回应“我同意你”，随即承认自己是“未被雕琢的生物”，暗示其存在状态尚不完善。此语既承接前文对友谊与自我完善的讨论，又为后文“失去一切”的绝望铺垫。明示其自我认知的缺陷与对理想友谊的渴望，但未解释为何“未被雕琢”与“失去一切”直接关联，亦未说明“未被雕琢”是否指生理、心理或社会层面。",
+     "role": "原文",
+     "match": "“I agree with you,” replied the stranger; “we are unfashioned creature",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我同意你 / 未被雕琢的生物 / 失去一切 / 未被雕琢 / 失去一切 / 未被雕琢"
+    },
+    {
+     "t": "Letter IV · 73 As he said this,",
+     "e": "As he said this, his countenance became expressive of a calm settled grief that touched me to the heart. But he was silent, and presently retired to his cabin.",
+     "loc": "Letter IV · 73 · 先定位原文再独立生成",
+     "n": "当他说出这句话时，他的面容流露出一种沉静而深沉的哀伤，这种情绪直击人心。此句通过“countenance became expressive of”明确刻画面部表情的转变，与“calm settled grief”形成情感张力，暗示其内心压抑已久。但为何此哀伤未引发对话或行动？原文未解释其沉默的动机，仅明示情绪状态，未说明后续行为的心理动因。",
+     "role": "原文",
+     "match": "As he said this, his countenance became expressive of a calm settled g",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "Letter IV · 74 Even broken in s",
+     "e": "Even broken in spirit as he is, no one can feel more deeply than he does the beauties of nature. The starry sky, the sea, and every sight afforded by these wonderful regions, seems still to have the power of elevating his soul from earth. Such a man has a double existence: he may suffer misery, and be overwhelmed by disappointments ; yet, when he has retired into himself, he will be like a celestial spirit that has a halo around him, within whose circle no grief or folly ventures.",
+     "loc": "Letter IV · 74 · 先定位原文再独立生成",
+     "n": "尽管精神受创，他仍对自然之美感受最深，这种感受力超越他人。短语强调其内在情感强度，与后文“星夜、海洋”等自然意象形成呼应，凸显其精神高度。明示其痛苦与超然并存，但未解释为何“感受更深”与“精神破碎”能共存，也未说明这种感受力是否源于其孤独或创伤。",
+     "role": "原文",
+     "match": "Even broken in spirit as he is, no one can feel more deeply than he do",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　星夜、海洋 / 感受更深 / 精神破碎"
+    },
+    {
+     "t": "Letter IV · 75 You have been tu",
+     "e": "Will you smile at the enthusiasm I express concerning this divine wanderer? You would not if you saw him. You have been tutored and refined by books and retirement from the world, and you are, therefore, somewhat fastidious; but this only renders you the more fit to appreciate the extraordinary merits of this wonderful man. Sometimes I have endeavoured to discover what quality it is which he possesses that elevates him so immeasurably above any other person I ever knew. I believe it to be an intuitive discernment; a quick but never-failing power of judgment; a penetration into the causes of things, unequalled for clearness and precision; add to this a facility of expression, and a voice whose varied intonations are soul-subduing music.",
+     "loc": "Letter IV · 75 · 先定位原文再独立生成",
+     "n": "该短语表明说话者认为听者因长期接触书籍与隐居生活而变得挑剔。这种修养使听者更难被粗俗或平凡的事物打动，却也更易欣赏非凡人物的特质。作者将听者的“挑剔”与“欣赏能力”并置，暗示后者是前者被“提升”的结果。但原文未解释为何“挑剔”与“欣赏能力”之间存在正向关联，也未说明“隐居”如何具体塑造这种判断力。",
+     "role": "原文",
+     "match": "You have been tutored and refined by books and retirement from the wor",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　挑剔 / 欣赏能力 / 提升 / 挑剔 / 欣赏能力 / 隐居"
+    },
+    {
+     "t": "Letter IV · 76 AUGUST 19TH, 17—",
+     "e": "AUGUST 19TH, 17—.",
+     "loc": "Letter IV · 76 · 先定位原文再独立生成",
+     "n": "该短语为日期标记，格式不完整，省略了年份后两位数字，仅保留“17—”，暗示可能为17世纪末或18世纪初。结合“August 19th”可知，这是某历史事件或文献的起始日期，但因年份缺失，无法确定具体年份。此标记与其他细节无直接逻辑关联，仅作为时间锚点。未解决的问题：为何年份被省略？是否为故意模糊或排版失误？",
+     "role": "原文",
+     "match": "AUGUST 19TH, 17—.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　August 19th"
+    },
+    {
+     "t": "Letter IV · 77 Yesterday the st",
+     "e": "Yesterday the stranger said to me, “You may easily perceive, Captain Walton that I have suffered great and unparalleled misfortunes. I had determined, at one time, that the memory of these evils should die with me; but you have won me to alter my determination. You seek for knowledge and wisdom, as I once did; and I ardently hope that the gratification of your wishes may not be a serpent to sting you, as mine has been. I do not know that the relation of my disasters will be useful to you; yet, when I reflect that you are pursuing the same course, exposing yourself to the same dangers which have rendered me what I am, I imagine that you may deduce an apt moral from my tale; one that may direct you if you succeed in your undertaking, and console you in case of failure. Prepare to hear of occurrences which are usually deemed marvellous. Were we among the tamer scenes of nature, I might fear to encounter your unbelief, perhaps your ridicule; but many things will appear possible in these wild and mysterious regions which would provoke the laughter of those unacquainted with the ever-varied powers of nature:—nor can I doubt but that my tale conveys in its series internal evidence of the truth of the events of which it is composed. ”",
+     "loc": "Letter IV · 77 · 先定位原文再独立生成",
+     "n": "昨日陌生人对“我”说，你可轻易察觉，我遭遇过巨大且无与伦比的不幸。此句为引言，开启其自白，强调“我”的痛苦经历具有公开性与可感知性。他主动将“我”置于“见证者”位置，暗示“我”有资格理解其故事。此短语与后文“你追求知识”“我曾追求”形成对照，暗示两人命运相似。未解决的问题：为何他选择在“昨日”开口？是否因时机或情绪触发？",
+     "role": "原文",
+     "match": "Yesterday the stranger said to me, “You may easily perceive, Captain W",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　见证者 / 你追求知识 / 我曾追求 / 昨日"
+    },
+    {
+     "t": "Letter IV · 78 You may easily i",
+     "e": "You may easily imagine that I was much gratified by the offered communication; yet I could not endure that he should renew his grief by a recital of his misfortunes. I felt the greatest eagerness to hear the promised narrative, partly from curiosity, and partly from a strong desire to ameliorate his fate, if it were in my power. I expressed these feelings in my answer.",
+     "loc": "Letter IV · 78 · 先定位原文再独立生成",
+     "n": "作者因对方主动提供沟通机会而感到欣慰，这是明示情绪。这种欣慰与后文“不愿对方重述悲惨遭遇”形成对比，暗示作者虽感激但更重视对方情绪状态。欣慰源于对方的善意举动，而非内容本身。未解决的问题：作者为何在表达感激的同时，又拒绝对方倾诉？这是否与作者性格或当时情境有关？",
+     "role": "原文",
+     "match": "You may easily imagine that I was much gratified by the offered commun",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不愿对方重述悲惨遭遇"
+    },
+    {
+     "t": "Letter IV · 79 “I thank you,” h",
+     "e": "“I thank you,” he replied, “for your sympathy, but it is useless; my fate is nearly fulfilled. I wait but for one event, and then I shall repose in peace. I understand your feeling,” continued he, perceiving that I wished to interrupt him; “but you are mistaken, my friend, if thus you will allow me to name you; nothing can alter my destiny: listen to my history, and you will perceive how irrevocably it is determined.”",
+     "loc": "Letter IV · 79 · 先定位原文再独立生成",
+     "n": "他先致谢对方的同情，随即否定其价值，强调命运已近终结，仅待一事件便能安息。此句明示其对同情的拒绝，暗示命运不可更改，为后文“听我历史”埋下伏笔。该短语与“my fate is nearly fulfilled”构成因果：同情无效因命运已定。未解问题：为何他称“朋友”却拒其干预？是否因对方身份特殊？",
+     "role": "原文",
+     "match": "“I thank you,” he replied, “for your sympathy, but it is useless; my f",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　听我历史 / 朋友"
+    },
+    {
+     "t": "Letter IV · 80 He then told me ",
+     "e": "He then told me that he would commence his narrative the next day when I should be at leisure. This promise drew from me the warmest thanks. I have resolved every night, when I am not imperatively occupied by my duties, to record, as nearly as possible in his own words, what he has related during the day. If I should be engaged, I will at least make notes. This manuscript will doubtless afford you the greatest pleasure; but to me, who know him, and who hear it from his own lips, with what interest and sympathy shall I read it in some future day! Even now, as I commence my task, his full-toned voice swells in my ears; his lustrous eyes dwell on me with all their melancholy sweetness; I see his thin hand raised in animation, while the lineaments of his face are irradiated by the soul within. Strange and harrowing must be his story; frightful the storm which embraced the gallant vessel on its course, and wrecked it—thus!",
+     "loc": "Letter IV · 80 · 先定位原文再独立生成",
+     "n": "他当时告知我，将在次日我有空时开始讲述他的故事。这一承诺触发了我最诚挚的感谢。我决定每晚在无紧急事务时，尽可能用他原话记录当日所述；若忙碌则至少做笔记。此手稿将令你愉悦，而对我而言，因深知他、亲耳聆听，未来重读时必更富情感与共鸣。此刻动笔，他声音已在我耳畔回响。原文未解：为何他特意选择“次日我有空时”而非更早？是否隐含对叙述时机的谨慎考量？",
+     "role": "原文",
+     "match": "He then told me that he would commence his narrative the next day when",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　次日我有空时"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

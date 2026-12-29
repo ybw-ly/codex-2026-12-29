@@ -1,0 +1,56 @@
+{
+ "id": 2023,
+ "text": "“Twelve!” I exclaimed.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "46",
+   22
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "twelve",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   22
+  ]
+ ],
+ "center": [
+  9,
+  22
+ ],
+ "quote": " I exclaimed.",
+ "contrast": "“Twelve!”",
+ "previous": 0.5252023935317993,
+ "link": 2296,
+ "similarity": 0.8204,
+ "note": "邻段对照。跨章 2296，共词 exclaimed。",
+ "ask": "结合「twelve」，答复改变了先前哪项要求？",
+ "interpretation": "“我喊道”表明说话者情绪激动，语气强烈，常伴随突发性动作或高声表达。此处“Twelve!”是具体喊出的数字，暗示其可能在计数、游戏或关键时刻宣布结果。该短语与数字“Twelve”共同构成一个完整语义单元，体现即时反应。未说明为何喊出此数，也未交代听者反应，故其语境动机仍存疑。",
+ "anchor": "I exclaimed.",
+ "offset": 10,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 110,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我喊道"
+ ]
+}

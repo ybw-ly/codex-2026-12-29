@@ -1,0 +1,62 @@
+{
+ "id": 267,
+ "text": "“And do you also believe that I am so very, very wicked? Do you also join with my enemies to crush me, to condemn me as a murderer?” Her voice was suffocated with sobs.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "21",
+   168
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "wicked",
+  "condemn",
+  "suffocated",
+  "crush"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   132
+  ],
+  [
+   132,
+   168
+  ]
+ ],
+ "center": [
+  56,
+  132
+ ],
+ "quote": " Do you also join with my enemies to crush me, to condemn me as a murderer?”",
+ "contrast": " Her voice was suffocated with sobs.",
+ "previous": 0.5884546041488647,
+ "link": 778,
+ "similarity": 0.6865,
+ "note": "邻段对照。跨章 778，向量相近，未命中共词。",
+ "ask": "结合「wicked」，动机来自自述还是旁观推断？",
+ "interpretation": "她质问对方是否也与敌人同流合污，意图摧毁她、将她定罪为凶手。此句通过“join with my enemies”强化指控的集体性与道德压迫感，“crush me”与“condemn me as a murderer”并列，凸显她所承受的双重压迫：肉体与名誉。明示的是她对指控者的控诉，猜测的是对方是否真有共谋意图。原文未解决的问题：她为何认为对方会“加入敌人”？是否有证据支持此推断？",
+ "anchor": "Do you also join with my enemies to crush me, to condemn me as a murde",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 160,
+  "total_tokens": 275,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "加入敌人"
+ ]
+}

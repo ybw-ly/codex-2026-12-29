@@ -1,0 +1,54 @@
+{
+ "id": 107,
+ "text": "Thus the Abraham Lincoln wanted for no means of destruction; and, what was better still, she had on board Ned Land, the prince of harpooners.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "9",
+   141
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "prince",
+  "harpooners",
+  "destruction",
+  "wanted"
+ ],
+ "spans": [
+  [
+   0,
+   141
+  ]
+ ],
+ "center": [
+  0,
+  141
+ ],
+ "quote": "Thus the Abraham Lincoln wanted for no means of destruction; and, what was better still, she had on board Ned Land, the prince of harpooners.",
+ "contrast": "",
+ "previous": 0.5211765766143799,
+ "link": 142,
+ "similarity": 0.7242,
+ "note": "邻段对照。跨章 142，共词 abraham, lincoln, land。",
+ "ask": "结合「prince」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“亚伯拉罕·林肯号”无任何破坏性武器，且船上搭载了擅长捕鲸的内德·兰，暗示其防御或作战能力受限。短语“wanted for no means of destruction”强调其非攻击性，与后半句“Ned Land”的存在形成对比——后者是战斗型角色，却未被赋予破坏手段，凸显船舰的和平属性。未解决的问题：为何如此配置？是否为叙事需要？",
+ "anchor": "Thus the Abraham Lincoln wanted for no means of destruction; and, what",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 146,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号"
+ ]
+}

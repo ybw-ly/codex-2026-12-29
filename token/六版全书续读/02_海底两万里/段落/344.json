@@ -1,0 +1,60 @@
+{
+ "id": 344,
+ "text": "This faculty—I verified it later—gave him a range of vision far superior to Ned Land’s. When this stranger fixed upon an object, his eyebrows met, his large eyelids closed around so as to contract the range of his vision, and he looked as if he magnified the objects lessened by distance, as if he pierced those sheets of water so opaque to our eyes, and as if he read the very depths of the seas.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "21",
+   397
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "range",
+  "vision",
+  "verified",
+  "eyebrows"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   332
+  ],
+  [
+   332,
+   397
+  ]
+ ],
+ "center": [
+  87,
+  332
+ ],
+ "quote": " When this stranger fixed upon an object, his eyebrows met, his large eyelids closed around so as to contract the range of his vision, and he looked as if he magnified the objects lessened by distance, as if he pierced those sheets of water so o",
+ "contrast": "This faculty—I verified it later—gave him a range of vision far superior to Ned Land’s.",
+ "previous": 0.676176905632019,
+ "link": 1123,
+ "similarity": 0.6998,
+ "note": "延续上段，线索「if」。跨章 1123，共词 looked, water。",
+ "ask": "结合「range」，观察者看不到什么？",
+ "interpretation": "当这位陌生人凝视某物时，他的眉毛紧蹙，大而下垂的眼睑收缩，使视野范围变窄，仿佛能穿透水体的浑浊，看清海底深处。这一描写通过生理动作（眉毛相触、眼睑闭合）与视觉能力的隐喻（放大、穿透、阅读深渊）建立联系，强化其超凡视力。但原文未解释为何这种视觉能力仅限于凝视瞬间，而非持续状态。",
+ "anchor": "When this stranger fixed upon an object, his eyebrows met, his large e",
+ "offset": 88,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 205,
+  "total_tokens": 304,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

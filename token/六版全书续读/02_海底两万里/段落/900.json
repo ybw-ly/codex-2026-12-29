@@ -1,0 +1,58 @@
+{
+ "id": 900,
+ "text": "“Sir, you may believe me when I tell you that this piece of iron will navigate neither on nor under the sea again; it is only fit to be sold for its weight. I think, therefore, that the time has come to part company with Captain Nemo.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "36",
+   235
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "sold",
+  "navigate",
+  "piece",
+  "company"
+ ],
+ "spans": [
+  [
+   0,
+   156
+  ],
+  [
+   156,
+   235
+  ]
+ ],
+ "center": [
+  0,
+  156
+ ],
+ "quote": "“Sir, you may believe me when I tell you that this piece of iron will navigate neither on nor under the sea again; it is only fit to be sold for its weight.",
+ "contrast": " I think, therefore, that the time has come to part company with Captain Nemo.”",
+ "previous": 0.3535248637199402,
+ "link": 1564,
+ "similarity": 0.7554,
+ "note": "与上段关联较弱，线索「therefore」。跨章 1564，共词 nemo。",
+ "ask": "结合「sold」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示说话者对铁块失去航行能力的断言，强调其已无实用价值，仅具金属重量。此判断直接关联前文铁块受损事件，构成与船长尼莫决裂的依据。但原文未说明铁块为何损毁、是否可修复，亦未交代“分道扬镳”是否为唯一选项，这些细节仍悬而未决。",
+ "anchor": "“Sir, you may believe me when I tell you that this piece of iron will ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 173,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "分道扬镳"
+ ]
+}

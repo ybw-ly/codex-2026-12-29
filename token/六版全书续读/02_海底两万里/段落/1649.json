@@ -1,0 +1,124 @@
+{
+ "id": 1649,
+ "text": "In the midst of the mass of waters brightly lit up by the electric light glided some of those lampreys, more than a yard long, common to almost every climate. Some of the oxyrhynchi, a kind of ray five feet broad, with white belly and gray spotted back, spread out like a large shawl carried along by the current. Other rays passed so quickly that I could not see if they deserved the name of eagles which was given to them by the ancient Greeks, or the qualification of rats, toads, and bats, with which modern fishermen have loaded them. A few milander sharks, twelve feet long, and much feared by divers, struggled among them. Sea foxes eight feet long, endowed with wonderful fineness of scent, appeared like large blue shadows. Some dorades of the shark kind, some of which measured seven feet and a half, showed themselves in their dress of blue and silver, encircled by small bands which struck sharply against the somber tints of their fins, a fish consecrated to Venus, the eyes of which are incased in a socket of gold, a precious species, friend of all waters, fresh or salt, an inhabitant of rivers, lakes, and oceans, living in all climates, and bearing all temperatures; a race belonging to the geological era of the earth, and which has preserved all the beauty of its first days. Magnificent sturgeons, nine or ten yards long, creatures of great speed, striking the panes of glass with their strong tails, displayed their bluish backs with small brown spots; they resemble the sharks, but are not equal to them in strength, and are to be met with in all seas. But of all the diverse inhabitants of the Mediterranean, those I observed to the greatest advantage, when the Nautilus approached the surface, belonged to the sixty-third genus of bony fish. They were a kind of tunny, with bluish-black backs, and silvery breastplates, whose dorsal fins threw out sparkles of gold. They are said to follow in the wake of vessels, whose refreshing shade they seek from the fire of a tropical sky, and they did not belie the saying, for they accompanied the Nautilus as they did in former times the vessel of La Perouse. For many a long hour they struggled to keep up with our vessel. I was never tired of admiring these creatures really built for speed—their small heads, their bodies lithe and cigar-shaped, which in some were more than three yards long, their pectoral fins, and forked tail endowed with remarkable strength. They swam in a triangle, like certain flocks of birds, whose rapidity they equaled, and of which the ancients used to say that they understood geometry and strategy. But still they do not escape the pursuit of the provençals, who esteem them as highly as the inhabitants of the Propontis and of Italy used to do; and these precious but blind and foolhardy creatures perish by millions in the nets of the Marseillaise.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "8",
+   2852
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "endowed",
+  "inhabitants",
+  "fins",
+  "struggled"
+ ],
+ "spans": [
+  [
+   0,
+   158
+  ],
+  [
+   158,
+   313
+  ],
+  [
+   313,
+   539
+  ],
+  [
+   539,
+   629
+  ],
+  [
+   629,
+   732
+  ],
+  [
+   732,
+   977
+  ],
+  [
+   977,
+   1222
+  ],
+  [
+   1222,
+   1295
+  ],
+  [
+   1295,
+   1540
+  ],
+  [
+   1540,
+   1575
+  ],
+  [
+   1575,
+   1766
+  ],
+  [
+   1766,
+   1890
+  ],
+  [
+   1890,
+   2127
+  ],
+  [
+   2127,
+   2191
+  ],
+  [
+   2191,
+   2434
+  ],
+  [
+   2434,
+   2600
+  ],
+  [
+   2600,
+   2845
+  ],
+  [
+   2845,
+   2852
+  ]
+ ],
+ "center": [
+  0,
+  158
+ ],
+ "quote": "In the midst of the mass of waters brightly lit up by the electric light glided some of those lampreys, more than a yard long, common to almost every climate.",
+ "contrast": " Other rays passed so quickly that I could not see if they deserved the name of eagles which was given to them by the ancient Greeks, or the qualification of rats, toads, and bats, with which modern fishermen have loaded them.",
+ "previous": 0.4795254170894623,
+ "link": 2241,
+ "similarity": 0.8263,
+ "note": "邻段对照，线索「if」。跨章 2241，共词 bluish, small, gold, blue。",
+ "ask": "结合「endowed」，观察者看不到什么？",
+ "interpretation": "这段文字以“在电灯光照下明亮的水域之中”开篇，描绘了潜艇“鹦鹉螺号”浮出水面时，被灯光照亮的海洋生物群像。电光不仅照亮了水体，也突显了鱼群的形态与色彩，如灯鳗、鳐鱼、鲨鱼等，形成视觉对比。灯光作为人造光源，与自然生物的动态构成张力，暗示人类科技介入自然的场景。但原文未解释为何选择“电灯”而非其他光源，也未说明灯光如何影响生物行为或视觉效果，这一技术细节尚无解答。",
+ "anchor": "In the midst of the mass of waters brightly lit up by the electric lig",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 740,
+  "total_tokens": 870,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在电灯光照下明亮的水域之中",
+  "鹦鹉螺号",
+  "电灯"
+ ]
+}

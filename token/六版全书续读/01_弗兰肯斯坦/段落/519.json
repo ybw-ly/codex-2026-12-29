@@ -1,0 +1,61 @@
+{
+ "id": 519,
+ "text": "The sounding cataract Haunted him like a passion: the tall rock, The mountain, and the deep and gloomy wood, Their colours and their forms, were then to him An appetite; a feeling, and a love, That had no need of a remoter charm. By thought supplied, or any interest Unborrow’d from the eye.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "22",
+   291
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "colours",
+  "supplied",
+  "tall",
+  "charm"
+ ],
+ "spans": [
+  [
+   0,
+   229
+  ],
+  [
+   229,
+   291
+  ]
+ ],
+ "center": [
+  0,
+  229
+ ],
+ "quote": "The sounding cataract Haunted him like a passion: the tall rock, The mountain, and the deep and gloomy wood, Their colours and their forms, were then to him An appetite; a feeling, and a love, That had no need of a remoter charm.",
+ "contrast": " By thought supplied, or any interest Unborrow’d from the eye.",
+ "previous": 0.6970568299293518,
+ "link": 301,
+ "similarity": 0.6653,
+ "note": "延续上段。跨章 301，共词 tall, mountain。",
+ "ask": "结合「colours」，观察者看不到什么？",
+ "interpretation": "“the sounding cataract haunted him like a passion”表明瀑布声如情欲般强烈侵入其意识，非理性之感。后文“the tall rock, the mountain, and the deep and gloomy wood”为视觉意象，与“appetite”“love”并列，说明自然景物已直接激发其本能欲望，无需想象或外部兴趣支撑。未解问题：为何“声”被比作“情欲”，而“形”仅被称作“食欲”？此对比是否暗示感官层次差异？",
+ "anchor": "The sounding cataract Haunted him like a passion: the tall rock, The m",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 189,
+  "total_tokens": 308,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the sounding cataract haunted him like a passion",
+  "the tall rock, the mountain, and the deep and gloomy wood",
+  "情欲",
+  "食欲"
+ ]
+}

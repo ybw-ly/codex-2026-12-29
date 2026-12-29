@@ -1,0 +1,58 @@
+{
+ "id": 2111,
+ "text": "“He will not refuse your help. Come, Ned!”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "16",
+   42
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "refuse",
+  "help",
+  "come",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   42
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“He will not refuse your help.",
+ "contrast": " Come, Ned!”",
+ "previous": 0.40120264887809753,
+ "link": 1897,
+ "similarity": 0.6992,
+ "note": "邻段对照。跨章 1897，向量相近，未命中共词。",
+ "ask": "结合「refuse」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示了说话者对“他”不会拒绝帮助的确定性判断，暗示对方（Ned）可放心行动。此判断与后文“Come, Ned!”形成行动号召，逻辑上依赖前句的保证。但原文未说明“他”是谁、为何如此确定，也未解释“帮助”的性质或后果，这些均属未解决的细节。",
+ "anchor": "“He will not refuse your help.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 119,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "帮助"
+ ]
+}

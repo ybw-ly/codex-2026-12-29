@@ -1,0 +1,90 @@
+{
+ "id": 286,
+ "text": "About this time we retired to our house at Belrive. This change was particularly agreeable to me. The shutting of the gates regularly at ten o‘clock, and the impossibility of remaining on the lake after that hour, had rendered our residence within the walls of Geneva very irksome to me. I was now free. Often, after the rest of the family had retired for the night, I took the boat, and passed many hours upon the water. Sometimes, with my sails set, I was carried by the wind; and sometimes, after rowing into the middle of the lake, I left the boat to pursue its own course, and gave way to my own miserable reflections. I was often tempted, when all was at peace around me, and I the only unquiet thing that wandered restless in a scene so beautiful and heavenly—if I except some bat, or the frogs, whose harsh and interrupted croaking was heard only when I approached the shore—often, I say, I was tempted to plunge into the silent lake, that the waters might close over me and my calamities for ever. But I was restrained, when I thought of the heroic and suffering Elizabeth, whom I tenderly loved, and whose existence was bound up in mine. I thought also of my father and surviving brother: should I by my base desertion leave them exposed and unprotected to the malice of the fiend whom I had let loose among them?",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "6",
+   1323
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "tempted",
+  "lake",
+  "boat",
+  "retired"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ],
+  [
+   51,
+   97
+  ],
+  [
+   97,
+   287
+  ],
+  [
+   287,
+   303
+  ],
+  [
+   303,
+   421
+  ],
+  [
+   421,
+   623
+  ],
+  [
+   623,
+   868
+  ],
+  [
+   868,
+   1006
+  ],
+  [
+   1006,
+   1147
+  ],
+  [
+   1147,
+   1323
+  ]
+ ],
+ "center": [
+  0,
+  51
+ ],
+ "quote": "About this time we retired to our house at Belrive.",
+ "contrast": " I was often tempted, when all was at peace around me, and I the only unquiet thing that wandered restless in a scene so beautiful and heavenly—if I except some bat, or the frogs, whose harsh and interrupted croaking was heard only when I approa",
+ "previous": 0.560908854007721,
+ "link": 635,
+ "similarity": 0.7872,
+ "note": "邻段对照，线索「if」。跨章 635，共词 thought, bound, shore, pursue。",
+ "ask": "结合「tempted」，转变之前的必要条件是什么？",
+ "interpretation": "此时我们搬至贝尔里夫宅邸，这一变动对作者而言尤为惬意。此前在日内瓦城内，十点后门禁关闭、湖面禁行，令他备受束缚。迁居后，他得以自由驾舟夜游，独享湖上沉思与孤寂。此句为全文转折点，标志着他从拘束中解脱，也埋下后续心理挣扎的伏笔。但作者未说明为何“此时”恰是搬迁时机，亦未解释搬迁是否与家庭决策或外部压力相关。",
+ "anchor": "About this time we retired to our house at Belrive.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 404,
+  "total_tokens": 520,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "此时"
+ ]
+}

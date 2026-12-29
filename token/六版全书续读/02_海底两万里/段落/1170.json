@@ -1,0 +1,49 @@
+{
+ "id": 1170,
+ "text": "“Is he ill?”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "18",
+   12
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   12
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“Is he ill?”",
+ "contrast": "",
+ "previous": 0.5213487148284912,
+ "link": 94,
+ "similarity": 0.6748,
+ "note": "邻段对照。跨章 94，向量相近，未命中共词。",
+ "ask": "结合「“Is he ill?”」，答复改变了先前哪项要求？",
+ "interpretation": "“Is he ill?” 是一个直接询问对方健康状况的疑问句，结构为一般疑问句，主语“he”指代某人，谓语“is”为系动词，表语“ill”表示生病状态。该句语法简单，语义明确，常用于日常对话中关心他人健康。其核心功能是获取信息，但未说明提问者与被问者关系或语境，因此无法判断提问动机是否出于担忧或社交礼貌。原文未解释“ill”是否指身体或心理疾病，亦未说明“he”具体指谁。",
+ "anchor": "“Is he ill?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 111,
+  "total_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "is"
+ ]
+}

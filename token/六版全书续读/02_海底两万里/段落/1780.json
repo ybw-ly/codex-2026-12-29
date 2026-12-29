@@ -1,0 +1,106 @@
+{
+ "id": 1780,
+ "text": "Yes; a copse of dead trees, without leaves, without sap, trees petrified by the action of the water, and here and there overtopped by gigantic pines. It was like a coal pit, still standing, holding by the roots to the broken soil, and whose branches, like fine black paper cuttings, showed distinctly on the watery ceiling. Picture to yourself a forest in the Hartz, hanging on to the sides of the mountain, but a forest swallowed up. The paths were encumbered with seaweed and fucus, between which groveled a whole world of crustacea. I went along, climbing the rocks, striding over extended trunks, breaking the sea bind-weed which hung from one tree to the other, and frightening the fishes, which flew from branch to branch. Pressing onward, I felt no fatigue. I followed my guide, who was never tired. What a spectacle! How can I express it? How paint the aspect of those woods and rocks in this medium—their under parts dark and wild, the upper colored with red tints, by that light which the reflecting powers of the waters doubled? We climbed rocks, which fell directly after with gigantic bounds, and the low growling of an avalanche. To right and left ran long, dark galleries, where sight was lost. Here opened vast glades which the hand of man seemed to have worked; and I sometimes asked myself if some inhabitant of these submarine regions would not suddenly appear to me.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "38",
+   1386
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "branch",
+  "rocks",
+  "forest",
+  "gigantic"
+ ],
+ "spans": [
+  [
+   0,
+   149
+  ],
+  [
+   149,
+   323
+  ],
+  [
+   323,
+   434
+  ],
+  [
+   434,
+   535
+  ],
+  [
+   535,
+   728
+  ],
+  [
+   728,
+   764
+  ],
+  [
+   764,
+   806
+  ],
+  [
+   806,
+   824
+  ],
+  [
+   824,
+   846
+  ],
+  [
+   846,
+   1039
+  ],
+  [
+   1039,
+   1143
+  ],
+  [
+   1143,
+   1209
+  ],
+  [
+   1209,
+   1386
+  ]
+ ],
+ "center": [
+  0,
+  149
+ ],
+ "quote": "Yes; a copse of dead trees, without leaves, without sap, trees petrified by the action of the water, and here and there overtopped by gigantic pines.",
+ "contrast": " Picture to yourself a forest in the Hartz, hanging on to the sides of the mountain, but a forest swallowed up.",
+ "previous": 0.5155014395713806,
+ "link": 1990,
+ "similarity": 0.7888,
+ "note": "邻段对照，线索「but」。跨章 1990，共词 rocks, powers, climbed, fucus。",
+ "ask": "结合「branch」，观察者看不到什么？",
+ "interpretation": "这段文字以“yes”开头，确认前文所述景象的真实性，随即描绘一片被水作用“石化”的枯树群，无叶无汁，如被水封存的遗骸。这些树被巨杉遮蔽，悬于水下岩壁，枝干如黑纸剪影映于水面。作者通过“石化”一词强调树木因水体长期作用而失去生命特征，与“无叶无汁”形成因果关联，暗示自然侵蚀或地质变迁。但未解释“石化”具体机制，亦未说明为何仅部分树木受影响，此为原文未解之谜。",
+ "anchor": "Yes; a copse of dead trees, without leaves, without sap, trees petrifi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 132,
+  "prompt_tokens": 426,
+  "total_tokens": 558,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes",
+  "石化",
+  "石化",
+  "无叶无汁",
+  "石化"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": 273,
+ "text": "“I say that, at the time I threw myself into the sea, I heard the men at the wheel say, ‘The screw and the rudder are broken.”’",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "20",
+   127
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "rudder",
+  "wheel",
+  "threw",
+  "broken"
+ ],
+ "spans": [
+  [
+   0,
+   127
+  ]
+ ],
+ "center": [
+  0,
+  127
+ ],
+ "quote": "“I say that, at the time I threw myself into the sea, I heard the men at the wheel say, ‘The screw and the rudder are broken.”’",
+ "contrast": "",
+ "previous": 0.1740819811820984,
+ "link": 1612,
+ "similarity": 0.699,
+ "note": "与上段关联较弱。跨章 1612，共词 heard。",
+ "ask": "结合「rudder」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示叙述者在跳入海中时，确曾听见舵手们说“螺旋桨和舵坏了”。此为叙述者主观回忆，属明示内容。其与“我跳海”构成时间与动作关联，暗示当时处境危急。但未说明为何舵手们会说此话，也未交代叙述者是否知情或是否因此决定跳海，此为原文未解决之具体问题。",
+ "anchor": "“I say that, at the time I threw myself into the sea, I heard the men ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 154,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "螺旋桨和舵坏了",
+  "我跳海"
+ ]
+}

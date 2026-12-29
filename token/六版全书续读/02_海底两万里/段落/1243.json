@@ -1,0 +1,70 @@
+{
+ "id": 1243,
+ "text": "About seven o’clock in the evening, the Nautilus, half immersed, was sailing in a sea of milk. At first sight the ocean seemed lactified. Was it the effect of the lunar rays? No; for the moon, scarcely two days old, was still lying hidden under the horizon in the rays of the sun. The whole sky, though lit by the sidereal rays, seemed black by contrast with the whiteness of the waters.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "26",
+   387
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "rays",
+  "contrast",
+  "immersed",
+  "hidden"
+ ],
+ "spans": [
+  [
+   0,
+   94
+  ],
+  [
+   94,
+   137
+  ],
+  [
+   137,
+   174
+  ],
+  [
+   174,
+   280
+  ],
+  [
+   280,
+   387
+  ]
+ ],
+ "center": [
+  0,
+  94
+ ],
+ "quote": "About seven o’clock in the evening, the Nautilus, half immersed, was sailing in a sea of milk.",
+ "contrast": " The whole sky, though lit by the sidereal rays, seemed black by contrast with the whiteness of the waters.",
+ "previous": 0.5447661876678467,
+ "link": 2022,
+ "similarity": 0.81,
+ "note": "邻段对照。跨章 2022，共词 rays, whiteness, horizon, clock。",
+ "ask": "结合「rays」，观察者看不到什么？",
+ "interpretation": "约七点时，鹦鹉螺号半浸于海面，正航行于乳白色海域。此句明示时间、船体状态与环境特征，暗示其潜行或浮潜状态。半浸说明船体未完全沉没，可能为航行中调整姿态。乳海景象与月光无关，因月龄尚小且未出地平线，故排除自然光影响。此细节为后文“星辉映白水”埋下视觉对比伏笔。未解问题：为何此时海水呈现乳白？是否与船体结构或海水成分有关？",
+ "anchor": "About seven o’clock in the evening, the Nautilus, half immersed, was s",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 128,
+  "prompt_tokens": 210,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "星辉映白水"
+ ]
+}

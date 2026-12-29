@@ -1,0 +1,91 @@
+{
+ "id": 2217,
+ "text": "The Nautilus was floating, no doubt, but it did not move. A minute passed. Captain Nemo, followed by his lieutenant, entered the drawing-room. I had not seen him for some time. He seemed dull. Without noticing or speaking to us, he went to the panel, looked at the poulps, and said something to his lieutenant. The latter went out. Soon the panels were shut. The ceiling was lighted. I went toward the captain.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "48",
+   410
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "lieutenant",
+  "went",
+  "dull",
+  "minute"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   74
+  ],
+  [
+   74,
+   142
+  ],
+  [
+   142,
+   176
+  ],
+  [
+   176,
+   192
+  ],
+  [
+   192,
+   310
+  ],
+  [
+   310,
+   331
+  ],
+  [
+   331,
+   358
+  ],
+  [
+   358,
+   383
+  ],
+  [
+   383,
+   410
+  ]
+ ],
+ "center": [
+  74,
+  142
+ ],
+ "quote": " Captain Nemo, followed by his lieutenant, entered the drawing-room.",
+ "contrast": "The Nautilus was floating, no doubt, but it did not move.",
+ "previous": 0.4918811023235321,
+ "link": 2355,
+ "similarity": 0.8731,
+ "note": "邻段对照，线索「but」。跨章 2355，共词 went, shut, panels, followed。",
+ "ask": "结合「lieutenant」，行动改变了谁的处境？",
+ "interpretation": "该句明示了尼莫船长与副官一同进入起居室的动作，暗示其行为具有权威性与仪式感。副官的跟随强化了船长的主导地位，而“entered”一词表明动作是主动且有目的的。此场景与前文“Nautilus未移动”形成对比，暗示船长可能在操控或观察外部环境。但原文未说明船长为何此时进入，也未解释其与“poulps”（推测为“pumps”）的互动意图，这一行为动机尚待澄清。",
+ "anchor": "Captain Nemo, followed by his lieutenant, entered the drawing-room.",
+ "offset": 75,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 210,
+  "total_tokens": 330,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Nautilus未移动",
+  "pumps"
+ ]
+}

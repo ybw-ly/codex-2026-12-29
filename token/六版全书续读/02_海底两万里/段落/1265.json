@@ -1,0 +1,52 @@
+{
+ "id": 1265,
+ "text": "“I admit, captain, that I am not yet very familiar with that kind of fish.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "16",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "familiar",
+  "admit",
+  "kind",
+  "fish"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "“I admit, captain, that I am not yet very familiar with that kind of fish.”",
+ "contrast": "",
+ "previous": 0.4623022675514221,
+ "link": 1449,
+ "similarity": 0.6656,
+ "note": "邻段对照，线索「yet」。跨章 1449，向量相近，未命中共词。",
+ "ask": "结合「familiar」，观察者看不到什么？",
+ "interpretation": "说话者向船长承认自己对某种鱼还不熟悉，表明其认知局限或缺乏经验。此句为谦逊表达，可能用于缓和对话或转移责任。短语“not yet very familiar”强调当前状态而非永久性，暗示未来可能掌握。未说明为何此鱼特殊，也未解释为何需向船长承认，存在语境缺失。",
+ "anchor": "“I admit, captain, that I am not yet very familiar with that kind of f",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 135,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

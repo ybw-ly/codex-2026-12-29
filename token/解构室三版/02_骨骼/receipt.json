@@ -1,0 +1,31 @@
+{
+  "source": "Knight.glb",
+  "source_sha": "60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168",
+  "operations": [
+    [
+      "sequence",
+      {
+        "clip": 72,
+        "second": 39,
+        "fade": 0.25
+      }
+    ],
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.25,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 骑士走跳衔接",
+    "id": "made:733c1decd61437fff71a61cd5de14c4c",
+    "version": "bcc5496f9a084d92"
+  },
+  "output": "forward.glb",
+  "sha": "d69b27a603a60171321dc6e5a987732834c9054c78e01ccf640aceac295b7244"
+}

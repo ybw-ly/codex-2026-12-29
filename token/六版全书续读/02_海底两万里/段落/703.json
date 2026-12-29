@@ -1,0 +1,59 @@
+{
+ "id": 703,
+ "text": "“Captain Nemo, to all my objections you make such crushing answers that I dare no longer doubt. But if I am forced to admit the Rouquayrol and Ruhmkorff apparatus, I must be allowed some reservations with regard to the gun I am to carry.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "56",
+   238
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "answers",
+  "dare",
+  "objections",
+  "crushing"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   238
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "“Captain Nemo, to all my objections you make such crushing answers that I dare no longer doubt.",
+ "contrast": " But if I am forced to admit the Rouquayrol and Ruhmkorff apparatus, I must be allowed some reservations with regard to the gun I am to carry.”",
+ "previous": 0.5291604995727539,
+ "link": 1971,
+ "similarity": 0.7148,
+ "note": "邻段对照，线索「But」。跨章 1971，共词 objections, crushing, nemo。",
+ "ask": "结合「answers」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语表明说话者对尼莫船长的回应感到无力反驳，其“压倒性”说明对方论点极具说服力，使质疑者丧失继续争辩的勇气。此描述强化了尼莫船长权威形象，同时暗示说话者虽被迫接受部分技术（如潜水装置），仍保留对武器的疑虑。未解决的问题：为何尼莫船长的回应如此“压倒性”，是否因技术优势或心理威慑？",
+ "anchor": "“Captain Nemo, to all my objections you make such crushing answers tha",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 172,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "压倒性",
+  "压倒性"
+ ]
+}

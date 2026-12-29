@@ -1,0 +1,62 @@
+{
+ "id": 1346,
+ "text": "After ten minutes Captain Nemo stopped suddenly. I thought he had halted previously to returning. No; by a gesture he bade us crouch beside him in a deep fracture of the rock, his hand pointed to one part of the liquid mass, which I watched attentively.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "36",
+   253
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "halted",
+  "bade",
+  "previously",
+  "beside"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   97
+  ],
+  [
+   97,
+   253
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "After ten minutes Captain Nemo stopped suddenly.",
+ "contrast": " No; by a gesture he bade us crouch beside him in a deep fracture of the rock, his hand pointed to one part of the liquid mass, which I watched attentively.",
+ "previous": 0.6934981942176819,
+ "link": 765,
+ "similarity": 0.8145,
+ "note": "延续上段。跨章 765，共词 gesture, stopped, mass, suddenly。",
+ "ask": "结合「halted」，行动改变了谁的处境？",
+ "interpretation": "十分钟后，尼莫船长突然停下，这一动作并非为返程做准备，而是引导众人伏身岩缝，指向水体某处。此句明示时间与动作转折，暗示其行为有预谋，非偶然。停顿与后续指令形成因果链，但未说明为何“十分钟后”恰是关键节点，亦未解释其观察目标的特殊性，此为原文未解之谜。",
+ "anchor": "After ten minutes Captain Nemo stopped suddenly.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 165,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "十分钟后"
+ ]
+}

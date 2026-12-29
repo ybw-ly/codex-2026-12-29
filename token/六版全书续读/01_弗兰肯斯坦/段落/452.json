@@ -1,0 +1,71 @@
+{
+ "id": 452,
+ "text": "“As the night advanced, a fierce wind arose from the woods, and quickly dispersed the clouds that had loitered in the heavens: the blast tore along like a mighty avalanche, and produced a kind of insanity in my spirits that burst all bounds of reason and reflection. I lighted the dry branch of a tree, and danced with fury around the devoted cottage, my eyes still fixed on the western horizon, the edge of which the moon nearly touched. A part of its orb was at length hid, and I waved my brand; it sunk, and, with a loud scream, I fired the straw, and heath, and bushes, which I had collected. The wind fanned the fire, and the cottage was quickly enveloped by the flames, which clung to it, and licked it with their forked and destroying tongues.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "14",
+   750
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "wind",
+  "quickly",
+  "fierce",
+  "loitered"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   266
+  ],
+  [
+   266,
+   438
+  ],
+  [
+   438,
+   596
+  ],
+  [
+   596,
+   750
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“As the night advanced, a fierce wind arose from the woods, and quickly dispersed the clouds that had loitered in the heavens: the blast tore along like a mighty avalanche, and produced a kind of insanity in my spirits that burst all bounds of r",
+ "contrast": " The wind fanned the fire, and the cottage was quickly enveloped by the flames, which clung to it, and licked it with their forked and destroying tongues.",
+ "previous": 0.7094652652740479,
+ "link": 322,
+ "similarity": 0.7589,
+ "note": "延续上段。跨章 322，共词 quickly, collected, sunk, fire。",
+ "ask": "结合「wind」，观察者看不到什么？",
+ "interpretation": "夜色渐深时，林间骤起狂风，迅速驱散滞留天际的云层。此风势如雪崩，直扑人物精神，使其陷入癫狂，理性尽失。风起之“迅速”与“猛烈”构成自然力量的压迫感，为后文人物失控及纵火行为铺垫心理与物理双重动因。风助火势，最终引燃房屋，暗示自然之力与人类行为的交互。未解问题：为何风起恰在此刻？是否预示某种宿命？",
+ "anchor": "“As the night advanced, a fierce wind arose from the woods, and quickl",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 285,
+  "total_tokens": 403,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "迅速",
+  "猛烈"
+ ]
+}

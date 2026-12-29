@@ -1,0 +1,60 @@
+{
+ "id": 2347,
+ "text": "“My friends,” said I, “the moment is come. One grasp of the hand, and may God protect us!”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "50",
+   90
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "grasp",
+  "protect",
+  "friends",
+  "come"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ],
+  [
+   42,
+   90
+  ]
+ ],
+ "center": [
+  0,
+  42
+ ],
+ "quote": "“My friends,” said I, “the moment is come.",
+ "contrast": " One grasp of the hand, and may God protect us!”",
+ "previous": 0.3548807203769684,
+ "link": 170,
+ "similarity": 0.6493,
+ "note": "与上段关联较弱。跨章 170，向量相近，未命中共词。",
+ "ask": "结合「grasp」，行动改变了谁的处境？",
+ "interpretation": "说话者在关键时刻宣告“时机已到”，表明他即将采取重大行动，语气庄重而紧迫。此短语作为开场，既凝聚同伴情绪，又暗示即将发生的危险或决断。与后文“one grasp of the hand”呼应，体现临战前的团结与信任。但原文未说明“时机”具体指何事，亦未交代为何此刻必须行动，此为未解之点。",
+ "anchor": "“My friends,” said I, “the moment is come.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 137,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 98
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "时机已到",
+  "one grasp of the hand",
+  "时机"
+ ]
+}

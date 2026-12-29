@@ -1,0 +1,182 @@
+{
+ "id": 1976,
+ "text": "For a part of the night the novelty of the situation kept us at the window. The sea was lit with the electric lantern; but it was deserted; fishes did not sojourn in these imprisoned waters; they only found there a passage to take them from the Antarctic Ocean to the open polar sea. Our progress was rapid; we could feel it by the quivering of the long steel body. About two in the morning, I took some hours’ repose, and Conseil did the same. In crossing the waist I did not meet Captain Nemo: I supposed him to be in the pilot’s cage. The next morning, the 19th of March, I took my post once more in the saloon. The electric log told me that the speed of the Nautilus had been slackened. It was then going toward the surface, but prudently emptying its reservoirs very slowly. My heart beat fast. Were we going to emerge and regain the open polar atmosphere? No! A shock told me that the Nautilus had struck the bottom of the iceberg, still very thick, judging from the deadened sound. We had indeed “struck,” to use a sea expression, but in an inverse sense, and at a thousand feet deep. This would give three thousand feet of ice above us; one thousand being above the water-mark. The iceberg was then higher than at its borders—not a very reassuring fact. Several times that day the Nautilus tried again, and every time it struck the wall which lay like a ceiling above it. Sometimes it met with but 900 yards, only 200 of which rose above the surface. It was twice the height it was when the Nautilus had gone under the waves. I carefully noted the different depths, and thus obtained a submarine profile of the chain as it was developed under the water. That night no change had taken place in our situation. Still ice between four and five hundred yards in depth! It was evidently diminishing, but still what a thickness between us and the surface of the ocean! It was then eight. According to the daily custom on board the Nautilus, its air should have been renewed four hours ago; but I did not suffer much, although Captain Nemo had not yet made any demand upon his reserve of oxygen. My sleep was painful that night; hope and fear besieged me by turns: I rose several times. The groping of the Nautilus continued. About three in the morning, I noticed that the lower surface of the iceberg was only about fifty feet deep. One hundred and fifty feet now separated us from the surface of the waters. The iceberg was by degrees becoming an ice-field, the mountain a plain. My eyes never left the manometer. We were still rising diagonally to the surface, which sparkled under the electric rays. The iceberg was stretching both above and beneath into lengthening slopes; mile after mile it was getting thinner. At length, at six in the morning of that memorable day, the 19th of March, the door of the saloon opened, and Captain Nemo appeared.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "41",
+   2852
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "iceberg",
+  "above",
+  "morning",
+  "polar"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ],
+  [
+   75,
+   283
+  ],
+  [
+   283,
+   365
+  ],
+  [
+   365,
+   444
+  ],
+  [
+   444,
+   537
+  ],
+  [
+   537,
+   614
+  ],
+  [
+   614,
+   690
+  ],
+  [
+   690,
+   779
+  ],
+  [
+   779,
+   799
+  ],
+  [
+   799,
+   861
+  ],
+  [
+   861,
+   865
+  ],
+  [
+   865,
+   988
+  ],
+  [
+   988,
+   1091
+  ],
+  [
+   1091,
+   1185
+  ],
+  [
+   1185,
+   1261
+  ],
+  [
+   1261,
+   1379
+  ],
+  [
+   1379,
+   1458
+  ],
+  [
+   1458,
+   1533
+  ],
+  [
+   1533,
+   1661
+  ],
+  [
+   1661,
+   1716
+  ],
+  [
+   1716,
+   1772
+  ],
+  [
+   1772,
+   1870
+  ],
+  [
+   1870,
+   1889
+  ],
+  [
+   1889,
+   2096
+  ],
+  [
+   2096,
+   2187
+  ],
+  [
+   2187,
+   2226
+  ],
+  [
+   2226,
+   2334
+  ],
+  [
+   2334,
+   2410
+  ],
+  [
+   2410,
+   2482
+  ],
+  [
+   2482,
+   2516
+  ],
+  [
+   2516,
+   2604
+  ],
+  [
+   2604,
+   2719
+  ],
+  [
+   2719,
+   2852
+  ]
+ ],
+ "center": [
+  2719,
+  2852
+ ],
+ "quote": " At length, at six in the morning of that memorable day, the 19th of March, the door of the saloon opened, and Captain Nemo appeared.",
+ "contrast": " The sea was lit with the electric lantern; but it was deserted; fishes did not sojourn in these imprisoned waters; they only found there a passage to take them from the Antarctic Ocean to the open polar sea.",
+ "previous": 0.7079607844352722,
+ "link": 2033,
+ "similarity": 0.9157,
+ "note": "延续上段，线索「but」。跨章 2033，共词 iceberg, morning, polar, surface。",
+ "ask": "结合「iceberg」，行动改变了谁的处境？",
+ "interpretation": "“at length, at six in the morning of that memorable day, the 19th of March” 标志着潜艇在冰层下持续上升后终于接近水面的关键时刻。此前数日，潜艇在冰层中艰难穿行，深度从千余英尺逐步减至百英尺，期间船员反复测量并记录冰层变化。此短语不仅是时间点，更象征突破困境的转折。但原文未说明为何此时才由尼莫船长现身，也未解释他为何选择此刻结束潜行，这仍是未解之谜。",
+ "anchor": "At length, at six in the morning of that memorable day, the 19th of Ma",
+ "offset": 2720,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 753,
+  "total_tokens": 877,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "at length, at six in the morning of that memorable day, the 19th of March"
+ ]
+}

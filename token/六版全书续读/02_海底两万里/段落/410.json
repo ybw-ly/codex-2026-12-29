@@ -1,0 +1,55 @@
+{
+ "id": 410,
+ "text": "“Be quiet, Master Land; and you, professor, will you be so good as to listen to me?”",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "29",
+   84
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "listen",
+  "quiet",
+  "professor",
+  "master"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ]
+ ],
+ "center": [
+  0,
+  84
+ ],
+ "quote": "“Be quiet, Master Land; and you, professor, will you be so good as to listen to me?”",
+ "contrast": "",
+ "previous": 0.35064345598220825,
+ "link": 1930,
+ "similarity": 0.7153,
+ "note": "与上段关联较弱。跨章 1930，共词 master, land。",
+ "ask": "结合「listen」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是说话者对两位在场者发出的指令与请求，前者命令“Master Land”安静，后者以礼貌但带强制语气请求“professor”倾听。此句结构体现说话者在场权威性，同时通过“will you be so good as to”软化命令，暗示对方身份尊贵或需尊重。未解决的问题：为何说话者如此强调“安静”与“倾听”，是否因即将披露重要信息？此为明示内容，但动机未明。",
+ "anchor": "“Be quiet, Master Land; and you, professor, will you be so good as to ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 144,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "安静",
+  "倾听"
+ ]
+}

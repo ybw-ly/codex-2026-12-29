@@ -1,0 +1,56 @@
+{
+ "id": 687,
+ "text": "We entered the dining-room, where breakfast was served.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "40",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "dining",
+  "served",
+  "breakfast",
+  "entered"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "We entered the dining-room, where breakfast was served.",
+ "contrast": "",
+ "previous": 0.40288031101226807,
+ "link": 1150,
+ "similarity": 0.6218,
+ "note": "邻段对照。跨章 1150，向量相近，未命中共词。",
+ "ask": "结合「dining」，行动改变了谁的处境？",
+ "interpretation": "该句明示“我们进入餐厅”，且餐厅内“正在供应早餐”，暗示场景为早餐时段。短语“where breakfast was served”修饰“dining-room”，说明餐厅功能与早餐相关，地点与事件直接关联。未解决的问题：为何“我们”进入餐厅？是否因他人邀请或自行决定？原文未交代动机。",
+ "anchor": "We entered the dining-room, where breakfast was served.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 122,
+  "total_tokens": 197,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们进入餐厅",
+  "正在供应早餐",
+  "我们"
+ ]
+}

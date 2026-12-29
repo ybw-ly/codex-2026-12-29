@@ -1,0 +1,112 @@
+{
+ "id": 224,
+ "text": "While I watched the tempest, so beautiful yet terrific, I wandered on with a hasty step. This noble war in the sky elevated my spirits; I clasped my hands, and exclaimed aloud, “William, dear angel! this is thy funeral, this thy dirge!” As I said these words, I perceived in the gloom a figure which stole from behind a clump of trees near me; I stood fixed, gazing intently: I could not be mistaken. A flash of lightning illuminated the object, and discovered its shape plainly to me; its gigantic stature, and the deformity of its aspect, more hideous than belongs to humanity, instantly informed me that it was the wretch, the filthy daemon, to whom I had given life. What did he there? Could he be (I shuddered at the conception) the murderer of my brother? No sooner did that idea cross my imagination, than I became convinced of its truth; my teeth chattered, and I was forced to lean against a tree for support. The figure passed me quickly, and I lost it in the gloom. Nothing in human shape could have destroyed that fair child. He was the murderer! I could not doubt it. The mere presence of the idea was an irresistible proof of the fact. I thought of pursuing the devil; but it would have been in vain, for another flash discovered him to me hanging among the rocks of the nearly perpendicular ascent of Mont Salêve, a hill that bounds Plainpalais on the south. He soon reached the summit, and disappeared.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "30",
+   1418
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "flash",
+  "shape",
+  "gloom",
+  "figure"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ],
+  [
+   88,
+   198
+  ],
+  [
+   198,
+   236
+  ],
+  [
+   236,
+   400
+  ],
+  [
+   400,
+   645
+  ],
+  [
+   645,
+   670
+  ],
+  [
+   670,
+   689
+  ],
+  [
+   689,
+   761
+  ],
+  [
+   761,
+   918
+  ],
+  [
+   918,
+   976
+  ],
+  [
+   976,
+   1037
+  ],
+  [
+   1037,
+   1058
+  ],
+  [
+   1058,
+   1080
+  ],
+  [
+   1080,
+   1149
+  ],
+  [
+   1149,
+   1373
+  ],
+  [
+   1373,
+   1418
+  ]
+ ],
+ "center": [
+  0,
+  88
+ ],
+ "quote": "While I watched the tempest, so beautiful yet terrific, I wandered on with a hasty step.",
+ "contrast": " I thought of pursuing the devil; but it would have been in vain, for another flash discovered him to me hanging among the rocks of the nearly perpendicular ascent of Mont Salêve, a hill that bounds Plainpalais on the south.",
+ "previous": 0.7315316796302795,
+ "link": 574,
+ "similarity": 0.7978,
+ "note": "延续上段，线索「yet」。跨章 574，共词 idea, behind, instantly, exclaimed。",
+ "ask": "结合「flash」，行动改变了谁的处境？",
+ "interpretation": "作者在暴风雨中前行，既被自然之壮美震撼，又因恐怖氛围心神不宁。此句为全段起始，奠定情绪基调：风暴既是视觉奇观，也是心理压迫源。其“wandered on with a hasty step”暗示不安与急迫，与后文发现怪物的惊骇形成因果。短语中“tempest”与“beautiful yet terrific”构成矛盾修辞，预示自然之力的双重性。未解问题：为何作者在风暴中“wandered on”而非躲避？是否因心理执念或环境限制？",
+ "anchor": "While I watched the tempest, so beautiful yet terrific, I wandered on ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 436,
+  "total_tokens": 566,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

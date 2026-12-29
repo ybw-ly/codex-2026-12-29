@@ -1,0 +1,76 @@
+{
+ "id": 1829,
+ "text": "Between the walls of the mountain and the waters of the lake lay a sandy shore, which, at its greatest breadth, measured five hundred feet. On this soil one might easily make the tour of the lake. But the base of the high partitions was stony ground, with volcanic blocks and enormous pumice-stones lying in picturesque heaps. All these detached masses, covered with enamel, polished by the action of the subterraneous fires, shone resplendent by the light of our electric lantern. The mica-dust from the shore, rising under our feet, flew like a cloud of sparks. The bottom now rose sensibly, and we soon arrived at long circuitous slopes, or inclined planes, which took us higher by degrees; but we were obliged to walk carefully among these conglomerates, bound by no cement, the feet slipping on the glassy trachyte, composed of crystal, felspar, and quartz.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "32",
+   862
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "lake",
+  "shore",
+  "circuitous",
+  "trachyte"
+ ],
+ "spans": [
+  [
+   0,
+   139
+  ],
+  [
+   139,
+   196
+  ],
+  [
+   196,
+   326
+  ],
+  [
+   326,
+   481
+  ],
+  [
+   481,
+   563
+  ],
+  [
+   563,
+   808
+  ],
+  [
+   808,
+   862
+  ]
+ ],
+ "center": [
+  0,
+  139
+ ],
+ "quote": "Between the walls of the mountain and the waters of the lake lay a sandy shore, which, at its greatest breadth, measured five hundred feet.",
+ "contrast": " But the base of the high partitions was stony ground, with volcanic blocks and enormous pumice-stones lying in picturesque heaps.",
+ "previous": 0.4486218988895416,
+ "link": 1990,
+ "similarity": 0.7995,
+ "note": "邻段对照，线索「But」。跨章 1990，共词 shore, quartz, pumice, sandy。",
+ "ask": "结合「lake」，观察者看不到什么？",
+ "interpretation": "这段文字描述了山壁与湖水之间夹着一片沙岸，宽度达五百英尺，足以让人步行环湖。该短语“Between the walls of the mountain and the waters of the lake”明示了地理空间关系，强调地形的夹层结构。它与后文“sandy shore”形成空间限定，暗示此岸为过渡地带。但未说明为何此处沙岸存在，亦未解释其地质成因或与火山地貌的关联，这是原文尚未解决的具体问题。",
+ "anchor": "Between the walls of the mountain and the waters of the lake lay a san",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 305,
+  "total_tokens": 415,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": 280,
+ "text": "Thus spoke my prophetic soul, as, torn by remorse, horror, and despair, I beheld those I loved spend vain sorrow upon the graves of William and Justine, the first hapless victims to my unhallowed arts.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "34",
+   201
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "prophetic",
+  "graves",
+  "hapless",
+  "arts"
+ ],
+ "spans": [
+  [
+   0,
+   201
+  ]
+ ],
+ "center": [
+  0,
+  201
+ ],
+ "quote": "Thus spoke my prophetic soul, as, torn by remorse, horror, and despair, I beheld those I loved spend vain sorrow upon the graves of William and Justine, the first hapless victims to my unhallowed arts.",
+ "contrast": "",
+ "previous": 0.6739171743392944,
+ "link": 287,
+ "similarity": 0.7215,
+ "note": "延续上段。跨章 287，共词 remorse, william, loved, justine。",
+ "ask": "结合「prophetic」，动机来自自述还是旁观推断？",
+ "interpretation": "“Thus spoke my prophetic soul”表明叙述者以预知视角回顾过去，强调其行为的后果已成定局。后半句“as, torn by remorse, horror, and despair”说明他目睹亲人哀悼亡者时，内心正被悔恨、恐惧与绝望撕裂，这些情绪是其罪行的直接心理反应。三者共同构成心理状态与行为后果的因果链。但原文未解释为何他“预知”却未阻止悲剧发生，也未说明“灵魂”是否仍具行动能力。",
+ "anchor": "Thus spoke my prophetic soul, as, torn by remorse, horror, and despair",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 164,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "预知",
+  "灵魂"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 427,
+ "text": "“You understand then, sir,” continued the stranger, “that I have the right to treat you as enemies?",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "17",
+   99
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "treat",
+  "enemies",
+  "stranger",
+  "understand"
+ ],
+ "spans": [
+  [
+   0,
+   99
+  ]
+ ],
+ "center": [
+  0,
+  99
+ ],
+ "quote": "“You understand then, sir,” continued the stranger, “that I have the right to treat you as enemies?",
+ "contrast": "",
+ "previous": 0.399203360080719,
+ "link": 1130,
+ "similarity": 0.5734,
+ "note": "邻段对照。跨章 1130，向量相近，未命中共词。",
+ "ask": "结合「treat」，答复改变了先前哪项要求？",
+ "interpretation": "该句为陌生人向对方明确宣告其有权视对方为敌，语气强硬且带有权威性。“you understand then”表明此前已有暗示或对话铺垫，此处是确认对方已知悉此立场。短语“that I have the r”虽未完整，但结合上下文可推断其意为“the right”，即“我拥有权利”。此句核心是确立敌对关系的合法性，但原文未说明“敌人”身份如何界定或为何对方被认定为敌，此点尚无解答。",
+ "anchor": "“You understand then, sir,” continued the stranger, “that I have the r",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 138,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "you understand then",
+  "我拥有权利",
+  "敌人"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": 124,
+ "text": "Such were my reflections during the first two or three days of my residence at Ingolstadt, which were chiefly spent in becoming acquainted with the localities, and the principal residents in my new abode. But as the ensuing week commenced, I thought of the information which M. Krempe had given me concerning the lectures. And although I could not consent to go and hear that little conceited fellow deliver sentences out of a pulpit, I recollected what he had said of M. Waldman, whom I had never seen, as he had hitherto been out of town.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "15",
+   540
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "principal",
+  "lectures",
+  "recollected",
+  "becoming"
+ ],
+ "spans": [
+  [
+   0,
+   204
+  ],
+  [
+   204,
+   277
+  ],
+  [
+   277,
+   322
+  ],
+  [
+   322,
+   471
+  ],
+  [
+   471,
+   540
+  ]
+ ],
+ "center": [
+  0,
+  204
+ ],
+ "quote": "Such were my reflections during the first two or three days of my residence at Ingolstadt, which were chiefly spent in becoming acquainted with the localities, and the principal residents in my new abode.",
+ "contrast": " But as the ensuing week commenced, I thought of the information which M.",
+ "previous": 0.6175779104232788,
+ "link": 188,
+ "similarity": 0.7088,
+ "note": "邻段对照，线索「But」。跨章 188，共词 waldman, although。",
+ "ask": "结合「principal」，答复改变了先前哪项要求？",
+ "interpretation": "在抵达英格拉姆斯塔德头两三天，我主要忙于熟悉环境与当地居民，这段时期我的思绪集中于适应新居。短语“Such were my reflections”明确指代前述活动，即“熟悉地方与人物”，而非后续的学术思考。这为后文转折埋下伏笔：当一周开始，我转向关注讲座，暗示前段“反思”仅限于生活层面。未解问题：为何作者用“such were”而非“this was”，是否暗含对前文的总结或铺垫？",
+ "anchor": "Such were my reflections during the first two or three days of my resi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 235,
+  "total_tokens": 353,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "熟悉地方与人物",
+  "反思",
+  "such were",
+  "this was"
+ ]
+}

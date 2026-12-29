@@ -1,0 +1,54 @@
+{
+ "id": 1503,
+ "text": "“Look out!” he cried.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "41",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "cried",
+  "look"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  11
+ ],
+ "quote": "“Look out!”",
+ "contrast": " he cried.",
+ "previous": 0.3978250324726105,
+ "link": 2209,
+ "similarity": 0.7912,
+ "note": "邻段对照。跨章 2209，共词 cried。",
+ "ask": "结合「cried」，行动改变了谁的处境？",
+ "interpretation": "“Look out!” 是一个警示性呼喊，用于提醒他人注意潜在危险。该短语常用于紧急或突发情境，语气急促，具有即时性。它与“he cried”结合，表明说话者情绪紧张，可能正面临突发状况。但原文未说明危险性质或听者反应，也未交代为何此时发出警告，这些细节尚待补充。",
+ "anchor": "“Look out!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 111,
+  "total_tokens": 193,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

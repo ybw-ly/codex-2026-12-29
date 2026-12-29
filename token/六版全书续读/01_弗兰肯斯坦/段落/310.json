@@ -1,0 +1,102 @@
+{
+ "id": 310,
+ "text": "“Be calm! I entreat you to hear me, before you give vent to your hatred on my devoted head. Have I not suffered enough that you seek to increase my misery? Life, although it may only be an accumulation of anguish, is dear to me, and I will defend it. Remember, thou hast made me more powerful than thyself; my height is superior to thine; my joints more supple. But I will not be tempted to set myself in opposition to thee. I am thy creature, and I will be even mild and docile to my natural lord and king, if thou wilt also perform thy part, the which thou owest me. Oh, Frankenstein, be not equitable to every other, and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember, that I am thy creature; I ought to be thy Adam; but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "14",
+   1018
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "thou",
+  "remember",
+  "vent",
+  "accumulation"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   91
+  ],
+  [
+   91,
+   155
+  ],
+  [
+   155,
+   250
+  ],
+  [
+   250,
+   361
+  ],
+  [
+   361,
+   424
+  ],
+  [
+   424,
+   568
+  ],
+  [
+   568,
+   717
+  ],
+  [
+   717,
+   852
+  ],
+  [
+   852,
+   920
+  ],
+  [
+   920,
+   971
+  ],
+  [
+   971,
+   1018
+  ]
+ ],
+ "center": [
+  920,
+  971
+ ],
+ "quote": " I was benevolent and good; misery made me a fiend.",
+ "contrast": " Life, although it may only be an accumulation of anguish, is dear to me, and I will defend it.",
+ "previous": 0.4551750421524048,
+ "link": 482,
+ "similarity": 0.8658,
+ "note": "邻段对照，线索「although」。跨章 482，共词 remember, hatred, will, fiend。",
+ "ask": "结合「thou」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示怪物自认本性善良，后因遭遇不幸而堕落为恶。此语与前文“我愿顺从你”形成张力：其“顺从”非出于自愿，而是被痛苦扭曲后的无奈。短语强调“不幸”是堕落的直接原因，暗示责任不在怪物自身。但原文未解释“不幸”具体指什么，亦未说明为何“不幸”能彻底改变其本质，此因果机制尚待澄清。",
+ "anchor": "I was benevolent and good; misery made me a fiend.",
+ "offset": 921,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 364,
+  "total_tokens": 468,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我愿顺从你",
+  "顺从",
+  "不幸",
+  "不幸",
+  "不幸"
+ ]
+}

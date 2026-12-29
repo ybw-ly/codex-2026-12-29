@@ -1,0 +1,62 @@
+{
+ "id": 763,
+ "text": "It is past; I am returning to England. I have lost my hopes of utility and glory;-I have lost my friend. But I will endeavour to detail these bitter circumstances to you, my dear sister; and while I am wafted towards England, and towards you, I will not despond.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "59",
+   262
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "england",
+  "utility",
+  "lost",
+  "wafted"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   104
+  ],
+  [
+   104,
+   262
+  ]
+ ],
+ "center": [
+  104,
+  262
+ ],
+ "quote": " But I will endeavour to detail these bitter circumstances to you, my dear sister; and while I am wafted towards England, and towards you, I will not despond.",
+ "contrast": " I have lost my hopes of utility and glory;-I have lost my friend.",
+ "previous": 0.28729626536369324,
+ "link": 35,
+ "similarity": 0.7642,
+ "note": "与上段关联较弱，线索「But」。跨章 35，共词 england, towards, sister, will。",
+ "ask": "结合「england」，转变之前的必要条件是什么？",
+ "interpretation": "作者虽身处离乡归国途中，仍决心向妹妹倾诉所遭遇的苦痛——失去功名、失去友情。此句“detail these bitter circumstances”表明他主动选择叙述，非被动承受，暗示情感未被彻底击垮。与前文“lost my hopes...lost my friend”形成对照，说明叙述行为是自我疗愈的尝试。但未说明妹妹是否真正理解或他是否期待回应，此点原文未解。",
+ "anchor": "But I will endeavour to detail these bitter circumstances to you, my d",
+ "offset": 105,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 176,
+  "total_tokens": 275,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "lost my hopes...lost my friend"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2223,
+ "text": "“What are you going to do?”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "54",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "going"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  27
+ ],
+ "quote": "“What are you going to do?”",
+ "contrast": "",
+ "previous": 0.43097686767578125,
+ "link": 2015,
+ "similarity": 0.7934,
+ "note": "邻段对照。跨章 2015，向量相近，未命中共词。",
+ "ask": "结合「going」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接疑问句，用于询问对方即将采取的行动，语义上带有期待或催促的语气。它常出现在对话转折点，暗示说话人希望对方给出明确回应或决策。其结构“what + be + you + to + do”符合英语将来时疑问句式，但未明确时间或情境。原文未说明提问者身份或对方反应，因此无法判断是试探、催促还是单纯询问，具体语境缺失。",
+ "anchor": "“What are you going to do?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 115,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what + be + you + to + do"
+ ]
+}

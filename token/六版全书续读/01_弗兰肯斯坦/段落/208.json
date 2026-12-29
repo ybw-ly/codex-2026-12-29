@@ -1,0 +1,52 @@
+{
+ "id": 208,
+ "text": "ALPHONSE FRANKENSTEIN.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "13",
+   22
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "alphonse",
+  "frankenstein"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ]
+ ],
+ "center": [
+  0,
+  22
+ ],
+ "quote": "ALPHONSE FRANKENSTEIN.",
+ "contrast": "",
+ "previous": 0.23586581647396088,
+ "link": 20,
+ "similarity": 0.4309,
+ "note": "与上段关联较弱。跨章 20，向量相近，未命中共词。",
+ "ask": "结合「alphonse」，行动改变了谁的处境？",
+ "interpretation": "ALPHONSE FRANKENSTEIN 是一个虚构人物名，可能为对经典角色弗兰肯斯坦（Frankenstein）的戏仿或变体，暗示某种文学或文化挪用。该短语未在原文中展开具体事件或论证，仅作为标题或标识存在。其与“关注”一词的搭配，暗示读者被引导聚焦此名，但未说明为何关注、关注何种层面。原文未解释该人物的背景或作用，亦未说明其与上下文的关联。一个未解决的问题是：为何选择此特定名称？是否具有隐喻或讽刺意图？",
+ "anchor": "ALPHONSE FRANKENSTEIN.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 131,
+  "prompt_tokens": 118,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "关注"
+ ]
+}

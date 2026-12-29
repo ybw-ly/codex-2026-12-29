@@ -1,0 +1,52 @@
+{
+ "id": 2061,
+ "text": "“Yes,” said Captain Nemo, going to the door of the saloon.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "31",
+   58
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "door",
+  "saloon",
+  "going",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "“Yes,” said Captain Nemo, going to the door of the saloon.",
+ "contrast": "",
+ "previous": 0.3882395625114441,
+ "link": 1620,
+ "similarity": 0.7944,
+ "note": "邻段对照。跨章 1620，共词 saloon, nemo。",
+ "ask": "结合「door」，答复改变了先前哪项要求？",
+ "interpretation": "这句话明示了尼摩船长在说完“是”后走向沙龙门的动作，暗示他即将离开或结束当前对话。动作“going to the door”与“said”形成时间与空间上的连贯性，表明其行为具有目的性。但原文未说明他为何离开、对话内容为何、以及“是”是否为回应或确认，这些动机与上下文未被交代，构成未解决的具体问题。",
+ "anchor": "“Yes,” said Captain Nemo, going to the door of the saloon.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 132,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

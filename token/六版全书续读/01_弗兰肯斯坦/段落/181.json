@@ -1,0 +1,110 @@
+{
+ "id": 181,
+ "text": "“One by one, her brothers and sister died; and her mother, with the exception of her neglected daughter, was left childless. The conscience of the woman was troubled; she began to think that the deaths of her favourites was a judgment from heaven to chastise her partiality. She was a Roman Catholic; and I believe her confessor confirmed the idea which she had conceived. Accordingly, a few months after your departure for Ingolstadt. Justine was called home by her repentant mother. Poor girl! she wept when she quitted our house; she was much altered since the death of my aunt; grief had given softness and a winning mildness to her manners, which had before been remarkable for vivacity. Nor was her residence at her mother’s house of a nature to restore her gaiety. The poor woman was very vacillating in her repentance. She sometimes begged Justine to forgive her unkindness, but much oftener accused her of having caused the deaths of her brothers and sister. Perpetual fretting at length threw Madame Moritz into a decline, which at first increased her irritability, but she is now at peace for ever. She died on the first approach of cold weather, at the beginning of this last winter. Justine has returned to us; and I assure you I love her tenderly. She is very clever and gentle, and extremely pretty; as I mentioned before, her mien and her expressions continually remind me of my dear aunt.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "9",
+   1405
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "deaths",
+  "brothers",
+  "aunt",
+  "mother"
+ ],
+ "spans": [
+  [
+   0,
+   124
+  ],
+  [
+   124,
+   274
+  ],
+  [
+   274,
+   372
+  ],
+  [
+   372,
+   435
+  ],
+  [
+   435,
+   484
+  ],
+  [
+   484,
+   495
+  ],
+  [
+   495,
+   692
+  ],
+  [
+   692,
+   771
+  ],
+  [
+   771,
+   826
+  ],
+  [
+   826,
+   967
+  ],
+  [
+   967,
+   1109
+  ],
+  [
+   1109,
+   1195
+  ],
+  [
+   1195,
+   1261
+  ],
+  [
+   1261,
+   1405
+  ]
+ ],
+ "center": [
+  0,
+  124
+ ],
+ "quote": "“One by one, her brothers and sister died; and her mother, with the exception of her neglected daughter, was left childless.",
+ "contrast": " She sometimes begged Justine to forgive her unkindness, but much oftener accused her of having caused the deaths of her brothers and sister.",
+ "previous": 0.7273349761962891,
+ "link": 257,
+ "similarity": 0.7972,
+ "note": "延续上段，线索「but」。跨章 257，共词 aunt, mother, sister, house。",
+ "ask": "结合「deaths」，转变之前的必要条件是什么？",
+ "interpretation": "“一个接一个，她的兄弟姐妹死去”，表明死亡顺序性与持续性，暗示母亲因偏爱而遭天谴的因果逻辑。母亲“除被忽视的女儿外无子”，强化了“偏爱”与“惩罚”的关联。此句明示死亡序列与母亲的道德困境，但未说明死亡是否确系天罚，亦未解释为何“被忽视的女儿”幸免——这仍是原文未解之谜。",
+ "anchor": "“One by one, her brothers and sister died; and her mother, with the ex",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 423,
+  "total_tokens": 519,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "一个接一个，她的兄弟姐妹死去",
+  "除被忽视的女儿外无子",
+  "偏爱",
+  "惩罚",
+  "被忽视的女儿"
+ ]
+}

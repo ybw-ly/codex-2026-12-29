@@ -1,0 +1,72 @@
+{
+ "id": 1238,
+ "text": "These graceful mollusks moved backward by means of their locomotive tube, through which they propelled the water already drawn in. Of their eight tentacles, six were elongated, and stretched out floating on the water, while the other two, rolled up flat, were spread to the wind like a light sail. I saw their spiral-shaped and fluted shells, which Cuvier justly compares to an elegant skiff. A boat indeed! It bears the creature which secretes it without its adhering to it.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "21",
+   475
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "cuvier",
+  "propelled",
+  "secretes",
+  "adhering"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   297
+  ],
+  [
+   297,
+   392
+  ],
+  [
+   392,
+   407
+  ],
+  [
+   407,
+   475
+  ]
+ ],
+ "center": [
+  0,
+  130
+ ],
+ "quote": "These graceful mollusks moved backward by means of their locomotive tube, through which they propelled the water already drawn in.",
+ "contrast": " I saw their spiral-shaped and fluted shells, which Cuvier justly compares to an elegant skiff.",
+ "previous": 0.6618837118148804,
+ "link": 619,
+ "similarity": 0.7492,
+ "note": "延续上段。跨章 619，共词 justly, water, boat。",
+ "ask": "结合「cuvier」，观察者看不到什么？",
+ "interpretation": "这些优雅的软体动物通过其“运动管”向后移动，该管排出已吸入的水以产生推进力。此机制直接关联其“向后移动”的行为，而“运动管”是实现该动作的关键器官。作者未解释为何该管仅用于排出水而非吸入，亦未说明其结构如何防止水流反向冲击身体。此为原文未解决的具体问题。",
+ "anchor": "These graceful mollusks moved backward by means of their locomotive tu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 219,
+  "total_tokens": 306,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "运动管",
+  "向后移动",
+  "运动管"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": 735,
+ "text": "Captain Nemo thrust his head into the helmet; Conseil and I did the same, not without hearing an ironical “Good sport!” from the Canadian. The upper part of our dress terminated in a copper collar upon which was screwed the metal helmet. Three holes, protected by thick glass, allowed us to see in all directions, by simply turning our heads in the interior of the head-dress. As soon as it was in position, the Rouquayrol apparatus on our backs began to act; and, for my part, I could breathe with ease.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "19",
+   504
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "helmet",
+  "dress",
+  "collar",
+  "screwed"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   138
+  ],
+  [
+   138,
+   237
+  ],
+  [
+   237,
+   376
+  ],
+  [
+   376,
+   504
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "Captain Nemo thrust his head into the helmet; Conseil and I did the same, not without hearing an ironical “Good sport!”",
+ "contrast": " As soon as it was in position, the Rouquayrol apparatus on our backs began to act; and, for my part, I could breathe with ease.",
+ "previous": 0.36439597606658936,
+ "link": 1331,
+ "similarity": 0.7581,
+ "note": "与上段关联较弱。跨章 1331，共词 head, backs, copper, apparatus。",
+ "ask": "结合「helmet」，动机来自自述还是旁观推断？",
+ "interpretation": "船长尼莫将头伸入头盔，康塞尔和我随之效仿，加拿大人此时发出讽刺的“玩得真好”。我们穿着的上衣末端配有铜质领圈，头盔即固定其上。头盔三处厚玻璃孔可随头部转动实现全方位视野。头盔就位后，背负的鲁克罗尔装置即启动，我得以顺畅呼吸。此处动作描写强调装备操作的同步性，但未说明为何加拿大人反应如此，其讽刺是否针对装备或行为？",
+ "anchor": "Captain Nemo thrust his head into the helmet; Conseil and I did the sa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 231,
+  "total_tokens": 346,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "玩得真好"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 1405,
+ "text": "As to the fish, they were abundant and often remarkable. The following are those which the nets of the Nautilus brought more frequently on board:",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "28",
+   145
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "abundant",
+  "frequently",
+  "remarkable",
+  "nets"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   145
+  ]
+ ],
+ "center": [
+  56,
+  145
+ ],
+ "quote": " The following are those which the nets of the Nautilus brought more frequently on board:",
+ "contrast": "As to the fish, they were abundant and often remarkable.",
+ "previous": 0.5198542475700378,
+ "link": 781,
+ "similarity": 0.7355,
+ "note": "邻段对照。跨章 781，共词 nets, brought, fish, nautilus。",
+ "ask": "结合「abundant」，观察者看不到什么？",
+ "interpretation": "该短语明确指出下文将列举“鹦鹉螺号”渔网常捕获的鱼类。此句为过渡句，承接前文“鱼类丰富且常具特色”的总述，引出具体实例。其“more frequently”暗示捕获频率排序，但未说明是否按数量或种类划分。原文未解释为何仅列“常捕获者”，未排除其他稀有鱼种，亦未说明捕捞方法是否影响种类分布。",
+ "anchor": "The following are those which the nets of the Nautilus brought more fr",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 143,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "鱼类丰富且常具特色",
+  "常捕获者"
+ ]
+}

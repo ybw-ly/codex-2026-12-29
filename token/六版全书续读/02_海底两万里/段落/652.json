@@ -1,0 +1,74 @@
+{
+ "id": 652,
+ "text": "THE NEXT DAY WAS the 9th of November. I awoke after a long sleep of twelve hours. Conseil came, according to custom, to know “how had I passed the night,” and to offer his services. He had left his friend the Canadian sleeping like a man who had never done anything else all his life. I let the worthy fellow chatter as he pleased, without caring to answer him. I was preoccupied by the absence of the captain during our sitting of the day before, and hoping to see him to-day.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "3",
+   477
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "caring",
+  "custom",
+  "services",
+  "pleased"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   81
+  ],
+  [
+   81,
+   181
+  ],
+  [
+   181,
+   284
+  ],
+  [
+   284,
+   361
+  ],
+  [
+   361,
+   477
+  ]
+ ],
+ "center": [
+  361,
+  477
+ ],
+ "quote": " I was preoccupied by the absence of the captain during our sitting of the day before, and hoping to see him to-day.",
+ "contrast": " Conseil came, according to custom, to know “how had I passed the night,” and to offer his services.",
+ "previous": 0.4405163526535034,
+ "link": 2368,
+ "similarity": 0.7621,
+ "note": "邻段对照。跨章 2368，共词 hoping, left, came, long。",
+ "ask": "结合「caring」，答复改变了先前哪项要求？",
+ "interpretation": "作者因前日会议中船长缺席而心神不宁，此刻仍挂念此事，暗示其重要性。此短语与“希望今日见到船长”形成因果，说明缺席引发持续关注。明示的是作者心理状态与期待，猜测的是船长缺席是否影响决策或引发后续事件。原文未说明缺席原因或船长是否已返回，亦未交代作者担忧的具体后果。",
+ "anchor": "I was preoccupied by the absence of the captain during our sitting of ",
+ "offset": 362,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 224,
+  "total_tokens": 313,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "希望今日见到船长"
+ ]
+}

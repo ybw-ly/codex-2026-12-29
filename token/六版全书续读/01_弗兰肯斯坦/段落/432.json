@@ -1,0 +1,60 @@
+{
+ "id": 432,
+ "text": "“ ‘Excellent man! I thank you, and accept your generous offer. You raise me from the dust by this kindness; and I trust that, by your aid, I shall not be driven from the society and sympathy of your fellow-creatures.’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "33",
+   217
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "accept",
+  "offer",
+  "dust",
+  "driven"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   62
+  ],
+  [
+   62,
+   217
+  ]
+ ],
+ "center": [
+  17,
+  62
+ ],
+ "quote": " I thank you, and accept your generous offer.",
+ "contrast": "“ ‘Excellent man!",
+ "previous": 0.6553258895874023,
+ "link": 312,
+ "similarity": 0.7021,
+ "note": "邻段对照。跨章 312，共词 creatures, fellow。",
+ "ask": "结合「accept」，答复改变了先前哪项要求？",
+ "interpretation": "该句是人物对施恩者表达感激与接受帮助的明确表态，其中“thank you”体现情感回应，“accept your generous offer”则确认行为接受。此语与前文“raise me from the dust”形成因果关联，后者强调被拯救的处境，前者是感恩的直接结果。但原文未说明对方是否已明确提供具体帮助，亦未交代接受后对方的后续反应，此点尚待补充。",
+ "anchor": "I thank you, and accept your generous offer.",
+ "offset": 18,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 162,
+  "total_tokens": 257,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

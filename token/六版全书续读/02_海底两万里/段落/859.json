@@ -1,0 +1,95 @@
+{
+ "id": 859,
+ "text": "“Commander La Perouse set out December 7, 1785, with his vessels La Boussole and the Astrolabe. He first cast anchor at Botany Bay, visited the Friendly Isles, New Caledonia, then directed his course toward Santa Cruz, and put into Namouka, one of the Hapaï group. Then his vessel struck on the unknown reefs of Vanikoro. The Boussole, which went first, ran aground on the southerly coast. The Astrolabe went to its help, and ran aground too. The first vessel was destroyed almost immediately. The second, stranded under the wind, resisted some days. The natives made the castaways welcome. They installed themselves in the island, and constructed a smaller boat with the debris of the two large ones. Some sailors stayed willingly at Vanikoro; the others, weak and ill, set out with La Perouse. They directed their course toward the Solomon Isles, and there perished, with everything, on the westerly coast of the chief island of the group, between Capes Deception and Satisfaction.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "52",
+   984
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "boussole",
+  "isles",
+  "astrolabe",
+  "aground"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   264
+  ],
+  [
+   264,
+   321
+  ],
+  [
+   321,
+   389
+  ],
+  [
+   389,
+   442
+  ],
+  [
+   442,
+   493
+  ],
+  [
+   493,
+   550
+  ],
+  [
+   550,
+   590
+  ],
+  [
+   590,
+   701
+  ],
+  [
+   701,
+   795
+  ],
+  [
+   795,
+   984
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "“Commander La Perouse set out December 7, 1785, with his vessels La Boussole and the Astrolabe.",
+ "contrast": " Then his vessel struck on the unknown reefs of Vanikoro.",
+ "previous": 0.42471855878829956,
+ "link": 2195,
+ "similarity": 0.7591,
+ "note": "邻段对照。跨章 2195，共词 went, boat。",
+ "ask": "结合「boussole」，行动改变了谁的处境？",
+ "interpretation": "1785年12月7日，拉·佩鲁兹指挥两艘船“博索尔号”与“黄道仪号”启程。此为整个航海行动的起点，后续所有事件皆由此展开。两船先后触礁，首船即毁，次船虽暂存但终被风浪困于岛中。该短语明确交代了时间、人物与初始装备，为后文灾难性结局提供时空锚点。但原文未说明为何选择此日期启航，亦未交代两船分工或航行路线的决策依据。",
+ "anchor": "“Commander La Perouse set out December 7, 1785, with his vessels La Bo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 354,
+  "total_tokens": 480,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "博索尔号",
+  "黄道仪号"
+ ]
+}

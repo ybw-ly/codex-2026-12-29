@@ -1,0 +1,52 @@
+{
+ "id": 1357,
+ "text": "I wanted to go to the captain’s assistance, but, nailed to the spot with horror, I could not stir.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "47",
+   98
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "stir",
+  "nailed",
+  "assistance",
+  "horror"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "I wanted to go to the captain’s assistance, but, nailed to the spot with horror, I could not stir.",
+ "contrast": "",
+ "previous": 0.6589723825454712,
+ "link": 2370,
+ "similarity": 0.7321,
+ "note": "邻段对照，线索「but」。跨章 2370，向量相近，未命中共词。",
+ "ask": "结合「stir」，动机来自自述还是旁观推断？",
+ "interpretation": "作者欲助船长，却因恐惧凝固无法动弹，\"nailed to the spot\" 明示其身体被无形之力固定，强化心理状态的极端性。此短语与\"horror\"直接关联，暗示恐惧已超越生理控制。未解问题：为何恐惧如此强烈？是否因目睹船长危险？或环境本身具压迫性？",
+ "anchor": "I wanted to go to the captain’s assistance, but, nailed to the spot wi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 141,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

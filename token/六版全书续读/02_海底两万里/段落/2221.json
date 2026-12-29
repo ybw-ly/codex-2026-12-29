@@ -1,0 +1,58 @@
+{
+ "id": 2221,
+ "text": "“Man to beast?” I repeated.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "52",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "repeated",
+  "beast"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“Man to beast?”",
+ "contrast": " I repeated.",
+ "previous": 0.5792607665061951,
+ "link": 936,
+ "similarity": 0.6449,
+ "note": "邻段对照。跨章 936，向量相近，未命中共词。",
+ "ask": "结合「repeated」，动机来自自述还是旁观推断？",
+ "interpretation": "“Man to beast?” 是一句质疑性反问，表达说话者对“人类退化为野兽”这一说法的困惑或否定。该短语暗示某种社会或道德堕落的隐喻，但未明确指出具体情境。它与前文的“我重复”形成语义呼应，表明说话者试图确认或强调该命题。然而，原文未说明“人变兽”的语境来源，也未解释其背后的社会机制或象征意义，这一转化过程仍存疑。",
+ "anchor": "“Man to beast?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 113,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "人类退化为野兽",
+  "我重复",
+  "人变兽"
+ ]
+}

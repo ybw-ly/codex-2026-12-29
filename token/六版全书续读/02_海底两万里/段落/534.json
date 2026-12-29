@@ -1,0 +1,76 @@
+{
+ "id": 534,
+ "text": "“Professor,” said Captain Nemo, “my electricity is not everybody’s. You know what sea-water is composed of. In a thousand grams are found ninety-six and a half per cent of water, and about two and two-thirds percent. of chloride of sodium; then, in a smaller quantity, chlorides of magnesium and of potassium, bromide of magnesium, sulphate of magnesia, sulphate and carbonate of lime. You see, then, that chloride of sodium forms a large part of it. So it is this sodium that I extract from sea-water, and of which I compose my ingredients. I owe all to the ocean; it produces electricity, and electricity gives heat, light, motion, and, in a word, life to the Nautilus.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "13",
+   672
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "sodium",
+  "sulphate",
+  "electricity",
+  "chloride"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   107
+  ],
+  [
+   107,
+   216
+  ],
+  [
+   216,
+   385
+  ],
+  [
+   385,
+   450
+  ],
+  [
+   450,
+   541
+  ],
+  [
+   541,
+   672
+  ]
+ ],
+ "center": [
+  67,
+  107
+ ],
+ "quote": " You know what sea-water is composed of.",
+ "contrast": "“Professor,” said Captain Nemo, “my electricity is not everybody’s.",
+ "previous": 0.48869630694389343,
+ "link": 2240,
+ "similarity": 0.6934,
+ "note": "邻段对照。跨章 2240，共词 half, ocean, nemo, nautilus。",
+ "ask": "结合「sodium」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是尼摩船长对教授的直接陈述，意在唤起对方对海水化学成分的常识认知。他随后列举海水中的主要离子成分，强调氯化钠占比最大，从而引出自己提取钠作为能源原料的工艺。此句为后续论证提供基础，暗示尼摩依赖海水的天然成分。但原文未解释为何仅提取钠而不处理其他盐类，亦未说明如何从海水中高效分离钠。",
+ "anchor": "You know what sea-water is composed of.",
+ "offset": 68,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 265,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

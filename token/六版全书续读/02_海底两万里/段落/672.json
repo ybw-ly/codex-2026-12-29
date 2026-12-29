@@ -1,0 +1,56 @@
+{
+ "id": 672,
+ "text": "CAPTAIN NEMO, COMMANDER OF THE NAUTILUS.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "25",
+   40
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "commander",
+  "nemo",
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ]
+ ],
+ "center": [
+  0,
+  40
+ ],
+ "quote": "CAPTAIN NEMO, COMMANDER OF THE NAUTILUS.",
+ "contrast": "",
+ "previous": 0.5133345723152161,
+ "link": 2407,
+ "similarity": 0.7755,
+ "note": "邻段对照。跨章 2407，共词 nemo。",
+ "ask": "结合「commander」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语明示尼莫船长是鹦鹉螺号的指挥官，直接确立其身份与舰船的隶属关系。此称谓在文本中具有权威性，暗示其掌控力与神秘性。未说明其为何称“船长”而非“舰长”，也未解释“指挥官”是否为官方头衔或自封。此外，未交代“鹦鹉螺号”是否为真实舰船或虚构构造，其命名来源亦无从得知。",
+ "anchor": "CAPTAIN NEMO, COMMANDER OF THE NAUTILUS.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 130,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长",
+  "舰长",
+  "指挥官",
+  "鹦鹉螺号"
+ ]
+}

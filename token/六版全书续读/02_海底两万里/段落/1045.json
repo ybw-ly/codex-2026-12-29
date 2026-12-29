@@ -1,0 +1,58 @@
+{
+ "id": 1045,
+ "text": "“Well, sir! do you not see that the cannibal has commenced the attack?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "47",
+   71
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "cannibal",
+  "commenced",
+  "attack"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   71
+  ]
+ ],
+ "center": [
+  11,
+  71
+ ],
+ "quote": " do you not see that the cannibal has commenced the attack?”",
+ "contrast": "“Well, sir!",
+ "previous": 0.4927484691143036,
+ "link": 1746,
+ "similarity": 0.7141,
+ "note": "邻段对照。跨章 1746，向量相近，未命中共词。",
+ "ask": "结合「cannibal」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对听者发出的紧急质问，意在强调“食人者已开始进攻”，并试图唤醒对方的警觉。其结构为反问句，通过否定疑问形式加强语气，暗示听者应已察觉或应立即行动。短语“cannibal has commenced the attack”是核心信息，明确指出攻击已发生。但未说明攻击者身份、听者反应或环境背景，因此无法判断听者是否真的“看见”或是否具备应对能力。",
+ "anchor": "do you not see that the cannibal has commenced the attack?”",
+ "offset": 12,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 131,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "食人者已开始进攻",
+  "看见"
+ ]
+}

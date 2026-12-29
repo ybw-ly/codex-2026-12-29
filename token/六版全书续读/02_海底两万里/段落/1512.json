@@ -1,0 +1,62 @@
+{
+ "id": 1512,
+ "text": "At six o’clock the Nautilus, sometimes floating, sometimes immersed, passed some distance from Tor, situated at the end of the bay, the waters of which seemed tinted with red, an observation already made by Captain Nemo. Then night fell in the midst of a heavy silence, sometimes broken by the cries of the pelican and other night-birds, and the noise of the waves breaking upon the shore, chafing against the rocks, or the panting of some far-off steamer beating the waters of the gulf with its noisy paddles.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "50",
+   510
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "sometimes",
+  "tinted",
+  "paddles",
+  "panting"
+ ],
+ "spans": [
+  [
+   0,
+   220
+  ],
+  [
+   220,
+   465
+  ],
+  [
+   465,
+   510
+  ]
+ ],
+ "center": [
+  0,
+  220
+ ],
+ "quote": "At six o’clock the Nautilus, sometimes floating, sometimes immersed, passed some distance from Tor, situated at the end of the bay, the waters of which seemed tinted with red, an observation already made by Captain Nemo.",
+ "contrast": " Then night fell in the midst of a heavy silence, sometimes broken by the cries of the pelican and other night-birds, and the noise of the waves breaking upon the shore, chafing against the rocks, or the panting of some far-off steamer beating t",
+ "previous": 0.5711466073989868,
+ "link": 882,
+ "similarity": 0.8025,
+ "note": "邻段对照。跨章 882，共词 nautilus。",
+ "ask": "结合「sometimes」，观察者看不到什么？",
+ "interpretation": "六点时，鹦鹉螺号时而浮起，时而潜入水中，靠近托尔湾尽头。这一描写强调其机动性与隐蔽性，暗示其非自然航行状态，与前文“已由尼莫船长观察到的红水”形成空间与时间上的衔接。浮沉交替暗示其在浅水区或礁石附近活动，但未说明为何选择此时段靠近该地，亦未解释其潜行目的。",
+ "anchor": "At six o’clock the Nautilus, sometimes floating, sometimes immersed, p",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 232,
+  "total_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "已由尼莫船长观察到的红水"
+ ]
+}

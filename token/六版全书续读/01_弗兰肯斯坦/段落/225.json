@@ -1,0 +1,79 @@
+{
+ "id": 225,
+ "text": "I remained motionless. The thunder ceased; but the rain still continued, and the scene was enveloped in an impenetrable darkness. I revolved in my mind the events which I had until now sought to forget: the whole train of my progress towards the creation; the appearance of the work of my own hands alive at my bedside; its departure. Two years had now nearly elapsed since the night on which he first received life; and was this his first crime? Alas! I had turned loose into the world a depraved wretch, whose delight was in carnage and misery; had he not murdered my brother?",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "31",
+   578
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "depraved",
+  "enveloped",
+  "impenetrable",
+  "revolved"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ],
+  [
+   22,
+   129
+  ],
+  [
+   129,
+   334
+  ],
+  [
+   334,
+   446
+  ],
+  [
+   446,
+   452
+  ],
+  [
+   452,
+   578
+  ]
+ ],
+ "center": [
+  452,
+  578
+ ],
+ "quote": " I had turned loose into the world a depraved wretch, whose delight was in carnage and misery; had he not murdered my brother?",
+ "contrast": " The thunder ceased; but the rain still continued, and the scene was enveloped in an impenetrable darkness.",
+ "previous": 0.7483333945274353,
+ "link": 781,
+ "similarity": 0.7795,
+ "note": "延续上段，线索「but」。跨章 781，共词 sought。",
+ "ask": "结合「depraved」，转变之前的必要条件是什么？",
+ "interpretation": "作者回顾自己创造怪物后的悔恨，明确指出自己“放任”怪物进入世界，形容其为“堕落的恶徒”，并强调其“以残暴与痛苦为乐”。此短语直接关联前文“怪物诞生、离床、出走”的事件，构成作者道德自责的核心。但原文未解释“为何作者称其为‘堕落的恶徒’”，也未说明“其乐在残暴”是否基于怪物自身行为或作者主观投射。",
+ "anchor": "I had turned loose into the world a depraved wretch, whose delight was",
+ "offset": 453,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 244,
+  "total_tokens": 352,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "放任",
+  "堕落的恶徒",
+  "以残暴与痛苦为乐",
+  "怪物诞生、离床、出走",
+  "为何作者称其为‘堕落的恶徒",
+  "其乐在残暴"
+ ]
+}

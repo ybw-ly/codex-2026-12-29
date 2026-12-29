@@ -1,0 +1,52 @@
+{
+ "id": 225,
+ "text": "But the accursed animal swam too at the rate of 18½ miles.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "50",
+   58
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "accursed",
+  "swam",
+  "rate",
+  "animal"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "But the accursed animal swam too at the rate of 18½ miles.",
+ "contrast": "",
+ "previous": 0.6339073181152344,
+ "link": 1647,
+ "similarity": 0.6288,
+ "note": "邻段对照，线索「But」。跨章 1647，共词 rate, miles。",
+ "ask": "结合「accursed」，行动改变了谁的处境？",
+ "interpretation": "该句明示一只被斥责的动物也以每小时18.5英里的速度游泳，暗示其速度之快令人恼火。短语“accursed animal”带有贬义，与“swam too”形成对比，暗示此前已有其他动物被提及并可能速度较慢。未解决的问题是：为何作者用“accursed”形容该动物？是否因速度超预期或行为异常？",
+ "anchor": "But the accursed animal swam too at the rate of 18½ miles.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 136,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

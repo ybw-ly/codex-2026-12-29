@@ -1,0 +1,49 @@
+{
+ "id": 2094,
+ "text": "“We are blocked up, then?”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "64",
+   26
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "blocked"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“We are blocked up, then?”",
+ "contrast": "",
+ "previous": 0.5027822256088257,
+ "link": 221,
+ "similarity": 0.6714,
+ "note": "邻段对照。跨章 221，向量相近，未命中共词。",
+ "ask": "结合「blocked」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是对话中一方在确认当前处境是否已陷入僵局。其“then”一词暗示前文已提及某种阻碍或停滞状态，此处是对该状态的确认性追问。短语语气略带无奈或试探，暗示说话者预期对方会承认困境。但原文未说明前文具体指什么阻碍，也未交代双方角色或背景，因此无法判断“blocked up”是物理阻塞、情绪困境还是其他语境。",
+ "anchor": "“We are blocked up, then?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 115,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

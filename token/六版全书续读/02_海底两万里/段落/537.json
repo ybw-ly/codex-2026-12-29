@@ -1,0 +1,49 @@
+{
+ "id": 537,
+ "text": "“Exactly.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "16",
+   10
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "exactly"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ]
+ ],
+ "center": [
+  0,
+  10
+ ],
+ "quote": "“Exactly.”",
+ "contrast": "",
+ "previous": 0.39382243156433105,
+ "link": 1302,
+ "similarity": 0.8098,
+ "note": "邻段对照。跨章 1302，向量相近，未命中共词。",
+ "ask": "结合「exactly」，行动改变了谁的处境？",
+ "interpretation": "“Exactly.” 是一个确认性短语，用于强化前文观点，表明说话者认同对方或自己刚陈述的内容无误。它常出现在对话中作为回应，具有强调和收束作用。该短语本身无新信息，仅强化语境中的共识或立场。未解决的问题：它在何种语境下使用会改变语气或功能？是否总代表完全认同，还是可能隐含讽刺或无奈？",
+ "anchor": "“Exactly.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 106,
+  "total_tokens": 199,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

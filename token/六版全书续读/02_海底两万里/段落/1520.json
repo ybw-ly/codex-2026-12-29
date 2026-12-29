@@ -1,0 +1,62 @@
+{
+ "id": 1520,
+ "text": "“No, sir; and for that reason I am accustomed to go into the steersman s cage, and myself direct our course. And now if you will go down, M. Aronnax, the Nautilus is going under the waves, and will not return to the surface until we have passed through the Arabian Tunnel.”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "58",
+   273
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "arabian",
+  "steersman",
+  "direct",
+  "tunnel"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   140
+  ],
+  [
+   140,
+   273
+  ]
+ ],
+ "center": [
+  140,
+  273
+ ],
+ "quote": " Aronnax, the Nautilus is going under the waves, and will not return to the surface until we have passed through the Arabian Tunnel.”",
+ "contrast": " And now if you will go down, M.",
+ "previous": 0.39542415738105774,
+ "link": 1825,
+ "similarity": 0.7564,
+ "note": "邻段对照，线索「if」。跨章 1825，共词 aronnax。",
+ "ask": "结合「arabian」，行动改变了谁的处境？",
+ "interpretation": "Aronnax被要求下舱，因Nautilus号即将潜入水下，且在穿越阿拉伯隧道期间不会浮出水面。此语暗示潜艇正执行一项需隐蔽或持续潜航的任务，与前文“我亲自掌舵”形成行动延续性。潜行时间未明，隧道长度亦未说明，故无法判断其是否为预设路线或突发决定。原文未解释为何必须穿越该隧道，亦未说明潜行时长与安全机制。",
+ "anchor": "Aronnax, the Nautilus is going under the waves, and will not return to",
+ "offset": 141,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 185,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我亲自掌舵"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": 945,
+ "text": "And provided with a lentil, he lighted a fire of dead wood, that crackled joyously. During this time, Conseil and I chose the best fruits of the artocarpus. Some had not then attained a sufficient degree of maturity, and their thick skin covered a white but rather fibrous pulp. Others, the greater number yellow and gelatinous, waited only to be picked.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "28",
+   354
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "chose",
+  "gelatinous",
+  "picked",
+  "artocarpus"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   156
+  ],
+  [
+   156,
+   278
+  ],
+  [
+   278,
+   354
+  ]
+ ],
+ "center": [
+  83,
+  156
+ ],
+ "quote": " During this time, Conseil and I chose the best fruits of the artocarpus.",
+ "contrast": " Some had not then attained a sufficient degree of maturity, and their thick skin covered a white but rather fibrous pulp.",
+ "previous": 0.24293631315231323,
+ "link": 1990,
+ "similarity": 0.6703,
+ "note": "与上段关联较弱，线索「but」。跨章 1990，共词 conseil。",
+ "ask": "结合「chose」，观察者看不到什么？",
+ "interpretation": "在点燃干木火堆期间，康塞尔与我挑选了最优质的波罗蜜果实。此时火堆噼啪作响，环境适宜采摘，我们借此机会筛选成熟度最佳的果实。部分果实尚未成熟，果皮厚而果肉纤维质；多数已呈黄色、胶质状，仅待采摘。此段明示采摘行为与火堆点燃同步，暗示环境与时机的关联，但未说明为何火堆点燃与采摘存在此关联，亦未解释“最佳”果实的评判标准。",
+ "anchor": "During this time, Conseil and I chose the best fruits of the artocarpu",
+ "offset": 84,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 200,
+  "total_tokens": 314,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最佳"
+ ]
+}

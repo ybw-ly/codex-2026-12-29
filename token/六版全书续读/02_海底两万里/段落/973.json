@@ -1,0 +1,80 @@
+{
+ "id": 973,
+ "text": "About eleven o’clock in the morning, the first range of mountains that form the center of the island was traversed, and we had killed nothing. Hunger drove us on. The hunters had relied on the products of the chase, and they were wrong. Happily Conseil, to his great surprise, made a double shot and secured breakfast. He brought down a white pigeon and a wood-pigeon, which, cleverly plucked and suspended from a skewer, were roasted before a red fire of dead wood. While those interesting birds were cooking, Ned prepared the fruit of the artocarpus. Then the wood-pigeons were devoured to the bones, and declared excellent. The nutmeg, with which they are in the habit of stuffing their crops, flavors their flesh and renders it delicious eating.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "56",
+   749
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "wood",
+  "pigeon",
+  "relied",
+  "roasted"
+ ],
+ "spans": [
+  [
+   0,
+   142
+  ],
+  [
+   142,
+   162
+  ],
+  [
+   162,
+   236
+  ],
+  [
+   236,
+   318
+  ],
+  [
+   318,
+   466
+  ],
+  [
+   466,
+   552
+  ],
+  [
+   552,
+   626
+  ],
+  [
+   626,
+   749
+  ]
+ ],
+ "center": [
+  0,
+  142
+ ],
+ "quote": "About eleven o’clock in the morning, the first range of mountains that form the center of the island was traversed, and we had killed nothing.",
+ "contrast": " The nutmeg, with which they are in the habit of stuffing their crops, flavors their flesh and renders it delicious eating.",
+ "previous": 0.6686609983444214,
+ "link": 1841,
+ "similarity": 0.731,
+ "note": "延续上段。跨章 1841，向量相近，未命中共词。",
+ "ask": "结合「wood」，行动改变了谁的处境？",
+ "interpretation": "上午十一点左右，众人翻越了岛中央的第一道山脉，但尚未猎获任何食物。饥饿驱使他们继续前进。猎人们原本依赖狩猎成果，结果失败。幸运的是，康赛尔意外连射两枪，猎得白鸽与林鸽，经巧妙处理后以枯枝火烤熟。此时内德正准备面包果。鸽肉被吃尽，味道极佳，因其体内填满肉豆蔻，赋予肉质独特风味。未解问题：为何猎人此前未在山前设伏？",
+ "anchor": "About eleven o’clock in the morning, the first range of mountains that",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 281,
+  "total_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

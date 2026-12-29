@@ -1,0 +1,56 @@
+{
+ "id": 559,
+ "text": "“Begone! I do break my promise; never will I create another like yourself, equal in deformity and wickedness.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "11",
+   110
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "break",
+  "equal",
+  "begone",
+  "wickedness"
+ ],
+ "spans": [
+  [
+   0,
+   8
+  ],
+  [
+   8,
+   110
+  ]
+ ],
+ "center": [
+  8,
+  110
+ ],
+ "quote": " I do break my promise; never will I create another like yourself, equal in deformity and wickedness.”",
+ "contrast": "“Begone!",
+ "previous": 0.6231681704521179,
+ "link": 311,
+ "similarity": 0.7498,
+ "note": "邻段对照。跨章 311，共词 begone, will。",
+ "ask": "结合「break」，转变之前的必要条件是什么？",
+ "interpretation": "这句话是说话者对先前承诺的明确背弃，强调其不再制造与对方相似的生物，无论在形态还是邪恶程度上。短语“never will I create another”构成核心否定，与“equal in deformity and wickedness”形成因果关联——前者是决心，后者是对象特征。未解决的问题：为何说话者此刻才决定背弃承诺？是否因对方行为触发？",
+ "anchor": "I do break my promise; never will I create another like yourself, equa",
+ "offset": 9,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 143,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

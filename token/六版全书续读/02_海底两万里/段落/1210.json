@@ -1,0 +1,71 @@
+{
+ "id": 1210,
+ "text": "The grave was then filled in with the rubbish taken from the ground, which formed a slight mound. When this was done, Captain Nemo and his men rose; then, approaching the grave, they knelt again, and all extended their hands in sign of a last adieu. Then the funeral procession returned to the Nautilus, passing under the arches of the forest, in the midst of thickets, along the coral bushes, and still on the ascent. At last the fires on board appeared, and their luminous track guided us to the Nautilus. At one o’clock we had returned.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "58",
+   539
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "grave",
+  "knelt",
+  "funeral",
+  "procession"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ],
+  [
+   97,
+   249
+  ],
+  [
+   249,
+   418
+  ],
+  [
+   418,
+   507
+  ],
+  [
+   507,
+   539
+  ]
+ ],
+ "center": [
+  418,
+  507
+ ],
+ "quote": " At last the fires on board appeared, and their luminous track guided us to the Nautilus.",
+ "contrast": "The grave was then filled in with the rubbish taken from the ground, which formed a slight mound.",
+ "previous": 0.7842444181442261,
+ "link": 1845,
+ "similarity": 0.8079,
+ "note": "延续上段。跨章 1845，共词 last, luminous, appeared, board。",
+ "ask": "结合「grave」，转变之前的必要条件是什么？",
+ "interpretation": "当众人完成葬礼后返回时，远处的船舰灯火终于显现，其明亮轨迹成为引导路径。这说明Nautilus在森林中仍处于上坡位置，且灯火在黑暗中具有显著指引作用。此句强调视觉引导与环境黑暗的对比，但未说明为何灯火在“最后”才出现，也未解释为何“我们”在返回途中才看到它，暗示观察者位置与船舰距离的动态变化尚未明确。",
+ "anchor": "At last the fires on board appeared, and their luminous track guided u",
+ "offset": 419,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 238,
+  "total_tokens": 337,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最后",
+  "我们"
+ ]
+}

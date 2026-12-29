@@ -1,0 +1,7 @@
+Python 静态检查通过 · 未执行代码，未验证模块可用性
+共 23 行
+显式引用  无
+顶层定义
+行 1  def serial(n, setup=3, press=2)
+行 4  def alternate(n, setup=3, press=2)
+行 7  def compare(n, workers=2)

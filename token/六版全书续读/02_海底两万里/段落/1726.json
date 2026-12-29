@@ -1,0 +1,59 @@
+{
+ "id": 1726,
+ "text": "Captain Nemo stopped. I admit I could not yet see why this history should interest me.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "50",
+   86
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "interest",
+  "history",
+  "admit",
+  "stopped"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   86
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "Captain Nemo stopped.",
+ "contrast": " I admit I could not yet see why this history should interest me.",
+ "previous": 0.35940617322921753,
+ "link": 2054,
+ "similarity": 0.7281,
+ "note": "与上段关联较弱，线索「yet」。跨章 2054，共词 nemo。",
+ "ask": "结合「interest」，动机来自自述还是旁观推断？",
+ "interpretation": "“Captain Nemo stopped”是明示动作，表明角色突然中断前行或对话，暗示其行为具有目的性或情绪转折。此句与后文“我承认尚不知为何这段历史吸引我”形成对照，暗示Nemo的停顿可能与他即将揭示的历史相关。但原文未说明他为何停顿，也未解释“这段历史”具体指什么，因此读者无法判断其行为动机或历史内容的性质。",
+ "anchor": "Captain Nemo stopped.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 124,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我承认尚不知为何这段历史吸引我",
+  "这段历史"
+ ]
+}

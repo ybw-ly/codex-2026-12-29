@@ -1,0 +1,49 @@
+{
+ "id": 654,
+ "text": "GENEVA, MAY 18TH, 17—",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "20",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "geneva"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "GENEVA, MAY 18TH, 17—",
+ "contrast": "",
+ "previous": 0.2584916353225708,
+ "link": 209,
+ "similarity": 0.8809,
+ "note": "与上段关联较弱。跨章 209，共词 geneva。",
+ "ask": "结合「geneva」，行动改变了谁的处境？",
+ "interpretation": "该短语为日期与地点标识，明示事件发生于17年5月18日的日内瓦。其格式“GENEVA, MAY 18TH, 17—”暗示年份缺失个位数，可能为1787或1797等，但未明确。此标识常用于正式文件或通信，表明事件的时空坐标。未解决的问题是：为何年份仅写“17”，是否为笔误或特定纪年习惯？",
+ "anchor": "GENEVA, MAY 18TH, 17—",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 129,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": 231,
+ "text": "They heaved the log a second time.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "56",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "heaved",
+  "second",
+  "time"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "They heaved the log a second time.",
+ "contrast": "",
+ "previous": 0.529664933681488,
+ "link": 1348,
+ "similarity": 0.617,
+ "note": "邻段对照。跨章 1348，向量相近，未命中共词。",
+ "ask": "结合「heaved」，行动改变了谁的处境？",
+ "interpretation": "“他们第二次将原木抬起来”表明此前已进行过一次抬举动作，暗示动作具有重复性与持续性，可能用于搬运或加工。短语中的“a second time”强调动作的累积，暗示前一次未完成或需继续。未说明抬举的力度、目的或结果，也未交代参与者状态，因此无法判断是否成功或是否疲惫。原文未解释为何需重复抬举，亦未说明原木状态或环境限制。",
+ "anchor": "They heaved the log a second time.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 118,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们第二次将原木抬起来"
+ ]
+}

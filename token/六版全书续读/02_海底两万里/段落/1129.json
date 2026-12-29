@@ -1,0 +1,74 @@
+{
+ "id": 1129,
+ "text": "I turned round. Captain Nemo was before me, but I did not know him. His face was transfigured. His eyes flashed sullenly; his teeth were set; his stiff body, clinched fists, and head shrunk between his shoulders, betrayed the violent agitation that pervaded his whole frame. He did not move. My glass, fallen from his hands, had rolled at his feet.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "24",
+   348
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "flashed",
+  "stiff",
+  "pervaded",
+  "betrayed"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   67
+  ],
+  [
+   67,
+   94
+  ],
+  [
+   94,
+   274
+  ],
+  [
+   274,
+   291
+  ],
+  [
+   291,
+   348
+  ]
+ ],
+ "center": [
+  67,
+  94
+ ],
+ "quote": " His face was transfigured.",
+ "contrast": " Captain Nemo was before me, but I did not know him.",
+ "previous": 0.5683431625366211,
+ "link": 2322,
+ "similarity": 0.8087,
+ "note": "邻段对照，线索「but」。跨章 2322，共词 shoulders, face, body, know。",
+ "ask": "结合「flashed」，行动改变了谁的处境？",
+ "interpretation": "“His face was transfigured”表明尼莫船长的面容发生了剧烈变化，暗示其情绪或状态的突变。结合后文“眼睛闪烁着阴郁光芒、牙齿紧咬、身体僵硬”等细节，可知这是一种因强烈情绪引发的生理与心理外显。该短语与肢体动作共同构成对内心激荡的具象化描写。但原文未解释“transfigured”具体指面部肌肉扭曲、表情失控，还是精神状态异化，这一语义模糊点尚未解决。",
+ "anchor": "His face was transfigured.",
+ "offset": 68,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 190,
+  "total_tokens": 304,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "眼睛闪烁着阴郁光芒、牙齿紧咬、身体僵硬"
+ ]
+}

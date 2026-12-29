@@ -1,0 +1,63 @@
+{
+ "id": 770,
+ "text": "“Yet I cannot ask you to renounce your country and friends to fulfil this task; and now that you are returning to England you will have little chance of meeting with him. But the consideration of these points, and the well balancing of what you may esteem your duties, I leave to you; my judgment and ideas are already disturbed by the near approach of death. I dare not ask you to do what I think right, for I may still be misled by passion.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "66",
+   442
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "esteem",
+  "meeting",
+  "consideration",
+  "judgment"
+ ],
+ "spans": [
+  [
+   0,
+   170
+  ],
+  [
+   170,
+   359
+  ],
+  [
+   359,
+   442
+  ]
+ ],
+ "center": [
+  0,
+  170
+ ],
+ "quote": "“Yet I cannot ask you to renounce your country and friends to fulfil this task; and now that you are returning to England you will have little chance of meeting with him.",
+ "contrast": " But the consideration of these points, and the well balancing of what you may esteem your duties, I leave to you; my judgment and ideas are already disturbed by the near approach of death.",
+ "previous": 0.6914048790931702,
+ "link": 508,
+ "similarity": 0.7299,
+ "note": "延续上段，线索「Yet」。跨章 508，共词 task, england, country。",
+ "ask": "结合「esteem」，动机来自自述还是旁观推断？",
+ "interpretation": "作者承认无法要求对方为完成任务而放弃国家与朋友，表明任务虽重要，但不以牺牲个人根基为代价。此句与后文“你返回英格兰后难再遇他”形成逻辑递进：任务难度高，但代价不可接受。作者将抉择权交予对方，暗示其判断力高于己。未解决的问题：作者为何在临终前仍坚持让对方承担此任务？这是否违背其“不敢强求”的立场？",
+ "anchor": "“Yet I cannot ask you to renounce your country and friends to fulfil t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 211,
+  "total_tokens": 313,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你返回英格兰后难再遇他",
+  "不敢强求"
+ ]
+}

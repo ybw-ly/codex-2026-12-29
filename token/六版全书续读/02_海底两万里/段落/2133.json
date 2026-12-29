@@ -1,0 +1,55 @@
+{
+ "id": 2133,
+ "text": "“We shall succeed,” I said to the captain, after having anxiously watched the result of the operation.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "38",
+   102
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "succeed",
+  "anxiously",
+  "operation",
+  "result"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "“We shall succeed,” I said to the captain, after having anxiously watched the result of the operation.",
+ "contrast": "",
+ "previous": 0.4400809705257416,
+ "link": 1944,
+ "similarity": 0.6377,
+ "note": "邻段对照。跨章 1944，向量相近，未命中共词。",
+ "ask": "结合「succeed」，转变之前的必要条件是什么？",
+ "interpretation": "这句话表明说话者在紧张观察操作结果后，仍对成功抱有坚定信心。其“anxiously watched”暗示过程充满不确定性，但“we shall succeed”构成心理转折，体现乐观信念。该短语与后文“after having...”的时态结构形成因果逻辑：焦虑观察是前提，信心宣言是结果。未解决的问题：为何在焦虑中仍能如此笃定？是否基于先前经验或外部信息？",
+ "anchor": "“We shall succeed,” I said to the captain, after having anxiously watc",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 137,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "we shall succeed",
+  "after having..."
+ ]
+}

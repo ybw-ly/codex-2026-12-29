@@ -1,0 +1,60 @@
+{
+ "id": 471,
+ "text": "The breakfast consisted of a certain number of dishes, the contents of which were furnished by the sea alone; and I was ignorant of the nature and mode of preparation of some of them. I acknowledged that they were good, but they had a peculiar flavor, which I easily became accustomed to. These different aliments appeared to me to be rich in phosphorus, and I thought they must have a marine origin.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "61",
+   400
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "mode",
+  "aliments",
+  "contents",
+  "consisted"
+ ],
+ "spans": [
+  [
+   0,
+   183
+  ],
+  [
+   183,
+   288
+  ],
+  [
+   288,
+   400
+  ]
+ ],
+ "center": [
+  0,
+  183
+ ],
+ "quote": "The breakfast consisted of a certain number of dishes, the contents of which were furnished by the sea alone; and I was ignorant of the nature and mode of preparation of some of them.",
+ "contrast": " I acknowledged that they were good, but they had a peculiar flavor, which I easily became accustomed to.",
+ "previous": 0.44906818866729736,
+ "link": 689,
+ "similarity": 0.7004,
+ "note": "邻段对照，线索「but」。跨章 689，共词 consisted, different。",
+ "ask": "结合「mode」，观察者看不到什么？",
+ "interpretation": "早餐包含若干道菜，其食材全部来自海洋，作者对部分菜品的制作方式并不了解。他承认味道不错，但因特殊风味很快适应。他推测这些食物富含磷，应源自海洋。此处“the contents of”明确指菜品所含物质，与“furnished by the sea alone”形成因果关系，强调食材来源单一。未解决的问题：作者如何仅凭口感和磷含量推断海洋来源？此推论是否基于观察或主观联想？",
+ "anchor": "The breakfast consisted of a certain number of dishes, the contents of",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 195,
+  "total_tokens": 299,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

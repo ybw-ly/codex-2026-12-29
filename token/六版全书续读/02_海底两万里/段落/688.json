@@ -1,0 +1,66 @@
+{
+ "id": 688,
+ "text": "“M. Aronnax,” said the captain, “pray share my breakfast without ceremony, we will chat as we eat. For though I promised you a walk in the forest, I did not undertake to find hotels there. So breakfast as a man who will most likely not have his dinner till very late.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "41",
+   268
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "breakfast",
+  "pray",
+  "promised",
+  "undertake"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   98
+  ],
+  [
+   98,
+   188
+  ],
+  [
+   188,
+   268
+  ]
+ ],
+ "center": [
+  3,
+  98
+ ],
+ "quote": " Aronnax,” said the captain, “pray share my breakfast without ceremony, we will chat as we eat.",
+ "contrast": " For though I promised you a walk in the forest, I did not undertake to find hotels there.",
+ "previous": 0.5620686411857605,
+ "link": 465,
+ "similarity": 0.8197,
+ "note": "邻段对照。跨章 465，共词 breakfast, aronnax。",
+ "ask": "结合「breakfast」，行动改变了谁的处境？",
+ "interpretation": "船长邀请阿龙纳斯共享早餐，语气随意且带点幽默，暗示他不拘礼节，也暗含对阿龙纳斯的亲近与信任。此语承接前文“虽承诺带您森林散步，却未承诺提供住宿”，说明船长以早餐替代晚餐的安排，是现实妥协。但未解释为何早餐如此重要，或为何阿龙纳斯会接受此安排，仍存疑。",
+ "anchor": "Aronnax,” said the captain, “pray share my breakfast without ceremony,",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 180,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "虽承诺带您森林散步，却未承诺提供住宿"
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": 1940,
+ "text": "About eight o’clock on the morning of the 16th of March, the Nautilus, following the fifty-fifth meridian, cut the antarctic polar circle. Ice surrounded us on all sides, and closed the horizon. But Captain Nemo went from one opening to another, still going higher. I cannot express my astonishment at the beauties of these new regions. The ice took most surprising forms. Here the grouping formed an Oriental town, with innumerable mosques and minarets, there a fallen city thrown to the earth, as it were, by some convulsion of nature. The whole aspect was constantly changed by the oblique rays of the sun, or lost in the grayish fog amid hurricanes of snow. Detonations and falls were heard on all sides, great overthrows of icebergs, which altered the whole landscape like a diorama. Often seeing no exit, I thought we were definitively prisoners; but instinct guiding him at the slightest indication, Captain Nemo would discover a new pass. He was never mistaken when he saw the thin threads of bluish water trickling along the ice-fields; and I had no doubt that he had already ventured into the midst of these antarctic seas before. On the 16th of March, however, the ice-fields absolutely blocked our road. It was not the iceberg itself, as yet, but vast fields cemented by the cold. But this obstacle could not stop Captain Nemo: he hurled himself against it with frightful violence. The Nautilus entered the brittle mass like a wedge, and split it with frightful crackings. It was the battering-ram of the ancients hurled by infinite strength. The ice, thrown high in the air, fell like hail around us. By its own power of impulsion our apparatus made a canal for itself; sometimes carried away by its own impetus, it lodged on the ice-field, crushing it with its weight, and sometimes buried beneath it, dividing it by a simple pitching movement, producing large rents in it. Violent gales assailed us at this time, accompanied by thick fogs, through which, from one end of the platform to the other, we could see nothing. The wind blew sharply from all points of the compass, and the snow lay in such hard heaps that we had to break it with blows of a pickaxe. The temperature was always at five degrees below zero; every outward part of the Nautilus was covered with ice. A rigged vessel could never have worked its way there, for all the rigging would have been entangled in the blocked-up gorges. A vessel without sails, with electricity for its motive-power, and wanting no coal, could alone brave such high latitudes. At length, on the 18th of March, after many useless assaults, the Nautilus was positively blocked. It was no longer either streams, packs, or ice-fields, but an interminable and immovable barrier, formed by mountains soldered together.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "5",
+   2771
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "fields",
+  "blocked",
+  "snow",
+  "hurled"
+ ],
+ "spans": [
+  [
+   0,
+   138
+  ],
+  [
+   138,
+   194
+  ],
+  [
+   194,
+   265
+  ],
+  [
+   265,
+   336
+  ],
+  [
+   336,
+   372
+  ],
+  [
+   372,
+   537
+  ],
+  [
+   537,
+   661
+  ],
+  [
+   661,
+   788
+  ],
+  [
+   788,
+   946
+  ],
+  [
+   946,
+   1140
+  ],
+  [
+   1140,
+   1215
+  ],
+  [
+   1215,
+   1292
+  ],
+  [
+   1292,
+   1393
+  ],
+  [
+   1393,
+   1484
+  ],
+  [
+   1484,
+   1554
+  ],
+  [
+   1554,
+   1613
+  ],
+  [
+   1613,
+   1858
+  ],
+  [
+   1858,
+   1887
+  ],
+  [
+   1887,
+   2034
+  ],
+  [
+   2034,
+   2173
+  ],
+  [
+   2173,
+   2285
+  ],
+  [
+   2285,
+   2412
+  ],
+  [
+   2412,
+   2535
+  ],
+  [
+   2535,
+   2634
+  ],
+  [
+   2634,
+   2771
+  ]
+ ],
+ "center": [
+  0,
+  138
+ ],
+ "quote": "About eight o’clock on the morning of the 16th of March, the Nautilus, following the fifty-fifth meridian, cut the antarctic polar circle.",
+ "contrast": " But Captain Nemo went from one opening to another, still going higher.",
+ "previous": 0.8486080169677734,
+ "link": 2033,
+ "similarity": 0.8623,
+ "note": "延续上段，线索「But」。跨章 2033，共词 fields, march, antarctic, thrown。",
+ "ask": "结合「fields」，观察者看不到什么？",
+ "interpretation": "约八点，三月十六日清晨，鹦鹉螺号沿五十五度经线穿越南极圈。此时冰原四围，天际无垠，但尼莫船长仍不断寻找冰隙，向上攀升。此句为事件起点，确立时间、地点与行动方向，为后文冰原探险与船体破冰提供时空锚点。船长凭借直觉与经验突破障碍，暗示其对南极地貌的熟悉。未解问题：为何选择此特定经线与时刻穿越？是否与预设路线或科学观测有关？",
+ "anchor": "About eight o’clock on the morning of the 16th of March, the Nautilus,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 738,
+  "total_tokens": 860,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": 1824,
+ "text": "“And we shall see your companions at work?”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "27",
+   43
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "work",
+  "companions"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "“And we shall see your companions at work?”",
+ "contrast": "",
+ "previous": 0.3479687571525574,
+ "link": 828,
+ "similarity": 0.6578,
+ "note": "与上段关联较弱。跨章 828，向量相近，未命中共词。",
+ "ask": "结合「work」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者对对方“同伴正在工作”的状态表示关注，带有观察或监督意味。其结构为疑问句，暗示说话者期待看到对方团队的实际运作，可能隐含对效率或合规性的审视。短语中的“companions”指代工作伙伴或下属，而“at work”强调当前状态。未明确说明提问者身份或目的，但可推测其与被问者存在某种监督或协作关系。原文未解释为何特别关注“同伴”而非“自己”，也未说明“工作”是否指特定任务。",
+ "anchor": "“And we shall see your companions at work?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 119,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "同伴正在工作",
+  "同伴",
+  "自己",
+  "工作"
+ ]
+}

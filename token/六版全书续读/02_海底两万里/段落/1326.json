@@ -1,0 +1,66 @@
+{
+ "id": 1326,
+ "text": "We were silent. What was Captain Nemo thinking of? Perhaps of the land he was approaching, and which he found too near to him, contrary to the Canadian’s opinion, who thought it too far off. As to Conseil, he was merely there from curiosity.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "16",
+   241
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "merely",
+  "curiosity",
+  "approaching",
+  "silent"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   50
+  ],
+  [
+   50,
+   190
+  ],
+  [
+   190,
+   241
+  ]
+ ],
+ "center": [
+  15,
+  50
+ ],
+ "quote": " What was Captain Nemo thinking of?",
+ "contrast": " Perhaps of the land he was approaching, and which he found too near to him, contrary to the Canadian’s opinion, who thought it too far off.",
+ "previous": 0.525964617729187,
+ "link": 2287,
+ "similarity": 0.7787,
+ "note": "邻段对照。跨章 2287，共词 canadian, land, nemo。",
+ "ask": "结合「merely」，动机来自自述还是旁观推断？",
+ "interpretation": "“what was Captain Nemo thinking of?” 是对角色内心活动的直接设问，暗示其行为动机未明。前文提到他沉默，且与加拿大人对陆地距离的分歧形成对比，说明他可能有独立判断。Conseil的被动态度则凸显Nemo的主导性。该短语未解答他是否因危险、怀旧或战略而沉默，仅点出其思维状态，留下动机未明的具体问题。",
+ "anchor": "What was Captain Nemo thinking of?",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 163,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what was Captain Nemo thinking of?"
+ ]
+}

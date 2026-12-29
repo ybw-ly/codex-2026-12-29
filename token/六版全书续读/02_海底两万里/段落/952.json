@@ -1,0 +1,57 @@
+{
+ "id": 952,
+ "text": "“What time is it now?” asked the Canadian.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "35",
+   42
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "asked",
+  "time",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ],
+  [
+   22,
+   42
+  ]
+ ],
+ "center": [
+  22,
+  42
+ ],
+ "quote": " asked the Canadian.",
+ "contrast": "“What time is it now?”",
+ "previous": 0.20768313109874725,
+ "link": 2198,
+ "similarity": 0.8038,
+ "note": "与上段关联较弱。跨章 2198，共词 asked, canadian。",
+ "ask": "结合「asked」，答复改变了先前哪项要求？",
+ "interpretation": "“asked the Canadian”表明说话者是加拿大人，且他正在发问，动作具有主动性。此短语与前文“what time is it now?”构成完整疑问句，显示提问者身份和行为。明示的是提问者的国籍与动作，未明示的是他为何在此时提问，是否与上下文事件相关，或是否有隐藏动机。该短语未解释提问的背景或目的，仅陈述事实。",
+ "anchor": "asked the Canadian.",
+ "offset": 23,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 115,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what time is it now?"
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": 2355,
+ "text": "THE PANELS HAD CLOSED on this dreadful vision, but light had not returned to the saloon: all was silence and darkness within the Nautilus. At wonderful speed, a hundred feet beneath the water, it was leaving this desolate spot. Whither was it going? To the north or south? Where was the man flying to after such dreadful retaliation? I had returned to my room, where Ned and Conseil had remained silent enough. I felt an insurmountable horror for Captain Nemo. Whatever he had suffered at the hands of these men, he had no right to punish thus. He had made me, if not an accomplice, at least a witness of his vengeance. At eleven the electric light reappeared. I passed into the saloon. It was deserted. I consulted the different instruments. The Nautilus was flying northward at the rate of twenty-five miles an hour, now on the surface, and now thirty feet below it. On taking the bearings by the chart, I saw that we were passing the mouth of the Manche, and that our course was hurrying us toward the northern seas at a frightful speed. That night we had crossed two hundred leagues of the Atlantic. The shadows fell, and the sea was covered with darkness until the rising of the moon. I went to my room, but could not sleep. I was troubled with a dreadful nightmare. The horrible scene of destruction was continually before my eyes. From that day, who could tell into what part of the North Atlantic basin the Nautilus would take us? Still with unaccountable speed, still in the midst of these northern fogs, would it touch at Spitzbergen, or on the shores of Nova Zembla? Should we explore those unknown seas, the White Sea, the Sea of Kara, the Gulf of Obi, the Archipelago of Liarrov, and the unknown coast of Asia? I could not say. I could no longer judge of the time that was passing. The clocks had been stopped on board. It seemed, as in polar countries, that night and day no longer followed their regular course. I felt myself being drawn into that strange region where the foundered imagination of Edgar Poe roamed at will. Like the fabulous Gordon Pym, at every moment I expected to see “that veiled human figure, of larger proportions than those of any inhabitant of the earth, thrown across the cataract which defends the approach to the pole.” I estimated (though perhaps I may be mistaken)—I estimated this adventurous course of the Nautilus to have lasted fifteen or twenty days. And I know not how much longer it might have lasted, had it not been for the catastrophe which ended this voyage. Of Captain Nemo I saw nothing whatever now, nor of his second. Not a man of the crew was visible for an instant. The Nautilus was almost incessantly underwater. When we came to the surface to renew the air, the panels opened and shut mechanically. There were no more marks on the planisphere. I knew not where we were. And the Canadian, too, his strength and patience at an end, appeared no more. Conseil could not draw a word from him, and fearing that, in a dreadful fit of madness, he might kill himself, watched him with constant devotion. One morning (what date it was I could not say), I had fallen into a heavy sleep toward the early hours, a sleep both painful and unhealthy, when I suddenly awoke. Ned Land was leaning over me, saying in a low voice, “We are going to fly.”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "3",
+   3297
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "dreadful",
+  "lasted",
+  "flying",
+  "estimated"
+ ],
+ "spans": [
+  [
+   0,
+   138
+  ],
+  [
+   138,
+   227
+  ],
+  [
+   227,
+   249
+  ],
+  [
+   249,
+   272
+  ],
+  [
+   272,
+   333
+  ],
+  [
+   333,
+   410
+  ],
+  [
+   410,
+   460
+  ],
+  [
+   460,
+   544
+  ],
+  [
+   544,
+   619
+  ],
+  [
+   619,
+   660
+  ],
+  [
+   660,
+   686
+  ],
+  [
+   686,
+   703
+  ],
+  [
+   703,
+   742
+  ],
+  [
+   742,
+   868
+  ],
+  [
+   868,
+   1040
+  ],
+  [
+   1040,
+   1103
+  ],
+  [
+   1103,
+   1189
+  ],
+  [
+   1189,
+   1229
+  ],
+  [
+   1229,
+   1271
+  ],
+  [
+   1271,
+   1337
+  ],
+  [
+   1337,
+   1438
+  ],
+  [
+   1438,
+   1577
+  ],
+  [
+   1577,
+   1723
+  ],
+  [
+   1723,
+   1740
+  ],
+  [
+   1740,
+   1794
+  ],
+  [
+   1794,
+   1832
+  ],
+  [
+   1832,
+   1926
+  ],
+  [
+   1926,
+   2038
+  ],
+  [
+   2038,
+   2283
+  ],
+  [
+   2283,
+   2400
+  ],
+  [
+   2400,
+   2514
+  ],
+  [
+   2514,
+   2577
+  ],
+  [
+   2577,
+   2627
+  ],
+  [
+   2627,
+   2675
+  ],
+  [
+   2675,
+   2762
+  ],
+  [
+   2762,
+   2807
+  ],
+  [
+   2807,
+   2833
+  ],
+  [
+   2833,
+   2911
+  ],
+  [
+   2911,
+   3058
+  ],
+  [
+   3058,
+   3221
+  ],
+  [
+   3221,
+   3297
+  ]
+ ],
+ "center": [
+  2627,
+  2675
+ ],
+ "quote": " The Nautilus was almost incessantly underwater.",
+ "contrast": "THE PANELS HAD CLOSED on this dreadful vision, but light had not returned to the saloon: all was silence and darkness within the Nautilus.",
+ "previous": 0.6397942304611206,
+ "link": 1804,
+ "similarity": 0.9135,
+ "note": "邻段对照，线索「but」。跨章 1804，共词 sleep, longer, panels, darkness。",
+ "ask": "结合「dreadful」，动机来自自述还是旁观推断？",
+ "interpretation": "“几乎始终在水下”表明鹦鹉螺号航行模式高度隐蔽，频繁潜行以规避外界观察或维持行动秘密。此状态与前文“高速北行”“穿越大西洋”形成矛盾：若持续潜航，如何维持如此速度？同时，船员沉默、仪器失灵、时间停滞等细节强化了环境的失控感。未解问题：为何选择潜航而非浮出水面？是否因敌踪或导航失效？此短语未解释潜行与速度的物理兼容性，亦未说明为何“无人可见”却仍能高速移动。",
+ "anchor": "The Nautilus was almost incessantly underwater.",
+ "offset": 2628,
+ "usage": {
+  "completion_tokens": 128,
+  "prompt_tokens": 842,
+  "total_tokens": 970,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几乎始终在水下",
+  "高速北行",
+  "穿越大西洋",
+  "无人可见"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 189,
+ "text": "On the captain’s face, generally so impassive, was an expression of unaccountable astonishment.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "14",
+   95
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "astonishment",
+  "unaccountable",
+  "impassive",
+  "expression"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "On the captain’s face, generally so impassive, was an expression of unaccountable astonishment.",
+ "contrast": "",
+ "previous": 0.5618933439254761,
+ "link": 1369,
+ "similarity": 0.6658,
+ "note": "邻段对照。跨章 1369，向量相近，未命中共词。",
+ "ask": "结合「astonishment」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述船长平日冷静的表情此刻突变为难以解释的惊愕，强调其性格与当下情绪的强烈反差。\"On the captain’s face, generally so impassive\" 明示其常态，与后文“was an expression of un”形成对比，凸显异常性。但“unaccountable astonishment”具体原因未明，原文未解释触发惊愕的事件或背景，仅呈现情绪反应，留下悬念。",
+ "anchor": "On the captain’s face, generally so impassive, was an expression of un",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 137,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

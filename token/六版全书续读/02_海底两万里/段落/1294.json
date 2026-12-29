@@ -1,0 +1,78 @@
+{
+ "id": 1294,
+ "text": "“Not only according to their size,” I answered, “but also according to their shape, their water (that is, their color), and their luster; that is, that bright and diapered sparkle which make them so charming to the eye. The most beautiful are called virgin pearls or paragons. They are formed alone in the tissue of the mollusk, are white, often opaque, and sometimes have the transparency of an opal; they are generally round or oval. The round are made into bracelets, the oval into pendants; and, being more precious, are sold singly. Those adhering to the shell of the oyster are more irregular in shape, and are sold by weight. Lastly, in a lower order are classed those small pearls known under the name of seed-pearls; they are sold by measure, and are especially used in embroidery for church ornaments.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "45",
+   812
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "sold",
+  "pearls",
+  "oval",
+  "shape"
+ ],
+ "spans": [
+  [
+   0,
+   219
+  ],
+  [
+   219,
+   276
+  ],
+  [
+   276,
+   435
+  ],
+  [
+   435,
+   537
+  ],
+  [
+   537,
+   632
+  ],
+  [
+   632,
+   812
+  ]
+ ],
+ "center": [
+  632,
+  812
+ ],
+ "quote": " Lastly, in a lower order are classed those small pearls known under the name of seed-pearls; they are sold by measure, and are especially used in embroidery for church ornaments.”",
+ "contrast": "“Not only according to their size,” I answered, “but also according to their shape, their water (that is, their color), and their luster; that is, that bright and diapered sparkle which make them so charming to the eye.",
+ "previous": 0.5517672300338745,
+ "link": 511,
+ "similarity": 0.7082,
+ "note": "邻段对照，线索「but」。跨章 511，共词 sold, pearls, lastly。",
+ "ask": "结合「sold」，观察者看不到什么？",
+ "interpretation": "该短语引出珍珠分类的最后层级，即“种子珍珠”，其因尺寸小、形态不规则而被归入低阶。作者明确指出它们按“量”而非“颗”销售，用途限定于宗教刺绣，暗示其经济价值与工艺用途的差异。此分类与前文“圆珠”“壳附珠”形成等级对比，但未解释为何“种子珍珠”在形成机制或文化价值上被如此定位，亦未说明其“低阶”是否仅限于市场价值。",
+ "anchor": "Lastly, in a lower order are classed those small pearls known under th",
+ "offset": 633,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 296,
+  "total_tokens": 411,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "种子珍珠",
+  "圆珠",
+  "壳附珠",
+  "种子珍珠",
+  "低阶"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 452,
+ "text": "“Sir,” I replied, beginning to get angry in spite of myself, “you abuse your situation toward us; it is cruelty.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "42",
+   113
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "angry",
+  "abuse",
+  "cruelty",
+  "beginning"
+ ],
+ "spans": [
+  [
+   0,
+   113
+  ]
+ ],
+ "center": [
+  0,
+  113
+ ],
+ "quote": "“Sir,” I replied, beginning to get angry in spite of myself, “you abuse your situation toward us; it is cruelty.”",
+ "contrast": "",
+ "previous": 0.4663597345352173,
+ "link": 1052,
+ "similarity": 0.6611,
+ "note": "邻段对照。跨章 1052，向量相近，未命中共词。",
+ "ask": "结合「angry」，答复改变了先前哪项要求？",
+ "interpretation": "我以“Sir”开头回应，表明对方身份，但“beginning to get angry in spite of myself”揭示情绪失控的矛盾心理——虽试图克制，实则已怒不可遏。“you abuse your situation toward us”直指对方利用权力压迫我方，是道德批判的核心。此句明示情绪与指控的关联，但未说明“abuse”具体指何种行为，亦未解释“situation”的权力结构如何构成压迫。",
+ "anchor": "“Sir,” I replied, beginning to get angry in spite of myself, “you abus",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 146,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

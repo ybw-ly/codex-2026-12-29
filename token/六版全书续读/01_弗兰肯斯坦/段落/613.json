@@ -1,0 +1,65 @@
+{
+ "id": 613,
+ "text": "“Nothing indeed could be more unfortunate and agonising than the strange chances that have lately occurred. You were thrown, by some surprising accident, on this shore renowned for its hospitality, seized immediately, and charged with murder. The first sight that was presented to your eyes was the body of your friend, murdered in so unaccountable a manner, and placed, as it were, by some fiend across your path.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "27",
+   415
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "agonising",
+  "surprising",
+  "lately",
+  "charged"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   242
+  ],
+  [
+   242,
+   415
+  ]
+ ],
+ "center": [
+  242,
+  415
+ ],
+ "quote": " The first sight that was presented to your eyes was the body of your friend, murdered in so unaccountable a manner, and placed, as it were, by some fiend across your path.”",
+ "contrast": "“Nothing indeed could be more unfortunate and agonising than the strange chances that have lately occurred.",
+ "previous": 0.5866644382476807,
+ "link": 289,
+ "similarity": 0.677,
+ "note": "邻段对照。跨章 289，共词 murdered, friend。",
+ "ask": "结合「agonising」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述主角初到现场时的视觉冲击，强调其“第一眼所见”即为友人尸体，暗示情境突兀且充满戏剧性。此视觉设定强化了“谋杀”与“意外”的矛盾，使读者感知到事件的荒谬与压迫感。但原文未解释为何尸体“被放置”在主角路径上，也未说明“fiend”是否指实际凶手或象征性力量，此点尚存未解之谜。",
+ "anchor": "The first sight that was presented to your eyes was the body of your f",
+ "offset": 243,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 199,
+  "total_tokens": 302,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "第一眼所见",
+  "谋杀",
+  "意外",
+  "被放置"
+ ]
+}

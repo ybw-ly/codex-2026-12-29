@@ -1,0 +1,64 @@
+{
+ "id": 2235,
+ "text": "Ned bowed without replying. The combat had lasted a quarter of an hour. The monsters, vanquished and mutilated, left us at last, and disappeared under the waves. Captain Nemo, covered with blood, nearly exhausted, gazed upon the sea that had swallowed up one of his companions, and great tears gathered in his eyes.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "66",
+   315
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "gazed",
+  "replying",
+  "mutilated",
+  "swallowed"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ],
+  [
+   27,
+   71
+  ],
+  [
+   71,
+   161
+  ],
+  [
+   161,
+   315
+  ]
+ ],
+ "center": [
+  161,
+  315
+ ],
+ "quote": " Captain Nemo, covered with blood, nearly exhausted, gazed upon the sea that had swallowed up one of his companions, and great tears gathered in his eyes.",
+ "contrast": " The combat had lasted a quarter of an hour.",
+ "previous": 0.49859315156936646,
+ "link": 1354,
+ "similarity": 0.8022,
+ "note": "邻段对照。跨章 1354，共词 combat, nemo。",
+ "ask": "结合「gazed」，行动改变了谁的处境？",
+ "interpretation": "尼摩船长浑身是血、几乎筋疲力尽，凝视着吞噬了同伴的海面。这一描写通过“covered with blood”和“nearly exhausted”强调其身体与精神的双重创伤，“gazed upon the sea”则将视觉焦点投向大海，暗示他正面对失去的现实。此句未解释他为何流泪或是否已决定继续航行，也未说明他凝视海面时是否在思考复仇或哀悼。",
+ "anchor": "Captain Nemo, covered with blood, nearly exhausted, gazed upon the sea",
+ "offset": 162,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 187,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

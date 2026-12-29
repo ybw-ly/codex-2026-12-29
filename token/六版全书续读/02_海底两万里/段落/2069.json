@@ -1,0 +1,55 @@
+{
+ "id": 2069,
+ "text": "“What is it?” I asked.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "39",
+   22
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   22
+  ]
+ ],
+ "center": [
+  0,
+  13
+ ],
+ "quote": "“What is it?”",
+ "contrast": " I asked.",
+ "previous": 0.41028958559036255,
+ "link": 1435,
+ "similarity": 0.893,
+ "note": "邻段对照。跨章 1435，向量相近，未命中共词。",
+ "ask": "结合「asked」，答复改变了先前哪项要求？",
+ "interpretation": "“what is it?” 是一个直接的疑问句，用于询问眼前事物的性质或身份。它常出现在对话中，表达说话人对未知或未识别之物的困惑或好奇。该短语简洁，无修饰，暗示说话人缺乏背景信息，需对方提供明确说明。其后无具体描述，故无法判断是询问物品、现象还是抽象概念。未解决的问题：说话人是否已观察到该物？对方是否能准确回应？",
+ "anchor": "“What is it?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 111,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what is it?"
+ ]
+}

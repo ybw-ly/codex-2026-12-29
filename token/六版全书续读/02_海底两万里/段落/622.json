@@ -1,0 +1,60 @@
+{
+ "id": 622,
+ "text": "Captain Nemo, by the help of his sextant, took the altitude of the sun, which ought also to give the latitude. He waited for some moments till its disk touched the horizon. While taking observations not a muscle moved; the instrument could not have been more motionless in a hand of marble.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "14",
+   290
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "marble",
+  "sextant",
+  "disk",
+  "altitude"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   172
+  ],
+  [
+   172,
+   290
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "Captain Nemo, by the help of his sextant, took the altitude of the sun, which ought also to give the latitude.",
+ "contrast": " While taking observations not a muscle moved; the instrument could not have been more motionless in a hand of marble.",
+ "previous": 0.64896559715271,
+ "link": 2290,
+ "similarity": 0.8317,
+ "note": "邻段对照。跨章 2290，共词 sextant, altitude, motionless, horizon。",
+ "ask": "结合「marble」，行动改变了谁的处境？",
+ "interpretation": "尼摩船长借助六分仪测量太阳高度，此法可同时推算纬度。他等待太阳盘面触及地平线的瞬间，操作时纹丝不动，仪器之稳定如大理石之手。此句明示其精准观测行为，六分仪为关键工具，太阳高度与纬度存在数学关联。未解问题：为何他不直接用天文钟或星图辅助，而依赖太阳高度？",
+ "anchor": "Captain Nemo, by the help of his sextant, took the altitude of the sun",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 180,
+  "total_tokens": 274,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

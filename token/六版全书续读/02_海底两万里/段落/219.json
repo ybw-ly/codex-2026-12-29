@@ -1,0 +1,58 @@
+{
+ "id": 219,
+ "text": "“Well, Mr. Land,” asked the captain, “do you advise me to put the boats out to sea?”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "44",
+   84
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "advise",
+  "boats",
+  "asked",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   84
+  ]
+ ],
+ "center": [
+  10,
+  84
+ ],
+ "quote": " Land,” asked the captain, “do you advise me to put the boats out to sea?”",
+ "contrast": "“Well, Mr.",
+ "previous": 0.32345277070999146,
+ "link": 479,
+ "similarity": 0.7038,
+ "note": "与上段关联较弱。跨章 479，向量相近，未命中共词。",
+ "ask": "结合「advise」，答复改变了先前哪项要求？",
+ "interpretation": "船长向兰德先生提问，询问他是否建议将小艇派往海上。此句体现船长在决策前寻求专业意见，暗示兰德先生可能掌握关键信息。提问结构显示船长的权威性与兰德的顾问角色，但未明确兰德是否已知海况或是否有权决断。原文未交代兰德的回应，也未说明“出海”是否涉及风险或时机，因此无法判断此建议是否合理或被采纳。",
+ "anchor": "Land,” asked the captain, “do you advise me to put the boats out to se",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 142,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "出海"
+ ]
+}

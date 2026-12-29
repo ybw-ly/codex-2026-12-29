@@ -1,0 +1,57 @@
+{
+ "id": 1276,
+ "text": "“On the fishing,” replied the Canadian; “before entering upon the ground, it is as well to know something about it.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "27",
+   116
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "entering",
+  "something",
+  "fishing",
+  "ground"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "“On the fishing,” replied the Canadian; “before entering upon the ground, it is as well to know something about it.”",
+ "contrast": "",
+ "previous": 0.5560728311538696,
+ "link": 1916,
+ "similarity": 0.7197,
+ "note": "邻段对照。跨章 1916，共词 canadian。",
+ "ask": "结合「entering」，观察者看不到什么？",
+ "interpretation": "加拿大人回应“关于钓鱼”，强调在涉足实地前应先了解情况。此语暗示行动前需调研，体现务实态度。短语“before entering upon the ground”与“on the fishing”构成因果：因钓鱼需实地操作，故须先掌握环境。未解决的问题：为何“进入实地”前必须“了解”？是否隐含风险或资源考量？",
+ "anchor": "“On the fishing,” replied the Canadian; “before entering upon the grou",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 141,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "关于钓鱼",
+  "on the fishing",
+  "进入实地",
+  "了解"
+ ]
+}

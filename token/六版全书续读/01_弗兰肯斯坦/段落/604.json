@@ -1,0 +1,60 @@
+{
+ "id": 604,
+ "text": "“For that matter,” replied the old woman, “if you mean about the gentleman you murdered, I believe that it were better for you if you were dead, for I fancy it will go hard with you! However, that’s none of my business; I am sent to nurse you, and get you well; I do my duty with a safe conscience; it were well if everybody did the same.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "18",
+   339
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "gentleman",
+  "business",
+  "everybody",
+  "matter"
+ ],
+ "spans": [
+  [
+   0,
+   182
+  ],
+  [
+   182,
+   339
+  ]
+ ],
+ "center": [
+  0,
+  182
+ ],
+ "quote": "“For that matter,” replied the old woman, “if you mean about the gentleman you murdered, I believe that it were better for you if you were dead, for I fancy it will go hard with you!",
+ "contrast": " However, that’s none of my business; I am sent to nurse you, and get you well; I do my duty with a safe conscience; it were well if everybody did the same.”",
+ "previous": 0.44494619965553284,
+ "link": 289,
+ "similarity": 0.6661,
+ "note": "邻段对照，线索「if」。跨章 289，共词 everybody, murdered。",
+ "ask": "结合「gentleman」，答复改变了先前哪项要求？",
+ "interpretation": "“for that matter”引出老妇人对“gentleman”一词的回应，她明确指涉“你谋杀的那位绅士”，并以“若你死掉会更好”表达对凶手的严厉判断。此语暗示她知晓凶手身份，且态度冷峻。她随即撇清责任，强调自己仅负责护理，道德上无过失。未解决的问题：她如何得知凶手身份？是否另有知情者？",
+ "anchor": "“For that matter,” replied the old woman, “if you mean about the gentl",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 198,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "for that matter",
+  "你谋杀的那位绅士",
+  "若你死掉会更好"
+ ]
+}

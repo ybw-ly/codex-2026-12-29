@@ -1,0 +1,88 @@
+{
+ "id": 686,
+ "text": "Great God! why did I not then expire! Why am I here to relate the destruction of the best hope and the purest creature of earth? She was there, lifeless and inanimate, thrown across the bed, her head hanging down, and her pale and distorted features half covered by her hair. Everywhere I turn I see the same figure—her bloodless arms and relaxed form flung by the murderer on its bridal bier. Could I behold this and live? Alas! life is obstinate and clings closest where it is most hated. For a moment only did I lose recollection; I fell senseless on the ground.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "9",
+   565
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "everywhere",
+  "relaxed",
+  "flung",
+  "closest"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   37
+  ],
+  [
+   37,
+   128
+  ],
+  [
+   128,
+   275
+  ],
+  [
+   275,
+   393
+  ],
+  [
+   393,
+   423
+  ],
+  [
+   423,
+   429
+  ],
+  [
+   429,
+   490
+  ],
+  [
+   490,
+   565
+  ]
+ ],
+ "center": [
+  37,
+  128
+ ],
+ "quote": " Why am I here to relate the destruction of the best hope and the purest creature of earth?",
+ "contrast": " why did I not then expire!",
+ "previous": 0.6558043360710144,
+ "link": 630,
+ "similarity": 0.8029,
+ "note": "邻段对照，线索「why」。跨章 630，共词 alas, life。",
+ "ask": "结合「everywhere」，观察者看不到什么？",
+ "interpretation": "作者以“Why am I here to relate the destruction...”开篇，直指自身目睹惨剧后的心理挣扎，强调“best hope and purest creature”之死带来的道德与情感重压。此短语与后文“lifeless and inanimate”“bloodless arms”等具象描写形成对照，强化其“最纯洁者”的象征性。但作者未解释为何“我”仍能存活并叙述此事，也未说明“best hope”是否指代特定人物或抽象理想，这一矛盾尚未解决。",
+ "anchor": "Why am I here to relate the destruction of the best hope and the pures",
+ "offset": 38,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 247,
+  "total_tokens": 363,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Why am I here to relate the destruction...",
+  "best hope and purest creature",
+  "最纯洁者"
+ ]
+}

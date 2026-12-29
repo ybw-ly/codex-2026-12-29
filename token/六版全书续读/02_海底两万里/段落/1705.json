@@ -1,0 +1,62 @@
+{
+ "id": 1705,
+ "text": "There my eye fell upon the compass. Our course was still north. The log indicated moderate speed, the manometer a depth of about sixty feet.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "29",
+   140
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "moderate",
+  "compass",
+  "sixty",
+  "indicated"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   63
+  ],
+  [
+   63,
+   140
+  ]
+ ],
+ "center": [
+  63,
+  140
+ ],
+ "quote": " The log indicated moderate speed, the manometer a depth of about sixty feet.",
+ "contrast": "There my eye fell upon the compass.",
+ "previous": 0.4630880355834961,
+ "link": 2091,
+ "similarity": 0.7518,
+ "note": "邻段对照。跨章 2091，共词 compass, indicated, manometer, depth。",
+ "ask": "结合「moderate」，观察者看不到什么？",
+ "interpretation": "该句明示船速适中、水深约六十英尺，通过“log”与“manometer”两个仪器并列，暗示航行状态被客观仪器记录。两者共同构成航行数据的双重验证，但未说明为何水深与航速同时被强调，也未解释其与“compass”或“north course”的关联性。原文未解决：为何在航向不变时，需同时记录速度与深度？",
+ "anchor": "The log indicated moderate speed, the manometer a depth of about sixty",
+ "offset": 64,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 144,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "north course"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": 544,
+ "text": "“What! Have you a boat?” I exclaimed, in surprise.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "23",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "surprise",
+  "exclaimed",
+  "boat"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   24
+  ],
+  [
+   24,
+   50
+  ]
+ ],
+ "center": [
+  24,
+  50
+ ],
+ "quote": " I exclaimed, in surprise.",
+ "contrast": " Have you a boat?”",
+ "previous": 0.49271535873413086,
+ "link": 1628,
+ "similarity": 0.8001,
+ "note": "邻段对照。跨章 1628，共词 exclaimed。",
+ "ask": "结合「surprise」，答复改变了先前哪项要求？",
+ "interpretation": "“我惊呼道”表明说话人因意外得知对方有船而情绪激动，此短语强调情绪反应而非事实陈述。其“in surprise”明确点出惊讶是核心情绪，与前文“what!”的语气呼应，强化了认知冲击。但原文未说明说话人此前是否预期对方无船，也未交代为何“有船”会引发如此反应，这构成一个未解的语境缺口。",
+ "anchor": "I exclaimed, in surprise.",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 119,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我惊呼道",
+  "what!",
+  "有船"
+ ]
+}

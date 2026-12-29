@@ -1,0 +1,57 @@
+{
+ "id": 1350,
+ "text": "I was beginning to accustom myself to the sight of this interesting fishing, when suddenly, as the Indian was on the ground, I saw him make a gesture of terror, rise, and make a spring to return to the surface of the sea.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "40",
+   221
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "accustom",
+  "make",
+  "terror",
+  "spring"
+ ],
+ "spans": [
+  [
+   0,
+   221
+  ]
+ ],
+ "center": [
+  0,
+  221
+ ],
+ "quote": "I was beginning to accustom myself to the sight of this interesting fishing, when suddenly, as the Indian was on the ground, I saw him make a gesture of terror, rise, and make a spring to return to the surface of the sea.",
+ "contrast": "",
+ "previous": 0.7363594770431519,
+ "link": 253,
+ "similarity": 0.6927,
+ "note": "延续上段。跨章 253，共词 suddenly。",
+ "ask": "结合「accustom」，行动改变了谁的处境？",
+ "interpretation": "作者正逐渐习惯眼前有趣的捕鱼景象，说明此前已观察多时，对场景已有熟悉感。此短语表明作者心理状态从新奇转向适应，为后文突发惊险埋下反差。他“开始习惯”暗示此前未如此从容，而“突然”一词凸显后续动作的意外性。未解释为何捕鱼行为“有趣”，也未说明“恐怖手势”具体指向何物。",
+ "anchor": "I was beginning to accustom myself to the sight of this interesting fi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 164,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "开始习惯",
+  "突然",
+  "有趣",
+  "恐怖手势"
+ ]
+}

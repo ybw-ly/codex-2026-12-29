@@ -1,0 +1,52 @@
+{
+ "id": 586,
+ "text": "I must pause here; for it requires all my fortitude to recall the memory of the frightful events which I am about to relate, in proper detail, to my recollection.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "38",
+   162
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "proper",
+  "pause",
+  "requires",
+  "fortitude"
+ ],
+ "spans": [
+  [
+   0,
+   162
+  ]
+ ],
+ "center": [
+  0,
+  162
+ ],
+ "quote": "I must pause here; for it requires all my fortitude to recall the memory of the frightful events which I am about to relate, in proper detail, to my recollection.",
+ "contrast": "",
+ "previous": 0.6001427173614502,
+ "link": 693,
+ "similarity": 0.729,
+ "note": "邻段对照。跨章 693，共词 relate。",
+ "ask": "结合「proper」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在此处暂停，因回忆即将详述的恐怖事件需耗尽其全部勇气。此语表明叙述者心理承受力之薄弱，暗示后续内容极具冲击性。\"fortitude\"与\"recall\"构成因果：回忆本身即需坚强意志，而事件之恐怖更强化此需求。未解问题：为何作者选择在此处中断，而非继续叙述？是否因情绪失控或读者需缓冲？",
+ "anchor": "I must pause here; for it requires all my fortitude to recall the memo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 153,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

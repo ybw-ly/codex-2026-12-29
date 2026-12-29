@@ -1,0 +1,71 @@
+{
+ "id": 2039,
+ "text": "“It is easy to decide,” I answered. I consulted the manometer. To my great surprise it showed a depth of more than 180 fathoms. “What does that mean?” I exclaimed.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "9",
+   163
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "decide",
+  "consulted",
+  "easy",
+  "surprise"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   62
+  ],
+  [
+   62,
+   127
+  ],
+  [
+   127,
+   150
+  ],
+  [
+   150,
+   163
+  ]
+ ],
+ "center": [
+  62,
+  127
+ ],
+ "quote": " To my great surprise it showed a depth of more than 180 fathoms.",
+ "contrast": "“It is easy to decide,” I answered.",
+ "previous": 0.41245409846305847,
+ "link": 1809,
+ "similarity": 0.7364,
+ "note": "邻段对照。跨章 1809，共词 exclaimed。",
+ "ask": "结合「decide」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明说话者对仪表显示的深度感到震惊，因为180英寻（约324米）远超预期。此数据与前文“容易决定”的自信形成反差，暗示测量结果颠覆了预判。仪表读数的准确性未被质疑，但为何如此深？原文未解释环境或设备异常，也未说明为何此前无此认知，留下“深度异常原因”的未解问题。",
+ "anchor": "To my great surprise it showed a depth of more than 180 fathoms.",
+ "offset": 63,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 162,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "容易决定",
+  "深度异常原因"
+ ]
+}

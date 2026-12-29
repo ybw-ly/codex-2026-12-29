@@ -1,0 +1,71 @@
+{
+ "id": 184,
+ "text": "“I have written myself into better spirits, dear cousin; but my anxiety returns upon me as I conclude. Write, dearest Victor—one line—one word will be a blessing to us. Ten thousand thanks to Henry for his kindness, his affection, and his many letters: we are sincerely grateful. Adieu! my cousin; take care of yourself; and, I entreat you, write!",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "12",
+   347
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "write",
+  "cousin",
+  "adieu",
+  "line"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   168
+  ],
+  [
+   168,
+   279
+  ],
+  [
+   279,
+   286
+  ],
+  [
+   286,
+   347
+  ]
+ ],
+ "center": [
+  286,
+  347
+ ],
+ "quote": " my cousin; take care of yourself; and, I entreat you, write!",
+ "contrast": "“I have written myself into better spirits, dear cousin; but my anxiety returns upon me as I conclude.",
+ "previous": 0.5513169765472412,
+ "link": 199,
+ "similarity": 0.7748,
+ "note": "邻段对照，线索「but」。跨章 199，共词 write, victor, kindness, dear。",
+ "ask": "结合「write」，答复改变了先前哪项要求？",
+ "interpretation": "该句是写信人对“亲爱的表亲”的叮嘱，明示其关心对方健康与联络。其中“my cousin”表明双方亲属关系，带有情感温度；“take care of yourself”是典型关怀用语，强调自我照顾；“I entreat you, write!”则以恳求语气强化沟通必要性。三者构成情感递进：从关心到恳求，凸显写信人焦虑与依赖。未解决的问题：为何写信人如此焦虑，却未说明具体原因，仅暗示“焦虑返回”，缺乏明确触发点。",
+ "anchor": "my cousin; take care of yourself; and, I entreat you, write!",
+ "offset": 287,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 196,
+  "total_tokens": 317,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亲爱的表亲",
+  "焦虑返回"
+ ]
+}

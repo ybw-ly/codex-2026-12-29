@@ -1,0 +1,55 @@
+{
+ "id": 1017,
+ "text": "“What bipeds?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "19",
+   14
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "bipeds"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ]
+ ],
+ "center": [
+  0,
+  14
+ ],
+ "quote": "“What bipeds?”",
+ "contrast": "",
+ "previous": 0.565327525138855,
+ "link": 1435,
+ "similarity": 0.6673,
+ "note": "邻段对照。跨章 1435，向量相近，未命中共词。",
+ "ask": "结合「bipeds」，答复改变了先前哪项要求？",
+ "interpretation": "“what bipeds?” 是对前文提及的“双足动物”或“两足生物”提出质疑或反问，暗示说话者认为该类生物不具代表性或存在争议。此短语可能用于强调某种生物分类的模糊性，或隐含对“人类是否唯一双足生物”的反思。其后未展开具体生物实例，故未明确该质疑针对何物，亦未说明为何“双足”本身引发疑问。",
+ "anchor": "“What bipeds?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 109,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what bipeds?",
+  "双足动物",
+  "两足生物",
+  "人类是否唯一双足生物",
+  "双足"
+ ]
+}

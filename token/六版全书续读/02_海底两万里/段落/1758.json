@@ -1,0 +1,94 @@
+{
+ "id": 1758,
+ "text": "I waited with some impatience till the ship’s place was pricked on the chart. At about half-past eleven the reservoirs were emptied, and our vessel rose to the surface of the ocean. I rushed toward the platform. Ned Land had preceded me. No more land in sight. Nothing but an immense sea. Some sails on the horizon, doubtless those going to San Roque in search of favorable winds for doubling the Cape of Good Hope. The weather was cloudy. A gale of wind was preparing. Ned raved, and tried to pierce the cloudy horizon. He still hoped that behind all that fog stretched the land he so longed for.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "16",
+   597
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "cloudy",
+  "pricked",
+  "preceded",
+  "roque"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ],
+  [
+   77,
+   181
+  ],
+  [
+   181,
+   211
+  ],
+  [
+   211,
+   237
+  ],
+  [
+   237,
+   260
+  ],
+  [
+   260,
+   288
+  ],
+  [
+   288,
+   415
+  ],
+  [
+   415,
+   439
+  ],
+  [
+   439,
+   469
+  ],
+  [
+   469,
+   520
+  ],
+  [
+   520,
+   597
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "I waited with some impatience till the ship’s place was pricked on the chart.",
+ "contrast": " Nothing but an immense sea.",
+ "previous": 0.682104766368866,
+ "link": 2033,
+ "similarity": 0.8378,
+ "note": "延续上段，线索「but」。跨章 2033，共词 doubtless, land, wind, reservoirs。",
+ "ask": "结合「cloudy」，观察者看不到什么？",
+ "interpretation": "“我等待着，有些不耐烦，直到船的位置被标在地图上。”这句话表明主角在等待一个关键的地理确认点——船的坐标被正式标注在航海图上，象征着航行计划的落实。此动作是后续行动的前提，如升出水面、登平台等。明示的是等待行为与地图标注的因果关系，暗示对精确导航的依赖。未解决的问题：为何主角如此急切？是否因后续任务紧迫？",
+ "anchor": "I waited with some impatience till the ship’s place was pricked on the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 253,
+  "total_tokens": 354,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我等待着，有些不耐烦，直到船的位置被标在地图上。"
+ ]
+}

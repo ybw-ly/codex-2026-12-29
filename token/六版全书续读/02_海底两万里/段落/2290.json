@@ -1,0 +1,87 @@
+{
+ "id": 2290,
+ "text": "The next day, the 1st of June, the Nautilus continued the same process. It was evidently seeking some particular spot in the ocean. Captain Nemo took the sun’s altitude as he had done the day before. The sea was beautiful, the sky clear. About eight miles to the east, a large steamvessel could be discerned on the horizon. No flag fluttered from its mast, and I could not discover its nationality. Some minutes before the sun passed the meridian, Captain Nemo took his sextant, and watched with great attention. The perfect rest of the water greatly helped the operation. The Nautilus was motionless; it neither rolled nor pitched.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "12",
+   632
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "fluttered",
+  "pitched",
+  "sextant",
+  "flag"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ],
+  [
+   71,
+   131
+  ],
+  [
+   131,
+   199
+  ],
+  [
+   199,
+   237
+  ],
+  [
+   237,
+   323
+  ],
+  [
+   323,
+   398
+  ],
+  [
+   398,
+   512
+  ],
+  [
+   512,
+   572
+  ],
+  [
+   572,
+   632
+  ]
+ ],
+ "center": [
+  0,
+  71
+ ],
+ "quote": "The next day, the 1st of June, the Nautilus continued the same process.",
+ "contrast": " It was evidently seeking some particular spot in the ocean.",
+ "previous": 0.779367983341217,
+ "link": 2345,
+ "similarity": 0.8657,
+ "note": "延续上段。跨章 2345，共词 june, nemo, nautilus。",
+ "ask": "结合「fluttered」，行动改变了谁的处境？",
+ "interpretation": "六月一日，鹦鹉螺号延续前日观测太阳高度的程序，显现出其在搜寻特定海域的意图。此“相同过程”指重复精确测量太阳高度以定位，结合当日海面平静、船体静止，说明操作需高度精准。未说明为何重复此动作，亦未解释目标位置为何重要。此为明示事实，但“为何重复”仍属未解之谜。",
+ "anchor": "The next day, the 1st of June, the Nautilus continued the same process",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 257,
+  "total_tokens": 350,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "相同过程",
+  "为何重复"
+ ]
+}

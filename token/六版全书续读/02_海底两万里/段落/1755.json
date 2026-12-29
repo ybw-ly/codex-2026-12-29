@@ -1,0 +1,50 @@
+{
+ "id": 1755,
+ "text": "“I do not know,” replied Ned.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "13",
+   29
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "know",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ]
+ ],
+ "center": [
+  0,
+  29
+ ],
+ "quote": "“I do not know,” replied Ned.",
+ "contrast": "",
+ "previous": 0.47103258967399597,
+ "link": 2247,
+ "similarity": 0.7569,
+ "note": "邻段对照。跨章 2247，向量相近，未命中共词。",
+ "ask": "结合「know」，答复改变了先前哪项要求？",
+ "interpretation": "该句是角色Ned的直接引语，明示他拒绝提供信息或承认无知。此回应可能用于回避问题、表达不确定，或作为策略性沉默。其结构简洁，无修饰，强化了角色的被动或谨慎态度。未说明为何他不知，也未交代提问者身份或上下文，故无法判断其动机或后果。",
+ "anchor": "“I do not know,” replied Ned.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 116,
+  "total_tokens": 194,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

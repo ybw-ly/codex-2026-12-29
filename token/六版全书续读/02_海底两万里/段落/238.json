@@ -1,0 +1,52 @@
+{
+ "id": 238,
+ "text": "The captain then decided to take more direct means.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "63",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "direct",
+  "decided",
+  "means",
+  "take"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ]
+ ],
+ "center": [
+  0,
+  51
+ ],
+ "quote": "The captain then decided to take more direct means.",
+ "contrast": "",
+ "previous": 0.31378892064094543,
+ "link": 2334,
+ "similarity": 0.6249,
+ "note": "与上段关联较弱。跨章 2334，向量相近，未命中共词。",
+ "ask": "结合「direct」，行动改变了谁的处境？",
+ "interpretation": "该句表明船长在先前策略无效后，转向更果断、更直接的行动方式。\"more direct means\" 暗示此前手段间接或迂回，而当前选择更具执行力或破坏性。此决策常与危机升级或资源耗尽相关，但原文未说明具体情境或后果，也未解释为何此前手段失败，因此仍需厘清其动机与实际影响。",
+ "anchor": "The captain then decided to take more direct means.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 120,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

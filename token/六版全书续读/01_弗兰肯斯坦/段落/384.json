@@ -1,0 +1,62 @@
+{
+ "id": 384,
+ "text": "“The Turk quickly perceived the impression that his daughter had made on the heart of Felix, and endeavoured to secure him more entirely in his interests by the promise of her hand in marriage, so soon as he should be conveyed to a place of safety. Felix was too delicate to accept this offer; yet he looked forward to the probability of the event as to the consummation of his happiness.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "6",
+   388
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "interests",
+  "delicate",
+  "impression",
+  "accept"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   248
+  ],
+  [
+   248,
+   388
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“The Turk quickly perceived the impression that his daughter had made on the heart of Felix, and endeavoured to secure him more entirely in his interests by the promise of her hand in marriage, so soon as he should be conveyed to a place of safe",
+ "contrast": " Felix was too delicate to accept this offer; yet he looked forward to the probability of the event as to the consummation of his happiness.",
+ "previous": 0.7559349536895752,
+ "link": 361,
+ "similarity": 0.7012,
+ "note": "延续上段，线索「yet」。跨章 361，共词 felix, hand, place。",
+ "ask": "结合「interests」，动机来自自述还是旁观推断？",
+ "interpretation": "土耳其人迅速察觉女儿在他心上留下的印记，指他已因女儿产生情感。此感知促使他以婚约承诺巩固利益，暗示情感与政治目的交织。明示的是感知与行动的因果，猜测的是女儿是否主动或情感是否被利用。未解决的问题：为何他“迅速”察觉，是否因女儿行为明显或他刻意观察？",
+ "anchor": "“The Turk quickly perceived the impression that his daughter had made ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 192,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "迅速"
+ ]
+}

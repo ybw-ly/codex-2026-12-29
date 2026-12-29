@@ -1,0 +1,62 @@
+{
+ "id": 1484,
+ "text": "“Yes,” replied the captain; “sometimes the animal turns upon its assailants and overturns their boat. But for Master Land, this danger is not to be feared. His eye is prompt, his arm sure.”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "22",
+   189
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "assailants",
+  "overturns",
+  "turns",
+  "prompt"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   155
+  ],
+  [
+   155,
+   189
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "“Yes,” replied the captain; “sometimes the animal turns upon its assailants and overturns their boat.",
+ "contrast": " But for Master Land, this danger is not to be feared.",
+ "previous": 0.4731297492980957,
+ "link": 194,
+ "similarity": 0.7127,
+ "note": "邻段对照，线索「But」。跨章 194，共词 animal, replied。",
+ "ask": "结合「assailants」，动机来自自述还是旁观推断？",
+ "interpretation": "船长确认了动物可能反扑翻船的危险性，但强调对“陆先生”而言无须担忧，因其反应敏捷、出手精准。此处“sometimes the animal turns upon its assailants”是船长对前文危险情境的补充说明，与后文“not to be feared”形成对比，凸显陆先生的特殊性。未解决的问题：为何陆先生能避免危险？其能力是否依赖于特定条件？",
+ "anchor": "“Yes,” replied the captain; “sometimes the animal turns upon its assai",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 158,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "陆先生"
+ ]
+}

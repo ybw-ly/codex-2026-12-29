@@ -1,0 +1,66 @@
+{
+ "id": 1567,
+ "text": "“All that is true,” replied the Canadian. “But your observation applies equally to all attempts at flight, whether in two years’ time, or in two days. But the question is still this: if a favorable opportunity presents itself, it must be seized.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "35",
+   246
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "presents",
+  "equally",
+  "attempts",
+  "applies"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   150
+  ],
+  [
+   150,
+   246
+  ]
+ ],
+ "center": [
+  41,
+  150
+ ],
+ "quote": " “But your observation applies equally to all attempts at flight, whether in two years’ time, or in two days.",
+ "contrast": " But the question is still this: if a favorable opportunity presents itself, it must be seized.”",
+ "previous": 0.6182599067687988,
+ "link": 1692,
+ "similarity": 0.6409,
+ "note": "邻段对照，线索「But」。跨章 1692，共词 replied, canadian。",
+ "ask": "结合「presents」，行动改变了谁的处境？",
+ "interpretation": "该句指出，对方关于“飞行尝试”的观察具有普遍性，无论时间长短，皆适用。这暗示飞行成功与否不取决于时机长短，而在于是否抓住有利时机。此语承接前文“所有真实之事”，并以“无论两年或两天”强化其普适性，为后文“必须抓住机会”铺垫逻辑。但原文未明确“有利机会”的定义或如何判断其存在，亦未说明为何时间跨度不影响其本质。",
+ "anchor": "“But your observation applies equally to all attempts at flight, wheth",
+ "offset": 42,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 165,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "飞行尝试",
+  "所有真实之事",
+  "无论两年或两天",
+  "必须抓住机会",
+  "有利机会"
+ ]
+}

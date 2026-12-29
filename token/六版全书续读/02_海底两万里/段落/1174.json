@@ -1,0 +1,56 @@
+{
+ "id": 1174,
+ "text": "I own my heart beat, I do not know why. I saw a certain connection between the illness of one of the crew and the events of the day before; and this mystery interested me at least as much as the sick man.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "22",
+   204
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "interested",
+  "connection",
+  "illness",
+  "sick"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   204
+  ]
+ ],
+ "center": [
+  39,
+  204
+ ],
+ "quote": " I saw a certain connection between the illness of one of the crew and the events of the day before; and this mystery interested me at least as much as the sick man.",
+ "contrast": "I own my heart beat, I do not know why.",
+ "previous": 0.2548689842224121,
+ "link": 2370,
+ "similarity": 0.6881,
+ "note": "与上段关联较弱，线索「why」。跨章 2370，共词 beat, heart。",
+ "ask": "结合「interested」，动机来自自述还是旁观推断？",
+ "interpretation": "作者观察到船员发病与前一日事件存在某种关联，这种联系引发其兴趣，甚至超过对病患本身的关注。该短语表明作者正进行因果推断，试图将异常健康状况与外部事件挂钩。但未说明具体关联内容，也未解释为何此关联值得重视，暗示作者尚未确认因果机制或事件真实性。",
+ "anchor": "I saw a certain connection between the illness of one of the crew and ",
+ "offset": 40,
+ "usage": {
+  "completion_tokens": 76,
+  "prompt_tokens": 162,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

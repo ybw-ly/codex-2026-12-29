@@ -1,0 +1,82 @@
+{
+ "id": 2377,
+ "text": "I crept along the dark stairs of the Nautilus, stopping at each step to check the beating of my heart. I reached the door of the saloon, and opened it gently. It was plunged in profound darkness. The strains of the organ sounded faintly. Captain Nemo was there. He did not see me. In the full light I do not think he would have noticed me, so entirely was he absorbed in the ecstasy.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "25",
+   383
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "strains",
+  "faintly",
+  "check",
+  "stairs"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   158
+  ],
+  [
+   158,
+   195
+  ],
+  [
+   195,
+   237
+  ],
+  [
+   237,
+   261
+  ],
+  [
+   261,
+   280
+  ],
+  [
+   280,
+   383
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "I crept along the dark stairs of the Nautilus, stopping at each step to check the beating of my heart.",
+ "contrast": " Captain Nemo was there.",
+ "previous": 0.7521541118621826,
+ "link": 2217,
+ "similarity": 0.8596,
+ "note": "延续上段。跨章 2217，共词 nemo, nautilus。",
+ "ask": "结合「strains」，动机来自自述还是旁观推断？",
+ "interpretation": "“我悄悄沿着鹦鹉螺号的黑暗楼梯前行，每一步都停下检查心跳”表明主角极度紧张，动作谨慎，暗示他潜入此地非自愿或非公开。此行为与后文“门内深暗”“音乐微弱”形成氛围呼应，强化神秘与危险感。他“未被注意”与“全神贯注于狂喜”形成对比，暗示观察者与被观察者间存在认知鸿沟。未解决的问题：为何他如此恐惧却仍选择潜入？是否因预知危险？",
+ "anchor": "I crept along the dark stairs of the Nautilus, stopping at each step t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 206,
+  "total_tokens": 325,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我悄悄沿着鹦鹉螺号的黑暗楼梯前行，每一步都停下检查心跳",
+  "门内深暗",
+  "音乐微弱",
+  "未被注意",
+  "全神贯注于狂喜"
+ ]
+}

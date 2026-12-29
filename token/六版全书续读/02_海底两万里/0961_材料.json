@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 0961",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 20 章 · 961 We landed, and t",
+     "e": "We landed, and thinking that it was better to give in to the Canadian, we followed Ned Land, whose long limbs threatened to distance us. He wound up the coast toward the west; then, fording some torrents, he gained the high plain that was bordered with admirable forests. Some kingfishers were rambling along the water-courses, but they would not let themselves be approached. Their circumspection proved to me that these birds knew what to expect from bipeds of our species, and I concluded that, if the island was not inhabited, at least human beings occasionally frequented it.",
+     "loc": "第 20 章 · 961 · 先定位原文再独立生成",
+     "n": "我们登陆后，选择跟随加拿大人内德·兰德，因认为顺从他更稳妥。他身形修长，行动迅速，易拉远距离。此短语表明团队在决策上妥协，将行动权交予兰德，暗示其经验或权威被认可。但未说明为何“加拿大人”具特殊地位，也未解释“更好”是否基于实际判断或心理倾向，原文未解答此选择背后的理性依据。",
+     "role": "原文",
+     "match": "We landed, and thinking that it was better to give in to the Canadian,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　加拿大人 / 更好"
+    },
+    {
+     "t": "第 20 章 · 962 After crossing a",
+     "e": "After crossing a rather large prairie, we arrived at the skirts of a little wood that was enlivened by the songs and flight of a large number of birds.",
+     "loc": "第 20 章 · 962 · 先定位原文再独立生成",
+     "n": "我们穿越一片相当大的草原后，抵达了一片小树林的边缘，那里鸟鸣纷飞，景象生动。短语“after crossing... we arrived at...”明确交代了空间转换的顺序，而“skirts of a little wood”则暗示林缘地带，非核心区域，与后文“birds enlivened”形成空间与生态呼应。未解问题：为何作者特意强调“skirts”而非“heart”？是否隐含对自然边界的某种态度？",
+     "role": "原文",
+     "match": "After crossing a rather large prairie, we arrived at the skirts of a l",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　after crossing... we arrived at... / birds enlivened / heart"
+    },
+    {
+     "t": "第 20 章 · 963 “There are only ",
+     "e": "“There are only birds!” said Conseil.",
+     "loc": "第 20 章 · 963 · 先定位原文再独立生成",
+     "n": "“there are only birds!”是康塞尔在观察到大量鸟类时的直接陈述，表明他确认当前环境仅存在鸟类，无其他生物。该短语强调视觉上的排他性，暗示观察者可能处于封闭或受限空间。但未说明为何他如此断言，也未解释这些鸟是否构成威胁或生态异常，原文未解答“为何仅鸟类”这一未被解释的生态现象。",
+     "role": "原文",
+     "match": "“There are only birds!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　there are only birds! / 为何仅鸟类"
+    },
+    {
+     "t": "第 20 章 · 964 “But they are ea",
+     "e": "“But they are eatable,” replied the harpooner.",
+     "loc": "第 20 章 · 964 · 先定位原文再独立生成",
+     "n": "该句为捕鲸手的直接回应，明示其对前文所提“鲸鱼不可食用”或类似质疑的反驳，强调鲸肉可食。此回应与前文对话形成对抗性张力，凸显角色立场。但原文未说明其“可食”依据，亦未交代是否真有食用行为，故“可食”是否属实、为何如此断言，仍属未解之谜。",
+     "role": "原文",
+     "match": "“But they are eatable,” replied the harpooner.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鲸鱼不可食用 / 可食 / 可食"
+    },
+    {
+     "t": "第 20 章 · 965 “I do not agree ",
+     "e": "“I do not agree with you, friend Ned, for I see only parrots there.”",
+     "loc": "第 20 章 · 965 · 先定位原文再独立生成",
+     "n": "这句话是说话者对Ned观点的直接反驳，强调自己仅看到“鹦鹉”——即表面模仿、无实质内容的事物。此短语中的“parrots”隐喻空洞重复或缺乏原创性的言论，与“我不同意你”形成因果逻辑：因见“鹦鹉”，故不认同。但未说明“鹦鹉”具体指什么，也未解释Ned原话内容，使“鹦鹉”之喻的指向性存疑。",
+     "role": "原文",
+     "match": "“I do not agree with you, friend Ned, for I see only parrots there.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉 / 我不同意你 / 鹦鹉 / 鹦鹉 / 鹦鹉"
+    },
+    {
+     "t": "第 20 章 · 966 “Friend Conseil,",
+     "e": "“Friend Conseil,” said Ned gravely, “the parrot is like pheasant to those who have nothing else.”",
+     "loc": "第 20 章 · 966 · 先定位原文再独立生成",
+     "n": "Ned以严肃语气对Conseil称，鹦鹉对无他物可食者如雉鸡般重要，暗示鹦鹉是稀缺或珍贵之物。此比喻强调资源匮乏时对替代品的依赖，将动物价值与生存需求挂钩。但原文未说明Conseil是否认同此观点，亦未交代鹦鹉为何稀缺或其实际用途，故其象征意义与现实处境的关联尚不明。",
+     "role": "原文",
+     "match": "“Friend Conseil,” said Ned gravely, “the parrot is like pheasant to th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 967 “And” I added, “",
+     "e": "“And” I added, “this bird, suitably prepared, is worth knife and fork.”",
+     "loc": "第 20 章 · 967 · 先定位原文再独立生成",
+     "n": "“and”我补充道，“这只鸟，若处理得当，配得上刀叉。”此句明示说话者对鸟类料理价值的认可，强调“suitably prepared”是前提，暗示烹饪技艺决定食用体验。“worth knife and fork”隐含对美食的推崇，将鸟肉提升至正式餐宴级别。未解决的问题：何谓“suitably prepared”？文中未定义具体做法或标准，仅留模糊判断。",
+     "role": "原文",
+     "match": "“And” I added, “this bird, suitably prepared, is worth knife and fork.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这只鸟，若处理得当，配得上刀叉。"
+    },
+    {
+     "t": "第 20 章 · 968 Indeed, under th",
+     "e": "Indeed, under the thick foliage of this wood, a world of parrots were flying from branch to branch, only needing a careful education to speak the human language. For the moment, they were chattering with parrots of all colors, and grave cockatoos, who seemed to meditate upon some philosophical problem, while brilliant red lories passed like a piece of bunting carried away by the breeze; Papuans, with the finest azure colors, and in all a variety of winged things most charming to behold, but few eatable.",
+     "loc": "第 20 章 · 968 · 先定位原文再独立生成",
+     "n": "该短语明示作者正以“确实”开头，强调下文所见之景真实存在。其后“under the thick foliage of this wood”点明观察场景——浓密树冠下的森林，暗示视觉被遮蔽，需仰视或穿透枝叶才能看见。短语“a world of parrots were”将鹦鹉群比作“世界”，赋予其动态与丰盛感，暗示其数量之多、色彩之绚烂。此句为后续描写不同种类鹦鹉的铺垫，但未解释为何“确实”在此处强调，亦未说明作者为何选择“世界”这一抽象词形容鸟类群落。",
+     "role": "原文",
+     "match": "Indeed, under the thick foliage of this wood, a world of parrots were ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　确实 / 世界 / 确实 / 世界"
+    },
+    {
+     "t": "第 20 章 · 969 However, a bird ",
+     "e": "However, a bird peculiar to these lands, and which has never passed the limits of the Arrow and Papuan islands, was wanting in this collection. But fortune reserved it for me before long.",
+     "loc": "第 20 章 · 969 · 先定位原文再独立生成",
+     "n": "该段落明示一种特有鸟类仅限于箭岛与巴布亚岛之间，从未越界，而当前收藏中缺少它。作者暗示自己后来幸运获得此鸟，暗示其稀缺性与个人际遇。短语“never passed the limits”强调地理限制，与“peculiar to these lands”形成空间限定的双重强调。未解决的问题：为何作者未在初期收集时获得它？是否因地理或时间限制？",
+     "role": "原文",
+     "match": "However, a bird peculiar to these lands, and which has never passed th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 970 I saw then those",
+     "e": "After passing through a moderately thick copse, we found a plain obstructed with bushes. I saw then those magnificent birds, the disposition of whose long feathers obliges them to fly against the wind. Their undulating flight, graceful aerial curves, and the shading of their colors, attracted and charmed one’s looks. I had no trouble in recognizing them.",
+     "loc": "第 20 章 · 970 · 先定位原文再独立生成",
+     "n": "作者在穿过一片中等厚度的灌木丛后，突然发现前方被灌木遮挡的开阔地，此时首次目睹这些鸟。其长羽结构迫使它们逆风飞行，这一生理特征直接关联其飞行姿态——波浪式起伏、空中曲线与色彩渐变，共同构成视觉吸引力。作者明确指出“我毫无困难地认出它们”，暗示此前已有认知基础。未解决的问题：为何作者能如此迅速识别？是否因先前经验或环境线索触发？",
+     "role": "原文",
+     "match": "I saw then those magnificent birds, the disposition of whose long feat",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我毫无困难地认出它们"
+    },
+    {
+     "t": "第 20 章 · 971 “Birds of paradi",
+     "e": "“Birds of paradise!” I exclaimed.",
+     "loc": "第 20 章 · 971 · 先定位原文再独立生成",
+     "n": "“Birds of paradise!” 是说话者在目睹某种鸟类时的惊叹，表明其视觉冲击力或稀有性。该短语本身是拟声或感叹式表达，非字面指代天堂鸟，而是强调所见之物令人震撼。其后无具体描述，故无法确认是否真为天堂鸟或仅泛指艳丽鸟类。未说明为何如此惊叹，也未交代观察者身份或环境，留下“为何如此反应”的未解疑问。",
+     "role": "原文",
+     "match": "“Birds of paradise!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何如此反应"
+    },
+    {
+     "t": "第 20 章 · 972 The Malays, who ",
+     "e": "The Malays, who carry on a great trade in these birds with the Chinese, have several means that we could not employ for taking them. Sometimes they put snares at the top of high trees that the birds of paradise prefer to frequent. Sometimes they catch them with a viscous birdlime that paralyzes their movements. They even go so far as to poison the fountain that the birds generally drink from. But we were obliged to fire at them during flight, which gave us few chances to bring them down; and indeed, we vainly exhausted one-half of our ammunition.",
+     "loc": "第 20 章 · 972 · 先定位原文再独立生成",
+     "n": "马来人与中国人进行鸟类贸易，说明该地区是鸟类交易的重要节点。他们掌握的捕鸟方法（如树上陷阱、鸟胶、毒水）显示其技术成熟且针对性强，与后文“我们”被迫用枪射击形成对比，凸显殖民者手段的粗暴与效率低下。原文未解释为何马来人能垄断此贸易，也未说明中国买家为何接受这些鸟类。",
+     "role": "原文",
+     "match": "The Malays, who carry on a great trade in these birds with the Chinese",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们"
+    },
+    {
+     "t": "第 20 章 · 973 About eleven o’c",
+     "e": "About eleven o’clock in the morning, the first range of mountains that form the center of the island was traversed, and we had killed nothing. Hunger drove us on. The hunters had relied on the products of the chase, and they were wrong. Happily Conseil, to his great surprise, made a double shot and secured breakfast. He brought down a white pigeon and a wood-pigeon, which, cleverly plucked and suspended from a skewer, were roasted before a red fire of dead wood. While those interesting birds were cooking, Ned prepared the fruit of the artocarpus. Then the wood-pigeons were devoured to the bones, and declared excellent. The nutmeg, with which they are in the habit of stuffing their crops, flavors their flesh and renders it delicious eating.",
+     "loc": "第 20 章 · 973 · 先定位原文再独立生成",
+     "n": "上午十一点左右，众人翻越了岛中央的第一道山脉，但尚未猎获任何食物。饥饿驱使他们继续前进。猎人们原本依赖狩猎成果，结果失败。幸运的是，康赛尔意外连射两枪，猎得白鸽与林鸽，经巧妙处理后以枯枝火烤熟。此时内德正准备面包果。鸽肉被吃尽，味道极佳，因其体内填满肉豆蔻，赋予肉质独特风味。未解问题：为何猎人此前未在山前设伏？",
+     "role": "原文",
+     "match": "About eleven o’clock in the morning, the first range of mountains that",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 974 “Now, Ned, what ",
+     "e": "“Now, Ned, what do you miss now?”",
+     "loc": "第 20 章 · 974 · 先定位原文再独立生成",
+     "n": "这句话是提问者对Ned的直接质询，意在引导其反思当前缺失之物。短语中的“now”强调当下状态，暗示Ned应聚焦眼前而非过去。提问者通过重复“now”与“what do you miss”形成语义张力，凸显“缺失”与“当下”的矛盾。但未说明缺失的是何物，也未解释为何此刻提问，故其动机与Ned的回应背景仍存疑。",
+     "role": "原文",
+     "match": "“Now, Ned, what do you miss now?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　缺失 / 当下"
+    },
+    {
+     "t": "第 20 章 · 975 All these pigeon",
+     "e": "“Some four-footed game, M. Aronnax. All these pigeons are only side-dishes and trifles; and until I have killed an animal with cutlets, I shall not be content.”",
+     "loc": "第 20 章 · 975 · 先定位原文再独立生成",
+     "n": "这句话中，“side-dishes and trifles”意指次要、无足轻重的食物，与“killed an animal with cutlets”形成对比，暗示说话者追求的是主菜般的猎物，而非小动物。此语体现其狩猎标准之高，且“until”表明其目标未达成，态度强硬。未解决的问题：为何“cutlets”被选作象征性猎物？是否隐含文化或饮食偏好？",
+     "role": "原文",
+     "match": "All these pigeons are only side-dishes and trifles; and until I have k",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 976 “Nor I, Ned, if ",
+     "e": "“Nor I, Ned, if I do not catch a bird of paradise.”",
+     "loc": "第 20 章 · 976 · 先定位原文再独立生成",
+     "n": "这句话是说话者对 Ned 的回应，表示自己也未达成目标——“若我未捕获天堂鸟”。其中“Nor I”是倒装结构，意为“我亦不”，与前文的否定结构呼应，强调双方皆未成功。短语“bird of paradise”象征极难捕获之物，暗示目标之高或任务之难。但原文未说明说话者与 Ned 的关系、为何未捕获，或“天堂鸟”是否真实存在，这些细节未被解释。",
+     "role": "原文",
+     "match": "“Nor I, Ned, if I do not catch a bird of paradise.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　若我未捕获天堂鸟 / 我亦不 / 天堂鸟"
+    },
+    {
+     "t": "第 20 章 · 977 “Let us continue",
+     "e": "“Let us continue hunting,” replied Conseil. “Let us go toward the sea. We have arrived at the first declivities of the mountains, and I think we had better regain the region of forests.”",
+     "loc": "第 20 章 · 977 · 先定位原文再独立生成",
+     "n": "Conseil主动提议继续狩猎，表明他仍处于行动主导状态，且目标明确——向海方向推进。此句为回应前文情境，暗示狩猎未结束，也预示后续行动将结合地形变化（如山麓与森林区域）。该提议与“向海”“森林”形成空间逻辑，但未说明为何选择此路径，也未解释“狩猎”对象或目的，原文未解答此动机。",
+     "role": "原文",
+     "match": "“Let us continue hunting,” replied Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　向海 / 森林 / 狩猎"
+    },
+    {
+     "t": "第 20 章 · 978 The birds of par",
+     "e": "That was sensible advice, and was followed out. After walking for one hour, we had attained a forest of sago trees. Some inoffensive serpents glided away from us. The birds of paradise fled at our approach, and truly I despaired of getting near one, when Conseil, who was walking in front, suddenly bent down, uttered a triumphal cry, and came back to me bringing a magnificent specimen.",
+     "loc": "第 20 章 · 978 · 先定位原文再独立生成",
+     "n": "鸟类在靠近时逃逸，作者一度绝望无法接近任何一只，但随后康塞尔在前方发现并捕获了一只。此处“fled at our approach”表明鸟类对人类存在高度警觉，而“despaired”则凸显作者此前的挫败感。两者构成转折前的铺垫，康塞尔的行动成为转折点。未解决的问题：为何康塞尔能成功接近而作者失败？是否与康塞尔的行动方式或环境因素有关？",
+     "role": "原文",
+     "match": "The birds of paradise fled at our approach, and truly I despaired of g",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 979 bravo, Conseil!”",
+     "e": "“Ah! bravo, Conseil!”",
+     "loc": "第 20 章 · 979 · 先定位原文再独立生成",
+     "n": "“bravo, Conseil!”是说话者对Conseil表现的公开赞赏，表明后者刚完成某项值得称道的行动或展示。此短语带有戏剧性肯定语气，暗示Conseil的举动出人意料或技艺高超。说话者用“Ah!”加强情绪，显示即时反应。但原文未说明Conseil具体做了什么，也未交代说话者身份或场合背景，因此无法判断赞赏是否恰当或是否存有隐藏动机。",
+     "role": "原文",
+     "match": "bravo, Conseil!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 980 “Master is very ",
+     "e": "“Master is very good.”",
+     "loc": "第 20 章 · 980 · 先定位原文再独立生成",
+     "n": "该句为简单陈述句，明示对“Master”的正面评价，使用“very good”强调程度。结构上主语“Master”与系表结构“is very good”构成完整判断。未说明评价依据或语境，如为何如此评价、评价对象具体指代等。未解决的问题：该句是否用于正式场合？“Master”是否指人或职位？评价是否具有文化或语境依赖性？",
+     "role": "原文",
+     "match": "“Master is very good.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 981 Take one of thes",
+     "e": "“No, my boy; you have made an excellent stroke. Take one of these living birds, and carry it in your hand.”",
+     "loc": "第 20 章 · 981 · 先定位原文再独立生成",
+     "n": "这句话指示某人取一只活鸟并持于掌中，暗示该行为具有仪式性或象征性，可能用于测试、展示或某种实验。活鸟的“活着”状态与“携带在手”形成张力，强调即时性与脆弱性。此动作与前文“excellent stroke”呼应，暗示其有特定目的或价值。但原文未说明为何要“携带活鸟”，也未解释其后续影响或观察者反应，这一动机仍存疑。",
+     "role": "原文",
+     "match": "Take one of these living birds, and carry it in your hand.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　活着 / 携带在手 / 携带活鸟"
+    },
+    {
+     "t": "第 20 章 · 982 “If master will ",
+     "e": "“If master will examine it, he will see that I have not deserved great merit.”",
+     "loc": "第 20 章 · 982 · 先定位原文再独立生成",
+     "n": "该句表明说话者主动邀请上级审视其行为或成果，承认自身未获应有功绩。此语暗示其自我评价谦逊，或存在未被认可的付出。短语“have not deserved great”与“master will examine”构成因果：若审查属实，则功绩不足。未解决的问题是：为何说话者如此强调“未得应有”，是否隐含对评价体系的质疑？",
+     "role": "原文",
+     "match": "“If master will examine it, he will see that I have not deserved great",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未得应有"
+    },
+    {
+     "t": "第 20 章 · 983 “Why, Conseil?”",
+     "e": "“Why, Conseil?”",
+     "loc": "第 20 章 · 983 · 先定位原文再独立生成",
+     "n": "“Why, Conseil?” 是叙述者对随从Conseil的直接提问，语气略带惊讶或质问，暗示对方刚做出某事或说出某话，引发叙述者反应。此句未说明具体事件，仅作为对话开端，可能承接前文未完成的动作或陈述。其与Conseil的后续回应形成互动，但原文未交代Conseil为何被问及，也未解释“Why”的具体指向，留下“为何提问”的悬而未决问题。",
+     "role": "原文",
+     "match": "“Why, Conseil?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何提问"
+    },
+    {
+     "t": "第 20 章 · 984 “Because this bi",
+     "e": "“Because this bird is as drunk as a quail.”",
+     "loc": "第 20 章 · 984 · 先定位原文再独立生成",
+     "n": "该句以比喻强调鸟的状态异常醉态，将“鸟”与“鹌鹑”作类比，暗示其醉态之程度可比鹌鹑之醉。此表达非字面意思，属夸张修辞，用于强化视觉或行为上的醉态印象。短语中“as drunk as a quail”为固定俗语结构，但“quail”在此语境中未具传统醉酒象征，属作者自创或语境挪用。未解决的问题：为何选择“鹌鹑”而非其他禽类？是否暗含文化隐喻？",
+     "role": "原文",
+     "match": "“Because this bird is as drunk as a quail.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹌鹑 / 鹌鹑"
+    },
+    {
+     "t": "第 20 章 · 985 “Drunk!”",
+     "e": "“Drunk!”",
+     "loc": "第 20 章 · 985 · 先定位原文再独立生成",
+     "n": "“Drunk!” 是一个简短的感叹词，用于直接表达对某人醉酒状态的惊讶或指责。它常出现在对话或叙述中，作为情绪反应，而非完整句子。该词与上下文中的行为或情境紧密关联，如人物动作失控或言语失常。原文未说明是谁喊出此词，也未交代醉酒者身份或场景背景，因此无法判断其语气是愤怒、调侃还是震惊。",
+     "role": "原文",
+     "match": "“Drunk!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 986 “Yes, sir; drunk",
+     "e": "“Yes, sir; drunk with the nutmegs that it devoured under the nutmeg-tree under which I found it. See, friend Ned, see the monstrous effects of intemperance!”",
+     "loc": "第 20 章 · 986 · 先定位原文再独立生成",
+     "n": "该句明示说话者承认某物因“胡椒树下食用的肉豆蔻”而醉态，暗示其行为源于过度食用。短语“drunk with the nutmegs that it devoured”将醉态归因于肉豆蔻摄入，构成因果论证。但“nutmeg-tree”与“nutmegs”之间无直接逻辑关联，因肉豆蔻为果实，树下食用实为隐喻。原文未解释“醉”为何由“食用”引发，亦未说明“醉”是否真实生理反应。",
+     "role": "原文",
+     "match": "“Yes, sir; drunk with the nutmegs that it devoured under the nutmeg-tr",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　胡椒树下食用的肉豆蔻 / 食用"
+    },
+    {
+     "t": "第 20 章 · 987 “Because I have ",
+     "e": "“By Jove!” exclaimed the Canadian. “Because I have drunk gin for two months, you must needs reproach me!”",
+     "loc": "第 20 章 · 987 · 先定位原文再独立生成",
+     "n": "该句是加拿大人对他人指责的反驳，他以“喝 gin 两个月”为借口，强调自己并非故意犯错，暗示对方无理指责。短语“must needs”是古英语用法，意为“不得不”，此处强化语气，表达“你非得责备我不可”的无奈或反讽。但原文未说明对方为何责备，也未解释“gin”与事件的直接关联，使因果链条模糊。",
+     "role": "原文",
+     "match": "“Because I have drunk gin for two months, you must needs reproach me!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　喝 gin 两个月 / 不得不 / 你非得责备我不可"
+    },
+    {
+     "t": "第 20 章 · 988 The bird, drunk ",
+     "e": "However, I examined the curious bird. Conseil was right. The bird, drunk with the juice, was quite powerless. It could not fly; it could hardly walk.",
+     "loc": "第 20 章 · 988 · 先定位原文再独立生成",
+     "n": "该句明示鸟因果汁影响而失去行动能力，无法飞行或行走，暗示果汁具有麻痹或致醉效果。此状态与前文“我检查了这只奇怪的鸟”形成因果关系，说明鸟的异常状态是果汁所致。但原文未解释果汁来源、鸟为何接触它，以及是否所有鸟皆如此，这些细节尚无解答。",
+     "role": "原文",
+     "match": "The bird, drunk with the juice, was quite powerless.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我检查了这只奇怪的鸟"
+    },
+    {
+     "t": "第 20 章 · 989 This bird belong",
+     "e": "This bird belonged to the most beautiful of the eight species that are found in Papua and in the neighboring islands. It was the “large emerald bird, the most rare kind.” It measured three feet in length. Its head was comparatively small, its eyes placed near the opening of the beak, and also small. But the shades of color were beautiful, having a yellow beak, brown feet and claws, nut-colored wings with purple tips, pale yellow at the back of the neck and head, and emerald color at the throat, chestnut on the breast and belly. Two horned downy nets rose from below the tail, that prolonged the long light feathers of admirable fineness, and they completed the whole of this marvelous bird, that the natives have poetically named the “bird of the sun.”",
+     "loc": "第 20 章 · 989 · 先定位原文再独立生成",
+     "n": "该段落明确指出，这只鸟是巴布亚及其邻近岛屿八种鸟类中最美的一个物种。这一表述直接确立了其在地域物种中的审美优先地位，为后文详述其外貌特征（如三英尺长、羽色斑斓）提供等级依据。但原文未解释为何“最美丽”这一评价标准，也未说明其他七种鸟类的外观或生态差异，因此无法判断“最美丽”是否基于视觉、稀有性或文化象征。",
+     "role": "原文",
+     "match": "This bird belonged to the most beautiful of the eight species that are",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最美丽 / 最美丽"
+    },
+    {
+     "t": "第 20 章 · 990 Happily about tw",
+     "e": "But if my wishes were satisfied by the possession of the bird of paradise, the Canadian’s were not yet. Happily about two o’clock Ned Land brought down a magnificent hog, from the brood of those the natives call “barioutang.” The animal came in time for us to procure real quadruped meat, and he was well received. Ned Land was very proud of his shot. The hog, hit by the electric ball, fell stone dead. The Canadian skinned and cleaned it properly, after having taken half a dozen cutlets, destined to furnish us with a grilled repast in the evening. Then the hunt was resumed, which was still more marked by Ned and Conseil’s exploits.",
+     "loc": "第 20 章 · 990 · 先定位原文再独立生成",
+     "n": "在两点半左右，内德·兰德成功猎杀一头壮硕的野猪，这为团队提供了真正的四足动物肉食，解决了此前缺乏陆生动物肉的困境。这一猎获不仅满足了生存需求，也因野猪体型庞大、肉质优良而具有象征意义。兰德的骄傲与加拿大人的满意形成呼应，凸显猎物价值。但原文未说明为何“野猪”被称作“barioutang”，也未解释为何猎杀后立即被处理，其紧迫性是否与环境或时间有关。",
+     "role": "原文",
+     "match": "Happily about two o’clock Ned Land brought down a magnificent hog, fro",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　野猪"
+    },
+    {
+     "t": "第 20 章 · 991 Indeed, the two ",
+     "e": "Indeed, the two friends, beating the bushes, roused a herd of kangaroos, that fled and bounded along on their elastic paws. But these animals did not take flight so rapidly but what the electric capsule could stop their course.",
+     "loc": "第 20 章 · 991 · 先定位原文再独立生成",
+     "n": "该句明示两人在搜寻时惊动了袋鼠群，动作“beating the bushes”暗示主动搜寻行为，与“roused”构成因果关系。短语“the two friends”为动作主体，“a herd of kangaroos”是被惊动对象，体现自然生态中的干扰事件。未解决的问题：为何“beating the bushes”会引发袋鼠群反应？是否暗示特定环境或动物习性？",
+     "role": "原文",
+     "match": "Indeed, the two friends, beating the bushes, roused a herd of kangaroo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 992 two!",
+     "e": "“Ah, professor!” cried Ned Land, who was carried away by the delights of the chase. “What excellent game! and stewed too! What a supply for the Nautilus! two! three! five down! And to think that we shall eat that flesh, and that the idiots on board shall not have a crumb!”",
+     "loc": "第 20 章 · 992 · 先定位原文再独立生成",
+     "n": "“two!”是尼德·兰在猎杀过程中兴奋喊出的计数，表明他已击倒两只目标生物，强调捕猎成果的即时性与丰盛。此词与“three! five down!”形成递进，凸显其狩猎效率。同时，“two!”与后文“我们吃肉而船上的人连渣都不剩”形成对比，暗示资源分配不公。但原文未说明“two!”是否为精确计数，还是情绪化表达，其准确性存疑。",
+     "role": "原文",
+     "match": "two!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们吃肉而船上的人连渣都不剩"
+    },
+    {
+     "t": "第 20 章 · 993 I think that, in",
+     "e": "I think that, in the excess of his joy, the Canadian, if he had not talked so much, would have killed them all. But he contented himself with a single dozen of these interesting marsupians. These animals were small. They were a species of those “kangaroo rabbits” that live habitually in the hollows of trees, and whose speed is extreme; but they are moderately fat, and furnish, at least, estimable food. We were very satisfied with the results of the hunt. Happy Ned proposed to return to this enchanting island the next day, for he wished to depopulate it of all the eatable quadrupeds. But he reckoned without his host.",
+     "loc": "第 20 章 · 993 · 先定位原文再独立生成",
+     "n": "作者推测，若加拿大人未因兴奋而多言，他本可能因过度激动而失控。此句暗示情绪驱动行为，且“未说话”是避免后果的关键条件。该推测与后文“只取一打”形成对比，说明其克制源于理性而非冲动。但原文未解释为何“多言”会引发危险，也未说明“杀戮”是否真有发生，仅属推测。",
+     "role": "原文",
+     "match": "I think that, in the excess of his joy, the Canadian, if he had not ta",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未说话 / 只取一打 / 多言 / 杀戮"
+    },
+    {
+     "t": "第 20 章 · 994 At six o’clock i",
+     "e": "At six o’clock in the evening we had regained the shore; our boat was moored to the usual place. The Nautilus, like a long rock, emerged from the waves two miles from the beach. Ned Land, without waiting, occupied himself about the important dinner business. He understood all about cooking well. The “bari-outang,” grilled on the coals, soon scented the air with a delicious odor.",
+     "loc": "第 20 章 · 994 · 先定位原文再独立生成",
+     "n": "傍晚六点我们重返岸边，小船停泊在惯常位置。此句明示时间与地点，暗示此前曾离岸航行，且船停靠处固定，体现行程的规律性。与后文“鹦鹉螺号”现身、内德准备晚餐形成时间与空间上的衔接。未解问题：为何此时“鹦鹉螺号”才从海中浮现？是否因潮汐或船速？原文未说明其出现时机与人类活动的关联。",
+     "role": "原文",
+     "match": "At six o’clock in the evening we had regained the shore; our boat was ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 鹦鹉螺号"
+    },
+    {
+     "t": "第 20 章 · 995 The sago pasty, ",
+     "e": "Indeed, the dinner was excellent. Two wood-pigeons completed this extraordinary menu. The sago pasty, the artocarpus bread, some mangoes, half a dozen pineapples, and the liquor fermented from some cocoanuts, overjoyed us. I even think that my worthy companions’ ideas had not all the plainness desirable.",
+     "loc": "第 20 章 · 995 · 先定位原文再独立生成",
+     "n": "这段文字描述了一顿丰盛的晚餐，其中列举了多种热带食材：木鸽、西谷米饼、波罗蜜面包、芒果、菠萝和椰子酒。这些食物构成“非凡菜单”，暗示宴会的奢华与异域特色。列举具体食材强化了感官体验，也暗示宾客对食物的满意。但原文未解释为何这些食物组合在一起，也未说明“木鸽”是否与“非凡”形成对比，这仍是未解之谜。",
+     "role": "原文",
+     "match": "The sago pasty, the artocarpus bread, some mangoes, half a dozen pinea",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　非凡菜单 / 木鸽 / 非凡"
+    },
+    {
+     "t": "第 20 章 · 996 “Suppose we do n",
+     "e": "“Suppose we do not return to the Nautilus this evening?” said Conseil.",
+     "loc": "第 20 章 · 996 · 先定位原文再独立生成",
+     "n": "这句话是康塞尔提出的假设性疑问，暗示他担忧若当晚不返回鹦鹉螺号，可能面临危险或失去联系。该句以“Suppose”开头，表明这是对当前情境的推演，而非事实陈述，体现角色对安全的谨慎态度。它与后文可能展开的冒险或冲突直接相关，但原文未说明康塞尔为何提出此假设，也未交代他是否真的会离开，这是未解决的悬念。",
+     "role": "原文",
+     "match": "“Suppose we do not return to the Nautilus this evening?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 997 “Suppose we neve",
+     "e": "“Suppose we never return?” added Ned Land.",
+     "loc": "第 20 章 · 997 · 先定位原文再独立生成",
+     "n": "“Suppose we never return?” 是尼德·兰提出的一个假设性问题，暗示他对当前处境的不满或对未来的不确定。该短语与前文情境形成对比，凸显角色对自由或生存的焦虑。它未明确表达行动方案，仅设问，故未解决“如何应对”这一核心问题。明示为假设语气，猜测其动机可能源于对被困状态的抗拒。",
+     "role": "原文",
+     "match": "“Suppose we never return?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　如何应对"
+    },
+    {
+     "t": "第 20 章 · 998 Just then a ston",
+     "e": "Just then a stone fell at our feet, and cut short the harpooner’s proposition.",
+     "loc": "第 20 章 · 998 · 先定位原文再独立生成",
+     "n": "此时一块石头恰好落在脚边，意外打断了捕鲸手的提议。这一事件具有突发性，与前文未提及的自然环境或人物动作直接关联，构成情节转折。石头的“恰好”暗示巧合而非人为，但为何它会在此刻落下未作解释。原文未说明石头来源或是否预兆，留下因果关系未解之谜。",
+     "role": "原文",
+     "match": "Just then a stone fell at our feet, and cut short the harpooner’s prop",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　恰好"
+    },
+    {
+     "t": "第 21 章 · 1001 WE LOOKED AT THE",
+     "e": "WE LOOKED AT THE edge of the forest without rising, my hand stopping in the action of putting it to my mouth, Ned Land’s completing its office.",
+     "loc": "第 21 章 · 1001 · 先定位原文再独立生成",
+     "n": "我们凝视森林边缘却未起身，我的手在即将放入口中时停住，暗示动作被中断。此句通过“未起身”与“手停住”形成视觉与动作的双重静止，强化场景的凝滞感。与Ned Land“完成其动作”形成对比，暗示两人行为不同步。未说明为何手停住，是本能反应还是意识选择？原文未解释触发中断的具体原因。",
+     "role": "原文",
+     "match": "WE LOOKED AT THE edge of the forest without rising, my hand stopping i",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未起身 / 手停住 / 完成其动作"
+    },
+    {
+     "t": "第 21 章 · 1002 “Stones do not f",
+     "e": "“Stones do not fall from the sky,” remarked Conseil, “or they would merit the name of aërolites.”",
+     "loc": "第 21 章 · 1002 · 先定位原文再独立生成",
+     "n": "Conseil明确指出“石头不会从天而降”，否则就该被称为“aërolites”（空中陨石）。此语暗示他质疑陨石来源，强调自然现象需符合逻辑。他用“or they would”构建反事实条件，将命名与物理现实挂钩。未解决的问题：为何他不直接称其为“陨石”，而用“aërolites”这一较罕见术语？这是否暗示某种科学立场或语言偏好？",
+     "role": "原文",
+     "match": "“Stones do not fall from the sky,” remarked Conseil, “or they would me",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　石头不会从天而降 / 陨石"
+    },
+    {
+     "t": "第 21 章 · 1003 A second stone, ",
+     "e": "A second stone, carefully aimed, that made a savory pigeon’s leg fall from Conseil’s hand, gave still more weight to his observation. We all three arose, shouldered our guns, and were ready to reply to any attack.",
+     "loc": "第 21 章 · 1003 · 先定位原文再独立生成",
+     "n": "该短语描述第二块石头被精准投掷，击落了 Conseil 手中的一条美味鸽腿，这一动作强化了前文观察的分量。石头的“精心瞄准”暗示投掷者有意识地制造干扰或展示能力，而“鸽腿掉落”是具体结果，与“观察”形成因果关联。但原文未说明投掷者动机或是否故意挑衅，此动机未被解释。",
+     "role": "原文",
+     "match": "A second stone, carefully aimed, that made a savory pigeon’s leg fall ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　精心瞄准 / 鸽腿掉落 / 观察"
+    },
+    {
+     "t": "第 21 章 · 1004 cried Ned Land.",
+     "e": "“Are they apes?” cried Ned Land.",
+     "loc": "第 21 章 · 1004 · 先定位原文再独立生成",
+     "n": "Ned Land的呼喊“Are they apes?”是情绪激动的直接反应，表明他正面对令人震惊的景象，且语气带有质疑或惊愕。该短语以“cried”开头，强调其声音的突兀与情绪强度，暗示他并非冷静观察，而是被视觉冲击触发本能反应。此句未说明他所见之物的确切形态，仅通过疑问句表达认知冲突。未解决的问题是：他为何如此迅速地将所见与“猿猴”关联？是否基于先前经验或文化刻板印象？",
+     "role": "原文",
+     "match": "cried Ned Land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　猿猴"
+    },
+    {
+     "t": "第 21 章 · 1005 “Very nearly—the",
+     "e": "“Very nearly—they are savages.”",
+     "loc": "第 21 章 · 1005 · 先定位原文再独立生成",
+     "n": "该句明示说话者认为对方“几乎就是野蛮人”，语气强烈，暗示其行为或文化已接近原始或非文明状态。短语“Very nearly”强调程度接近，但未完全等同，暗示说话者保留一丝理性或保留空间。此评价与前文可能的对比（如文明人）构成价值判断，但未说明“野蛮”的具体标准或依据，也未解释为何“几乎”而非“完全”。原文未解决“野蛮”的定义及其评判标准。",
+     "role": "原文",
+     "match": "“Very nearly—they are savages.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　几乎就是野蛮人 / 野蛮 / 几乎 / 完全 / 野蛮"
+    },
+    {
+     "t": "第 21 章 · 1006 I said, hurrying",
+     "e": "“To the boat!” I said, hurrying to the sea.",
+     "loc": "第 21 章 · 1006 · 先定位原文再独立生成",
+     "n": "“我喊道，匆匆奔向海边。”此句中，“hurrying to the sea”表明说话人动作急促，意图明确，与前文“to the boat!”形成动作衔接，暗示其目标是赶往船上。此短语强化了紧迫感，与“to the boat!”构成因果关系：因要登船，故急奔海边。未解问题：为何如此急切？是否有外部威胁或时间限制？原文未明示。",
+     "role": "原文",
+     "match": "I said, hurrying to the sea.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我喊道，匆匆奔向海边。 / to the boat! / to the boat!"
+    },
+    {
+     "t": "第 21 章 · 1007 It was indeed ne",
+     "e": "It was indeed necessary to beat a retreat, for about twenty natives, armed with bows and slings, appeared on the skirts of a copse that masked the horizon to the right, hardly a hundred steps from us.",
+     "loc": "第 21 章 · 1007 · 先定位原文再独立生成",
+     "n": "该句明示“撤退确有必要”，因约二十名持弓 sling 的原住民出现在右侧树林边缘，距我方仅百余步，构成直接威胁。短语“a”为冠词，与“twenty natives”构成数量限定，强调人数虽不多但具战术威胁。未解决的问题：为何仅百步距离即触发撤退，而无进一步侦察或火力压制措施？",
+     "role": "原文",
+     "match": "It was indeed necessary to beat a retreat, for about twenty natives, a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　撤退确有必要"
+    },
+    {
+     "t": "第 21 章 · 1008 The savages appr",
+     "e": "Our boat was moored about sixty feet from us. The savages approached us, not running, but making hostile demonstrations. Stones and arrows fell thickly.",
+     "loc": "第 21 章 · 1008 · 先定位原文再独立生成",
+     "n": "该句描述敌方逼近时未奔跑，而是以敌意姿态逼近，暗示其有策略性威慑意图。\"not running\" 表明其行动克制，非仓促攻击；\"hostile demonstrations\" 暗示非直接暴力，而是通过投掷石箭制造压迫感。两者结合体现其战术性威慑，而非单纯暴力。未解决的问题：为何选择“演示”而非直接攻击？是否因观察我方反应？",
+     "role": "原文",
+     "match": "The savages approached us, not running, but making hostile demonstrati",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　演示"
+    },
+    {
+     "t": "第 21 章 · 1009 Ned Land had not",
+     "e": "Ned Land had not wished to leave his provisions; and, in spite of his imminent danger, his pig on one side, and kangaroos on the other, he went tolerably fast. In two minutes we were on the shore. To load the boat with provisions and arms, to push it out to sea, and ship the oars, was the work of an instant. We had not gone two cables’ lengths when a hundred savages, howling and gesticulating, entered the water up to their waists. I watched to see if their apparition would attract some men from the Nautilus on to the platform. But no. The enormous machine, lying off, was absolutely deserted.",
+     "loc": "第 21 章 · 1009 · 先定位原文再独立生成",
+     "n": "Ned Land不愿舍弃物资，即便面临危险，仍执意携带猪与袋鼠前行，显示其物资优先于安全的矛盾心理。此短语强调他行为的非理性，与后文众人迅速登岸、装备就绪形成对比。其“不顾危险”与“快速行动”构成矛盾，暗示他可能被物资牵制。原文未解释为何他如此执着，亦未说明这些动物是否影响逃生效率，此点尚待澄清。",
+     "role": "原文",
+     "match": "Ned Land had not wished to leave his provisions; and, in spite of his ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不顾危险 / 快速行动"
+    },
+    {
+     "t": "第 21 章 · 1010 After making the",
+     "e": "Twenty minutes later we were on board. The panels were open. After making the boat fast, we entered into the interior of the Nautilus.",
+     "loc": "第 21 章 · 1010 · 先定位原文再独立生成",
+     "n": "在完成系泊动作后，众人进入鹦鹉螺号内部，此句明确交代了登船后的关键动作顺序：先固定船只，再进入舱内，体现操作的严谨性。\"making the boat fast\"是登船前的必要安全步骤，与\"entered into the interior\"构成因果关系。但原文未说明进入时是否有人引导或内部结构如何，具体空间过渡过程仍存疑。",
+     "role": "原文",
+     "match": "After making the boat fast, we entered into the interior of the Nautil",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1011 Captain Nemo was",
+     "e": "I descended to the drawing-room, from whence I heard some chords. Captain Nemo was there, bending over his organ, and plunged in a musical ecstasy.",
+     "loc": "第 21 章 · 1011 · 先定位原文再独立生成",
+     "n": "尼莫船长在客厅，俯身于风琴前，沉浸于音乐之中。此句明示他正专注演奏，且情绪投入，暗示音乐是他此刻的中心活动。风琴与“沉浸”形成感官与心理的双重描写，强化其艺术性。但原文未说明他为何在此演奏，亦未交代听众反应，故其动机与现场氛围仍属未解之谜。",
+     "role": "原文",
+     "match": "Captain Nemo was there, bending over his organ, and plunged in a music",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　沉浸"
+    },
+    {
+     "t": "第 21 章 · 1012 “Captain!”",
+     "e": "“Captain!”",
+     "loc": "第 21 章 · 1012 · 先定位原文再独立生成",
+     "n": "“Captain!”是直接称呼，表明说话者正向船长发出指令或警报，具有紧急或正式语境。该短语未说明说话者身份或具体事由，仅暗示权威层级与即时性。其后无动作描述，故无法判断是否已引发回应或后续事件。原文未交代“Captain”是否在场、是否听见，亦未说明该呼喊的后果或目的，留下“是否被响应”的未解疑问。",
+     "role": "原文",
+     "match": "“Captain!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　是否被响应"
+    },
+    {
+     "t": "第 21 章 · 1013 He did not hear ",
+     "e": "He did not hear me.",
+     "loc": "第 21 章 · 1013 · 先定位原文再独立生成",
+     "n": "该句明示说话者认为对方未听见自己，暗示沟通失败。此陈述无动作描写，仅表达主观认知，未说明为何未听见（如对方是否故意、是否环境干扰等）。未解释“未听见”是否因距离、噪音或对方注意力转移所致。原文未解决“未听见”背后的具体原因或后续影响。",
+     "role": "原文",
+     "match": "He did not hear me.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未听见 / 未听见"
+    },
+    {
+     "t": "第 21 章 · 1014 I said again, to",
+     "e": "“Captain!” I said again, touching his hand.",
+     "loc": "第 21 章 · 1014 · 先定位原文再独立生成",
+     "n": "“我再次说道，同时触碰他的手”这一动作表明说话者试图通过重复呼喊与肢体接触强化沟通意图，暗示对方可能未回应或处于疏离状态。触碰手部是具象化的亲近行为，与“again”形成语义张力——既强调重复，又暗含情绪递进。但原文未说明对方是否回应，也未交代说话者为何坚持此动作，其心理动机与情境背景仍存疑。",
+     "role": "原文",
+     "match": "I said again, touching his hand.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我再次说道，同时触碰他的手"
+    },
+    {
+     "t": "第 21 章 · 1015 Have you botaniz",
+     "e": "He shuddered, and, turning round, said: “Ah! it is you, professor? Well, have you had a good hunt? Have you botanized successfully?”",
+     "loc": "第 21 章 · 1015 · 先定位原文再独立生成",
+     "n": "“Have you botanized successfully?” 是对对方植物采集成果的直接询问，暗示对话者此前可能在野外进行过植物考察。该短语与“shuddered”和“turning round”形成情绪与动作的转折，表明说话人对教授的出现感到意外或不悦。但“botanized”一词未说明其是否为专业术语或俚语，原文未解释为何用此词而非“collected plants”，也未说明教授是否真有植物采集行为。",
+     "role": "原文",
+     "match": "Have you botanized successfully?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　collected plants"
+    },
+    {
+     "t": "第 21 章 · 1016 “Yes, captain; b",
+     "e": "“Yes, captain; but we have unfortunately brought a troop of bipeds, whose vicinity troubles me.”",
+     "loc": "第 21 章 · 1016 · 先定位原文再独立生成",
+     "n": "该句明示说话者服从上级指令，但同时表达对携带“双足生物”的担忧，暗示这些生物可能带来麻烦。短语“unfortunately brought”表明行动非自愿或非理想，与“troop of bipeds”形成因果关系——后者是引发担忧的直接原因。未解决的问题：为何说话者不直接拒绝或替换这些生物，而选择“不幸带来”这一委婉表达？",
+     "role": "原文",
+     "match": "“Yes, captain; but we have unfortunately brought a troop of bipeds, wh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　双足生物 / 不幸带来"
+    },
+    {
+     "t": "第 21 章 · 1017 “What bipeds?”",
+     "e": "“What bipeds?”",
+     "loc": "第 21 章 · 1017 · 先定位原文再独立生成",
+     "n": "“what bipeds?” 是对前文提及的“双足动物”或“两足生物”提出质疑或反问，暗示说话者认为该类生物不具代表性或存在争议。此短语可能用于强调某种生物分类的模糊性，或隐含对“人类是否唯一双足生物”的反思。其后未展开具体生物实例，故未明确该质疑针对何物，亦未说明为何“双足”本身引发疑问。",
+     "role": "原文",
+     "match": "“What bipeds?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what bipeds? / 双足动物 / 两足生物 / 人类是否唯一双足生物 / 双足"
+    },
+    {
+     "t": "第 21 章 · 1018 “Savages.”",
+     "e": "“Savages.”",
+     "loc": "第 21 章 · 1018 · 先定位原文再独立生成",
+     "n": "“Savages.” 是一个带有强烈贬义的标签，用于指代被殖民者或征服者视为野蛮、未开化的群体。该词在语境中常作为权力话语的工具，强化征服者的优越感，同时贬低被征服者的文化与行为。它与其他细节如“文明”“秩序”形成对比，暗示价值判断的不平等。但原文未解释为何特定群体被如此定义，也未说明该词在不同语境中的演变或接受度。",
+     "role": "原文",
+     "match": "“Savages.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　文明 / 秩序"
+    },
+    {
+     "t": "第 21 章 · 1019 “So you are asto",
+     "e": "“Savages!” he echoed ironically. “So you are astonished, professor, at having set foot on a strange land and finding savages? Savages! Where are there not any? Besides, are they worse than others, these whom you call savages?”",
+     "loc": "第 21 章 · 1019 · 先定位原文再独立生成",
+     "n": "该短语是说话者对教授的反问，意在揭示教授对陌生土地与原住民的震惊实属多余。说话者以“教授”称呼对方，暗示其学术身份，却用“astonished”一词讽刺其认知局限。此句与后文“Savages!”形成语义张力，前者强调教授的惊讶，后者则质疑其价值判断。未解决的问题：说话者如何定义“陌生土地”与“野蛮人”的边界？是否隐含文化优越感？",
+     "role": "原文",
+     "match": "“So you are astonished, professor, at having set foot on a strange lan",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　教授 / 陌生土地 / 野蛮人"
+    },
+    {
+     "t": "第 21 章 · 1020 “But, captain——”",
+     "e": "“But, captain——”",
+     "loc": "第 21 章 · 1020 · 先定位原文再独立生成",
+     "n": "“但，船长——”是对话中突然插入的打断语，暗示说话者欲言又止或情绪急迫，可能因紧急状况或强烈情绪打断原对话。此短语未完成，表明后续内容被截断或未展开，与上下文形成悬置张力。其未说明打断原因，也未交代对方反应，留下“为何打断”“是否成功”等未解问题。",
+     "role": "原文",
+     "match": "“But, captain——”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　但，船长—— / 为何打断 / 是否成功"
+    },
+    {
+     "t": "第 21 章 · 1021 “How many have y",
+     "e": "“How many have you counted?”",
+     "loc": "第 21 章 · 1021 · 先定位原文再独立生成",
+     "n": "该短语为直接提问句，询问对方已统计的数量，暗示存在一个可计数的对象集合，且说话者期待对方提供具体数字。其结构“how many + have you counted”表明动作已完成，强调结果而非过程。未说明对象是什么，也未交代计数范围或标准，因此无法判断计数是否准确或是否完整。原文未解决“计数对象为何”及“计数依据是否统一”的问题。",
+     "role": "原文",
+     "match": "“How many have you counted?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　how many + have you counted / 计数对象为何 / 计数依据是否统一"
+    },
+    {
+     "t": "第 21 章 · 1022 “A hundred at le",
+     "e": "“A hundred at least.”",
+     "loc": "第 21 章 · 1022 · 先定位原文再独立生成",
+     "n": "“至少一百”是说话者对数量的最低估计，暗示实际数字可能更高，但未给出确切值。该短语常用于强调下限，同时保留模糊性以避免绝对化。其与上下文的联系在于，说话者可能在回应质疑或提供保守判断。未解决的问题是：为何选择“至少一百”而非其他数字？是否因缺乏精确数据或有意模糊？",
+     "role": "原文",
+     "match": "“A hundred at least.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　至少一百 / 至少一百"
+    },
+    {
+     "t": "第 21 章 · 1023 Aronnax,” replie",
+     "e": "“M. Aronnax,” replied Captain Nemo, placing his fingers on the organ stops, “when all the natives of Papua are assembled on this shore, the Nautilus will have nothing to fear from their attacks.”",
+     "loc": "第 21 章 · 1023 · 先定位原文再独立生成",
+     "n": "当阿龙纳斯询问时，尼摩船长以手指触碰风琴琴键，这一动作象征他正掌控某种“声音”或“力量”来威慑潜在威胁。他声称当巴布亚全境土著集结时，鹦鹉螺号将无惧攻击，暗示其船体或武器系统具备压倒性防御力。但“风琴琴键”与“防御”无直接关联，属明示动作，其象征意义未被证实。原文未解释为何琴键动作能代表威慑，亦未说明“土著集结”是否真实存在。",
+     "role": "原文",
+     "match": "Aronnax,” replied Captain Nemo, placing his fingers on the organ stops",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　声音 / 力量 / 风琴琴键 / 防御 / 土著集结"
+    },
+    {
+     "t": "第 21 章 · 1024 I was alone for ",
+     "e": "The captain’s fingers were then running over the keys of the instrument, and I remarked that he touched only the black keys, which gave to his melodies an essentially Scotch character. Soon he had forgotten my presence, and had plunged into a reverie that I did not disturb. I went up again on to the platform—night had already fallen; for, in this low latitude, the sun sets rapidly and without twilight. I could only see the island indistinctly; but the numerous fires lighted on the beach showed that the natives did not think of leaving it. I was alone for several hours, sometimes thinking of the natives—but without any dread of them, for the imperturbable confidence of the captain was catching—sometimes forgetting them to admire the splendors of the night in the tropics. My remembrances went to France, in the train of those zodiacal stars that would shine in some hours’ time. The moon shone in the midst of the constellations of the zenith.",
+     "loc": "第 21 章 · 1024 · 先定位原文再独立生成",
+     "n": "作者描述自己在夜晚独自伫立于平台，数小时间思绪游移：或忆及岛上居民，却无惧意，因船长沉稳之态令人安心；或沉醉于热带夜景之壮丽。此句“我独自数小时”为明示，与前文“船长沉浸遐想”“夜已降临”形成时间与空间上的孤寂对照。未解之问：作者为何在无威胁情境下仍反复忆及原住民？是否暗示潜在文化隔阂或心理投射？",
+     "role": "原文",
+     "match": "I was alone for several hours, sometimes thinking of the natives—but w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我独自数小时 / 船长沉浸遐想 / 夜已降临"
+    },
+    {
+     "t": "第 21 章 · 1025 The night slippe",
+     "e": "The night slipped away without any mischance, the islanders frightened, no doubt, at the sight of a monster aground in the bay. The panels were open, and would have offered an easy access to the interior of the Nautilus.",
+     "loc": "第 21 章 · 1025 · 先定位原文再独立生成",
+     "n": "夜间平静无事，未发生意外，岛上居民因看到搁浅的怪物而惊恐。此句明示夜间无事故，暗示居民恐惧源于视觉冲击，而非实际威胁。短语“frightened”与“monster aground”形成因果，但未说明怪物是否真实或是否被误认。原文未解释居民为何未采取行动，也未说明怪物是否被发现后仍保持静止。",
+     "role": "原文",
+     "match": "The night slipped away without any mischance, the islanders frightened",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1026 At six o’clock i",
+     "e": "At six o’clock in the morning of the 8th of January, I went up on to the platform. The dawn was breaking. The island soon showed itself through the dissipating fogs—first the shore, then the summits.",
+     "loc": "第 21 章 · 1026 · 先定位原文再独立生成",
+     "n": "作者在1月8日清晨六点登上平台，此时天色初明，雾气渐散，岛屿轮廓逐步显现。此句明示了具体时间、地点与观察行为，为后文“岛屿浮现”的视觉过程提供时间锚点。但未说明作者为何选择此时登高，亦未交代平台位置或天气变化的动因，这些细节尚待补充。",
+     "role": "原文",
+     "match": "At six o’clock in the morning of the 8th of January, I went up on to t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　岛屿浮现"
+    },
+    {
+     "t": "第 21 章 · 1027 The natives were",
+     "e": "The natives were there, more numerous than on the day before—500 or 600 perhaps—some of them, profiting by the low water, had come on to the coral, at less than two cables’ lengths from the Nautilus. I distinguished them easily; they were true Papuans, with athletic figures; men of good race, large high foreheads—large, but not broad, and flat—and white teeth. Their woolly hair, with a reddish tinge, showed off on their black, shining bodies like those of the Nubians. From the lobes of their ears, cut and distended, hung chaplets of bones. Most of these savages were naked. Among them I remarked some women dressed from the hips to the knees in quite a crinoline of herbs, that sustained a vegetable waistband. Some chiefs had ornamented their necks with a crescent and collars of glass beads, red and white; nearly all were armed with bows, arrows, and shields, and carried on their shoulders a sort of net containing those round stones which they cast from their slings with great skill. One of these chiefs, rather near to the Nautilus, examined it attentively. He was, perhaps, a “mado” of high rank, for he was draped in a mat of banana leaves notched round the edges, and set off with brilliant colors.",
+     "loc": "第 21 章 · 1027 · 先定位原文再独立生成",
+     "n": "该句明示原住民数量较前日增多，约五百至六百人，且部分因水位下降登至珊瑚礁，距鹦鹉螺号不足两海缆。此细节暗示环境变化（水位）影响人类活动范围，为后续观察提供背景。未解决的问题：为何水位下降会促使他们靠近潜艇？是否与资源或防御有关？原文未解释其动机。",
+     "role": "原文",
+     "match": "The natives were there, more numerous than on the day before—500 or 60",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1028 I could easily h",
+     "e": "I could easily have knocked down this native, who was within a short length; but I thought that it was better to wait for real hostile demonstrations. Between Europeans and savages, it is proper for the Europeans to parry sharply, not to attack.",
+     "loc": "第 21 章 · 1028 · 先定位原文再独立生成",
+     "n": "作者描述自己本可轻易击倒一名近在咫尺的土著，但选择克制。此句明示作者具备物理能力与距离优势，却主动放弃攻击，体现其对“欧洲人应以防御为主”的立场。该行为与后文“等待敌意表现”形成因果逻辑，暗示作者将“克制”视为策略而非软弱。未解决的问题：作者为何将“防御”定义为“正当”，而未说明土著是否曾有敌意行为？",
+     "role": "原文",
+     "match": "I could easily have knocked down this native, who was within a short l",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　欧洲人应以防御为主 / 等待敌意表现 / 克制 / 防御 / 正当"
+    },
+    {
+     "t": "第 21 章 · 1029 During low water",
+     "e": "During low water the natives roamed about near the Nautilus, but were not troublesome; I heard them frequently repeat the word “Assai,” and by their gestures I understood that they invited me to go on land, an invitation that I declined.",
+     "loc": "第 21 章 · 1029 · 先定位原文再独立生成",
+     "n": "在低潮时，当地原住民在鹦鹉螺号附近游荡，但并未造成麻烦。此句明示了时间（低潮）、地点（鹦鹉螺号附近）与行为（游荡），暗示他们虽靠近但无敌意。后文提到他们重复“Assai”并以手势邀请登岸，但主角拒绝。此处“were not troublesome”与后文“邀请”形成对比，暗示原住民行为虽主动但无威胁。未解决的问题：为何低潮时原住民更频繁出现？是否与潮汐影响其活动范围有关？",
+     "role": "原文",
+     "match": "During low water the natives roamed about near the Nautilus, but were ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　邀请"
+    },
+    {
+     "t": "第 21 章 · 1030 So that, on that",
+     "e": "So that, on that day, the boat did not push off, to the great displeasure of Master Land, who could not complete his provisions.",
+     "loc": "第 21 章 · 1030 · 先定位原文再独立生成",
+     "n": "该句明示“船未离岸”是“陆主极度不满”的直接结果，暗示其未完成补给任务。短语“so that”表明因果关系，船未离岸导致陆主不满，但未说明陆主为何如此在意，也未解释船为何未离岸——是人为延误还是客观原因？原文未解决“船未离岸”的具体动因与陆主情绪的深层关联。",
+     "role": "原文",
+     "match": "So that, on that day, the boat did not push off, to the great displeas",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船未离岸 / 陆主极度不满 / so that / 船未离岸"
+    },
+    {
+     "t": "第 21 章 · 1031 Moreover, it was",
+     "e": "This adroit Canadian employed his time in preparing the viands and meat that he had brought off the island. As for the savages, they returned to the shore about eleven o’clock in the morning, as soon as the coral tops began to disappear under the rising tide; but I saw their numbers had increased considerably on the shore. Probably they came from the neighboring islands, or very likely from Papua. However, I had not seen a single native canoe. Having nothing better to do, I thought of dragging these beautiful limpid waters, under which I saw a profusion of shells, zoöphytes, and marine plants. Moreover, it was the last day that the Nautilus would pass in these parts, if it float in open sea the next day, according to Captain Nemo’s promise.",
+     "loc": "第 21 章 · 1031 · 先定位原文再独立生成",
+     "n": "“Moreover, it was the last day that the Nautilus would pass in these parts”表明潜艇即将离开当前海域，暗示后续行动将不再在此区域展开。此句与前文“若次日浮于公海，按尼摩船长承诺”形成时间与空间上的收束感，强化了“最后”的紧迫性。但原文未说明尼摩船长为何承诺次日浮于公海，也未解释为何“最后一天”需如此强调，其决策依据尚不明确。",
+     "role": "原文",
+     "match": "Moreover, it was the last day that the Nautilus would pass in these pa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　若次日浮于公海，按尼摩船长承诺 / 最后 / 最后一天"
+    },
+    {
+     "t": "第 21 章 · 1032 I therefore call",
+     "e": "I therefore called Conseil, who brought me a little light drag, very like those for the oyster fishery. Now to work! For two hours we fished unceasingly, but without bringing up any rarities. The drag was filled with midasears, harps, melames, and particularly the most beautiful hammers I have ever seen. We also brought up some holothurias, pearl oysters, and a dozen little turtles, that were reserved for the pantry on board.",
+     "loc": "第 21 章 · 1032 · 先定位原文再独立生成",
+     "n": "作者因先前未提及的捕捞需求，立即召唤助手Conseil，后者递来一个轻便拖网，其设计类似牡蛎渔业所用工具，暗示该设备适于浅海或特定水域作业。此拖网虽轻巧，却在两小时内捕获大量普通鱼类与无脊椎动物，如海参、海胆、海龟等，说明其效率高但非针对珍稀物种。未解决的问题：为何作者未提前准备更专业的捕捞工具，而选择此简易设备？",
+     "role": "原文",
+     "match": "I therefore called Conseil, who brought me a little light drag, very l",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1033 Conseil was just",
+     "e": "But just when I expected it least, I put my hand on a wonder, I might say a natural deformity, very rarely met with. Conseil was just dragging, and his net came up filled with divers ordinary shells, when, all at once, he saw me plunge my arm quickly into the net, to draw out a shell, and heard me utter a conchological cry, that is to say, the most piercing cry that human throat can utter.",
+     "loc": "第 21 章 · 1033 · 先定位原文再独立生成",
+     "n": "Conseil正拖网时，网兜突然浮出水面，内含多种普通贝壳。此时作者伸手取壳，发出尖锐的鸣叫，暗示他发现罕见之物。此句明示拖网动作与网中内容，但未说明为何“普通贝壳”会引发作者异常反应，也未解释“自然畸形”与贝壳的关联。原文未解答：为何普通贝壳能触发如此强烈反应？",
+     "role": "原文",
+     "match": "Conseil was just dragging, and his net came up filled with divers ordi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　普通贝壳 / 自然畸形"
+    },
+    {
+     "t": "第 21 章 · 1034 “Has master been",
+     "e": "“What is the matter, sir?” he asked, in surprise. “Has master been bitten?”",
+     "loc": "第 21 章 · 1034 · 先定位原文再独立生成",
+     "n": "该句为仆人对主人状况的直接询问，体现其对主人异常状态的关切。短语“Has master been bitten?”暗示主人可能遭遇外伤或中毒，但未说明咬人者或咬伤原因。此句与前文“what is the matter, sir?”形成因果呼应，前者设问，后者给出具体疑点。原文未解释“咬”是否真实发生，亦未交代咬伤后果或责任方，留下事件真实性与后续影响的悬疑。",
+     "role": "原文",
+     "match": "“Has master been bitten?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what is the matter, sir?"
+    },
+    {
+     "t": "第 21 章 · 1035 “No, my boy, but",
+     "e": "“No, my boy, but I would willingly have given a finger for my discovery.”",
+     "loc": "第 21 章 · 1035 · 先定位原文再独立生成",
+     "n": "这句话中“no, my boy”是安抚性回应，否定前文可能的质疑或反驳；“but I would willingly have given a finger for my discovery”则强调发现之珍贵，用极端牺牲（割指）凸显其价值。此语暗示发现者极度珍视成果，且可能隐含对他人轻视的不满。未解决的问题：为何仅用“finger”而非更重代价？是否暗示发现过程之痛或社会对科学价值的轻视？",
+     "role": "原文",
+     "match": "“No, my boy, but I would willingly have given a finger for my discover",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　no, my boy"
+    },
+    {
+     "t": "第 21 章 · 1036 “What discovery?",
+     "e": "“What discovery?”",
+     "loc": "第 21 章 · 1036 · 先定位原文再独立生成",
+     "n": "“what discovery?” 是一个疑问句，用于追问某个具体发现的内容，暗示前文提及了某项发现但未详述。该短语与上下文中的信息形成互动，可能指向科学、历史或技术领域中的某个未明确说明的成果。其核心作用是引导对话或文本聚焦于发现本身。但原文未说明该发现为何重要，也未交代提问者身份或语境，因此无法判断其背后动机或后续影响。",
+     "role": "原文",
+     "match": "“What discovery?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what discovery?"
+    },
+    {
+     "t": "第 21 章 · 1037 “This shell,” I ",
+     "e": "“This shell,” I said, holding up the object of my triumph.",
+     "loc": "第 21 章 · 1037 · 先定位原文再独立生成",
+     "n": "“this shell”是说话者展示的实物，作为其“ triumph”（胜利/成就）的象征。动作“holding up”表明其具有展示性，强调该物的重要性。短语“object of my triumph”将贝壳与个人成就直接绑定，暗示其价值或意义超越物质本身。未解决的问题：为何选择贝壳？它是否具有特殊象征意义？原文未解释其文化或个人背景。",
+     "role": "原文",
+     "match": "“This shell,” I said, holding up the object of my triumph.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　this shell"
+    },
+    {
+     "t": "第 21 章 · 1038 “It is simply an",
+     "e": "“It is simply an olive porphyry, genus olive, order of the pectinibranchidæ, class of gasteropods, sub-class of molluska.”",
+     "loc": "第 21 章 · 1038 · 先定位原文再独立生成",
+     "n": "该句以“它只是橄榄岩”开篇，实为对某种生物的分类描述，但“橄榄岩”实为地质术语，此处属误用或戏谑。其后“属橄榄、瓣鳃类、腹足纲、软体动物亚门”构成标准生物分类层级，但前半句地质术语与后半句生物分类明显矛盾。作者可能故意混淆术语制造荒谬感，或为讽刺分类学的僵化。未解决的问题：为何将地质术语强行套用于生物分类？意图不明。",
+     "role": "原文",
+     "match": "“It is simply an olive porphyry, genus olive, order of the pectinibran",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　它只是橄榄岩 / 橄榄岩 / 属橄榄、瓣鳃类、腹足纲、软体动物亚门"
+    },
+    {
+     "t": "第 21 章 · 1039 “Yes, Conseil; b",
+     "e": "“Yes, Conseil; but instead of being rolled from right to left, this olive turns from left to right.”",
+     "loc": "第 21 章 · 1039 · 先定位原文再独立生成",
+     "n": "这句话明确指出橄榄滚动方向与预期相反，从左向右而非右向左，暗示观察者对运动方向的预判被打破。此描述可能用于强调视觉错觉或物理现象的反常性，与前文对滚动机制的假设形成对比。未说明为何方向逆转，也未解释其是否具有象征意义或科学依据。",
+     "role": "原文",
+     "match": "“Yes, Conseil; but instead of being rolled from right to left, this ol",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1040 “Is it possible?",
+     "e": "“Is it possible?”",
+     "loc": "第 21 章 · 1040 · 先定位原文再独立生成",
+     "n": "“Is it possible?” 是一个开放式疑问句，用于质疑某事是否在逻辑或现实中可实现。它常作为引子，引导后续论证或实验设计，暗示作者或对话者对可行性存疑。该短语本身无具体事件，但常与技术、科学或哲学假设关联，其后常接具体条件或数据支撑。未解决的问题：该短语是否预设了某种隐含前提？例如，是否默认“可能性”需有可验证的路径？",
+     "role": "原文",
+     "match": "“Is it possible?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　可能性"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

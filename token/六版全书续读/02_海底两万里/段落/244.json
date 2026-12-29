@@ -1,0 +1,54 @@
+{
+ "id": 244,
+ "text": "The chase began again, and the captain, leaning toward me, said:",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "69",
+   64
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "chase",
+  "leaning",
+  "began",
+  "toward"
+ ],
+ "spans": [
+  [
+   0,
+   64
+  ]
+ ],
+ "center": [
+  0,
+  64
+ ],
+ "quote": "The chase began again, and the captain, leaning toward me, said:",
+ "contrast": "",
+ "previous": 0.3002487123012543,
+ "link": 1014,
+ "similarity": 0.6808,
+ "note": "与上段关联较弱。跨章 1014，向量相近，未命中共词。",
+ "ask": "结合「chase」，行动改变了谁的处境？",
+ "interpretation": "“the chase began again”表明此前的追逐已暂停或结束，现重启，暗示情节延续性。“leaning toward me”显示船长主动靠近说话者，带有私密或紧急语气，可能为传递关键信息。此句为场景转换节点，连接前文动作与后文对话。未解决的问题：船长为何重启追逐？是否因外部威胁或内部决策？",
+ "anchor": "The chase began again, and the captain, leaning toward me, said:",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 130,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the chase began again"
+ ]
+}

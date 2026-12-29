@@ -1,0 +1,102 @@
+{
+ "id": 456,
+ "text": "“My travels were long, and the sufferings I endured intense. It was late in autumn when I quitted the district where I had so long resided. I travelled only at night, fearful of encountering the visage of a human being. Nature decayed around me, and the sun became heatless; rain and snow poured around me; mighty rivers were frozen; the surface of the earth was hard, and chill, and bare, and I found no shelter. Oh, earth! how often did I imprecate curses on the cause of my being! The mildness of my nature had fled, and all within me was turned to gall and bitterness. The nearer I approached to your habitation, the more deeply did I feel the spirit of revenge enkindled in my heart. Snow fell, and the waters were hardened; but I rested not. A few incidents now and then directed me, and I possessed a map of the country; but I often wandered wide from my path. The agony of my feelings allowed me no respite: no incident occurred from which my rage and misery could not extract its food; but a circumstance that happened when I arrived on the confines of Switzerland, when the sun had recovered its warmth, and the earth again began to look green, confirmed in an especial manner the bitterness and horror of my feelings.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "18",
+   1228
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "bitterness",
+  "earth",
+  "snow",
+  "encountering"
+ ],
+ "spans": [
+  [
+   0,
+   60
+  ],
+  [
+   60,
+   139
+  ],
+  [
+   139,
+   219
+  ],
+  [
+   219,
+   413
+  ],
+  [
+   413,
+   424
+  ],
+  [
+   424,
+   483
+  ],
+  [
+   483,
+   572
+  ],
+  [
+   572,
+   688
+  ],
+  [
+   688,
+   747
+  ],
+  [
+   747,
+   867
+  ],
+  [
+   867,
+   1112
+  ],
+  [
+   1112,
+   1228
+  ]
+ ],
+ "center": [
+  0,
+  60
+ ],
+ "quote": "“My travels were long, and the sufferings I endured intense.",
+ "contrast": " Snow fell, and the waters were hardened; but I rested not.",
+ "previous": 0.7331639528274536,
+ "link": 719,
+ "similarity": 0.8265,
+ "note": "延续上段，线索「but」。跨章 719，共词 nature, often, directed, path。",
+ "ask": "结合「bitterness」，观察者看不到什么？",
+ "interpretation": "这段文字开篇即点明“我的旅行漫长，所受苦难剧烈”，为后文铺垫了极端的身心状态。此短语是全段情绪基调的锚点，与“我夜行避人”“自然衰败”“无处可避”等细节形成因果链，凸显主角在物理与心理双重折磨下的孤绝。但原文未解释为何“苦难”如此剧烈——是否因复仇执念？抑或环境本身？此问题未被解答。",
+ "anchor": "“My travels were long, and the sufferings I endured intense.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 383,
+  "total_tokens": 489,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的旅行漫长，所受苦难剧烈",
+  "我夜行避人",
+  "自然衰败",
+  "无处可避",
+  "苦难"
+ ]
+}

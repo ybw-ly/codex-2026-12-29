@@ -1,0 +1,72 @@
+{
+ "id": 1382,
+ "text": "The next day (30th of January), when the Nautilus went to the surface of the ocean, there was no land in sight. Its course was N.N.E., in the direction of the Sea of Oman, between Arabia and the Indian Peninsula, which serves as an outlet to the Persian Gulf. It was evidently a block without any possible egress. Where was Captain Nemo taking us to? I could not say. This, however, did not satisfy the Canadian, who that day came to me asking where we were going.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "5",
+   464
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "serves",
+  "egress",
+  "satisfy",
+  "oman"
+ ],
+ "spans": [
+  [
+   0,
+   111
+  ],
+  [
+   111,
+   259
+  ],
+  [
+   259,
+   313
+  ],
+  [
+   313,
+   350
+  ],
+  [
+   350,
+   367
+  ],
+  [
+   367,
+   464
+  ]
+ ],
+ "center": [
+  0,
+  111
+ ],
+ "quote": "The next day (30th of January), when the Nautilus went to the surface of the ocean, there was no land in sight.",
+ "contrast": " This, however, did not satisfy the Canadian, who that day came to me asking where we were going.",
+ "previous": 0.5099621415138245,
+ "link": 2287,
+ "similarity": 0.8457,
+ "note": "邻段对照，线索「however」。跨章 2287，共词 sight, going, canadian, land。",
+ "ask": "结合「serves」，行动改变了谁的处境？",
+ "interpretation": "次日一月三十日，鹦鹉螺号浮出海面，此时无陆地在望，航向为东北偏北，正驶向阿曼海，位于阿拉伯半岛与印度半岛之间，此地是波斯湾的出口。该区域无出口，形成地理死胡同。作者明确指出鹦鹉螺号此时处于无路可退的境地，但未说明其目的。加拿大人对此提出质疑，暗示作者对航向的困惑。未解决的问题：为何选择此无出口区域？是否为故意设局？",
+ "anchor": "The next day (30th of January), when the Nautilus went to the surface ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 228,
+  "total_tokens": 347,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

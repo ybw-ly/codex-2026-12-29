@@ -1,0 +1,69 @@
+{
+ "id": 1266,
+ "text": "“We are accustomed to them,” replied Captain Nerno, “and in time you will be too. However, we shall be armed, and on the road we may be able to hunt some of the tribe. It is interesting. So, till tomorrow, sir, and early.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "17",
+   222
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "tribe",
+  "early",
+  "tomorrow",
+  "nerno"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   167
+  ],
+  [
+   167,
+   186
+  ],
+  [
+   186,
+   222
+  ]
+ ],
+ "center": [
+  0,
+  81
+ ],
+ "quote": "“We are accustomed to them,” replied Captain Nerno, “and in time you will be too.",
+ "contrast": " However, we shall be armed, and on the road we may be able to hunt some of the tribe.",
+ "previous": 0.5708906650543213,
+ "link": 81,
+ "similarity": 0.7362,
+ "note": "邻段对照，线索「However」。跨章 81，共词 will。",
+ "ask": "结合「tribe」，行动改变了谁的处境？",
+ "interpretation": "队长内尔诺表示他们已习惯这些生物，暗示团队已适应环境。他进一步说明未来你也会习惯，同时强调武装准备和狩猎部落成员的可能性，体现生存策略与现实风险并存。此语暗示“习惯”是适应过程的结果，但未明确“习惯”是否包含心理或生理层面。原文未解释“习惯”如何具体形成，也未说明“猎杀部落”是否被官方允许或是否构成道德冲突。",
+ "anchor": "“We are accustomed to them,” replied Captain Nerno, “and in time you w",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 173,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "习惯",
+  "习惯",
+  "习惯",
+  "猎杀部落"
+ ]
+}

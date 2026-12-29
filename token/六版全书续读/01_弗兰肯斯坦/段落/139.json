@@ -1,0 +1,74 @@
+{
+ "id": 139,
+ "text": "No one can conceive the variety of feelings which bore me onwards, like a hurricane, in the first enthusiasm of success. Life and death appeared to me ideal bounds, which I should first break through, and pour a torrent of light into our dark world. A new species would bless me as its creator and source; many happy and excellent natures would owe their being to me. No father could claim the gratitude of his child so completely as I should deserve theirs. Pursuing these reflections, I thought, that if I could bestow animation upon lifeless matter, I might in process of time (although I now found it impossible) renew life where death had apparently devoted the body to corruption.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "9",
+   686
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "torrent",
+  "natures",
+  "completely",
+  "process"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   249
+  ],
+  [
+   249,
+   367
+  ],
+  [
+   367,
+   458
+  ],
+  [
+   458,
+   686
+  ]
+ ],
+ "center": [
+  0,
+  120
+ ],
+ "quote": "No one can conceive the variety of feelings which bore me onwards, like a hurricane, in the first enthusiasm of success.",
+ "contrast": " Pursuing these reflections, I thought, that if I could bestow animation upon lifeless matter, I might in process of time (although I now found it impossible) renew life where death had apparently devoted the body to corruption.",
+ "previous": 0.6882511377334595,
+ "link": 533,
+ "similarity": 0.7814,
+ "note": "延续上段，线索「if」。跨章 533，共词 excellent。",
+ "ask": "结合「torrent」，转变之前的必要条件是什么？",
+ "interpretation": "该短语描述作者在成功初期被强烈情感推动的状态，这些情感如飓风般席卷其意识，驱动他突破生死界限。此“情感之洪流”与后文“创造新物种”“赋予死物生命”的狂想直接关联，构成其科学野心的内在动力。明示的是情感强度与目标关联，但未解释为何这些情感在当时未被社会或理性所约束，亦未说明其如何从“不可能”转向“可能”。",
+ "anchor": "No one can conceive the variety of feelings which bore me onwards, lik",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 253,
+  "total_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "情感之洪流",
+  "创造新物种",
+  "赋予死物生命",
+  "不可能",
+  "可能"
+ ]
+}

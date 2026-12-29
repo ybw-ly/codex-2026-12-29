@@ -1,0 +1,60 @@
+{
+ "id": 681,
+ "text": "I had been calm during the day; but so soon as night obscured the shapes of objects, a thousand fears arose in my mind. I was anxious and watchful, while my right hand grasped a pistol which was hidden in my bosom; every sound terrified me; but I resolved that I would sell my life dearly, and not shrink from the conflict until my own life, or that of my adversary, was extinguished.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "4",
+   384
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "obscured",
+  "hidden",
+  "terrified",
+  "shrink"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   364
+  ],
+  [
+   364,
+   384
+  ]
+ ],
+ "center": [
+  119,
+  364
+ ],
+ "quote": " I was anxious and watchful, while my right hand grasped a pistol which was hidden in my bosom; every sound terrified me; but I resolved that I would sell my life dearly, and not shrink from the conflict until my own life, or that of my adversar",
+ "contrast": "I had been calm during the day; but so soon as night obscured the shapes of objects, a thousand fears arose in my mind.",
+ "previous": 0.5193791389465332,
+ "link": 669,
+ "similarity": 0.7529,
+ "note": "邻段对照，线索「but」。跨章 669，向量相近，未命中共词。",
+ "ask": "结合「obscured」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在夜色降临后陷入高度警觉状态，心理恐惧加剧，但刻意保持镇定以应对潜在威胁。右手紧握藏于胸膛的枪支，这一动作强化了其防御姿态与心理紧张的矛盾性——既想自保又不愿退缩。枪支位置暗示其随时准备反击，但未说明是否已确认敌人存在。原文未解决：作者为何选择将枪藏于胸膛而非更易取用处？",
+ "anchor": "I was anxious and watchful, while my right hand grasped a pistol which",
+ "offset": 120,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 203,
+  "total_tokens": 302,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

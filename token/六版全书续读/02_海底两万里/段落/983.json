@@ -1,0 +1,51 @@
+{
+ "id": 983,
+ "text": "“Why, Conseil?”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "66",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“Why, Conseil?”",
+ "contrast": "",
+ "previous": 0.26530227065086365,
+ "link": 801,
+ "similarity": 0.8736,
+ "note": "与上段关联较弱，线索「Why」。跨章 801，共词 conseil。",
+ "ask": "结合「conseil」，答复改变了先前哪项要求？",
+ "interpretation": "“Why, Conseil?” 是叙述者对随从Conseil的直接提问，语气略带惊讶或质问，暗示对方刚做出某事或说出某话，引发叙述者反应。此句未说明具体事件，仅作为对话开端，可能承接前文未完成的动作或陈述。其与Conseil的后续回应形成互动，但原文未交代Conseil为何被问及，也未解释“Why”的具体指向，留下“为何提问”的悬而未决问题。",
+ "anchor": "“Why, Conseil?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 113,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何提问"
+ ]
+}

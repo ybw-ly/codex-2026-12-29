@@ -1,0 +1,52 @@
+{
+ "id": 2320,
+ "text": "Ned Land took his handkerchief to wave in the air; but he had scarcely displayed it, when he was struck down by an iron hand, and fell, in spite of his great strength, upon the deck.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "23",
+   182
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "wave",
+  "displayed",
+  "handkerchief",
+  "deck"
+ ],
+ "spans": [
+  [
+   0,
+   182
+  ]
+ ],
+ "center": [
+  0,
+  182
+ ],
+ "quote": "Ned Land took his handkerchief to wave in the air; but he had scarcely displayed it, when he was struck down by an iron hand, and fell, in spite of his great strength, upon the deck.",
+ "contrast": "",
+ "previous": 0.5185369253158569,
+ "link": 1360,
+ "similarity": 0.7419,
+ "note": "邻段对照，线索「but」。跨章 1360，共词 took, land。",
+ "ask": "结合「wave」，行动改变了谁的处境？",
+ "interpretation": "Ned Land刚举起手帕准备挥舞，动作尚未完成便遭铁手击倒，说明袭击来得突然且迅猛。短语“had scarcely”强调动作刚启动即被中断，凸显其猝不及防。此句明示袭击者力量强大、行动隐秘，但未交代袭击者身份或动机，亦未说明为何手帕举动会触发攻击，是原文未解之谜。",
+ "anchor": "Ned Land took his handkerchief to wave in the air; but he had scarcely",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 163,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

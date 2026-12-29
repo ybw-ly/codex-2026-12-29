@@ -1,0 +1,58 @@
+{
+ "id": 2000,
+ "text": "“No; not unless you attack them. When they have to defend their young, their rage is terrible, and it is not uncommon for them to break the fishing-boats to pieces.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "23",
+   165
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "uncommon",
+  "defend",
+  "rage",
+  "young"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   165
+  ]
+ ],
+ "center": [
+  32,
+  165
+ ],
+ "quote": " When they have to defend their young, their rage is terrible, and it is not uncommon for them to break the fishing-boats to pieces.”",
+ "contrast": "“No; not unless you attack them.",
+ "previous": 0.4716026484966278,
+ "link": 2226,
+ "similarity": 0.6407,
+ "note": "邻段对照，线索「unless」。跨章 2226，共词 attack。",
+ "ask": "结合「uncommon」，动机来自自述还是旁观推断？",
+ "interpretation": "当这些动物为保护幼崽而战斗时，其愤怒程度令人震惊，甚至会摧毁渔船。此句强调防御本能引发的极端攻击性，与前文“除非你主动攻击”形成因果呼应：其破坏力源于被动防御情境。未解决的问题：为何仅在护幼时才如此暴烈？是否与生理或社会结构有关？",
+ "anchor": "When they have to defend their young, their rage is terrible, and it i",
+ "offset": 33,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 153,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "除非你主动攻击"
+ ]
+}

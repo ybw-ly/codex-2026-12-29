@@ -1,0 +1,68 @@
+{
+ "id": 283,
+ "text": "Near one o’clock in the morning, I was seized with dreadful fatigue. My limbs stiffened under the strain of violent cramp. Conseil was obliged to keep me up, and our preservation devolved on him alone. I heard the poor boy pant; his breathing became short and hurried. I found that he could not keep up much longer.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "31",
+   315
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "keep",
+  "strain",
+  "cramp",
+  "stiffened"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   122
+  ],
+  [
+   122,
+   201
+  ],
+  [
+   201,
+   268
+  ],
+  [
+   268,
+   315
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "Near one o’clock in the morning, I was seized with dreadful fatigue.",
+ "contrast": " I heard the poor boy pant; his breathing became short and hurried.",
+ "previous": 0.5618973970413208,
+ "link": 2136,
+ "similarity": 0.7986,
+ "note": "邻段对照。跨章 2136，共词 violent, became, clock, heard。",
+ "ask": "结合「keep」，动机来自自述还是旁观推断？",
+ "interpretation": "凌晨近一点时，我突然感到极度疲惫，这是身体在剧烈痉挛下导致的生理反应。此句明示时间与状态，暗示此前已承受高强度活动。疲劳与肢体僵硬直接关联，说明身体已超负荷。此状态使Conseil被迫承担维持生存的责任，构成后续情节的转折点。未解决的问题：为何此时疲劳骤发？是否与环境或生理极限有关？",
+ "anchor": "Near one o’clock in the morning, I was seized with dreadful fatigue.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 187,
+  "total_tokens": 277,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

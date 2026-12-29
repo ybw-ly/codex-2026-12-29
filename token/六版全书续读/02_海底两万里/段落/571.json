@@ -1,0 +1,62 @@
+{
+ "id": 571,
+ "text": "“Well, captain, but now we come to the real difficulty. I can understand your rising to the surface; but diving below the surface, does not your submarine contrivance encounter a pressure, and consequently undergo an upward thrust of one atmosphere for every thirty feet of water, just about fifteen pounds per square inch?”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "10",
+   324
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "contrivance",
+  "encounter",
+  "undergo",
+  "thrust"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   300
+  ],
+  [
+   300,
+   324
+  ]
+ ],
+ "center": [
+  55,
+  300
+ ],
+ "quote": " I can understand your rising to the surface; but diving below the surface, does not your submarine contrivance encounter a pressure, and consequently undergo an upward thrust of one atmosphere for every thirty feet of water, just about fifteen ",
+ "contrast": "“Well, captain, but now we come to the real difficulty.",
+ "previous": 0.6542127728462219,
+ "link": 125,
+ "similarity": 0.7869,
+ "note": "邻段对照，线索「but」。跨章 125，共词 inch, square, surface, atmosphere。",
+ "ask": "结合「contrivance」，转变之前的必要条件是什么？",
+ "interpretation": "该句指出潜艇上浮易理解，但下潜时会遭遇水压，每三十英尺水深产生约十五磅每平方英寸的向上浮力。此压力与深度成正比，是物理现实，非技术缺陷。但未说明潜艇如何克服此浮力，也未解释为何“向上推力”不导致下潜失败，暗示设计中存在未言明的平衡机制。",
+ "anchor": "I can understand your rising to the surface; but diving below the surf",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 178,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "向上推力"
+ ]
+}

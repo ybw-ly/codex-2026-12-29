@@ -1,0 +1,6 @@
+Python 静态检查通过 · 未执行代码，未验证模块可用性
+共 8 行
+显式引用  sys
+顶层定义
+行 3  def transform(lines)
+行 5  def run(text)

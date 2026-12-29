@@ -1,0 +1,122 @@
+{
+ "id": 188,
+ "text": "One of my first duties on my recovery was to introduce Clerval to the several professors of the university. In doing this, I underwent a kind of rough usage, ill befitting the wounds that my mind had sustained. Ever since the fatal night, the end of my labours, and the beginning of my misfortunes, I had conceived a violent antipathy even to the name of natural philosophy. When I was otherwise quite restored to health, the sight of a chemical instrument would renew all the agony of my nervous symptoms. Henry saw this, and had removed all my apparatus from my view. He had also changed my apartment; for he perceived that I had acquired a dislike for the room which had previously been my laboratory. But these cares of Clerval were made of no avail when I visited the professors. M. Waldman inflicted torture when he praised, with kindness and warmth, the astonishing progress I had made in the sciences. He soon perceived that I disliked the subject; but not guessing the real cause, he attributed my feelings to modesty, and changed the subject from my improvement, to the science itself, with a desire, as I evidently saw, of drawing me out. What could I do? He meant to please, and he tormented me. I felt as if he had placed carefully, one by one, in my view those instruments which were to be afterwards used in putting me to a slow and cruel death. I writhed under his words, yet dared not exhibit the pain I felt. Clerval, whose eyes and feelings were always quick in discerning the sensations of others, declined the subject, alleging, in excuse, his total ignorance; and the conversation took a more general turn. I thanked my friend from my heart, but I did not speak. I saw plainly that he was surprised, but he never attempted to draw my secret from me; and although I loved him with a mixture of affection and reverence that knew no bounds, yet I could never persuade myself to confide to him that event which was so often present to my recollection, but which I feared the detail to another would only impress more deeply.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "17",
+   2042
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "professors",
+  "subject",
+  "changed",
+  "view"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   210
+  ],
+  [
+   210,
+   374
+  ],
+  [
+   374,
+   506
+  ],
+  [
+   506,
+   569
+  ],
+  [
+   569,
+   704
+  ],
+  [
+   704,
+   784
+  ],
+  [
+   784,
+   787
+  ],
+  [
+   787,
+   909
+  ],
+  [
+   909,
+   1149
+  ],
+  [
+   1149,
+   1166
+  ],
+  [
+   1166,
+   1207
+  ],
+  [
+   1207,
+   1360
+  ],
+  [
+   1360,
+   1426
+  ],
+  [
+   1426,
+   1628
+  ],
+  [
+   1628,
+   1684
+  ],
+  [
+   1684,
+   1929
+  ],
+  [
+   1929,
+   2042
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "One of my first duties on my recovery was to introduce Clerval to the several professors of the university.",
+ "contrast": " But these cares of Clerval were made of no avail when I visited the professors.",
+ "previous": 0.6324832439422607,
+ "link": 528,
+ "similarity": 0.8558,
+ "note": "邻段对照，线索「But」。跨章 528，共词 view, clerval, alleging, recollection。",
+ "ask": "结合「professors」，转变之前的必要条件是什么？",
+ "interpretation": "作者康复后首要任务是带克莱尔拜访大学教授，这本应是社交恢复的开端，却因他对自然科学的创伤性厌恶而演变为精神折磨。克莱尔虽体贴地移除实验器材、更换居所，但教授沃尔登的赞美反而加剧了作者的痛苦，因其误判作者抗拒科学源于“谦逊”。作者未言明的真正原因——对科学实验导致其悲剧的恐惧——始终未被克莱尔或沃尔登理解。作者为何选择沉默？是否因害怕被进一步伤害？原文未解答。",
+ "anchor": "One of my first duties on my recovery was to introduce Clerval to the ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 551,
+  "total_tokens": 669,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "谦逊"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": 585,
+ "text": "“To steer this boat to starboard or port, to turn, in a word, following a horizontal plan, I use an ordinary rudder fixed on the back of the stern post, and with one wheel and some tackle to steer by. But I can also make the Nautilus rise and sink, and sink and rise, by a vertical movement by means of two inclined planes fastened to its sides, opposite the center of flotation, planes that move in every direction, and that are worked by powerful levers from the interior. If the planes are kept parallel with the boat, it moves horizontally. If slanted, the Nautilus, according to this inclination, and under the influence of the screw, either sinks diagonally or rises diagonally as it suits me. And even if I wish to rise more quickly to the surface, I ship the screw, and the pressure of the water causes the Nautilus to rise vertically like a balloon filled with hydrogen.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "24",
+   880
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "rise",
+  "steer",
+  "planes",
+  "diagonally"
+ ],
+ "spans": [
+  [
+   0,
+   200
+  ],
+  [
+   200,
+   445
+  ],
+  [
+   445,
+   474
+  ],
+  [
+   474,
+   544
+  ],
+  [
+   544,
+   699
+  ],
+  [
+   699,
+   880
+  ]
+ ],
+ "center": [
+  544,
+  699
+ ],
+ "quote": " If slanted, the Nautilus, according to this inclination, and under the influence of the screw, either sinks diagonally or rises diagonally as it suits me.",
+ "contrast": " But I can also make the Nautilus rise and sink, and sink and rise, by a vertical movement by means of two inclined planes fastened to its sides, opposite the center of flotation, planes that move in every direction, and that are worked by power",
+ "previous": 0.37567466497421265,
+ "link": 548,
+ "similarity": 0.807,
+ "note": "与上段关联较弱，线索「But」。跨章 548，共词 screw, boat, pressure, means。",
+ "ask": "结合「rise」，转变之前的必要条件是什么？",
+ "interpretation": "当倾斜平面时，鹦鹉螺号会依据倾斜角度，配合螺旋桨作用，沿对角线方向升降。此机制将水平舵的转向功能与垂直升降系统结合，通过调整平面角度实现三维运动控制。明示的是倾斜与升降的因果关系，但未说明为何“螺旋桨”在此时必须配合倾斜平面才能实现对角线运动，其物理原理未被解释。",
+ "anchor": "If slanted, the Nautilus, according to this inclination, and under the",
+ "offset": 545,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 308,
+  "total_tokens": 396,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "螺旋桨"
+ ]
+}

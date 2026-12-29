@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "3d832b9c50a06dc059f90d3a46e06e97ee8f7a11156281bfd8016e6e1a27813b",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 960,
+        "height": 540,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 13_演示标题",
+    "id": "made:e690ee72fbef2d6fa957ef1e842f04d8",
+    "version": "ea4b79a9d57dcd95"
+  },
+  "output": "forward.png",
+  "sha": "98375c43af77e09c5694127d894554c8098d020c1a92da62da65cee9af15805c"
+}

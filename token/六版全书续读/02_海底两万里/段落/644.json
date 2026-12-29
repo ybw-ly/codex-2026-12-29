@@ -1,0 +1,65 @@
+{
+ "id": 644,
+ "text": "“Ah!” thought I to myself. “I understand the life of this man; he has made a world apart for himself, in which he treasures all his greatest wonders.”",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "36",
+   150
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "apart",
+  "greatest",
+  "treasures",
+  "wonders"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   26
+  ],
+  [
+   26,
+   150
+  ]
+ ],
+ "center": [
+  26,
+  150
+ ],
+ "quote": " “I understand the life of this man; he has made a world apart for himself, in which he treasures all his greatest wonders.”",
+ "contrast": " thought I to myself.",
+ "previous": 0.5749347805976868,
+ "link": 204,
+ "similarity": 0.6774,
+ "note": "邻段对照。跨章 204，共词 thought。",
+ "ask": "结合「apart」，动机来自自述还是旁观推断？",
+ "interpretation": "“我理解了这个人的生活”表明叙述者已洞察其行为模式，而“他为自己造了一个世界”则具象化这种理解——他构建了一个与外界隔离的精神或物质空间，用以珍藏最珍贵之物。此短语将抽象心理状态转化为具象空间概念，暗示其自我封闭性。但未说明“世界”具体指什么，也未解释为何“珍藏”成为其核心行为。",
+ "anchor": "“I understand the life of this man; he has made a world apart for hims",
+ "offset": 27,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 152,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我理解了这个人的生活",
+  "他为自己造了一个世界",
+  "世界",
+  "珍藏"
+ ]
+}

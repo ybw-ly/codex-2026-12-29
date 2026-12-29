@@ -1,0 +1,47 @@
+{
+ "id": 713,
+ "text": "“Why?”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "66",
+   6
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   6
+  ]
+ ],
+ "center": [
+  0,
+  6
+ ],
+ "quote": "“Why?”",
+ "contrast": "",
+ "previous": 0.21326394379138947,
+ "link": 1579,
+ "similarity": 0.8104,
+ "note": "与上段关联较弱，线索「Why」。跨章 1579，向量相近，未命中共词。",
+ "ask": "结合「“Why?”」，答复改变了先前哪项要求？",
+ "interpretation": "“Why?” 是一个直接的疑问词，用于追问原因或动机。它在对话中常作为回应或转折点，暗示说话者对前文存在不解或挑战。该短语本身无具体语境，需结合上下文判断其指向的对象或事件。原文未提供前文，故无法明确“Why?”所针对的具体行为或现象。其核心功能是引发解释，但未说明解释对象或预期回应。",
+ "anchor": "“Why?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 107,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

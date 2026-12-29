@@ -1,0 +1,21 @@
+{
+  "domain": "14_技术演示",
+  "project": "p20ed0d961c4343cb",
+  "node": "n4890c52287ac4530",
+  "rev": 4,
+  "trial": "解构室 · 14_技术演示",
+  "card": "item:2bd32b9a24b9927d4febb6a5b3b1a3ea",
+  "asset": "made:78f0ca10111d91832e1ade4f94ab46b4",
+  "sha": "20a7f5f6f6304f6cbc09c105499d5f476fde2b9481725af1c647be7db74ee4a6",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

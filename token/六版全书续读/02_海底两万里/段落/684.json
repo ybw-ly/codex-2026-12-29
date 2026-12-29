@@ -1,0 +1,52 @@
+{
+ "id": 684,
+ "text": "After supper, which was served by the steward, mute and impassible, I went to bed, not without some anxiety.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "37",
+   108
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "supper",
+  "mute",
+  "impassible",
+  "anxiety"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ]
+ ],
+ "center": [
+  0,
+  108
+ ],
+ "quote": "After supper, which was served by the steward, mute and impassible, I went to bed, not without some anxiety.",
+ "contrast": "",
+ "previous": 0.432223916053772,
+ "link": 1701,
+ "similarity": 0.6861,
+ "note": "邻段对照。跨章 1701，共词 served, went。",
+ "ask": "结合「supper」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在晚饭后上床，而晚餐由一位沉默无表情的管家端上。此句通过“mute and impassible”强调管家的冷漠与机械性，暗示环境氛围压抑或人物关系疏离。作者“not without some anxiety”表明其情绪紧张，但未说明焦虑来源，仅暗示事件或人物状态引发不安。未解决的问题：为何管家如此冷漠？是否与作者的焦虑直接相关？",
+ "anchor": "After supper, which was served by the steward, mute and impassible, I ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 142,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": 1828,
+ "text": "“I do not call this land,” said the Canadian. “And besides, we are not on it, but beneath it.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "31",
+   94
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "call",
+  "beneath",
+  "besides",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   94
+  ]
+ ],
+ "center": [
+  0,
+  45
+ ],
+ "quote": "“I do not call this land,” said the Canadian.",
+ "contrast": " “And besides, we are not on it, but beneath it.”",
+ "previous": 0.5678306818008423,
+ "link": 1941,
+ "similarity": 0.7212,
+ "note": "邻段对照，线索「but」。跨章 1941，共词 canadian。",
+ "ask": "结合「call」，观察者看不到什么？",
+ "interpretation": "加拿大人这句话明示他拒绝承认这片土地的归属权，暗示其立场与主流认知相悖。他强调“我们不在其上，而在其下”，将“在下”与“在上”形成空间对立，暗示主权或存在方式的差异。此短语与后文的“beneath it”构成语义闭环，但未解释“在下”具体指代什么——是地质层、法律地位，还是文化归属？原文未解决“在下”如何转化为主权主张。",
+ "anchor": "“I do not call this land,” said the Canadian.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 136,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们不在其上，而在其下",
+  "在下",
+  "在上",
+  "在下",
+  "在下"
+ ]
+}

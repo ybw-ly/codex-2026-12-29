@@ -1,0 +1,63 @@
+{
+ "id": 615,
+ "text": "“Immediately upon your being taken ill, all the papers that were on your person were brought me, and I examined them that I might discover some trace by which I could send to your relations an account of your misfortune and illness. I found several letters, and, among others, one which I discovered from its commencement to be from your father. I instantly wrote to Geneva: nearly two months have elapsed since the departure of my letter.—But you are ill; even now you tremble: you are unfit for agitation of any kind.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "29",
+   520
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "send",
+  "unfit",
+  "wrote",
+  "relations"
+ ],
+ "spans": [
+  [
+   0,
+   232
+  ],
+  [
+   232,
+   345
+  ],
+  [
+   345,
+   520
+  ]
+ ],
+ "center": [
+  0,
+  232
+ ],
+ "quote": "“Immediately upon your being taken ill, all the papers that were on your person were brought me, and I examined them that I might discover some trace by which I could send to your relations an account of your misfortune and illness.",
+ "contrast": " I instantly wrote to Geneva: nearly two months have elapsed since the departure of my letter.—But you are ill; even now you tremble: you are unfit for agitation of any kind.”",
+ "previous": 0.5121345520019531,
+ "link": 187,
+ "similarity": 0.7267,
+ "note": "邻段对照，线索「But」。跨章 187，共词 wrote, instantly, letter。",
+ "ask": "结合「send」，答复改变了先前哪项要求？",
+ "interpretation": "当病人刚发病时，所有随身文件即被呈交，目的是为寻线索通知亲属。此行为表明作者急于确认身份与病情，以启动对外联络。文件中发现父亲来信，遂立即致信日内瓦，但已逾两月未回音。此“立即”凸显紧迫性，与后文“你仍颤抖、不宜受扰”形成对照——前者是行动，后者是状态。未解问题：为何作者未在第一时间寄出父亲信件？是否因等待确认病情？",
+ "anchor": "“Immediately upon your being taken ill, all the papers that were on yo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 223,
+  "total_tokens": 336,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "立即",
+  "你仍颤抖、不宜受扰"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 2120,
+ "text": "“Well?” I asked, not catching the captain’s idea.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "25",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "catching",
+  "idea",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   49
+  ]
+ ],
+ "center": [
+  7,
+  49
+ ],
+ "quote": " I asked, not catching the captain’s idea.",
+ "contrast": "“Well?”",
+ "previous": 0.5419504642486572,
+ "link": 232,
+ "similarity": 0.8199,
+ "note": "邻段对照。跨章 232，共词 asked。",
+ "ask": "结合「catching」，答复改变了先前哪项要求？",
+ "interpretation": "“我问”，表明说话者主动发问，但“not catching the captain’s idea”说明他并未理解对方意图。此短语揭示对话中存在认知断层：说话者虽回应，却未接收到或消化对方的逻辑。这种未同步状态暗示沟通障碍或信息缺失。但未说明“well”是否为试探性语句，或对方是否已表达完整想法。",
+ "anchor": "I asked, not catching the captain’s idea.",
+ "offset": 8,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 122,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我问",
+  "well"
+ ]
+}

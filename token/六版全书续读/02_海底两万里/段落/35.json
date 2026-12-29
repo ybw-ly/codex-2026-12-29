@@ -1,0 +1,97 @@
+{
+ "id": 35,
+ "text": "Upon my arrival in New York several persons did me the honor of consulting me on the phenomenon in question. I had published in France a work in quarto, in two volumes, entitled “Mysteries of the Great Submarine Grounds.” This book, highly approved of in the learned world, gained for me a special reputation in this rather obscure branch of Natural History. My advice was asked. As long as I could deny the reality of the fact, I confined myself to a decided negative. But soon finding myself driven into a corner, I was obliged to explain myself categorically. And even “the Honorable Pierre Aronnax, Professor in the Museum of Paris,” was called upon by the New York Herald to express a definite opinion of some sort. I did something. I spoke for want of power to hold my tongue. I discussed the question in all its forms, politically and scientifically; and I give here an extract from a carefully studied article which I published in the number of the 30th of April. It ran as follows:",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "11",
+   990
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "published",
+  "york",
+  "consulting",
+  "quarto"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   353
+  ],
+  [
+   353,
+   358
+  ],
+  [
+   358,
+   379
+  ],
+  [
+   379,
+   469
+  ],
+  [
+   469,
+   562
+  ],
+  [
+   562,
+   720
+  ],
+  [
+   720,
+   737
+  ],
+  [
+   737,
+   782
+  ],
+  [
+   782,
+   971
+  ],
+  [
+   971,
+   990
+  ]
+ ],
+ "center": [
+  0,
+  108
+ ],
+ "quote": "Upon my arrival in New York several persons did me the honor of consulting me on the phenomenon in question.",
+ "contrast": " But soon finding myself driven into a corner, I was obliged to explain myself categorically.",
+ "previous": 0.48564064502716064,
+ "link": 416,
+ "similarity": 0.7244,
+ "note": "邻段对照，线索「But」。跨章 416，共词 pierre, paris, history, museum。",
+ "ask": "结合「published」，动机来自自述还是旁观推断？",
+ "interpretation": "抵达纽约后，数人主动征询我关于某现象的意见，这表明我在相关领域已具权威性。我此前在法国出版的《海底神秘之地》获得学界认可，使我在自然历史的冷门分支中声名鹊起。他们“征询”我，实为倚重我的专业判断。但此时我尚可否认事实，故仅持否定立场；直至被逼无奈，才被迫公开表态。此“征询”行为与我的学术声誉直接关联，也暗示公众对科学权威的期待。未解问题：为何这些“征询”者未直接引用我的著作，反而要求我“明确表态”？",
+ "anchor": "Upon my arrival in New York several persons did me the honor of consul",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 142,
+  "prompt_tokens": 326,
+  "total_tokens": 468,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "征询",
+  "征询",
+  "征询",
+  "明确表态"
+ ]
+}

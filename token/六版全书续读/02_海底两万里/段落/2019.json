@@ -1,0 +1,70 @@
+{
+ "id": 2019,
+ "text": "Captain Nemo returned on board. Conseil and I remained to surveythe shore, observing and studying until five o’clock. Then I went to bed, not, however, without invoking, like the Indian, the favor of the radiant orb. The next day, the 21 st of March, at five in the morning, I mounted the platform. I found Captain Nemo there.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "42",
+   326
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "radiant",
+  "studying",
+  "observing",
+  "surveythe"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   117
+  ],
+  [
+   117,
+   216
+  ],
+  [
+   216,
+   298
+  ],
+  [
+   298,
+   326
+  ]
+ ],
+ "center": [
+  0,
+  31
+ ],
+ "quote": "Captain Nemo returned on board.",
+ "contrast": " Conseil and I remained to surveythe shore, observing and studying until five o’clock.",
+ "previous": 0.424498587846756,
+ "link": 2345,
+ "similarity": 0.8361,
+ "note": "邻段对照，线索「until」。跨章 2345，共词 mounted, until, remained, morning。",
+ "ask": "结合「radiant」，行动改变了谁的处境？",
+ "interpretation": "Captain Nemo 返回船上的动作标志着他暂时离开后重新介入船上事务，暗示此前可能有岸上活动或独立行动。此句与后文“我与康塞尔留守岸上至五点”形成时间与空间对照，凸显他作为主导者的角色。明示其回归行为，但未说明他离开的具体原因或船上等待他的事由，这是原文尚未解决的具体问题。",
+ "anchor": "Captain Nemo returned on board.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 187,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我与康塞尔留守岸上至五点"
+ ]
+}

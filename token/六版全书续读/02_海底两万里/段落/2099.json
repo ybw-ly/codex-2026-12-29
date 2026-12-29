@@ -1,0 +1,66 @@
+{
+ "id": 2099,
+ "text": "“Gentlemen,” he said calmly, “there are two ways of dying in the circumstances in which we are placed.” (This inexplicable person had the air of a mathematical professor lecturing to his pupils.) “The first is to be crushed; the second is to die of suffocation. I do not speak of the possibility of dying of hunger, for the supply of provisions in the Nautilus will certainly last longer than we shall. Let us then calculate our chances.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "4",
+   438
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "dying",
+  "calmly",
+  "ways",
+  "mathematical"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   261
+  ],
+  [
+   261,
+   402
+  ],
+  [
+   402,
+   438
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“Gentlemen,” he said calmly, “there are two ways of dying in the circumstances in which we are placed.” (This inexplicable person had the air of a mathematical professor lecturing to his pupils.) “The first is to be crushed; the second is to die",
+ "contrast": " I do not speak of the possibility of dying of hunger, for the supply of provisions in the Nautilus will certainly last longer than we shall.",
+ "previous": 0.5889486074447632,
+ "link": 2406,
+ "similarity": 0.7332,
+ "note": "邻段对照。跨章 2406，共词 nautilus。",
+ "ask": "结合「dying」，动机来自自述还是旁观推断？",
+ "interpretation": "他冷静地向众人指出，在当前处境下只有两种死亡方式：被压垮或窒息而亡。他以数学教授授课般的语气强调，食物供应充足，排除了饿死可能，因此只需计算生存概率。此语暗示他正用理性分析危机，但未说明为何仅列两种死亡方式，也未解释“被压垮”具体指什么，这使情境的物理机制仍存疑。",
+ "anchor": "“Gentlemen,” he said calmly, “there are two ways of dying in the circu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 216,
+  "total_tokens": 307,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被压垮"
+ ]
+}

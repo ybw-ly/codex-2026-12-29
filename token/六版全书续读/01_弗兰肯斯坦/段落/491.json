@@ -1,0 +1,72 @@
+{
+ "id": 491,
+ "text": "“How is this? I must not be trifled with: and I demand an answer. If I have no ties and no affections, hatred and vice must be my portion; the love of another will destroy the cause of my crimes, and I shall become a thing of whose existence every one will be ignorant. My vices are the children of a forced solitude that I abhor; and my virtues will necessarily arise when I live in communion with an equal. I shall feel the affections of a sensitive being, and become linked to the chain of existence and events, from which I am now excluded.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "15",
+   545
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "affections",
+  "vices",
+  "communion",
+  "chain"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   65
+  ],
+  [
+   65,
+   269
+  ],
+  [
+   269,
+   408
+  ],
+  [
+   408,
+   545
+  ]
+ ],
+ "center": [
+  408,
+  545
+ ],
+ "quote": " I shall feel the affections of a sensitive being, and become linked to the chain of existence and events, from which I am now excluded.”",
+ "contrast": " If I have no ties and no affections, hatred and vice must be my portion; the love of another will destroy the cause of my crimes, and I shall become a thing of whose existence every one will be ignorant.",
+ "previous": 0.544710099697113,
+ "link": 746,
+ "similarity": 0.7906,
+ "note": "邻段对照，线索「If」。跨章 746，共词 affections, existence, ties, solitude。",
+ "ask": "结合「affections」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明说话者若与他人建立情感联系，将获得人性化的体验，从而融入社会与历史进程。此短语与前文“被迫孤独”形成对比，暗示情感联结是其脱离虚无、恢复存在感的必要条件。但原文未解释“敏感存在”如何具体改变其行为或社会定位，亦未说明“链接”是否能真正抵消其罪行的道德后果。",
+ "anchor": "I shall feel the affections of a sensitive being, and become linked to",
+ "offset": 409,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 237,
+  "total_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被迫孤独",
+  "敏感存在",
+  "链接"
+ ]
+}

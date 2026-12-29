@@ -1,0 +1,52 @@
+{
+ "id": 887,
+ "text": "“No; an incident.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "23",
+   18
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "incident"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ]
+ ],
+ "center": [
+  0,
+  18
+ ],
+ "quote": "“No; an incident.”",
+ "contrast": "",
+ "previous": 0.5909645557403564,
+ "link": 2045,
+ "similarity": 0.7005,
+ "note": "邻段对照。跨章 2045，向量相近，未命中共词。",
+ "ask": "结合「incident」，行动改变了谁的处境？",
+ "interpretation": "“不；只是一个事件。”此短语为否定回应，强调所指并非重大或异常情况，仅属普通事件。其“no”否定前文可能隐含的严重性或特殊性，“an incident”则限定范围为一般性事件，暗示无实质影响。该表达常用于回避责任或淡化后果，但原文未说明具体事件性质或语境，故无法判断其真实意图或后续影响。",
+ "anchor": "“No; an incident.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 110,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不；只是一个事件。",
+  "no"
+ ]
+}

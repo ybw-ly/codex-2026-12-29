@@ -1,0 +1,52 @@
+{
+ "id": 1618,
+ "text": "I continued my work, but the temperature rose to such a pitch as to be intolerable.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "87",
+   83
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "pitch",
+  "intolerable",
+  "temperature",
+  "continued"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "I continued my work, but the temperature rose to such a pitch as to be intolerable.",
+ "contrast": "",
+ "previous": 0.6901854872703552,
+ "link": 2136,
+ "similarity": 0.6565,
+ "note": "延续上段，线索「but」。跨章 2136，共词 intolerable, work, rose。",
+ "ask": "结合「pitch」，转变之前的必要条件是什么？",
+ "interpretation": "作者继续工作，但温度升至令人无法忍受的程度。此处“rose to such a pitch as to be”强调温度攀升至极端水平，暗示环境已严重影响工作状态。该短语通过“pitch”（常指音高或程度）隐喻温度之高，与“intolerable”形成因果关系。未解决的问题：作者为何未采取降温措施？是否因设备限制或主观选择？",
+ "anchor": "I continued my work, but the temperature rose to such a pitch as to be",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 135,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

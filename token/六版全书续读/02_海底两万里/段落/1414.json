@@ -1,0 +1,55 @@
+{
+ "id": 1414,
+ "text": "“One may see,” I replied, “that these historians never sailed on board the Nautilus.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "37",
+   85
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "historians",
+  "sailed",
+  "board",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   85
+  ]
+ ],
+ "center": [
+  0,
+  85
+ ],
+ "quote": "“One may see,” I replied, “that these historians never sailed on board the Nautilus.”",
+ "contrast": "",
+ "previous": 0.4647587239742279,
+ "link": 891,
+ "similarity": 0.6517,
+ "note": "邻段对照。跨章 891，共词 replied, nautilus。",
+ "ask": "结合「historians」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对历史学家的批评，通过“one may see”这一委婉表达，暗示其结论显而易见。说话者以“never sailed on board the Nautilus”为证据，指出历史学家缺乏亲身体验，从而质疑其叙述的可靠性。该短语连接了观察（可见性）与事实依据（未登船），但未说明“可见性”如何被证实，也未解释为何未登船就足以否定其历史价值——这是原文未解决的逻辑缺口。",
+ "anchor": "“One may see,” I replied, “that these historians never sailed on board",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 134,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "one may see",
+  "可见性"
+ ]
+}

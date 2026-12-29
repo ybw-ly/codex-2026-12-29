@@ -1,0 +1,67 @@
+{
+ "id": 542,
+ "text": "I followed Captain Nemo through the waist, and arrived at the center of the boat. There was a sort of well that opened between two partitions. An iron ladder, fastened with an iron hook to the partition, led to the upper end. I asked the captain what the ladder was used for.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "21",
+   275
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "ladder",
+  "hook",
+  "iron",
+  "waist"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   142
+  ],
+  [
+   142,
+   225
+  ],
+  [
+   225,
+   275
+  ]
+ ],
+ "center": [
+  225,
+  275
+ ],
+ "quote": " I asked the captain what the ladder was used for.",
+ "contrast": " There was a sort of well that opened between two partitions.",
+ "previous": 0.6695261001586914,
+ "link": 1521,
+ "similarity": 0.7739,
+ "note": "延续上段。跨章 1521，共词 partition, upper, opened, nemo。",
+ "ask": "结合「ladder」，行动改变了谁的处境？",
+ "interpretation": "这句话表明说话者对梯子功能存疑，主动向船长询问其用途，暗示梯子并非日常工具。梯子固定于隔板，通向“上端”，结合前文“well”结构，推测其用于进入或检修下层空间。但原文未说明该“well”是否通向水下或机械舱，也未解释梯子为何“固定于隔板”，其具体功能仍存疑。",
+ "anchor": "I asked the captain what the ladder was used for.",
+ "offset": 226,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 172,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "上端",
+  "固定于隔板"
+ ]
+}

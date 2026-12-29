@@ -1,0 +1,52 @@
+{
+ "id": 708,
+ "text": "I broke from the house angry and disturbed, and retired to meditate on some other mode of action.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "31",
+   97
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "angry",
+  "meditate",
+  "broke",
+  "mode"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "I broke from the house angry and disturbed, and retired to meditate on some other mode of action.",
+ "contrast": "",
+ "previous": 0.35749387741088867,
+ "link": 451,
+ "similarity": 0.6972,
+ "note": "与上段关联较弱。跨章 451，向量相近，未命中共词。",
+ "ask": "结合「angry」，行动改变了谁的处境？",
+ "interpretation": "作者因愤怒与不安离开住所，随即退避静思，意图寻找替代行动方案。此句明示情绪驱动行为，且“meditate on”暗示理性反思，但未说明所思内容或是否成功找到新方案。原文未解决：作者最终是否采纳新策略？静思结果如何？",
+ "anchor": "I broke from the house angry and disturbed, and retired to meditate on",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 68,
+  "prompt_tokens": 136,
+  "total_tokens": 204,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

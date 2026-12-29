@@ -1,0 +1,60 @@
+{
+ "id": 377,
+ "text": "Ned and Conseil did not reflect much. They devoured the food, and I did likewise. I was, besides, reassured as to our fate; and it seemed evident that our hosts would not let us die of want.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "56",
+   190
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "reassured",
+  "reflect",
+  "devoured",
+  "likewise"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   81
+  ],
+  [
+   81,
+   190
+  ]
+ ],
+ "center": [
+  81,
+  190
+ ],
+ "quote": " I was, besides, reassured as to our fate; and it seemed evident that our hosts would not let us die of want.",
+ "contrast": "Ned and Conseil did not reflect much.",
+ "previous": 0.34367087483406067,
+ "link": 404,
+ "similarity": 0.7158,
+ "note": "与上段关联较弱。跨章 404，向量相近，未命中共词。",
+ "ask": "结合「reassured」，转变之前的必要条件是什么？",
+ "interpretation": "作者明确指出，他因食物充足而对自身处境感到安心，同时推断主人不会任其饿死。此推断基于前文“devoured the food”所暗示的物质保障，与“reassured as to our fate”形成因果关联。但原文未说明主人是否出于善意或被迫提供食物，也未交代后续是否仍存风险，这一动机与持续性问题尚未解决。",
+ "anchor": "I was, besides, reassured as to our fate; and it seemed evident that o",
+ "offset": 82,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 166,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

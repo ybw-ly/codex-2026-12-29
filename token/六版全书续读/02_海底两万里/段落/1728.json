@@ -1,0 +1,56 @@
+{
+ "id": 1728,
+ "text": "“Well, M. Aronnax,” replied Captain Nemo, “we are in that Vigo Bay, and it rests with yourself whether you will penetrate its mysteries.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "52",
+   137
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "rests",
+  "mysteries",
+  "penetrate",
+  "vigo"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   137
+  ]
+ ],
+ "center": [
+  9,
+  137
+ ],
+ "quote": " Aronnax,” replied Captain Nemo, “we are in that Vigo Bay, and it rests with yourself whether you will penetrate its mysteries.”",
+ "contrast": "“Well, M.",
+ "previous": 0.4657966196537018,
+ "link": 1329,
+ "similarity": 0.791,
+ "note": "邻段对照。跨章 1329，共词 aronnax, will, nemo。",
+ "ask": "结合「rests」，行动改变了谁的处境？",
+ "interpretation": "“it rests with yourself”表明行动的最终决定权在Aronnax手中，Nemo虽身处Vigo Bay，却未强迫他探索，而是赋予其选择权。此语暗示Nemo尊重对方意愿，同时暗含对未知风险的警示。未说明Aronnax是否真正理解“mysteries”的危险性，也未解释Nemo为何在此时提出选择——是出于试探？还是策略性退让？",
+ "anchor": "Aronnax,” replied Captain Nemo, “we are in that Vigo Bay, and it rests",
+ "offset": 10,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 156,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

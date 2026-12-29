@@ -1,0 +1,58 @@
+{
+ "id": 218,
+ "text": "This pursuit lasted nearly three-quarters of an hour, without the frigate gaining two yards on the cetacean. It was quite evident that at that rate we should never come up with it.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "43",
+   180
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "gaining",
+  "quarters",
+  "lasted",
+  "pursuit"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   180
+  ]
+ ],
+ "center": [
+  0,
+  108
+ ],
+ "quote": "This pursuit lasted nearly three-quarters of an hour, without the frigate gaining two yards on the cetacean.",
+ "contrast": " It was quite evident that at that rate we should never come up with it.",
+ "previous": 0.6119993329048157,
+ "link": 2312,
+ "similarity": 0.7239,
+ "note": "邻段对照。跨章 2312，共词 hour, yards。",
+ "ask": "结合「gaining」，行动改变了谁的处境？",
+ "interpretation": "这段文字描述了一次持续近四十五分钟的追逐，护卫舰始终未能缩短与鲸鱼的距离。该短语强调时间之长与进展之微，凸显追捕的徒劳。时间长度与“未前进两码”形成对比，暗示速度劣势。但原文未说明鲸鱼为何能持续高速游动，也未解释护卫舰是否调整过战术，这些细节仍悬而未决。",
+ "anchor": "This pursuit lasted nearly three-quarters of an hour, without the frig",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 153,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未前进两码"
+ ]
+}

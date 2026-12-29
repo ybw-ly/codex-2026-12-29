@@ -1,0 +1,90 @@
+{
+ "id": 290,
+ "text": "I listened to this discourse with the extremest agony. I, not in deed, but in effect, was the true murderer. Elizabeth read my anguish in my countenance, and kindly taking my hand, said, “My dearest friend, you must calm yourself. These events have affected me, God knows how deeply; but I am not so wretched as you are. There is an expression of despair, and sometimes of revenge, in your countenance, that makes me tremble. Dear Victor, banish these dark passions. Remember the friends around you, who centre all their hopes in you. Have we lost the power of rendering you happy? Ah! while we love—while we are true to each other, here in this land of peace and beauty, your native country, we may reap every tranquil blessing—what can disturb our peace?”",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "10",
+   757
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "true",
+  "extremest",
+  "peace",
+  "discourse"
+ ],
+ "spans": [
+  [
+   0,
+   54
+  ],
+  [
+   54,
+   108
+  ],
+  [
+   108,
+   230
+  ],
+  [
+   230,
+   320
+  ],
+  [
+   320,
+   425
+  ],
+  [
+   425,
+   466
+  ],
+  [
+   466,
+   534
+  ],
+  [
+   534,
+   581
+  ],
+  [
+   581,
+   585
+  ],
+  [
+   585,
+   757
+  ]
+ ],
+ "center": [
+  108,
+  230
+ ],
+ "quote": " Elizabeth read my anguish in my countenance, and kindly taking my hand, said, “My dearest friend, you must calm yourself.",
+ "contrast": " I, not in deed, but in effect, was the true murderer.",
+ "previous": 0.7729783058166504,
+ "link": 279,
+ "similarity": 0.8364,
+ "note": "延续上段，线索「but」。跨章 279，共词 peace, hopes, each, happy。",
+ "ask": "结合「true」，动机来自自述还是旁观推断？",
+ "interpretation": "伊丽莎白从我的面部表情中读出了我的痛苦，随即温柔地握住我的手。这一动作既是对情绪的直接回应，也暗示她试图通过肢体接触安抚我。她的“读取”表明她敏锐观察力，而“kindly taking my hand”则体现她试图以温柔干预我的心理状态。这与她后文劝我“banish these dark passions”形成因果逻辑。但原文未说明她是否真正理解我的心理根源，也未解释为何她能如此精准读取我的情绪。",
+ "anchor": "Elizabeth read my anguish in my countenance, and kindly taking my hand",
+ "offset": 109,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 287,
+  "total_tokens": 401,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "读取"
+ ]
+}

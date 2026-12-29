@@ -1,0 +1,60 @@
+{
+ "id": 193,
+ "text": "The month of May had already commenced, and I expected the letter daily which was to fix the date of my departure, when Henry proposed a pedestrian tour in the environs of Ingolstadt, that I might bid a personal farewell to the country I had so long inhabited. I acceded with pleasure to this proposition: I was fond of exercise, and Clerval had always been my favourite companion in the rambles of this nature that I had taken among the scenes of my native country.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "22",
+   466
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "personal",
+  "proposition",
+  "date",
+  "tour"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   260
+  ],
+  [
+   260,
+   466
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The month of May had already commenced, and I expected the letter daily which was to fix the date of my departure, when Henry proposed a pedestrian tour in the environs of Ingolstadt, that I might bid a personal farewell to the country I had so ",
+ "contrast": " I acceded with pleasure to this proposition: I was fond of exercise, and Clerval had always been my favourite companion in the rambles of this nature that I had taken among the scenes of my native country.",
+ "previous": 0.6884450912475586,
+ "link": 515,
+ "similarity": 0.7194,
+ "note": "延续上段。跨章 515，共词 clerval。",
+ "ask": "结合「personal」，行动改变了谁的处境？",
+ "interpretation": "五月已至，我每日期待那封决定我离国日期的信件。此句明示我正等待关键信息，暗示行程尚未确定，情绪上带紧迫感。与后文亨利提议徒步告别形成对比——前者是被动等待，后者是主动行动。未解决的问题：为何我如此依赖这封信？是否因信件内容关乎命运转折？原文未解释信件性质或其重要性来源。",
+ "anchor": "The month of May had already commenced, and I expected the letter dail",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 215,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

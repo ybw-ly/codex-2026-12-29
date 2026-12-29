@@ -1,0 +1,54 @@
+{
+ "id": 1946,
+ "text": "“With difficulty, captain; for the season is already too far advanced for you to reckon on the breaking up of the ice.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "11",
+   119
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "season",
+  "reckon",
+  "breaking",
+  "difficulty"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "“With difficulty, captain; for the season is already too far advanced for you to reckon on the breaking up of the ice.”",
+ "contrast": "",
+ "previous": 0.44153067469596863,
+ "link": 2033,
+ "similarity": 0.6195,
+ "note": "邻段对照。跨章 2033，共词 advanced, already。",
+ "ask": "结合「season」，转变之前的必要条件是什么？",
+ "interpretation": "船长难以同意，因季节已过晚，冰面解冻无望。此语暗示自然条件已限制行动，非人力可逆。\"too far advanced\" 明示季节进程不可逆，与“with difficulty”形成因果：因季节已晚，故难成事。未解问题：为何船长仍坚持？是否另有隐情？",
+ "anchor": "“With difficulty, captain; for the season is already too far advanced ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 141,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "with difficulty"
+ ]
+}

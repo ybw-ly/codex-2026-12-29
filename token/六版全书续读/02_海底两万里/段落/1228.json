@@ -1,0 +1,74 @@
+{
+ "id": 1228,
+ "text": "For some days we saw a great number of aquatic birds, sea-mews or gulls. Some were cleverly killed, and, prepared in a certain way, made very acceptable water game. Among large-winged birds, carried a long distance from all lands, and resting upon the waves from the fatigue of their flight, I saw some magnificent albatrosses, uttering discordant cries like the braying of an ass, and birds belonging to the family of the longipennates. The family of the totipalmates was represented by the sea-swallows, which caught the fish from the surface, and by numerous phaetons, or lepturi; among others, the phaeton with red lines, as large as a pigeon, whose white plumage, tinted with pink, shows off to advantage the blackness of its wings.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "11",
+   737
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "birds",
+  "family",
+  "lands",
+  "braying"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   164
+  ],
+  [
+   164,
+   409
+  ],
+  [
+   409,
+   437
+  ],
+  [
+   437,
+   682
+  ],
+  [
+   682,
+   737
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "For some days we saw a great number of aquatic birds, sea-mews or gulls.",
+ "contrast": " The family of the totipalmates was represented by the sea-swallows, which caught the fish from the surface, and by numerous phaetons, or lepturi; among others, the phaeton with red lines, as large as a pigeon, whose white plumage, tinted with p",
+ "previous": 0.5512427091598511,
+ "link": 1991,
+ "similarity": 0.7638,
+ "note": "邻段对照。跨章 1991，共词 birds, family, among, winged。",
+ "ask": "结合「birds」，观察者看不到什么？",
+ "interpretation": "在数日里，观察到大量水鸟，如海鸥。此句为段落起始，确立观察场景与时间跨度，暗示后续描述皆基于此持续性观察。其后列举的鸟类（如信天翁、海燕等）皆属“水鸟”范畴，与“sea-mews or gull”形成分类呼应。未明确说明观察者身份或地点，亦未解释为何“great number”具特殊意义，此为原文未解答之细节。",
+ "anchor": "For some days we saw a great number of aquatic birds, sea-mews or gull",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 293,
+  "total_tokens": 399,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "水鸟"
+ ]
+}

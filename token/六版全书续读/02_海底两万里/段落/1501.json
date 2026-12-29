@@ -1,0 +1,61 @@
+{
+ "id": 1501,
+ "text": "We pursued it without relaxation for an hour, and I began to think it would prove difficult to capture, when the animal, possessed with the perverse idea of vengeance, of which he had cause to repent, turned upon the pinnace and assailed us in its turn.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "39",
+   253
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "prove",
+  "assailed",
+  "capture",
+  "pursued"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   253
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "We pursued it without relaxation for an hour, and I began to think it would prove difficult to capture, when the animal, possessed with the perverse idea of vengeance, of which he had cause to repent, turned upon the pinnace and assailed us in i",
+ "contrast": "ts turn.",
+ "previous": 0.6364008188247681,
+ "link": 188,
+ "similarity": 0.746,
+ "note": "邻段对照。跨章 188，共词 turned, animal。",
+ "ask": "结合「prove」，转变之前的必要条件是什么？",
+ "interpretation": "我们持续追击一小时，我开始觉得捕获它会很困难。此句明示追捕过程漫长且无间断，暗示猎物异常难缠。后文提及动物“转而攻击”，说明其行为突变，与“追捕困难”形成因果关联。但原文未解释为何“一小时”后才出现反击，也未说明动物为何“有复仇之念”，这些动机与时机的衔接尚无解释。",
+ "anchor": "We pursued it without relaxation for an hour, and I began to think it ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 171,
+  "total_tokens": 269,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "转而攻击",
+  "追捕困难",
+  "一小时",
+  "有复仇之念"
+ ]
+}

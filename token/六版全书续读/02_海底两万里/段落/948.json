@@ -1,0 +1,49 @@
+{
+ "id": 948,
+ "text": "“No, Ned.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "31",
+   10
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   10
+  ]
+ ],
+ "center": [
+  0,
+  10
+ ],
+ "quote": "“No, Ned.”",
+ "contrast": "",
+ "previous": 0.45201197266578674,
+ "link": 2179,
+ "similarity": 0.8289,
+ "note": "邻段对照。跨章 2179，向量相近，未命中共词。",
+ "ask": "结合「“No, Ned.”」，答复改变了先前哪项要求？",
+ "interpretation": "“不，内德。”是直接的否定回应，表明说话者拒绝内德的提议或请求，语气简洁而坚定。该短语未提供上下文，无法判断拒绝的具体原因或内德的意图。它与其他细节无明确联系，因无后续内容支撑。未解决的问题是：说话者为何拒绝？内德此前说了什么？该短语是否包含情绪或潜台词？",
+ "anchor": "“No, Ned.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 108,
+  "total_tokens": 195,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不，内德。"
+ ]
+}

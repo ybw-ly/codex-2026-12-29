@@ -1,0 +1,55 @@
+{
+ "id": 976,
+ "text": "“Nor I, Ned, if I do not catch a bird of paradise.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "59",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "paradise",
+  "catch",
+  "bird"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ]
+ ],
+ "center": [
+  0,
+  51
+ ],
+ "quote": "“Nor I, Ned, if I do not catch a bird of paradise.”",
+ "contrast": "",
+ "previous": 0.4796949625015259,
+ "link": 1470,
+ "similarity": 0.6347,
+ "note": "邻段对照，线索「if」。跨章 1470，向量相近，未命中共词。",
+ "ask": "结合「paradise」，观察者看不到什么？",
+ "interpretation": "这句话是说话者对 Ned 的回应，表示自己也未达成目标——“若我未捕获天堂鸟”。其中“Nor I”是倒装结构，意为“我亦不”，与前文的否定结构呼应，强调双方皆未成功。短语“bird of paradise”象征极难捕获之物，暗示目标之高或任务之难。但原文未说明说话者与 Ned 的关系、为何未捕获，或“天堂鸟”是否真实存在，这些细节未被解释。",
+ "anchor": "“Nor I, Ned, if I do not catch a bird of paradise.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 132,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若我未捕获天堂鸟",
+  "我亦不",
+  "天堂鸟"
+ ]
+}

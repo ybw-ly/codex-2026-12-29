@@ -1,0 +1,80 @@
+{
+ "id": 727,
+ "text": "Some weeks before this period I had procured a sledge and dogs, and thus traversed the snows with inconceivable speed. I know not whether the fiend possessed the same advantages; but I found that, as before I had daily lost ground in the pursuit, I now gained on him: so much so that, when I first saw the ocean, he was but one day’s journey in advance, and I hoped to intercept him before he should reach the beach. With new courage, therefore, I pressed on, and in two days arrived at a wretched hamlet on the sea-shore. I inquired of the inhabitants concerning the fiend, and gained accurate information. A gigantic monster, they said, had arrived the night before, armed with a gun and many pistols, putting to flight the inhabitants of a solitary cottage through fear of his terrific appearance. He had carried off their store of winter food, and placing it in a sledge, to draw which he had seized on a numerous drove of trained dogs, he had harnessed them, and the same night, to the joy of the horror-struck villagers, had pursued his journey across the sea in a direction that led to no land; and they conjectured that he must speedily be destroyed by the breaking of the ice or frozen by the eternal frosts.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "19",
+   1217
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "dogs",
+  "inhabitants",
+  "sledge",
+  "gained"
+ ],
+ "spans": [
+  [
+   0,
+   118
+  ],
+  [
+   118,
+   363
+  ],
+  [
+   363,
+   416
+  ],
+  [
+   416,
+   522
+  ],
+  [
+   522,
+   607
+  ],
+  [
+   607,
+   800
+  ],
+  [
+   800,
+   1045
+  ],
+  [
+   1045,
+   1217
+  ]
+ ],
+ "center": [
+  0,
+  118
+ ],
+ "quote": "Some weeks before this period I had procured a sledge and dogs, and thus traversed the snows with inconceivable speed.",
+ "contrast": " I know not whether the fiend possessed the same advantages; but I found that, as before I had daily lost ground in the pursuit, I now gained on him: so much so that, when I first saw the ocean, he was but one day’s journey in advance, and I hop",
+ "previous": 0.684053361415863,
+ "link": 46,
+ "similarity": 0.7413,
+ "note": "延续上段，线索「but」。跨章 46，共词 dogs, sledge, direction, gigantic。",
+ "ask": "结合「dogs」，行动改变了谁的处境？",
+ "interpretation": "作者数周前已备好雪橇与犬群，借此在雪原上高速穿行，形成对敌方的追赶优势。此装备使他能追上先前每日退却的敌人，现已反超至其仅领先一日。该短语明确说明装备获取时间与行动能力提升的因果关系，为后续追击成功奠定基础。但原文未解释为何作者能如此迅速获得雪橇与犬群，亦未说明敌方是否拥有类似资源。",
+ "anchor": "Some weeks before this period I had procured a sledge and dogs, and th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 389,
+  "total_tokens": 494,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

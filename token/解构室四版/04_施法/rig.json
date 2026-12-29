@@ -1,0 +1,788 @@
+{
+  "sha": "cf898585da33fab50c724d31605fb931eb2912e6d2280092141e98ca81ad507d",
+  "rig": [
+    {
+      "id": 46,
+      "name": "root",
+      "parent": "Rig",
+      "vertices": 0
+    },
+    {
+      "id": 27,
+      "name": "hips",
+      "parent": "root",
+      "vertices": 1094
+    },
+    {
+      "id": 18,
+      "name": "spine",
+      "parent": "hips",
+      "vertices": 1275
+    },
+    {
+      "id": 17,
+      "name": "chest",
+      "parent": "spine",
+      "vertices": 958
+    },
+    {
+      "id": 6,
+      "name": "upperarm.l",
+      "parent": "chest",
+      "vertices": 96
+    },
+    {
+      "id": 5,
+      "name": "lowerarm.l",
+      "parent": "upperarm.l",
+      "vertices": 264
+    },
+    {
+      "id": 4,
+      "name": "wrist.l",
+      "parent": "lowerarm.l",
+      "vertices": 236
+    },
+    {
+      "id": 3,
+      "name": "hand.l",
+      "parent": "wrist.l",
+      "vertices": 220
+    },
+    {
+      "id": 2,
+      "name": "handslot.l",
+      "parent": "hand.l",
+      "vertices": 0
+    },
+    {
+      "id": 13,
+      "name": "upperarm.r",
+      "parent": "chest",
+      "vertices": 96
+    },
+    {
+      "id": 12,
+      "name": "lowerarm.r",
+      "parent": "upperarm.r",
+      "vertices": 265
+    },
+    {
+      "id": 11,
+      "name": "wrist.r",
+      "parent": "lowerarm.r",
+      "vertices": 236
+    },
+    {
+      "id": 10,
+      "name": "hand.r",
+      "parent": "wrist.r",
+      "vertices": 220
+    },
+    {
+      "id": 9,
+      "name": "handslot.r",
+      "parent": "hand.r",
+      "vertices": 0
+    },
+    {
+      "id": 15,
+      "name": "head",
+      "parent": "chest",
+      "vertices": 761
+    },
+    {
+      "id": 22,
+      "name": "upperleg.l",
+      "parent": "hips",
+      "vertices": 213
+    },
+    {
+      "id": 21,
+      "name": "lowerleg.l",
+      "parent": "upperleg.l",
+      "vertices": 278
+    },
+    {
+      "id": 20,
+      "name": "foot.l",
+      "parent": "lowerleg.l",
+      "vertices": 209
+    },
+    {
+      "id": 19,
+      "name": "toes.l",
+      "parent": "foot.l",
+      "vertices": 148
+    },
+    {
+      "id": 26,
+      "name": "upperleg.r",
+      "parent": "hips",
+      "vertices": 213
+    },
+    {
+      "id": 25,
+      "name": "lowerleg.r",
+      "parent": "upperleg.r",
+      "vertices": 278
+    },
+    {
+      "id": 24,
+      "name": "foot.r",
+      "parent": "lowerleg.r",
+      "vertices": 209
+    },
+    {
+      "id": 23,
+      "name": "toes.r",
+      "parent": "foot.r",
+      "vertices": 148
+    },
+    {
+      "id": 28,
+      "name": "kneeIK.l",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 34,
+      "name": "control-toe-roll.l",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 33,
+      "name": "control-heel-roll.l",
+      "parent": "control-toe-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 31,
+      "name": "control-foot-roll.l",
+      "parent": "control-heel-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 29,
+      "name": "heelIK.l",
+      "parent": "control-foot-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 30,
+      "name": "IK-foot.l",
+      "parent": "control-foot-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 32,
+      "name": "IK-toe.l",
+      "parent": "control-heel-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 35,
+      "name": "kneeIK.r",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 41,
+      "name": "control-toe-roll.r",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 40,
+      "name": "control-heel-roll.r",
+      "parent": "control-toe-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 38,
+      "name": "control-foot-roll.r",
+      "parent": "control-heel-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 36,
+      "name": "heelIK.r",
+      "parent": "control-foot-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 37,
+      "name": "IK-foot.r",
+      "parent": "control-foot-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 39,
+      "name": "IK-toe.r",
+      "parent": "control-heel-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 42,
+      "name": "elbowIK.l",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 43,
+      "name": "handIK.l",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 44,
+      "name": "elbowIK.r",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 45,
+      "name": "handIK.r",
+      "parent": "root",
+      "vertices": 0
+    }
+  ],
+  "vertices": 3348,
+  "weightError": 1.1920928955078125e-07,
+  "clips": [
+    {
+      "name": "1H_Melee_Attack_Chop",
+      "index": 0,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 959
+    },
+    {
+      "name": "1H_Melee_Attack_Slice_Diagonal",
+      "index": 1,
+      "duration": 1.0,
+      "channels": 123,
+      "keys": 971
+    },
+    {
+      "name": "1H_Melee_Attack_Slice_Horizontal",
+      "index": 2,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 897
+    },
+    {
+      "name": "1H_Melee_Attack_Stab",
+      "index": 3,
+      "duration": 1.6,
+      "channels": 123,
+      "keys": 1703
+    },
+    {
+      "name": "1H_Ranged_Aiming",
+      "index": 4,
+      "duration": 1.066667,
+      "channels": 120,
+      "keys": 1294
+    },
+    {
+      "name": "1H_Ranged_Reload",
+      "index": 5,
+      "duration": 1.166667,
+      "channels": 122,
+      "keys": 1162
+    },
+    {
+      "name": "1H_Ranged_Shoot",
+      "index": 6,
+      "duration": 1.066667,
+      "channels": 120,
+      "keys": 1294
+    },
+    {
+      "name": "1H_Ranged_Shooting",
+      "index": 7,
+      "duration": 1.6,
+      "channels": 101,
+      "keys": 1142
+    },
+    {
+      "name": "2H_Melee_Attack_Chop",
+      "index": 8,
+      "duration": 1.633333,
+      "channels": 98,
+      "keys": 1732
+    },
+    {
+      "name": "2H_Melee_Attack_Slice",
+      "index": 9,
+      "duration": 1.1,
+      "channels": 94,
+      "keys": 1020
+    },
+    {
+      "name": "2H_Melee_Attack_Spin",
+      "index": 10,
+      "duration": 2.4,
+      "channels": 98,
+      "keys": 2610
+    },
+    {
+      "name": "2H_Melee_Attack_Spinning",
+      "index": 11,
+      "duration": 0.666667,
+      "channels": 87,
+      "keys": 497
+    },
+    {
+      "name": "2H_Melee_Attack_Stab",
+      "index": 12,
+      "duration": 1.6,
+      "channels": 97,
+      "keys": 1604
+    },
+    {
+      "name": "2H_Melee_Idle",
+      "index": 13,
+      "duration": 1.066667,
+      "channels": 94,
+      "keys": 777
+    },
+    {
+      "name": "2H_Ranged_Aiming",
+      "index": 14,
+      "duration": 1.6,
+      "channels": 123,
+      "keys": 1938
+    },
+    {
+      "name": "2H_Ranged_Reload",
+      "index": 15,
+      "duration": 1.6,
+      "channels": 109,
+      "keys": 1017
+    },
+    {
+      "name": "2H_Ranged_Shoot",
+      "index": 16,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 1362
+    },
+    {
+      "name": "2H_Ranged_Shooting",
+      "index": 17,
+      "duration": 1.066667,
+      "channels": 108,
+      "keys": 898
+    },
+    {
+      "name": "Block",
+      "index": 18,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 1114
+    },
+    {
+      "name": "Block_Attack",
+      "index": 19,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 1052
+    },
+    {
+      "name": "Block_Hit",
+      "index": 20,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 866
+    },
+    {
+      "name": "Blocking",
+      "index": 21,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 773
+    },
+    {
+      "name": "Cheer",
+      "index": 22,
+      "duration": 1.666667,
+      "channels": 123,
+      "keys": 1520
+    },
+    {
+      "name": "Death_A",
+      "index": 23,
+      "duration": 0.8,
+      "channels": 123,
+      "keys": 1074
+    },
+    {
+      "name": "Death_A_Pose",
+      "index": 24,
+      "duration": 0.0,
+      "channels": 83,
+      "keys": 83
+    },
+    {
+      "name": "Death_B",
+      "index": 25,
+      "duration": 2.633333,
+      "channels": 123,
+      "keys": 3522
+    },
+    {
+      "name": "Death_B_Pose",
+      "index": 26,
+      "duration": 0.0,
+      "channels": 83,
+      "keys": 83
+    },
+    {
+      "name": "Dodge_Backward",
+      "index": 27,
+      "duration": 0.4,
+      "channels": 123,
+      "keys": 543
+    },
+    {
+      "name": "Dodge_Forward",
+      "index": 28,
+      "duration": 0.4,
+      "channels": 123,
+      "keys": 609
+    },
+    {
+      "name": "Dodge_Left",
+      "index": 29,
+      "duration": 0.4,
+      "channels": 123,
+      "keys": 598
+    },
+    {
+      "name": "Dodge_Right",
+      "index": 30,
+      "duration": 0.4,
+      "channels": 123,
+      "keys": 598
+    },
+    {
+      "name": "Dualwield_Melee_Attack_Chop",
+      "index": 31,
+      "duration": 1.266667,
+      "channels": 123,
+      "keys": 1356
+    },
+    {
+      "name": "Dualwield_Melee_Attack_Slice",
+      "index": 32,
+      "duration": 1.166667,
+      "channels": 96,
+      "keys": 1246
+    },
+    {
+      "name": "Dualwield_Melee_Attack_Stab",
+      "index": 33,
+      "duration": 1.6,
+      "channels": 94,
+      "keys": 1504
+    },
+    {
+      "name": "Hit_A",
+      "index": 34,
+      "duration": 0.666667,
+      "channels": 123,
+      "keys": 645
+    },
+    {
+      "name": "Hit_B",
+      "index": 35,
+      "duration": 0.866667,
+      "channels": 123,
+      "keys": 821
+    },
+    {
+      "name": "Idle",
+      "index": 36,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 773
+    },
+    {
+      "name": "Interact",
+      "index": 37,
+      "duration": 1.3,
+      "channels": 123,
+      "keys": 1120
+    },
+    {
+      "name": "Jump_Full_Long",
+      "index": 38,
+      "duration": 2.333333,
+      "channels": 123,
+      "keys": 2040
+    },
+    {
+      "name": "Jump_Full_Short",
+      "index": 39,
+      "duration": 1.166667,
+      "channels": 123,
+      "keys": 1096
+    },
+    {
+      "name": "Jump_Idle",
+      "index": 40,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 928
+    },
+    {
+      "name": "Jump_Land",
+      "index": 41,
+      "duration": 0.666667,
+      "channels": 123,
+      "keys": 721
+    },
+    {
+      "name": "Jump_Start",
+      "index": 42,
+      "duration": 0.6,
+      "channels": 123,
+      "keys": 637
+    },
+    {
+      "name": "Lie_Down",
+      "index": 43,
+      "duration": 3.0,
+      "channels": 123,
+      "keys": 4429
+    },
+    {
+      "name": "Lie_Idle",
+      "index": 44,
+      "duration": 2.666667,
+      "channels": 102,
+      "keys": 1389
+    },
+    {
+      "name": "Lie_Pose",
+      "index": 45,
+      "duration": 0.0,
+      "channels": 102,
+      "keys": 102
+    },
+    {
+      "name": "Lie_StandUp",
+      "index": 46,
+      "duration": 2.333333,
+      "channels": 123,
+      "keys": 3489
+    },
+    {
+      "name": "PickUp",
+      "index": 47,
+      "duration": 1.3,
+      "channels": 123,
+      "keys": 1158
+    },
+    {
+      "name": "Running_A",
+      "index": 48,
+      "duration": 0.8,
+      "channels": 122,
+      "keys": 1026
+    },
+    {
+      "name": "Running_B",
+      "index": 49,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 1238
+    },
+    {
+      "name": "Running_Strafe_Left",
+      "index": 50,
+      "duration": 0.8,
+      "channels": 123,
+      "keys": 1005
+    },
+    {
+      "name": "Running_Strafe_Right",
+      "index": 51,
+      "duration": 0.8,
+      "channels": 123,
+      "keys": 1005
+    },
+    {
+      "name": "Sit_Chair_Down",
+      "index": 52,
+      "duration": 0.8,
+      "channels": 123,
+      "keys": 1120
+    },
+    {
+      "name": "Sit_Chair_Idle",
+      "index": 53,
+      "duration": 3.6,
+      "channels": 89,
+      "keys": 1355
+    },
+    {
+      "name": "Sit_Chair_Pose",
+      "index": 54,
+      "duration": 0.0,
+      "channels": 85,
+      "keys": 85
+    },
+    {
+      "name": "Sit_Chair_StandUp",
+      "index": 55,
+      "duration": 0.8,
+      "channels": 123,
+      "keys": 1166
+    },
+    {
+      "name": "Sit_Floor_Down",
+      "index": 56,
+      "duration": 1.0,
+      "channels": 123,
+      "keys": 1406
+    },
+    {
+      "name": "Sit_Floor_Idle",
+      "index": 57,
+      "duration": 4.0,
+      "channels": 89,
+      "keys": 2201
+    },
+    {
+      "name": "Sit_Floor_Pose",
+      "index": 58,
+      "duration": 0.0,
+      "channels": 84,
+      "keys": 84
+    },
+    {
+      "name": "Sit_Floor_StandUp",
+      "index": 59,
+      "duration": 1.133333,
+      "channels": 94,
+      "keys": 1541
+    },
+    {
+      "name": "Spellcast_Long",
+      "index": 60,
+      "duration": 2.533333,
+      "channels": 123,
+      "keys": 2496
+    },
+    {
+      "name": "Spellcast_Raise",
+      "index": 61,
+      "duration": 2.1,
+      "channels": 123,
+      "keys": 1920
+    },
+    {
+      "name": "Spellcast_Shoot",
+      "index": 62,
+      "duration": 0.933333,
+      "channels": 123,
+      "keys": 975
+    },
+    {
+      "name": "Spellcasting",
+      "index": 63,
+      "duration": 0.666667,
+      "channels": 95,
+      "keys": 513
+    },
+    {
+      "name": "T-Pose",
+      "index": 64,
+      "duration": 0.0,
+      "channels": 123,
+      "keys": 123
+    },
+    {
+      "name": "Throw",
+      "index": 65,
+      "duration": 1.366667,
+      "channels": 100,
+      "keys": 1560
+    },
+    {
+      "name": "Unarmed_Idle",
+      "index": 66,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 742
+    },
+    {
+      "name": "Unarmed_Melee_Attack_Kick",
+      "index": 67,
+      "duration": 0.933333,
+      "channels": 123,
+      "keys": 1056
+    },
+    {
+      "name": "Unarmed_Melee_Attack_Punch_A",
+      "index": 68,
+      "duration": 1.466667,
+      "channels": 123,
+      "keys": 1364
+    },
+    {
+      "name": "Unarmed_Melee_Attack_Punch_B",
+      "index": 69,
+      "duration": 1.666667,
+      "channels": 123,
+      "keys": 1765
+    },
+    {
+      "name": "Unarmed_Pose",
+      "index": 70,
+      "duration": 0.0,
+      "channels": 123,
+      "keys": 123
+    },
+    {
+      "name": "Use_Item",
+      "index": 71,
+      "duration": 1.6,
+      "channels": 123,
+      "keys": 1280
+    },
+    {
+      "name": "Walking_A",
+      "index": 72,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 1145
+    },
+    {
+      "name": "Walking_B",
+      "index": 73,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 1114
+    },
+    {
+      "name": "Walking_Backwards",
+      "index": 74,
+      "duration": 1.066667,
+      "channels": 123,
+      "keys": 1114
+    },
+    {
+      "name": "Walking_C",
+      "index": 75,
+      "duration": 1.6,
+      "channels": 119,
+      "keys": 1460
+    }
+  ],
+  "meshes": 12
+}

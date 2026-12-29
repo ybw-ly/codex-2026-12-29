@@ -1,0 +1,79 @@
+{
+ "id": 1709,
+ "text": "At that moment the trembling of the screw sensibly diminished, then it stopped entirely. The silence was now only disturbed by the beatings of my own heart. Suddenly a slight shock was felt; and I knew that the Nautilus had stopped at the bottom of the ocean. My uneasiness increased. The Canadian’s signal did not come. I felt inclined to join Ned Land and beg of him to put off his attempt. I felt that we were not sailing under our usual conditions.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "33",
+   452
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "felt",
+  "stopped",
+  "beatings",
+  "diminished"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ],
+  [
+   88,
+   156
+  ],
+  [
+   156,
+   259
+  ],
+  [
+   259,
+   284
+  ],
+  [
+   284,
+   320
+  ],
+  [
+   320,
+   392
+  ],
+  [
+   392,
+   452
+  ]
+ ],
+ "center": [
+  392,
+  452
+ ],
+ "quote": " I felt that we were not sailing under our usual conditions.",
+ "contrast": "At that moment the trembling of the screw sensibly diminished, then it stopped entirely.",
+ "previous": 0.6544542908668518,
+ "link": 2355,
+ "similarity": 0.8411,
+ "note": "邻段对照。跨章 2355，共词 felt, stopped, silence, knew。",
+ "ask": "结合「felt」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明说话者察觉到当前航行状态与以往不同，暗示异常。前文提到潜艇停在海底、心跳声与寂静、加拿大人未发出信号，这些细节共同构成“非正常状态”的证据。句中“usual conditions”与前述环境变化形成对比，明示异常感。但原文未解释为何“非正常”——是机械故障、人为操控，还是未知危险？这一问题未被解答。",
+ "anchor": "I felt that we were not sailing under our usual conditions.",
+ "offset": 393,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 210,
+  "total_tokens": 303,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "非正常状态",
+  "非正常"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": 961,
+ "text": "We landed, and thinking that it was better to give in to the Canadian, we followed Ned Land, whose long limbs threatened to distance us. He wound up the coast toward the west; then, fording some torrents, he gained the high plain that was bordered with admirable forests. Some kingfishers were rambling along the water-courses, but they would not let themselves be approached. Their circumspection proved to me that these birds knew what to expect from bipeds of our species, and I concluded that, if the island was not inhabited, at least human beings occasionally frequented it.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "44",
+   580
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "kingfishers",
+  "bipeds",
+  "bordered",
+  "concluded"
+ ],
+ "spans": [
+  [
+   0,
+   136
+  ],
+  [
+   136,
+   271
+  ],
+  [
+   271,
+   376
+  ],
+  [
+   376,
+   580
+  ]
+ ],
+ "center": [
+  0,
+  136
+ ],
+ "quote": "We landed, and thinking that it was better to give in to the Canadian, we followed Ned Land, whose long limbs threatened to distance us.",
+ "contrast": " Some kingfishers were rambling along the water-courses, but they would not let themselves be approached.",
+ "previous": 0.5677727460861206,
+ "link": 2021,
+ "similarity": 0.7973,
+ "note": "邻段对照，线索「but」。跨章 2021，共词 themselves, high, coast, long。",
+ "ask": "结合「kingfishers」，行动改变了谁的处境？",
+ "interpretation": "我们登陆后，选择跟随加拿大人内德·兰德，因认为顺从他更稳妥。他身形修长，行动迅速，易拉远距离。此短语表明团队在决策上妥协，将行动权交予兰德，暗示其经验或权威被认可。但未说明为何“加拿大人”具特殊地位，也未解释“更好”是否基于实际判断或心理倾向，原文未解答此选择背后的理性依据。",
+ "anchor": "We landed, and thinking that it was better to give in to the Canadian,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 237,
+  "total_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "加拿大人",
+  "更好"
+ ]
+}

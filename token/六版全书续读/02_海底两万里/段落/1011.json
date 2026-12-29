@@ -1,0 +1,58 @@
+{
+ "id": 1011,
+ "text": "I descended to the drawing-room, from whence I heard some chords. Captain Nemo was there, bending over his organ, and plunged in a musical ecstasy.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "13",
+   147
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "musical",
+  "bending",
+  "whence",
+  "ecstasy"
+ ],
+ "spans": [
+  [
+   0,
+   65
+  ],
+  [
+   65,
+   147
+  ]
+ ],
+ "center": [
+  65,
+  147
+ ],
+ "quote": " Captain Nemo was there, bending over his organ, and plunged in a musical ecstasy.",
+ "contrast": "I descended to the drawing-room, from whence I heard some chords.",
+ "previous": 0.5595221519470215,
+ "link": 2377,
+ "similarity": 0.7734,
+ "note": "邻段对照。跨章 2377，共词 ecstasy, organ, plunged, nemo。",
+ "ask": "结合「musical」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长在客厅，俯身于风琴前，沉浸于音乐之中。此句明示他正专注演奏，且情绪投入，暗示音乐是他此刻的中心活动。风琴与“沉浸”形成感官与心理的双重描写，强化其艺术性。但原文未说明他为何在此演奏，亦未交代听众反应，故其动机与现场氛围仍属未解之谜。",
+ "anchor": "Captain Nemo was there, bending over his organ, and plunged in a music",
+ "offset": 66,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 148,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "沉浸"
+ ]
+}

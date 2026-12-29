@@ -1,0 +1,66 @@
+{
+ "id": 1953,
+ "text": "“No, sir,” he replied; “but we will discover it together. Where others have failed, I will not fail. I have never yet led my Nautilus so far into southern seas; but I repeat, it shall go further yet.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "18",
+   200
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "failed",
+  "discover",
+  "fail",
+  "repeat"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   100
+  ],
+  [
+   100,
+   200
+  ]
+ ],
+ "center": [
+  100,
+  200
+ ],
+ "quote": " I have never yet led my Nautilus so far into southern seas; but I repeat, it shall go further yet.”",
+ "contrast": "“No, sir,” he replied; “but we will discover it together.",
+ "previous": 0.6381763815879822,
+ "link": 2406,
+ "similarity": 0.7383,
+ "note": "邻段对照，线索「but」。跨章 2406，共词 nautilus。",
+ "ask": "结合「failed」，转变之前的必要条件是什么？",
+ "interpretation": "该句表明说话者此前从未将“鹦鹉螺号”驶至如此南境，但明确承诺将突破此限。此语既具事实陈述，亦含决心宣言，与前文“他人失败我必不败”形成因果支撑。其“从未”与“将更远”构成时间与行动的张力，暗示风险与未知。未解问题：为何此行必“不失败”，是否因技术自信或外部压力？",
+ "anchor": "I have never yet led my Nautilus so far into southern seas; but I repe",
+ "offset": 101,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 166,
+  "total_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "他人失败我必不败",
+  "从未",
+  "将更远",
+  "不失败"
+ ]
+}

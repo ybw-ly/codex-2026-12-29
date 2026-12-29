@@ -1,0 +1,56 @@
+{
+ "id": 336,
+ "text": "“At last one can see,” cried Ned Land, who, knife in hand, stood on the defensive.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "13",
+   82
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "defensive",
+  "knife",
+  "stood",
+  "cried"
+ ],
+ "spans": [
+  [
+   0,
+   82
+  ]
+ ],
+ "center": [
+  0,
+  82
+ ],
+ "quote": "“At last one can see,” cried Ned Land, who, knife in hand, stood on the defensive.",
+ "contrast": "",
+ "previous": 0.3407506048679352,
+ "link": 1581,
+ "similarity": 0.8056,
+ "note": "与上段关联较弱。跨章 1581，共词 land。",
+ "ask": "结合「defensive」，行动改变了谁的处境？",
+ "interpretation": "“at last one can see”是尼德·兰在持刀防御时的呼喊，表明他终于看清了某种威胁或真相。此句与“knife in hand, stood on the defensive”构成动作与心理状态的联动，暗示他此前处于模糊或被动状态，此刻获得认知突破。但原文未说明“看见”的具体内容，亦未解释为何“终于”能看清，此为未解之谜。",
+ "anchor": "“At last one can see,” cried Ned Land, who, knife in hand, stood on th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 140,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "at last one can see",
+  "看见",
+  "终于"
+ ]
+}

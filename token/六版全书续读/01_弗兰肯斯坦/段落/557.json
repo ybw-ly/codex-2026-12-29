@@ -1,0 +1,59 @@
+{
+ "id": 557,
+ "text": "Presently I heard the sound of footsteps along the passage; the door opened, and the wretch whom I dreaded appeared. Shutting the door, he approached me, and said, in a smothered voice—",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "9",
+   185
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "door",
+  "footsteps",
+  "shutting",
+  "dreaded"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ],
+  [
+   116,
+   185
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "Presently I heard the sound of footsteps along the passage; the door opened, and the wretch whom I dreaded appeared.",
+ "contrast": " Shutting the door, he approached me, and said, in a smothered voice—",
+ "previous": 0.648693323135376,
+ "link": 160,
+ "similarity": 0.6455,
+ "note": "邻段对照。跨章 160，共词 door, dreaded, appeared。",
+ "ask": "结合「door」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示“我”在走廊听到脚步声，随后门被打开，恐惧的对象现身。此短语通过“Presently”暗示时间临近，与后文“门开”“他出现”构成因果链，预示情节转折。门的开关动作强化空间压迫感，为后续对话铺垫紧张氛围。未解决的问题：为何“我”能准确预判此人出现？是否因先前感知或环境暗示？",
+ "anchor": "Presently I heard the sound of footsteps along the passage; the door o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 160,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "门开",
+  "他出现"
+ ]
+}

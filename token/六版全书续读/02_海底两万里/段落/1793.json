@@ -1,0 +1,52 @@
+{
+ "id": 1793,
+ "text": "ATLANTIS",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "53",
+   8
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "atlantis"
+ ],
+ "spans": [
+  [
+   0,
+   8
+  ]
+ ],
+ "center": [
+  0,
+  8
+ ],
+ "quote": "ATLANTIS",
+ "contrast": "",
+ "previous": 0.5115545392036438,
+ "link": 51,
+ "similarity": 0.7481,
+ "note": "邻段对照。跨章 51，向量相近，未命中共词。",
+ "ask": "结合「atlantis」，观察者看不到什么？",
+ "interpretation": "ATLANTIS在文中作为专有名词出现，指代传说中的失落文明，常与神秘学或考古假设相关。该词未被解释为真实存在的地理实体，而是作为象征性概念使用，暗示未知或未被证实的历史。其出现与上下文中的“未解之谜”“考古争议”等词形成语义关联。但原文未说明该词是否用于学术讨论或文学隐喻，亦未澄清其来源或当前研究状态。",
+ "anchor": "ATLANTIS",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 109,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未解之谜",
+  "考古争议"
+ ]
+}

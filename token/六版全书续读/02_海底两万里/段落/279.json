@@ -1,0 +1,60 @@
+{
+ "id": 279,
+ "text": "“Will master let me make a slit?” said he; and slipping an open knife under my clothes, he ripped them up from top to bottom very rapidly. Then he cleverly slipped them off me, while I swam for both of us.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "26",
+   205
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "slipping",
+  "cleverly",
+  "slipped",
+  "knife"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ],
+  [
+   33,
+   138
+  ],
+  [
+   138,
+   205
+  ]
+ ],
+ "center": [
+  33,
+  138
+ ],
+ "quote": " said he; and slipping an open knife under my clothes, he ripped them up from top to bottom very rapidly.",
+ "contrast": "“Will master let me make a slit?”",
+ "previous": 0.506729245185852,
+ "link": 2232,
+ "similarity": 0.643,
+ "note": "邻段对照。跨章 2232，向量相近，未命中共词。",
+ "ask": "结合「slipping」，行动改变了谁的处境？",
+ "interpretation": "他主动请求允许割开衣物，随即迅速将刀藏于衣下，自上而下撕裂衣料，动作利落。此行为既具突发性，又显熟练，暗示其有预谋或经验。刀具“open”（未封口）利于快速切割，撕裂方式“from top to bottom”确保覆盖全身。但未说明为何选择此方式，亦未解释其撕裂衣物后如何脱身或是否为逃生手段，此动机与后续“swam for both of us”之间因果尚不明确。",
+ "anchor": "said he; and slipping an open knife under my clothes, he ripped them u",
+ "offset": 34,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 166,
+  "total_tokens": 286,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

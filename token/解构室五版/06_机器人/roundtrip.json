@@ -1,0 +1,23 @@
+{
+  "domain": "06_机器人",
+  "project": "p2304ed5277f14d5d",
+  "node": "n6373565cd0384fc9",
+  "rev": 4,
+  "trial": "解构室 · 06_机器人",
+  "card": "item:bb4afc767bae473c07dbea075745a43b",
+  "asset": "made:62796f316af0b8cd145ed4632964f5ea",
+  "sha": "9cff739684e98b509e38c1920af9ef4c740241f8d5fffb836a09818a96a9e7d4",
+  "ops": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 0.8,
+        "reverse": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

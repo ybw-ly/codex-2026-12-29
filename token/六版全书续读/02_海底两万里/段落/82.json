@@ -1,0 +1,64 @@
+{
+ "id": 82,
+ "text": "I opened a credit account for Babiroussa, and, Conseil following, I jumped into a cab. Our luggage was transported to the deck of the frigate immediately. I hastened on board and asked for Commander Farragut. One of the sailors conducted me to the poop, where I found myself in the presence of a good-looking officer, who held out his hand to me.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "30",
+   346
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "credit",
+  "luggage",
+  "babiroussa",
+  "transported"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   154
+  ],
+  [
+   154,
+   208
+  ],
+  [
+   208,
+   346
+  ]
+ ],
+ "center": [
+  0,
+  86
+ ],
+ "quote": "I opened a credit account for Babiroussa, and, Conseil following, I jumped into a cab.",
+ "contrast": " One of the sailors conducted me to the poop, where I found myself in the presence of a good-looking officer, who held out his hand to me.",
+ "previous": 0.5818828344345093,
+ "link": 2091,
+ "similarity": 0.7088,
+ "note": "邻段对照。跨章 2091，共词 hand, conseil。",
+ "ask": "结合「credit」，行动改变了谁的处境？",
+ "interpretation": "我为巴比鲁萨开设了信用账户，随后康赛尔跟随我跳上出租车。这一行为表明我已提前为后续行程做好财务安排，且康赛尔作为随从角色，行动与我同步。信用账户的设立暗示巴比鲁萨可能需依赖我提供的资金支持，而“Conseil following”则说明他并非被动跟随，而是主动配合。未明确说明为何需信用账户，以及巴比鲁萨是否已知此事。",
+ "anchor": "I opened a credit account for Babiroussa, and, Conseil following, I ju",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 199,
+  "total_tokens": 301,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

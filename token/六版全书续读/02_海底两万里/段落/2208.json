@@ -1,0 +1,58 @@
+{
+ "id": 2208,
+ "text": "I looked at Conseil. Ned Land hurried to the window.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "39",
+   52
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "hurried",
+  "window",
+  "looked",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   52
+  ]
+ ],
+ "center": [
+  20,
+  52
+ ],
+ "quote": " Ned Land hurried to the window.",
+ "contrast": "I looked at Conseil.",
+ "previous": 0.3743959963321686,
+ "link": 2068,
+ "similarity": 0.7106,
+ "note": "与上段关联较弱。跨章 2068，共词 conseil。",
+ "ask": "结合「hurried」，观察者看不到什么？",
+ "interpretation": "Ned Land迅速奔向窗户，表明他察觉到某种紧急或异常情况，动作急促显示其高度警觉。此行为与前文“我注视着康塞尔”形成对比，暗示陆地角色更直接响应外部刺激。该短语未说明具体诱因，仅描述动作，故其动机仍属未解之谜——他为何如此反应？是否因视觉、听觉或预感？",
+ "anchor": "Ned Land hurried to the window.",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 121,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我注视着康塞尔"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 1771,
+ "text": "In a few moments we had put on our diving-dresses; they placed on our backs the reservoirs, abundantly filled with air, but no electric lamps were prepared. I called the captain’s attention to the fact.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "29",
+   202
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "abundantly",
+  "lamps",
+  "dresses",
+  "backs"
+ ],
+ "spans": [
+  [
+   0,
+   156
+  ],
+  [
+   156,
+   202
+  ]
+ ],
+ "center": [
+  0,
+  156
+ ],
+ "quote": "In a few moments we had put on our diving-dresses; they placed on our backs the reservoirs, abundantly filled with air, but no electric lamps were prepared.",
+ "contrast": " I called the captain’s attention to the fact.",
+ "previous": 0.6127936840057373,
+ "link": 1338,
+ "similarity": 0.746,
+ "note": "邻段对照，线索「but」。跨章 1338，共词 reservoirs。",
+ "ask": "结合「abundantly」，行动改变了谁的处境？",
+ "interpretation": "我们迅速穿好潜水服，工作人员随即在背上固定装满空气的气瓶，但未准备电灯。此句明示动作顺序与装备配置，暗示潜水前未做照明准备，可能影响水下作业。未解决的问题是：为何未备电灯？是否因任务性质或设备限制？",
+ "anchor": "In a few moments we had put on our diving-dresses; they placed on our ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 69,
+  "prompt_tokens": 163,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

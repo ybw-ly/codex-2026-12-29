@@ -1,0 +1,21 @@
+{
+  "domain": "15_访谈",
+  "project": "p97c706a157694ea9",
+  "node": "nc7b1ceb09d1b4642",
+  "rev": 4,
+  "trial": "解构室 · 15_访谈",
+  "card": "item:ef4a1b578cd482bee6da2374c1496c59",
+  "asset": "made:fe0f9842e832925167b1b870a560160f",
+  "sha": "995fdc6c80155b5fbbfb793262c562b2436f8bd2f7d9df914ca3cc281c141c74",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

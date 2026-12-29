@@ -1,0 +1,52 @@
+{
+ "id": 58,
+ "text": "“Conseil,” I called in an impatient voice.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "6",
+   42
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "impatient",
+  "voice",
+  "called",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ]
+ ],
+ "center": [
+  0,
+  42
+ ],
+ "quote": "“Conseil,” I called in an impatient voice.",
+ "contrast": "",
+ "previous": 0.3184959590435028,
+ "link": 1044,
+ "similarity": 0.7871,
+ "note": "与上段关联较弱。跨章 1044，共词 conseil。",
+ "ask": "结合「impatient」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对“Conseil”的直接呼唤，语气急切，带有不耐烦情绪，表明说话者正试图引起对方注意或催促其行动。短语中的“impatient voice”暗示当前情境紧迫或对方反应迟缓，但未说明为何如此急切或Conseil是否在场。原文未解释“Conseil”身份或为何说话者如此反应，也未交代后续动作或对话内容。",
+ "anchor": "“Conseil,” I called in an impatient voice.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 124,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": 454,
+ "text": "These words indicated a resolution taken on the part of the commander, against which no arguments would prevail.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "44",
+   112
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "resolution",
+  "arguments",
+  "prevail",
+  "indicated"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "These words indicated a resolution taken on the part of the commander, against which no arguments would prevail.",
+ "contrast": "",
+ "previous": 0.5087649822235107,
+ "link": 1135,
+ "similarity": 0.6211,
+ "note": "邻段对照。跨章 1135，向量相近，未命中共词。",
+ "ask": "结合「resolution」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明指挥官已做出决断，且此决定具有不可动摇性。文中“no arguments would prevail”强化了其权威性与不可逆性，暗示该决定已成定局，无论外界如何反对。但原文未说明该决断的具体内容或触发原因，也未交代其对后续行动的影响，因此读者无法判断其实际后果或指挥官决策的动机。",
+ "anchor": "These words indicated a resolution taken on the part of the commander,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 133,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

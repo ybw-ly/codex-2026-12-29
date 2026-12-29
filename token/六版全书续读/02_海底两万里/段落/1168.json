@@ -1,0 +1,59 @@
+{
+ "id": 1168,
+ "text": "My answer had evidently satisfied the captain. But not knowing what he would say next, I waited for other questions, reserving my answers according to circumstances.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "16",
+   165
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "questions",
+  "answers",
+  "reserving",
+  "satisfied"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   165
+  ]
+ ],
+ "center": [
+  46,
+  165
+ ],
+ "quote": " But not knowing what he would say next, I waited for other questions, reserving my answers according to circumstances.",
+ "contrast": "My answer had evidently satisfied the captain.",
+ "previous": 0.38634008169174194,
+ "link": 1594,
+ "similarity": 0.6917,
+ "note": "邻段对照，线索「But」。跨章 1594，共词 answer。",
+ "ask": "结合「questions」，答复改变了先前哪项要求？",
+ "interpretation": "作者因先前回答令船长满意，但因不确定对方后续反应，选择被动等待，暂不主动回应。此句体现作者策略性沉默，以观察为先，依情境调整应对。其“等待”行为暗示对权力动态的谨慎，但未说明作者是否曾预判船长意图，亦未解释为何“等待”而非直接回应。",
+ "anchor": "But not knowing what he would say next, I waited for other questions, ",
+ "offset": 47,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 147,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "等待",
+  "等待"
+ ]
+}

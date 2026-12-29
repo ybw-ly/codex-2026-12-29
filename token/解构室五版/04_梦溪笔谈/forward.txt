@@ -1,0 +1,33 @@
+{
+  "name": "梦溪笔谈",
+  "sha": "faea21a45af3fcd5d6c150f57c95039abc94068ace93c4eba73b780cb308ada1",
+  "source": "梦溪笔谈 · 卷一至二十六 - 沈括.epub",
+  "blocks": 3237,
+  "chapters": 0,
+  "parts": [
+    {
+      "file": "part_01/forward.txt",
+      "sha": "c66860b607e40fa6933d51df88dd911cfd28ab198d4e78e470748ecdd063c85e",
+      "size": 95937
+    },
+    {
+      "file": "part_02/forward.txt",
+      "sha": "2cb81de4ff118256c17c67119710e737084a3b7d9070f034a9b508503ae8345e",
+      "size": 77271
+    }
+  ],
+  "units": 473,
+  "segments": 5095,
+  "headings": 26,
+  "chars": 101509,
+  "classes": {
+    "标题": 26,
+    "定义分类": 71,
+    "史料事例": 130,
+    "材料结构": 60,
+    "限制条件": 50,
+    "推理辨误": 62,
+    "工序方法": 30,
+    "测量比较": 44
+  }
+}

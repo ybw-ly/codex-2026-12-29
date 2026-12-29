@@ -1,0 +1,63 @@
+{
+ "id": 838,
+ "text": "La Perouse, and his second, Captain de Langle, were sent by Louis XVI, in 1785, on a voyage of circumnavigation. They embarked in the corvettes the Boussole and the Astrolabe, neither of which were again heard of. In 1791 the French government, justly uneasy as to the fate of these two sloops, manned two large merchantmen, the Récherché and the Esperance, which left Brest the 28th of September, under the command of Bruni d’Entrecasteaux.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "31",
+   441
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "circumnavigation",
+  "corvettes",
+  "esperance",
+  "brest"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ],
+  [
+   112,
+   213
+  ],
+  [
+   213,
+   441
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "La Perouse, and his second, Captain de Langle, were sent by Louis XVI, in 1785, on a voyage of circumnavigation.",
+ "contrast": " In 1791 the French government, justly uneasy as to the fate of these two sloops, manned two large merchantmen, the Récherché and the Esperance, which left Brest the 28th of September, under the command of Bruni d’Entrecasteaux.",
+ "previous": 0.31260669231414795,
+ "link": 2295,
+ "similarity": 0.6965,
+ "note": "与上段关联较弱。跨章 2295，共词 brest, september, command, french。",
+ "ask": "结合「circumnavigation」，答复改变了先前哪项要求？",
+ "interpretation": "1785年，路易十六派遣拉·佩鲁斯及其副手德朗格上尉，执行环球航行任务。两人分别指挥“舟首号”与“星盘号”两艘轻型帆船，自此音讯全无。此句明示了任务发起者、执行者与时间，但未说明为何选择这两艘船，亦未交代其任务目标或预期成果。原文未解释为何路易十六亲自委派，亦未说明后续政府为何在1791年才采取补救行动。",
+ "anchor": "La Perouse, and his second, Captain de Langle, were sent by Louis XVI,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 240,
+  "total_tokens": 359,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "舟首号",
+  "星盘号"
+ ]
+}

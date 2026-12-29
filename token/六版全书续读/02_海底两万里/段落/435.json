@@ -1,0 +1,67 @@
+{
+ "id": 435,
+ "text": "“I have hesitated,” said he, “but I have thought that my interest might be reconciled with that pity to which every human being has a right. You will remain on board my vessel, since fate has cast you there. You will be free; and in exchange for this liberty, I shall only impose one single condition. Your word of honor to submit to it will suffice.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "25",
+   351
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "impose",
+  "pity",
+  "exchange",
+  "submit"
+ ],
+ "spans": [
+  [
+   0,
+   140
+  ],
+  [
+   140,
+   207
+  ],
+  [
+   207,
+   301
+  ],
+  [
+   301,
+   351
+  ]
+ ],
+ "center": [
+  207,
+  301
+ ],
+ "quote": " You will be free; and in exchange for this liberty, I shall only impose one single condition.",
+ "contrast": "“I have hesitated,” said he, “but I have thought that my interest might be reconciled with that pity to which every human being has a right.",
+ "previous": 0.37218958139419556,
+ "link": 2273,
+ "similarity": 0.727,
+ "note": "与上段关联较弱，线索「but」。跨章 2273，共词 will, liberty, thought。",
+ "ask": "结合「impose」，动机来自自述还是旁观推断？",
+ "interpretation": "他提出让对方留在船上并获得自由，但以一个条件换取此自由。该条件仅限于对方以荣誉承诺接受，暗示其代价极轻，却赋予施予者道德优势。自由与条件形成交换关系，但“仅此一个”强调其单向性与控制性。未解决的问题：为何他如此强调“仅此一个”，是否暗示此前曾有其他条件被拒绝？",
+ "anchor": "You will be free; and in exchange for this liberty, I shall only impos",
+ "offset": 208,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 195,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "仅此一个",
+  "仅此一个"
+ ]
+}

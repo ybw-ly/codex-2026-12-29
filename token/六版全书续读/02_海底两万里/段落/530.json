@@ -1,0 +1,64 @@
+{
+ "id": 530,
+ "text": "“There is a powerful agent, obedient, rapid, easy, which conforms to every use, and reigns supreme on board my vessel. Everything is done by means of it. It lights it, warms it, and is the soul of my mechanical apparatus. This agent is electricity.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "9",
+   249
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "agent",
+  "supreme",
+  "obedient",
+  "mechanical"
+ ],
+ "spans": [
+  [
+   0,
+   118
+  ],
+  [
+   118,
+   153
+  ],
+  [
+   153,
+   221
+  ],
+  [
+   221,
+   249
+  ]
+ ],
+ "center": [
+  0,
+  118
+ ],
+ "quote": "“There is a powerful agent, obedient, rapid, easy, which conforms to every use, and reigns supreme on board my vessel.",
+ "contrast": " It lights it, warms it, and is the soul of my mechanical apparatus.",
+ "previous": 0.2462175488471985,
+ "link": 581,
+ "similarity": 0.6761,
+ "note": "与上段关联较弱。跨章 581，共词 electricity, means。",
+ "ask": "结合「agent」，行动改变了谁的处境？",
+ "interpretation": "该段落明示作者将“电”描述为一种强大、顺从、迅速、易用且适应性强的媒介，其作用贯穿船舶运作，包括照明、取暖与机械控制。短语“conforms to every use”强调其普适性，与后文“reigns supreme”形成因果关系——因适应性强，故能主导一切。未解决的问题：作者未解释为何电能如此广泛适用，也未说明其物理机制或当时技术限制下的实现方式。",
+ "anchor": "“There is a powerful agent, obedient, rapid, easy, which conforms to e",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 173,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

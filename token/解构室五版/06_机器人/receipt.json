@@ -1,0 +1,23 @@
+{
+  "source": "skin.glb",
+  "source_sha": "a65edaa75a56ee9807fb1a395829155bf150f492ac86f0ccc6d71d152338c3e1",
+  "operations": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 0.8,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 06_机器人",
+    "id": "made:62796f316af0b8cd145ed4632964f5ea",
+    "version": "8bd80d194e17a809"
+  },
+  "output": "forward.glb",
+  "sha": "9cff739684e98b509e38c1920af9ef4c740241f8d5fffb836a09818a96a9e7d4"
+}

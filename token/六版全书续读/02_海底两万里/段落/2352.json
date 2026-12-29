@@ -1,0 +1,74 @@
+{
+ "id": 2352,
+ "text": "I turned to Captain Nemo. That terrible avenger, a perfect archangel of hatred, was still looking. When all was over, he turned to his room, opened the door, and entered. I followed him with my eyes. On the end wall beneath his heroes, I saw the portrait of a woman still young, and two little children. Captain Nemo looked at them for some moments, stretched his arms toward them, and kneeling down burst into deep sobs.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "55",
+   421
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "turned",
+  "portrait",
+  "children",
+  "sobs"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   98
+  ],
+  [
+   98,
+   170
+  ],
+  [
+   170,
+   199
+  ],
+  [
+   199,
+   303
+  ],
+  [
+   303,
+   421
+  ]
+ ],
+ "center": [
+  303,
+  421
+ ],
+ "quote": " Captain Nemo looked at them for some moments, stretched his arms toward them, and kneeling down burst into deep sobs.",
+ "contrast": " That terrible avenger, a perfect archangel of hatred, was still looking.",
+ "previous": 0.663464367389679,
+ "link": 2217,
+ "similarity": 0.8088,
+ "note": "延续上段。跨章 2217，共词 entered, followed, looked, room。",
+ "ask": "结合「turned」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长凝视着墙上的肖像片刻，随后伸出手臂，跪地痛哭。这一动作表明他与画中人物存在强烈情感联结，暗示其内心深处的柔软与创伤。伸臂姿态具象化了他对逝去亲人的渴望与无法触及的哀伤。但原文未说明画中人物是否真实存在，亦未解释为何他仅在“一切结束”后才流露如此情绪，这使其动机仍存疑。",
+ "anchor": "Captain Nemo looked at them for some moments, stretched his arms towar",
+ "offset": 304,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 211,
+  "total_tokens": 315,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "一切结束"
+ ]
+}

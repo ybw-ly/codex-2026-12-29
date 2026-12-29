@@ -1,0 +1,60 @@
+{
+ "id": 349,
+ "text": "I began to tell our adventures, articulating each syllable clearly, and without omitting one single detail. I announced our names and rank, introducing in person Professor Aronnax, his servant Conseil, and Master Ned Land, the harpooner.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "26",
+   237
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "rank",
+  "introducing",
+  "announced",
+  "adventures"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   237
+  ]
+ ],
+ "center": [
+  107,
+  237
+ ],
+ "quote": " I announced our names and rank, introducing in person Professor Aronnax, his servant Conseil, and Master Ned Land, the harpooner.",
+ "contrast": "I began to tell our adventures, articulating each syllable clearly, and without omitting one single detail.",
+ "previous": 0.5304432511329651,
+ "link": 416,
+ "similarity": 0.6807,
+ "note": "邻段对照。跨章 416，共词 servant, harpooner, each, professor。",
+ "ask": "结合「rank」，观察者看不到什么？",
+ "interpretation": "作者在叙述中明确说明自己正亲自介绍团队成员，强调“宣布姓名与身份”的正式性，以建立可信度。此动作与前文“清晰吐字、不遗漏细节”形成呼应，体现叙述者对事件的掌控与严谨。但原文未说明为何此时需“亲自介绍”，亦未解释听众是谁，此点尚无解答。",
+ "anchor": "I announced our names and rank, introducing in person Professor Aronna",
+ "offset": 108,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 165,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "宣布姓名与身份",
+  "清晰吐字、不遗漏细节",
+  "亲自介绍"
+ ]
+}

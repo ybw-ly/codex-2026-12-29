@@ -1,0 +1,777 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 0081",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 3 章 · 81 “You see, my fri",
+     "e": "“You see, my friend, it has to do with the monster—the famous narwhal. We are going to purge it from the seas. The author of a work in quarto, in two volumes, on the ‘Mysteries of the Great Submarine Grounds’ cannot forbear embarking with Commander Farragut. A glorious mission, but a dangerous one! We cannot tell where we may go; these animals can be very capricious. But we will go whether or no; we have got a captain who is pretty wide awake.”",
+     "loc": "第 3 章 · 81 · 先定位原文再独立生成",
+     "n": "这句话开门见山，将话题引向“怪物”——即著名的独角鲸，暗示即将展开的行动与其相关。说话者以“你瞧，朋友”拉近距离，语气带点戏剧性，强调事件的重要性。短语“the famous narwhal”明确点出目标对象，但未说明“怪物”是真实生物还是传说，也未解释为何要“清除”它。此处明示了行动对象，但未解决“清除”的动机或科学依据。",
+     "role": "原文",
+     "match": "“You see, my friend, it has to do with the monster—the famous narwhal.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怪物 / 你瞧，朋友 / 怪物 / 清除 / 清除"
+    },
+    {
+     "t": "第 3 章 · 82 I opened a credi",
+     "e": "I opened a credit account for Babiroussa, and, Conseil following, I jumped into a cab. Our luggage was transported to the deck of the frigate immediately. I hastened on board and asked for Commander Farragut. One of the sailors conducted me to the poop, where I found myself in the presence of a good-looking officer, who held out his hand to me.",
+     "loc": "第 3 章 · 82 · 先定位原文再独立生成",
+     "n": "我为巴比鲁萨开设了信用账户，随后康赛尔跟随我跳上出租车。这一行为表明我已提前为后续行程做好财务安排，且康赛尔作为随从角色，行动与我同步。信用账户的设立暗示巴比鲁萨可能需依赖我提供的资金支持，而“Conseil following”则说明他并非被动跟随，而是主动配合。未明确说明为何需信用账户，以及巴比鲁萨是否已知此事。",
+     "role": "原文",
+     "match": "I opened a credit account for Babiroussa, and, Conseil following, I ju",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 83 “Monsieur Pierre",
+     "e": "“Monsieur Pierre Aronnax?” said he.",
+     "loc": "第 3 章 · 83 · 先定位原文再独立生成",
+     "n": "该短语是人物直接称呼对方，表明说话者已知晓对方身份，且带有确认或试探语气。此称呼在上下文中可能用于确认对方是否为“皮埃尔·阿龙纳斯先生”，暗示此前已有相关线索或对话铺垫。但原文未说明称呼者身份或为何此刻提出此称呼，亦未交代对方反应，故无法判断该行为是礼貌性确认、质疑或策略性引导。",
+     "role": "原文",
+     "match": "“Monsieur Pierre Aronnax?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　皮埃尔·阿龙纳斯先生"
+    },
+    {
+     "t": "第 3 章 · 84 “Commander Farra",
+     "e": "“Himself,” replied I. “Commander Farragut?”",
+     "loc": "第 3 章 · 84 · 先定位原文再独立生成",
+     "n": "“Commander Farragut?” 是说话者对“Himself”的确认性提问，暗示他正试图辨认或确认对方身份。该短语承接前文“Himself”，表明说话者已知对方是某人，但需通过职务名进一步确认。此句未明确对方是否真为法拉格特，仅表达疑问。未解决的问题：说话者为何如此强调职务名？是否因职务比姓名更具辨识度？",
+     "role": "原文",
+     "match": "“Commander Farragut?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 85 “You are welcome",
+     "e": "“You are welcome, professor; your cabin is ready for you.”",
+     "loc": "第 3 章 · 85 · 先定位原文再独立生成",
+     "n": "这句话是接待人员对教授的回应，明示了教授已抵达并被安排住宿，暗示其身份受尊重。短语“you are welcome”常用于礼貌回应感谢，此处却用于迎接，说明场景中“欢迎”是主动姿态，非被动回应。后半句“your cabin is ready”明确说明住宿已备妥，与前半句构成服务承诺。未解决的问题：为何用“cabin”而非“room”？是否暗示特殊环境或临时性？",
+     "role": "原文",
+     "match": "“You are welcome, professor; your cabin is ready for you.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　you are welcome / 欢迎 / room"
+    },
+    {
+     "t": "第 3 章 · 86 I bowed, and des",
+     "e": "I bowed, and desired to be conducted to the cabin destined for me.",
+     "loc": "第 3 章 · 86 · 先定位原文再独立生成",
+     "n": "该句明示“我鞠躬并请求被引导至分配给我的小屋”，体现人物谦恭姿态与对安排的顺从。动作“bow”与“desired to be conducted”构成礼节性互动，暗示场景中存在等级秩序。短语“destined for me”强调分配的既定性，但未说明分配依据或小屋状态。原文未解释为何此人主动要求引导，亦未交代“destined”是否为临时或永久安排。",
+     "role": "原文",
+     "match": "I bowed, and desired to be conducted to the cabin destined for me.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我鞠躬并请求被引导至分配给我的小屋"
+    },
+    {
+     "t": "第 3 章 · 87 Under this the A",
+     "e": "The Abraham Lincoln had been well chosen and equipped for her new destination. She was a frigate of great speed, fitted with high-pressure engines which admitted a pressure of seven atmospheres. Under this the Abraham Lincoln attained the mean speed of nearly eighteen knots and a third an hour—a considerable speed, but, nevertheless, insufficient to grapple with this gigantic cetacean.",
+     "loc": "第 3 章 · 87 · 先定位原文再独立生成",
+     "n": "该句说明“亚伯拉罕·林肯号”在七大气压引擎驱动下，平均航速接近十八节，这一数据明确指出其动力性能。但后文“仍不足以应对巨型鲸类”暗示速度与目标威胁不匹配，形成矛盾。原文未解释为何七大气压引擎无法满足任务需求，也未说明“巨型鲸类”具体指代何种生物或战术情境，属于未解决的技术或语境问题。",
+     "role": "原文",
+     "match": "Under this the Abraham Lincoln attained the mean speed of nearly eight",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚伯拉罕·林肯号 / 仍不足以应对巨型鲸类 / 巨型鲸类"
+    },
+    {
+     "t": "第 3 章 · 88 The interior arr",
+     "e": "The interior arrangements of the frigate corresponded to its nautical qualities. I was well satisfied with my cabin, which was in the after-part, opening upon the gun room.",
+     "loc": "第 3 章 · 88 · 先定位原文再独立生成",
+     "n": "该短语表明舰船内部布局与其航海特性相匹配，暗示设计服务于功能。作者满意自己的后舱，因它通向火炮室，体现空间布局与实战需求的协调。此句明示布局与功能关联，但未说明“航海特性”具体指什么——是速度、稳定性还是操作便利性？原文未展开解释。",
+     "role": "原文",
+     "match": "The interior arrangements of the frigate corresponded to its nautical ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　航海特性"
+    },
+    {
+     "t": "第 3 章 · 89 “We shall be wel",
+     "e": "“We shall be well off here,” said I to Conseil.",
+     "loc": "第 3 章 · 89 · 先定位原文再独立生成",
+     "n": "这句话是叙述者对康塞尔说出的判断，表明他预判当前所在之地资源丰富或生活条件优越。此语暗示叙述者对环境的乐观评估，可能基于已观察到的自然条件或物资储备。但未说明“well off”的具体标准，也未解释为何此地能支撑其生存。原文未解决“well off”是否指物质、安全或心理层面，亦未交代康塞尔对此的反应或态度。",
+     "role": "原文",
+     "match": "“We shall be well off here,” said I to Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 90 “As well, by you",
+     "e": "“As well, by your honor’s leave, as a hermit crab in the shell of a whelk,” said Conseil.",
+     "loc": "第 3 章 · 90 · 先定位原文再独立生成",
+     "n": "该短语是 Conseil 对比性比喻的开端，意为“同样，就像寄居蟹占据海螺壳那样”。此比喻强调寄居蟹与海螺壳的非自然共生关系，暗示人类与某种外在载体（如船或社会结构）的依附状态。短语中“by your honor’s leave”为敬语，表明说话者在正式场合下委婉表达。未解决的问题：Conseil 为何选择寄居蟹与海螺壳的意象？是否隐含对当前处境的批判？",
+     "role": "原文",
+     "match": "“As well, by your honor’s leave, as a hermit crab in the shell of a wh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　同样，就像寄居蟹占据海螺壳那样"
+    },
+    {
+     "t": "第 3 章 · 91 I left Conseil t",
+     "e": "I left Conseil to stow our trunks conveniently away, and remounted the poop in order to survey the preparations for departure.",
+     "loc": "第 3 章 · 91 · 先定位原文再独立生成",
+     "n": "作者让康塞尔去整理行李，自己则返回甲板上方，目的是观察离港前的准备情况。这一动作表明作者对整体部署的关注，也暗示他可能在等待关键时机或确认细节。他选择“remounted the poop”而非直接参与整理，说明他更重视宏观掌控。未说明他为何如此安排，也未交代康塞尔是否被赋予足够权限，这仍是未解之谜。",
+     "role": "原文",
+     "match": "I left Conseil to stow our trunks conveniently away, and remounted the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 92 At that moment C",
+     "e": "At that moment Commander Farragut was ordering the last moorings to be cast loose which held the Abraham Lincoln to the pier of Brooklyn. So in a quarter of an hour, perhaps less, the frigate would have sailed without me. I should have missed this extraordinary, supernatural, and incredible expedition, the recital of which may well meet with some skepticism.",
+     "loc": "第 3 章 · 92 · 先定位原文再独立生成",
+     "n": "此时，法拉格特指挥官正下令解开最后几根系泊缆绳，使“亚伯拉罕·林肯号”舰艇脱离布鲁克林码头。这一动作标志着舰艇即将启航，也意味着作者将错过这场非凡的远征。该短语是事件转折点，直接触发作者“将错过”的后果，暗示其个人命运与舰艇动向紧密相连。但作者未说明为何他必须在场，也未解释为何“系泊解开”会构成“错过”的决定性时刻。",
+     "role": "原文",
+     "match": "At that moment Commander Farragut was ordering the last moorings to be",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚伯拉罕·林肯号 / 将错过 / 系泊解开 / 错过"
+    },
+    {
+     "t": "第 3 章 · 93 But Commander Fa",
+     "e": "But Commander Farragut would not lose a day nor an hour in scouring the seas in which the animal had been sighted. He sent for the engineer.",
+     "loc": "第 3 章 · 93 · 先定位原文再独立生成",
+     "n": "指挥官法拉格特绝不拖延，立即下令搜寻海域中目击的动物。他迅速召见工程师，表明行动紧迫性。此处“scouring the seas”指高强度搜索，与“not lose a day nor an hour”形成时间紧迫的强化语义。但未说明“动物”具体为何物，亦未交代为何需工程师介入，此为原文未解之点。",
+     "role": "原文",
+     "match": "But Commander Farragut would not lose a day nor an hour in scouring th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　动物"
+    },
+    {
+     "t": "第 3 章 · 94 “Is the steam fu",
+     "e": "“Is the steam full on?” asked he.",
+     "loc": "第 3 章 · 94 · 先定位原文再独立生成",
+     "n": "该短语为直接引语，是人物对蒸汽状态的询问，暗示设备或系统当前蒸汽压力是否达到满负荷。其语境中“full on”可能指蒸汽输出最大或系统运行至极限，但未明确说明“full on”是否为标准术语或口语化表达。原文未解释“full on”在技术语境中的确切含义，也未说明提问者身份或设备类型，故其具体操作意图或系统状态仍存疑。",
+     "role": "原文",
+     "match": "“Is the steam full on?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 95 “Yes, sir,” repl",
+     "e": "“Yes, sir,” replied the engineer.",
+     "loc": "第 3 章 · 95 · 先定位原文再独立生成",
+     "n": "该句是工程师对上级指令的直接回应，表明其服从态度。“Yes, sir”为标准职场敬语，体现等级秩序；“replied”说明动作已完成，暗示此前有提问或命令。此回应无附加修饰，凸显简洁与服从性。未说明工程师是否理解指令内容，也未揭示其后续行动，故其真实态度或执行能力仍存疑。",
+     "role": "原文",
+     "match": "“Yes, sir,” replied the engineer.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 96 “Go ahead,” crie",
+     "e": "“Go ahead,” cried Commander Farragut.",
+     "loc": "第 3 章 · 96 · 先定位原文再独立生成",
+     "n": "“Go ahead,” cried Commander Farragut 是一句命令式呼喊，表明指挥官法拉格特下达了行动指令，语气急促且带有权威性。该短语直接触发后续行动，暗示此前已有紧张或决策时刻。其“cried”一词强化了现场紧迫感，但未说明具体行动内容或对象，也未交代为何此时下达命令。原文未解释“Go ahead”在此语境中的确切含义，是通用指令还是特定战术术语？",
+     "role": "原文",
+     "match": "“Go ahead,” cried Commander Farragut.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 3 章 · 97 The quay of Broo",
+     "e": "The quay of Brooklyn, and all that part of New York bordering on the East River, was crowded with spectators. Three cheers burst successively from five hundred thousand throats; thousands of handkerchiefs were waved above the heads of the compact mass, saluting the Abraham Lincoln, until she reached the waters of the Hudson, at the point of that elongated peninsula which forms the town of New York. Then the frigate, following the coast of New Jersey along the right bank of the beautiful river, covered with villas, passed between the forts, which saluted her with their heaviest guns. The Abraham Lincoln answered by hoisting the American colors three times, whose thirty-nine stars shone resplendent from the mizzen-peak; then modifying its speed to take the narrow channel marked by buoys placed in the inner bay formed by Sandy Hook Point, it coasted the long sandy beach, where some thousands of spectators gave it one final cheer. The escort of boats and tenders still followed the frigate, and did not leave her until they came abreast of the light-ship whose two lights marked the entrance of New York Channel.",
+     "loc": "第 3 章 · 97 · 先定位原文再独立生成",
+     "n": "布鲁克林码头及纽约东河沿岸区域聚集了大量观众，说明此地是观礼核心地带。该短语点明地理范围，与后文“五百万观众欢呼”“军舰驶入哈德逊河”形成空间呼应，暗示人群密集度与事件重要性。但未说明为何此区域被选为观礼点，亦未解释观众如何组织或是否为官方安排，原文未解答。",
+     "role": "原文",
+     "match": "The quay of Brooklyn, and all that part of New York bordering on the E",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　五百万观众欢呼 / 军舰驶入哈德逊河"
+    },
+    {
+     "t": "第 3 章 · 98 Six bells struck",
+     "e": "Six bells struck, the pilot got into his boat, and rejoined the little schooner which was waiting under our lee, the fires were made up, the screw beat the waves more rapidly, the frigate skirted the low yellow coast of Long Island; and at eight bells, after having lost sight in the northwest of the lights of Fire Island, she ran at full steam on to the dark waters of the Atlantic.",
+     "loc": "第 3 章 · 98 · 先定位原文再独立生成",
+     "n": "六响钟声敲响时，船长已登船，与停泊在我们船尾侧的小帆船会合。此句明示时间点与关键动作：钟声为航海计时标志，表明行动已进入下一阶段；“rejoined the little schooner”暗示此前有分离，现重新协同。但原文未说明小帆船为何停泊于此、船长为何离开原船，亦未交代其与主船的协作目的，这些细节仍属未解之谜。",
+     "role": "原文",
+     "match": "Six bells struck, the pilot got into his boat, and rejoined the little",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 101 Either Captain F",
+     "e": "CAPTAIN FARRAGUT WAS A good seaman, worthy of the frigate he commanded. His vessel and he were one. He was the soul of it. On the question of the cetacean there was no doubt in his mind, and he would not allow the existence of the animal to be disputed on board. He believed in it as certain good women believe in the leviathan—by faith, not by reason. The monster did exist, and he had sworn to rid the seas of it. He was a kind of Knight of Rhodes, a second Dieudonné de Gozon, going to meet the serpent which desolated the island. Either Captain Farragut would kill the narwhal, or the narwhal would kill the captain. There was no third course.",
+     "loc": "第 4 章 · 101 · 先定位原文再独立生成",
+     "n": "该句以排比式二元对立结构，强调法拉格特与独角鲸之间非生即死的宿命对抗。他视鲸为必须清除的威胁，其信念源于宗教般的信仰而非理性，故“杀死”或“被杀”是唯一结局。此结构强化了他作为决绝战士的形象，也暗示任务的不可逆性。但原文未说明：为何他不尝试驯服、研究或撤离，而必须以“杀死”为唯一选项？",
+     "role": "原文",
+     "match": "Either Captain Farragut would kill the narwhal, or the narwhal would k",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　杀死 / 被杀 / 杀死"
+    },
+    {
+     "t": "第 4 章 · 102 They were ever c",
+     "e": "The officers on board shared the opinion of their chief. They were ever chatting, discussing, and calculating the various chances of a meeting, watching narrowly the vast surface of the ocean. More than one took up his quarters voluntarily in the cross-trees, who would have cursed such a berth under any other circumstances. As long as the sun described its daily course, the rigging was crowded with sailors, whose feet were burned to such an extent by the heat of the deck as to render it unbearable; still the Abraham Lincoln had not yet breasted the suspected waters of the Pacific. As to the ship’s company, they desired nothing better than to meet the unicorn, to harpoon it, hoist it on board, and dispatch it. They watched the sea with eager attention.",
+     "loc": "第 4 章 · 102 · 先定位原文再独立生成",
+     "n": "船员们持续交谈、讨论并计算遇见独角兽的概率，这表明他们对即将到来的捕猎充满期待与专注。这种行为与他们身处的环境——烈日下的甲板、灼热的脚底——形成反差，暗示他们并非因舒适而驻留，而是因目标驱动。然而，原文未说明他们为何如此笃定独角兽会现身，也未解释这些“计算”是否基于经验或纯粹幻想，其合理性尚存疑问。",
+     "role": "原文",
+     "match": "They were ever chatting, discussing, and calculating the various chanc",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　计算"
+    },
+    {
+     "t": "第 4 章 · 103 Besides, Captain",
+     "e": "Besides, Captain Farragut had spoken of a certain sum of two thousand dollars, set apart for whoever should first sight the monster, were he cabin-boy, common seaman, or officer.",
+     "loc": "第 4 章 · 103 · 先定位原文再独立生成",
+     "n": "此句明示法拉格特舰长曾承诺悬赏两千美元，奖励首个目击“怪物”的任何人，不论其身份。该悬赏制度强调奖励的普适性，与后文提及的“水手”“军官”形成对比，凸显激励机制的广泛性。但原文未说明该悬赏是否已兑现，亦未交代“怪物”是否被成功目击，故悬赏状态及结果仍属未解之谜。",
+     "role": "原文",
+     "match": "Besides, Captain Farragut had spoken of a certain sum of two thousand ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怪物 / 水手 / 军官 / 怪物"
+    },
+    {
+     "t": "第 4 章 · 104 I leave you to j",
+     "e": "I leave you to judge how eyes were used on board the Abraham Lincoln.",
+     "loc": "第 4 章 · 104 · 先定位原文再独立生成",
+     "n": "这句话表明说话者将判断权交给听众，让其自行评估“亚伯拉罕·林肯号”舰上“眼睛”的用途。这里的“眼睛”并非字面意思，而是隐喻监视或观察设备，如望远镜或摄像头。该短语强调听众需自行推理其功能，暗示前文已提供足够线索。但原文未明确“眼睛”具体指什么设备，也未说明为何需听众判断，这是未解决的细节。",
+     "role": "原文",
+     "match": "I leave you to judge how eyes were used on board the Abraham Lincoln.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚伯拉罕·林肯号 / 眼睛 / 眼睛 / 眼睛"
+    },
+    {
+     "t": "第 4 章 · 105 The frigate migh",
+     "e": "For my own part, I was not behind the others, and left to no one my share of daily observations. The frigate might have been called the Argus, for a hundred reasons. Only one among us, Conseil, seemed to protest by his indifference against the question which so interested us all, and seemed to be out of keeping with the general enthusiasm on board.",
+     "loc": "第 4 章 · 105 · 先定位原文再独立生成",
+     "n": "该句明示“这艘护卫舰本可被命名为‘阿耳戈斯’”，暗示其具备多方面特征足以配此名，如多眼、警觉或监视能力。此比喻与后文“众人热衷探究”形成对照，因“阿耳戈斯”象征无处不在的监视，而船员们正试图窥探未知，隐含对“被监视”的反讽。未解问题：为何作者用“might have been”而非“was”，暗示命名未定？是否因命名权未决或象征意义未达成共识？",
+     "role": "原文",
+     "match": "The frigate might have been called the Argus, for a hundred reasons.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这艘护卫舰本可被命名为‘阿耳戈斯 / 众人热衷探究 / 阿耳戈斯 / 被监视"
+    },
+    {
+     "t": "第 4 章 · 106 I have said that",
+     "e": "I have said that Captain Farragut had carefully provided his ship with every apparatus for catching the gigantic cetacean. No whaler had ever been better armed. We possessed every known engine, from the harpoon thrown by the hand to the barbed arrows of the blunderbuss, and the explosive balls of the duck-gun. On the forecastle lay the perfection of a breech-loading gun, very thick at the breech, and very narrow in the bore, the model of which had been in the Exhibition of 1867. This precious weapon of American origin could throw with ease a conical projectile of nine pounds to a mean distance of ten miles.",
+     "loc": "第 4 章 · 106 · 先定位原文再独立生成",
+     "n": "该句引出后文对“法拉格特船长为捕鲸船配备齐全装备”的具体描述，强调其装备之完备超越以往捕鲸船。后文列举从手工投掷鱼叉到爆炸弹丸等各类武器，尤其突出1867年世博会展出的美制后膛枪，其射程达十英里。此句为后文提供逻辑前提，即“装备齐全”是事实基础。未解决的问题：为何法拉格特船长如此重视装备？是否因目标鲸鱼体型特殊？",
+     "role": "原文",
+     "match": "I have said that Captain Farragut had carefully provided his ship with",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　法拉格特船长为捕鲸船配备齐全装备 / 装备齐全"
+    },
+    {
+     "t": "第 4 章 · 107 Thus the Abraham",
+     "e": "Thus the Abraham Lincoln wanted for no means of destruction; and, what was better still, she had on board Ned Land, the prince of harpooners.",
+     "loc": "第 4 章 · 107 · 先定位原文再独立生成",
+     "n": "该句明示“亚伯拉罕·林肯号”无任何破坏性武器，且船上搭载了擅长捕鲸的内德·兰，暗示其防御或作战能力受限。短语“wanted for no means of destruction”强调其非攻击性，与后半句“Ned Land”的存在形成对比——后者是战斗型角色，却未被赋予破坏手段，凸显船舰的和平属性。未解决的问题：为何如此配置？是否为叙事需要？",
+     "role": "原文",
+     "match": "Thus the Abraham Lincoln wanted for no means of destruction; and, what",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚伯拉罕·林肯号"
+    },
+    {
+     "t": "第 4 章 · 108 Ned Land was a C",
+     "e": "Ned Land was a Canadian, with an uncommon quickness of hand, and who knew no equal in his dangerous occupation. Skill, coolness, audacity, and cunning he possessed in a superior degree, and it must be a cunning whale or a singularly “cute” cachalot to escape the stroke of his harpoon.",
+     "loc": "第 4 章 · 108 · 先定位原文再独立生成",
+     "n": "Ned Land是加拿大人，手速异常迅捷，且在危险职业中无人能及。此句明示其国籍与动作敏捷性，暗示其职业为捕鲸者。后文“cunning whale”与“cute cachalot”呼应其“cunning”特质，强调其捕鲸技艺之高超。未解决的问题：为何作者用“uncommon quickness of hand”而非“speed”或“precision”？是否暗示其动作更依赖本能而非技巧？",
+     "role": "原文",
+     "match": "Ned Land was a Canadian, with an uncommon quickness of hand, and who k",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　cute cachalot / speed / precision"
+    },
+    {
+     "t": "第 4 章 · 109 Ned Land was abo",
+     "e": "Ned Land was about forty years of age; he was a tall man (more than six feet high), strongly built, grave and taciturn, occasionally violent, and very passionate when contradicted. His person attracted attention, but above all the boldness of his look, which gave a singular expression to his face.",
+     "loc": "第 4 章 · 109 · 先定位原文再独立生成",
+     "n": "该句明示Ned Land年龄约四十，身高超六英尺，属体格健壮者。其外貌特征如“严肃寡言”“易怒”“目光大胆”等，皆服务于塑造其粗犷、冲动的个性。身高与目光的“大胆”形成视觉与性格的呼应，强化其威慑力。但原文未说明其“暴力”行为是否源于职业或过往经历，亦未解释“目光大胆”如何具体影响他人对其评价，此为未解细节。",
+     "role": "原文",
+     "match": "Ned Land was about forty years of age; he was a tall man (more than si",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　严肃寡言 / 易怒 / 目光大胆 / 大胆 / 暴力 / 目光大胆"
+    },
+    {
+     "t": "第 4 章 · 110 Who calls himsel",
+     "e": "Who calls himself Canadian calls himself French; and little communicative as Ned Land was, I must admit that he took a certain liking for me. My nationality drew him to me, no doubt. It was an opportunity for him to talk, and for me to hear, that old language of Rabelais, which is still in use in some Canadian provinces. The harpooner’s family was originally from Quebec, and was already a tribe of hardy fishermen when this town belonged to France.",
+     "loc": "第 4 章 · 110 · 先定位原文再独立生成",
+     "n": "该句明示“自称加拿大人者即自称法国人”，暗示加拿大历史身份与法国渊源。后半句“little communicative as Ned Land was”明示他性格内向，但“took a certain liking for me”表明他因作者国籍而主动亲近。作者将此归因于“nationality drew him to me”，并指出“old language of Rabelais”仍存于部分加拿大省，佐证文化延续性。未解决的问题：为何“自称加拿大人即自称法国人”在当代语境中仍成立？是否仅限于历史语境？",
+     "role": "原文",
+     "match": "Who calls himself Canadian calls himself French; and little communicat",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自称加拿大人者即自称法国人 / 自称加拿大人即自称法国人"
+    },
+    {
+     "t": "第 4 章 · 111 Little by little",
+     "e": "Little by little, Ned Land acquired a taste for chatting, and I loved to hear the recital of his adventures in the polar seas. He related his fishing, and his combats, with natural poetry of expression; his recital took the form of an epic poem, and I seemed to be listening to a Canadian Homer singing the Iliad of the regions of the North.",
+     "loc": "第 4 章 · 111 · 先定位原文再独立生成",
+     "n": "“Little by little, Ned Land acquired a taste for chatting”表明他逐渐变得愿意交谈，这并非天生性格所致，而是经历或环境促使的转变。后半句“and I loved”说明叙述者对这种变化感到愉悦，暗示他享受听Ned Land讲述冒险故事。两者构成因果与情感呼应：Ned Land的转变带来叙述者的精神享受。未解决的问题：为何Ned Land在极地经历后才开始愿意交流？是否与心理创伤或环境适应有关？",
+     "role": "原文",
+     "match": "Little by little, Ned Land acquired a taste for chatting, and I loved ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 112 I am portraying ",
+     "e": "I am portraying this hardy companion as I really knew him. We are old friends now, united in that unchangeable friendship which is born and cemented amid extreme dangers. Ah, brave Ned! I ask no more than to live a hundred years longer, that I may have more time to dwell the longer on your memory.",
+     "loc": "第 4 章 · 112 · 先定位原文再独立生成",
+     "n": "作者以“我真实认识的”这一限定，强调其描绘的并非虚构形象，而是基于亲身经历的忠实再现。此短语与后文“老友”“共历险境”形成因果：因记忆真实，故情感深厚。但未说明“硬汉同伴”具体身份或作者为何选择“硬汉”这一特质，亦未解释“真实认识”是否涵盖外貌、性格或行为细节，此为原文未解之点。",
+     "role": "原文",
+     "match": "I am portraying this hardy companion as I really knew him.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我真实认识的 / 老友 / 共历险境 / 硬汉同伴 / 硬汉 / 真实认识"
+    },
+    {
+     "t": "第 4 章 · 113 Before eight day",
+     "e": "Now, what was Ned Land’s opinion upon the question of the marine monster? I must admit that he did not believe in the unicorn, and was the only one on board who did not share that universal conviction. He even avoided the subject, which I one day thought it my duty to press upon him. One magnificent evening, the 25th of June—that is to say, three weeks after our departure—the frigate was abreast of Cape Blanc, thirty miles to leeward of the coast of Patagonia. We had crossed the Tropic of Capricorn, and the Straits of Magellan opened less than seven miles to the south. Before eight days were over, the Abraham Lincoln would be plowing the waters of the Pacific.",
+     "loc": "第 4 章 · 113 · 先定位原文再独立生成",
+     "n": "该句明示“亚伯拉罕·林肯号”将在八天内驶入太平洋，暗示航程即将完成关键转折。此时间点与前文“六月二十五日”“距巴塔哥尼亚海岸三十海里”“已越赤道”等地理与时间细节形成空间与进度上的呼应，强化航行的紧迫性。但原文未说明“犁地”（plowing）一词是否隐喻航行速度或象征性动作，亦未解释为何选择“林肯号”作为船名的代称，其命名背景或象征意义未被提及。",
+     "role": "原文",
+     "match": "Before eight days were over, the Abraham Lincoln would be plowing the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚伯拉罕·林肯号 / 六月二十五日 / 距巴塔哥尼亚海岸三十海里 / 已越赤道 / 犁地 / 林肯号"
+    },
+    {
+     "t": "第 4 章 · 114 Seated on the po",
+     "e": "Seated on the poop, Ned Land and I were chatting of one thing and another as we looked at this mysterious sea, whose great depths had up to this time been inaccessible to the eye of man. I naturally led up the conversation to the giant unicorn, and examined the various chances of success or failure of the expedition. But seeing that Ned Land let me speak without saying too much himself, I pressed him more closely.",
+     "loc": "第 4 章 · 114 · 先定位原文再独立生成",
+     "n": "两人坐于舰尾甲板，闲聊之际眺望未知深海，自然引出对“巨独角兽”的讨论与探险成败的评估。此场景为后续对话铺垫，暗示主角主动引导话题，而 Ned Land 则保持沉默，形成对比。但未说明为何此时选择此地交谈，亦未解释“巨独角兽”如何关联当前海况，仍存疑点：为何此地适合讨论深海生物？",
+     "role": "原文",
+     "match": "Seated on the poop, Ned Land and I were chatting of one thing and anot",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　巨独角兽 / 巨独角兽"
+    },
+    {
+     "t": "第 4 章 · 115 “Well, Ned,” sai",
+     "e": "“Well, Ned,” said I, “is it possible that you are not convinced of the existence of this cetacean that we are following? Have you any particular reason for being so incredulous?”",
+     "loc": "第 4 章 · 115 · 先定位原文再独立生成",
+     "n": "这句话以“well”缓和语气，直接向Ned提出质疑，暗示说话者已观察到对方的怀疑态度。短语“is it possible that you are not convinced”并非指控，而是试探性追问，意在确认对方是否存疑。此句与后文“cetacean that we are following”形成因果关联——说话者假设Ned对所追踪的鲸类生物存疑，从而引出后续追问。未解决的问题：说话者如何得知Ned“不确信”，是否仅凭观察或已有对话？",
+     "role": "原文",
+     "match": "“Well, Ned,” said I, “is it possible that you are not convinced of the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well / 不确信"
+    },
+    {
+     "t": "第 4 章 · 116 The harpooner lo",
+     "e": "The harpooner looked at me fixedly for some moments before answering, struck his broad forehead with his hand (a habit of his), as if to collect himself, and said at last, “Perhaps I have, Mr. Aronnax.”",
+     "loc": "第 4 章 · 116 · 先定位原文再独立生成",
+     "n": "该句描述捕鲸手在回应前凝视说话者数秒，暗示其内心正权衡或酝酿回应，动作具仪式感。凝视行为与后文“敲额头”动作共同构成其心理准备的外显，强化其沉默后的郑重态度。但未说明为何凝视，是否因怀疑、尊重或犹豫，属明示动作，动机未明。",
+     "role": "原文",
+     "match": "The harpooner looked at me fixedly for some moments before answering, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　敲额头"
+    },
+    {
+     "t": "第 4 章 · 117 “But, Ned, you, ",
+     "e": "“But, Ned, you, a whaler by profession, familiarized with all the great marine mammalia—you, whose imagination might easily accept the hypothesis of enormous cetaceans—you ought to be the last to doubt under such circumstances!”",
+     "loc": "第 4 章 · 117 · 先定位原文再独立生成",
+     "n": "该短语强调说话者对Ned职业背景的强调，指出其作为捕鲸人，理应熟悉各类大型海洋哺乳动物，因而对“巨大鲸类”的假设应更具接受度。此设定旨在通过职业经验强化其判断力的可信度，同时暗示Ned的质疑不合常理。但原文未解释为何Ned会质疑，也未说明“巨大鲸类”假设的具体依据，这构成一个未解决的矛盾。",
+     "role": "原文",
+     "match": "“But, Ned, you, a whaler by profession, familiarized with all the grea",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　巨大鲸类 / 巨大鲸类"
+    },
+    {
+     "t": "第 4 章 · 118 “That is just wh",
+     "e": "“That is just what deceives you, professor,” replied Ned. “That the vulgar should believe in extraordinary comets traversing space, and in the existence of antediluvian monsters in the heart of the globe, may well be; but neither astronomers nor geologists believe in such chimeras. As a whaler, I have followed many a cetacean, harpooned a great number, and killed several; but, however strong or well-armed they may have been, neither their tails nor their weapons would have been able even to scratch the iron plates of a steamer.”",
+     "loc": "第 4 章 · 118 · 先定位原文再独立生成",
+     "n": "这句话是内德对教授观点的直接反驳，他用“欺骗你”一词点明教授的信念是虚妄的。他随后以鲸鱼和蒸汽船的对比，说明自然现象无需超自然解释，强调科学实证。此语句是整段论证的起点，为后文的反证铺垫。但原文未解释教授具体相信什么，也未说明内德如何确认教授的“欺骗”——这是未解决的细节。",
+     "role": "原文",
+     "match": "“That is just what deceives you, professor,” replied Ned.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　欺骗你 / 欺骗"
+    },
+    {
+     "t": "第 4 章 · 119 “But, Ned, they ",
+     "e": "“But, Ned, they tell of ships which the teeth of the narwhal have pierced through and through.”",
+     "loc": "第 4 章 · 119 · 先定位原文再独立生成",
+     "n": "该句以“但，内德”开头，引出一个传说：鲸牙能贯穿船只。此短语强调“传说”性质，暗示非现实但被广泛传播。与后文“pierced through and through”形成因果——鲸牙之强被夸张为可穿船体。明示的是传说内容，猜测的是鲸牙是否真有此能力。未解决的问题：为何传说中鲸牙能穿船，而无科学依据？",
+     "role": "原文",
+     "match": "“But, Ned, they tell of ships which the teeth of the narwhal have pier",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　但，内德 / 传说"
+    },
+    {
+     "t": "第 4 章 · 120 “Wooden ships—th",
+     "e": "“Wooden ships—that is possible,” replied the Canadian; “but I have never seen it done; and, until further proof, I deny that whales, cetaceans, or sea-unicorns could ever produce the effect you describe.”",
+     "loc": "第 4 章 · 120 · 先定位原文再独立生成",
+     "n": "加拿大人承认木船在理论上可行，但强调自己从未见过实际案例，因此对鲸类或海独角兽产生所述效果持否定态度。他将“可能”与“未见”直接挂钩，暗示经验主义立场。未解决的问题是：他为何仅凭“未见”就否定超自然或生物机制？这是否隐含对科学实证的过度依赖？",
+     "role": "原文",
+     "match": "“Wooden ships—that is possible,” replied the Canadian; “but I have nev",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　可能 / 未见 / 未见"
+    },
+    {
+     "t": "第 4 章 · 121 I believe in the",
+     "e": "“Well, Ned, I repeat it with a conviction resting on the logic of facts. I believe in the existence of a mammal powerfully organized, belonging to the branch of vertebrata, like the whales, the cachalots, or the dolphins, and furnished with a horn of defense of great penetrating power.”",
+     "loc": "第 4 章 · 121 · 先定位原文再独立生成",
+     "n": "作者明确表达对某种哺乳动物存在的信念，该动物组织结构强大，属于脊椎动物门，与鲸类、抹香鲸或海豚同支。此信念基于事实逻辑，非主观臆断。短语“belonging”将该动物与已知脊椎动物类群关联，强化其科学合理性。但原文未说明该动物为何未被发现，亦未解释“角”的功能或演化来源，此为未解之谜。",
+     "role": "原文",
+     "match": "I believe in the existence of a mammal powerfully organized, belonging",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 122 said the harpoon",
+     "e": "“Hum!” said the harpooner, shaking his head with the air of a man who would not be convinced.",
+     "loc": "第 4 章 · 122 · 先定位原文再独立生成",
+     "n": "捕鲸手发出“哼”声，同时摇头，姿态显露出他不愿被说服。此动作与声音共同构成一种抗拒态度，暗示他对当前情境或他人观点持否定立场。其“air of a man who would not be convinced”强调主观情绪而非客观事实，属明示。但未说明他反对的具体内容，此问题原文未解答。",
+     "role": "原文",
+     "match": "said the harpooner, shaking his head with the air of a man who would n",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 123 “If such an anim",
+     "e": "“Notice one thing, my worthy Canadian,” I resumed. “If such an animal is in existence, if it inhabits the depths of the ocean, if it frequents the strata lying miles below the surface of the water, it must necessarily possess an organization the strength of which would defy all comparison.”",
+     "loc": "第 4 章 · 123 · 先定位原文再独立生成",
+     "n": "该短语以三个“if”构成递进假设，强调若深海存在某种生物，其生存环境本身已极端，必然要求其生理结构具备超凡强度。作者通过层层假设，将“存在”“栖息”“活动于深海”三者绑定，暗示环境压力与生物适应性之间的因果关系。但原文未说明为何“强度”必须“超越所有比较”，也未解释这种强度如何具体演化，属于未解决的推论缺口。",
+     "role": "原文",
+     "match": "“If such an animal is in existence, if it inhabits the depths of the o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　存在 / 栖息 / 活动于深海 / 强度 / 超越所有比较"
+    },
+    {
+     "t": "第 4 章 · 124 “And why this po",
+     "e": "“And why this powerful organization?” demanded Ned.",
+     "loc": "第 4 章 · 124 · 先定位原文再独立生成",
+     "n": "这句话是角色Ned对某个强大组织的直接质问，语气带有质疑和探究意图。它暗示该组织在当前情境中具有关键地位，但其存在或行为尚未被充分解释。短语中的“powerful organization”与Ned的“demanded”形成张力，表明他期待一个明确答案。原文未说明该组织为何如此强大，或Ned为何对此特别关注，这构成一个未解决的悬念。",
+     "role": "原文",
+     "match": "“And why this powerful organization?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 125 in the ocean, ea",
+     "e": "“Because it requires incalculable strength to keep one’s self in these strata and resist the pressure. Listen to me. Let us admit that the pressure of the atmosphere is represented by the weight of a column of water thirty-two feet high. In reality the column of water would be shorter, as we are speaking of sea-water, the density of which is greater than that of fresh water. Very well, when you dive, Ned, as many times thirty-two feet of water as there are above you, so many times does your body bear a pressure equal to that of the atmosphere, that is to say 15 lbs. for each square inch of its surface. It follows, then, that at 320 feet this pressure equals that of 10 atmospheres, of 100 atmospheres at 3,200 feet, and of 1,000 atmospheresat 32,000 feet, that is, about 6 miles; which is equivalent to saying that, if you could attain this depth in the ocean, each square ⅜ of an inch of the surface of your body would bear a pressure of 5,600 lbs. Ah! my brave Ned, do you know how many square inches you carry on the surface of your body?”",
+     "loc": "第 4 章 · 125 · 先定位原文再独立生成",
+     "n": "在海洋中，每平方三分之二英寸的体表面积承受约五千六百磅压力，这是基于前文推导的每平方英寸承受十五磅压力的倍数关系。作者通过水柱高度与深度的换算，将抽象压强具象化，强调人体在深海中承受的极端负荷。但原文未说明“平方三分之二英寸”为何是计算单位，也未解释为何该数值在生理上具有意义，这仍是未解之谜。",
+     "role": "原文",
+     "match": "in the ocean, each square ⅜ of an inch of the surface of your body wou",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　平方三分之二英寸"
+    },
+    {
+     "t": "第 4 章 · 126 “I have no idea,",
+     "e": "“I have no idea, Mr. Aronnax.”",
+     "loc": "第 4 章 · 126 · 先定位原文再独立生成",
+     "n": "说话者明确表示对某事毫无头绪，语气中带出无奈或困惑，对象是Mr. Aronnax，暗示对话场景中存在信息不对称或认知差距。该短语与后文“Mr.”形成完整称呼，强化了对话的正式性与人物关系。未说明说话者身份或具体情境，仅知其认知状态。未解决的问题：为何说话者如此确定自己“不知道”，是否因缺乏信息或故意回避？",
+     "role": "原文",
+     "match": "“I have no idea, Mr.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不知道"
+    },
+    {
+     "t": "第 4 章 · 127 “About 6,500; an",
+     "e": "“About 6,500; and, as in reality the atmospheric pressure is about 15 lbs. to the square inch, your 6,500 square inches bear at this moment a pressure of 97,500 lbs.”",
+     "loc": "第 4 章 · 127 · 先定位原文再独立生成",
+     "n": "该句指出人体表面积约为6500平方英寸，而大气压约15磅每平方英寸，由此推算当前承受压力约97500磅。此计算基于物理公式：压力=压强×面积，明确关联了两个数据点。但原文未说明该面积是否为裸露皮肤面积，亦未解释为何取此数值，存在未解答的测量依据问题。",
+     "role": "原文",
+     "match": "“About 6,500; and, as in reality the atmospheric pressure is about 15 ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 128 “Without my perc",
+     "e": "“Without my perceiving it?”",
+     "loc": "第 4 章 · 128 · 先定位原文再独立生成",
+     "n": "该短语是角色对某事未被自己察觉的质疑，暗示事件的发生或存在未被其主观意识捕捉。它与前文所述“他人已知”或“客观事实已发生”形成对比，凸显认知与现实的脱节。此句明示角色对自身认知局限的反思，但未说明“未被察觉”的具体事件是什么，也未解释为何角色会如此质疑，这构成原文尚未解决的具体问题。",
+     "role": "原文",
+     "match": "“Without my perceiving it?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他人已知 / 客观事实已发生 / 未被察觉"
+    },
+    {
+     "t": "第 4 章 · 129 And if you are n",
+     "e": "“Without your perceiving it. And if you are not crushed by such a pressure, it is because the air penetrates the interior of your body with equal pressure. Hence perfect equilibrium between the interior and exterior pressure, which thus neutralize each other, and which allows you to bear it without inconvenience. But in the water it is another thing.”",
+     "loc": "第 4 章 · 129 · 先定位原文再独立生成",
+     "n": "空气在体内与外界压力相等，形成平衡，故人不会被压垮。此平衡使内外压力相互抵消，从而无不适感。但水下则不同，因水压远大于空气压，无法形成同等平衡。原文未解释为何水压无法被体内空气抵消，亦未说明人体如何适应水压。",
+     "role": "原文",
+     "match": "And if you are not crushed by such a pressure, it is because the air p",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 130 “Yes, I understa",
+     "e": "“Yes, I understand,” replied Ned, becoming more attentive, “because the water surrounds me, but does not penetrate.”",
+     "loc": "第 4 章 · 130 · 先定位原文再独立生成",
+     "n": "Ned在回应中确认理解，态度更专注，其理由是“水包围他却不渗透”，暗示他意识到水的边界性与不侵入性。此短语连接了他先前的困惑与当前认知，体现其对物理或隐喻界限的领悟。但原文未说明他“理解”了什么具体事物，也未解释“水”的象征意义或其与上下文的关联。",
+     "role": "原文",
+     "match": "“Yes, I understand,” replied Ned, becoming more attentive, “because th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　水包围他却不渗透 / 理解"
+    },
+    {
+     "t": "第 4 章 · 131 “Precisely, Ned;",
+     "e": "“Precisely, Ned; so that at 32 feet beneath the surface of the sea you would undergo a pressure of 97,500 lbs.; at 320 feet, ten times that pressure; at 3,200 feet, a hundred times that pressure; lastly, at 32,000 feet, a thousand times that pressure would be 97,500,000 lbs.—that is to say, that you would be flattened as if you had been drawn from the plates of an hydraulic machine!”",
+     "loc": "第 4 章 · 131 · 先定位原文再独立生成",
+     "n": "该句以“Precisely, Ned”开头，明确回应前文，强调下述数据的精确性。它指出在海面下32英尺处，承受压力为97,500磅，此数值为后续倍数关系（如320英尺为十倍、3200英尺为百倍）的起点。短语“so that at 32 feet...”建立因果逻辑：此处压力值是推导更深水压的基准。原文未解释为何32英尺对应此数值，亦未说明该数据是否实测或理论推导。",
+     "role": "原文",
+     "match": "“Precisely, Ned; so that at 32 feet beneath the surface of the sea you",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　so that at 32 feet..."
+    },
+    {
+     "t": "第 4 章 · 132 exclaimed Ned.",
+     "e": "“The devil!” exclaimed Ned.",
+     "loc": "第 4 章 · 132 · 先定位原文再独立生成",
+     "n": "“exclaimed Ned.”表明说话者是Ned，且他情绪激动，语气强烈，暗示他刚说出“the devil!”这一带有惊愕或愤怒色彩的短语。该结构明示了人物与情绪状态，但未说明他为何如此反应，也未交代听者或场景背景，因此无法判断其行为动机或社会语境。原文未解释Ned为何突然惊呼，也未说明“the devil”在此处是字面、比喻或咒骂用语。",
+     "role": "原文",
+     "match": "exclaimed Ned.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the devil! / the devil"
+    },
+    {
+     "t": "第 4 章 · 133 “Very well, my w",
+     "e": "“Very well, my worthy harpooner, if some vertebrate, several hundred yards long, and large in proportion, can maintain itself in such depths—of those whose surface is represented by millions of square inches, that is by tens of millions of pounds, we must estimate the pressure they undergo. Consider, then, what must be the resistance of their bony structure, and the strength of their organization to withstand such pressure!”",
+     "loc": "第 4 章 · 133 · 先定位原文再独立生成",
+     "n": "该段落以“Very well, my worthy harpooner, if some vertebrate, several hundred yards long”开篇，是对前文假设的承接，用以引出对巨型生物在深海高压下生存能力的推演。作者通过“几英里长”的生物体，强调其表面积巨大，从而压力巨大，进而推导其骨骼与组织需具备超常强度。此短语为论证起点，与后文“压力”“结构强度”形成因果链。未解决的问题：作者未说明如何验证此类生物是否真实存在，亦未解释“几英里长”是否为合理假设。",
+     "role": "原文",
+     "match": "“Very well, my worthy harpooner, if some vertebrate, several hundred y",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　几英里长 / 压力 / 结构强度 / 几英里长"
+    },
+    {
+     "t": "第 4 章 · 134 “They must be ma",
+     "e": "“Why!” exclaimed Ned Land. “They must be made of iron plates eight inches thick, like the armored frigates.”",
+     "loc": "第 4 章 · 134 · 先定位原文再独立生成",
+     "n": "尼德·兰惊叹于某种结构的坚固，推断其由八英寸厚的铁板构成，类比装甲舰。此推断基于视觉或触觉感知，暗示该结构具有类似军舰的防御性设计。但原文未说明该结构实际材质或厚度，仅是推测。未解决的问题：为何仅凭外观就断定铁板厚度？是否排除其他材料或工艺？",
+     "role": "原文",
+     "match": "“They must be made of iron plates eight inches thick, like the armored",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 135 And think what d",
+     "e": "“As you say, Ned. And think what destruction such a mass would cause if hurled with the speed of an express train against the hull of a vessel.”",
+     "loc": "第 4 章 · 135 · 先定位原文再独立生成",
+     "n": "该短语强调若某物以极高速度撞击船体，其破坏力将极其惊人。此处“such a mass”指前文提及的沉重物体，而“hurled with the speed of an express train”通过类比火车速度，凸显冲击力之强。此论证旨在警示潜在灾难，但未说明该物体实际来源或为何会高速移动，亦未评估船体抗冲击能力，故其破坏性是否真实可测仍存疑。",
+     "role": "原文",
+     "match": "And think what destruction such a mass would cause if hurled with the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 4 章 · 136 “Yes—certainly—p",
+     "e": "“Yes—certainly—perhaps,” replied the Canadian, shaken by these figures, but not yet willing to give in.",
+     "loc": "第 4 章 · 136 · 先定位原文再独立生成",
+     "n": "该句描述加拿大人面对数据时的反应，其语气“是—当然—也许”体现态度的犹豫与退让，但“shaken by these figures”表明他被数据冲击，尚未彻底放弃立场。此短语通过语气词的递进与“shaken”的矛盾，暗示其虽动摇但未屈服。原文未解释他为何仍坚持，也未说明“这些数字”具体指什么。",
+     "role": "原文",
+     "match": "“Yes—certainly—perhaps,” replied the Canadian, shaken by these figures",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　是—当然—也许 / 这些数字"
+    },
+    {
+     "t": "第 4 章 · 137 “Well, have I co",
+     "e": "“Well, have I convinced you?”",
+     "loc": "第 4 章 · 137 · 先定位原文再独立生成",
+     "n": "该短语是说话者在陈述后主动询问对方是否被说服，带有试探性与自我反思色彩。它暗示前文论证或陈述已结束，说话者期待反馈，同时通过“well”软化语气，降低压迫感。此句未明确说明对方是否被说服，也未交代后续行动，因此无法判断其论证是否成功或是否达成沟通目标。原文未解决“对方是否真正接受”这一关键问题。",
+     "role": "原文",
+     "match": "“Well, have I convinced you?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well / 对方是否真正接受"
+    },
+    {
+     "t": "第 4 章 · 138 “You have convin",
+     "e": "“You have convinced me of one thing, sir, which is, that if such animals do exist at the bottom of the seas, they must necessarily be as strong as you say.”",
+     "loc": "第 4 章 · 138 · 先定位原文再独立生成",
+     "n": "该句表明说话者被说服接受一个特定前提：若海底存在此类动物，它们必然如对方所述般强壮。此短语强调“被说服”的状态，且限定于“一个方面”，即动物的体能属性。它与后文“必须”构成逻辑必然性，暗示前文已有证据或推理支撑。未解决的问题：说话者为何仅承认“一个方面”，而未质疑其他可能特性？",
+     "role": "原文",
+     "match": "“You have convinced me of one thing, sir, which is, that if such anima",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被说服 / 一个方面 / 必须 / 一个方面"
+    },
+    {
+     "t": "第 4 章 · 139 “But if they do ",
+     "e": "“But if they do not exist, mine obstinate harpooner, how explain the accident to the Scotia?”",
+     "loc": "第 4 章 · 139 · 先定位原文再独立生成",
+     "n": "该句以反问语气质疑“若不存在，如何解释‘斯科蒂亚号’的事故”，将“不存在”与“事故”直接关联，暗示某种实体（如鲸或其残骸）是事故成因。短语“mine obstinate harpooner”强化说话者对对方固执的不满，但未明确该实体是否真实。未解决的问题：事故是否必然由“存在之物”引发？是否存在其他解释？",
+     "role": "原文",
+     "match": "“But if they do not exist, mine obstinate harpooner, how explain the a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　若不存在，如何解释‘斯科蒂亚号 / 不存在 / 事故 / 存在之物"
+    },
+    {
+     "t": "第 5 章 · 142 THE VOYAGE OF TH",
+     "e": "THE VOYAGE OF THE Abraham Lincoln was for a long time marked by no special incident. But one, circumstance happened which showed the wonderful dexterity of Ned Land, and proved what confidence we might place in him.",
+     "loc": "第 5 章 · 142 · 先定位原文再独立生成",
+     "n": "该段落指出“亚伯拉罕·林肯号”航行初期并无特殊事件，此为明示事实。短语“marked by no special incident”强调航行平稳无奇，与后文“但某次意外”形成对比，凸显尼德·兰的机敏。此对比暗示作者欲通过反差突出人物能力。但原文未说明该“意外”具体为何，亦未解释为何此前无事件，此为未解决之问题。",
+     "role": "原文",
+     "match": "THE VOYAGE OF THE Abraham Lincoln was for a long time marked by no spe",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚伯拉罕·林肯号 / 但某次意外 / 意外"
+    },
+    {
+     "t": "第 5 章 · 143 The 30th of June",
+     "e": "The 30th of June, the frigate spoke to some American whalers, from whom we learned that they knew nothing about the narwhal. But one of them, the captain of the Monroe, knowing that Ned Land had shipped on board the Abraham Lincoln, begged for his help in chasing a whale they had in sight. Commander Farragut, desirous of seeing Ned Land at work, gave him permission to go on board the Monroe. And fate served our Canadian so well that, instead of one whale, he harpooned two with a double blow, striking one straight to the heart and catching the other after some minutes’ pursuit.",
+     "loc": "第 5 章 · 143 · 先定位原文再独立生成",
+     "n": "六月三十日，护卫舰与几艘美国捕鲸船相遇，其中一艘名为“Monroe”的船长因知晓加拿大人Ned Land曾登船“亚伯拉罕·林肯号”，请求他协助捕鲸。指挥官法拉格特为观察Ned Land的捕鲸能力，准许其登船。Ned Land果然不负所望，一击双鲸，一鲸直中要害，另一鲸经追捕后被捕获。此处“spoke to”指海上相遇交流，与后续请求协助形成因果。未解问题：为何Ned Land在“亚伯拉罕·林肯号”上未被安排捕鲸任务，却因偶然被邀请？",
+     "role": "原文",
+     "match": "The 30th of June, the frigate spoke to some American whalers, from who",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚伯拉罕·林肯号 / 亚伯拉罕·林肯号"
+    },
+    {
+     "t": "第 5 章 · 144 Decidedly, if th",
+     "e": "Decidedly, if the monster ever had to do with Ned Land’s harpoon, I would not bet in its favor.",
+     "loc": "第 5 章 · 144 · 先定位原文再独立生成",
+     "n": "作者明确表示，若怪物与内德·兰德的鱼叉有关联，他绝不会下注支持这种可能性。此语暗示作者对怪物与人类武器存在因果关系持强烈怀疑态度，体现出对事件因果链条的否定立场。但作者未说明为何如此断言，也未解释“鱼叉”是否曾被怪物使用或接触，这一因果关系仍存疑。",
+     "role": "原文",
+     "match": "Decidedly, if the monster ever had to do with Ned Land’s harpoon, I wo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鱼叉"
+    },
+    {
+     "t": "第 5 章 · 145 But Commander Fa",
+     "e": "The frigate skirted the southeast coast of America with great rapidity. The 3d of July we were at the opening of the Straits of Magellan, level with Cape Vierges. But Commander Farragut would not take a tortuous passage, but doubled Cape Horn.",
+     "loc": "第 5 章 · 145 · 先定位原文再独立生成",
+     "n": "指挥官法拉格特拒绝走绕行曲折的海峡航线，而是选择绕过合恩角。这一决策凸显其追求效率与速度的倾向，与前文“以极快速度沿美洲东南岸航行”形成呼应。绕过合恩角虽更直接，但风险更高，暗示其冒险性格。原文未说明为何不走海峡，也未提及其他航线的可行性或风险评估。",
+     "role": "原文",
+     "match": "But Commander Farragut would not take a tortuous passage, but doubled ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　以极快速度沿美洲东南岸航行"
+    },
+    {
+     "t": "第 5 章 · 146 Many of the sail",
+     "e": "The ship’s crew agreed with him. And certainly it was possible that they might meet the narwhal in this narrow pass. Many of the sailors affirmed that the monster could not pass there, “that he was too big for that!”",
+     "loc": "第 5 章 · 146 · 先定位原文再独立生成",
+     "n": "多名水手断言怪物无法通过此处，强调其体型过大。此说法与前文“船员认同他”形成对比，暗示部分人持异议。该断言为明示观点，但未说明为何水手如此确信，也未解释“怪物”是否真实存在。原文未解决：水手为何如此笃定体型限制，是否基于经验或传说？",
+     "role": "原文",
+     "match": "Many of the sailors affirmed that the monster could not pass there, “t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船员认同他 / 怪物"
+    },
+    {
+     "t": "第 5 章 · 147 The 6th of July,",
+     "e": "The 6th of July, about three o’clock in the afternoon, the Abraham Lincoln, at fifteen miles to the south, doubled the solitary island, this last rock at the extremity of the American continent to which some Dutch sailors gave the name of their native town, Cape Horn. The course was taken toward the northwest, and the next day the screw of the frigate was at last beating the waters of the Pacific.",
+     "loc": "第 5 章 · 147 · 先定位原文再独立生成",
+     "n": "七月六日下午三时左右，亚伯拉罕·林肯号在距离该岛十五英里处绕过这座孤岛——南美大陆最南端的岩石，荷兰水手曾以此命名故乡港湾的合恩角。此时船向西北航行，次日即抵达太平洋。此句明示具体时间、船名与地理坐标，暗示航行方向与海域转换。未解问题：为何选择此时绕行？是否受风向或洋流影响？",
+     "role": "原文",
+     "match": "The 6th of July, about three o’clock in the afternoon, the Abraham Lin",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 5 章 · 148 called out the s",
+     "e": "“Keep your eyes open!” called out the sailors.",
+     "loc": "第 5 章 · 148 · 先定位原文再独立生成",
+     "n": "“called out the sailors”表明船员主动发出呼喊，是现场动态行为，暗示紧急或警示情境。该短语与“Keep your eyes open!”构成动作与内容的结合，说明呼喊内容具有提醒性质。明示的是船员的发声行为，未明示的是为何如此呼喊——是否因危险、任务变更或外部干扰？原文未解释触发呼喊的具体原因。",
+     "role": "原文",
+     "match": "called out the sailors.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 5 章 · 149 Day and night th",
+     "e": "And they were opened widely. Both eyes and glasses, a little dazzled, it is true, by the prospect of two thousand dollars, had not an instant’s repose. Day and night they watched the surface of the ocean, and even nyctalopes, whose faculty of seeing in the darkness multiplies their chances a hundredfold, would have had enough to do to gain the prize.",
+     "loc": "第 5 章 · 149 · 先定位原文再独立生成",
+     "n": "该句强调观察者昼夜不息地监视海面，暗示其任务紧迫且高风险。nyctalope（夜视生物）的提及，通过对比强化人类观察之艰难——即便拥有超常夜视能力者也难胜任，凸显任务难度。明示的是观察强度与自然能力的对比，猜测的是“两千元奖金”是否足以支撑如此高强度投入。原文未解释为何如此执着于海面，亦未说明观察者身份或动机。",
+     "role": "原文",
+     "match": "Day and night they watched the surface of the ocean, and even nyctalop",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　两千元奖金"
+    },
+    {
+     "t": "第 5 章 · 150 I, myself, for w",
+     "e": "I, myself, for whom money had no charms, was not the least attentive on board. Giving but few minutes to my meals, but a few hours to sleep, indifferent to either rain or sunshine, I did not leave the poop of the vessel. Now leaning on the netting of the forecastle, now on the aff-rad, I devoured with eagerness the soft foam which whitened the sea as far as the eye could reach; and how often have I shared the emotion of the majority of the crew when some capricious whale raised its black back above the waves! The poop of the vessel was crowded in a moment. The cabins poured forth a torrent of sailors and officers, each with heaving breast and troubled eye watching the course of the cetacean. I looked, and looked, till I was nearly blind, while Conseil, always phlegmatic, kept repeating in a calm voice:",
+     "loc": "第 5 章 · 150 · 先定位原文再独立生成",
+     "n": "作者自称虽对金钱无兴趣，却比船上任何人更专注观察捕鲸过程。此句明示其行为与价值观的反差：他不为利益所动，却主动投入全部感官体验。与后文“我几乎失明地凝视”“康塞尔冷静重复”形成对照，凸显其沉浸式观察。未解问题：为何一个对金钱无感的人，会如此主动参与捕鲸？是否另有动机？",
+     "role": "原文",
+     "match": "I, myself, for whom money had no charms, was not the least attentive o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我几乎失明地凝视 / 康塞尔冷静重复"
+    },
+    {
+     "t": "第 5 章 · 151 “If, sir, you wo",
+     "e": "“If, sir, you would not squint so much, you would see better!”",
+     "loc": "第 5 章 · 151 · 先定位原文再独立生成",
+     "n": "这句话是直接对话，以条件句形式表达劝诫：若你少眯眼，视力会更好。其中“squint”与“see better”构成因果关系，暗示眯眼妨碍视觉。称呼“sir”体现说话者对对方的尊重或轻度责备。该句明示行为与结果的关联，但未说明为何眯眼（如疲劳、光线或疾病），也未解释“更好”是否指清晰度或范围。原文未解决眯眼的根源或视觉障碍的性质。",
+     "role": "原文",
+     "match": "“If, sir, you would not squint so much, you would see better!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　更好"
+    },
+    {
+     "t": "第 5 章 · 152 The Abraham Linc",
+     "e": "But vain excitement! The Abraham Lincoln checked its speed and made for the animal signaled, a simple whale, or common cachalot, which soon disappeared amid a storm of execration.",
+     "loc": "第 5 章 · 152 · 先定位原文再独立生成",
+     "n": "“the Abraham Lincoln checked its speed and made for the animal signaled” 描述战舰为响应某种信号，主动减速并转向目标鲸鱼。此动作表明舰船受制于某种指令或观察者引导，暗示存在非自主的行动逻辑。动物“signaled”暗示其行为被解读为信号，但未说明是谁或如何解读。问题：为何舰船对鲸鱼反应如此迅速？是否有人在指挥？",
+     "role": "原文",
+     "match": "The Abraham Lincoln checked its speed and made for the animal signaled",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the Abraham Lincoln checked its speed and made for the animal signaled"
+    },
+    {
+     "t": "第 5 章 · 153 It was then the ",
+     "e": "But the weather was good. The voyage was being accomplished under the most favorable auspices. It was then the bad season in Australia, the July of that zone corresponding to our January in Europe; but the sea was beautiful and easily scanned round a vast circumference.",
+     "loc": "第 5 章 · 153 · 先定位原文再独立生成",
+     "n": "该句说明当时澳大利亚正值夏季（七月），但对航海而言是不利季节。作者指出欧洲一月与澳洲七月对应，暗示季节差异影响航行条件。此描述与前文“天气良好”形成对比，强调地理差异带来的挑战。未解决的问题：为何作者认为“坏季节”却仍称“海况良好”，是否因航线避开恶劣区域？",
+     "role": "原文",
+     "match": "It was then the bad season in Australia, the July of that zone corresp",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　天气良好 / 坏季节 / 海况良好"
+    },
+    {
+     "t": "第 5 章 · 154 The 20th of July",
+     "e": "The 20th of July, the Tropic of Capricorn was cut by 105° of longitude,and the 27th of the same month we crossed the equator on the 110th meridian. This passed, the frigate took a more decided westerly direction, and scoured the central waters of the Pacific. Commander Farragut thought, and with reason, that it was better to remain in deep water, and keep clear of continents or islands, which the beast itself seemed to shun (perhaps because there was not enough water for him! suggested the greater part of the crew). The frigate passed at some distance from the Marquesas and the Sandwich Islands, crossed the Tropic of Cancer, and made for the China Seas. We were on the theater of the last diversions of the monster; and to say truth, we no longer lived on board. Hearts palpitated, fearfully preparing themselves for future incurable aneurism. The entire ship’s crew were undergoing a nervous excitement, of which I can give no idea; they could not eat, they could not sleep: twenty times a day, a misconception or an optical illusion of some sailor seated on the taffrail would cause dreadful perspirations, and these emotions, twenty times repeated, kept us in a state of excitement so violent that a reaction was unavoidable.",
+     "loc": "第 5 章 · 154 · 先定位原文再独立生成",
+     "n": "七月二十日，船行至南回归线被经度105°横切之处，表明船已穿越南纬23.5°，进入南半球热带海域。此句为航行坐标记录，与后文“穿越赤道”“向西航行”形成地理序列，暗示船正深入太平洋中央。但未说明为何此坐标点被特意记录，亦未解释其与“怪物”活动区域的关联，读者仍不知作者为何强调此经纬度。",
+     "role": "原文",
+     "match": "The 20th of July, the Tropic of Capricorn was cut by 105° of longitude",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　穿越赤道 / 向西航行 / 怪物"
+    },
+    {
+     "t": "第 5 章 · 155 For three months",
+     "e": "And truly, reaction soon showed itself. For three months, during which a day seemed an age, the Abraham Lincoln furrowed all the waters of the Northern Pacific, running at whales, making sharp deviations from her course, veering suddenly from one tack to another, stopping suddenly, putting on steam, and backing ever and anon at the risk of deranging her machinery; and not one point of the Japanese or American coast was left unexplored.",
+     "loc": "第 5 章 · 155 · 先定位原文再独立生成",
+     "n": "在三月期间，因日复一日如年，亚伯拉罕·林肯号持续高强度搜寻，频繁转向、变速、倒车，甚至冒险干扰机械，几乎覆盖所有日美海岸线。此短语强调时间之漫长与行动之密集，暗示其搜寻范围广、节奏急，但未说明为何如此执着，亦未交代其最终是否发现目标，构成未解之问。",
+     "role": "原文",
+     "match": "For three months, during which a day seemed an age, the Abraham Lincol",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 5 章 · 156 Never had an Ame",
+     "e": "The warmest partisans of the enterprise now became its most ardent detractors. Reaction mounted from the crew to the captain himself, and certainly, had it not been for resolute determination on the part of Captain Farragut, the frigate would have headed due southward. This useless search could not last much longer. The Abraham Lincoln had nothing to reproach herself with, she had done her best to succeed. Never had an American ship’s crew shown more zeal or patience; its failure could not be placed to their charge—there remained nothing but to return.",
+     "loc": "第 5 章 · 156 · 先定位原文再独立生成",
+     "n": "该句明示美国船员展现出前所未有的热情与耐心，其失败不应归咎于他们。此评价与前文“船员对船长的不满”形成对比，暗示船员虽尽责，但外部因素（如指挥失误或环境限制）导致失败。未解决的问题是：为何船员的“最大努力”仍导致无果？是否因战略错误或资源不足？原文未解释失败根源，仅归因于“无法持续的徒劳搜索”。",
+     "role": "原文",
+     "match": "Never had an American ship’s crew shown more zeal or patience; its fai",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船员对船长的不满 / 最大努力 / 无法持续的徒劳搜索"
+    },
+    {
+     "t": "第 5 章 · 157 If in three days",
+     "e": "This was represented to the commander. The sailors could not hide their discontent, and the service suffered. I will not say there was a mutiny on board, but after a reasonable period of obstinacy, Captain Farragut (as Columbus did) asked for three days’ patience. If in three days the monster did not appear, the man at the helm should give three turns of the wheel, and the Abraham Lincoln would make for the European seas.",
+     "loc": "第 5 章 · 157 · 先定位原文再独立生成",
+     "n": "该句描述了法拉格特在等待“怪物”（指敌舰）出现时的战术忍耐策略，若三日内未现身，则由掌舵者转舵三次，使“林肯号”驶向欧洲海域。此“怪物”为明示敌舰，转舵动作是象征性命令，非实际操作。未解决的问题是：为何“转舵三次”这一动作被赋予如此关键意义？是否隐含某种仪式或信号？",
+     "role": "原文",
+     "match": "If in three days the monster did not appear, the man at the helm shoul",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怪物 / 林肯号 / 怪物 / 转舵三次"
+    },
+    {
+     "t": "第 5 章 · 158 The ocean was wa",
+     "e": "This promise was made on the 2d of November. It had the effect of rallying the ship’s crew. The ocean was watched with renewed attention. Each one wished for a last glance in which to sum up his remembrance. Glasses were used with feverish activity. It was a grand defiance given to the giant narwhal, and he could scarcely fail to answer the summons and “appear”",
+     "loc": "第 5 章 · 158 · 先定位原文再独立生成",
+     "n": "船员们在十一月二日承诺的激励下，重新专注地观察海洋，渴望在最后时刻凝视大海以铭记过往。这种“重新关注”并非偶然，而是承诺激发的集体心理反应，与“酒杯频繁使用”“向独角鲸宣战”等行为共同构成仪式性准备。但原文未说明为何“重新关注”会引发“宣战”——是否因海洋异常？或仅心理暗示？此因果尚未明确。",
+     "role": "原文",
+     "match": "The ocean was watched with renewed attention.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　重新关注 / 酒杯频繁使用 / 向独角鲸宣战 / 重新关注 / 宣战"
+    },
+    {
+     "t": "第 5 章 · 159 But the night of",
+     "e": "Two days passed, the steam was at half-pressure; a thousand schemes were tried to attract the attention and stimulate the apathy of the animal in case it should be met in those parts. Large quantities of bacon were trailed in the wake of the ship, to the great satisfaction (I must say) of the sharks. Small craft radiated in all directions round the Abraham Lincoln as she lay to, and did not leave a spot of the sea unexplored. But the night of the 4th of November arrived without the unveiling of this submarine mystery.",
+     "loc": "第 5 章 · 159 · 先定位原文再独立生成",
+     "n": "该短语表明，尽管此前已采取多种措施（如投放猪油、派出小艇搜寻），但到11月4日晚，潜艇仍未被发现或揭露。此句是事件的转折点，强调所有努力均告失败，时间点“4th of November”具明确性，而“unveiling”暗示期待中的揭露未发生。原文未解释为何搜寻失败，也未说明是否因潜艇隐藏得当或搜索方法不足，此问题尚待解答。",
+     "role": "原文",
+     "match": "But the night of the 4th of November arrived without the unveiling of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 5 章 · 160 The next day, th",
+     "e": "The next day, the 5th of November, at twelve, the delay would (morally speaking) expire; after that time, Commander Farragut, faithful to his promise, was to turn the course to the southeast and abandon forever the northern regions of the Pacific.",
+     "loc": "第 5 章 · 160 · 先定位原文再独立生成",
+     "n": "该句明示“十一月五日中午”为道德上延迟的截止点，暗示此前的等待具有某种道义约束。此时间点与“指挥官法拉格特”后续行动形成因果关联——他将在此后转向东南，放弃北太平洋。但原文未说明“道德延迟”具体指什么，也未解释为何此时间点具有决定性，其道德依据未被展开。",
+     "role": "原文",
+     "match": "The next day, the 5th of November, at twelve, the delay would (morally",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　十一月五日中午 / 指挥官法拉格特 / 道德延迟"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

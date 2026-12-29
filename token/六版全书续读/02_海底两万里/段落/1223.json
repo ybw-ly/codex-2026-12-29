@@ -1,0 +1,73 @@
+{
+ "id": 1223,
+ "text": "Indeed, the mystery of that last night, during which we had been chained in prison, the sleep, and the precaution so violently taken by the captain of snatching from my eyes the glass I had raised to sweep the horizon, the mortal wound of the man, due to an unaccountable shock of the Nautilus, all put me on a new track. No; Captain Nemo was not satisfied with shunning man. His formidable apparatus not only suited his instinct of freedom, but, perhaps, also the design of some terrible retaliation.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "6",
+   501
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "precaution",
+  "design",
+  "retaliation",
+  "unaccountable"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   321
+  ],
+  [
+   321,
+   375
+  ],
+  [
+   375,
+   501
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Indeed, the mystery of that last night, during which we had been chained in prison, the sleep, and the precaution so violently taken by the captain of snatching from my eyes the glass I had raised to sweep the horizon, the mortal wound of the ma",
+ "contrast": " His formidable apparatus not only suited his instinct of freedom, but, perhaps, also the design of some terrible retaliation.",
+ "previous": 0.6986087560653687,
+ "link": 2371,
+ "similarity": 0.7618,
+ "note": "延续上段，线索「but」。跨章 2371，共词 eyes, nemo, nautilus。",
+ "ask": "结合「precaution」，动机来自自述还是旁观推断？",
+ "interpretation": "该段落以“Indeed”开篇，强调前文所述事件的关联性，明确指出“那最后夜晚”是关键转折点，当时“我们被锁在监狱中”，这一处境与后续“睡眠”“船长夺走望远镜”“致命伤”等异常事件形成因果链条。这些细节共同促使“我”重新思考船长动机，暗示其行为非偶然，而是蓄意设计。但原文未解释“锁链”如何具体影响“我”的判断，也未说明“睡眠”与“船长夺镜”之间是否存在生理或心理关联。",
+ "anchor": "Indeed, the mystery of that last night, during which we had been chain",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 128,
+  "prompt_tokens": 224,
+  "total_tokens": 352,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那最后夜晚",
+  "我们被锁在监狱中",
+  "睡眠",
+  "船长夺走望远镜",
+  "致命伤",
+  "锁链",
+  "睡眠",
+  "船长夺镜"
+ ]
+}

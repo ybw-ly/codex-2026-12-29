@@ -1,0 +1,67 @@
+{
+ "id": 872,
+ "text": "On January 2, we had made 11,340 miles, or 5,250 French leagues, since our starting-point in the Japan seas. Before the ship’s head stretched the dangerous shores of the coral sea, on the northeast coast of Australia. Our boat lay along some miles from the redoubtable bank on which Cook’s vessel was lost, June 10, 1770. The boat in which Cook was struck on a rock, and if it did not sink, it was owing to a piece of the coral that was broken by the shock, and fixed itself in the broken keel.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "8",
+   494
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "cook",
+  "broken",
+  "coral",
+  "northeast"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   217
+  ],
+  [
+   217,
+   321
+  ],
+  [
+   321,
+   494
+  ]
+ ],
+ "center": [
+  321,
+  494
+ ],
+ "quote": " The boat in which Cook was struck on a rock, and if it did not sink, it was owing to a piece of the coral that was broken by the shock, and fixed itself in the broken keel.",
+ "contrast": "On January 2, we had made 11,340 miles, or 5,250 French leagues, since our starting-point in the Japan seas.",
+ "previous": 0.36504706740379333,
+ "link": 16,
+ "similarity": 0.7344,
+ "note": "与上段关联较弱，线索「if」。跨章 16，共词 broken, keel, rock, struck。",
+ "ask": "结合「cook」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述库克船长的船在礁石上被撞击后未沉没的偶然性，归因于珊瑚碎片卡入船体破损处。此细节与前文“珊瑚海危险岸礁”形成空间呼应，暗示此处曾发生真实海难。但原文未说明该珊瑚是否为天然断裂或人为断裂，亦未解释为何碎片能“固定”在船体中，这构成一个未解的物理机制问题。",
+ "anchor": "The boat in which Cook was struck on a rock, and if it did not sink, i",
+ "offset": 322,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 250,
+  "total_tokens": 348,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "珊瑚海危险岸礁",
+  "固定"
+ ]
+}

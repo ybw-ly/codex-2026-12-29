@@ -1,0 +1,52 @@
+{
+ "id": 1584,
+ "text": "Thus I only knew we were near the island of Carpathos, one of the Sporades, by Captain Nemo reciting these lines from Virgil: as he pointed to a spot on the planisphere.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "52",
+   169
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "carpathos",
+  "sporades",
+  "reciting",
+  "virgil"
+ ],
+ "spans": [
+  [
+   0,
+   169
+  ]
+ ],
+ "center": [
+  0,
+  169
+ ],
+ "quote": "Thus I only knew we were near the island of Carpathos, one of the Sporades, by Captain Nemo reciting these lines from Virgil: as he pointed to a spot on the planisphere.",
+ "contrast": "",
+ "previous": 0.6333163976669312,
+ "link": 2159,
+ "similarity": 0.7317,
+ "note": "邻段对照。跨章 2159，共词 planisphere, pointed, nemo。",
+ "ask": "结合「carpathos」，观察者看不到什么？",
+ "interpretation": "作者仅通过尼莫船长引用维吉尔诗句并指向海图上的某点，才得知接近卡帕多西亚岛——该岛属于斯波拉德群岛。此句明示作者缺乏直接地理认知，依赖船长的文学引用与地图指示。但未说明尼莫为何选择维吉尔诗句，也未解释该诗句与岛屿位置的关联性，这构成原文未解之谜。",
+ "anchor": "Thus I only knew we were near the island of Carpathos, one of the Spor",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 163,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,59 @@
+{
+ "id": 1408,
+ "text": "That day at noon, after the bearings were taken, Captain Nemo mounted the platform, where I happened to be, and I was determined not to let him go down again without at least pressing him regarding his ulterior projects. As soon as he saw me he approached, and graciously offered me a cigar.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "31",
+   291
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "regarding",
+  "graciously",
+  "determined",
+  "pressing"
+ ],
+ "spans": [
+  [
+   0,
+   220
+  ],
+  [
+   220,
+   291
+  ]
+ ],
+ "center": [
+  0,
+  220
+ ],
+ "quote": "That day at noon, after the bearings were taken, Captain Nemo mounted the platform, where I happened to be, and I was determined not to let him go down again without at least pressing him regarding his ulterior projects.",
+ "contrast": " As soon as he saw me he approached, and graciously offered me a cigar.",
+ "previous": 0.3927219808101654,
+ "link": 2019,
+ "similarity": 0.7882,
+ "note": "邻段对照。跨章 2019，共词 mounted, platform, nemo。",
+ "ask": "结合「regarding」，行动改变了谁的处境？",
+ "interpretation": "当天中午，方位测定完成后，尼莫船长登上平台，此时“我”恰好在场，并决心不让他再次下潜而不追问其隐秘计划。此句明示了时间、事件顺序与人物动作：方位测量是前序动作，登平台是后续行为，暗示船长即将执行某项重要操作。但原文未说明“我”为何在平台，也未解释“登平台”与“下潜”之间的直接关联，这一因果链条尚待澄清。",
+ "anchor": "That day at noon, after the bearings were taken, Captain Nemo mounted ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 179,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "登平台",
+  "下潜"
+ ]
+}

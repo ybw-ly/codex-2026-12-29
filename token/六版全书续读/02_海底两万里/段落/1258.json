@@ -1,0 +1,56 @@
+{
+ "id": 1258,
+ "text": "The captain said something to his second, who immediately went out. Soon the Nautilus returned to her native element, and the manometer showed that she was about thirty feet deep.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "9",
+   179
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "native",
+  "something",
+  "element",
+  "immediately"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   179
+  ]
+ ],
+ "center": [
+  67,
+  179
+ ],
+ "quote": " Soon the Nautilus returned to her native element, and the manometer showed that she was about thirty feet deep.",
+ "contrast": "The captain said something to his second, who immediately went out.",
+ "previous": 0.5299780368804932,
+ "link": 2106,
+ "similarity": 0.8055,
+ "note": "邻段对照。跨章 2106，共词 soon, went, nautilus。",
+ "ask": "结合「native」，转变之前的必要条件是什么？",
+ "interpretation": "“Soon the Nautilus returned to her native element”表明潜艇迅速潜入水中，回归其自然活动环境。“manometer showed that she was about thirty feet deep”说明深度计确认此时深度约为三十英尺，印证潜艇已成功下潜。两者共同构成动作与状态的即时反馈，但未说明“native element”具体指代水体或海洋，也未解释为何下潜后立即测量深度。",
+ "anchor": "Soon the Nautilus returned to her native element, and the manometer sh",
+ "offset": 68,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 151,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

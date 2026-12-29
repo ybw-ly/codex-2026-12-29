@@ -1,0 +1,58 @@
+{
+ "id": 1098,
+ "text": "I directed my steps toward the central staircase. There Ned Land and Conseil were slyly watching some of the ship’s crew, who were opening the hatches, while cries of rage and fearful vociferations resounded outside.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "100",
+   216
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "rage",
+  "fearful",
+  "slyly",
+  "vociferations"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ],
+  [
+   49,
+   216
+  ]
+ ],
+ "center": [
+  49,
+  216
+ ],
+ "quote": " There Ned Land and Conseil were slyly watching some of the ship’s crew, who were opening the hatches, while cries of rage and fearful vociferations resounded outside.",
+ "contrast": "I directed my steps toward the central staircase.",
+ "previous": 0.35752207040786743,
+ "link": 2333,
+ "similarity": 0.742,
+ "note": "与上段关联较弱。跨章 2333，共词 central, staircase, ship。",
+ "ask": "结合「rage」，行动改变了谁的处境？",
+ "interpretation": "此处描述尼德·兰与康塞尔在中央楼梯附近隐蔽观察船员开启舱盖，暗示他们正暗中监视，可能为后续行动做准备。\"slyly\"表明其行为非公开，带有潜伏意图。此句与外部“怒吼”形成内外对比，凸显紧张氛围。未说明他们为何监视，动机未明。",
+ "anchor": "There Ned Land and Conseil were slyly watching some of the ship’s crew",
+ "offset": 50,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 164,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怒吼"
+ ]
+}

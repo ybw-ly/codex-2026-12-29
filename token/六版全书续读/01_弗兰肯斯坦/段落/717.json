@@ -1,0 +1,56 @@
+{
+ "id": 717,
+ "text": "I darted towards the spot from which the sound proceeded; but the devil eluded my grasp. Suddenly the broad disk of the moon arose and shone full upon his ghasdy and distorted shape as he fled with more than mortal speed.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "9",
+   221
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "broad",
+  "disk",
+  "eluded",
+  "distorted"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ],
+  [
+   88,
+   221
+  ]
+ ],
+ "center": [
+  88,
+  221
+ ],
+ "quote": " Suddenly the broad disk of the moon arose and shone full upon his ghasdy and distorted shape as he fled with more than mortal speed.",
+ "contrast": "I darted towards the spot from which the sound proceeded; but the devil eluded my grasp.",
+ "previous": 0.5460004210472107,
+ "link": 224,
+ "similarity": 0.6931,
+ "note": "邻段对照，线索「but」。跨章 224，共词 shape, devil。",
+ "ask": "结合「broad」，行动改变了谁的处境？",
+ "interpretation": "月盘骤然升起，直射其扭曲身形，强化了恶魔逃逸时的诡异与超自然感。此句通过月光的“full upon”强调视觉冲击，与“ghasdy”（畸形）形成感官联动，凸显其非人特质。但月升时机如何精准对应恶魔逃逸？原文未说明月相或时间逻辑，仅明示视觉效果，未解释为何月光在此刻恰好揭露其形态。",
+ "anchor": "Suddenly the broad disk of the moon arose and shone full upon his ghas",
+ "offset": 89,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 165,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

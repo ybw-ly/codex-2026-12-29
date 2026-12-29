@@ -1,0 +1,60 @@
+{
+ "id": 142,
+ "text": "THE VOYAGE OF THE Abraham Lincoln was for a long time marked by no special incident. But one, circumstance happened which showed the wonderful dexterity of Ned Land, and proved what confidence we might place in him.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "3",
+   215
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "dexterity",
+  "special",
+  "circumstance",
+  "confidence"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ],
+  [
+   84,
+   215
+  ]
+ ],
+ "center": [
+  0,
+  84
+ ],
+ "quote": "THE VOYAGE OF THE Abraham Lincoln was for a long time marked by no special incident.",
+ "contrast": " But one, circumstance happened which showed the wonderful dexterity of Ned Land, and proved what confidence we might place in him.",
+ "previous": 0.36978355050086975,
+ "link": 107,
+ "similarity": 0.7242,
+ "note": "与上段关联较弱，线索「But」。跨章 107，共词 abraham, lincoln, land。",
+ "ask": "结合「dexterity」，行动改变了谁的处境？",
+ "interpretation": "该段落指出“亚伯拉罕·林肯号”航行初期并无特殊事件，此为明示事实。短语“marked by no special incident”强调航行平稳无奇，与后文“但某次意外”形成对比，凸显尼德·兰的机敏。此对比暗示作者欲通过反差突出人物能力。但原文未说明该“意外”具体为何，亦未解释为何此前无事件，此为未解决之问题。",
+ "anchor": "THE VOYAGE OF THE Abraham Lincoln was for a long time marked by no spe",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 161,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号",
+  "但某次意外",
+  "意外"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 2129,
+ "text": "“Yes, sir. We are inclosed in a space that is relatively confined. Would not jets of boiling water, constantly injected by the pumps, raise the temperature in this part, and stay the congelation?”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "34",
+   196
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "constantly",
+  "inclosed",
+  "confined",
+  "congelation"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   66
+  ],
+  [
+   66,
+   196
+  ]
+ ],
+ "center": [
+  66,
+  196
+ ],
+ "quote": " Would not jets of boiling water, constantly injected by the pumps, raise the temperature in this part, and stay the congelation?”",
+ "contrast": " We are inclosed in a space that is relatively confined.",
+ "previous": 0.6021344661712646,
+ "link": 2058,
+ "similarity": 0.6887,
+ "note": "邻段对照。跨章 2058，向量相近，未命中共词。",
+ "ask": "结合「constantly」，转变之前的必要条件是什么？",
+ "interpretation": "该句质疑在封闭空间内，持续注入的沸水是否会持续升温并阻碍凝固。作者将“jets of boiling water”与“constantly injected by the pumps”关联，强调泵的持续作用导致热能积累。但未说明空间具体材质或热传导机制，也未解释为何“congelation”会受阻——这是原文未解决的核心问题：热能否真正阻止凝固，或是否仅因局部升温而影响整体过程。",
+ "anchor": "Would not jets of boiling water, constantly injected by the pumps, rai",
+ "offset": 67,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 159,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,57 @@
+{
+ "id": 1270,
+ "text": "“Ah!” said I. “You know?”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "21",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "know"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   13,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  5
+ ],
+ "quote": "“Ah!”",
+ "contrast": " “You know?”",
+ "previous": 0.3448255658149719,
+ "link": 1086,
+ "similarity": 0.8914,
+ "note": "与上段关联较弱。跨章 1086，向量相近，未命中共词。",
+ "ask": "结合「know」，答复改变了先前哪项要求？",
+ "interpretation": "“Ah!” 是说话者突然意识到对方已知晓某事时的语气词，表达惊讶或确认。它连接前后语境，暗示此前说话者可能以为对方不知情，现因对方的回应而修正认知。该词无实质语义，但强化了对话中的认知转折。未解决的问题：为何说话者此前未察觉对方知情？是否因语境缺失或心理预期偏差？",
+ "anchor": "“Ah!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 114,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

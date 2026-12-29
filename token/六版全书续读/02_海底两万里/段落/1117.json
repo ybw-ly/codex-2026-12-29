@@ -1,0 +1,74 @@
+{
+ "id": 1117,
+ "text": "The Nautilus floated in the midst of a phosphorescent bed, which, in this obscurity, became quite dazzling. It was produced by myriads of luminous animalculæ, whose brilliancy was increased as they glided over the metallic hull of the vessel. I was surprised by lightning in the midst of these luminous sheets, as though they had been rivulets of lead melted in an ardent furnace, or metallic masses brought to a white heat, so that, by force of contrast, certain portions of light appeared to cast a shade in the midst of the general ignition, from which all shade seemed banished. No; this was not the calm irradiation of our ordinary lightning. There was unusual life and vigor; this was truly living light!",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "12",
+   710
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "shade",
+  "metallic",
+  "lightning",
+  "midst"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   242
+  ],
+  [
+   242,
+   487
+  ],
+  [
+   487,
+   582
+  ],
+  [
+   582,
+   647
+  ],
+  [
+   647,
+   710
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "The Nautilus floated in the midst of a phosphorescent bed, which, in this obscurity, became quite dazzling.",
+ "contrast": " There was unusual life and vigor; this was truly living light!",
+ "previous": 0.768588662147522,
+ "link": 2344,
+ "similarity": 0.7946,
+ "note": "延续上段。跨章 2344，共词 light, phosphorescent, white, vessel。",
+ "ask": "结合「shade」，观察者看不到什么？",
+ "interpretation": "“Nautilus漂浮在发光的床铺中”描述潜艇置身于生物发光的海底环境，这种光由无数微小发光生物产生，其亮度因接触金属船体而增强。明示的是潜艇与发光生物的物理共存，暗示光与金属的互动强化视觉效果。未解决的问题是：为何这些生物在金属表面发光更亮？是否因金属反射或生物自身特性？",
+ "anchor": "The Nautilus floated in the midst of a phosphorescent bed, which, in t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 275,
+  "total_tokens": 364,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Nautilus漂浮在发光的床铺中"
+ ]
+}

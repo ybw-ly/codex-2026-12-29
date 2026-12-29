@@ -1,0 +1,55 @@
+{
+ "id": 1141,
+ "text": "“Hallo! Breakfast is ready!”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "36",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "hallo",
+  "breakfast",
+  "ready"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   28
+  ]
+ ],
+ "center": [
+  7,
+  28
+ ],
+ "quote": " Breakfast is ready!”",
+ "contrast": "“Hallo!",
+ "previous": 0.21281719207763672,
+ "link": 398,
+ "similarity": 0.6874,
+ "note": "与上段关联较弱。跨章 398，共词 breakfast。",
+ "ask": "结合「hallo」，答复改变了先前哪项要求？",
+ "interpretation": "“Breakfast is ready!” 是一句直接宣告早餐准备完毕的口语表达，用于通知他人用餐时间已到。它简洁明了，带有催促或提醒功能，常用于家庭或集体用餐场景。该短语与“Hallo!”并列，构成招呼与通知的组合，暗示对话者可能刚进入房间或准备用餐。未说明早餐是否已摆好或是否有人正在准备，也未提及用餐者是否已就位。",
+ "anchor": "Breakfast is ready!”",
+ "offset": 8,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 113,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,56 @@
+{
+ "id": 338,
+ "text": "“The cottagers arose the next morning before the sun. The young woman arranged the cottage, and prepared the food; and the youth departed after the first meal.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "3",
+   159
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "meal",
+  "arranged",
+  "prepared",
+  "arose"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ],
+  [
+   53,
+   159
+  ]
+ ],
+ "center": [
+  53,
+  159
+ ],
+ "quote": " The young woman arranged the cottage, and prepared the food; and the youth departed after the first meal.",
+ "contrast": "“The cottagers arose the next morning before the sun.",
+ "previous": 0.4800034165382385,
+ "link": 333,
+ "similarity": 0.7169,
+ "note": "邻段对照。跨章 333，共词 meal, youth, young, woman。",
+ "ask": "结合「meal」，行动改变了谁的处境？",
+ "interpretation": "清晨，年轻女子主动整理房屋并备餐，体现其勤劳与责任感；青年则在第一餐后即离开，暗示其行动有目的性或时间紧迫。此行为链显示两人分工明确，但未说明女子为何主动承担家务，青年离开是否与她有关，或是否有隐情。原文未解释青年离开的动机，也未交代女子行为是否出于习惯或临时决定。",
+ "anchor": "The young woman arranged the cottage, and prepared the food; and the y",
+ "offset": 54,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 147,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

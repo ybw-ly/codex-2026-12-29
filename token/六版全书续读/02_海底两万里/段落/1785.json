@@ -1,0 +1,56 @@
+{
+ "id": 1785,
+ "text": "I would fain have asked him; not being able to, I stopped him—I seized his arm. But shaking his head, and pointing to the highest point of the mountain, he seemed to say:",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "43",
+   170
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "pointing",
+  "shaking",
+  "highest",
+  "fain"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   170
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "I would fain have asked him; not being able to, I stopped him—I seized his arm.",
+ "contrast": " But shaking his head, and pointing to the highest point of the mountain, he seemed to say:",
+ "previous": 0.44276222586631775,
+ "link": 1130,
+ "similarity": 0.6028,
+ "note": "邻段对照，线索「But」。跨章 1130，共词 point。",
+ "ask": "结合「pointing」，答复改变了先前哪项要求？",
+ "interpretation": "作者原欲询问对方，却因无法开口而主动拦截并抓住其手臂，动作带有急切与强迫意味。此行为与对方随后指向山顶的沉默回应形成张力，暗示作者意图未被理解或被拒绝。此处“seized”显示作者情绪的失控或决断，但未说明为何如此行动，也未解释对方为何拒绝交流，是明示动作，但动机与后果未解。",
+ "anchor": "I would fain have asked him; not being able to, I stopped him—I seized",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 159,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

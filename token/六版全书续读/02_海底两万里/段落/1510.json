@@ -1,0 +1,56 @@
+{
+ "id": 1510,
+ "text": "About five o’clock in the evening we sighted to the north the Cape of Ras-Mohammed. This cape forms the extremity of Arabia Petræa, comprised between the Gulf of Suez and the Gulf of Acabah.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "48",
+   190
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "cape",
+  "gulf",
+  "mohammed",
+  "comprised"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   190
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "About five o’clock in the evening we sighted to the north the Cape of Ras-Mohammed.",
+ "contrast": " This cape forms the extremity of Arabia Petræa, comprised between the Gulf of Suez and the Gulf of Acabah.",
+ "previous": 0.4254295229911804,
+ "link": 2161,
+ "similarity": 0.6692,
+ "note": "邻段对照。跨章 2161，共词 cape, sighted, forms, evening。",
+ "ask": "结合「cape」，观察者看不到什么？",
+ "interpretation": "傍晚五点左右，船员在北方目视到拉姆穆罕默德角，这是阿拉伯佩特拉地区最南端的岬角，位于苏伊士湾与亚喀巴湾之间。此句明示了观测时间与方位，暗示航行方向与地理坐标。但未说明为何选择该时间观测，亦未解释该岬角在航线中的具体作用，如是否为重要地标或避风港。",
+ "anchor": "About five o’clock in the evening we sighted to the north the Cape of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 167,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

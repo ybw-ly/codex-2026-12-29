@@ -1,0 +1,70 @@
+{
+ "id": 666,
+ "text": "Great God! if for one instant I had thought what might be the hellish intention of my fiendish adversary, I would rather have banished myself for ever from my native country, and wandered a friendless outcast over the earth, than have consented to this miserable marriage. But, as if possessed of magic powers, the monster had blinded me to his real intentions; and when I thought that I had prepared only my own death, I hastened that of a far dearer victim.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "32",
+   459
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "friendless",
+  "magic",
+  "blinded",
+  "intention"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   255
+  ],
+  [
+   255,
+   272
+  ],
+  [
+   272,
+   459
+  ]
+ ],
+ "center": [
+  272,
+  459
+ ],
+ "quote": " But, as if possessed of magic powers, the monster had blinded me to his real intentions; and when I thought that I had prepared only my own death, I hastened that of a far dearer victim.",
+ "contrast": " if for one instant I had thought what might be the hellish intention of my fiendish adversary, I would rather have banished myself for ever from my native country, and wandered a friendless outcast over the earth, than have consented to this mi",
+ "previous": 0.7038646936416626,
+ "link": 686,
+ "similarity": 0.7517,
+ "note": "延续上段，线索「if」。跨章 686，共词 earth, great。",
+ "ask": "结合「friendless」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“怪物”通过某种超自然力量使叙述者丧失判断力，误判自身行为后果。此“魔法般的力量”与前文“若早知其恶意”形成对比，凸显叙述者被操控的被动性。其“盲目”状态导致他误将自我毁灭当作唯一选择，实则加速了他人之死。未解问题：为何叙述者未在察觉前兆时反抗或逃离？此“魔法”是否具持续性？",
+ "anchor": "But, as if possessed of magic powers, the monster had blinded me to hi",
+ "offset": 273,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 217,
+  "total_tokens": 320,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怪物",
+  "魔法般的力量",
+  "若早知其恶意",
+  "盲目",
+  "魔法"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 247,
+ "text": "I wished the beast would exhaust itself, and not be insensible to fatigue, like a steam-engine! But it was of no use. Hours passed, without its showing any signs of exhaustion.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "72",
+   176
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "exhaust",
+  "signs",
+  "fatigue",
+  "insensible"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   117
+  ],
+  [
+   117,
+   176
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "I wished the beast would exhaust itself, and not be insensible to fatigue, like a steam-engine!",
+ "contrast": " But it was of no use.",
+ "previous": 0.31989574432373047,
+ "link": 283,
+ "similarity": 0.7072,
+ "note": "与上段关联较弱，线索「But」。跨章 283，共词 fatigue。",
+ "ask": "结合「exhaust」，动机来自自述还是旁观推断？",
+ "interpretation": "作者希望那“野兽”能像蒸汽机一样因耗能而疲惫，暗示其机械性与可预测性。但“野兽”实际无此特性，持续运作不衰，凸显其非理性或超自然本质。此愿望与现实形成反差，强化作者对失控力量的焦虑。未解决的问题：为何作者将“野兽”比作蒸汽机？是否因当时工业时代背景下对机械的依赖与恐惧？",
+ "anchor": "I wished the beast would exhaust itself, and not be insensible to fati",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 155,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "野兽",
+  "野兽",
+  "野兽"
+ ]
+}

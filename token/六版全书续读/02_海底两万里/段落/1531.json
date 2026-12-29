@@ -1,0 +1,52 @@
+{
+ "id": 1531,
+ "text": "“The Mediterranean!”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "69",
+   20
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "mediterranean"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“The Mediterranean!”",
+ "contrast": "",
+ "previous": 0.3196108043193817,
+ "link": 1445,
+ "similarity": 0.8475,
+ "note": "与上段关联较弱。跨章 1445，共词 mediterranean。",
+ "ask": "结合「mediterranean」，转变之前的必要条件是什么？",
+ "interpretation": "“地中海！”这一短语是突然的呼喊，具有强烈情感或戏剧性色彩，可能暗示人物对地理空间的强烈反应或对某种情境的惊觉。它与前文未明确交代的语境形成断裂，暗示场景转换或情绪转折。该呼喊未说明是谁发出的，也未解释为何如此激动，留下“谁在何时因何而呼喊”的未解问题。明示的是呼喊内容，猜测的是动机与背景。",
+ "anchor": "“The Mediterranean!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 107,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "地中海！",
+  "谁在何时因何而呼喊"
+ ]
+}

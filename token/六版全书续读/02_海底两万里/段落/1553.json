@@ -1,0 +1,47 @@
+{
+ "id": 1553,
+ "text": "“Where and when?”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "21",
+   17
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   17
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“Where and when?”",
+ "contrast": "",
+ "previous": 0.3171727657318115,
+ "link": 1814,
+ "similarity": 0.71,
+ "note": "与上段关联较弱。跨章 1814，向量相近，未命中共词。",
+ "ask": "结合「“Where and when?”」，答复改变了先前哪项要求？",
+ "interpretation": "“Where and when?” 是一个直接提问时空坐标的问题，常用于确认事件发生的地点与时间。它在对话中常作为信息缺口的填补工具，暗示说话者尚未掌握完整上下文。该短语本身无修饰，强调简洁与功能性，但其背后隐含对具体细节的期待。未解决的问题是：提问者为何仅聚焦于地点与时间，而忽略其他可能的关键要素？",
+ "anchor": "“Where and when?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 111,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

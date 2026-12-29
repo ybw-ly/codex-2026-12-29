@@ -1,0 +1,66 @@
+{
+ "id": 1066,
+ "text": "“Well, sir, let them come. I see no reason for hindering them. After all, these Papuans are poor creatures, and I am unwilling that my visit to the island of Gueberoan should cost the life of a single one of these wretches.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "68",
+   224
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "unwilling",
+  "cost",
+  "hindering",
+  "gueberoan"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   62
+  ],
+  [
+   62,
+   224
+  ]
+ ],
+ "center": [
+  62,
+  224
+ ],
+ "quote": " After all, these Papuans are poor creatures, and I am unwilling that my visit to the island of Gueberoan should cost the life of a single one of these wretches.”",
+ "contrast": " I see no reason for hindering them.",
+ "previous": 0.40171027183532715,
+ "link": 633,
+ "similarity": 0.6803,
+ "note": "邻段对照。跨章 633，向量相近，未命中共词。",
+ "ask": "结合「unwilling」，行动改变了谁的处境？",
+ "interpretation": "该句表明说话者以“毕竟”为转折，承认其立场的合理性，但实则以轻蔑口吻将“Papuans”贬为“可怜的生物”，并以此为由拒绝采取可能致死的行动。此表述与前文“不阻碍他们”形成逻辑矛盾——若真因怜悯而阻止，应直接拒绝；但其“不愿”一词暗示其动机并非真正仁慈，而是规避责任。未解决的问题：为何“不愿”导致生命损失，却仍允许行动继续？",
+ "anchor": "After all, these Papuans are poor creatures, and I am unwilling that m",
+ "offset": 63,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 174,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "毕竟",
+  "可怜的生物",
+  "不阻碍他们",
+  "不愿",
+  "不愿"
+ ]
+}

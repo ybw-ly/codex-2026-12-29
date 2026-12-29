@@ -1,0 +1,60 @@
+{
+ "id": 586,
+ "text": "“Bravo, captain! But how can the steersman follow the route in the middle of the waters?”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "25",
+   89
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "bravo",
+  "route",
+  "steersman",
+  "middle"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   89
+  ]
+ ],
+ "center": [
+  16,
+  89
+ ],
+ "quote": " But how can the steersman follow the route in the middle of the waters?”",
+ "contrast": "“Bravo, captain!",
+ "previous": 0.5230565071105957,
+ "link": 479,
+ "similarity": 0.6928,
+ "note": "邻段对照，线索「But」。跨章 479，向量相近，未命中共词。",
+ "ask": "结合「bravo」，答复改变了先前哪项要求？",
+ "interpretation": "该短语质疑舵手在无陆地参照的水域中如何导航。前文可能已提及“中流”或“无岸”情境，此处通过“how”强调操作可行性，隐含对导航技术或工具的质疑。与“Bravo, captain!”形成反差，暗示赞许背后存在未解难题。未解决的问题：原文未说明舵手依赖何种设备或方法实现精准航行，亦未解释为何“中流”会构成障碍。",
+ "anchor": "But how can the steersman follow the route in the middle of the waters",
+ "offset": 17,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 140,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "中流",
+  "无岸",
+  "中流"
+ ]
+}

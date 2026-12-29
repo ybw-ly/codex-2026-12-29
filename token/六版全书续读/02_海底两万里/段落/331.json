@@ -1,0 +1,66 @@
+{
+ "id": 331,
+ "text": "“Calm yourself, friend Ned, calm yourself,” replied Conseil quietly. “Do not cry out before you are hurt. We are not quite done for yet. ”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "8",
+   138
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "yourself",
+  "calm",
+  "hurt",
+  "quietly"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   105
+  ],
+  [
+   105,
+   136
+  ],
+  [
+   136,
+   138
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "“Calm yourself, friend Ned, calm yourself,” replied Conseil quietly.",
+ "contrast": " We are not quite done for yet.",
+ "previous": 0.6320920586585999,
+ "link": 1912,
+ "similarity": 0.7822,
+ "note": "邻段对照，线索「yet」。跨章 1912，共词 friend, conseil。",
+ "ask": "结合「yourself」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil以平静语调重复劝慰Ned冷静，强调情绪控制的重要性，暗示当前处境虽危急但尚未绝望。其“quietly”表明他试图以温和方式稳定对方情绪，与后文“we are not quite done for yet”形成因果呼应。但原文未说明Conseil为何如此笃定局势尚可逆转，也未交代Ned的反应是否被安抚，此为未解细节。",
+ "anchor": "“Calm yourself, friend Ned, calm yourself,” replied Conseil quietly.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 152,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "we are not quite done for yet"
+ ]
+}

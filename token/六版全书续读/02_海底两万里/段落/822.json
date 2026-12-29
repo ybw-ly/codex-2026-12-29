@@ -1,0 +1,49 @@
+{
+ "id": 822,
+ "text": "“Vanikoro.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "15",
+   11
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "vanikoro"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ]
+ ],
+ "center": [
+  0,
+  11
+ ],
+ "quote": "“Vanikoro.”",
+ "contrast": "",
+ "previous": 0.3750346302986145,
+ "link": 1018,
+ "similarity": 0.6209,
+ "note": "与上段关联较弱。跨章 1018，向量相近，未命中共词。",
+ "ask": "结合「vanikoro」，行动改变了谁的处境？",
+ "interpretation": "“Vanikoro.” 是一个地名，位于南太平洋的瓦努阿图群岛，是该国的一个岛屿。文中仅以此词作为地理标识，未展开其文化或历史细节。该短语与其他内容无直接逻辑关联，仅作为背景设定。原文未解释为何提及此地，亦未说明其在整体语境中的功能，因此其出现目的尚不明确。",
+ "anchor": "“Vanikoro.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 110,
+  "total_tokens": 195,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

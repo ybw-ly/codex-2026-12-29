@@ -1,0 +1,58 @@
+{
+ "id": 1951,
+ "text": "“Yes,” replied the captain coldly, “to the antarctic pole, to that unknown point from whence springs every meridian of the globe. You know whether I can do as I please with the Nautilus!”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "16",
+   187
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "whence",
+  "coldly",
+  "springs",
+  "meridian"
+ ],
+ "spans": [
+  [
+   0,
+   129
+  ],
+  [
+   129,
+   187
+  ]
+ ],
+ "center": [
+  0,
+  129
+ ],
+ "quote": "“Yes,” replied the captain coldly, “to the antarctic pole, to that unknown point from whence springs every meridian of the globe.",
+ "contrast": " You know whether I can do as I please with the Nautilus!”",
+ "previous": 0.5594393014907837,
+ "link": 1111,
+ "similarity": 0.7573,
+ "note": "邻段对照。跨章 1111，共词 antarctic, pole, point, nautilus。",
+ "ask": "结合「whence」，动机来自自述还是旁观推断？",
+ "interpretation": "船长冷峻回应，确认将航向南极点——即所有经线的源头。此语暗示其掌控“鹦鹉螺号”的绝对权威，且南极点象征未知与终极目标。冷语中隐含对人类认知边界的挑战。未解问题：为何选择南极点而非其他极地？此举是否为测试或复仇？",
+ "anchor": "“Yes,” replied the captain coldly, “to the antarctic pole, to that unk",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 76,
+  "prompt_tokens": 164,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

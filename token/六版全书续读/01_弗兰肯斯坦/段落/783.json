@@ -1,0 +1,110 @@
+{
+ "id": 783,
+ "text": "“Oh, it is not thus-not thus,” interrupted the being; “yet such must be the impression conveyed to you by what appears to be the purport of my actions. Yet I seek not a fellow-feeling in my misery. No sympathy may I ever find. When I first sought it, it was the love of virtue, the feelings of happiness and affection with which my whole being overflowed, that I wished to be participated. But now that virtue has become to me a shadow and that happiness and affection are turned into bitter and loathing despair, in what should I seek for sympathy? I am content to suffer alone while my sufferings shall endure: when I die, I am well satisfied that abhorrence and opprobrium should load my memory. Once my fancy was soothed with dreams of virtue, of fame, and of enjoyment. Once I falsely hoped to meet with beings who, pardoning my outward form, would love me for the excellent qualities which I was capable of unfolding. I was nourished with high thoughts of honour and devotion. But now crime has degraded me beneath the meanest animal. No guilt, no mischief, no malignity, no misery, can be found comparable to mine. When I run over the frightful catalogue of my sins, I cannot believe that I am the same creature whose thoughts were once filled with sublime and transcendent visions of the beauty and the majesty of goodness. But it is even so; the fallen angel becomes a malignant devil. Yet even that enemy of God and man had friends and associates in his desolation; I am alone.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "79",
+   1487
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "virtue",
+  "once",
+  "sympathy",
+  "seek"
+ ],
+ "spans": [
+  [
+   0,
+   151
+  ],
+  [
+   151,
+   197
+  ],
+  [
+   197,
+   226
+  ],
+  [
+   226,
+   389
+  ],
+  [
+   389,
+   549
+  ],
+  [
+   549,
+   698
+  ],
+  [
+   698,
+   774
+  ],
+  [
+   774,
+   923
+  ],
+  [
+   923,
+   982
+  ],
+  [
+   982,
+   1040
+  ],
+  [
+   1040,
+   1121
+  ],
+  [
+   1121,
+   1331
+  ],
+  [
+   1331,
+   1394
+  ],
+  [
+   1394,
+   1487
+  ]
+ ],
+ "center": [
+  389,
+  549
+ ],
+ "quote": " But now that virtue has become to me a shadow and that happiness and affection are turned into bitter and loathing despair, in what should I seek for sympathy?",
+ "contrast": "“Oh, it is not thus-not thus,” interrupted the being; “yet such must be the impression conveyed to you by what appears to be the purport of my actions.",
+ "previous": 0.7791169881820679,
+ "link": 310,
+ "similarity": 0.8136,
+ "note": "延续上段，线索「yet」。跨章 310，共词 seek, alone, affection, misery。",
+ "ask": "结合「virtue」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“美德已成虚影，幸福与爱已转为苦涩绝望”，揭示主角从理想主义转向堕落的心理转折。前文提及他渴望被理解，后文则否定此可能，形成对比。短语与“我愿独受苦难”“无人同情”直接关联，强化其孤立无援之态。未解问题：为何“美德成影”与“幸福转绝望”在逻辑上未被解释，仅情绪化陈述？",
+ "anchor": "But now that virtue has become to me a shadow and that happiness and a",
+ "offset": 390,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 439,
+  "total_tokens": 543,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "美德已成虚影，幸福与爱已转为苦涩绝望",
+  "我愿独受苦难",
+  "无人同情",
+  "美德成影",
+  "幸福转绝望"
+ ]
+}

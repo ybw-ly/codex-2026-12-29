@@ -1,0 +1,1129 @@
+{
+  "file": "printshop.py",
+  "sha": "4ed9f7039280e20d1fa8151a3546458126b2f30588236ac1a913c57a592b43aa",
+  "functions": {
+    "serial": [
+      2,
+      3
+    ],
+    "alternate": [
+      5,
+      6
+    ],
+    "compare": [
+      8,
+      11
+    ]
+  },
+  "calls": [
+    {
+      "name": "<module>",
+      "parent": "入口",
+      "line": 0,
+      "depth": 0,
+      "hits": 12,
+      "resultType": "NoneType"
+    },
+    {
+      "name": "serial",
+      "parent": "<module>",
+      "line": 2,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "<module>",
+      "line": 5,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "<module>",
+      "line": 8,
+      "depth": 1,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "compare",
+      "line": 5,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "<module>",
+      "line": 8,
+      "depth": 1,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "<module>",
+      "line": 2,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "<module>",
+      "line": 5,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "<module>",
+      "line": 8,
+      "depth": 1,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "compare",
+      "line": 5,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "<module>",
+      "line": 8,
+      "depth": 1,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "<module>",
+      "line": 2,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "<module>",
+      "line": 5,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "<module>",
+      "line": 8,
+      "depth": 1,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "compare",
+      "line": 5,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "<module>",
+      "line": 8,
+      "depth": 1,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 2,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "入口",
+      "line": 8,
+      "depth": 0,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "compare",
+      "line": 5,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "入口",
+      "line": 8,
+      "depth": 0,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "入口",
+      "line": 8,
+      "depth": 0,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "compare",
+      "line": 5,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "入口",
+      "line": 8,
+      "depth": 0,
+      "hits": 2,
+      "resultType": "int"
+    },
+    {
+      "name": "serial",
+      "parent": "compare",
+      "line": 2,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "alternate",
+      "parent": "compare",
+      "line": 5,
+      "depth": 1,
+      "hits": 1,
+      "resultType": "int"
+    },
+    {
+      "name": "compare",
+      "parent": "入口",
+      "line": 8,
+      "depth": 0,
+      "hits": 2,
+      "exception": "ValueError",
+      "resultType": "NoneType"
+    }
+  ],
+  "edges": [
+    {
+      "source": "入口",
+      "target": "<module>",
+      "count": 1
+    },
+    {
+      "source": "<module>",
+      "target": "serial",
+      "count": 3
+    },
+    {
+      "source": "<module>",
+      "target": "alternate",
+      "count": 3
+    },
+    {
+      "source": "<module>",
+      "target": "compare",
+      "count": 6
+    },
+    {
+      "source": "compare",
+      "target": "serial",
+      "count": 14
+    },
+    {
+      "source": "compare",
+      "target": "alternate",
+      "count": 6
+    },
+    {
+      "source": "入口",
+      "target": "compare",
+      "count": 5
+    }
+  ],
+  "hits": {
+    "1": 1,
+    "2": 1,
+    "5": 1,
+    "8": 1,
+    "13": 1,
+    "14": 4,
+    "15": 3,
+    "3": 17,
+    "6": 9,
+    "9": 11,
+    "11": 10,
+    "10": 1
+  },
+  "tests": [
+    {
+      "name": "compare",
+      "args": [
+        1,
+        2
+      ],
+      "path": [
+        "compare",
+        "serial",
+        "alternate"
+      ],
+      "value": 0
+    },
+    {
+      "name": "compare",
+      "args": [
+        6,
+        1
+      ],
+      "path": [
+        "compare",
+        "serial",
+        "serial"
+      ],
+      "value": 0
+    },
+    {
+      "name": "compare",
+      "args": [
+        6,
+        2
+      ],
+      "path": [
+        "compare",
+        "serial",
+        "alternate"
+      ],
+      "value": 10
+    },
+    {
+      "name": "compare",
+      "args": [
+        20,
+        2
+      ],
+      "path": [
+        "compare",
+        "serial",
+        "alternate"
+      ],
+      "value": 38
+    },
+    {
+      "name": "compare",
+      "args": [
+        0,
+        1
+      ],
+      "path": [
+        "compare"
+      ],
+      "error": "ValueError"
+    }
+  ],
+  "timeline": [
+    [
+      "call",
+      "<module>",
+      0
+    ],
+    [
+      "line",
+      "<module>",
+      1
+    ],
+    [
+      "line",
+      "<module>",
+      2
+    ],
+    [
+      "line",
+      "<module>",
+      5
+    ],
+    [
+      "line",
+      "<module>",
+      8
+    ],
+    [
+      "line",
+      "<module>",
+      13
+    ],
+    [
+      "line",
+      "<module>",
+      14
+    ],
+    [
+      "line",
+      "<module>",
+      15
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "line",
+      "<module>",
+      14
+    ],
+    [
+      "line",
+      "<module>",
+      15
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "line",
+      "<module>",
+      14
+    ],
+    [
+      "line",
+      "<module>",
+      15
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "line",
+      "<module>",
+      14
+    ],
+    [
+      "return",
+      "<module>",
+      14
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "serial",
+      2
+    ],
+    [
+      "line",
+      "serial",
+      3
+    ],
+    [
+      "return",
+      "serial",
+      3
+    ],
+    [
+      "call",
+      "alternate",
+      5
+    ],
+    [
+      "line",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "alternate",
+      6
+    ],
+    [
+      "return",
+      "compare",
+      11
+    ],
+    [
+      "call",
+      "compare",
+      8
+    ],
+    [
+      "line",
+      "compare",
+      9
+    ],
+    [
+      "line",
+      "compare",
+      10
+    ],
+    [
+      "exception",
+      "compare",
+      10
+    ],
+    [
+      "return",
+      "compare",
+      10
+    ]
+  ],
+  "truncated": false
+}

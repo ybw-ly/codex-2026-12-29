@@ -1,0 +1,66 @@
+{
+ "id": 1474,
+ "text": "Ned Land looked eagerly. His eyes shone with covetousness at the sight of the animal. His hand seemed ready to harpoon it. One would have thought he was waiting the moment to throw himself into the sea, and attack it in its element.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "12",
+   232
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "eagerly",
+  "covetousness",
+  "throw",
+  "shone"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   85
+  ],
+  [
+   85,
+   122
+  ],
+  [
+   122,
+   232
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "Ned Land looked eagerly.",
+ "contrast": " One would have thought he was waiting the moment to throw himself into the sea, and attack it in its element.",
+ "previous": 0.6151669025421143,
+ "link": 1935,
+ "similarity": 0.7693,
+ "note": "邻段对照。跨章 1935，共词 sight, land。",
+ "ask": "结合「eagerly」，动机来自自述还是旁观推断？",
+ "interpretation": "Ned Land的“eagerly”表明他极度渴望行动，目光聚焦于眼前动物，暗示其狩猎本能被激发。此短语与后文“eyes shone with covetousness”“hand ready to harpoon”形成递进，强化其攻击欲。但原文未说明他为何如此急切——是因饥饿、职业本能，还是对动物的特殊兴趣？此动机未被解释。",
+ "anchor": "Ned Land looked eagerly.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 160,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "hand ready to harpoon"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 147,
+ "text": "The 6th of July, about three o’clock in the afternoon, the Abraham Lincoln, at fifteen miles to the south, doubled the solitary island, this last rock at the extremity of the American continent to which some Dutch sailors gave the name of their native town, Cape Horn. The course was taken toward the northwest, and the next day the screw of the frigate was at last beating the waters of the Pacific.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "8",
+   400
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "solitary",
+  "dutch",
+  "afternoon",
+  "doubled"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   268
+  ],
+  [
+   268,
+   400
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The 6th of July, about three o’clock in the afternoon, the Abraham Lincoln, at fifteen miles to the south, doubled the solitary island, this last rock at the extremity of the American continent to which some Dutch sailors gave the name of their ",
+ "contrast": " The course was taken toward the northwest, and the next day the screw of the frigate was at last beating the waters of the Pacific.",
+ "previous": 0.49153411388397217,
+ "link": 113,
+ "similarity": 0.7249,
+ "note": "邻段对照。跨章 113，共词 cape, pacific, abraham, lincoln。",
+ "ask": "结合「solitary」，行动改变了谁的处境？",
+ "interpretation": "七月六日下午三时左右，亚伯拉罕·林肯号在距离该岛十五英里处绕过这座孤岛——南美大陆最南端的岩石，荷兰水手曾以此命名故乡港湾的合恩角。此时船向西北航行，次日即抵达太平洋。此句明示具体时间、船名与地理坐标，暗示航行方向与海域转换。未解问题：为何选择此时绕行？是否受风向或洋流影响？",
+ "anchor": "The 6th of July, about three o’clock in the afternoon, the Abraham Lin",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 206,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

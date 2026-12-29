@@ -1,0 +1,74 @@
+{
+ "id": 1398,
+ "text": "To twenty miles in breadth, it is only thirty-two in length. And for the Nautilus, starting at full speed, the crossing was scarcely the work of an hour. But I saw nothing, not even the island of Perim, with which the British government has fortified the position of Aden. There were too many English or French steamers of the line of Suez to Bombay, Calcutta to Melbourne, and from Bourbon to the Mauritius, furrowing this narrow passage, for the Nautilus to venture to show itself. So it remained prudently below. At last, about noon, we were in the waters of the Red Sea.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "21",
+   574
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "melbourne",
+  "bourbon",
+  "prudently",
+  "british"
+ ],
+ "spans": [
+  [
+   0,
+   60
+  ],
+  [
+   60,
+   153
+  ],
+  [
+   153,
+   272
+  ],
+  [
+   272,
+   483
+  ],
+  [
+   483,
+   515
+  ],
+  [
+   515,
+   574
+  ]
+ ],
+ "center": [
+  60,
+  153
+ ],
+ "quote": " And for the Nautilus, starting at full speed, the crossing was scarcely the work of an hour.",
+ "contrast": " But I saw nothing, not even the island of Perim, with which the British government has fortified the position of Aden.",
+ "previous": 0.514691948890686,
+ "link": 2160,
+ "similarity": 0.8278,
+ "note": "邻段对照，线索「But」。跨章 2160，共词 show, thirty, speed, twenty。",
+ "ask": "结合「melbourne」，行动改变了谁的处境？",
+ "interpretation": "“the crossing was scarcely the work of an hour”表明鹦鹉螺号以全速航行，仅用不到一小时穿越约二十英里宽、三十二英里长的海峡。此短语强调其速度之快，与后文“未见任何岛屿”形成对比——因船速快，却因航道繁忙（英法商船密集）被迫隐匿。明示：速度与规避行为；猜测：为何未见岛屿？原文未解释是否因雾、船速或人为遮蔽。",
+ "anchor": "And for the Nautilus, starting at full speed, the crossing was scarcel",
+ "offset": 61,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 249,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未见任何岛屿"
+ ]
+}

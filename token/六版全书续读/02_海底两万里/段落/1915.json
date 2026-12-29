@@ -1,0 +1,55 @@
+{
+ "id": 1915,
+ "text": "“They are southern whales,” said he; “there goes the fortune of a whole fleet of whalers.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "53",
+   90
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "fleet",
+  "whalers",
+  "goes",
+  "fortune"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "“They are southern whales,” said he; “there goes the fortune of a whole fleet of whalers.”",
+ "contrast": "",
+ "previous": 0.45963242650032043,
+ "link": 81,
+ "similarity": 0.593,
+ "note": "邻段对照。跨章 81，向量相近，未命中共词。",
+ "ask": "结合「fleet」，观察者看不到什么？",
+ "interpretation": "他指出那群鲸鱼是南半球的座头鲸，随即断言整支捕鲸船队的财富就此化为乌有。此语暗示鲸群的迁徙或数量变化直接威胁捕鲸业经济命脉，凸显自然力量对人类商业的支配。但原文未说明“整支船队”是否确指实际在场的舰队，亦未解释为何仅凭目击即断言“财富尽失”，此因果链条尚存模糊。",
+ "anchor": "“They are southern whales,” said he; “there goes the fortune of a whol",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 138,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "整支船队",
+  "财富尽失"
+ ]
+}

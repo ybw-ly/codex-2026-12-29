@@ -1,0 +1,64 @@
+{
+ "id": 509,
+ "text": "These feelings dictated my answer to my father. I expressed a wish to visit England; but, concealing the true reasons of this request, I clothed my desires under a guise which excited no suspicion, while I urged my desire with an earnestness that easily induced my father to comply. After so long a period of an absorbing melancholy, that resembled madness in its intensity and effects, he was glad to find that I was capable of taking pleasure in the idea of such a journey, and he hoped that change of scene and varied amusement would, before my return, have restored me entirely to myself.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "11",
+   592
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "concealing",
+  "clothed",
+  "guise",
+  "resembled"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   282
+  ],
+  [
+   282,
+   527
+  ],
+  [
+   527,
+   592
+  ]
+ ],
+ "center": [
+  47,
+  282
+ ],
+ "quote": " I expressed a wish to visit England; but, concealing the true reasons of this request, I clothed my desires under a guise which excited no suspicion, while I urged my desire with an earnestness that easily induced my father to comply.",
+ "contrast": "ent would, before my return, have restored me entirely to myself.",
+ "previous": 0.7792841196060181,
+ "link": 633,
+ "similarity": 0.79,
+ "note": "延续上段，线索「but」。跨章 633，共词 visit, melancholy, wish, father。",
+ "ask": "结合「concealing」，动机来自自述还是旁观推断？",
+ "interpretation": "作者表面上表达想赴英的愿望，实则隐藏真实动机，用伪装的请求避免引起父亲怀疑。这种策略性表达使父亲轻易同意，因父亲长期忧郁，渴望看到作者重拾快乐。作者的伪装与父亲的脆弱心理形成因果关联。但原文未说明作者真实动机为何，亦未解释父亲为何如此轻易被说服，这仍是未解之谜。",
+ "anchor": "I expressed a wish to visit England; but, concealing the true reasons ",
+ "offset": 48,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 237,
+  "total_tokens": 321,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

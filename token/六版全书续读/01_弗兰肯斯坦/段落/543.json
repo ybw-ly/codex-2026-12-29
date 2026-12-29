@@ -1,0 +1,69 @@
+{
+ "id": 543,
+ "text": "With this resolution I traversed the northern highlands, and fixed on one of the remotest of the Orkneys as the scene of my labours. It was a place fitted for such a work, being hardly more than a rock, whose high sides were continually beaten upon by the waves. The soil was barren, scarcely affording pasture for a few miserable cows, and oatmeal for its inhabitants, which consisted of five persons, whose gaunt and scraggy limbs gave tokens of their miserable fare. Vegetables and bread, when they indulged in such luxuries, and even fresh water, was to be procured from the main land, which was about five miles distant.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "19",
+   625
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "five",
+  "highlands",
+  "remotest",
+  "beaten"
+ ],
+ "spans": [
+  [
+   0,
+   132
+  ],
+  [
+   132,
+   262
+  ],
+  [
+   262,
+   469
+  ],
+  [
+   469,
+   625
+  ]
+ ],
+ "center": [
+  0,
+  132
+ ],
+ "quote": "With this resolution I traversed the northern highlands, and fixed on one of the remotest of the Orkneys as the scene of my labours.",
+ "contrast": " Vegetables and bread, when they indulged in such luxuries, and even fresh water, was to be procured from the main land, which was about five miles distant.",
+ "previous": 0.5864832401275635,
+ "link": 724,
+ "similarity": 0.7229,
+ "note": "邻段对照。跨章 724，共词 procured。",
+ "ask": "结合「five」，观察者看不到什么？",
+ "interpretation": "作者以这一决心穿越北部高地，选定奥克尼群岛中最偏远的一处作为工作地点。此举表明其目标明确，且主动选择极端环境，暗示任务的艰巨性。该地点“几乎只是一块岩石”，环境恶劣，资源匮乏，与“固定于此”的决断形成对比，凸显其意志力。未说明为何“最偏远”即为理想之地，也未解释“工作”具体为何，是原文未解之点。",
+ "anchor": "With this resolution I traversed the northern highlands, and fixed on ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 254,
+  "total_tokens": 352,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几乎只是一块岩石",
+  "固定于此",
+  "最偏远",
+  "工作"
+ ]
+}

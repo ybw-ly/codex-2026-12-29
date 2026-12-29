@@ -1,0 +1,67 @@
+{
+ "id": 403,
+ "text": "“One night, during my accustomed visit to the neighboring wood, where I collected my own food, and brought home firing for my protectors, I found on the ground a leathern portmanteau, containing several articles of dress and some books. I eagerly seized the prize, and returned with it to my hovel. Fortunately the books were written in the language the elements of which I had acquired at the cottage; they consisted of Paradise Lost, a volume of Plutarch’s Lives, and The Sorrows of Werter. The possession of these treasures gave me extreme delight; I now continually studied and exercised my mind upon these histories, whilst my friends were employed in their ordinary occupations.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "4",
+   684
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "books",
+  "firing",
+  "prize",
+  "plutarch"
+ ],
+ "spans": [
+  [
+   0,
+   236
+  ],
+  [
+   236,
+   298
+  ],
+  [
+   298,
+   492
+  ],
+  [
+   492,
+   684
+  ]
+ ],
+ "center": [
+  0,
+  236
+ ],
+ "quote": "“One night, during my accustomed visit to the neighboring wood, where I collected my own food, and brought home firing for my protectors, I found on the ground a leathern portmanteau, containing several articles of dress and some books.",
+ "contrast": " The possession of these treasures gave me extreme delight; I now continually studied and exercised my mind upon these histories, whilst my friends were employed in their ordinary occupations.",
+ "previous": 0.518291711807251,
+ "link": 324,
+ "similarity": 0.7252,
+ "note": "邻段对照。跨章 324，共词 wood, food, ground, gave。",
+ "ask": "结合「books」，观察者看不到什么？",
+ "interpretation": "该短语描述了叙述者例行前往邻近森林的夜间活动，此地既是其采集食物之所，也是为保护者取火材之地。这一“习惯性”行为暗示其生活规律与自然环境的紧密关联，也为后续发现皮箱埋下伏笔。短语中的“where”引导的从句明确地点功能，与后文“found on the ground”形成空间承接。未解问题：为何叙述者“习惯性”前往此地，是否因该地常有遗落物？",
+ "anchor": "“One night, during my accustomed visit to the neighboring wood, where ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 254,
+  "total_tokens": 367,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "习惯性",
+  "习惯性"
+ ]
+}

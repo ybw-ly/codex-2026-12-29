@@ -1,0 +1,65 @@
+{
+ "id": 1331,
+ "text": "Soon we were enveloped to the throat in India-rubber clothing; the air apparatus fixed to our backs by braces. As to the Ruhmkorff apparatus, there was no necessity for it. Before putting my head into the copper cap, I had asked the question of the captain.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "21",
+   257
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "apparatus",
+  "braces",
+  "clothing",
+  "rubber"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   172
+  ],
+  [
+   172,
+   257
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "Soon we were enveloped to the throat in India-rubber clothing; the air apparatus fixed to our backs by braces.",
+ "contrast": " Before putting my head into the copper cap, I had asked the question of the captain.",
+ "previous": 0.6364086866378784,
+ "link": 735,
+ "similarity": 0.7581,
+ "note": "邻段对照。跨章 735，共词 apparatus, backs, copper, head。",
+ "ask": "结合「apparatus」，答复改变了先前哪项要求？",
+ "interpretation": "我们迅速被印度橡胶衣物包裹至喉咙，空气装置由背带固定于背部。此段描述穿戴防护装备的过程，强调“空气装置”与“印度橡胶衣物”的物理关联，暗示呼吸系统依赖外部供气。但原文未说明为何“空气装置”必须背负，亦未解释“Ruhmkorff装置”为何无需使用，其功能与当前装备的关系尚不明确。",
+ "anchor": "Soon we were enveloped to the throat in India-rubber clothing; the air",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 175,
+  "total_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "空气装置",
+  "印度橡胶衣物",
+  "空气装置",
+  "Ruhmkorff装置"
+ ]
+}

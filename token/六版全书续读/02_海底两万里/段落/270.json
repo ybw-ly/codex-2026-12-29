@@ -1,0 +1,57 @@
+{
+ "id": 270,
+ "text": "“And the frigate?” I asked.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "17",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "frigate",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  18
+ ],
+ "quote": "“And the frigate?”",
+ "contrast": " I asked.",
+ "previous": 0.3085716962814331,
+ "link": 1437,
+ "similarity": 0.8274,
+ "note": "与上段关联较弱。跨章 1437，共词 asked。",
+ "ask": "结合「frigate」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问，表明说话人对前文提及的“护卫舰”尚未获得明确答复，暗示该舰只在整体讨论中仍具重要性。其语气略带追问，可能隐含对前文遗漏或未解决事项的不满。该短语与上下文中的军事部署或行动方案相关，但原文未说明“护卫舰”具体角色或状态，也未解释为何此刻才被提及。未解决的问题是：为何此舰只在当前语境中被重新点出？是否因前文信息不完整？",
+ "anchor": "“And the frigate?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 113,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "护卫舰",
+  "护卫舰"
+ ]
+}

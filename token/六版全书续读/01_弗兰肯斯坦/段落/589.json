@@ -1,0 +1,88 @@
+{
+ "id": 589,
+ "text": "About half a dozen men came forward; and one being selected by the magistrate, he deposed that he had been out fishing the night before with his son and brother-in-law, Daniel Nugent, when, about ten o‘clock, they observed a strong northerly blast rising, and they accordingly put in for port. It was a very dark night, as the moon had not yet risen; they did not land at the harbour, but, as they had been accustomed, at a creek about two miles below. He walked on first, carrying a part of the fishing tackle, and his companions followed him at some distance. As he was proceeding along the sands, he struck his foot against something, and fell at his length on the ground. His companions came up to assist him; and, by the light of their lantern, they found that he had fallen on the body of a man who was to all appearance dead. Their first supposition was that it was the corpse of some person who had been drowned, and was thrown on shore by the waves; but, on examination, they found that the clothes were not wet, and even that the body was not then cold. They instantly carried it to the cottage of an old woman near the spot, and endeavoured, but in vain, to restore it to life. It appeared to be a handsome young man, about five and twenty years of age. He had apparently been strangled; for there was no sign of any violence, except the black mark of fingers on his neck.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "3",
+   1383
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "fishing",
+  "companions",
+  "body",
+  "dozen"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   293
+  ],
+  [
+   293,
+   452
+  ],
+  [
+   452,
+   561
+  ],
+  [
+   561,
+   675
+  ],
+  [
+   675,
+   832
+  ],
+  [
+   832,
+   1063
+  ],
+  [
+   1063,
+   1188
+  ],
+  [
+   1188,
+   1264
+  ],
+  [
+   1264,
+   1383
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "About half a dozen men came forward; and one being selected by the magistrate, he deposed that he had been out fishing the night before with his son and brother-in-law, Daniel Nugent, when, about ten o‘clock, they observed a strong northerly bla",
+ "contrast": " It was a very dark night, as the moon had not yet risen; they did not land at the harbour, but, as they had been accustomed, at a creek about two miles below.",
+ "previous": 0.5687605142593384,
+ "link": 52,
+ "similarity": 0.7508,
+ "note": "邻段对照，线索「yet」。跨章 52，共词 body, accordingly, near, appeared。",
+ "ask": "结合「fishing」，行动改变了谁的处境？",
+ "interpretation": "约六名男子上前作证，其中一人被法官选中。此人陈述当晚与儿子及妹夫丹尼尔·纳金特出海捕鱼，十点左右遇强北风，遂返港。因天黑无月，他们未进港口，而是在下游两英里处的河湾登陆。他先步行，携部分渔具，同伴随后。行至沙滩时，他脚绊物跌倒，发现踩在一具看似已死的男子身上。同伴用灯照明后确认尸体未湿未冷，疑为溺毙，但实则衣未湿、体温尚存，且颈有指印，似被扼毙。法官选人作证，意在确认事件初始目击者身份与现场细节，但未解释为何仅选一人，亦未说明为何该证词未被质疑或补充。",
+ "anchor": "About half a dozen men came forward; and one being selected by the mag",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 185,
+  "prompt_tokens": 426,
+  "total_tokens": 611,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

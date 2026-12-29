@@ -1,0 +1,67 @@
+{
+ "id": 1582,
+ "text": "“And now, Ned Land,” I added, “let us stop here. Not another word on the subject. The day that you are ready, come and let us know, and we will follow you. I rely entirely upon you.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "50",
+   182
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "rely",
+  "subject",
+  "stop",
+  "added"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   81
+  ],
+  [
+   81,
+   155
+  ],
+  [
+   155,
+   182
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "“And now, Ned Land,” I added, “let us stop here.",
+ "contrast": " The day that you are ready, come and let us know, and we will follow you.",
+ "previous": 0.6930868029594421,
+ "link": 2275,
+ "similarity": 0.8053,
+ "note": "延续上段。跨章 2275，共词 subject, come, will, land。",
+ "ask": "结合「rely」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是叙述者对尼德·兰的直接回应，标志着对话中关于某议题的终结。叙述者用“let us stop here”明确划清界限，暗示不再讨论，同时保留后续行动的开放性。此短语与后文“not another word on the subject”形成递进，强化了决断语气。但未说明“此处”具体指代何地或何时，也未解释为何此刻必须停止，这是原文未解决的语境空白。",
+ "anchor": "“And now, Ned Land,” I added, “let us stop here.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 162,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "not another word on the subject",
+  "此处"
+ ]
+}

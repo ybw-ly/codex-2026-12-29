@@ -1,0 +1,56 @@
+{
+ "id": 1925,
+ "text": "“Well, captain,” said he, “it is still time, in the interest of the whales.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "63",
+   76
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "interest",
+  "whales",
+  "time"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ]
+ ],
+ "center": [
+  0,
+  76
+ ],
+ "quote": "“Well, captain,” said he, “it is still time, in the interest of the whales.”",
+ "contrast": "",
+ "previous": 0.3534142076969147,
+ "link": 1482,
+ "similarity": 0.7057,
+ "note": "与上段关联较弱。跨章 1482，向量相近，未命中共词。",
+ "ask": "结合「interest」，动机来自自述还是旁观推断？",
+ "interpretation": "该句为角色对船长的直接对话，明示其主张“仍有时间”，并以“为鲸鱼利益”作为理由。此短语中的“in the interest of the whales”暗示说话者试图以鲸鱼福祉为正当性依据，与前文“well”构成缓和语气，可能预示后续转折。未解决的问题：为何说话者强调“鲸鱼利益”而非人类或经济利益？其立场是否真实或策略性？",
+ "anchor": "“Well, captain,” said he, “it is still time, in the interest of the wh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 139,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "仍有时间",
+  "为鲸鱼利益",
+  "well",
+  "鲸鱼利益"
+ ]
+}

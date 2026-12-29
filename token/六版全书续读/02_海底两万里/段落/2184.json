@@ -1,0 +1,57 @@
+{
+ "id": 2184,
+ "text": "“In the port?” said Ned ironically.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "15",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "ironically",
+  "port"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   35
+  ]
+ ],
+ "center": [
+  14,
+  35
+ ],
+ "quote": " said Ned ironically.",
+ "contrast": "“In the port?”",
+ "previous": 0.4557381272315979,
+ "link": 726,
+ "similarity": 0.7413,
+ "note": "邻段对照。跨章 726，向量相近，未命中共词。",
+ "ask": "结合「ironically」，答复改变了先前哪项要求？",
+ "interpretation": "Ned 用讽刺语气说话，表明他对此事持怀疑或不屑态度，暗示“在港口”这一说法不合逻辑或令人难以置信。他的语气与语境形成张力，可能回应前文某人对地点的断言。但原文未说明他讽刺的对象是谁，也未交代“在港口”为何荒谬，因此无法判断其讽刺是否针对特定人物或情境。",
+ "anchor": "said Ned ironically.",
+ "offset": 15,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 112,
+  "total_tokens": 199,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在港口",
+  "在港口"
+ ]
+}

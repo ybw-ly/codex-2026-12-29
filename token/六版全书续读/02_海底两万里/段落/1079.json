@@ -1,0 +1,67 @@
+{
+ "id": 1079,
+ "text": "I remained alone, and went to bed, but slept indifferently. I heard the noise of the savages, who stamped on the platform, uttering deafening cries. The night passed thus, without disturbing the ordinary repose of the crew. The presence of these cannibals affected them no more than the soldiers of a masked battery care for the ants that crawl over its front.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "81",
+   360
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "affected",
+  "soldiers",
+  "stamped",
+  "deafening"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   148
+  ],
+  [
+   148,
+   223
+  ],
+  [
+   223,
+   360
+  ]
+ ],
+ "center": [
+  223,
+  360
+ ],
+ "quote": " The presence of these cannibals affected them no more than the soldiers of a masked battery care for the ants that crawl over its front.",
+ "contrast": "I remained alone, and went to bed, but slept indifferently.",
+ "previous": 0.4138631522655487,
+ "link": 195,
+ "similarity": 0.7247,
+ "note": "邻段对照，线索「but」。跨章 195，共词 deafening, crew, heard, night。",
+ "ask": "结合「affected」，行动改变了谁的处境？",
+ "interpretation": "该短语通过类比强调船员对食人族的漠然，将他们与“掩体前的士兵”对比，暗示食人族的威胁在船员眼中微不足道。士兵不关心蚂蚁爬行，类比中隐含“威胁被忽视”的明示逻辑。但原文未解释为何船员如此无动于衷——是恐惧被压抑？还是认知上未将食人族视为真实威胁？这一心理机制未被说明。",
+ "anchor": "The presence of these cannibals affected them no more than the soldier",
+ "offset": 224,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 193,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "掩体前的士兵",
+  "威胁被忽视"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": 612,
+ "text": "During the geological epochs, the igneous period succeeded to the aqueous. The ocean originally prevailed everywhere. Then by degrees, in the silurian period, the tops of the mountains began to appear, the islands emerged, then disappeared in partial deluges, reappeared, became settled, formed continents, till at length the earth became geographically arranged, as we see in the present day. The solid had wrested from the liquid thirty-seven million six hundred and fifty-seven square miles, equal to twelve billions nine hundred and sixty millions of acres.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "4",
+   561
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "period",
+  "became",
+  "seven",
+  "epochs"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   117
+  ],
+  [
+   117,
+   362
+  ],
+  [
+   362,
+   393
+  ],
+  [
+   393,
+   561
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "During the geological epochs, the igneous period succeeded to the aqueous.",
+ "contrast": " The solid had wrested from the liquid thirty-seven million six hundred and fifty-seven square miles, equal to twelve billions nine hundred and sixty millions of acres.",
+ "previous": 0.6359087824821472,
+ "link": 1803,
+ "similarity": 0.6798,
+ "note": "邻段对照。跨章 1803，共词 became, degrees, islands, ocean。",
+ "ask": "结合「period」，观察者看不到什么？",
+ "interpretation": "在地质年代中，火成期接替了水成期，意味着地壳由熔岩活动主导的阶段取代了以水体沉积为主的阶段。这一转变标志着地球从液态主导转向固态构造主导，为后续山脉隆起和大陆形成奠定基础。火成期的岩浆活动抬升地壳，使陆地从海洋中浮现，从而引发地貌重组。但原文未说明火成期如何具体触发水成期的终结，也未解释为何火成期必须“接替”而非并存。",
+ "anchor": "During the geological epochs, the igneous period succeeded to the aque",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 223,
+  "total_tokens": 340,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "接替"
+ ]
+}

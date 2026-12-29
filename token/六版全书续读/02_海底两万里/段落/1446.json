@@ -1,0 +1,52 @@
+{
+ "id": 1446,
+ "text": "“Yes, sir; does that astonish you?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "69",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "astonish",
+  "does"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  35
+ ],
+ "quote": "“Yes, sir; does that astonish you?”",
+ "contrast": "",
+ "previous": 0.4533745050430298,
+ "link": 2259,
+ "similarity": 0.6825,
+ "note": "邻段对照。跨章 2259，向量相近，未命中共词。",
+ "ask": "结合「astonish」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是人物对某事的直接回应，语气中带有一丝挑衅或反问，暗示对方的反应可能超出预期。其结构“yes, sir”表明说话者承认某种事实，而“does that astonish you?”则将焦点转向对方情绪，试图引发其惊讶或质疑。该短语未说明具体事件，但暗示对话前有令人震惊的陈述。未解决的问题：说话者为何承认并反问，其真实意图是否为挑衅或试探？",
+ "anchor": "“Yes, sir; does that astonish you?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 121,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes, sir"
+ ]
+}

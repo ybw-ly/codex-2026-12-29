@@ -1,0 +1,113 @@
+{
+ "id": 2240,
+ "text": "Captain Nemo entered his room, and I saw him no more for some time. But that he was sad and irresolute I could see by the vessel, of which he was the soul, and which received all his impressions. The Nautilus did not keep on in its settled course; it floated about like a corpse at the will of the waves. It went at random. He could not tear himself away from the scene of the last struggle, from this sea that had devoured one of his men. Ten days passed thus. It was not till the 1 st of May that the Nautilus resumed its northerly course, after having sighted the Bahamas at the mouth of the Bahama Canal. We were then following the current from the largest river to the sea, that has its banks, its fish, and its proper temperatures. I mean the Gulf Stream. It is really a river, that flows freely to the middle of the Atlantic, and whose waters do not mix with the ocean waters. It is a salt river, saltier than the surrounding sea. Its mean depth is 1,500 fathoms, its mean breadth ten miles. In certain places the current flows with the speed of two miles and a half an hour. The body of its waters is more considerable than that of all the rivers on the globe. It was on this ocean river that the Nautilus then sailed.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "5",
+   1226
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "river",
+  "mean",
+  "flows",
+  "current"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   195
+  ],
+  [
+   195,
+   304
+  ],
+  [
+   304,
+   323
+  ],
+  [
+   323,
+   439
+  ],
+  [
+   439,
+   461
+  ],
+  [
+   461,
+   608
+  ],
+  [
+   608,
+   737
+  ],
+  [
+   737,
+   761
+  ],
+  [
+   761,
+   883
+  ],
+  [
+   883,
+   937
+  ],
+  [
+   937,
+   998
+  ],
+  [
+   998,
+   1082
+  ],
+  [
+   1082,
+   1168
+  ],
+  [
+   1168,
+   1226
+  ]
+ ],
+ "center": [
+  1168,
+  1226
+ ],
+ "quote": " It was on this ocean river that the Nautilus then sailed.",
+ "contrast": " But that he was sad and irresolute I could see by the vessel, of which he was the soul, and which received all his impressions.",
+ "previous": 0.7420263886451721,
+ "link": 2159,
+ "similarity": 0.851,
+ "note": "延续上段，线索「But」。跨章 2159，共词 waters, course, freely, miles。",
+ "ask": "结合「river」，观察者看不到什么？",
+ "interpretation": "该句明示“鹦鹉螺号”正航行于一条“海洋之河”，即墨西哥湾暖流。前文描述船体随波漂荡、方向不定，直至五月一日才重新北上，且明确指出此时正顺流而行，借力于“从大河入海的洋流”。此句承接前文的地理与物理描述，将暖流比作“河”，强调其规模、盐度与流速，使航行具象化。未解决的问题：为何“海洋之河”这一比喻未被进一步解释？它是否仅指物理属性，还是隐喻某种命运之流？",
+ "anchor": "It was on this ocean river that the Nautilus then sailed.",
+ "offset": 1169,
+ "usage": {
+  "completion_tokens": 137,
+  "prompt_tokens": 398,
+  "total_tokens": 535,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "海洋之河",
+  "从大河入海的洋流",
+  "海洋之河"
+ ]
+}

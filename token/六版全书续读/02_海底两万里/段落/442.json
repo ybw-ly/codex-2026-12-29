@@ -1,0 +1,52 @@
+{
+ "id": 442,
+ "text": "“Entirely.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "32",
+   11
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "entirely"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ]
+ ],
+ "center": [
+  0,
+  11
+ ],
+ "quote": "“Entirely.”",
+ "contrast": "",
+ "previous": 0.4254496097564697,
+ "link": 2380,
+ "similarity": 0.6564,
+ "note": "邻段对照。跨章 2380，向量相近，未命中共词。",
+ "ask": "结合「entirely」，观察者看不到什么？",
+ "interpretation": "“Entirely.” 是一个副词，用于强调“完全”或“彻底”，常用于否定句或转折句中以加强语气。它在原文中可能承接前文的某种否定或限制性陈述，表示彻底否定或全然肯定。其与上下文的联系在于，它可能用于修正或强化前文的模糊判断。原文未说明该词所修饰的具体对象或语境，因此无法判断其是否用于强调程度、转折或反讽。",
+ "anchor": "“Entirely.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 110,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "完全",
+  "彻底"
+ ]
+}

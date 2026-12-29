@@ -1,0 +1,62 @@
+{
+ "id": 321,
+ "text": "“Oh, confound it!” cried Ned Land, kicking the resounding plate. “Open, you inhospitable rascals!”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "69",
+   98
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "inhospitable",
+  "rascals",
+  "confound",
+  "kicking"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   64
+  ],
+  [
+   64,
+   98
+  ]
+ ],
+ "center": [
+  18,
+  64
+ ],
+ "quote": " cried Ned Land, kicking the resounding plate.",
+ "contrast": " “Open, you inhospitable rascals!”",
+ "previous": 0.4525812864303589,
+ "link": 933,
+ "similarity": 0.7784,
+ "note": "邻段对照。跨章 933，共词 land。",
+ "ask": "结合「inhospitable」，答复改变了先前哪项要求？",
+ "interpretation": "Ned Land的喊叫与踢动盘子的动作，是其情绪爆发的具象化表达，盘子“响亮”暗示动作力度大，环境可能安静或压抑，强化其愤怒。此行为非单纯抱怨，而是通过物理动作宣泄不满，与“inhospitable rascals”形成情绪呼应。未解问题：为何他选择踢盘子而非其他物品？是否因盘子象征某种权威或空间？",
+ "anchor": "cried Ned Land, kicking the resounding plate.",
+ "offset": 19,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 139,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "响亮"
+ ]
+}

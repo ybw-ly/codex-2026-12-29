@@ -1,0 +1,56 @@
+{
+ "id": 561,
+ "text": "“Not at all, professor,” replied the captain with some hesitation; “since you may never leave this submarine boat. Come into the saloon; it is our usual study, and there you will learn all you want to know about the Nautilus.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "40",
+   226
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "learn",
+  "hesitation",
+  "study",
+  "usual"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   226
+  ]
+ ],
+ "center": [
+  0,
+  114
+ ],
+ "quote": "“Not at all, professor,” replied the captain with some hesitation; “since you may never leave this submarine boat.",
+ "contrast": " Come into the saloon; it is our usual study, and there you will learn all you want to know about the Nautilus.”",
+ "previous": 0.5911378860473633,
+ "link": 515,
+ "similarity": 0.7228,
+ "note": "邻段对照。跨章 515，共词 professor, come, will, nautilus。",
+ "ask": "结合「learn」，答复改变了先前哪项要求？",
+ "interpretation": "“Not at all, professor”是船长对教授质疑的直接回应，语气中带犹豫，暗示他可能对教授的质疑有所顾虑。后半句“since you may never leave this submarine boat”是关键转折，明确指出教授处境的不可逆性，从而为后续引导其进入“saloon”做铺垫。该短语与“it is our usual study”形成因果：因教授无法离开，故只能在此学习。未解决的问题：船长为何犹豫？是否因担心教授的反应？",
+ "anchor": "“Not at all, professor,” replied the captain with some hesitation; “si",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 167,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

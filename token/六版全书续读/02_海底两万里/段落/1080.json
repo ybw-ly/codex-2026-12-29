@@ -1,0 +1,60 @@
+{
+ "id": 1080,
+ "text": "At six in the morning I rose. The hatches had not been opened. The inner air was not renewed, but the reservoirs, filled ready for any emergency, were now resorted to, and discharged several cubic feet of oxygen into the exhausted atmosphere of the Nautilus.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "82",
+   258
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "inner",
+  "discharged",
+  "cubic",
+  "emergency"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ],
+  [
+   29,
+   62
+  ],
+  [
+   62,
+   258
+  ]
+ ],
+ "center": [
+  62,
+  258
+ ],
+ "quote": " The inner air was not renewed, but the reservoirs, filled ready for any emergency, were now resorted to, and discharged several cubic feet of oxygen into the exhausted atmosphere of the Nautilus.",
+ "contrast": "At six in the morning I rose.",
+ "previous": 0.5030617117881775,
+ "link": 660,
+ "similarity": 0.771,
+ "note": "邻段对照，线索「but」。跨章 660，共词 oxygen, morning, nautilus。",
+ "ask": "结合「inner」，转变之前的必要条件是什么？",
+ "interpretation": "清晨六点，舱内空气未被更新，但备用氧气储罐被启用，向缺氧环境释放氧气。此处“not renewed”表明无自然通风或循环，而“reservoirs, filled ready for an”暗示系统预设应急机制，储罐已预先充氧，体现技术冗余。未解决的问题：为何未开舱盖却仍需依赖储罐，而非其他补氧方式？",
+ "anchor": "The inner air was not renewed, but the reservoirs, filled ready for an",
+ "offset": 63,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 172,
+  "total_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

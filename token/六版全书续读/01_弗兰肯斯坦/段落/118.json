@@ -1,0 +1,88 @@
+{
+ "id": 118,
+ "text": "I threw myself into the chaise that was to convey me away, and indulged in the most melancholy reflections. I, who had ever been surrounded by amiable companions, continually engaged in endeavouring to bestow mutual pleasure, I was now alone. In the university, whither I was going, I must form my own friends, and be my own protector. My life had hitherto been remarkably secluded and domestic; and this had given me invincible repugnance to new countenances. I loved my brothers, Elizabeth, and Clerval; these were “old familiar faces;” but I believed myself totally unfitted for the company of strangers. Such were my reflections as I commenced my journey; but as I proceeded my spirits and hopes rose. I ardently desired the acquisition of knowledge. I had often, when at home, thought it hard to remain during my youth cooped up in one place, and had longed to enter the world, and take my station among other human beings. Now my desires were complied with, and it would, indeed, have been folly to repent.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "9",
+   1012
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "reflections",
+  "station",
+  "folly",
+  "repent"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   242
+  ],
+  [
+   242,
+   335
+  ],
+  [
+   335,
+   460
+  ],
+  [
+   460,
+   607
+  ],
+  [
+   607,
+   705
+  ],
+  [
+   705,
+   754
+  ],
+  [
+   754,
+   928
+  ],
+  [
+   928,
+   1012
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "I threw myself into the chaise that was to convey me away, and indulged in the most melancholy reflections.",
+ "contrast": " I loved my brothers, Elizabeth, and Clerval; these were “old familiar faces;” but I believed myself totally unfitted for the company of strangers.",
+ "previous": 0.6465706825256348,
+ "link": 498,
+ "similarity": 0.7979,
+ "note": "邻段对照，线索「but」。跨章 498，共词 home, loved, thought, life。",
+ "ask": "结合「reflections」，动机来自自述还是旁观推断？",
+ "interpretation": "他投身于即将载他远行的马车，沉浸于忧郁沉思。此动作象征他主动启程，却内心抗拒离别与未知。\"threw myself\" 显示他并非被动接受，而是带着情绪投入旅程；\"indulge\" 表明他允许自己沉溺于伤感，与后文“希望回升”形成张力。此短语揭示他心理状态的矛盾：既渴望探索，又恐惧孤独。未解问题：为何他选择“投身”而非“坐上”？是否暗示他早有决断？",
+ "anchor": "I threw myself into the chaise that was to convey me away, and indulge",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 341,
+  "total_tokens": 465,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "希望回升",
+  "投身",
+  "坐上"
+ ]
+}

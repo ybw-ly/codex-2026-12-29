@@ -1,0 +1,72 @@
+{
+ "id": 661,
+ "text": "It was six o’clock, the weather was cloudy, the sea gray but calm. Scarcely a billow. Captain Nemo, whom I hoped to meet, would he be there? I saw no one but the steersman imprisoned in his glass cage. Seated upon the projection formed by the hull of the pinnace, I inhaled the salt breeze with delight.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "12",
+   303
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "billow",
+  "cloudy",
+  "inhaled",
+  "hoped"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ],
+  [
+   66,
+   85
+  ],
+  [
+   85,
+   140
+  ],
+  [
+   140,
+   201
+  ],
+  [
+   201,
+   303
+  ]
+ ],
+ "center": [
+  201,
+  303
+ ],
+ "quote": " Seated upon the projection formed by the hull of the pinnace, I inhaled the salt breeze with delight.",
+ "contrast": "It was six o’clock, the weather was cloudy, the sea gray but calm.",
+ "previous": 0.6296834945678711,
+ "link": 2343,
+ "similarity": 0.8185,
+ "note": "邻段对照，线索「but」。跨章 2343，共词 breeze, calm, nemo。",
+ "ask": "结合「billow」，观察者看不到什么？",
+ "interpretation": "作者坐在小艇船体延伸出的凸起处，迎风吸气，强调身体与环境的直接接触。此动作与前文“六点、阴云、平静海面”形成感官呼应，凸显孤独中的沉浸感。明示“我”在小艇上，猜测“投影”为船体结构延伸，但未说明该结构具体形态或为何选择此处坐姿。未解决“为何选择此位置而非船内”这一细节。",
+ "anchor": "Seated upon the projection formed by the hull of the pinnace, I inhale",
+ "offset": 202,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 197,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "六点、阴云、平静海面",
+  "投影",
+  "为何选择此位置而非船内"
+ ]
+}

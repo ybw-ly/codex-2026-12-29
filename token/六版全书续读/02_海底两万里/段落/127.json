@@ -1,0 +1,56 @@
+{
+ "id": 127,
+ "text": "“About 6,500; and, as in reality the atmospheric pressure is about 15 lbs. to the square inch, your 6,500 square inches bear at this moment a pressure of 97,500 lbs.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "29",
+   166
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "square",
+  "pressure",
+  "atmospheric",
+  "reality"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   166
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "“About 6,500; and, as in reality the atmospheric pressure is about 15 lbs.",
+ "contrast": " to the square inch, your 6,500 square inches bear at this moment a pressure of 97,500 lbs.”",
+ "previous": 0.2138565182685852,
+ "link": 580,
+ "similarity": 0.7221,
+ "note": "与上段关联较弱。跨章 580，共词 square, pressure, inch, bear。",
+ "ask": "结合「square」，观察者看不到什么？",
+ "interpretation": "该句指出人体表面积约为6500平方英寸，而大气压约15磅每平方英寸，由此推算当前承受压力约97500磅。此计算基于物理公式：压力=压强×面积，明确关联了两个数据点。但原文未说明该面积是否为裸露皮肤面积，亦未解释为何取此数值，存在未解答的测量依据问题。",
+ "anchor": "“About 6,500; and, as in reality the atmospheric pressure is about 15 ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 177,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

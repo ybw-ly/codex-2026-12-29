@@ -1,0 +1,55 @@
+{
+ "id": 1934,
+ "text": "“Everyone to his own,” answered the captain, looking fixedly at Ned Land.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "72",
+   73
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "fixedly",
+  "everyone",
+  "looking",
+  "answered"
+ ],
+ "spans": [
+  [
+   0,
+   73
+  ]
+ ],
+ "center": [
+  0,
+  73
+ ],
+ "quote": "“Everyone to his own,” answered the captain, looking fixedly at Ned Land.",
+ "contrast": "",
+ "previous": 0.3426695466041565,
+ "link": 1581,
+ "similarity": 0.7524,
+ "note": "与上段关联较弱。跨章 1581，共词 land。",
+ "ask": "结合「fixedly」，答复改变了先前哪项要求？",
+ "interpretation": "船长直视着内德·兰，说出“各人自便”，表明他承认并接受内德坚持己见的态度。此语既非劝说亦非妥协，而是对内德立场的确认，暗示船长尊重个体选择，但可能暗含无奈或默许。该短语与“凝视”形成动作与态度的呼应，强化了对话的张力。未解决的问题：船长是否真正认同内德的立场，还是仅在形式上给予尊重？",
+ "anchor": "“Everyone to his own,” answered the captain, looking fixedly at Ned La",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 133,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "各人自便",
+  "凝视"
+ ]
+}

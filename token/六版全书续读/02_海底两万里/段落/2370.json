@@ -1,0 +1,111 @@
+{
+ "id": 2370,
+ "text": "I dressed myself in strong sea clothing. I collected my notes, placing them carefully about me. My heart beat loudly. I could not check its pulsations. Certainly my trouble and agitation would have betrayed me to Captain Nemo’s eyes. What was he doing at this moment? I listened at the door of his room. I heard steps. Captain Nemo was there. He had not gone to rest. At every moment I expected to see him appear and ask me why I wished to fly. I was constantly on the alert. My imagination magnified everything. The impression became at last so poignant that I asked myself if it would not be better to go to the captain’s room, see him face to face, and brave him with look and gesture.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "18",
+   688
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "face",
+  "loudly",
+  "magnified",
+  "clothing"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ],
+  [
+   40,
+   95
+  ],
+  [
+   95,
+   117
+  ],
+  [
+   117,
+   151
+  ],
+  [
+   151,
+   233
+  ],
+  [
+   233,
+   267
+  ],
+  [
+   267,
+   303
+  ],
+  [
+   303,
+   318
+  ],
+  [
+   318,
+   342
+  ],
+  [
+   342,
+   367
+  ],
+  [
+   367,
+   444
+  ],
+  [
+   444,
+   475
+  ],
+  [
+   475,
+   512
+  ],
+  [
+   512,
+   688
+  ]
+ ],
+ "center": [
+  0,
+  40
+ ],
+ "quote": "I dressed myself in strong sea clothing.",
+ "contrast": " At every moment I expected to see him appear and ask me why I wished to fly.",
+ "previous": 0.8241962194442749,
+ "link": 1701,
+ "similarity": 0.8349,
+ "note": "延续上段，线索「why」。跨章 1701，共词 moment, room, agitation, beat。",
+ "ask": "结合「face」，动机来自自述还是旁观推断？",
+ "interpretation": "作者穿上了坚固的海装，暗示即将面对危险或需伪装身份，此行为强化了他准备应对未知风险的心理状态。与后文“心跳剧烈”“不敢窥探脉搏”形成对比，说明其外在镇定与内在焦虑并存。此着装也隐含对“被发现”的恐惧，与“我听见脚步声”“他未休息”呼应，暗示他正试图隐藏意图。但未说明为何“强海装”是唯一选择，是否因环境或角色设定？",
+ "anchor": "I dressed myself in strong sea clothing.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 260,
+  "total_tokens": 373,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "心跳剧烈",
+  "不敢窥探脉搏",
+  "被发现",
+  "我听见脚步声",
+  "他未休息",
+  "强海装"
+ ]
+}

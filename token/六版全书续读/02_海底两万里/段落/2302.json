@@ -1,0 +1,64 @@
+{
+ "id": 2302,
+ "text": "He did not answer. I left him and mounted the platform. Conseil and the Canadian were already there.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "5",
+   100
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "mounted",
+  "answer",
+  "already",
+  "left"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   55
+  ],
+  [
+   55,
+   100
+  ]
+ ],
+ "center": [
+  18,
+  55
+ ],
+ "quote": " I left him and mounted the platform.",
+ "contrast": " Conseil and the Canadian were already there.",
+ "previous": 0.505341112613678,
+ "link": 1550,
+ "similarity": 0.7272,
+ "note": "邻段对照。跨章 1550，共词 canadian。",
+ "ask": "结合「mounted」，行动改变了谁的处境？",
+ "interpretation": "“我离开他，登上平台”表明叙述者主动终止与对方的互动，随即采取行动。此句承接前文“他未作答”，暗示对方沉默或拒绝沟通，叙述者选择不纠缠，转而执行下一步。平台是行动场所，登台动作具象化任务启动。未说明为何登台，也未交代平台用途，留下“登台动机”这一未解细节。",
+ "anchor": "I left him and mounted the platform.",
+ "offset": 19,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 130,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我离开他，登上平台",
+  "他未作答",
+  "登台动机"
+ ]
+}

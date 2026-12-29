@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "cf7da4f21bbc076fe75777a363ca9e184a70785cd5de5f25dd0e57af7e4e7af6",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 720,
+        "height": 480,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 11_彩球",
+    "id": "made:2648b43bada2b6c2d62fa8131cb47df0",
+    "version": "0d8176c649a50d99"
+  },
+  "output": "forward.png",
+  "sha": "e4150d76d2a91d5dc34e593323c59ba39fa3eae020b903b02274f83eb6d196c8"
+}

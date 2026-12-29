@@ -1,0 +1,58 @@
+{
+ "id": 861,
+ "text": "“By this, that I found on the spot where was the last wreck.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "54",
+   61
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "wreck",
+  "spot",
+  "found",
+  "last"
+ ],
+ "spans": [
+  [
+   0,
+   61
+  ]
+ ],
+ "center": [
+  0,
+  61
+ ],
+ "quote": "“By this, that I found on the spot where was the last wreck.”",
+ "contrast": "",
+ "previous": 0.3580173850059509,
+ "link": 2293,
+ "similarity": 0.6464,
+ "note": "与上段关联较弱。跨章 2293，共词 wreck。",
+ "ask": "结合「wreck」，转变之前的必要条件是什么？",
+ "interpretation": "该句结构异常，属语法错误或翻译误植。“By this”通常表示“由此”或“凭借此物”，但此处与“that I found”搭配不通顺。若“this”指代某物，则“on the spot where was the last wreck”意为“在最后沉船的位置上我发现了它”，但“where was”语序错误，应为“where the last wreck was”。此句明示作者在某处发现残骸，但未说明“this”具体指代何物，亦未解释为何用“by this”结构，属未解语法歧义。",
+ "anchor": "“By this, that I found on the spot where was the last wreck.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 132,
+  "prompt_tokens": 132,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "由此",
+  "凭借此物",
+  "在最后沉船的位置上我发现了它",
+  "where the last wreck was",
+  "by this"
+ ]
+}

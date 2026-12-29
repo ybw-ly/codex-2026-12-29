@@ -1,0 +1,60 @@
+{
+ "id": 1047,
+ "text": "“Ah! the scoundrel!” cried Conseil; “I would rather he had broken my shoulder!”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "49",
+   79
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "shoulder",
+  "scoundrel",
+  "broken",
+  "cried"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   20,
+   79
+  ]
+ ],
+ "center": [
+  20,
+  79
+ ],
+ "quote": " cried Conseil; “I would rather he had broken my shoulder!”",
+ "contrast": " the scoundrel!”",
+ "previous": 0.4288758635520935,
+ "link": 979,
+ "similarity": 0.7814,
+ "note": "邻段对照。跨章 979，共词 conseil。",
+ "ask": "结合「shoulder」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil情绪激动地喊出这句话，表达他对某人行为的愤怒与不满。他宁愿对方伤及自己肩膀，也比对方继续伤害他人更可接受，暗示他更重视他人安全或自身尊严。此语与前文“scoundrel”形成情绪递进，强化谴责语气。但原文未说明“他”具体做了什么，也未交代Conseil为何如此极端，其心理动机尚不明确。",
+ "anchor": "cried Conseil; “I would rather he had broken my shoulder!”",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 138,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

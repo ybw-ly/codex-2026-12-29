@@ -1,0 +1,56 @@
+{
+ "id": 1193,
+ "text": "“With my companions?” I asked.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "41",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "companions",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“With my companions?”",
+ "contrast": " I asked.",
+ "previous": 0.45918458700180054,
+ "link": 2357,
+ "similarity": 0.7949,
+ "note": "邻段对照。跨章 2357，共词 asked。",
+ "ask": "结合「companions」，答复改变了先前哪项要求？",
+ "interpretation": "“With my companions?” 是角色在确认行动是否涉及同伴，体现其对团队协作或潜在风险的顾虑。该短语承接前文可能的提议或威胁，暗示对话中存在多方参与的情境。其语气带试探与谨慎，未明确是质疑还是邀请。原文未说明“同伴”具体指谁，也未交代是否所有同伴都知情或同意，此点尚待澄清。",
+ "anchor": "“With my companions?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 113,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "同伴"
+ ]
+}

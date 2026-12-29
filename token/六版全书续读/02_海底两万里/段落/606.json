@@ -1,0 +1,51 @@
+{
+ "id": 606,
+ "text": "“You are rich?”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "45",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "rich"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“You are rich?”",
+ "contrast": "",
+ "previous": 0.49298542737960815,
+ "link": 265,
+ "similarity": 0.6315,
+ "note": "邻段对照。跨章 265，向量相近，未命中共词。",
+ "ask": "结合「rich」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接疑问句，用于询问对方是否富有，语义上带有惊讶或验证的语气。其结构简洁，主语“you”与表语“rich”构成陈述性判断，疑问词“?”表明语用功能是寻求确认。此句未提供任何背景或上下文，仅明示一个经济状态的提问，但未说明提问者动机或被问者身份，故无法判断其背后的社会关系或意图。",
+ "anchor": "“You are rich?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 109,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "you"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 309,
+ "text": "He easily eluded me, and said—",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "13",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "eluded",
+  "easily"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "He easily eluded me, and said—",
+ "contrast": "",
+ "previous": 0.32370251417160034,
+ "link": 566,
+ "similarity": 0.6207,
+ "note": "与上段关联较弱。跨章 566，共词 eluded。",
+ "ask": "结合「eluded」，答复改变了先前哪项要求？",
+ "interpretation": "“他轻易地避开了我，接着说道——”表明说话者试图接近或捕捉对方未果，对方却从容应对并开口。此句暗示对方有预判或主动控制对话节奏，同时“easily”强调其回避的轻松程度，可能反映说话者处境被动。未解决的问题：为何对方选择此时开口？是否与前文未明示的动机或情境有关？",
+ "anchor": "He easily eluded me, and said—",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 119,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他轻易地避开了我，接着说道——"
+ ]
+}

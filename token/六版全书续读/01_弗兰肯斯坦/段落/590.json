@@ -1,0 +1,63 @@
+{
+ "id": 590,
+ "text": "The first part of this deposition did not in the least interest me; but when the mark of the fingers was mentioned, I remembered the murder of my brother, and felt myself extremely agitated; my limbs trembled, and a mist came over my eyes, which obliged me to lean on a chair for support. The magistrate observed me with a keen eye, and of course drew an unfavourable augury from my manner.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "4",
+   390
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "lean",
+  "keen",
+  "unfavourable",
+  "deposition"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   288
+  ],
+  [
+   288,
+   390
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The first part of this deposition did not in the least interest me; but when the mark of the fingers was mentioned, I remembered the murder of my brother, and felt myself extremely agitated; my limbs trembled, and a mist came over my eyes, which",
+ "contrast": " The magistrate observed me with a keen eye, and of course drew an unfavourable augury from my manner.",
+ "previous": 0.6299382448196411,
+ "link": 188,
+ "similarity": 0.7131,
+ "note": "邻段对照，线索「but」。跨章 188，共词 felt, eyes。",
+ "ask": "结合「lean」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示叙述者对证词前半部分毫无兴趣，暗示其注意力仅在后续关键内容上。此态度与后文“手指痕迹”触发其回忆兄弟之死形成对比，凸显其心理敏感性。法官观察其反应并推断其不利，说明叙述者情绪波动被外在解读。未解决的问题：为何叙述者对前半部分“毫无兴趣”，而手指痕迹却引发强烈反应？是否因前者无实质关联？",
+ "anchor": "The first part of this deposition did not in the least interest me; bu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 201,
+  "total_tokens": 301,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "手指痕迹",
+  "毫无兴趣"
+ ]
+}

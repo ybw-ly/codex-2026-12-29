@@ -1,0 +1,58 @@
+{
+ "id": 1754,
+ "text": "“In what direction is the Nautilus going?” I asked.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "12",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "direction",
+  "going",
+  "asked",
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ],
+  [
+   42,
+   51
+  ]
+ ],
+ "center": [
+  0,
+  42
+ ],
+ "quote": "“In what direction is the Nautilus going?”",
+ "contrast": " I asked.",
+ "previous": 0.40721240639686584,
+ "link": 824,
+ "similarity": 0.8438,
+ "note": "邻段对照。跨章 824，共词 asked, nautilus。",
+ "ask": "结合「direction」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是叙述者直接向尼摩船长提问，询问“鹦鹉螺号”的航向，体现其对航行目标的关切。该短语作为对话开端，暗示后续将展开关于航程或目的地的讨论。提问本身无修饰，语气中性，但结合上下文，可能隐含对未知或危险航程的担忧。未明确回答者是谁，也未说明为何此刻提问，是当前段落未解决的悬念。",
+ "anchor": "“In what direction is the Nautilus going?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 121,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

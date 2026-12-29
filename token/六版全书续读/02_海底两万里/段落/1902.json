@@ -1,0 +1,52 @@
+{
+ "id": 1902,
+ "text": "“Very nearly, Ned.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "40",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "nearly"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“Very nearly, Ned.”",
+ "contrast": "",
+ "previous": 0.4104769229888916,
+ "link": 2179,
+ "similarity": 0.7472,
+ "note": "邻段对照。跨章 2179，向量相近，未命中共词。",
+ "ask": "结合「nearly」，答复改变了先前哪项要求？",
+ "interpretation": "“Very nearly, Ned.” 是对前文某项判断或行动的修正性回应，暗示实际结果与预期接近但未完全吻合。说话者承认接近目标，但保留余地，可能隐含对Ned的提醒或对细节的修正。该短语与上下文中的具体数值或行动形成对比，凸显精确性要求。未解决的问题：说话者为何强调“very nearly”而非“exactly”，是否暗示存在未被察觉的偏差？",
+ "anchor": "“Very nearly, Ned.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 112,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "very nearly",
+  "exactly"
+ ]
+}

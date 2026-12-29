@@ -1,0 +1,21 @@
+{
+  "domain": "01_弗兰肯斯坦",
+  "project": "pbfc327fb5a0e4624",
+  "node": "nf8b97ccf78894939",
+  "rev": 4,
+  "trial": "解构室 · 01_弗兰肯斯坦",
+  "card": "item:9e79e08bffa32fcf1538a3f9ced0555d",
+  "asset": "made:44f7dbd92724f01c3ac85c32c0ba3f94",
+  "sha": "796d72275286f70454266790e19058d06c4978b0af1e96d576941132d9c42988",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

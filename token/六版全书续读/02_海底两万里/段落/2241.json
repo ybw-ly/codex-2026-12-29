@@ -1,0 +1,83 @@
+{
+ "id": 2241,
+ "text": "This current carried with it all kinds of living things. Argonauts, so common in the Mediterranean, were there in quantities. Of the gristly sort, the most remarkable were the turbot, whose slender tails form nearly the third part of the body, and that looked like large lozenges twenty-five feet long; also, small sharks a yard long, with large heads, short rounded muzzles, pointed teeth in several rows, and whose bodies seemed covered with scales. Among the bony fish I noticed some gray gobies, peculiar to these waters; black giltheads, whose iris shone like fire; sirenes a yard long, with large snouts thickly set with little teeth, that uttered little cries; blue coryphænes, in gold and silver; parrots, like the rainbows of the ocean, that could rival in color the most beautiful tropical birds; blennies with triangular heads; bluish rhombs destitute of scales; batrachoides covered with yellow transversal bands like a Greek τ; heaps of little gobies spotted with yellow; dipterodons with silvery heads and yellow tails; several specimens of salmon, mugilomores slender in shape, shining with a soft light that Lacépède consecrated to the service of his wife; and lastly, a beautiful fish, the American-knight, that, decorated with all the orders and ribbons, frequents the shores of this great nation, that esteems orders and ribbons so little.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "6",
+   1358
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "ribbons",
+  "slender",
+  "gobies",
+  "yellow"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   125
+  ],
+  [
+   125,
+   370
+  ],
+  [
+   370,
+   451
+  ],
+  [
+   451,
+   696
+  ],
+  [
+   696,
+   941
+  ],
+  [
+   941,
+   1186
+  ],
+  [
+   1186,
+   1358
+  ]
+ ],
+ "center": [
+  1186,
+  1358
+ ],
+ "quote": " beautiful fish, the American-knight, that, decorated with all the orders and ribbons, frequents the shores of this great nation, that esteems orders and ribbons so little.",
+ "contrast": " Argonauts, so common in the Mediterranean, were there in quantities.",
+ "previous": 0.6197744607925415,
+ "link": 1649,
+ "similarity": 0.8263,
+ "note": "邻段对照。跨章 1649，共词 heads, tails, yard, whose。",
+ "ask": "结合「ribbons」，观察者看不到什么？",
+ "interpretation": "该段描述海洋生物时，以“beautiful fish, the American-knight, that, decorated with all the orders and ribbons”收尾，明示其外形似披挂勋章，暗喻其“装饰性”特征。此句与前文“salmon”“gobies”等真实生物并列，但“American-knight”明显为拟人化修辞，非真实物种。其“orders and ribbons”与“esteems orders and ribbons so little”形成语义矛盾——若该国轻视勋章，为何用“装饰”形容鱼？原文未解释此矛盾，亦未说明“American-knight”是否为虚构或隐喻。",
+ "anchor": "beautiful fish, the American-knight, that, decorated with all the orde",
+ "offset": 1187,
+ "usage": {
+  "completion_tokens": 147,
+  "prompt_tokens": 432,
+  "total_tokens": 579,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "装饰性",
+  "装饰"
+ ]
+}

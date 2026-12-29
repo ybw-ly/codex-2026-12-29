@@ -1,0 +1,58 @@
+{
+ "id": 2375,
+ "text": "But ten was about to strike. The moment had come for me to leave my room and join my companions.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "23",
+   96
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "join",
+  "strike",
+  "leave",
+  "come"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   96
+  ]
+ ],
+ "center": [
+  28,
+  96
+ ],
+ "quote": " The moment had come for me to leave my room and join my companions.",
+ "contrast": "But ten was about to strike.",
+ "previous": 0.7105666995048523,
+ "link": 1701,
+ "similarity": 0.7223,
+ "note": "延续上段，线索「But」。跨章 1701，共词 join, moment, room。",
+ "ask": "结合「join」，行动改变了谁的处境？",
+ "interpretation": "该句表明主角即将行动，时间点为十点整，暗示此前已等待或准备良久。短语“the moment had come”强调时机成熟，具有仪式感，与“leave my room and join my companions”形成动作闭环，暗示社交或任务启动。未说明为何此刻必须行动，也未解释同伴在何处或为何等待，属明示动作但隐含动机未解。",
+ "anchor": "The moment had come for me to leave my room and join my companions.",
+ "offset": 29,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 137,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the moment had come"
+ ]
+}

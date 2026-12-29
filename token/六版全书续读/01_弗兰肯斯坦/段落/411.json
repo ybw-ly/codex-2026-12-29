@@ -1,0 +1,76 @@
+{
+ "id": 411,
+ "text": "“I endeavoured to crush these fears, and to fortify myself for the trial which in a few months I resolved to undergo; and sometimes I allowed my thoughts, unchecked by reason, to ramble in the fields of Paradise, and dared to fancy amiable and lovely creatures sympathising with my feelings, and cheering my gloom; their angelic countenances breathed smiles of consolation. But it was all a dream; no Eve soothed my sorrows, nor shared my thoughts; I was alone. I remembered Adam’s supplication to his Creator. But where was mine? He had abandoned me: and, in the bitterness of my heart, I cursed him.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "12",
+   601
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "unchecked",
+  "sympathising",
+  "cheering",
+  "shared"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   373
+  ],
+  [
+   373,
+   461
+  ],
+  [
+   461,
+   510
+  ],
+  [
+   510,
+   530
+  ],
+  [
+   530,
+   601
+  ]
+ ],
+ "center": [
+  461,
+  510
+ ],
+ "quote": " I remembered Adam’s supplication to his Creator.",
+ "contrast": " But it was all a dream; no Eve soothed my sorrows, nor shared my thoughts; I was alone.",
+ "previous": 0.648656964302063,
+ "link": 451,
+ "similarity": 0.7592,
+ "note": "邻段对照，线索「But」。跨章 451，共词 thoughts, soothed, feelings。",
+ "ask": "结合「unchecked」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示作者忆起《圣经》中亚当向造物主祈求的场景，借此对比自身处境——亚当尚有神明回应，而作者却无处求助。此联想强化其被遗弃的孤独感，与前文“无人安慰”形成情感闭环。但原文未解释作者为何选择“亚当”而非其他先祖或神话人物，亦未说明“祈求”是否暗示其曾尝试沟通神明，这构成未解细节。",
+ "anchor": "I remembered Adam’s supplication to his Creator.",
+ "offset": 462,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 247,
+  "total_tokens": 353,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无人安慰",
+  "亚当",
+  "祈求"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": 2287,
+ "text": "Was Captain Nemo going to land on the British Isles? No. To my great surprise he made for the south, once more coming back toward European seas. In rounding the Emerald Isle, for one instant I caught sight of Cape Clear, and the light which guides the thousands of vessels leaving Glasgow or Liverpool. An important question then arose in my mind. Did the Nautilus dare entangle itself in the Mauch? Ned Land, who had reappeared since we had been nearing land, did not cease to question me. How could I answer? Captain Nemo remained invisible. After having shown the Canadian a glimpse of American shores, was he going to show me the coast of France?",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "9",
+   650
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "guides",
+  "glasgow",
+  "mauch",
+  "cease"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   56
+  ],
+  [
+   56,
+   144
+  ],
+  [
+   144,
+   302
+  ],
+  [
+   302,
+   347
+  ],
+  [
+   347,
+   399
+  ],
+  [
+   399,
+   490
+  ],
+  [
+   490,
+   510
+  ],
+  [
+   510,
+   543
+  ],
+  [
+   543,
+   650
+  ]
+ ],
+ "center": [
+  0,
+  52
+ ],
+ "quote": "Was Captain Nemo going to land on the British Isles?",
+ "contrast": " To my great surprise he made for the south, once more coming back toward European seas.",
+ "previous": 0.646405816078186,
+ "link": 1382,
+ "similarity": 0.8457,
+ "note": "邻段对照。跨章 1382，共词 going, land, sight, nemo。",
+ "ask": "结合「guides」，行动改变了谁的处境？",
+ "interpretation": "该短语是作者对尼摩船长航向的直接疑问，明确指出其是否计划登陆英国群岛。后文随即否定此设想，转述船长实际向南航行，回归欧洲海域。此疑问推动下文对“马奇”（Mauch）海域风险的思考，也引出尼德·兰对船长意图的质疑。但作者未解释为何尼摩船长如此回避英国海岸，也未说明其“向南”是否为战略规避或心理动机，此点原文未解。",
+ "anchor": "Was Captain Nemo going to land on the British Isles?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 250,
+  "total_tokens": 365,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "马奇",
+  "向南"
+ ]
+}

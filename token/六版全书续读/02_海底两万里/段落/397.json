@@ -1,0 +1,56 @@
+{
+ "id": 397,
+ "text": "“Only, Mr. Aronnax, I have no idea what o’clock it is, unless it is dinner-time.”",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "16",
+   81
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "unless",
+  "dinner",
+  "idea",
+  "clock"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   81
+  ]
+ ],
+ "center": [
+  10,
+  81
+ ],
+ "quote": " Aronnax, I have no idea what o’clock it is, unless it is dinner-time.”",
+ "contrast": "“Only, Mr.",
+ "previous": 0.4997813105583191,
+ "link": 126,
+ "similarity": 0.7747,
+ "note": "邻段对照，线索「unless」。跨章 126，共词 idea, aronnax。",
+ "ask": "结合「unless」，答复改变了先前哪项要求？",
+ "interpretation": "Aronnax被提醒时间不明，仅推测可能为晚餐时分，暗示环境封闭或通讯中断，导致无法确认实际时辰。此语境下，“unless it is dinner-time”是唯一可推断的时间锚点，体现角色对时间的无力掌控。但原文未说明为何仅晚餐时间可被排除其他可能性，也未解释为何不依赖其他参照物，如日光或仪器。",
+ "anchor": "Aronnax, I have no idea what o’clock it is, unless it is dinner-time.”",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 148,
+  "total_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

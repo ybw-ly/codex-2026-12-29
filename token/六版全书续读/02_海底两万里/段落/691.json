@@ -1,0 +1,51 @@
+{
+ "id": 691,
+ "text": "“But, captain, believe me——”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "44",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "believe"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“But, captain, believe me——”",
+ "contrast": "",
+ "previous": 0.4841969609260559,
+ "link": 1020,
+ "similarity": 0.8623,
+ "note": "邻段对照，线索「But」。跨章 1020，向量相近，未命中共词。",
+ "ask": "结合「believe」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语为角色对船长的直接呼语，语气急切且带恳求，暗示说话者正试图说服或阻止船长采取某项行动。其结构中“but”表转折，预示后文将反驳前文情境或指令；“believe me”则强化信任诉求，表明说话者认为自身立场或信息至关重要。此短语未完成，暗示后续内容将揭示关键转折或危机。原文未说明说话者身份或船长当前所处情境，故其动机与背景尚不明确。",
+ "anchor": "“But, captain, believe me——”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 116,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "but"
+ ]
+}

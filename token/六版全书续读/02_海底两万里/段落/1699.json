@@ -1,0 +1,68 @@
+{
+ "id": 1699,
+ "text": "As to Captain Nemo, I asked myself what he would think of our escape; what trouble, what wrong it might cause him, and what he might do in case of its discovery or failure. Certainly I had no cause to complain of him; on the contrary, never was hospitality freer than his. In leaving him I could not be taxed with ingratitude. No oath bound us to him. It was on the strength of circumstances he relied, and not upon our word, to fix us forever.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "23",
+   444
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "cause",
+  "relied",
+  "hospitality",
+  "wrong"
+ ],
+ "spans": [
+  [
+   0,
+   172
+  ],
+  [
+   172,
+   272
+  ],
+  [
+   272,
+   326
+  ],
+  [
+   326,
+   351
+  ],
+  [
+   351,
+   444
+  ]
+ ],
+ "center": [
+  0,
+  172
+ ],
+ "quote": "As to Captain Nemo, I asked myself what he would think of our escape; what trouble, what wrong it might cause him, and what he might do in case of its discovery or failure.",
+ "contrast": " No oath bound us to him.",
+ "previous": 0.5208937525749207,
+ "link": 1564,
+ "similarity": 0.7724,
+ "note": "邻段对照。跨章 1564，共词 nemo。",
+ "ask": "结合「cause」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在思考逃亡后尼莫船长可能的反应，此句表明他正评估自身行为对尼莫的潜在影响。该短语引出后续对尼莫宽容与无约束关系的反思，暗示逃亡非契约义务，而是基于情境的临时依附。但未明确尼莫是否知晓逃亡计划，亦未说明尼莫是否可能追捕或报复，此点原文未解答。",
+ "anchor": "As to Captain Nemo, I asked myself what he would think of our escape; ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 220,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

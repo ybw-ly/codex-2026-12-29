@@ -1,0 +1,76 @@
+{
+ "id": 1226,
+ "text": "As he was taking observations with the sextant, one of the sailors of the Nautilus (the strong man who had accompanied us on our first submarine excursion to the island of Crespo) came to clean the glasses of the lantern. I examined the fittings of the apparatus, the strength of which was increased a hundredfold by lenticular rings, placed similar to those in a lighthouse, and which projected their brilliance in a horizontal plane. The electric lamp was combined in such a way as to give its most powerful light. Indeed it was produced in vacuo, which insured both its steadiness and its intensity. This vacuum economized the graphite points, between which the luminous arc was developed—an important point of economy for Captain Nemo, who could not easily have replaced them, and under these conditions their waste was imperceptible. When the Nautilus was ready to continue its submarine journey, I went down to the saloon. The panels were closed and the course marked direct west.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "9",
+   986
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "fittings",
+  "insured",
+  "economy",
+  "clean"
+ ],
+ "spans": [
+  [
+   0,
+   221
+  ],
+  [
+   221,
+   435
+  ],
+  [
+   435,
+   516
+  ],
+  [
+   516,
+   602
+  ],
+  [
+   602,
+   838
+  ],
+  [
+   838,
+   928
+  ],
+  [
+   928,
+   986
+  ]
+ ],
+ "center": [
+  0,
+  221
+ ],
+ "quote": "As he was taking observations with the sextant, one of the sailors of the Nautilus (the strong man who had accompanied us on our first submarine excursion to the island of Crespo) came to clean the glasses of the lantern.",
+ "contrast": " The panels were closed and the course marked direct west.",
+ "previous": 0.6410661935806274,
+ "link": 1972,
+ "similarity": 0.8137,
+ "note": "邻段对照。跨章 1972，共词 panels, apparatus, powerful, saloon。",
+ "ask": "结合「fittings」，转变之前的必要条件是什么？",
+ "interpretation": "当他在用六分仪观测时，一名水手（此前陪同我们首次潜入克雷斯波岛的壮汉）前来擦拭灯罩。此细节暗示观测与照明设备并行运作，水手的介入表明灯组维护需在观测期间同步进行。该水手身份被明确提及，但其行为未影响观测本身，说明任务可并行。未说明为何此时需清洁灯罩，或是否与灯组真空特性相关。",
+ "anchor": "As he was taking observations with the sextant, one of the sailors of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 316,
+  "total_tokens": 415,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

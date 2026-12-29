@@ -1,0 +1,52 @@
+{
+ "id": 1054,
+ "text": "“Very grave ones; the natives are surrounding us in their canoes, and in a few minutes we shall certainly be attacked by many hundreds of savages.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "56",
+   147
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "surrounding",
+  "canoes",
+  "ones",
+  "attacked"
+ ],
+ "spans": [
+  [
+   0,
+   147
+  ]
+ ],
+ "center": [
+  0,
+  147
+ ],
+ "quote": "“Very grave ones; the natives are surrounding us in their canoes, and in a few minutes we shall certainly be attacked by many hundreds of savages.”",
+ "contrast": "",
+ "previous": 0.33911406993865967,
+ "link": 2319,
+ "similarity": 0.65,
+ "note": "与上段关联较弱。跨章 2319，共词 attacked。",
+ "ask": "结合「surrounding」，行动改变了谁的处境？",
+ "interpretation": "“Very grave ones”指当前处境极度危险，因原住民已乘独木舟包围船只，暗示敌意已具规模。此短语与“in their canoes”形成空间压迫感，凸显人数之众与攻击迫近。明示敌方行动在即，但未说明为何原住民选择水路包围，亦未交代己方是否有防御准备，此为原文未解之关键。",
+ "anchor": "“Very grave ones; the natives are surrounding us in their canoes, and ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 149,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,75 @@
+{
+ "id": 936,
+ "text": "“Ned! Ned! What are you saying? You, a man-eater? I should not feel safe with you, especially as I share your cabin. I might perhaps wake one day to find myself half-devoured.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "19",
+   176
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "safe",
+  "wake",
+  "devoured",
+  "eater"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   10,
+   31
+  ],
+  [
+   31,
+   49
+  ],
+  [
+   49,
+   116
+  ],
+  [
+   116,
+   176
+  ]
+ ],
+ "center": [
+  31,
+  49
+ ],
+ "quote": " You, a man-eater?",
+ "contrast": "“Ned!",
+ "previous": 0.6618140339851379,
+ "link": 1267,
+ "similarity": 0.7719,
+ "note": "延续上段。跨章 1267，共词 perhaps。",
+ "ask": "结合「safe」，动机来自自述还是旁观推断？",
+ "interpretation": "“你，一个吃人的家伙？”这一句是说话者对Ned的强烈质疑，通过反问语气表达震惊与不信任。短语“a man-eater”直接指控Ned有食人倾向，与后文“我可能某天醒来发现自己被半吃掉”形成因果关联，暗示恐惧源于此指控。明示的是指控与共处风险，但未解决的问题是：为何说话者仅凭此指控就认定Ned有食人行为？是否另有证据？",
+ "anchor": "You, a man-eater?",
+ "offset": 32,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 153,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你，一个吃人的家伙？",
+  "我可能某天醒来发现自己被半吃掉"
+ ]
+}

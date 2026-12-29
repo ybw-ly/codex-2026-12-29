@@ -1,0 +1,56 @@
+{
+ "id": 1585,
+ "text": "Est in Carpathio Neptuni gurgite vates, Cæruleus Proteus,",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "54",
+   57
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "proteus",
+  "carpathio",
+  "neptuni",
+  "gurgite"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ]
+ ],
+ "center": [
+  0,
+  57
+ ],
+ "quote": "Est in Carpathio Neptuni gurgite vates, Cæruleus Proteus,",
+ "contrast": "",
+ "previous": 0.5505565404891968,
+ "link": 1833,
+ "similarity": 0.4856,
+ "note": "邻段对照。跨章 1833，向量相近，未命中共词。",
+ "ask": "结合「proteus」，行动改变了谁的处境？",
+ "interpretation": "该短语为拉丁文，意为“在喀尔巴阡山脉的海神之渊，有预言家，即蓝色的普罗透斯”。其中“Carpathio”指喀尔巴阡山脉，“Neptuni gurgite”喻海神之渊，“vates”为预言家，“Cæruleus Proteus”指蓝色的普罗透斯——神话中变幻莫测的海神。此句以神话意象构建地理与神性的融合，暗示该地具有神秘预言力量。但原文未说明“蓝色”如何与“普罗透斯”关联，亦未解释为何喀尔巴阡山脉被赋予海神之渊的意象。",
+ "anchor": "Est in Carpathio Neptuni gurgite vates, Cæruleus Proteus,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 150,
+  "prompt_tokens": 142,
+  "total_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在喀尔巴阡山脉的海神之渊，有预言家，即蓝色的普罗透斯",
+  "蓝色",
+  "普罗透斯"
+ ]
+}

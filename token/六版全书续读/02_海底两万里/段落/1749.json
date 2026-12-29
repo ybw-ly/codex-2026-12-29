@@ -1,0 +1,50 @@
+{
+ "id": 1749,
+ "text": "“Yes, Ned, he had business at his banker’s.”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "7",
+   44
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "banker",
+  "business"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ]
+ ],
+ "center": [
+  0,
+  44
+ ],
+ "quote": "“Yes, Ned, he had business at his banker’s.”",
+ "contrast": "",
+ "previous": 0.4093586802482605,
+ "link": 1616,
+ "similarity": 0.6936,
+ "note": "邻段对照。跨章 1616，向量相近，未命中共词。",
+ "ask": "结合「banker」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是对话中的一句回应，确认了Ned所提及的某人确有前往银行的正当理由。短语“had business at his banker’s”表明该人有明确事务需处理，暗示其行为非偶然或可疑。此句未解释为何Ned提出此问题，也未说明该人是否已离开或银行具体事务内容，因此无法判断其行为是否正当或是否与后续情节相关。",
+ "anchor": "“Yes, Ned, he had business at his banker’s.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 124,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

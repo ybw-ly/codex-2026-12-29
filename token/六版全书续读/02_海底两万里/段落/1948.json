@@ -1,0 +1,58 @@
+{
+ "id": 1948,
+ "text": "“Further to the south?” I asked, looking at the captain.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "13",
+   56
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "further",
+  "looking",
+  "south",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   56
+  ]
+ ],
+ "center": [
+  23,
+  56
+ ],
+ "quote": " I asked, looking at the captain.",
+ "contrast": "“Further to the south?”",
+ "previous": 0.5077120065689087,
+ "link": 1486,
+ "similarity": 0.7523,
+ "note": "邻段对照。跨章 1486，共词 asked。",
+ "ask": "结合「further」，答复改变了先前哪项要求？",
+ "interpretation": "“我问”，表明说话者主动发问，动作“looking at the captain”说明提问时视线聚焦对方，暗示对话对象是决策者或信息提供者。此短语将动作与言语结合，强化现场互动感。未说明提问内容是否已知或是否需确认，也未交代对方反应，故无法判断对话是否达成共识。",
+ "anchor": "I asked, looking at the captain.",
+ "offset": 24,
+ "usage": {
+  "completion_tokens": 77,
+  "prompt_tokens": 122,
+  "total_tokens": 199,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我问"
+ ]
+}

@@ -1,0 +1,777 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 2321",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 44 章 · 2321 “Do you wish to ",
+     "e": "“Fool!” exclaimed the captain. “Do you wish to be pierced by the spur of the Nautilus before it is hurled at this vessel?”",
+     "loc": "第 44 章 · 2321 · 先定位原文再独立生成",
+     "n": "船长警告对方，若不回避，将被鹦鹉螺号的尖刺刺穿。此语暗示攻击即将发生，尖刺是武器，而“在被掷向敌船前”表明攻击尚未执行，尚有时间反应。该短语强调紧迫性与后果严重性，但未说明尖刺如何被“掷出”，也未交代对方是否真有时间躲避。原文未解释“掷出”机制或防御可行性。",
+     "role": "原文",
+     "match": "“Do you wish to be pierced by the spur of the Nautilus before it is hu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在被掷向敌船前 / 掷出 / 掷出"
+    },
+    {
+     "t": "第 44 章 · 2322 Captain Nemo was",
+     "e": "Captain Nemo was terrible to hear; he was still more terrible to see. His face was deadly pale, with a spasm at his heart. For an instant it must have ceased to beat. His pupils were fearfully contracted. He did not speak, he roared, as, with his body thrown forward, he wrung the Canadian’s shoulders. Then, leaving him, and turning to the ship of war, whose shot was still raining around him, he exclaimed, with a powerful voice, “Ah, ship of an accursed nation, you know who I am! I do not want your colors to know you by. Look and I will show you mine!”",
+     "loc": "第 44 章 · 2322 · 先定位原文再独立生成",
+     "n": "该短语强调尼莫船长的威慑力不仅体现在声音上，更在视觉上令人恐惧。他面色惨白、瞳孔收缩、心脏似停跳，这些生理细节强化了“更可怕”的视觉冲击。他咆哮而非言语，以肢体动作和怒吼展示力量，与后文“展示旗帜”形成动作与姿态的递进。未解决的问题：为何他选择“展示旗帜”而非直接攻击？是否暗示其身份认同或复仇动机？",
+     "role": "原文",
+     "match": "Captain Nemo was terrible to hear; he was still more terrible to see.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　更可怕 / 展示旗帜 / 展示旗帜"
+    },
+    {
+     "t": "第 44 章 · 2323 And on the forep",
+     "e": "And on the forepart of the platform Captain Nemo unfurled a black flag, similar to the one he had placed at the South Pole. At that moment a shot struck the shell of the Nautilus obliquely, without piercing it; and, rebounding near the captain, was lost in the sea. He shrugged his shoulders; and addressing me, said shortly, “Go down, you and your companions, go down!”",
+     "loc": "第 44 章 · 2323 · 先定位原文再独立生成",
+     "n": "船长尼摩在平台前部升起一面黑旗，与他在南极插下的旗帜相同，这一举动具有象征性，暗示其对过往事件的纪念或对某种立场的宣告。黑旗未被击落，且伴随炮击未伤船体，显示其象征意义大于实际军事意图。尼摩随后命令众人下潜，暗示此旗升起后即触发某种行动或危机。但原文未说明该旗帜为何在此刻升起，亦未解释其与炮击之间的因果关系。",
+     "role": "原文",
+     "match": "And on the forepart of the platform Captain Nemo unfurled a black flag",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2324 “Sir,” I exclaim",
+     "e": "“Sir,” I exclaimed, “are you going to attack this vessel?”",
+     "loc": "第 44 章 · 2324 · 先定位原文再独立生成",
+     "n": "这句话是说话者突然质问对方是否将发动攻击，语气急促且带有质疑，表明其对当前局势的紧张感知。短语“are you going to attack this vessel?”直指军事行动意图，与前文“Sir,”的称呼形成正式与突发的对比，暗示说话者可能处于指挥或对抗情境中。但原文未说明对方身份或舰船背景，无法判断其是否真有攻击意图，亦未交代为何说话者如此反应。",
+     "role": "原文",
+     "match": "“Sir,” I exclaimed, “are you going to attack this vessel?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2325 “Sir, I am going",
+     "e": "“Sir, I am going to sink it.”",
+     "loc": "第 44 章 · 2325 · 先定位原文再独立生成",
+     "n": "这句话是操作者在执行沉船指令前的宣告，表明即将采取破坏性行动。其中“sink it”指沉没目标物，结合“Sir”体现对上级的汇报或确认。该短语与上下文中的操作权限、执行流程直接关联，暗示行动已获授权或即将启动。未明确说明“它”具体为何物，也未交代沉没原因或后续步骤，是原文未解决的核心疑问。",
+     "role": "原文",
+     "match": "“Sir, I am going to sink it.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2326 “You will not do",
+     "e": "“You will not do that?”",
+     "loc": "第 44 章 · 2326 · 先定位原文再独立生成",
+     "n": "该短语为直接引语，表达说话者对对方即将采取某种行为的强烈反对或惊讶。其语气带有质问与否定，暗示说话者认为对方的行为不可接受或出乎意料。短语结构为将来时否定疑问句，常用于阻止或质疑即将发生的动作。未说明说话者身份或对方具体行为，故无法判断语境中的权力关系或动机。未解决的问题：为何说话者如此强烈反对？是否涉及道德、利益或情感因素？",
+     "role": "原文",
+     "match": "“You will not do that?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2327 The attack has b",
+     "e": "“I shall do it,” he replied coldly. “And I advise you not to judge me, sir. Fate has shown you what you ought not to have seen. The attack has begun; go down.”",
+     "loc": "第 44 章 · 2327 · 先定位原文再独立生成",
+     "n": "“the attack has begun; go down”是角色在确认敌方已发动攻击后，下达的决绝指令，暗示己方已无退路。此语与前文“fate has shown you what you ought not to have seen”形成因果：命运揭示了不该见之物，故必须迎战。但未说明“go down”是主动投降还是被迫牺牲，原文未明确其意图或后果。",
+     "role": "原文",
+     "match": "The attack has begun; go down.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the attack has begun; go down / fate has shown you what you ought not to have seen"
+    },
+    {
+     "t": "第 44 章 · 2328 “What is this ve",
+     "e": "“What is this vessel?”",
+     "loc": "第 44 章 · 2328 · 先定位原文再独立生成",
+     "n": "该短语为直接提问，用于确认某器物身份或功能，暗示观察者对眼前器物缺乏认知。其语境中未提供器物描述或背景，仅以疑问形式触发认知需求。此问句与后续可能的解释或展示形成互动，但原文未说明提问者身份、器物状态或回应方式，亦未揭示提问目的是否出于好奇、学术或文化意图。核心问题：提问者为何在此时提出此问？",
+     "role": "原文",
+     "match": "“What is this vessel?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2329 “You do not know",
+     "e": "“You do not know? Very well! So much the better! Its nationality to you, at least, will be a secret. Go down!”",
+     "loc": "第 44 章 · 2329 · 先定位原文再独立生成",
+     "n": "“你不知道？”这一短语是说话者确认对方缺乏关键信息的直接质问，带有轻微的讽刺与掌控感。它紧接在对方“不知道”的沉默后，暗示说话者掌握着对方未知的“国籍”秘密，从而强化了权力不对等。此语句与“Go down!”形成因果链条：因对方不知，故无需隐瞒，可直接命令其行动。未解问题：说话者为何强调“至少对你保密”，暗示其对“国籍”信息的掌握范围更广？",
+     "role": "原文",
+     "match": "“You do not know?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你不知道？ / 不知道 / 国籍 / 至少对你保密 / 国籍"
+    },
+    {
+     "t": "第 44 章 · 2330 About fifteen of",
+     "e": "We could but obey. About fifteen of the sailors surrounded the captain, looking with implacable hatred at the vessel nearing them. One could feel that the same desire of vengeance animated every soul. I went down at the moment another projectile struck the Nautilus, and I heard the captain exclaim:",
+     "loc": "第 44 章 · 2330 · 先定位原文再独立生成",
+     "n": "约十五名水手围住船长，目光中充满不可调和的仇恨，直视逼近的船只。此场景暗示水手们集体怀有复仇动机，与前文“我们只能服从”形成张力，凸显压抑的集体情绪。围堵动作与凝视姿态强化了胁迫氛围。但原文未说明水手为何仇恨该船，亦未交代船长是否知情或如何应对，此矛盾尚未解决。",
+     "role": "原文",
+     "match": "About fifteen of the sailors surrounded the captain, looking with impl",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们只能服从"
+    },
+    {
+     "t": "第 44 章 · 2331 And then, you wi",
+     "e": "“Strike, mad vessel! Shower your useless shot! And then, you will not escape the spur of the Nautilus. But it is not here that you shall perish! I would not have your ruins mingle with those of the Avenger!”",
+     "loc": "第 44 章 · 2331 · 先定位原文再独立生成",
+     "n": "这句话明确宣告潜艇“鹦鹉螺号”即将发动致命攻击，强调其武器的不可逃避性。“spur”在此处为比喻，指代其尖锐、迅疾的攻击手段，暗示攻击将如刺击般精准而致命。前文“Strike, mad vessel!”与后文“you will not escape”形成递进，强化威胁语气。但原文未说明“spur”具体指何种武器或攻击方式，亦未解释为何“不在此处毁灭”，留下技术与战术意图的未解之问。",
+     "role": "原文",
+     "match": "And then, you will not escape the spur of the Nautilus.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 不在此处毁灭"
+    },
+    {
+     "t": "第 44 章 · 2332 But the pursuit ",
+     "e": "I reached my room. The captain and his second had remained on the platform. The screw was set in motion, and the Nautilus, moving with speed, was soon beyond the reach of the ship’s guns. But the pursuit continued, and Captain Nemo contented himself with keeping his distance.",
+     "loc": "第 44 章 · 2332 · 先定位原文再独立生成",
+     "n": "尽管追击仍在继续，尼莫船长选择保持距离，未主动攻击或缩短距离，表明他有意控制局势而非急于决战。此行为暗示其战术保守或有其他目的，如避免暴露弱点或等待时机。但原文未说明他为何不反击，也未解释其“保持距离”的具体战略意图，这一动机仍属未解之谜。",
+     "role": "原文",
+     "match": "But the pursuit continued, and Captain Nemo contented himself with kee",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　保持距离"
+    },
+    {
+     "t": "第 44 章 · 2333 About four in th",
+     "e": "About four in the afternoon, being no longer able to contain my impatience, I went to the central staircase. The panel was open, and I ventured on to the platform. The captain was still walking up and down with an agitated step. He was looking at the ship, which was five or six miles to leeward.",
+     "loc": "第 44 章 · 2333 · 先定位原文再独立生成",
+     "n": "下午四点左右，我因无法再压抑焦躁情绪而前往中央楼梯。此时船长仍在甲板上踱步，神情焦躁，目光投向五到六海里外的船只。此句明示“我”因等待而焦躁，与船长的焦虑形成情绪呼应，暗示两人皆因等待结果而紧张。未解问题：为何“我”如此急切？是否与船长所关注的船只有关？",
+     "role": "原文",
+     "match": "About four in the afternoon, being no longer able to contain my impati",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2334 He was going rou",
+     "e": "He was going round it like a wild beast, and drawing it eastward, he allowed them to pursue. But he did not attack. Perhaps he still hesitated? I wished to mediate once more. But I had scarcely spoken, when Captain Nemo imposed silence, saying:",
+     "loc": "第 44 章 · 2334 · 先定位原文再独立生成",
+     "n": "他绕行如野兽般，同时将目标向东牵引，却未发起攻击，显出犹豫或克制。此动作与“允许追击者跟随”形成张力：既主动操控局势，又保留主动权。他未攻击的动机未明，是战术考量还是心理迟疑？原文未解释他为何不反击，也未说明“我”再次调解的时机是否恰当。",
+     "role": "原文",
+     "match": "He was going round it like a wild beast, and drawing it eastward, he a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　允许追击者跟随"
+    },
+    {
+     "t": "第 44 章 · 2335 “I am the law, a",
+     "e": "“I am the law, and I am the judge! I am the oppressed, and there is the oppressor! Through him I have lost all that I loved, cherished, and venerated—country, wife, children, father, and mother. I saw all perish! All that I hate is there! Say no more!”",
+     "loc": "第 44 章 · 2335 · 先定位原文再独立生成",
+     "n": "该短语表明说话者将自身等同于法律与审判者，强调其权威性与裁决权。结合后文“我就是被压迫者”，暗示其身份双重性：既是执行正义者，也是受害者。此宣言与“我失去一切”形成张力，暗示法律在此情境中已失效或被扭曲。未解决的问题：为何说话者同时是法律与受害者？其“法官”身份是否合法？",
+     "role": "原文",
+     "match": "“I am the law, and I am the judge!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我就是被压迫者 / 我失去一切 / 法官"
+    },
+    {
+     "t": "第 44 章 · 2336 I cast a last lo",
+     "e": "I cast a last look at the man-of-war, which was putting on steam, and rejoined Ned and Conseil.",
+     "loc": "第 44 章 · 2336 · 先定位原文再独立生成",
+     "n": "作者用“cast a last look”表明主角正告别即将启程的军舰，暗示其即将离开或任务即将开始。“which was putting on steam”说明军舰正在准备航行，蒸汽动力正被激活，这是当时军舰启动的典型方式。此句连接了主角的观察动作与军舰的物理状态，暗示时间紧迫、行动即将展开。但原文未说明主角为何“最后看一眼”，也未交代其后续行动是否与军舰启航相关。",
+     "role": "原文",
+     "match": "I cast a last look at the man-of-war, which was putting on steam, and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最后看一眼"
+    },
+    {
+     "t": "第 44 章 · 2337 “We will fly!”",
+     "e": "“We will fly!” I exclaimed.",
+     "loc": "第 44 章 · 2337 · 先定位原文再独立生成",
+     "n": "“我们将会飞！”是说话者在某一时刻的激昂宣告，表明其对即将发生之事充满信心或幻想。此短语作为情绪爆发点，可能预示技术突破、心理转变或象征性突破。它与前文情境形成对比，暗示此前状态受限，而此刻宣告象征转折。但原文未说明“飞”是物理行为还是隐喻，也未交代其触发原因，使“飞”的具体含义仍存疑。",
+     "role": "原文",
+     "match": "“We will fly!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们将会飞！"
+    },
+    {
+     "t": "第 44 章 · 2338 “What is this ve",
+     "e": "“Good!” said Ned. “What is this vessel?”",
+     "loc": "第 44 章 · 2338 · 先定位原文再独立生成",
+     "n": "“what is this vessel?”是Ned对眼前器物的直接质询，体现其观察力与求知欲。该句承接前文“Good!”的肯定反应，暗示器物具有特殊价值或功能。此问句结构简单，却隐含对器物属性、用途或来源的探究意图。原文未交代该器物具体为何物，亦未说明Ned为何如此关注，故其背后动机与器物真实身份仍属未解之谜。",
+     "role": "原文",
+     "match": "“What is this vessel?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what is this vessel?"
+    },
+    {
+     "t": "第 44 章 · 2339 In any case, it ",
+     "e": "“I do not know; but whatever it is, it will be sunk before night. In any case, it is better to perish with it, than be made accomplices in a retaliation, the justice of which we cannot judge.”",
+     "loc": "第 44 章 · 2339 · 先定位原文再独立生成",
+     "n": "该短语表达一种决绝的牺牲态度：即便未知危险何在，也宁愿与之同归于尽，也不愿沦为报复行为的共犯。其核心逻辑是，若报复之正义存疑，则参与其中即等于背负道德污点。此判断与前文“沉没前夜”形成时间紧迫感，强化选择的极端性。未解问题：为何“我们无法判断其正义”？原文未说明判断依据或道德标准。",
+     "role": "原文",
+     "match": "In any case, it is better to perish with it, than be made accomplices ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　沉没前夜 / 我们无法判断其正义"
+    },
+    {
+     "t": "第 44 章 · 2340 “That is my opin",
+     "e": "“That is my opinion too,” said Ned Land coolly. “Let us wait for night.”",
+     "loc": "第 44 章 · 2340 · 先定位原文再独立生成",
+     "n": "这句话是尼德·兰对前文观点的认同，语气冷静，表明他虽未主动发言，但立场明确。他用“too”承接他人意见，强化共识；“coolly”暗示他不急于行动，可能隐含保留或策略性等待。此句与后文“Let us wait for night”形成行动建议的衔接，显示他将意见转化为具体计划。未解决的问题：他为何如此冷静？是否因对当前处境有深层判断？",
+     "role": "原文",
+     "match": "“That is my opinion too,” said Ned Land coolly.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2341 Several times I ",
+     "e": "Night arrived. Deep silence reigned on board. The compass showed that the Nautilus had not altered its course. It was on the surface, rolling slightly. My companions and I resolved to fly when the vessel should be near enough either to hear us or to see us; for the moon, which would be full in two or three days, shone brightly. Once on board the ship, if we could not prevent the blow which threatened it, we could, at least we would, do all that circumstances would allow. Several times I thought the Nautilus was preparing for attack; but Captain Nemo contented himself with allowing his adversary to approach, and then fled once more before it.",
+     "loc": "第 44 章 · 2341 · 先定位原文再独立生成",
+     "n": "作者多次感知到鹦鹉螺号似在蓄势攻击，但尼莫船长始终未采取主动，反而退避。这种“准备攻击却未发动”的行为，暗示船长有策略性克制，可能为后续行动保留空间。但原文未解释尼莫为何不直接反击，也未说明其退避是否出于战术考量或心理因素，这一动机仍属未解之谜。",
+     "role": "原文",
+     "match": "Several times I thought the Nautilus was preparing for attack; but Cap",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　准备攻击却未发动"
+    },
+    {
+     "t": "第 44 章 · 2342 According to my ",
+     "e": "Part of the night passed without any incident. We watched the opportunity for action. We spoke little, for we were too much moved. Ned Land would have thrown himself into the sea, but I forced him to wait. According to my idea, the Nautilus would attack the ship at her water-line, and then it would not only be possible, but easy to fly.",
+     "loc": "第 44 章 · 2342 · 先定位原文再独立生成",
+     "n": "根据我的设想，鹦鹉螺号将从水线高度发起攻击，这样不仅可行，而且容易实现。这一策略依赖于潜艇在水面以下隐蔽接近目标，再从水线处突袭，以确保攻击的突然性和有效性。但原文未说明为何选择水线高度，也未解释如何确保攻击时机与位置精准无误，这仍是未解的技术细节。",
+     "role": "原文",
+     "match": "According to my idea, the Nautilus would attack the ship at her water-",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2343 As I thought of ",
+     "e": "At three in the morning, full of uneasiness, I mounted the platform. Captain Nemo had not left it. He was standing at the forepart near his flag, which a slight breeze displayed above his head. He did not take his eyes from the vessel. The intensity of his look seemed to attract, and fascinate, and draw it onward more surely than if he had been towing it. The moon was then passing the meridian. Jupiter was rising in the east. Amid this peaceful scene of nature, sky and ocean rivaled each other in tranquillity, the sea offering to the orbs of night the finest mirror they could ever have in which to reflect their image. As I thought of the deep calm of these elements, compared with all those passions brooding imperceptibly within the Nautilus, I shuddered.",
+     "loc": "第 44 章 · 2343 · 先定位原文再独立生成",
+     "n": "作者在凌晨三点登上平台，目睹尼摩船长凝视着海面，月光与星象宁静如画，海面如镜映照天穹。此时作者联想到自然界的深沉平静，与“Nautilus”内部潜藏的激烈情绪形成鲜明对比。此句通过“深沉平静”与“内在激情”的对照，强化了自然与人类意志的张力。但原文未解释“这些元素”具体指代哪些自然现象，也未说明“内在激情”究竟源于船长还是船员，留有悬而未决的细节。",
+     "role": "原文",
+     "match": "As I thought of the deep calm of these elements, compared with all tho",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　深沉平静 / 内在激情 / 这些元素 / 内在激情"
+    },
+    {
+     "t": "第 44 章 · 2344 It was ever near",
+     "e": "The vessel was within two miles of us. It was ever nearing that phosphorescent light which showed the presence of the Nautilus. I could see its green and red lights, and its white lantern hanging from the large mizzenmast. An indistinct vibration quivered through its rigging, showing that the furnaces were heated to the uttermost. Sheaves of sparks and red ashes flew from the funnels, shining in the atmosphere like stars.",
+     "loc": "第 44 章 · 2344 · 先定位原文再独立生成",
+     "n": "该船正持续逼近那片磷光，此光揭示了鹦鹉螺号的存在。磷光作为视觉标记，暗示船体附近有生物或化学反应，但文中未说明其来源或是否人为制造。此光与船体灯光（绿红白）形成视觉对比，强化了船体的可辨识性。然而，原文未解释为何磷光会随船移动，亦未说明其与鹦鹉螺号动力系统的关系。",
+     "role": "原文",
+     "match": "It was ever nearing that phosphorescent light which showed the presenc",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2345 I remained thus ",
+     "e": "I remained thus until six in the morning, without Captain Nemo noticing me. The ship stood about a mile and a half from us, and with the first dawn of day the firing began afresh. The moment could not be far off when, the Nautilus attacking its adversary, my companions and myself should forever leave this man. I was preparing to go down to remind them when the second mounted the platform, accompanied by several sailors. Captain Nemo either did not or would not see them. Some steps were taken which might be called the signal for action. They were very simple. The iron balustrade around the platform was lowered, and the lantern and pilot cages were pushed within the shell until they were flush with the deck. The long surface of the steel cigar no longer offered a single point to check its maneuvers. I returned to the saloon. The Nautilus still floated; some streaks of light were filtering through the liquid beds. With the undulations of the waves the windows were brightened by the red streaks of the rising sun, and this dreadful day of the 2d of June had dawned.",
+     "loc": "第 44 章 · 2345 · 先定位原文再独立生成",
+     "n": "我静止不动直至清晨六点，未被尼莫船长察觉。此句明示“我”潜伏未被发现，暗示其隐蔽状态与船长的疏忽或刻意无视。与后文“船距我们一英里半”“黎明时分开火”形成时间与空间铺垫，暗示“我”正等待关键时刻。未解决的问题：为何尼莫船长对“我”的存在毫无反应？是因专注战斗、忽略潜伏者，抑或有意放任？",
+     "role": "原文",
+     "match": "I remained thus until six in the morning, without Captain Nemo noticin",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船距我们一英里半 / 黎明时分开火"
+    },
+    {
+     "t": "第 44 章 · 2346 At five o’clock,",
+     "e": "At five o’clock, the log showed that the speed of the Nautilus was slackening, and I knew that it was allowing them to draw nearer. Besides, the reports were heard more distinctly, and the projectiles, laboring through the ambient water, were extinguished with a strange hissing noise.",
+     "loc": "第 44 章 · 2346 · 先定位原文再独立生成",
+     "n": "五点时，航海日志显示鹦鹉螺号速度减缓，表明它主动放慢以让敌方逼近。这一操作与后续炮弹声更清晰、水中弹道伴随嘶嘶声形成因果关联：减速使敌方火力更易命中，同时水下环境变化放大了弹道特征。未解问题：为何此时减速而非更早或更晚？是否与潜艇深度或敌方位置有关？",
+     "role": "原文",
+     "match": "At five o’clock, the log showed that the speed of the Nautilus was sla",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2347 “My friends,” sa",
+     "e": "“My friends,” said I, “the moment is come. One grasp of the hand, and may God protect us!”",
+     "loc": "第 44 章 · 2347 · 先定位原文再独立生成",
+     "n": "说话者在关键时刻宣告“时机已到”，表明他即将采取重大行动，语气庄重而紧迫。此短语作为开场，既凝聚同伴情绪，又暗示即将发生的危险或决断。与后文“one grasp of the hand”呼应，体现临战前的团结与信任。但原文未说明“时机”具体指何事，亦未交代为何此刻必须行动，此为未解之点。",
+     "role": "原文",
+     "match": "“My friends,” said I, “the moment is come.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　时机已到 / one grasp of the hand / 时机"
+    },
+    {
+     "t": "第 44 章 · 2348 The Nautilus did",
+     "e": "Ned Land was resolute, Conseil calm, myself so nervous that I knew not how to contain myself. We all passed into the library; but the moment I pushed the door opening on the central staircase, I heard the upper panel close sharply. The Canadian rushed on to the stairs, but I stopped him. A well-known hissing noise told me that the water was running into the reservoirs, and in a few minutes the Nautilus was some yards beneath the surface of the waves. I understood the maneuver. It was too late to act. The Nautilus did not wish to strike at the impenetrable cuirass, but below the water-line, where the metallic covering no longer protected it.",
+     "loc": "第 44 章 · 2348 · 先定位原文再独立生成",
+     "n": "潜艇未攻击无法穿透的盔甲，而是选择水线下目标，因水下金属防护失效。此策略暗示其攻击目标在水下结构，非表面装甲。作者通过“hissing noise”与“water running into reservoirs”暗示水下操作，但未说明为何水下结构更易击破，亦未解释为何不直接攻击水线以上部分。",
+     "role": "原文",
+     "match": "The Nautilus did not wish to strike at the impenetrable cuirass, but b",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　water running into reservoirs"
+    },
+    {
+     "t": "第 44 章 · 2349 We were again im",
+     "e": "We were again imprisoned, unwilling witnesses of the dreadful drama that was preparing. We had scarcely time to reflect; taking refuge in my room, we looked at each other without speaking. A deep stupor had taken hold of my mind; thought seemed to stand still. I was in that painful state of expectation preceding a dreadful report. I waited, I listened; every sense was merged in that of hearing! The speed of the Nautilus was accelerated. It was preparing to rush. The whole ship trembled. Suddenly I screamed. I felt the shock, but comparatively light. I felt the penetrating power of the steel spur. I heard rattlings and scrapings. But the Nautilus, carried along by its propelling power, passed through the mass of the vessel, like a needle through sail-cloth!",
+     "loc": "第 44 章 · 2349 · 先定位原文再独立生成",
+     "n": "“我们再次被囚禁，被迫目睹那即将上演的可怕剧目”表明角色被动承受即将发生的灾难，强调其无力改变处境。此句与后文“几乎无暇思考”“全神倾听”形成心理状态递进，暗示危机迫近。但未说明“剧目”具体为何事，也未解释为何“再次被囚禁”，是明示的处境描述，但未交代事件起因与后续影响，是原文未解之谜。",
+     "role": "原文",
+     "match": "We were again imprisoned, unwilling witnesses of the dreadful drama th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们再次被囚禁，被迫目睹那即将上演的可怕剧目 / 几乎无暇思考 / 全神倾听 / 剧目 / 再次被囚禁"
+    },
+    {
+     "t": "第 44 章 · 2350 Captain Nemo was",
+     "e": "I could stand it no longer. Mad, out of my mind, I rushed from my room into the saloon. Captain Nemo was there, mute, gloomy, implacable; he was looking through the port panel. A large mass cast a shadow on the water; and that it might lose nothing of her agony, the Nautilus was going down into the abyss with her. Ten yards from me I saw the open shell through which the water was rushing with the noise of thunder, then the double line of guns and the netting. The bridge was covered with black agitated shadows.",
+     "loc": "第 44 章 · 2350 · 先定位原文再独立生成",
+     "n": "尼莫船长静默、阴郁、不可动摇，正凝视舷窗外。他未言语，未动容，与船体下沉的悲壮形成对照。此描写强化其冷峻与决绝，暗示他已接受命运或掌控结局。但为何他不干预或表达情绪？原文未解释其心理状态或动机，仅呈现视觉与情绪的并置，留下其行为逻辑未解之谜。",
+     "role": "原文",
+     "match": "Captain Nemo was there, mute, gloomy, implacable; he was looking throu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 44 章 · 2351 It was a human a",
+     "e": "The water was rising. The poor creatures were crowding the ratlings, clinging to the masts, struggling underwater. It was a human ant-heap overtaken by the sea. Paralyzed, stiffened with anguish, my hair standing on end, with eyes wide open, panting, without breath and without voice, I too was watching! An irresistible attraction glued me to the glass! Suddenly an explosion took place. The compressed air blew up her decks, as if the magazines had caught fire. Then the unfortunate vessel sank more rapidly. Her topmast, laden with victims, now appeared; then her spars, bending under the weight of men; and last of all, the top of her mainmast. Then the dark mass disappeared, and with it the dead crew, drawn down by the strong eddy.",
+     "loc": "第 44 章 · 2351 · 先定位原文再独立生成",
+     "n": "该短语将沉船中挣扎的人群比作被海水淹没的蚂蚁堆，强调其数量之众、无序之态与渺小无助。此比喻强化了灾难的压迫感，同时暗示人类在自然力量前的脆弱。作者通过“被海水淹没”点明环境的失控，与前文“水位上升”“众人攀附桅杆”形成因果呼应。未解问题：为何作者用“蚂蚁”而非“蝼蚁”等词，是否隐含对群体命运的某种道德判断？",
+     "role": "原文",
+     "match": "It was a human ant-heap overtaken by the sea.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被海水淹没 / 水位上升 / 众人攀附桅杆 / 蚂蚁 / 蝼蚁"
+    },
+    {
+     "t": "第 44 章 · 2352 Captain Nemo loo",
+     "e": "I turned to Captain Nemo. That terrible avenger, a perfect archangel of hatred, was still looking. When all was over, he turned to his room, opened the door, and entered. I followed him with my eyes. On the end wall beneath his heroes, I saw the portrait of a woman still young, and two little children. Captain Nemo looked at them for some moments, stretched his arms toward them, and kneeling down burst into deep sobs.",
+     "loc": "第 44 章 · 2352 · 先定位原文再独立生成",
+     "n": "尼莫船长凝视着墙上的肖像片刻，随后伸出手臂，跪地痛哭。这一动作表明他与画中人物存在强烈情感联结，暗示其内心深处的柔软与创伤。伸臂姿态具象化了他对逝去亲人的渴望与无法触及的哀伤。但原文未说明画中人物是否真实存在，亦未解释为何他仅在“一切结束”后才流露如此情绪，这使其动机仍存疑。",
+     "role": "原文",
+     "match": "Captain Nemo looked at them for some moments, stretched his arms towar",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　一切结束"
+    },
+    {
+     "t": "第 45 章 · 2355 The Nautilus was",
+     "e": "THE PANELS HAD CLOSED on this dreadful vision, but light had not returned to the saloon: all was silence and darkness within the Nautilus. At wonderful speed, a hundred feet beneath the water, it was leaving this desolate spot. Whither was it going? To the north or south? Where was the man flying to after such dreadful retaliation? I had returned to my room, where Ned and Conseil had remained silent enough. I felt an insurmountable horror for Captain Nemo. Whatever he had suffered at the hands of these men, he had no right to punish thus. He had made me, if not an accomplice, at least a witness of his vengeance. At eleven the electric light reappeared. I passed into the saloon. It was deserted. I consulted the different instruments. The Nautilus was flying northward at the rate of twenty-five miles an hour, now on the surface, and now thirty feet below it. On taking the bearings by the chart, I saw that we were passing the mouth of the Manche, and that our course was hurrying us toward the northern seas at a frightful speed. That night we had crossed two hundred leagues of the Atlantic. The shadows fell, and the sea was covered with darkness until the rising of the moon. I went to my room, but could not sleep. I was troubled with a dreadful nightmare. The horrible scene of destruction was continually before my eyes. From that day, who could tell into what part of the North Atlantic basin the Nautilus would take us? Still with unaccountable speed, still in the midst of these northern fogs, would it touch at Spitzbergen, or on the shores of Nova Zembla? Should we explore those unknown seas, the White Sea, the Sea of Kara, the Gulf of Obi, the Archipelago of Liarrov, and the unknown coast of Asia? I could not say. I could no longer judge of the time that was passing. The clocks had been stopped on board. It seemed, as in polar countries, that night and day no longer followed their regular course. I felt myself being drawn into that strange region where the foundered imagination of Edgar Poe roamed at will. Like the fabulous Gordon Pym, at every moment I expected to see “that veiled human figure, of larger proportions than those of any inhabitant of the earth, thrown across the cataract which defends the approach to the pole.” I estimated (though perhaps I may be mistaken)—I estimated this adventurous course of the Nautilus to have lasted fifteen or twenty days. And I know not how much longer it might have lasted, had it not been for the catastrophe which ended this voyage. Of Captain Nemo I saw nothing whatever now, nor of his second. Not a man of the crew was visible for an instant. The Nautilus was almost incessantly underwater. When we came to the surface to renew the air, the panels opened and shut mechanically. There were no more marks on the planisphere. I knew not where we were. And the Canadian, too, his strength and patience at an end, appeared no more. Conseil could not draw a word from him, and fearing that, in a dreadful fit of madness, he might kill himself, watched him with constant devotion. One morning (what date it was I could not say), I had fallen into a heavy sleep toward the early hours, a sleep both painful and unhealthy, when I suddenly awoke. Ned Land was leaning over me, saying in a low voice, “We are going to fly.”",
+     "loc": "第 45 章 · 2355 · 先定位原文再独立生成",
+     "n": "“几乎始终在水下”表明鹦鹉螺号航行模式高度隐蔽，频繁潜行以规避外界观察或维持行动秘密。此状态与前文“高速北行”“穿越大西洋”形成矛盾：若持续潜航，如何维持如此速度？同时，船员沉默、仪器失灵、时间停滞等细节强化了环境的失控感。未解问题：为何选择潜航而非浮出水面？是否因敌踪或导航失效？此短语未解释潜行与速度的物理兼容性，亦未说明为何“无人可见”却仍能高速移动。",
+     "role": "原文",
+     "match": "The Nautilus was almost incessantly underwater.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　几乎始终在水下 / 高速北行 / 穿越大西洋 / 无人可见"
+    },
+    {
+     "t": "第 45 章 · 2356 I sat up.",
+     "e": "I sat up.",
+     "loc": "第 45 章 · 2356 · 先定位原文再独立生成",
+     "n": "“我坐直了”是身体动作的直接描述，暗示人物从躺卧或低姿态中突然起身，可能因警觉、惊吓或意识到某事。该动作常与后续心理或情节转折关联，如准备应对突发状况。但原文未说明为何起身、谁或什么触发此动作，也未交代环境或人物情绪，因此无法判断其动机或影响。",
+     "role": "原文",
+     "match": "I sat up.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我坐直了"
+    },
+    {
+     "t": "第 45 章 · 2357 “When shall we g",
+     "e": "“When shall we go?” I asked.",
+     "loc": "第 45 章 · 2357 · 先定位原文再独立生成",
+     "n": "“when shall we go?” 是一个直接询问行动时间的疑问句，体现说话人对行程安排的主动推进。该短语以shall强调提议或征询，暗示说话人期待对方回应或共同决策。其简洁结构凸显紧迫感，但未说明具体目的地或原因，也未交代对方是否已知计划。原文未解释为何此刻提出此问，也未说明对方可能的反应或后续行动。",
+     "role": "原文",
+     "match": "“When shall we go?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　when shall we go?"
+    },
+    {
+     "t": "第 45 章 · 2358 All inspection o",
+     "e": "“To-night. All inspection on board the Nautilus seems to have ceased. All appear to be stupefied. You will be ready, sir?”",
+     "loc": "第 45 章 · 2358 · 先定位原文再独立生成",
+     "n": "该句表明潜艇“鹦鹉螺号”上所有检查活动已停止，暗示船员或乘客进入某种非正常状态，可能因环境或事件影响导致警觉性下降。此描述与后文“所有人都显得麻木”形成因果关联，暗示检查暂停是因众人精神恍惚所致。但原文未说明为何检查停止，也未解释“麻木”是否为生理或心理反应，这一因果链条尚存未解之谜。",
+     "role": "原文",
+     "match": "All inspection on board the Nautilus seems to have ceased.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 所有人都显得麻木 / 麻木"
+    },
+    {
+     "t": "第 45 章 · 2359 “Yes; where are ",
+     "e": "“Yes; where are we?”",
+     "loc": "第 45 章 · 2359 · 先定位原文再独立生成",
+     "n": "该短语是对话中一方的回应，带有确认语气，同时提出空间定位疑问，暗示对话者刚经历场景转换或记忆中断。其“yes”表明认同前文，但“where are we?”则制造认知断层，凸显角色对当前环境的陌生感。此句未解释为何产生空间错位，也未说明角色为何未主动确认位置，仅呈现情绪与情境的突兀转折，留下“为何未提前察觉”的未解问题。",
+     "role": "原文",
+     "match": "“Yes; where are we?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes / 为何未提前察觉"
+    },
+    {
+     "t": "第 45 章 · 2360 I took the recko",
+     "e": "“In sight of land. I took the reckoning this morning in the fog—twenty miles to the east.”",
+     "loc": "第 45 章 · 2360 · 先定位原文再独立生成",
+     "n": "“我今天早上在雾中估算过航程——东边二十英里。”此句表明说话者在能见度低的条件下，通过目测或仪器推算出目标陆地方位。雾中估算暗示精度受限，但“二十英里”是明确数据，与“in sight of land”形成空间对照：虽雾中难辨，仍能锁定距离。未解决的问题：为何雾中仍能精确估算？是否依赖仪器？",
+     "role": "原文",
+     "match": "I took the reckoning this morning in the fog—twenty miles to the east.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我今天早上在雾中估算过航程——东边二十英里。 / 二十英里 / in sight of land"
+    },
+    {
+     "t": "第 45 章 · 2361 “What country is",
+     "e": "“What country is it?”",
+     "loc": "第 45 章 · 2361 · 先定位原文再独立生成",
+     "n": "该短语为直接疑问句，用于询问某地所属国家，语义聚焦于地理归属。其结构“what country”表明提问者已知地点但不确定国别，而“is it”则暗示该地点在语境中已被提及或指代。此句未提供任何背景信息，仅作确认性提问。未解决的问题是：提问者如何得知该地点存在，却不知其国别？",
+     "role": "原文",
+     "match": "“What country is it?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what country"
+    },
+    {
+     "t": "第 45 章 · 2362 “I do not know, ",
+     "e": "“I do not know, but whatever it is we will take refuge there.”",
+     "loc": "第 45 章 · 2362 · 先定位原文再独立生成",
+     "n": "该句表达一种不确定中的坚定承诺，说话者承认未知，但强调无论结果如何，都将寻求庇护。其中“whatever it is”体现对具体情境的模糊态度，“we will take refuge there”则凸显集体行动与安全诉求。此语暗示存在一个未明示的避难所或解决方案，但未说明为何选择它或其可靠性。未解决的问题是：这个“那里”具体指什么？为何能成为共同的避难所？",
+     "role": "原文",
+     "match": "“I do not know, but whatever it is we will take refuge there.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　那里"
+    },
+    {
+     "t": "第 45 章 · 2363 We will fly to-n",
+     "e": "“Yes, Ned, yes. We will fly to-night, even if the sea should swallow us up.”",
+     "loc": "第 45 章 · 2363 · 先定位原文再独立生成",
+     "n": "这句话是决绝的承诺，表明说话者已下定决心当晚启程，无论后果如何。\"fly\" 暗示冒险或逃亡，\"even if the sea should swallow us up\" 是极端假设，强调无惧死亡或失败。此语与前文“yes, Ned, yes”形成情感强化，显示两人已达成共识。未解决的问题：为何选择“fly”而非“run”或“sail”？是否隐含象征意义？",
+     "role": "原文",
+     "match": "We will fly to-night, even if the sea should swallow us up.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes, Ned, yes / run / sail"
+    },
+    {
+     "t": "第 45 章 · 2364 “The sea is bad,",
+     "e": "“The sea is bad, the wind violent, but twenty miles in that light boat of the Nautilus does not frighten me. Unknown to the crew I have been able to procure food and some bottles of water.”",
+     "loc": "第 45 章 · 2364 · 先定位原文再独立生成",
+     "n": "这段文字描述了主角在恶劣海况下乘轻舟航行二十英里的场景，强调其不惧风浪。短语“the sea is bad, the wind violent”明示环境危险，而“but twenty miles in that light boat”则凸显其冒险行为与轻舟的脆弱形成对比。此句暗示主角的冷静与自信，但未说明为何轻舟能支撑如此远航，也未解释他如何在无船员知情的情况下获取物资。",
+     "role": "原文",
+     "match": "“The sea is bad, the wind violent, but twenty miles in that light boat",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the sea is bad, the wind violent"
+    },
+    {
+     "t": "第 45 章 · 2365 “I will follow y",
+     "e": "“I will follow you.”",
+     "loc": "第 45 章 · 2365 · 先定位原文再独立生成",
+     "n": "“我将跟随你”是直接陈述的承诺，表明说话者选择服从或追随对方，可能出于信任、义务或情境压力。该短语在语境中具有明确的行动指向，与后续可能发生的互动或决策紧密关联。但原文未说明“你”是谁、为何跟随、跟随的后果或双方关系，这些细节未被明示，需结合上下文推断。",
+     "role": "原文",
+     "match": "“I will follow you.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我将跟随你"
+    },
+    {
+     "t": "第 45 章 · 2366 “But,” continued",
+     "e": "“But,” continued the Canadian, “if I am surprised I will defend myself; I will force them to kill me.”",
+     "loc": "第 45 章 · 2366 · 先定位原文再独立生成",
+     "n": "该句明示加拿大人预判自己可能被伏击，因此主动声明将自卫至死。其“if I am surprised”表明他承认敌方可能先发制人，“will defend myself”则强调其决绝态度。此语与前文“加拿大人被包围”形成因果，暗示他已评估风险并选择对抗。未解决的问题：他为何不选择撤退或求援？是否因地形或装备限制？",
+     "role": "原文",
+     "match": "“But,” continued the Canadian, “if I am surprised I will defend myself",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　加拿大人被包围"
+    },
+    {
+     "t": "第 45 章 · 2367 “We will die tog",
+     "e": "“We will die together, friend Ned.”",
+     "loc": "第 45 章 · 2367 · 先定位原文再独立生成",
+     "n": "这句话是角色在临终前对奈德表达的承诺，明示了两人将共同面对死亡，暗示了深厚的情谊与牺牲精神。它与前文的战斗场景和角色关系紧密相连，强化了生死相随的主题。但原文未说明奈德是否知晓此话的含义，也未交代此话是否被记录或回应，这使我们无法判断其在叙事中的实际作用。",
+     "role": "原文",
+     "match": "“We will die together, friend Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 45 章 · 2368 Come to the boat",
+     "e": "I had made up my mind to all. The Canadian left me. I reached the platform, on which I could with difficulty support myself against the shock of the waves. The sky was threatening, but as land was in those thick brown shadows we must fly. I returned to the saloon, fearing and yet hoping to see Captain Nemo, wishing and yet not wishing to see him. What could I have said to him? Could I hide the involuntary horror with which he inspired me? No. It was better that I should not meet him face to face; better to forget him. And yet—How long seemed that day, the last that I should pass in the Nautilus. I remained alone. Ned Land and Conseil avoided speaking, for fear of betraying themselves. At six I dined, but I was not hungry; I forced myself to eat in spite of my disgust, that I might not weaken myself. At half-past six Ned Land came to my room saying, “We shall not see each other again before our departure. At ten the moon will not be risen. We will profit by the darkness. Come to the boat; Conseil and I will wait for you.”",
+     "loc": "第 45 章 · 2368 · 先定位原文再独立生成",
+     "n": "这句话是内德·兰德对主角的告别指令，明确指示主角在十点前前往小艇，他与康塞尔将在此等候。此语暗示三人即将分离，且行动需在月未升起的黑暗中进行，凸显逃亡的紧迫性。明示了时间、地点与人物分工，但未说明为何选择此时、小艇是否已准备妥当，以及主角是否真正愿意配合。",
+     "role": "原文",
+     "match": "Come to the boat; Conseil and I will wait for you.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 45 章 · 2369 Wishing to verif",
+     "e": "The Canadian went out without giving me time to answer. Wishing to verify the course of the Nautilus, I went to the saloon. We were running N.N.E. at frightful speed and more than fifty yards deep. I cast a last look on these wonders of nature, on the riches of art heaped up in this museum, upon the unrivaled collection destined to perish at the bottom of the sea with him who had formed it. I wished to fix an indelible impression of it in my mind. I remained an hour thus, bathed in the light of that luminous ceiling, and passing in review those treasures shining under their glasses. Then I returned to my room.",
+     "loc": "第 45 章 · 2369 · 先定位原文再独立生成",
+     "n": "作者因想确认“鹦鹉螺号”当前航向，主动前往沙龙。此行为直接关联前文“加拿大人未给作者回应便离开”的情境，暗示作者需自行确认航行状态。沙龙内环境（如灯光、展品）与航向无关，但作者选择在此处停留，说明其目的非观赏，而是利用空间静观确认。未解决的问题：为何作者不直接查看仪表盘或询问他人？是否因信任船长或设备故障？",
+     "role": "原文",
+     "match": "Wishing to verify the course of the Nautilus, I went to the saloon.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 加拿大人未给作者回应便离开"
+    },
+    {
+     "t": "第 45 章 · 2370 I dressed myself",
+     "e": "I dressed myself in strong sea clothing. I collected my notes, placing them carefully about me. My heart beat loudly. I could not check its pulsations. Certainly my trouble and agitation would have betrayed me to Captain Nemo’s eyes. What was he doing at this moment? I listened at the door of his room. I heard steps. Captain Nemo was there. He had not gone to rest. At every moment I expected to see him appear and ask me why I wished to fly. I was constantly on the alert. My imagination magnified everything. The impression became at last so poignant that I asked myself if it would not be better to go to the captain’s room, see him face to face, and brave him with look and gesture.",
+     "loc": "第 45 章 · 2370 · 先定位原文再独立生成",
+     "n": "作者穿上了坚固的海装，暗示即将面对危险或需伪装身份，此行为强化了他准备应对未知风险的心理状态。与后文“心跳剧烈”“不敢窥探脉搏”形成对比，说明其外在镇定与内在焦虑并存。此着装也隐含对“被发现”的恐惧，与“我听见脚步声”“他未休息”呼应，暗示他正试图隐藏意图。但未说明为何“强海装”是唯一选择，是否因环境或角色设定？",
+     "role": "原文",
+     "match": "I dressed myself in strong sea clothing.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　心跳剧烈 / 不敢窥探脉搏 / 被发现 / 我听见脚步声 / 他未休息 / 强海装"
+    },
+    {
+     "t": "第 45 章 · 2371 It was the inspi",
+     "e": "It was the inspiration of a madman; fortunately I resisted the desire, and stretched myself on my bed to quiet my bodily agitation. My nerves were somewhat calmer, but in my excited brain I saw over again all my existence on board the Nautilus; every incident, either happy or unfortunate, which had happened since my disappearance from the Abraham Lincoln—the submarine hunt, the Torres Straits, the savages of Papua, the running ashore, the coral cemetery, the passage of Suez, the island of Santorin, the Cretan diver, Vigo Bay, Atlantis, the iceberg, the South Pole, the imprisonment in the ice, the fight among the poulps, the storm in the Gulf Stream, the Avenger, and the horrible scene of the vessel sunk with all her crew. All these events passed before my eyes like scenes in a drama. Then Captain Nemo seemed to grow enormously, his features to assume superhuman proportions. He was no longer my equal, but a man of the waters, the genie of the sea.",
+     "loc": "第 45 章 · 2371 · 先定位原文再独立生成",
+     "n": "该句明示叙述者曾被某种强烈冲动驱使，但最终克制了它，选择躺下平复身体激动。此“灵感”被形容为“疯子的”，暗示其非理性或危险，与后文回忆往事、幻视尼莫的超自然形象形成心理张力。叙述者“抵抗欲望”表明其自我控制，但未说明“灵感”具体指向何物，亦未解释为何“疯子”一词被用于形容它，是明示的比喻还是猜测的判断？",
+     "role": "原文",
+     "match": "It was the inspiration of a madman; fortunately I resisted the desire,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　灵感 / 疯子的 / 抵抗欲望 / 灵感 / 疯子"
+    },
+    {
+     "t": "第 45 章 · 2372 There was anothe",
+     "e": "It was then half-past nine. I held my head between my hands to keep it from bursting. I closed my eyes, I would not think any longer. There was another half-hour to wait, another half-hour of a nightmare, which might drive me mad.",
+     "loc": "第 45 章 · 2372 · 先定位原文再独立生成",
+     "n": "该短语强调主角仍需忍受半小时的煎熬，将其比作“噩梦”，凸显心理煎熬的持续性与痛苦感。前文“half-past nine”点明时间紧迫，“I would not think any longer”暗示精神崩溃边缘，而“nightmare”与“drive me mad”形成因果呼应，强化绝望。未解决的问题：为何主角明知噩梦将至仍无行动？是否暗示其无力改变处境？",
+     "role": "原文",
+     "match": "There was another half-hour to wait, another half-hour of a nightmare,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　噩梦"
+    },
+    {
+     "t": "第 45 章 · 2373 I listened with ",
+     "e": "At that moment I heard the distant strains of the organ, a sad harmony to an undefinable chant, the wail of a soul longing to break these earthly bonds. I listened with every sense, scarcely breathing; plunged, like Captain Nemo, in that musical ecstasy, which was drawing him in spirit to the end of life.",
+     "loc": "第 45 章 · 2373 · 先定位原文再独立生成",
+     "n": "作者以“我用全部感官倾听，几乎屏住呼吸”描绘其沉浸之态，将自身比作“像尼莫船长般沉入音乐的狂喜”，暗示音乐具有超越现实的召唤力。此比喻强化了音乐对灵魂的牵引，与前文“灵魂渴望挣脱尘世”的意象呼应。但原文未解释为何尼莫船长的隐喻恰能表达这种精神状态，也未说明“音乐的狂喜”是否真如尼莫之死般终结性。",
+     "role": "原文",
+     "match": "I listened with every sense, scarcely breathing; plunged, like Captain",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我用全部感官倾听，几乎屏住呼吸 / 像尼莫船长般沉入音乐的狂喜 / 灵魂渴望挣脱尘世 / 音乐的狂喜"
+    },
+    {
+     "t": "第 45 章 · 2374 There I should m",
+     "e": "Then a sudden thought terrified me. Captain Nemo had left his room. He was in the saloon, which I must cross to fly. There I should meet him for the last time. He would see me, perhaps speak to me. A gesture of his might destroy me, a single word chain me on board.",
+     "loc": "第 45 章 · 2374 · 先定位原文再独立生成",
+     "n": "该句明示“我”即将在沙龙与尼莫船长相遇，且此会面将是最后一次。此语暗示“我”已无退路，必须穿越沙龙，而尼莫船长的在场构成致命风险。该句与前文“船长已离开房间”“我必须穿越沙龙”形成因果链，强化了“最后一次”的紧迫性。但原文未说明尼莫船长为何在此时出现，也未解释“我”为何明知危险仍选择穿越，此动机未被解答。",
+     "role": "原文",
+     "match": "There I should meet him for the last time.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船长已离开房间 / 我必须穿越沙龙 / 最后一次"
+    },
+    {
+     "t": "第 45 章 · 2375 The moment had c",
+     "e": "But ten was about to strike. The moment had come for me to leave my room and join my companions.",
+     "loc": "第 45 章 · 2375 · 先定位原文再独立生成",
+     "n": "该句表明主角即将行动，时间点为十点整，暗示此前已等待或准备良久。短语“the moment had come”强调时机成熟，具有仪式感，与“leave my room and join my companions”形成动作闭环，暗示社交或任务启动。未说明为何此刻必须行动，也未解释同伴在何处或为何等待，属明示动作但隐含动机未解。",
+     "role": "原文",
+     "match": "The moment had come for me to leave my room and join my companions.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the moment had come"
+    },
+    {
+     "t": "第 45 章 · 2376 I must not hesit",
+     "e": "I must not hesitate, even if Captain Nemo himself should rise before me. I opened my door carefully; and even then, as it turned on its hinges, it seemed to me to make a dreadful noise. Perhaps it only existed in my own imagination.",
+     "loc": "第 45 章 · 2376 · 先定位原文再独立生成",
+     "n": "该句表达说话者决心克服恐惧，即使面对尼莫船长本人也不退缩。此决心与后文“我小心开门”形成张力：前者是心理上的决断，后者是行为上的谨慎，暗示其内心仍存畏惧。短语中的“even if”强调极端情境下的坚持，但未说明为何尼莫船长的出现会构成如此障碍，原文未解释其具体威胁或象征意义。",
+     "role": "原文",
+     "match": "I must not hesitate, even if Captain Nemo himself should rise before m",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我小心开门"
+    },
+    {
+     "t": "第 45 章 · 2377 I crept along th",
+     "e": "I crept along the dark stairs of the Nautilus, stopping at each step to check the beating of my heart. I reached the door of the saloon, and opened it gently. It was plunged in profound darkness. The strains of the organ sounded faintly. Captain Nemo was there. He did not see me. In the full light I do not think he would have noticed me, so entirely was he absorbed in the ecstasy.",
+     "loc": "第 45 章 · 2377 · 先定位原文再独立生成",
+     "n": "“我悄悄沿着鹦鹉螺号的黑暗楼梯前行，每一步都停下检查心跳”表明主角极度紧张，动作谨慎，暗示他潜入此地非自愿或非公开。此行为与后文“门内深暗”“音乐微弱”形成氛围呼应，强化神秘与危险感。他“未被注意”与“全神贯注于狂喜”形成对比，暗示观察者与被观察者间存在认知鸿沟。未解决的问题：为何他如此恐惧却仍选择潜入？是否因预知危险？",
+     "role": "原文",
+     "match": "I crept along the dark stairs of the Nautilus, stopping at each step t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我悄悄沿着鹦鹉螺号的黑暗楼梯前行，每一步都停下检查心跳 / 门内深暗 / 音乐微弱 / 未被注意 / 全神贯注于狂喜"
+    },
+    {
+     "t": "第 45 章 · 2378 I was at least f",
+     "e": "I crept along the carpet, avoiding the slightest sound which might betray my presence. I was at least five minutes reaching the door, at the opposite side, opening into the library.",
+     "loc": "第 45 章 · 2378 · 先定位原文再独立生成",
+     "n": "作者描述自己悄悄移动至对面的门，强调“至少五分钟”的时间跨度，暗示路径之长或行动之谨慎。此句与前文“避免任何声响”形成因果：耗时久意味着更需克制。但未说明为何门在“对面”，也未解释为何“至少五分钟”是精确估算，而非主观感受。原文未解答空间布局与时间消耗之间的具体关联。",
+     "role": "原文",
+     "match": "I was at least five minutes reaching the door, at the opposite side, o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　至少五分钟 / 避免任何声响 / 对面 / 至少五分钟"
+    },
+    {
+     "t": "第 45 章 · 2379 I was going to o",
+     "e": "I was going to open it, when a sigh from Captain Nemo nailed me to the spot. I knew that he was rising. I could even see him, for the light from the library came through to the saloon. He came toward me silently, with his arms crossed, gliding like a specter rather than walking. His breast was swelling with sobs; and I heard him murmur these words (the last which ever struck my ear):",
+     "loc": "第 45 章 · 2379 · 先定位原文再独立生成",
+     "n": "“我正要打开它，却被尼莫船长一声叹息钉在原地”，表明主角即将采取行动时被突然打断。此句暗示尼莫船长的出现具有压迫性，其“叹息”是触发主角停顿的关键动作，而非语言交流。该短语与后文“他正升起”“光从图书馆照进沙龙”形成空间与时间上的衔接，暗示尼莫的出现是视觉与听觉双重冲击。未解决的问题：为何“叹息”能“钉住”主角？是否因尼莫情绪状态或主角心理预期？",
+     "role": "原文",
+     "match": "I was going to open it, when a sigh from Captain Nemo nailed me to the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我正要打开它，却被尼莫船长一声叹息钉在原地 / 叹息 / 他正升起 / 光从图书馆照进沙龙 / 叹息 / 钉住"
+    },
+    {
+     "t": "第 45 章 · 2380 Enough!”",
+     "e": "“Almighty God! Enough! Enough!”",
+     "loc": "第 45 章 · 2380 · 先定位原文再独立生成",
+     "n": "“Enough!”是情绪爆发的临界点，表明说话者已承受极限，试图以断言式呼喊终止当前情境。该短语重复两次，强化其不可逆的决断力，暗示此前积累的愤怒或压迫已达到顶点。其与“Almighty God!”并置，显示求助或控诉的宗教色彩，但“Enough!”本身更强调行动上的终结诉求。未解决的问题：为何仅用“Enough!”而非更具体的诉求？是否隐含对权威的无声反抗？",
+     "role": "原文",
+     "match": "Enough!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 45 章 · 2381 Was it a confess",
+     "e": "Was it a confession of remorse which thus escaped from this man’s conscience?",
+     "loc": "第 45 章 · 2381 · 先定位原文再独立生成",
+     "n": "该句质疑“这是否是此人良心挣扎后流露的悔意”。短语“escaped from this man’s conscience”暗示悔意非主动坦白，而是被迫或自发泄露，与“confession of remorse”形成因果关联。明示的是悔意的来源与心理状态，但未说明“thus”所指的具体行为或情境，亦未解释为何“良心”会“泄露”，这是原文未解决的细节缺口。",
+     "role": "原文",
+     "match": "Was it a confession of remorse which thus escaped from this man’s cons",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这是否是此人良心挣扎后流露的悔意 / 良心 / 泄露"
+    },
+    {
+     "t": "第 45 章 · 2382 In desperation I",
+     "e": "In desperation I rushed through the library, mounted the central staircase, and following the upper flight reached the boat. I crept through the opening, which had already admitted my two companions.",
+     "loc": "第 45 章 · 2382 · 先定位原文再独立生成",
+     "n": "作者因紧迫而冲过图书馆，攀上中央楼梯，显示其行动的急迫性与环境的危险性。此动作直接关联后文“到达船舱”，暗示逃生或任务目标。明示动作顺序与空间转换，但未说明为何选择中央楼梯而非其他路径，亦未解释楼梯结构是否影响通行效率，此为原文未解之细节。",
+     "role": "原文",
+     "match": "In desperation I rushed through the library, mounted the central stair",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　到达船舱"
+    },
+    {
+     "t": "第 45 章 · 2383 “Let us go!",
+     "e": "“Let us go! Let us go!” I exclaimed.",
+     "loc": "第 45 章 · 2383 · 先定位原文再独立生成",
+     "n": "“Let us go!”是说话者情绪激昂的呼喊，表明其正催促他人行动，带有紧迫感或决断力。该短语重复两次，强化了情绪强度，暗示场景中存在时间压力或重大转折。明示的是说话者主动推动事态发展，但未说明“我们”具体指谁，也未交代为何如此急切——这是原文尚未解决的具体问题。",
+     "role": "原文",
+     "match": "“Let us go!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们"
+    },
+    {
+     "t": "第 45 章 · 2384 replied the Cana",
+     "e": "“Directly!” replied the Canadian.",
+     "loc": "第 45 章 · 2384 · 先定位原文再独立生成",
+     "n": "“replied the Canadian”表明说话者是加拿大人，且其回应直接、无修饰，体现其性格或语境中的果断态度。该短语与前文“Directly!”形成语义呼应，强化了“直接”这一行为特征。但原文未说明对方提问内容或加拿大人回应的具体动机，也未交代其语气是否带有情绪或立场，这些细节尚待补充。",
+     "role": "原文",
+     "match": "replied the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　直接"
+    },
+    {
+     "t": "第 45 章 · 2385 The orifice in t",
+     "e": "The orifice in the plates of the Nautilus was first closed, and fastened down by means of a false key, with which Ned Land had provided himself; the opening in the boat was also closed. The Canadian began to loosen the bolts which still held us to the submarine boat.",
+     "loc": "第 45 章 · 2385 · 先定位原文再独立生成",
+     "n": "潜艇外壳的开口首先被用一把备用钥匙封住，这把钥匙是加拿大人内德·兰德提前准备的，同时船体另一处开口也被封闭。这一操作表明潜艇正准备脱离当前状态，而兰德正着手解除自身与潜艇的固定装置。此处“closed”与“fastened down”强调物理封堵的完成，但未说明为何此时需封堵开口，也未交代后续动作是否安全。",
+     "role": "原文",
+     "match": "The orifice in the plates of the Nautilus was first closed, and fasten",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 45 章 · 2386 Suddenly a noise",
+     "e": "Suddenly a noise within was heard. Voices were answering each other loudly. What was the matter? Had they discovered our flight? I felt Ned Land slipping a dagger into my hand.",
+     "loc": "第 45 章 · 2386 · 先定位原文再独立生成",
+     "n": "突然听到内部传来声响，表明舱内已发生异常活动，暗示有人察觉或正在行动。此句为事件触发点，引出后续紧张反应，如声音来源不明引发主角疑虑，进而导致Ned Land准备武器。但原文未说明声响具体性质或来源，亦未解释为何“内部”会突然发声，此细节尚待澄清。",
+     "role": "原文",
+     "match": "Suddenly a noise within was heard.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　内部"
+    },
+    {
+     "t": "第 45 章 · 2387 “Yes,” I murmure",
+     "e": "“Yes,” I murmured, “we know how to die!”",
+     "loc": "第 45 章 · 2387 · 先定位原文再独立生成",
+     "n": "这句话是角色在确认某种终结状态时的低语，语气平静却充满决绝，暗示其已接受死亡或牺牲的必然性。“we know how to die”表明群体或个体对死亡方式有掌控或准备，可能涉及仪式、策略或心理准备。此语与前文情境形成对照，凸显其冷静态度。未解决的问题：为何此时强调“知道如何死”，是否隐含对生的否定或对死的主动选择？",
+     "role": "原文",
+     "match": "“Yes,” I murmured, “we know how to die!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　知道如何死"
+    },
+    {
+     "t": "第 45 章 · 2388 But one word man",
+     "e": "The Canadian had stopped in his work. But one word many times repeated, a dreadful word, revealed the cause of the agitation spreading on board the Nautilus. It was not we the crew were looking after!",
+     "loc": "第 45 章 · 2388 · 先定位原文再独立生成",
+     "n": "该短语表明，船上骚动的根源并非来自船员自身，而是由一个反复出现、令人恐惧的词触发。这个词的重复暗示其具有强烈冲击力，足以动摇整艘船的秩序。它与“我们船员在照顾谁”形成对比，揭示了责任主体的错位。但原文未说明这个词具体是什么，也未解释为何它能引发如此剧烈反应，这是尚未解决的关键问题。",
+     "role": "原文",
+     "match": "But one word many times repeated, a dreadful word, revealed the cause ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们船员在照顾谁"
+    },
+    {
+     "t": "第 45 章 · 2389 The Maëlstrom!”",
+     "e": "“The Maëlstrom! The Maëlstrom!” I exclaimed.",
+     "loc": "第 45 章 · 2389 · 先定位原文再独立生成",
+     "n": "“the Maëlstrom”是角色在危急时刻的呼喊，指代一个具体危险区域，暗示其具有毁灭性力量。该短语重复出现，强化紧迫感，也表明角色对这一地点的熟悉与恐惧。它与前文“我”所处的险境直接关联，但未说明“Maëlstrom”为何如此致命，也未解释角色为何如此惊慌。原文未解答“Maëlstrom”是否为真实存在或虚构名称，以及其命名来源。",
+     "role": "原文",
+     "match": "The Maëlstrom!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the Maëlstrom"
+    },
+    {
+     "t": "第 45 章 · 2390 We were then upo",
+     "e": "The Maëlstrom! Could a more dreadful word in a more dreadful situation have sounded in our ears! We were then upon the dangerous coast of Norway. Was the Nautilus being drawn into this gulf at the moment our boat was going to leave its sides? We knew that at the tide the pent-up waters between the islands of Ferroe and Lofoten rush with irresistible violence, forming a whirlpool from which no vessel ever escapes. From every point of the horizon enormous waves were meeting, forming a gulf justly called the “Navel of the Ocean,” whose power of attraction extends to a distance of twelve miles. There, not only vessels, but whales, are sacrificed, as well as white bears from the northern regions.",
+     "loc": "第 45 章 · 2390 · 先定位原文再独立生成",
+     "n": "我们当时正位于挪威危险的海岸。这句话点明了故事发生的地理背景，为后文“漩涡”与“海浪”的灾难性场景提供空间前提。它与“Nautilus是否正被拖入漩涡”形成因果关联，暗示船只位置正处于自然灾难的高风险区。但原文未说明为何选择此时离开船体，也未解释挪威海岸为何特别危险，这仍是未解之谜。",
+     "role": "原文",
+     "match": "We were then upon the dangerous coast of Norway.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　漩涡 / 海浪 / Nautilus是否正被拖入漩涡"
+    },
+    {
+     "t": "第 45 章 · 2391 It is thither th",
+     "e": "It is thither that the Nautilus, voluntarily or involuntarily, had been run by the captain.",
+     "loc": "第 45 章 · 2391 · 先定位原文再独立生成",
+     "n": "“thither”指代前文提及的某处，此处强调鹦鹉螺号被船长主动或被动地驶向该地。短语“voluntarily or involuntarily”表明船长行为的非自主性，暗示其决策可能受外部因素影响。此句未说明“该处”具体为何地，亦未解释为何“自愿或非自愿”均成立，留下“船长真实意图与外部操控关系”的未解问题。",
+     "role": "原文",
+     "match": "It is thither that the Nautilus, voluntarily or involuntarily, had bee",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　该处 / 自愿或非自愿 / 船长真实意图与外部操控关系"
+    },
+    {
+     "t": "第 45 章 · 2392 It was describin",
+     "e": "It was describing a spiral, the circumference of which was lessening by degrees, and the boat, which was still fastened to its side, was carried along with giddy speed. I felt that sickly giddiness which arises from long-continued whirling round.",
+     "loc": "第 45 章 · 2392 · 先定位原文再独立生成",
+     "n": "螺旋轨迹的半径持续缩小，导致船体被裹挟着高速旋转，引发眩晕感。此句通过“circumference was lessening”明确说明螺旋路径在收窄，与“boat carried along with giddy speed”形成因果——半径减小使线速度加快，从而加剧眩晕。但原文未解释为何螺旋半径会持续缩小，是自然现象还是人为操控？",
+     "role": "原文",
+     "match": "It was describing a spiral, the circumference of which was lessening b",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　circumference was lessening / boat carried along with giddy speed"
+    },
+    {
+     "t": "第 45 章 · 2393 Our horror was a",
+     "e": "We were in dread. Our horror was at its height, circulation had stopped, all nervous influence was annihilated, and we were covered with cold sweat, like a sweat of agony! And what noise around our frail bark! What roarings repeated by the echo miles away! What an uproar was that of the waters broken on the sharp rocks at the bottom, where the hardest bodies are crushed, and trees worn away, “with all the fur rubbed off,” according to the Norwegian phrase!",
+     "loc": "第 45 章 · 2393 · 先定位原文再独立生成",
+     "n": "此句明示人物处于极度恐惧状态，生理反应包括血液循环停滞、神经功能丧失，暗示身体已濒临崩溃。这些症状与“冷汗如 agony”形成感官与生理的双重强化，凸显危机的致命性。短语“circulation had stopped”与“nervous influence annihilated”构成因果链：恐惧引发生理瘫痪。但原文未解释为何恐惧会直接导致循环停止，亦未说明“nervous influence annihilated”是否为文学夸张或真实生理现象。",
+     "role": "原文",
+     "match": "Our horror was at its height, circulation had stopped, all nervous inf",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　冷汗如 agony / nervous influence annihilated / nervous influence annihilated"
+    },
+    {
+     "t": "第 45 章 · 2394 The Nautilus def",
+     "e": "What a situation to be in! We rocked frightfully. The Nautilus defended itself like a human being. Its steel muscles cracked. Sometimes it seemed to stand upright, and we with it!",
+     "loc": "第 45 章 · 2394 · 先定位原文再独立生成",
+     "n": "该句明示“鹦鹉螺号”在战斗中展现出类似人类的防御姿态，强调其主动、有意识的抵抗行为。前文“我们剧烈摇晃”与后文“它像人一样自卫”形成对比，暗示船体虽非生物却具拟人化动态。钢架断裂与“挺直站立”细节强化其抗争感。未解问题：为何“像人一样”这一拟人化比喻未解释其生理机制或操控逻辑？",
+     "role": "原文",
+     "match": "The Nautilus defended itself like a human being.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 我们剧烈摇晃 / 它像人一样自卫 / 挺直站立 / 像人一样"
+    },
+    {
+     "t": "第 45 章 · 2395 “We must hold on",
+     "e": "“We must hold on,” said Ned, “and look after the bolts. We may still be saved if we stick to the Nautilus——”",
+     "loc": "第 45 章 · 2395 · 先定位原文再独立生成",
+     "n": "这句话是内德在紧急情境下的指令，强调坚持不放弃并检查固定装置，暗示他们仍可能获救，前提是继续依赖鹦鹉螺号。其中“hold on”是核心动作，指向维持现状；“look after the bolts”是具体操作，关乎设备安全。两者构成行动与保障的关联。但原文未说明为何“bolts”如此关键，也未解释“Nautilus”为何能成为救命关键，这仍是未解之谜。",
+     "role": "原文",
+     "match": "“We must hold on,” said Ned, “and look after the bolts.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 45 章 · 2396 He had not finis",
+     "e": "He had not finished the words when we heard a crashing noise, the bolts gave way, and the boat, torn from its groove, was hurled like a stone from a sling into the midst of the whirlpool.",
+     "loc": "第 45 章 · 2396 · 先定位原文再独立生成",
+     "n": "“他话未说完，我们便听见一声巨响，螺栓断裂，小艇脱离轨道，如石离 sling 般被抛入漩涡中心。”此句以“未完之言”与“突发巨响”形成因果转折，强调事件猝然发生。螺栓断裂是物理触发点，小艇被抛入漩涡则体现机械失效后的失控运动。原文未解释为何螺栓会突然断裂，亦未说明“sling”比喻是否暗示某种预设力量或工具。",
+     "role": "原文",
+     "match": "He had not finished the words when we heard a crashing noise, the bolt",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他话未说完，我们便听见一声巨响，螺栓断裂，小艇脱离轨道，如石离 sling 般被抛入漩涡中心。 / 未完之言 / 突发巨响"
+    },
+    {
+     "t": "第 45 章 · 2397 My head struck o",
+     "e": "My head struck on a piece of iron, and with the violent shock I lost all consciousness.",
+     "loc": "第 45 章 · 2397 · 先定位原文再独立生成",
+     "n": "头部撞击铁物引发剧烈冲击，直接导致意识丧失。此处“violent shock”是物理冲击的直接结果，与“lost all consciousness”构成因果关系。铁物作为硬质障碍物，强化了冲击的破坏性。但原文未说明撞击后是否立即失去意识，或是否伴随其他生理反应，如呼吸暂停或肌肉僵直，这些细节未被记录。",
+     "role": "原文",
+     "match": "My head struck on a piece of iron, and with the violent shock I lost a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 46 章 · 2400 I cannot tell. B",
+     "e": "THUS ENDS THE VOYAGE under the seas. What passed during that night—how the boat escaped from the eddies of the Maelstrom, how Ned Land, Conseil, and myself ever came out of the gulf—I cannot tell. But when I returned to consciousness, I was lying in a fisherman’s hut, on the Lofoten Isles. My two companions, safe and sound, were near me holding my hands. We embraced each other heartily.",
+     "loc": "第 46 章 · 2400 · 模型定位",
+     "n": "‘I cannot tell’ 以谦逊姿态切断叙事掌控权，将因果链从‘我’的主动操控转向不可知的外部力量——这句否定性陈述，反而强化了后文‘我’被动苏醒、被安置于渔夫小屋的荒诞感。‘Lofoten Isles’ 与‘fisherman’s hut’ 的具体地理与空间设定，将前文‘马尔斯特罗姆漩涡’的混沌海洋，骤然锚定在陆地现实，形成剧烈的叙事转折。‘safe and sound’ 与‘embraced each other heartily’ 的并置，暗示三人经历生死后的情感重聚，但‘holding my hands’ 的动作细节，却未说明是否曾被救援或是否主动相认，留下‘谁救了我’的悬而未决——这正是凡尔纳刻意留下的技术性叙事缺口：没有救援者，没有时间线，只有‘我’的意识重启与情感重聚，构成一个无解的生存奇迹。",
+     "role": "原文",
+     "match": "I cannot tell. But when I returned to consciousness, I was lying in a fisherman’s hut, on the Lofoten Isles. My two companions, safe and sound, were near me holding my hands. We embraced each other heartily.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　马尔斯特罗姆漩涡 / 谁救了我"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

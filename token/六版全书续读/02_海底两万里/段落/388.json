@@ -1,0 +1,60 @@
+{
+ "id": 388,
+ "text": "At the same time I felt the boat rolling. The iron-plated monster had evidently just risen to the surface of the ocean to breathe, after the fashion of whales. I found out from that the mode of ventilating the boat.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "7",
+   215
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "plated",
+  "mode",
+  "fashion",
+  "rolling"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   159
+  ],
+  [
+   159,
+   215
+  ]
+ ],
+ "center": [
+  159,
+  215
+ ],
+ "quote": " I found out from that the mode of ventilating the boat.",
+ "contrast": " The iron-plated monster had evidently just risen to the surface of the ocean to breathe, after the fashion of whales.",
+ "previous": 0.6324488520622253,
+ "link": 619,
+ "similarity": 0.7725,
+ "note": "邻段对照。跨章 619，共词 boat, iron。",
+ "ask": "结合「plated」，动机来自自述还是旁观推断？",
+ "interpretation": "作者通过观察铁甲船像鲸鱼般浮出水面呼吸，推断出其通风方式。此句明示作者从现象中归纳出功能机制，即船体通过周期性浮出水面实现空气流通。但原文未解释为何船体需如此设计，也未说明其内部结构如何配合此机制，这仍是未解之谜。",
+ "anchor": "I found out from that the mode of ventilating the boat.",
+ "offset": 160,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 160,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

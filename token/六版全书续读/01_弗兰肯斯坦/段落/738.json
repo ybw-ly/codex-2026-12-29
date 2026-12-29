@@ -1,0 +1,70 @@
+{
+ "id": 738,
+ "text": "You have read this strange and terrific story, Margaret; and do you not feel your blood congeal with horror like that which even now curdles mine? Sometimes, seized with sudden agony, he could not continue his tale; at others, his voice broken, yet piercing, uttered with difficulty the words so replete with anguish. His fine and lovely eyes were now lighted up with indignation, now subdued to downcast sorrow, and quenched in infinite wretchedness. Sometimes he commanded his countenance and tones, and related the most horrible incidents with a tranquil voice, suppressing every mark of agitation; then, like a volcano bursting forth, his face would suddenly change to an expression of the wildest rage, as he shrieked out imprecations on his persecutor.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "31",
+   758
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "piercing",
+  "quenched",
+  "commanded",
+  "replete"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   317
+  ],
+  [
+   317,
+   451
+  ],
+  [
+   451,
+   696
+  ],
+  [
+   696,
+   758
+  ]
+ ],
+ "center": [
+  451,
+  696
+ ],
+ "quote": " Sometimes he commanded his countenance and tones, and related the most horrible incidents with a tranquil voice, suppressing every mark of agitation; then, like a volcano bursting forth, his face would suddenly change to an expression of the wi",
+ "contrast": " Sometimes, seized with sudden agony, he could not continue his tale; at others, his voice broken, yet piercing, uttered with difficulty the words so replete with anguish.",
+ "previous": 0.20603495836257935,
+ "link": 706,
+ "similarity": 0.7205,
+ "note": "与上段关联较弱，线索「yet」。跨章 706，共词 agitation, tale。",
+ "ask": "结合「piercing」，动机来自自述还是旁观推断？",
+ "interpretation": "他有时能克制表情与语调，平静讲述最骇人事件，表面镇定却隐含压抑之苦。此句与前后情绪波动形成对比：前文描述他因痛苦而中断或嘶吼，后文则突显其强压情绪的克制能力。这种“克制”暗示他试图控制叙事节奏以应对听众或自身心理。但原文未解释他为何能如此克制，亦未说明这种克制是否真实或持久，是明示其行为模式，但动机与心理机制未解。",
+ "anchor": "Sometimes he commanded his countenance and tones, and related the most",
+ "offset": 452,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 274,
+  "total_tokens": 387,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "克制"
+ ]
+}

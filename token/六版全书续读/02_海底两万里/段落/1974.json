@@ -1,0 +1,54 @@
+{
+ "id": 1974,
+ "text": "“I believe we shall,” I said in a tone of firm conviction.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "39",
+   58
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "conviction",
+  "firm",
+  "tone",
+  "believe"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "“I believe we shall,” I said in a tone of firm conviction.",
+ "contrast": "",
+ "previous": 0.47487813234329224,
+ "link": 2130,
+ "similarity": 0.7268,
+ "note": "邻段对照。跨章 2130，向量相近，未命中共词。",
+ "ask": "结合「conviction」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话通过“firm conviction”强调说话者对未来的坚定信念，语气中透露出不容置疑的自信。短语“I believe we shall”是核心主张，而“tone of firm conviction”则强化了这种信念的外在表现，暗示其并非空谈。但原文未说明“我们”指谁、目标为何，也未交代为何如此确信，这些细节仍悬而未决。",
+ "anchor": "“I believe we shall,” I said in a tone of firm conviction.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 128,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们"
+ ]
+}

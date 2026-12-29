@@ -1,0 +1,52 @@
+{
+ "id": 1337,
+ "text": "I looked at my companions; they were armed like us, and, more than that, Ned Land was brandishing an enormous harpoon, which he had placed in the boat before leaving the Nautilus.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "27",
+   179
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "brandishing",
+  "armed",
+  "leaving",
+  "harpoon"
+ ],
+ "spans": [
+  [
+   0,
+   179
+  ]
+ ],
+ "center": [
+  0,
+  179
+ ],
+ "quote": "I looked at my companions; they were armed like us, and, more than that, Ned Land was brandishing an enormous harpoon, which he had placed in the boat before leaving the Nautilus.",
+ "contrast": "",
+ "previous": 0.5111122727394104,
+ "link": 205,
+ "similarity": 0.7598,
+ "note": "邻段对照。跨章 205，共词 harpoon, land。",
+ "ask": "结合「brandishing」，动机来自自述还是旁观推断？",
+ "interpretation": "我环顾同伴，他们装备与我们无异，且不止于此——暗示他们同样具备攻击或防御能力。此处“more than that”强调Ned Land手持巨叉的特殊性，凸显其作为武器的威慑力。该短语连接装备平等与个体差异，暗示团队中存在角色分工。未解问题：为何仅Ned Land的武器被特别强调？是否暗示其行动倾向或后续冲突？",
+ "anchor": "I looked at my companions; they were armed like us, and, more than tha",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 158,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

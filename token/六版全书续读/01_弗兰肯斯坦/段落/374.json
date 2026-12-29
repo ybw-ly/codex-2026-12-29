@@ -1,0 +1,58 @@
+{
+ "id": 374,
+ "text": "“I cannot describe to you the agony that these reflections inflicted upon me: I tried to dispel them, but sorrow only increased with knowledge. Oh, that I had for ever remained in my native wood, nor known nor felt beyond the sensations of hunger, thirst, and heat!",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "19",
+   265
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "dispel",
+  "inflicted",
+  "heat",
+  "beyond"
+ ],
+ "spans": [
+  [
+   0,
+   143
+  ],
+  [
+   143,
+   265
+  ]
+ ],
+ "center": [
+  0,
+  143
+ ],
+ "quote": "“I cannot describe to you the agony that these reflections inflicted upon me: I tried to dispel them, but sorrow only increased with knowledge.",
+ "contrast": " Oh, that I had for ever remained in my native wood, nor known nor felt beyond the sensations of hunger, thirst, and heat!",
+ "previous": 0.6230932474136353,
+ "link": 456,
+ "similarity": 0.7493,
+ "note": "邻段对照，线索「but」。跨章 456，共词 agony。",
+ "ask": "结合「dispel」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示作者因沉思而承受剧烈痛苦，且这种痛苦无法言喻。短语“inflicted upon me”表明痛苦是外部反思施加于内心的，非主动产生。与后文“sorrow only increased with knowledge”呼应，说明痛苦源于认知深化。未解决的问题：为何“反思”本身会引发如此剧烈痛苦？是否因认知颠覆了原有生存状态？",
+ "anchor": "“I cannot describe to you the agony that these reflections inflicted u",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 168,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "反思"
+ ]
+}

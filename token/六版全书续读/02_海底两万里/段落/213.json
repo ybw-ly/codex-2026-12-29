@@ -1,0 +1,52 @@
+{
+ "id": 213,
+ "text": "“Sir,” said the commander, “you have steam up?”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "38",
+   47
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "steam",
+  "commander"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "“Sir,” said the commander, “you have steam up?”",
+ "contrast": "",
+ "previous": 0.5327600836753845,
+ "link": 94,
+ "similarity": 0.679,
+ "note": "邻段对照。跨章 94，共词 steam。",
+ "ask": "结合「steam」，答复改变了先前哪项要求？",
+ "interpretation": "指挥官以正式口吻询问“您有蒸汽压了吗？”，这是在确认舰船或蒸汽动力设备是否已准备就绪。该句结构为直接引语，体现军事场景中的即时沟通。短语“steam up”是航海术语，指蒸汽机启动后蒸汽压力达到可操作水平。此问句隐含对行动准备状态的紧迫性要求，但未说明指挥官为何此刻询问，也未交代对方是否已回应或设备状态如何。",
+ "anchor": "“Sir,” said the commander, “you have steam up?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 127,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "您有蒸汽压了吗？"
+ ]
+}

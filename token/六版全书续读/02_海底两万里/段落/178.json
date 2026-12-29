@@ -1,0 +1,56 @@
+{
+ "id": 178,
+ "text": "AT THIS CRY THE whole ship’s crew hurried toward the harpooner—commander, officers, masters, sailors, cabin boys, even the engineers left their engines, and the stokers their furnaces.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "3",
+   184
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "furnaces",
+  "engineers",
+  "engines",
+  "masters"
+ ],
+ "spans": [
+  [
+   0,
+   184
+  ]
+ ],
+ "center": [
+  0,
+  184
+ ],
+ "quote": "AT THIS CRY THE whole ship’s crew hurried toward the harpooner—commander, officers, masters, sailors, cabin boys, even the engineers left their engines, and the stokers their furnaces.",
+ "contrast": "",
+ "previous": 0.39445504546165466,
+ "link": 1485,
+ "similarity": 0.636,
+ "note": "邻段对照。跨章 1485，共词 crew。",
+ "ask": "结合「furnaces」，行动改变了谁的处境？",
+ "interpretation": "当这一呼喊响起，全船船员——从指挥官、军官、船长、水手到伙计，甚至工程师和炉工——纷纷放下手中事务奔向捕鲸手。此句强调“呼喊”触发了全员响应，凸显捕鲸手在船员中的核心地位。但原文未说明“呼喊”内容或为何如此紧急，也未解释为何“捕鲸手”能引发如此统一行动。",
+ "anchor": "AT THIS CRY THE whole ship’s crew hurried toward the harpooner—command",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 160,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "呼喊",
+  "呼喊",
+  "捕鲸手"
+ ]
+}

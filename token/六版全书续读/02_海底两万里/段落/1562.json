@@ -1,0 +1,50 @@
+{
+ "id": 1562,
+ "text": "“I do not know,” I answered.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "30",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "answered",
+  "know"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“I do not know,” I answered.",
+ "contrast": "",
+ "previous": 0.30499401688575745,
+ "link": 1755,
+ "similarity": 0.6868,
+ "note": "与上段关联较弱。跨章 1755，共词 know。",
+ "ask": "结合「answered」，答复改变了先前哪项要求？",
+ "interpretation": "该句为人物直接回应，明示其拒绝提供信息或承认无知。短语“I do not know”构成核心否定，表明说话者缺乏认知或不愿透露；“I answered”则确认该回应是主动作出的，非被动反应。此句与上下文互动有关，但原文未说明提问内容或对方反应，故无法判断其是否出于回避、诚实或策略。未解决的问题：该回答是否具有防御性？是否暗示后续情节？",
+ "anchor": "“I do not know,” I answered.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 116,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

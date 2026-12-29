@@ -1,0 +1,79 @@
+{
+ "id": 691,
+ "text": "After an interval I arose and, as if by instinct, crawled into the room where the corpse of my beloved lay. There were women weeping around—I hung over it, and joined my sad tears to theirs—all this time no distinct idea presented itself to my mind; but my thoughts rambled to various subjects, reflecting confusedly on my misfortunes and their cause. I was bewildered in a cloud of wonder and horror. The death of William, the execution of Justine, the murder of Clerval, and lastly of my wife; even at that moment I knew not that my only remaining friends were safe from the malignity of the fiend; my father even now might be writhing under his grasp, and Ernest might be dead at his feet. This idea made me shudder and recalled me to action. I started up and resolved to return to Geneva with all possible speed.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "14",
+   816
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "idea",
+  "recalled",
+  "interval",
+  "women"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   351
+  ],
+  [
+   351,
+   401
+  ],
+  [
+   401,
+   646
+  ],
+  [
+   646,
+   692
+  ],
+  [
+   692,
+   745
+  ],
+  [
+   745,
+   816
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "After an interval I arose and, as if by instinct, crawled into the room where the corpse of my beloved lay.",
+ "contrast": " I started up and resolved to return to Geneva with all possible speed.",
+ "previous": 0.7343055605888367,
+ "link": 713,
+ "similarity": 0.813,
+ "note": "延续上段，线索「if」。跨章 713，共词 william, around, geneva, father。",
+ "ask": "结合「idea」，行动改变了谁的处境？",
+ "interpretation": "作者在经历一段沉默后突然起身，仿佛本能驱使，爬进妻子尸体所在的房间。这一动作体现其心理崩溃后的自动反应，而非理性选择，暗示潜意识中对亡妻的执念与无法控制的悲痛。与后文“我思绪混乱”形成因果：身体行为先于意识清醒。未解问题：为何“本能”会如此强烈？是否与前文“fiend”的威胁有关？",
+ "anchor": "After an interval I arose and, as if by instinct, crawled into the roo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 300,
+  "total_tokens": 394,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我思绪混乱",
+  "本能"
+ ]
+}

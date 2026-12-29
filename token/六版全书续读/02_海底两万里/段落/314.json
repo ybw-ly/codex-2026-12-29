@@ -1,0 +1,64 @@
+{
+ "id": 314,
+ "text": "There was no doubt about it! This monster, this natural phenomenon that had puzzled the learned world, and overthrown and misled the imagination of seamen of both hemispheres, was, it must be owned, a still more astonishing phenomenon, inasmuch as it was simply a human construction.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "62",
+   283
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "phenomenon",
+  "seamen",
+  "owned",
+  "overthrown"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   273
+  ],
+  [
+   273,
+   283
+  ]
+ ],
+ "center": [
+  28,
+  273
+ ],
+ "quote": " This monster, this natural phenomenon that had puzzled the learned world, and overthrown and misled the imagination of seamen of both hemispheres, was, it must be owned, a still more astonishing phenomenon, inasmuch as it was simply a human con",
+ "contrast": "There was no doubt about it!",
+ "previous": 0.5865848064422607,
+ "link": 5,
+ "similarity": 0.7396,
+ "note": "邻段对照。跨章 5，共词 human, world。",
+ "ask": "结合「phenomenon」，转变之前的必要条件是什么？",
+ "interpretation": "该短语指代一个曾被科学界困惑、误导航海者的“自然现象”，实则为人类建造物。作者强调其“怪物”属性，凸显认知错位：学者误以为是自然奇观，实为人为产物。此描述与后文“人类构造”形成转折，揭示认知颠覆。未解问题：为何该构造被误认为自然？其设计如何引发全球航海者误解？",
+ "anchor": "This monster, this natural phenomenon that had puzzled the learned wor",
+ "offset": 29,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 172,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自然现象",
+  "怪物",
+  "人类构造"
+ ]
+}

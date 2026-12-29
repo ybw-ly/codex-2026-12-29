@@ -1,0 +1,53 @@
+{
+ "id": 50,
+ "text": "VERY CORDIALLY YOURS,",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "28",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "yours",
+  "cordially"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "VERY CORDIALLY YOURS,",
+ "contrast": "",
+ "previous": 0.33392590284347534,
+ "link": 2329,
+ "similarity": 0.5706,
+ "note": "与上段关联较弱。跨章 2329，向量相近，未命中共词。",
+ "ask": "结合「yours」，观察者看不到什么？",
+ "interpretation": "“VERY CORDIALLY YOURS,” 是一封正式书信结尾的敬语，表明写信人以诚挚、礼貌的态度收尾，常用于商务或官方场合。它比“Yours sincerely”更显热情，但不如“Yours faithfully”普遍。该短语与信件整体正式语体一致，暗示写信人重视礼仪。但原文未说明收信人身份或信件具体目的，无法判断此敬语是否恰当或是否符合文化惯例。",
+ "anchor": "VERY CORDIALLY YOURS,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 116,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Yours sincerely",
+  "Yours faithfully"
+ ]
+}

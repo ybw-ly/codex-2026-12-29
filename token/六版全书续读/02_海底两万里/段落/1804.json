@@ -1,0 +1,106 @@
+{
+ "id": 1804,
+ "text": "Much longer should I have remained at the window, admiring the beauties of sea and sky, but the panels closed. At this moment the Nautilus arrived at the side of this high perpendicular wall. What it would do I could not guess. I returned to my room; it no longer moved. I laid myself down with the full intention of waking after a few hours’ sleep, but it was eight o’clock the next day when I entered the saloon. I looked at the manometer. It told me that the Nautilus was floating on the surface of the ocean. Besides, I heard steps on the platform. I went to the panel. It was open; but instead of broad daylight, as I expected, I was surrounded by profound darkness. Where were we? Was I mistaken? Was it still night? No; not a star was shining, and night has not that utter darkness.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "7",
+   789
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "darkness",
+  "star",
+  "longer",
+  "beauties"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   191
+  ],
+  [
+   191,
+   227
+  ],
+  [
+   227,
+   270
+  ],
+  [
+   270,
+   414
+  ],
+  [
+   414,
+   441
+  ],
+  [
+   441,
+   512
+  ],
+  [
+   512,
+   552
+  ],
+  [
+   552,
+   573
+  ],
+  [
+   573,
+   671
+  ],
+  [
+   671,
+   686
+  ],
+  [
+   686,
+   702
+  ],
+  [
+   702,
+   722
+  ],
+  [
+   722,
+   789
+  ]
+ ],
+ "center": [
+  441,
+  512
+ ],
+ "quote": " It told me that the Nautilus was floating on the surface of the ocean.",
+ "contrast": "Much longer should I have remained at the window, admiring the beauties of sea and sky, but the panels closed.",
+ "previous": 0.7310544848442078,
+ "link": 2355,
+ "similarity": 0.9135,
+ "note": "延续上段，线索「but」。跨章 2355，共词 darkness, longer, night, expected。",
+ "ask": "结合「darkness」，观察者看不到什么？",
+ "interpretation": "该句明示“压强计显示鹦鹉螺号正浮于海面”，是作者通过仪器读数确认位置的客观依据。此前他因舱门关闭、环境突变而困惑，此句提供关键数据支撑其判断。但原文未解释为何压强计读数与视觉所见（黑暗）矛盾，也未说明鹦鹉螺号如何从深海突然升至海面，这构成未解的技术逻辑问题。",
+ "anchor": "It told me that the Nautilus was floating on the surface of the ocean.",
+ "offset": 442,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 299,
+  "total_tokens": 397,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "压强计显示鹦鹉螺号正浮于海面"
+ ]
+}

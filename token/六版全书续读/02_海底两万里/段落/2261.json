@@ -1,0 +1,63 @@
+{
+ "id": 2261,
+ "text": "This man’s name! his history written by himself! His mystery would then be revealed some day.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "26",
+   93
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "revealed",
+  "written",
+  "mystery",
+  "history"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   48
+  ],
+  [
+   48,
+   93
+  ]
+ ],
+ "center": [
+  0,
+  16
+ ],
+ "quote": "This man’s name!",
+ "contrast": " his history written by himself!",
+ "previous": 0.6354340314865112,
+ "link": 2405,
+ "similarity": 0.7203,
+ "note": "邻段对照。跨章 2405，共词 history, name。",
+ "ask": "结合「revealed」，动机来自自述还是旁观推断？",
+ "interpretation": "“this man’s name!”强调对身份的确认，暗示其自我书写的历史将揭示其神秘性。该短语作为感叹句，凸显作者对“他”主动记录自身经历的重视，与后文“his history written by himself”形成因果呼应。但原文未说明为何仅凭名字就能揭开其神秘，也未解释“自我书写”如何必然导致真相浮现，这仍是未解之问。",
+ "anchor": "This man’s name!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 125,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "this man",
+  "自我书写"
+ ]
+}

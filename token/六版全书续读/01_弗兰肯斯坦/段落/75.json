@@ -1,0 +1,79 @@
+{
+ "id": 75,
+ "text": "Will you smile at the enthusiasm I express concerning this divine wanderer? You would not if you saw him. You have been tutored and refined by books and retirement from the world, and you are, therefore, somewhat fastidious; but this only renders you the more fit to appreciate the extraordinary merits of this wonderful man. Sometimes I have endeavoured to discover what quality it is which he possesses that elevates him so immeasurably above any other person I ever knew. I believe it to be an intuitive discernment; a quick but never-failing power of judgment; a penetration into the causes of things, unequalled for clearness and precision; add to this a facility of expression, and a voice whose varied intonations are soul-subduing music.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "81",
+   745
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "wanderer",
+  "quality",
+  "elevates",
+  "precision"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ],
+  [
+   75,
+   105
+  ],
+  [
+   105,
+   325
+  ],
+  [
+   325,
+   474
+  ],
+  [
+   474,
+   719
+  ],
+  [
+   719,
+   745
+  ]
+ ],
+ "center": [
+  105,
+  325
+ ],
+ "quote": " You have been tutored and refined by books and retirement from the world, and you are, therefore, somewhat fastidious; but this only renders you the more fit to appreciate the extraordinary merits of this wonderful man.",
+ "contrast": " You would not if you saw him.",
+ "previous": 0.6628364324569702,
+ "link": 27,
+ "similarity": 0.7227,
+ "note": "延续上段，线索「if」。跨章 27，共词 refined, renders, person, will。",
+ "ask": "结合「wanderer」，观察者看不到什么？",
+ "interpretation": "该短语表明说话者认为听者因长期接触书籍与隐居生活而变得挑剔。这种修养使听者更难被粗俗或平凡的事物打动，却也更易欣赏非凡人物的特质。作者将听者的“挑剔”与“欣赏能力”并置，暗示后者是前者被“提升”的结果。但原文未解释为何“挑剔”与“欣赏能力”之间存在正向关联，也未说明“隐居”如何具体塑造这种判断力。",
+ "anchor": "You have been tutored and refined by books and retirement from the wor",
+ "offset": 106,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 271,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "挑剔",
+  "欣赏能力",
+  "提升",
+  "挑剔",
+  "欣赏能力",
+  "隐居"
+ ]
+}

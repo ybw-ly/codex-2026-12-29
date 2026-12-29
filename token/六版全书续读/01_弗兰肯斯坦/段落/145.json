@@ -1,0 +1,79 @@
+{
+ "id": 145,
+ "text": "My father made no reproach in his letters, and only took notice of my silence by inquiring into my occupations more particularly than before. Winter, spring, and summer passed away during my labours; but I did not watch the blossom or the expanding leaves—sights which before always yielded me supreme delight—so deeply was I engrossed in my occupation. The leaves of that year had withered before my work drew near to a close; and now every day showed me more plainly how well I had succeeded. But my enthusiasm was checked by my anxiety, and I appeared rather like one doomed by slavery to toil in the mines, or any other unwholesome trade, than an artist occupied by his favourite employment. Every night I was oppressed by a slow fever, and I became nervous to a most painful degree; the fall of a leaf startled me, and I shunned my fellow-creatures as if I had been guilty of a crime. Sometimes I grew alarmed at the wreck I perceived that I had become; the energy of my purpose alone sustained me: my labours would soon end, and I believed that exercise and amusement would then drive away incipient disease; and I promised myself both of these when my creation should be completed.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "15",
+   1188
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "leaves",
+  "labours",
+  "reproach",
+  "supreme"
+ ],
+ "spans": [
+  [
+   0,
+   141
+  ],
+  [
+   141,
+   353
+  ],
+  [
+   353,
+   494
+  ],
+  [
+   494,
+   695
+  ],
+  [
+   695,
+   889
+  ],
+  [
+   889,
+   1134
+  ],
+  [
+   1134,
+   1188
+  ]
+ ],
+ "center": [
+  141,
+  353
+ ],
+ "quote": " Winter, spring, and summer passed away during my labours; but I did not watch the blossom or the expanding leaves—sights which before always yielded me supreme delight—so deeply was I engrossed in my occupation.",
+ "contrast": "My father made no reproach in his letters, and only took notice of my silence by inquiring into my occupations more particularly than before.",
+ "previous": 0.48653945326805115,
+ "link": 500,
+ "similarity": 0.7961,
+ "note": "邻段对照，线索「but」。跨章 500，共词 away, purpose, degree, work。",
+ "ask": "结合「leaves」，观察者看不到什么？",
+ "interpretation": "冬季、春季与夏季在作者劳作中悄然流逝，他却未留意自然更迭，因全神贯注于创作。此句明示时间流逝与专注状态，暗示其精神脱离日常感知。未提及的细节是：为何他“未留意”？是否因心理状态或刻意回避？原文未解释其“未留意”的动机，仅陈述事实，未揭示深层心理机制。",
+ "anchor": "Winter, spring, and summer passed away during my labours; but I did no",
+ "offset": 142,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 371,
+  "total_tokens": 459,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未留意",
+  "未留意"
+ ]
+}

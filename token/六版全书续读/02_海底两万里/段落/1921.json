@@ -1,0 +1,66 @@
+{
+ "id": 1921,
+ "text": "“I was right in saying that whales had natural enemies enough, without counting man. These will have plenty to do before long. Do you see, M. Aronnax, about eight miles to leeward, those blackish moving points?”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "59",
+   211
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "counting",
+  "enemies",
+  "plenty",
+  "leeward"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ],
+  [
+   84,
+   126
+  ],
+  [
+   126,
+   141
+  ],
+  [
+   141,
+   211
+  ]
+ ],
+ "center": [
+  0,
+  84
+ ],
+ "quote": "“I was right in saying that whales had natural enemies enough, without counting man.",
+ "contrast": " Aronnax, about eight miles to leeward, those blackish moving points?”",
+ "previous": 0.6582866907119751,
+ "link": 1329,
+ "similarity": 0.7099,
+ "note": "邻段对照。跨章 1329，共词 aronnax, will。",
+ "ask": "结合「counting」，行动改变了谁的处境？",
+ "interpretation": "该句表明说话者此前已断言鲸鱼拥有足够多的自然天敌，无需再考虑人类。此断言基于眼前所见——远处八海里外的黑色移动物，暗示这些生物正逼近鲸群，构成真实威胁。此短语与后文视觉观察形成因果关系：自然天敌的存在被视觉证据证实。未解决的问题是：这些“黑色移动点”究竟是何种生物？其数量与行动意图是否足以构成对鲸群的实质性威胁？",
+ "anchor": "“I was right in saying that whales had natural enemies enough, without",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 162,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "黑色移动点"
+ ]
+}

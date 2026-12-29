@@ -1,0 +1,61 @@
+{
+ "id": 479,
+ "text": "“You must create a female for me, with whom I can live in the interchange of those sympathies necessary for my being. This you alone can do; and I demand it of you as a right which you must not refuse to concede.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "3",
+   213
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "interchange",
+  "sympathies",
+  "female",
+  "concede"
+ ],
+ "spans": [
+  [
+   0,
+   117
+  ],
+  [
+   117,
+   213
+  ]
+ ],
+ "center": [
+  0,
+  117
+ ],
+ "quote": "“You must create a female for me, with whom I can live in the interchange of those sympathies necessary for my being.",
+ "contrast": " This you alone can do; and I demand it of you as a right which you must not refuse to concede.”",
+ "previous": 0.4708687365055084,
+ "link": 476,
+ "similarity": 0.7205,
+ "note": "邻段对照。跨章 476，共词 create, alone。",
+ "ask": "结合「interchange」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示“我要求你创造一个女性伴侣”，以满足其情感交流需求，强调“你唯一能做”与“必须答应”的强制性。短语“interchange of those sympathies”指代情感互动的双向性，暗示创造者需承担伦理责任。但原文未说明“必要性”的具体生理或心理依据，亦未解释“我”为何无法自行完成此创造，此为未解决之点。",
+ "anchor": "“You must create a female for me, with whom I can live in the intercha",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 165,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我要求你创造一个女性伴侣",
+  "你唯一能做",
+  "必须答应",
+  "必要性"
+ ]
+}

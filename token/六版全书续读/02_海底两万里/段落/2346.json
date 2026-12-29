@@ -1,0 +1,56 @@
+{
+ "id": 2346,
+ "text": "At five o’clock, the log showed that the speed of the Nautilus was slackening, and I knew that it was allowing them to draw nearer. Besides, the reports were heard more distinctly, and the projectiles, laboring through the ambient water, were extinguished with a strange hissing noise.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "49",
+   285
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "ambient",
+  "projectiles",
+  "allowing",
+  "reports"
+ ],
+ "spans": [
+  [
+   0,
+   131
+  ],
+  [
+   131,
+   285
+  ]
+ ],
+ "center": [
+  0,
+  131
+ ],
+ "quote": "At five o’clock, the log showed that the speed of the Nautilus was slackening, and I knew that it was allowing them to draw nearer.",
+ "contrast": " Besides, the reports were heard more distinctly, and the projectiles, laboring through the ambient water, were extinguished with a strange hissing noise.",
+ "previous": 0.7163455486297607,
+ "link": 2142,
+ "similarity": 0.7763,
+ "note": "延续上段。跨章 2142，共词 noise, heard, water, nautilus。",
+ "ask": "结合「ambient」，转变之前的必要条件是什么？",
+ "interpretation": "五点时，航海日志显示鹦鹉螺号速度减缓，表明它主动放慢以让敌方逼近。这一操作与后续炮弹声更清晰、水中弹道伴随嘶嘶声形成因果关联：减速使敌方火力更易命中，同时水下环境变化放大了弹道特征。未解问题：为何此时减速而非更早或更晚？是否与潜艇深度或敌方位置有关？",
+ "anchor": "At five o’clock, the log showed that the speed of the Nautilus was sla",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 180,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

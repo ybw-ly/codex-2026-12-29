@@ -1,0 +1,56 @@
+{
+ "id": 346,
+ "text": "The other replied by a shake of the head, and added two or three perfectly incomprehensible words. Then he seemed to question me by a look.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "23",
+   139
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "shake",
+  "incomprehensible",
+  "perfectly",
+  "added"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   139
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "The other replied by a shake of the head, and added two or three perfectly incomprehensible words.",
+ "contrast": " Then he seemed to question me by a look.",
+ "previous": 0.5176976919174194,
+ "link": 2220,
+ "similarity": 0.6639,
+ "note": "邻段对照。跨章 2220，向量相近，未命中共词。",
+ "ask": "结合「shake」，答复改变了先前哪项要求？",
+ "interpretation": "该句描述一方以摇头回应，随后又说了两三个完全无法理解的词，动作与语言均显模糊。摇头是明确的肢体反应，而“incomprehensible words”则暗示沟通失败，二者共同构成非语言与语言的双重隔阂。此回应可能意在表达拒绝或困惑，但未说明其动机或后续影响。原文未解释为何对方选择摇头而非其他动作，也未说明“incomprehensible”是否因语境或文化差异所致。",
+ "anchor": "The other replied by a shake of the head, and added two or three perfe",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 148,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 1231,
+ "text": "I now borrow from the daily notes of Master Conseil. “Certain fish of the genus petrodon peculiar to those seas, with red backs and white chests, which are distinguished by three rows of longitudinal filaments, and some electrical, seven inches long, decked in the liveliest colors. Then, as specimens of other kinds, some ovoides, resembling an egg of a dark brown color, marked with white bands and without tails; diodons, real sea porcupines, furnished with spikes, and capable of swelling in such a way as to look like cushions bristling with darts; hippocampi, common to every ocean; some pegasi with lengthened snouts, which their pectoral fins, being much elongated and formed in the shape of wings, allow, if not to fly, at least to shoot into the air; pigeon spatulæ, with tails covered with many rings of shell; macrognathi with long jaws, an excellent fish, nine inches long, and bright with most agreeable colors; pale-colored calliomores, with rugged heads; and plenty of chætodons, with long and tubular muzzles, which kill insects by shooting them, as from an air-gun, with a single drop of water. These we may call the fly-catchers of the seas.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "14",
+   1160
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "tails",
+  "colors",
+  "inches",
+  "chests"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   282
+  ],
+  [
+   282,
+   527
+  ],
+  [
+   527,
+   772
+  ],
+  [
+   772,
+   1017
+  ],
+  [
+   1017,
+   1112
+  ],
+  [
+   1112,
+   1160
+  ]
+ ],
+ "center": [
+  52,
+  282
+ ],
+ "quote": " “Certain fish of the genus petrodon peculiar to those seas, with red backs and white chests, which are distinguished by three rows of longitudinal filaments, and some electrical, seven inches long, decked in the liveliest colors.",
+ "contrast": "ions bristling with darts; hippocampi, common to every ocean; some pegasi with lengthened snouts, which their pectoral fins, being much elongated and formed in the shape of wings, allow, if not to fly, at least to shoot into the air; pigeon spat",
+ "previous": 0.7572856545448303,
+ "link": 1649,
+ "similarity": 0.7749,
+ "note": "延续上段，线索「if」。跨章 1649，共词 tails, long, white, pectoral。",
+ "ask": "结合「tails」，观察者看不到什么？",
+ "interpretation": "该段落明示“petrodon”属鱼类为特定海域特有，具红背白胸及三排纵向丝状物，部分带电。此描述与其他物种（如卵形、刺猬状、海马等）并列，构成对海洋生物多样性的列举。短语“peculiar to those seas”暗示其分布局限性，但未说明为何仅限此海域，亦未解释其电性功能用途。原文未解决该物种生态位或电性演化机制。",
+ "anchor": "“Certain fish of the genus petrodon peculiar to those seas, with red b",
+ "offset": 53,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 391,
+  "total_tokens": 501,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

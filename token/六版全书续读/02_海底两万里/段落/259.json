@@ -1,0 +1,52 @@
+{
+ "id": 259,
+ "text": "My clothes encumbered me; they seemed glued to my body, and paralyzed my movements.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "6",
+   83
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "encumbered",
+  "glued",
+  "paralyzed",
+  "clothes"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "My clothes encumbered me; they seemed glued to my body, and paralyzed my movements.",
+ "contrast": "",
+ "previous": 0.387675017118454,
+ "link": 736,
+ "similarity": 0.6851,
+ "note": "邻段对照。跨章 736，共词 glued。",
+ "ask": "结合「encumbered」，观察者看不到什么？",
+ "interpretation": "衣物沉重束缚身体，仿佛粘附其上，使动作僵滞。此句通过“encumbered”“glued”“paralyzed”三词层层递进，强调衣物带来的物理与心理压迫感。明示衣物阻碍行动，暗示环境或心理状态异常。未解决的问题：为何衣物如此粘滞？是否因材质、环境或情绪所致？",
+ "anchor": "My clothes encumbered me; they seemed glued to my body, and paralyzed ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 136,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

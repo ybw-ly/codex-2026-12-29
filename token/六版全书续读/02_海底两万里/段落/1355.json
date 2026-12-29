@@ -1,0 +1,74 @@
+{
+ "id": 1355,
+ "text": "The shark had seemed to roar, if I might say so. The blood rushed in torrents from its wound. The sea was dyed red, and through the opaque liquid I could distinguish nothing more. Nothing more, until the moment when, like lightning, I saw the undaunted captain hanging on to one of the creature’s fins, struggling, as it were, hand to hand with the monster, and dealing successive blows at his enemy, yet still unable to give a decisive one.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "45",
+   441
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "dyed",
+  "struggling",
+  "enemy",
+  "opaque"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   93
+  ],
+  [
+   93,
+   179
+  ],
+  [
+   179,
+   424
+  ],
+  [
+   424,
+   441
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "The shark had seemed to roar, if I might say so.",
+ "contrast": " The blood rushed in torrents from its wound.",
+ "previous": 0.7907646298408508,
+ "link": 1929,
+ "similarity": 0.7798,
+ "note": "延续上段，线索「if」。跨章 1929，共词 dyed, hand, blows, blood。",
+ "ask": "结合「dyed」，动机来自自述还是旁观推断？",
+ "interpretation": "“the shark had seemed to roar”是作者对视觉或听觉感知的主观描述，暗示鲨鱼在攻击时发出巨大声响，但未证实其真实发声能力。此句与后文“血如 torrent”“海染红”形成感官叠加，强化灾难性场面。作者用“if I might say so”弱化断言，保留观察者立场。未解决的问题：作者为何强调“似乎”而非“确实”，是否因缺乏科学依据或为渲染戏剧性？",
+ "anchor": "The shark had seemed to roar, if I might say so.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 211,
+  "total_tokens": 318,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the shark had seemed to roar",
+  "血如 torrent",
+  "海染红",
+  "似乎",
+  "确实"
+ ]
+}

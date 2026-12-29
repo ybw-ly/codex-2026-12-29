@@ -1,0 +1,76 @@
+{
+ "id": 763,
+ "text": "I say seventy-five fathoms, though I had no instrument by which to judge the distance. But I knew that even in the clearest waters the solar rays could not penetrate further. And accordingly the darkness deepened. At ten paces not an object was visible. I was groping my way, when I suddenly saw a brilliant white light. Captain Nemo had just put his electric apparatus into use; his companion did the same, and Conseil and I followed their example. By turning a screw I established a communication between the wire and the spiral glass, and the sea, lit by our four lanterns, was illuminated for a circle of thirty-six yards.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "15",
+   626
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "groping",
+  "established",
+  "wire",
+  "illuminated"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   174
+  ],
+  [
+   174,
+   213
+  ],
+  [
+   213,
+   253
+  ],
+  [
+   253,
+   320
+  ],
+  [
+   320,
+   449
+  ],
+  [
+   449,
+   626
+  ]
+ ],
+ "center": [
+  449,
+  626
+ ],
+ "quote": " By turning a screw I established a communication between the wire and the spiral glass, and the sea, lit by our four lanterns, was illuminated for a circle of thirty-six yards.",
+ "contrast": " But I knew that even in the clearest waters the solar rays could not penetrate further.",
+ "previous": 0.7343253493309021,
+ "link": 2292,
+ "similarity": 0.8099,
+ "note": "延续上段，线索「But」。跨章 2292，共词 illuminated, fathoms, rays, glass。",
+ "ask": "结合「groping」，观察者看不到什么？",
+ "interpretation": "通过转动螺丝，他建立了电线与螺旋玻璃之间的连接，使电能得以传导，从而激活了照明装置。这一操作是电灯系统启动的关键步骤，连接了物理装置与光源，使原本黑暗的海水在三十码范围内被照亮。该动作明示了技术操作的直接性，但未说明为何螺旋玻璃需与电线连接，以及为何仅需转动螺丝即可完成电路接通，这仍是一个未解的技术细节。",
+ "anchor": "By turning a screw I established a communication between the wire and ",
+ "offset": 450,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 248,
+  "total_tokens": 345,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

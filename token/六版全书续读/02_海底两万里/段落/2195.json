@@ -1,0 +1,72 @@
+{
+ "id": 2195,
+ "text": "“This is it. In 1861, to the northeast of Teneriffe, very nearly in the same latitude we are in now, the crew of the dispatch-boat Alector perceived a monstrous cuttle-fish swimming in the waters. Captain Bouguer went near to the animal, and attacked it with harpoons and guns, without much success, for balls and harpoons glided over the soft flesh. After several fruitless attempts, the crew tried to pass a slip-knot round the body of the mollusk. The noose slipped as far as the caudal fins, and there stopped. They tried then to haul it on board, but its weight was so considerable that the tightness of the cord separated the tail from the body, and, deprived of this ornament, he disappeared under the water.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "26",
+   716
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "harpoons",
+  "tried",
+  "alector",
+  "fruitless"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   196
+  ],
+  [
+   196,
+   350
+  ],
+  [
+   350,
+   450
+  ],
+  [
+   450,
+   514
+  ],
+  [
+   514,
+   716
+  ]
+ ],
+ "center": [
+  12,
+  196
+ ],
+ "quote": " In 1861, to the northeast of Teneriffe, very nearly in the same latitude we are in now, the crew of the dispatch-boat Alector perceived a monstrous cuttle-fish swimming in the waters.",
+ "contrast": " They tried then to haul it on board, but its weight was so considerable that the tightness of the cord separated the tail from the body, and, deprived of this ornament, he disappeared under the water.”",
+ "previous": 0.4445444643497467,
+ "link": 2284,
+ "similarity": 0.8118,
+ "note": "邻段对照，线索「but」。跨章 2284，共词 several, board。",
+ "ask": "结合「harpoons」，转变之前的必要条件是什么？",
+ "interpretation": "1861年，位于特内里费岛东北方向、几乎与当前纬度相同的位置，船员目击到一只巨型乌贼。此地理坐标设定为事件发生的具体空间背景，暗示该海域可能具备特殊生态或洋流条件，利于巨型生物出现。但原文未解释为何该区域在当时被选为航行路线，也未说明是否曾有类似目击记录，这一地理关联性尚无进一步论证。",
+ "anchor": "In 1861, to the northeast of Teneriffe, very nearly in the same latitu",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 290,
+  "total_tokens": 387,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

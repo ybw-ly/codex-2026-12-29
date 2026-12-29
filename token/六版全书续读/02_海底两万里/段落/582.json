@@ -1,0 +1,49 @@
+{
+ "id": 582,
+ "text": "“What are they, captain?”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "21",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“What are they, captain?”",
+ "contrast": "",
+ "previous": 0.4300362169742584,
+ "link": 1131,
+ "similarity": 0.8758,
+ "note": "邻段对照。跨章 1131，向量相近，未命中共词。",
+ "ask": "结合「“What are they, capt」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是下属对船长的直接提问，语气中带疑惑与警觉，暗示观察到不明物体或现象。短语“what are they”表明对方尚未识别目标，而“captain”则强调权威性与现场指挥层级。此句未说明具体对象，仅设下认知悬念。未解决的问题是：说话者所指“they”究竟为何物？是否已构成威胁？",
+ "anchor": "“What are they, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 113,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what are they"
+ ]
+}

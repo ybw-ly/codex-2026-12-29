@@ -1,0 +1,63 @@
+{
+ "id": 1611,
+ "text": "I returned to my room much troubled, as one may believe. I vainly tried to sleep—I sought the connecting link between the apparitionof the diver and the chest filled with gold. Soon, I felt by certain movements of pitching and tossing that the Nautilus was leaving the depths and returning to the surface.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "80",
+   305
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "tossing",
+  "pitching",
+  "vainly",
+  "troubled"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   176
+  ],
+  [
+   176,
+   305
+  ]
+ ],
+ "center": [
+  56,
+  176
+ ],
+ "quote": " I vainly tried to sleep—I sought the connecting link between the apparitionof the diver and the chest filled with gold.",
+ "contrast": " Soon, I felt by certain movements of pitching and tossing that the Nautilus was leaving the depths and returning to the surface.",
+ "previous": 0.4303663671016693,
+ "link": 1152,
+ "similarity": 0.7985,
+ "note": "邻段对照。跨章 1152，共词 tried, sleep, felt, surface。",
+ "ask": "结合「tossing」，动机来自自述还是旁观推断？",
+ "interpretation": "作者因目睹潜水员幻象与金库之谜而心神不宁，徒劳尝试入睡，却执着于寻找两者间的关联。此短语揭示其心理状态：焦虑与理性思考并存，暗示他尚未厘清事件逻辑。他“徒劳”一词表明努力无效，但“寻求连接”显示其仍试图构建因果。未解问题：为何潜水员幻象与金库存在关联？是否暗示某种隐藏机制？",
+ "anchor": "I vainly tried to sleep—I sought the connecting link between the appar",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 177,
+  "total_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "徒劳",
+  "寻求连接"
+ ]
+}

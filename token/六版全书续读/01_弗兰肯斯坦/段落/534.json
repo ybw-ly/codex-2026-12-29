@@ -1,0 +1,68 @@
+{
+ "id": 534,
+ "text": "We passed a considerable period at Oxford, rambling among its environs, and endeavouring to identify every spot which might relate to the most animating epoch of English history. Our little voyages of discovery were often prolonged by the successive objects that presented themselves. We visited the tomb of the illustrious Hampden, and the field on which that patriot fell. For a moment my soul was elevated from its debasing and miserable fears, to contemplate the divine ideas of liberty and self-sacrifice, of which these sights were the monuments and the remembrancers. For an instant I dared to shake off my chains, and look around me with a free and lofty spirit; but the iron had eaten into my flesh, and I sank again, trembling and hopeless, into my miserable self.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "10",
+   774
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "self",
+  "rambling",
+  "epoch",
+  "prolonged"
+ ],
+ "spans": [
+  [
+   0,
+   178
+  ],
+  [
+   178,
+   284
+  ],
+  [
+   284,
+   374
+  ],
+  [
+   374,
+   574
+  ],
+  [
+   574,
+   774
+  ]
+ ],
+ "center": [
+  0,
+  178
+ ],
+ "quote": "We passed a considerable period at Oxford, rambling among its environs, and endeavouring to identify every spot which might relate to the most animating epoch of English history.",
+ "contrast": " For an instant I dared to shake off my chains, and look around me with a free and lofty spirit; but the iron had eaten into my flesh, and I sank again, trembling and hopeless, into my miserable self.",
+ "previous": 0.723838746547699,
+ "link": 293,
+ "similarity": 0.7707,
+ "note": "延续上段，线索「but」。跨章 293，共词 visited, soul, passed。",
+ "ask": "结合「self」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在牛津停留了一段时间，漫游其周边，试图寻找与英国历史上最激动人心时期相关的地点。这一行为是主动的探索，与后文对历史遗迹的参观直接相关，也暗示了作者试图通过环境触发情感共鸣。但“rambling”一词表明行动是随意而非系统，与后文“dared to shake off my chains”形成对比——前者是外在行为，后者是内在挣扎。未解决的问题：为何选择牛津？是否因它象征自由？原文未明示。",
+ "anchor": "We passed a considerable period at Oxford, rambling among its environs",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 274,
+  "total_tokens": 389,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": 1190,
+ "text": "I left him in the dying man’s cabin, and returned to my room, much affected by this scene. During the whole day, I was haunted by uncomfortable suspicions, and at night I slept badly, and, between my broken dreams, I fancied I heard distant sighs like the notes of a funeral psalm. Were they the prayers of the dead, murmured in that language that I could not understand?",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "38",
+   371
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "affected",
+  "haunted",
+  "uncomfortable",
+  "suspicions"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   281
+  ],
+  [
+   281,
+   371
+  ]
+ ],
+ "center": [
+  90,
+  281
+ ],
+ "quote": " During the whole day, I was haunted by uncomfortable suspicions, and at night I slept badly, and, between my broken dreams, I fancied I heard distant sighs like the notes of a funeral psalm.",
+ "contrast": "I left him in the dying man’s cabin, and returned to my room, much affected by this scene.",
+ "previous": 0.27111387252807617,
+ "link": 1152,
+ "similarity": 0.7141,
+ "note": "与上段关联较弱。跨章 1152，共词 left, heard。",
+ "ask": "结合「affected」，动机来自自述还是旁观推断？",
+ "interpretation": "整日中，我被不安的疑虑缠绕，这种情绪源于目睹濒死舱内场景后的心理冲击。疑虑具体指向未知的声响与死亡相关的暗示，如夜间幻听的哀叹，与“我听不懂的语言”形成认知断层。原文未明确说明这些疑虑是否指向特定人物或事件，仅暗示主观恐惧的持续性，未揭示其真实来源或是否具有现实依据。",
+ "anchor": "During the whole day, I was haunted by uncomfortable suspicions, and a",
+ "offset": 91,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 198,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我听不懂的语言"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 1522,
+ "text": "This cabin was dark, but soon my eyes accustomed themselves to the obscurity, and I perceived the pilot, a strong man, with his hands resting on the spokes of the wheel. Outside, the sea appeared vividly lit up by the lantern, which shed its rays from the back of the cabin to the other extremity of the platform.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "60",
+   313
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "cabin",
+  "vividly",
+  "shed",
+  "obscurity"
+ ],
+ "spans": [
+  [
+   0,
+   169
+  ],
+  [
+   169,
+   313
+  ]
+ ],
+ "center": [
+  169,
+  313
+ ],
+ "quote": " Outside, the sea appeared vividly lit up by the lantern, which shed its rays from the back of the cabin to the other extremity of the platform.",
+ "contrast": "This cabin was dark, but soon my eyes accustomed themselves to the obscurity, and I perceived the pilot, a strong man, with his hands resting on the spokes of the wheel.",
+ "previous": 0.7316921949386597,
+ "link": 335,
+ "similarity": 0.7454,
+ "note": "延续上段，线索「but」。跨章 335，共词 cabin, strong, eyes。",
+ "ask": "结合「cabin」，观察者看不到什么？",
+ "interpretation": "海面被灯笼照亮，光线从船舱后方延伸至平台尽头，形成鲜明视觉对比。灯笼作为光源，其光束方向与舱内黑暗环境构成反差，凸显了“vividly lit up”的视觉效果。但原文未说明灯笼为何能照亮如此远距离的海面，也未解释其光源强度或位置是否合理。",
+ "anchor": "Outside, the sea appeared vividly lit up by the lantern, which shed it",
+ "offset": 170,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 185,
+  "total_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

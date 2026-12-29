@@ -1,0 +1,83 @@
+{
+ "id": 740,
+ "text": "The light, which lit the soil thirty feet below the surface of the ocean, astonished me by its power. The solar rays shone through the watery mass easily, and dissipated all color, and I clearly distinguished objects at a distance of a hundred and fifty yards. Beyond that the tints darkened into fine gradations of ultramarine, and faded into vague obscurity. Truly this water which surrounded me was but another air denser than the terrestrial atmosphere, but almost as transparent. Above me was the calm surface of the sea. We were walking on fine, even sand, not wrinkled, as on a flat shore, which retains the impression of the billows. This dazzling carpet, really a reflector, repelled the rays of the sun with wonderful intensity, which accounted for the vibration which penetrated every atom of liquid. Shall I be believed when I say that, at the depth of thirty feet, I could see as if I was in broad daylight?",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "24",
+   920
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "fine",
+  "thirty",
+  "rays",
+  "dissipated"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   260
+  ],
+  [
+   260,
+   360
+  ],
+  [
+   360,
+   484
+  ],
+  [
+   484,
+   526
+  ],
+  [
+   526,
+   641
+  ],
+  [
+   641,
+   811
+  ],
+  [
+   811,
+   920
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "The light, which lit the soil thirty feet below the surface of the ocean, astonished me by its power.",
+ "contrast": " Truly this water which surrounded me was but another air denser than the terrestrial atmosphere, but almost as transparent.",
+ "previous": 0.6682116389274597,
+ "link": 640,
+ "similarity": 0.8342,
+ "note": "延续上段，线索「but」。跨章 640，共词 rays, solar, beyond, sand。",
+ "ask": "结合「fine」，观察者看不到什么？",
+ "interpretation": "该短语描述作者在水下三十英尺处所见之光，其强度足以照亮海底土壤，凸显水体透明度之高。此光源自水面太阳辐射，穿透力强，使远处物体清晰可见，与后文“百五十码外仍可辨物”形成因果关联。作者将水比作“更稠密的空气”，暗示其光学特性。未解问题：为何三十英尺深仍能见度如此之高？是否因水体纯净或光线折射特殊？此为明示事实，但未解释物理机制。",
+ "anchor": "The light, which lit the soil thirty feet below the surface of the oce",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 313,
+  "total_tokens": 436,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "百五十码外仍可辨物",
+  "更稠密的空气"
+ ]
+}

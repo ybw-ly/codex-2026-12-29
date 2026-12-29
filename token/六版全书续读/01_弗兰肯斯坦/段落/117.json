@@ -1,0 +1,68 @@
+{
+ "id": 117,
+ "text": "We sat late. We could not tear ourselves away from each other, nor persuade ourselves to say the word “Farewell!” It was said; and we retired under the pretence of seeking repose, each fancying that the other was deceived: but when at morning’s dawn I descended to the carriage which was to convey me away, they were all there—my father again to bless me, Clerval to press my hand once more, my Elizabeth to renew her entreaties that I would write often, and to bestow the last feminine attentions on her playmate and friend.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "8",
+   525
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "ourselves",
+  "each",
+  "seeking",
+  "feminine"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   113
+  ],
+  [
+   113,
+   358
+  ],
+  [
+   358,
+   525
+  ]
+ ],
+ "center": [
+  12,
+  113
+ ],
+ "quote": " We could not tear ourselves away from each other, nor persuade ourselves to say the word “Farewell!”",
+ "contrast": " It was said; and we retired under the pretence of seeking repose, each fancying that the other was deceived: but when at morning’s dawn I descended to the carriage which was to convey me away, they were all there—my father again to bless me, Cl",
+ "previous": 0.6584851145744324,
+ "link": 229,
+ "similarity": 0.7335,
+ "note": "邻段对照，线索「but」。跨章 229，共词 last, elizabeth, father。",
+ "ask": "结合「ourselves」，答复改变了先前哪项要求？",
+ "interpretation": "此句明示两人情感依恋，不愿分离，连“告别”之语也难启齿。其“tear ourselves away”暗示肢体与心理的黏连，与后文“pretence of seeking repose”形成反差——表面退避实则未真离。此短语与“Farewell!”被说出后众人“假装寻憩”呼应，凸显情感压抑下的虚假疏离。未解问题：为何“假装”却仍被对方察觉？是否因情感太深，或因彼此默契？",
+ "anchor": "We could not tear ourselves away from each other, nor persuade ourselv",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 235,
+  "total_tokens": 351,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "告别",
+  "假装寻憩",
+  "假装"
+ ]
+}

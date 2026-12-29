@@ -1,0 +1,69 @@
+{
+ "id": 55,
+ "text": "THREE SECONDS BEFORE THE arrival of J. B. Hobson’s letter, I no more thought of pursuing the unicorn than of attempting the passage of the North Sea. Three seconds after reading the letter of the Honorable Secretary of Marine, I felt that my true vocation, the sole end of my life, was to chase this disturbing monster, and purge it from the world.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "3",
+   348
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "letter",
+  "seconds",
+  "hobson",
+  "honorable"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   41
+  ],
+  [
+   41,
+   149
+  ],
+  [
+   149,
+   348
+  ]
+ ],
+ "center": [
+  41,
+  149
+ ],
+ "quote": " Hobson’s letter, I no more thought of pursuing the unicorn than of attempting the passage of the North Sea.",
+ "contrast": "THREE SECONDS BEFORE THE arrival of J.",
+ "previous": 0.504326343536377,
+ "link": 2011,
+ "similarity": 0.7084,
+ "note": "邻段对照。跨章 2011，共词 north。",
+ "ask": "结合「letter」，动机来自自述还是旁观推断？",
+ "interpretation": "在Hobson的信件抵达前三秒，作者对追捕独角兽毫无兴趣，甚至比渡北海还不可能。此句通过“no more...than...”结构，将“追独角兽”与“渡北海”并置，凸显前者在作者心中完全不可想象。后者是地理上不可能之事，前者则象征性地代表荒谬目标。但为何仅三秒后态度骤变？原文未解释信件内容如何触发如此剧烈转变，也未说明“独角兽”具体指代何物。",
+ "anchor": "Hobson’s letter, I no more thought of pursuing the unicorn than of att",
+ "offset": 42,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 195,
+  "total_tokens": 307,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "no more...than...",
+  "追独角兽",
+  "渡北海",
+  "独角兽"
+ ]
+}

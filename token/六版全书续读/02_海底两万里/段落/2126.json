@@ -1,0 +1,84 @@
+{
+ "id": 2126,
+ "text": "A cold sweat came over me. However, ought I to have been astonished at the answer? On March 22, the Nautilus was in the open polar seas. We were at 26°. For five days we had lived on the reserve on board. And what was left of the respirable air must be kept for the workers. Even now, as I write, my recollection is still so vivid that an involuntary terror seizes me, and my lungs seem to be without air. Meanwhile Captain Nemo reflected silently, and evidently an idea had struck him; but he seemed to reject it. At last, these words escaped his lips:",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "31",
+   553
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "sweat",
+  "respirable",
+  "recollection",
+  "write"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   82
+  ],
+  [
+   82,
+   136
+  ],
+  [
+   136,
+   152
+  ],
+  [
+   152,
+   204
+  ],
+  [
+   204,
+   274
+  ],
+  [
+   274,
+   405
+  ],
+  [
+   405,
+   514
+  ],
+  [
+   514,
+   553
+  ]
+ ],
+ "center": [
+  82,
+  136
+ ],
+ "quote": " On March 22, the Nautilus was in the open polar seas.",
+ "contrast": " However, ought I to have been astonished at the answer?",
+ "previous": 0.6099473237991333,
+ "link": 1976,
+ "similarity": 0.8655,
+ "note": "邻段对照，线索「However」。跨章 1976，共词 reserve, polar, march, evidently。",
+ "ask": "结合「sweat」，动机来自自述还是旁观推断？",
+ "interpretation": "三月二十二日，鹦鹉螺号位于开阔的极地海域，纬度二十六度，暗示其正处在极地边缘的高纬度区域，环境严酷。此时船员已连续五天依赖储备物资生存，空气资源极度紧张，凸显生存压力。此句为后续情节提供时空锚点，解释为何“我”感到窒息——因身处极地且空气匮乏。但未说明为何此时选择极地航行，或为何未提前储备足够空气，构成未解之谜。",
+ "anchor": "On March 22, the Nautilus was in the open polar seas.",
+ "offset": 83,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 249,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

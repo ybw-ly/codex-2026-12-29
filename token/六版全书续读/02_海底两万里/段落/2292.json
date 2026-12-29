@@ -1,0 +1,80 @@
+{
+ "id": 2292,
+ "text": "He turned and went below. Had he seen the vessel which was changing its course and seemed to be nearing us? I could not tell. I returned to the saloon. The panels closed, I heard the hissing of the water in the reservoirs. The Nautilus began to sink, following a vertical line, for its screw communicated no motion to it. Some minutes later it stopped at a depth of more than 420 fathoms, resting on the ground. The luminous ceiling was darkened, then the panels were opened, and through the glass I saw the sea brilliantly illuminated by the rays of our lantern for at least half a mile round us.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "14",
+   597
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "panels",
+  "communicated",
+  "darkened",
+  "illuminated"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   107
+  ],
+  [
+   107,
+   125
+  ],
+  [
+   125,
+   151
+  ],
+  [
+   151,
+   222
+  ],
+  [
+   222,
+   321
+  ],
+  [
+   321,
+   411
+  ],
+  [
+   411,
+   597
+  ]
+ ],
+ "center": [
+  411,
+  597
+ ],
+ "quote": " The luminous ceiling was darkened, then the panels were opened, and through the glass I saw the sea brilliantly illuminated by the rays of our lantern for at least half a mile round us.",
+ "contrast": " Had he seen the vessel which was changing its course and seemed to be nearing us?",
+ "previous": 0.5586643218994141,
+ "link": 1804,
+ "similarity": 0.8652,
+ "note": "邻段对照。跨章 1804，共词 panels, closed, returned, saloon。",
+ "ask": "结合「panels」，转变之前的必要条件是什么？",
+ "interpretation": "舱内顶灯熄灭，舱门开启后，透过玻璃可见海面被探照灯照亮半英里范围。此过程表明潜艇已停驻海底，灯光切换暗示环境由封闭转向开放观察。但未说明为何灯光突然熄灭，是否因深度影响照明系统，或为节能操作，原文未解释。",
+ "anchor": "The luminous ceiling was darkened, then the panels were opened, and th",
+ "offset": 412,
+ "usage": {
+  "completion_tokens": 72,
+  "prompt_tokens": 252,
+  "total_tokens": 324,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

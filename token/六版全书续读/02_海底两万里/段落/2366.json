@@ -1,0 +1,54 @@
+{
+ "id": 2366,
+ "text": "“But,” continued the Canadian, “if I am surprised I will defend myself; I will force them to kill me.”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "14",
+   102
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "kill",
+  "defend",
+  "surprised",
+  "force"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "“But,” continued the Canadian, “if I am surprised I will defend myself; I will force them to kill me.”",
+ "contrast": "",
+ "previous": 0.3820495903491974,
+ "link": 2108,
+ "similarity": 0.7041,
+ "note": "邻段对照，线索「But」。跨章 2108，共词 canadian。",
+ "ask": "结合「kill」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示加拿大人预判自己可能被伏击，因此主动声明将自卫至死。其“if I am surprised”表明他承认敌方可能先发制人，“will defend myself”则强调其决绝态度。此语与前文“加拿大人被包围”形成因果，暗示他已评估风险并选择对抗。未解决的问题：他为何不选择撤退或求援？是否因地形或装备限制？",
+ "anchor": "“But,” continued the Canadian, “if I am surprised I will defend myself",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 139,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "加拿大人被包围"
+ ]
+}

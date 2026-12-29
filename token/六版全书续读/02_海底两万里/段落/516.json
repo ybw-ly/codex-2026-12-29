@@ -1,0 +1,58 @@
+{
+ "id": 516,
+ "text": "I followed Captain Nemo, who, by one of the doors opening from each panel of the drawing-room, regained the waist. He conducted me toward the bow, and there I found, not a cabin, but an elegant room, with a bed, dressing-table, and several other pieces of furniture.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "106",
+   266
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "doors",
+  "dressing",
+  "waist",
+  "furniture"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   266
+  ]
+ ],
+ "center": [
+  0,
+  114
+ ],
+ "quote": "I followed Captain Nemo, who, by one of the doors opening from each panel of the drawing-room, regained the waist.",
+ "contrast": " He conducted me toward the bow, and there I found, not a cabin, but an elegant room, with a bed, dressing-table, and several other pieces of furniture.",
+ "previous": 0.6614403128623962,
+ "link": 1175,
+ "similarity": 0.7847,
+ "note": "延续上段，线索「but」。跨章 1175，共词 conducted, cabin, nemo。",
+ "ask": "结合「doors」，观察者看不到什么？",
+ "interpretation": "“我跟随尼莫船长，他通过绘图室每块面板旁的一扇门回到船体中部。”此句明示尼莫船长利用绘图室的门进入船体结构，暗示舱室布局非传统，门为通道。该动作与后文“我”被引至船首的房间形成空间转换。未解决的问题：为何绘图室每块面板旁都设门？这些门是否仅用于通行，还是另有功能？",
+ "anchor": "I followed Captain Nemo, who, by one of the doors opening from each pa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 178,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我跟随尼莫船长，他通过绘图室每块面板旁的一扇门回到船体中部。"
+ ]
+}

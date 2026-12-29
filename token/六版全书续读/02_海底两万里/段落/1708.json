@@ -1,0 +1,62 @@
+{
+ "id": 1708,
+ "text": "I opened the door communicating with the library. The same insufficient light, the same solitude. I placed myself near the door leading to the central staircase, and there waited for Ned Land’s signal.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "32",
+   201
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "door",
+  "communicating",
+  "insufficient",
+  "solitude"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ],
+  [
+   49,
+   97
+  ],
+  [
+   97,
+   201
+  ]
+ ],
+ "center": [
+  97,
+  201
+ ],
+ "quote": " I placed myself near the door leading to the central staircase, and there waited for Ned Land’s signal.",
+ "contrast": " The same insufficient light, the same solitude.",
+ "previous": 0.6754418611526489,
+ "link": 2378,
+ "similarity": 0.7495,
+ "note": "延续上段。跨章 2378，共词 door, library。",
+ "ask": "结合「door」，动机来自自述还是旁观推断？",
+ "interpretation": "作者将自己置于通往中央楼梯的门边，暗示其位置具有战略意义，便于观察或响应后续行动。此动作与前文“与图书馆沟通”形成空间延续，表明角色未离开原区域，而是调整位置以等待信号。该短语未说明为何选此门边，也未解释“Ned Land’s signal”的性质，是明示位置安排，但未解决为何此位置被选中，以及信号如何触发。",
+ "anchor": "I placed myself near the door leading to the central staircase, and th",
+ "offset": 98,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 153,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "与图书馆沟通"
+ ]
+}

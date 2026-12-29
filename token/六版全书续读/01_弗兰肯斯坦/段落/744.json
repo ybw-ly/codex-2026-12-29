@@ -1,0 +1,108 @@
+{
+ "id": 744,
+ "text": "“When younger,” said he, “I believed myself destined for some great enterprise. My feelings are profound; but I possessed a coolness of judgment that fitted me for illustrious achievements. This sentiment of the worth of my nature supported me when others would have been oppressed; for I deemed it criminal to throw away in useless grief those talents that might be useful to my fellow-creatures. When I reflected on the work I had completed, no less a one than the creation of a sensitive and rational animal, I could not rank myself with the herd of common projectors. But this thought, which supported me in the commencement of my career, now serves only to plunge me lower in the dust. All my speculations and hopes are as nothing; and, like the archangel who aspired to omnipotence, I am chained in an eternal hell. My imagination was vivid, yet my powers of analysis and application were intense; by the union of these qualities I conceived the idea and executed the creation of a man. Even now I cannot recollect without passion my reveries while the work was incomplete. I trod heaven in my thoughts, now exulting in my powers, now burning with the idea of their effects. From my infancy I was imbued with high hopes and a lofty ambition; but how am I sunk! Oh! my friend, if you had known me as I once was you would not recognise me in this state of degradation. Despondency rarely visited my heart; a high destiny seemed to bear me on until I fell, never, never again to rise. ”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "37",
+   1489
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "supported",
+  "powers",
+  "creation",
+  "high"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   189
+  ],
+  [
+   189,
+   397
+  ],
+  [
+   397,
+   571
+  ],
+  [
+   571,
+   690
+  ],
+  [
+   690,
+   821
+  ],
+  [
+   821,
+   992
+  ],
+  [
+   992,
+   1079
+  ],
+  [
+   1079,
+   1180
+  ],
+  [
+   1180,
+   1266
+  ],
+  [
+   1266,
+   1270
+  ],
+  [
+   1270,
+   1372
+  ],
+  [
+   1372,
+   1487
+  ],
+  [
+   1487,
+   1489
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "“When younger,” said he, “I believed myself destined for some great enterprise.",
+ "contrast": " My feelings are profound; but I possessed a coolness of judgment that fitted me for illustrious achievements.",
+ "previous": 0.676388680934906,
+ "link": 140,
+ "similarity": 0.8103,
+ "note": "延续上段，线索「but」。跨章 140，共词 supported, creation, work, animal。",
+ "ask": "结合「supported」，动机来自自述还是旁观推断？",
+ "interpretation": "他年轻时确信自己注定成就非凡，这种信念源于其深刻情感与冷静判断力的结合，使他能超越常人困境，视天赋为对社会的责任。此短语引出其早期自信与使命感，与后文“如今堕入地狱”形成强烈对比，凸显理想破灭之痛。但原文未解释为何“冷静判断”在后期失效，也未说明“伟大事业”为何最终导向毁灭。",
+ "anchor": "“When younger,” said he, “I believed myself destined for some great en",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 436,
+  "total_tokens": 531,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "如今堕入地狱",
+  "冷静判断",
+  "伟大事业"
+ ]
+}

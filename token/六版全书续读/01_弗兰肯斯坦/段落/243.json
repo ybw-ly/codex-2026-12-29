@@ -1,0 +1,98 @@
+{
+ "id": 243,
+ "text": "We were soon joined by Elizabeth. Time had altered her since I last beheld her; it had endowed her with loveliness surpassing the beauty of her childish years. There was the same candour, the same vivacity, but it was allied to an expression more full of sensibility and intellect. She welcomed me with the greatest affection. “Your arrival, my dear cousin,” said she, “fills me with hope. You perhaps will find some means to justify my poor guiltless Justine. Alas! who is safe, if she be convicted of crime? I rely on her innocence as certainly as I do upon my own. Our misfortune is doubly hard to us; we have not only lost that lovely darling boy, but this poor girl, whom I sincerely love, is to be torn away by even a worse fate. If she is condemned, I never shall know joy more. But she will not, I am sure she will not; and then I shall be happy again, even after the sad death of my little William.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "49",
+   908
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "surpassing",
+  "candour",
+  "vivacity",
+  "sensibility"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ],
+  [
+   33,
+   159
+  ],
+  [
+   159,
+   281
+  ],
+  [
+   281,
+   326
+  ],
+  [
+   326,
+   389
+  ],
+  [
+   389,
+   460
+  ],
+  [
+   460,
+   466
+  ],
+  [
+   466,
+   509
+  ],
+  [
+   509,
+   567
+  ],
+  [
+   567,
+   735
+  ],
+  [
+   735,
+   785
+  ],
+  [
+   785,
+   908
+  ]
+ ],
+ "center": [
+  785,
+  908
+ ],
+ "quote": " But she will not, I am sure she will not; and then I shall be happy again, even after the sad death of my little William.”",
+ "contrast": " There was the same candour, the same vivacity, but it was allied to an expression more full of sensibility and intellect.",
+ "previous": 0.6183392405509949,
+ "link": 263,
+ "similarity": 0.8149,
+ "note": "邻段对照，线索「but」。跨章 263，共词 poor, innocence, alas, justine。",
+ "ask": "结合「surpassing」，转变之前的必要条件是什么？",
+ "interpretation": "该句是伊丽莎白对简·爱表达的坚定信念，她确信Justine不会被定罪，因此自己将重获幸福。此信念与前文“我依靠她的无辜如同依靠自己的无辜”形成情感闭环，强化了她对Justine的忠诚与对正义的期待。但原文未解释她为何如此确信——是基于证据、直觉，还是对司法系统的盲目信任？这一信念的依据未被说明，构成未解之谜。",
+ "anchor": "But she will not, I am sure she will not; and then I shall be happy ag",
+ "offset": 786,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 331,
+  "total_tokens": 436,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我依靠她的无辜如同依靠自己的无辜"
+ ]
+}

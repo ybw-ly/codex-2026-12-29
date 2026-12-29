@@ -1,0 +1,56 @@
+{
+ "id": 1014,
+ "text": "“Captain!” I said again, touching his hand.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "16",
+   43
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "touching",
+  "hand"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   43
+  ]
+ ],
+ "center": [
+  10,
+  43
+ ],
+ "quote": " I said again, touching his hand.",
+ "contrast": "“Captain!”",
+ "previous": 0.4944876432418823,
+ "link": 2301,
+ "similarity": 0.7827,
+ "note": "邻段对照。跨章 2301，向量相近，未命中共词。",
+ "ask": "结合「touching」，行动改变了谁的处境？",
+ "interpretation": "“我再次说道，同时触碰他的手”这一动作表明说话者试图通过重复呼喊与肢体接触强化沟通意图，暗示对方可能未回应或处于疏离状态。触碰手部是具象化的亲近行为，与“again”形成语义张力——既强调重复，又暗含情绪递进。但原文未说明对方是否回应，也未交代说话者为何坚持此动作，其心理动机与情境背景仍存疑。",
+ "anchor": "I said again, touching his hand.",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 119,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我再次说道，同时触碰他的手"
+ ]
+}

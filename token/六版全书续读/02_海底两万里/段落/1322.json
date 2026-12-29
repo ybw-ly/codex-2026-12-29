@@ -1,0 +1,62 @@
+{
+ "id": 1322,
+ "text": "Captain Nemo conducted me to the central staircase, which led on to the platform. Ned and Conseil were already there, delighted at the idea of the “pleasure party” which was preparing. Five sailors from the Nautilus, with their oars, waited in the boat, which had been made fast against the side.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "12",
+   296
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "party",
+  "conducted",
+  "oars",
+  "delighted"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   184
+  ],
+  [
+   184,
+   296
+  ]
+ ],
+ "center": [
+  0,
+  81
+ ],
+ "quote": "Captain Nemo conducted me to the central staircase, which led on to the platform.",
+ "contrast": " Ned and Conseil were already there, delighted at the idea of the “pleasure party” which was preparing.",
+ "previous": 0.6501933336257935,
+ "link": 2112,
+ "similarity": 0.7971,
+ "note": "邻段对照。跨章 2112，共词 side, already, five, conseil。",
+ "ask": "结合「party」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长带我前往中央楼梯，该楼梯通向平台，表明他正引导我进入一个关键区域，暗示即将发生重要活动。此动作与后文“愉悦派对”的准备形成空间与行为上的衔接。明示的是空间转移与人物状态，猜测其动机。未解决的问题是：为何尼莫特意带我至此，是否为刻意安排？",
+ "anchor": "Captain Nemo conducted me to the central staircase, which led on to th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 181,
+  "total_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "愉悦派对"
+ ]
+}

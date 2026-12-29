@@ -1,0 +1,75 @@
+{
+ "id": 596,
+ "text": "I entered the room where the corpse lay, and was led up to the coffin. How can I describe my sensations on beholding it? I feel yet parched with horror, nor can I reflect on that terrible moment without shuddering and agony. The examination, the presence of the magistrate and witnesses, passed like a dream from my memory, when I saw the lifeless form of Henry Clerval stretched before me. I gasped for breath; and, throwing myself on the body, I exclaimed, “Have my murderous machinations deprived you also, my dearest Henry, of life? Two I have already destroyed; other victims await their destiny: but you, Clerval, my friend, my benefactor—”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "10",
+   646
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "henry",
+  "examination",
+  "breath",
+  "throwing"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   120
+  ],
+  [
+   120,
+   224
+  ],
+  [
+   224,
+   390
+  ],
+  [
+   390,
+   536
+  ],
+  [
+   536,
+   646
+  ]
+ ],
+ "center": [
+  224,
+  390
+ ],
+ "quote": " The examination, the presence of the magistrate and witnesses, passed like a dream from my memory, when I saw the lifeless form of Henry Clerval stretched before me.",
+ "contrast": " I feel yet parched with horror, nor can I reflect on that terrible moment without shuddering and agony.",
+ "previous": 0.6949292421340942,
+ "link": 691,
+ "similarity": 0.7747,
+ "note": "延续上段，线索「yet」。跨章 691，共词 clerval, corpse, room, moment。",
+ "ask": "结合「henry」，观察者看不到什么？",
+ "interpretation": "该短语表明叙述者对验尸过程及在场权威与旁观者的记忆模糊，暗示其精神状态因震惊而失焦。此描述与前文“我感到干涸的恐怖”形成因果：感官被强烈情绪淹没，导致理性记忆被削弱。但原文未解释为何仅验尸场景被遗忘，而尸体视觉却刻骨铭心，亦未说明“如梦”是否因心理防御机制所致。",
+ "anchor": "The examination, the presence of the magistrate and witnesses, passed ",
+ "offset": 225,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 259,
+  "total_tokens": 354,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我感到干涸的恐怖",
+  "如梦"
+ ]
+}

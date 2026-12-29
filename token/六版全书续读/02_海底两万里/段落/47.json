@@ -1,0 +1,52 @@
+{
+ "id": 47,
+ "text": "FIFTH AVENUE HOTEL, NEW YORK.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "24",
+   29
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "hotel",
+  "fifth",
+  "avenue",
+  "york"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ]
+ ],
+ "center": [
+  0,
+  29
+ ],
+ "quote": "FIFTH AVENUE HOTEL, NEW YORK.",
+ "contrast": "",
+ "previous": 0.3042198121547699,
+ "link": 97,
+ "similarity": 0.4098,
+ "note": "与上段关联较弱。跨章 97，共词 york。",
+ "ask": "结合「hotel」，行动改变了谁的处境？",
+ "interpretation": "该短语明确指出地点为纽约第五大道酒店，是文本中唯一具象化的地理标识，暗示事件或叙述发生于此。它与后续内容形成空间锚点，但未说明具体活动或人物。原文未解释为何聚焦此酒店，亦未交代其在整体语境中的功能或象征意义。未解决的问题：作者为何选择此处作为叙述起点？是否与后续情节有直接关联？",
+ "anchor": "FIFTH AVENUE HOTEL, NEW YORK.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 124,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": 409,
+ "text": "Conseil was already trying to unclasp the harpooner’s hand from his half-suffocated victim, and I was going to fly to the rescue, when suddenly I was nailed to the spot by hearing these words in French:",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "28",
+   202
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "rescue",
+  "nailed",
+  "suffocated",
+  "trying"
+ ],
+ "spans": [
+  [
+   0,
+   202
+  ]
+ ],
+ "center": [
+  0,
+  202
+ ],
+ "quote": "Conseil was already trying to unclasp the harpooner’s hand from his half-suffocated victim, and I was going to fly to the rescue, when suddenly I was nailed to the spot by hearing these words in French:",
+ "contrast": "",
+ "previous": 0.5329062342643738,
+ "link": 2231,
+ "similarity": 0.6555,
+ "note": "邻段对照。跨章 2231，共词 rescue, french, words, conseil。",
+ "ask": "结合「rescue」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil正试图从半窒息的受害者手中拉开捕鲸手的手，此时我准备上前救援，但突然被钉在原地——因听见法语话语。此句明示Conseil的救援动作与“我”的意图形成并列，暗示两人同时行动却因外部因素中断。未解问题：为何“我”会突然被钉住？是声音的冲击力，还是另有隐情？",
+ "anchor": "Conseil was already trying to unclasp the harpooner’s hand from his ha",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 169,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

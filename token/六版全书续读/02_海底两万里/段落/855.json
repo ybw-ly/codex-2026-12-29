@@ -1,0 +1,52 @@
+{
+ "id": 855,
+ "text": "“No one knows.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "48",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "knows"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“No one knows.”",
+ "contrast": "",
+ "previous": 0.3964109420776367,
+ "link": 1186,
+ "similarity": 0.7142,
+ "note": "邻段对照。跨章 1186，向量相近，未命中共词。",
+ "ask": "结合「knows」，答复改变了先前哪项要求？",
+ "interpretation": "“没人知道”是作者直接陈述的结论，表明当前事件或状态缺乏确定性。它可能用于强调信息缺失或认知局限，与前文提及的未知变量或未验证假设形成呼应。该短语未解释为何无人知晓，也未说明是否有人试图查明，因此未解决“为何无人知晓”的根本原因。",
+ "anchor": "“No one knows.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 73,
+  "prompt_tokens": 108,
+  "total_tokens": 181,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "没人知道",
+  "为何无人知晓"
+ ]
+}

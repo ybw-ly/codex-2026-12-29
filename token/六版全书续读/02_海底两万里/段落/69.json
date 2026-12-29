@@ -1,0 +1,52 @@
+{
+ "id": 69,
+ "text": "“Not an instant to lose; lock in my trunk all traveling utensils, coats, shirts, and stockings—without counting—as many as you can, and make haste.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "17",
+   148
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "traveling",
+  "utensils",
+  "coats",
+  "haste"
+ ],
+ "spans": [
+  [
+   0,
+   148
+  ]
+ ],
+ "center": [
+  0,
+  148
+ ],
+ "quote": "“Not an instant to lose; lock in my trunk all traveling utensils, coats, shirts, and stockings—without counting—as many as you can, and make haste.”",
+ "contrast": "",
+ "previous": 0.2674214839935303,
+ "link": 1698,
+ "similarity": 0.5992,
+ "note": "与上段关联较弱。跨章 1698，向量相近，未命中共词。",
+ "ask": "结合「traveling」，观察者看不到什么？",
+ "interpretation": "“Not an instant to lose”强调紧迫性，暗示即将启程或时间紧迫。“lock in my trunk all traveling utensils, coat”是具体行动指令，要求将旅行必需品打包入箱，体现准备的彻底性。此句明示打包动作与时间压力的关联，但未说明为何如此急迫，也未交代“coat”是否为唯一衣物，或是否有其他物品被排除在外，这些细节原文未解答。",
+ "anchor": "“Not an instant to lose; lock in my trunk all traveling utensils, coat",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 152,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

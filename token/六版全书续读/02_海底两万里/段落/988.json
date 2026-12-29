@@ -1,0 +1,66 @@
+{
+ "id": 988,
+ "text": "However, I examined the curious bird. Conseil was right. The bird, drunk with the juice, was quite powerless. It could not fly; it could hardly walk.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "71",
+   149
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "bird",
+  "powerless",
+  "drunk",
+  "juice"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   56
+  ],
+  [
+   56,
+   109
+  ],
+  [
+   109,
+   149
+  ]
+ ],
+ "center": [
+  56,
+  109
+ ],
+ "quote": " The bird, drunk with the juice, was quite powerless.",
+ "contrast": "However, I examined the curious bird.",
+ "previous": 0.5739646553993225,
+ "link": 2164,
+ "similarity": 0.7118,
+ "note": "邻段对照，线索「However」。跨章 2164，共词 conseil。",
+ "ask": "结合「bird」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示鸟因果汁影响而失去行动能力，无法飞行或行走，暗示果汁具有麻痹或致醉效果。此状态与前文“我检查了这只奇怪的鸟”形成因果关系，说明鸟的异常状态是果汁所致。但原文未解释果汁来源、鸟为何接触它，以及是否所有鸟皆如此，这些细节尚无解答。",
+ "anchor": "The bird, drunk with the juice, was quite powerless.",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 147,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我检查了这只奇怪的鸟"
+ ]
+}

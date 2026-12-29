@@ -1,0 +1,54 @@
+{
+ "id": 1695,
+ "text": "A sad day I passed, between the desire of regaining my liberty of action, and of abandoning the wonderful Nautilus, and leaving my submarine studies incomplete.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "19",
+   160
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "regaining",
+  "abandoning",
+  "desire",
+  "studies"
+ ],
+ "spans": [
+  [
+   0,
+   160
+  ]
+ ],
+ "center": [
+  0,
+  160
+ ],
+ "quote": "A sad day I passed, between the desire of regaining my liberty of action, and of abandoning the wonderful Nautilus, and leaving my submarine studies incomplete.",
+ "contrast": "",
+ "previous": 0.5701329708099365,
+ "link": 1548,
+ "similarity": 0.7385,
+ "note": "邻段对照。跨章 1548，共词 abandoning, studies, submarine, nautilus。",
+ "ask": "结合「regaining」，动机来自自述还是旁观推断？",
+ "interpretation": "作者度过了一天充满矛盾情绪的日子，既渴望恢复自由行动，又不舍得离开鹦鹉螺号。这种心理挣扎体现了他对潜艇研究的执着与对自由的向往之间的冲突。短语“between the desire of regaining my liberty of action”明确表达了两种对立愿望，但未说明他最终如何抉择，也未交代“放弃研究”是否真的发生，这构成了原文尚未解决的具体问题。",
+ "anchor": "A sad day I passed, between the desire of regaining my liberty of acti",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 149,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "放弃研究"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 1305,
+ "text": "“Faith, with a good harpoon! You know, sir, these sharks are ill-fashioned beasts. They must turn on their bellies to seize you, and in that time——”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "56",
+   148
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "beasts",
+  "bellies",
+  "seize",
+  "faith"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   82
+  ],
+  [
+   82,
+   148
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“Faith, with a good harpoon!",
+ "contrast": " You know, sir, these sharks are ill-fashioned beasts.",
+ "previous": 0.49035361409187317,
+ "link": 949,
+ "similarity": 0.685,
+ "note": "邻段对照。跨章 949，向量相近，未命中共词。",
+ "ask": "结合「beasts」，动机来自自述还是旁观推断？",
+ "interpretation": "“Faith, with a good harpoon!” 是说话者对当前情境的即时判断，强调武器与时机的结合。他指出鲨鱼攻击方式特殊——需翻腹扑咬，因此必须在对方翻转瞬间出手。此语暗示行动需精准且依赖工具，同时隐含对对手能力的轻视。未解决的问题：为何说话者未提及自身是否具备投掷能力或鲨鱼距离？",
+ "anchor": "“Faith, with a good harpoon!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 149,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

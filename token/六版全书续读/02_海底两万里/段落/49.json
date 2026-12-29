@@ -1,0 +1,61 @@
+{
+ "id": 49,
+ "text": "If you will consent to join the Abraham Lincoln in this expedition, the government of the United States will with pleasure see France represented in the enterprise. Commander Farragut has a cabin at your disposal.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "27",
+   213
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "consent",
+  "join",
+  "disposal",
+  "states"
+ ],
+ "spans": [
+  [
+   0,
+   164
+  ],
+  [
+   164,
+   213
+  ]
+ ],
+ "center": [
+  0,
+  164
+ ],
+ "quote": "If you will consent to join the Abraham Lincoln in this expedition, the government of the United States will with pleasure see France represented in the enterprise.",
+ "contrast": " Commander Farragut has a cabin at your disposal.",
+ "previous": 0.39899060130119324,
+ "link": 92,
+ "similarity": 0.655,
+ "note": "邻段对照，线索「If」。跨章 92，共词 expedition, farragut, abraham, lincoln。",
+ "ask": "结合「consent」，行动改变了谁的处境？",
+ "interpretation": "该句明示邀请对方参与“阿伯拉罕·林肯号”舰船的远征行动，前提是对方“同意”。政府将乐见法国参与，暗示外交或军事合作意图。此句与后文“Farragut提供舱房”形成行动支持的逻辑链。未解决的问题：为何特别指定“阿伯拉罕·林肯号”而非其他舰船？是否因该舰具象征性或战略地位？",
+ "anchor": "If you will consent to join the Abraham Lincoln in this expedition, th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 154,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "阿伯拉罕·林肯号",
+  "同意",
+  "Farragut提供舱房",
+  "阿伯拉罕·林肯号"
+ ]
+}

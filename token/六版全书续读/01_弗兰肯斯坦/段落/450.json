@@ -1,0 +1,60 @@
+{
+ "id": 450,
+ "text": "“Felix trembled violently as he said this. He and his companion entered the cottage, in which they remained for a few minutes, and then departed. I never saw any of the family of De Lacey more.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "12",
+   193
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "violently",
+  "minutes",
+  "lacey",
+  "trembled"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ],
+  [
+   42,
+   145
+  ],
+  [
+   145,
+   193
+  ]
+ ],
+ "center": [
+  0,
+  42
+ ],
+ "quote": "“Felix trembled violently as he said this.",
+ "contrast": " He and his companion entered the cottage, in which they remained for a few minutes, and then departed.",
+ "previous": 0.6940978169441223,
+ "link": 438,
+ "similarity": 0.7182,
+ "note": "延续上段。跨章 438，共词 violently, cottage, entered, felix。",
+ "ask": "结合「violently」，行动改变了谁的处境？",
+ "interpretation": "Felix在说出这句话时剧烈颤抖，表明他情绪极度紧张或恐惧，暗示所言内容具有重大冲击力或危险性。这一动作与他和同伴进入小屋后不久便离开、此后再未见德莱斯家族成员的后续行为相呼应，暗示他可能揭露了某种秘密或遭遇了威胁。未解决的问题：为何他颤抖，是因恐惧、悔恨，还是其他情绪？原文未明确说明。",
+ "anchor": "“Felix trembled violently as he said this.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 156,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,78 @@
+{
+ "id": 276,
+ "text": "Thus the poor sufferer tried to comfort others and herself. She indeed gained the resignation she desired. But I, the true murderer, felt the never-dying worm alive in my bosom, which allowed of no hope or consolation. Elizabeth also wept, and was unhappy; but her’s also was the misery of innocence, which, like a cloud that passes over the fair moon, for a while hides but cannot tarnish its brightness. Anguish and despair had penetrated into the core of my heart; I bore a hell within me, which nothing could extinguish. We stayed several hours with Justine; and it was with great difficulty that Elizabeth could tear herself away. “I wish,” cried she, “that I were to die with you; I cannot live in this world of misery.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "30",
+   726
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "herself",
+  "sufferer",
+  "resignation",
+  "passes"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   106
+  ],
+  [
+   106,
+   218
+  ],
+  [
+   218,
+   405
+  ],
+  [
+   405,
+   524
+  ],
+  [
+   524,
+   635
+  ],
+  [
+   635,
+   726
+  ]
+ ],
+ "center": [
+  635,
+  726
+ ],
+ "quote": " “I wish,” cried she, “that I were to die with you; I cannot live in this world of misery.”",
+ "contrast": " But I, the true murderer, felt the never-dying worm alive in my bosom, which allowed of no hope or consolation.",
+ "previous": 0.6536287665367126,
+ "link": 112,
+ "similarity": 0.8264,
+ "note": "邻段对照，线索「But」。跨章 112，共词 elizabeth, consolation, world, hope。",
+ "ask": "结合「herself」，动机来自自述还是旁观推断？",
+ "interpretation": "伊丽莎白在目睹正义被扭曲、无辜者受难后，情感崩溃，表达出与Justine同死的强烈愿望，凸显她对现实的无力感与道德痛苦。此句明示其精神濒临崩溃，与前文“innocence”形成对照——她的悲伤源于纯真被践踏，而非罪责。但原文未解释为何她如此极端地选择“同死”，是否因信仰崩塌或对社会的绝望？此问题未被作者解答。",
+ "anchor": "“I wish,” cried she, “that I were to die with you; I cannot live in th",
+ "offset": 636,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 281,
+  "total_tokens": 388,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "同死"
+ ]
+}

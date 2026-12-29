@@ -1,0 +1,62 @@
+{
+ "id": 849,
+ "text": "On the 23d, several officers went round the island, and brought back some unimportant trifles. The natives, adopting a system of denials and evasions, refused to take them to the unlucky place. This ambiguous conduct led them to believe that the natives had ill-treated the castaways, and indeed they seemed to fear that Dumont d’Urville had come to avenge La Perouse and his unfortunate crew.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "42",
+   393
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "natives",
+  "trifles",
+  "refused",
+  "avenge"
+ ],
+ "spans": [
+  [
+   0,
+   94
+  ],
+  [
+   94,
+   193
+  ],
+  [
+   193,
+   393
+  ]
+ ],
+ "center": [
+  193,
+  393
+ ],
+ "quote": " This ambiguous conduct led them to believe that the natives had ill-treated the castaways, and indeed they seemed to fear that Dumont d’Urville had come to avenge La Perouse and his unfortunate crew.",
+ "contrast": "On the 23d, several officers went round the island, and brought back some unimportant trifles.",
+ "previous": 0.5474033355712891,
+ "link": 1031,
+ "similarity": 0.6887,
+ "note": "邻段对照。跨章 1031，共词 brought, island。",
+ "ask": "结合「natives」，行动改变了谁的处境？",
+ "interpretation": "这种模棱两可的举动使他们推断原住民曾虐待遇难者，实则仅因原住民回避带物品至“不祥之地”而引发误解。该推断源于观察者对行为的主观解读，而非确凿证据。问题在于：为何仅凭回避行为就断定虐待？是否可能为文化禁忌或恐惧所致？",
+ "anchor": "This ambiguous conduct led them to believe that the natives had ill-tr",
+ "offset": 194,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 201,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不祥之地"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": 1773,
+ "text": "I thought I had not heard aright, but I could not repeat my observation, for the captain’s head had already disappeared in its metal case. I finished harnessing myself, I felt them put an iron-pointed stick into my hand, and some minutes later, after going through the usual form, we set foot on the bottom of the Atlantic, at a depth of 150 fathoms. Midnight was near. The waters were profoundly dark, but Captain Nemo pointed out in the distance a reddish spot, a sort of large light shining brilliantly, about two miles from the Nautilus. What this fire might be, what could feed it, why and how it lit up the liquid mass, I could not say. In any case, it did light our way, vaguely, it is true, but I soon accustomed myself to the peculiar darkness, and I understood, under such circumstances, the uselessness of the Ruhmkorff apparatus.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "31",
+   841
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "pointed",
+  "case",
+  "aright",
+  "profoundly"
+ ],
+ "spans": [
+  [
+   0,
+   138
+  ],
+  [
+   138,
+   350
+  ],
+  [
+   350,
+   369
+  ],
+  [
+   369,
+   541
+  ],
+  [
+   541,
+   642
+  ],
+  [
+   642,
+   841
+  ]
+ ],
+ "center": [
+  0,
+  138
+ ],
+ "quote": "I thought I had not heard aright, but I could not repeat my observation, for the captain’s head had already disappeared in its metal case.",
+ "contrast": " In any case, it did light our way, vaguely, it is true, but I soon accustomed myself to the peculiar darkness, and I understood, under such circumstances, the uselessness of the Ruhmkorff apparatus.",
+ "previous": 0.3489173352718353,
+ "link": 2355,
+ "similarity": 0.8124,
+ "note": "与上段关联较弱，线索「but」。跨章 2355，共词 light, atlantic, spot, darkness。",
+ "ask": "结合「pointed」，转变之前的必要条件是什么？",
+ "interpretation": "作者起初怀疑自己听错了，但无法复述所见，暗示其观察异常且令人难以置信。这与后文“船长头已隐入金属箱”形成因果——作者因震惊而失语，无法准确描述。该短语强调观察的突兀性，与“150英寻深海”“午夜”“红光”等细节共同构建神秘氛围。未解问题：为何作者“无法重复观察”，是因心理冲击，还是设备或环境干扰？",
+ "anchor": "I thought I had not heard aright, but I could not repeat my observatio",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 312,
+  "total_tokens": 422,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长头已隐入金属箱",
+  "150英寻深海",
+  "午夜",
+  "红光",
+  "无法重复观察"
+ ]
+}

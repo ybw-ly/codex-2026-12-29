@@ -1,0 +1,56 @@
+{
+ "id": 1095,
+ "text": "“You do not understand?” said he.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "97",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "understand"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“You do not understand?”",
+ "contrast": " said he.",
+ "previous": 0.40095192193984985,
+ "link": 1607,
+ "similarity": 0.7801,
+ "note": "邻段对照。跨章 1607，向量相近，未命中共词。",
+ "ask": "结合「understand」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是人物直接对听者表达的质疑，语气带有轻微的失望或强调，暗示对方未领会其言外之意。它与前文语境形成互动，可能回应对方的误解或沉默。明示的是说话者认为对方缺乏理解，但未说明“什么”未被理解，也未解释为何对方会误解。原文未解决的核心问题是：说话者所指的“不理解”具体指什么内容，以及他为何如此断言。",
+ "anchor": "“You do not understand?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 113,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "什么",
+  "不理解"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": 302,
+ "text": "“Ned!” I cried.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "50",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "cried"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  6
+ ],
+ "quote": "“Ned!”",
+ "contrast": " I cried.",
+ "previous": 0.39050546288490295,
+ "link": 132,
+ "similarity": 0.7972,
+ "note": "邻段对照。跨章 132，向量相近，未命中共词。",
+ "ask": "结合「cried」，答复改变了先前哪项要求？",
+ "interpretation": "“Ned!” 是一声呼喊，表明说话者在紧急或情绪激动状态下试图引起某人注意。该呼喊未加修饰，暗示场景紧张或突发。它与后文“我”所处的情境直接关联，但未说明为何如此呼喊、Ned是否在场或是否回应。原文未解释呼喊的动机或后续发展，因此无法判断这是警告、求助还是情绪宣泄，其具体语境仍存疑。",
+ "anchor": "“Ned!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 111,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

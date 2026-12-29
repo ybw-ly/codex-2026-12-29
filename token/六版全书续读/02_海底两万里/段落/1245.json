@@ -1,0 +1,57 @@
+{
+ "id": 1245,
+ "text": "“It is called a milk sea,” I explained; “a large extent of white wavelets often to be seen on the coasts of Amboyna, and in these parts of the sea.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "28",
+   148
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "explained",
+  "extent",
+  "milk",
+  "wavelets"
+ ],
+ "spans": [
+  [
+   0,
+   148
+  ]
+ ],
+ "center": [
+  0,
+  148
+ ],
+ "quote": "“It is called a milk sea,” I explained; “a large extent of white wavelets often to be seen on the coasts of Amboyna, and in these parts of the sea.”",
+ "contrast": "",
+ "previous": 0.35317036509513855,
+ "link": 2390,
+ "similarity": 0.622,
+ "note": "与上段关联较弱。跨章 2390，共词 called, white。",
+ "ask": "结合「explained」，观察者看不到什么？",
+ "interpretation": "“它被称为牛奶海”，我解释道，指沿海地区常现大片白色浪花。此短语明示作者正描述一种视觉现象，其“牛奶海”之名源于浪花泛白如乳。该现象与“Amboyna”及“这些海域”地理关联，暗示特定海区的物理特性。未解问题：为何仅此海域称“牛奶海”，其他相似区域未被如此命名？",
+ "anchor": "“It is called a milk sea,” I explained; “a large extent of white wavel",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 157,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "它被称为牛奶海",
+  "牛奶海",
+  "这些海域",
+  "牛奶海"
+ ]
+}

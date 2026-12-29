@@ -1,0 +1,58 @@
+{
+ "id": 1876,
+ "text": "“By calculation; given the size of the vessel, which you know, sir, and consequently the quantity of air it contains, knowing also how much each man expends at a breath, and comparing these results with the fact that the Nautilus is obliged to go to the surface every twenty-four hours.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "14",
+   287
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "calculation",
+  "results",
+  "expends",
+  "comparing"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   287
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“By calculation; given the size of the vessel, which you know, sir, and consequently the quantity of air it contains, knowing also how much each man expends at a breath, and comparing these results with the fact that the Nautilus is obliged to g",
+ "contrast": "o to the surface every twenty-four hours.”",
+ "previous": 0.4284071624279022,
+ "link": 2101,
+ "similarity": 0.7294,
+ "note": "邻段对照，线索「consequently」。跨章 2101，共词 hours, nautilus。",
+ "ask": "结合「calculation」，动机来自自述还是旁观推断？",
+ "interpretation": "该段落通过计算说明潜艇需定期浮出水面的原因：已知船体体积即空气总量，每人每呼吸消耗空气量，结合每24小时必须浮出水面的现实，推导出空气供给的极限。短语“By calculation; given the vessel’s size...”是推理起点，将物理参数与实际限制关联。未解决的问题：为何不通过循环系统或增氧设备延长潜航时间？",
+ "anchor": "“By calculation; given the size of the vessel, which you know, sir, an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 179,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "By calculation; given the vessel"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": 1750,
+ "text": "“His banker’s!”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "8",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "banker"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“His banker’s!”",
+ "contrast": "",
+ "previous": 0.6179167032241821,
+ "link": 83,
+ "similarity": 0.6023,
+ "note": "邻段对照。跨章 83，向量相近，未命中共词。",
+ "ask": "结合「banker」，答复改变了先前哪项要求？",
+ "interpretation": "“His banker’s!” 是一句突兀的呼喊，暗示说话者认定某物属于对方的银行，可能指代财物或账户归属。该短语与前文未明确的物品或情境关联，推测是银行职员或客户在争执中确认所有权。其语气急促，暗示紧张或误解。原文未说明为何突然提及“banker’s”，也未解释物品为何与银行相关，留下归属权与情境逻辑的未解疑问。",
+ "anchor": "“His banker’s!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 111,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": 543,
+ "text": "“It leads to the small boat,” he said.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "22",
+   38
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "leads",
+  "small",
+  "boat"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "“It leads to the small boat,” he said.",
+ "contrast": "",
+ "previous": 0.5393110513687134,
+ "link": 1006,
+ "similarity": 0.5893,
+ "note": "邻段对照。跨章 1006，共词 boat。",
+ "ask": "结合「leads」，行动改变了谁的处境？",
+ "interpretation": "这句话是人物直接引语，明示他正指向或描述一条通向小船的路径。该短语与前文的方位或动作形成因果关联，暗示小船是目标或关键道具。但原文未说明“他”为何说这句话，也未交代小船是否已存在或可抵达，因此无法判断其语境中的目的性或紧迫性。",
+ "anchor": "“It leads to the small boat,” he said.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 120,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

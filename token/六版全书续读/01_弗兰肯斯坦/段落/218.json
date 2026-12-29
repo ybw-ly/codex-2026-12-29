@@ -1,0 +1,62 @@
+{
+ "id": 218,
+ "text": "I remained two days at Lausanne, in this painful state of mind. I contemplated the lake: the waters were placid; all around was calm; and the snowy mountains, “the palaces of nature,” were not changed. By degrees the calm and heavenly scene restored me, and I continued my journey towards Geneva.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "24",
+   296
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "calm",
+  "palaces",
+  "heavenly",
+  "lausanne"
+ ],
+ "spans": [
+  [
+   0,
+   63
+  ],
+  [
+   63,
+   201
+  ],
+  [
+   201,
+   296
+  ]
+ ],
+ "center": [
+  201,
+  296
+ ],
+ "quote": " By degrees the calm and heavenly scene restored me, and I continued my journey towards Geneva.",
+ "contrast": "I remained two days at Lausanne, in this painful state of mind.",
+ "previous": 0.6425373554229736,
+ "link": 536,
+ "similarity": 0.7431,
+ "note": "邻段对照。跨章 536，共词 mountains, nature, mind。",
+ "ask": "结合「calm」，观察者看不到什么？",
+ "interpretation": "作者在洛桑停留两日，心境痛苦，凝视平静湖面与未变雪峰，自然之景渐次抚慰其情绪。短语“By degrees the calm and heavenly scene restored me”表明恢复过程非瞬时，而是环境静谧与壮美逐步作用的结果，最终促使他继续前行。未解问题：作者如何具体感知“天赐之景”的疗愈机制？是否仅视觉或更深层心理机制？",
+ "anchor": "By degrees the calm and heavenly scene restored me, and I continued my",
+ "offset": 202,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 180,
+  "total_tokens": 277,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "天赐之景"
+ ]
+}

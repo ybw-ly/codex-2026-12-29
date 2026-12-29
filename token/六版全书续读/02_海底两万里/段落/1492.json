@@ -1,0 +1,66 @@
+{
+ "id": 1492,
+ "text": "The boat approached within six yards of the animal. The oars rested on the rowlocks. I half rose. Ned Land, his body thrown a little back, brandished the harpoon in his experienced hand.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "30",
+   186
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "brandished",
+  "experienced",
+  "oars",
+  "rowlocks"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ],
+  [
+   51,
+   84
+  ],
+  [
+   84,
+   97
+  ],
+  [
+   97,
+   186
+  ]
+ ],
+ "center": [
+  0,
+  51
+ ],
+ "quote": "The boat approached within six yards of the animal.",
+ "contrast": " Ned Land, his body thrown a little back, brandished the harpoon in his experienced hand.",
+ "previous": 0.7037602066993713,
+ "link": 253,
+ "similarity": 0.8127,
+ "note": "延续上段。跨章 253，共词 thrown, harpoon, body, animal。",
+ "ask": "结合「brandished」，行动改变了谁的处境？",
+ "interpretation": "小艇在距动物六码内时，划桨停驻于桨架，暗示距离已近至可实施攻击。此距离为关键临界点，既非过远无法出手，亦非过近易遭反制。作者以“六码”量化危险阈值，强化紧张感。但未说明动物是否察觉逼近，亦未交代艇上人员是否已同步准备应对，此细节悬而未决。",
+ "anchor": "The boat approached within six yards of the animal.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 153,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "六码"
+ ]
+}

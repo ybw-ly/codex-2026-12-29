@@ -1,0 +1,58 @@
+{
+ "id": 741,
+ "text": "For a quarter of an hour I trod on this sand, sown with the impalpable dust of shells. The hull of the Nautilus, resembling a long shoal, disappeared by degrees, but its lantern, when darkness should overtake us in the waters, would help to guide us on board by its distinct rays.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "25",
+   280
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "dust",
+  "distinct",
+  "trod",
+  "sown"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   280
+  ]
+ ],
+ "center": [
+  86,
+  280
+ ],
+ "quote": " The hull of the Nautilus, resembling a long shoal, disappeared by degrees, but its lantern, when darkness should overtake us in the waters, would help to guide us on board by its distinct rays.",
+ "contrast": "For a quarter of an hour I trod on this sand, sown with the impalpable dust of shells.",
+ "previous": 0.682648241519928,
+ "link": 1845,
+ "similarity": 0.7887,
+ "note": "延续上段，线索「but」。跨章 1845，共词 lantern, shells, hour, board。",
+ "ask": "结合「dust」，观察者看不到什么？",
+ "interpretation": "潜艇外壳如长群鱼群般渐隐于沙中，暗示其体积庞大且外形流线，与沙地地形相融。此描写强调视觉上的消隐过程，非物理消失，而是因视角与环境导致的视觉错觉。作者通过“shoal”比喻强化其庞大与生物般的动态感。未解问题：为何外壳“如鱼群”却未被沙粒掩埋？是否因水下浮力或材质特殊？",
+ "anchor": "The hull of the Nautilus, resembling a long shoal, disappeared by degr",
+ "offset": 87,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 185,
+  "total_tokens": 286,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "如鱼群"
+ ]
+}

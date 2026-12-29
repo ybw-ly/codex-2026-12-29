@@ -1,0 +1,80 @@
+{
+ "id": 510,
+ "text": "The duration of my absence was left to my own choice; a few months, or at most a year, was the period contemplated. One paternal kind precaution he had taken to ensure my having a companion. Without previously communicating with me, he had, in concert with Elizabeth, arranged that Clerval should join me at Strasburgh. This interfered with the solitude I coveted for the prosecution of my task; yet at the commencement of my journey the presence of my friend could in no way be an impediment, and truly I rejoiced that thus I should be saved many hours of lonely, maddening reflection. Nay, Henry might stand between me and the intrusion of my foe. If I were alone, would he not at times force his abhorred presence on me, to remind me of my task, or to contemplate its progress?",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "12",
+   780
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "presence",
+  "task",
+  "ensure",
+  "communicating"
+ ],
+ "spans": [
+  [
+   0,
+   115
+  ],
+  [
+   115,
+   190
+  ],
+  [
+   190,
+   319
+  ],
+  [
+   319,
+   564
+  ],
+  [
+   564,
+   586
+  ],
+  [
+   586,
+   649
+  ],
+  [
+   649,
+   780
+  ]
+ ],
+ "center": [
+  0,
+  115
+ ],
+ "quote": "The duration of my absence was left to my own choice; a few months, or at most a year, was the period contemplated.",
+ "contrast": " This interfered with the solitude I coveted for the prosecution of my task; yet at the commencement of my journey the presence of my friend could in no way be an impediment, and truly I rejoiced that thus I should be saved many hours of lonely,",
+ "previous": 0.665263295173645,
+ "link": 542,
+ "similarity": 0.7578,
+ "note": "延续上段，线索「yet」。跨章 542，共词 solitude, companion, friend。",
+ "ask": "结合「presence」，行动改变了谁的处境？",
+ "interpretation": "作者主动决定离家时长，限定为数月或最多一年，体现其对时间的掌控欲。此设定与后文“独处”需求形成张力：虽计划短暂，但实际因伴侣加入而被迫打破孤独。作者明示此期限为“预想”，但未说明是否实际遵守，亦未解释为何“数月或一年”是唯一可接受范围，暗示其任务紧迫性与心理压力尚未被完全解决。",
+ "anchor": "The duration of my absence was left to my own choice; a few months, or",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 287,
+  "total_tokens": 386,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "独处",
+  "预想",
+  "数月或一年"
+ ]
+}

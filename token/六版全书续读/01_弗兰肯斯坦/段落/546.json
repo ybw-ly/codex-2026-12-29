@@ -1,0 +1,68 @@
+{
+ "id": 546,
+ "text": "In this manner I distributed my occupations when I first arrived; but, as I proceeded in my labour, it became every day more horrible and irksome to me. Sometimes I could not prevail on myself to enter my laboratory for several days; and at other times I toiled day and night in order to complete my work. It was, indeed, a filthy process in which I was engaged. During my first experiment, a kind of enthusiastic frenzy had blinded me to the horror of my employment; my mind was intently fixed on the consummation of my labour, and my eyes were shut to the horror of my proceedings. But now I went to it in cold blood, and my heart often sickened at the work of my hands.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "22",
+   672
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "labour",
+  "prevail",
+  "process",
+  "blinded"
+ ],
+ "spans": [
+  [
+   0,
+   152
+  ],
+  [
+   152,
+   305
+  ],
+  [
+   305,
+   362
+  ],
+  [
+   362,
+   583
+  ],
+  [
+   583,
+   672
+  ]
+ ],
+ "center": [
+  0,
+  152
+ ],
+ "quote": "In this manner I distributed my occupations when I first arrived; but, as I proceeded in my labour, it became every day more horrible and irksome to me.",
+ "contrast": " But now I went to it in cold blood, and my heart often sickened at the work of my hands.",
+ "previous": 0.5848754644393921,
+ "link": 140,
+ "similarity": 0.7985,
+ "note": "邻段对照，线索「but」。跨章 140，共词 work, filthy, employment, sometimes。",
+ "ask": "结合「labour」，行动改变了谁的处境？",
+ "interpretation": "作者最初分配任务的方式是按计划有序进行，但随着实验推进，工作变得愈发令人厌恶。此短语表明初期安排尚属理性，与后文“horrible and irksome”的转变形成对比。明示的是初始状态，暗示作者曾有条不紊的规划，但未说明为何后来失控。问题：作者最初如何分配任务？是否有他人协助？",
+ "anchor": "In this manner I distributed my occupations when I first arrived; but,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 264,
+  "total_tokens": 347,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

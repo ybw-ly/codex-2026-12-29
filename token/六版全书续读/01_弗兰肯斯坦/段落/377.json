@@ -1,0 +1,77 @@
+{
+ "id": 377,
+ "text": "“But where were my friends and relations? No father had watched my infant days, no mother had blessed me with smiles and caresses; or if they had, all my past life was now a blot, a blind vacancy in which I distinguished nothing. From my earliest remembrance I had been as I then was in height and proportion. I had never yet seen a being resembling me, or who claimed any intercourse with me. What was I? The question again recurred, to be answered only with groans.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "22",
+   467
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "caresses",
+  "blot",
+  "vacancy",
+  "resembling"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   229
+  ],
+  [
+   229,
+   309
+  ],
+  [
+   309,
+   393
+  ],
+  [
+   393,
+   405
+  ],
+  [
+   405,
+   467
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "“But where were my friends and relations?",
+ "contrast": " No father had watched my infant days, no mother had blessed me with smiles and caresses; or if they had, all my past life was now a blot, a blind vacancy in which I distinguished nothing.",
+ "previous": 0.5752418041229248,
+ "link": 405,
+ "similarity": 0.8171,
+ "note": "邻段对照，线索「But」。跨章 405，共词 recurred。",
+ "ask": "结合「caresses」，答复改变了先前哪项要求？",
+ "interpretation": "“但我的朋友和亲人在哪里？”这一句明示了叙述者对亲情与社会联结的缺失感。它承接前文对童年无父母抚育的描述，强化了“空白”与“隔绝”的心理状态。此句与后文“我从未见过与我相似的生物”形成因果：因无归属，故无认同。但原文未解释为何叙述者在无亲人陪伴下仍能形成“我”的自我认知，这构成一个未解的心理矛盾。",
+ "anchor": "“But where were my friends and relations?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 211,
+  "total_tokens": 318,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "但我的朋友和亲人在哪里？",
+  "空白",
+  "隔绝",
+  "我从未见过与我相似的生物"
+ ]
+}

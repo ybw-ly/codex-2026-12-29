@@ -1,0 +1,62 @@
+{
+ "id": 823,
+ "text": "The effect was magical! It was the name of the islands on which La Perouse had been lost! I rose suddenly.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "16",
+   106
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "magical",
+  "perouse",
+  "effect",
+  "islands"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   89
+  ],
+  [
+   89,
+   106
+  ]
+ ],
+ "center": [
+  23,
+  89
+ ],
+ "quote": " It was the name of the islands on which La Perouse had been lost!",
+ "contrast": "The effect was magical!",
+ "previous": 0.46894824504852295,
+ "link": 2145,
+ "similarity": 0.6979,
+ "note": "邻段对照。跨章 2145，共词 suddenly。",
+ "ask": "结合「magical」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示作者突然起身，因认出眼前岛屿正是1788年拉佩鲁斯船队失踪之地。此认知触发情感反应，与前文“magical effect”形成因果：地理发现引发震撼。但原文未解释作者如何确认岛屿名称，亦未说明为何此认知如此强烈，暗示存在未解的背景信息或心理机制。",
+ "anchor": "It was the name of the islands on which La Perouse had been lost!",
+ "offset": 24,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 141,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "magical effect"
+ ]
+}

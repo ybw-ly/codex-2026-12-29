@@ -1,0 +1,71 @@
+{
+ "id": 685,
+ "text": "She left me, and I continued some time walking up and down the passages of the house, and inspecting every corner that might afford a retreat to my adversary. But I discovered no trace of him, and was beginning to conjecture that some fortunate chance had intervened to prevent the execution of his menaces, when suddenly I heard a shrill and dreadful scream. It came from the room into which Elizabeth had retired. As I heard it, the whole truth rushed into my mind, my arms dropped, the motion of every muscle and fibre was suspended; I could feel the blood trickling in my veins and tingling in the extremities of my limbs. This state lasted but for an instant; the scream was repeated, and I rushed into the room.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "8",
+   717
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "scream",
+  "rushed",
+  "menaces",
+  "shrill"
+ ],
+ "spans": [
+  [
+   0,
+   158
+  ],
+  [
+   158,
+   359
+  ],
+  [
+   359,
+   415
+  ],
+  [
+   415,
+   626
+  ],
+  [
+   626,
+   717
+  ]
+ ],
+ "center": [
+  626,
+  717
+ ],
+ "quote": " This state lasted but for an instant; the scream was repeated, and I rushed into the room.",
+ "contrast": " But I discovered no trace of him, and was beginning to conjecture that some fortunate chance had intervened to prevent the execution of his menaces, when suddenly I heard a shrill and dreadful scream.",
+ "previous": 0.6629952788352966,
+ "link": 160,
+ "similarity": 0.8011,
+ "note": "延续上段，线索「But」。跨章 160，共词 room, walking, down, left。",
+ "ask": "结合「scream」，行动改变了谁的处境？",
+ "interpretation": "此句描述主角在听到尖锐 scream 后，身体瞬间陷入僵直状态，但仅持续一瞬，因第二次 scream 而立刻行动。该状态是生理与心理的极端反应，与前文“血流四肢发麻”形成感官联动，强化惊惧程度。但原文未解释为何“一瞬”后能立刻行动，未说明神经反应机制或心理阈值如何突破，属未解细节。",
+ "anchor": "This state lasted but for an instant; the scream was repeated, and I r",
+ "offset": 627,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 268,
+  "total_tokens": 363,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "血流四肢发麻",
+  "一瞬"
+ ]
+}

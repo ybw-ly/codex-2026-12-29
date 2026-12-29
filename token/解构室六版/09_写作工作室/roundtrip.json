@@ -1,0 +1,21 @@
+{
+  "domain": "09_写作工作室",
+  "project": "p258b1515bd264ce8",
+  "node": "n50e37ba044b0495a",
+  "rev": 4,
+  "trial": "解构室 · 09_写作工作室",
+  "card": "item:6827f28b44098d649e5e989606388160",
+  "asset": "made:ec13493b7b2bf36f2cb3d1329e1ef625",
+  "sha": "2f7d77fde9948e56c5d193b1d773c82b8f650372501a81348780a5a182037ceb",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

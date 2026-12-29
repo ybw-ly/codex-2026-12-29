@@ -1,0 +1,52 @@
+{
+ "id": 720,
+ "text": "Ned Land, on seeing them, showed evident repugnance to dress himself in one.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "4",
+   76
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "repugnance",
+  "evident",
+  "dress",
+  "seeing"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ]
+ ],
+ "center": [
+  0,
+  76
+ ],
+ "quote": "Ned Land, on seeing them, showed evident repugnance to dress himself in one.",
+ "contrast": "",
+ "previous": 0.444827139377594,
+ "link": 109,
+ "similarity": 0.7349,
+ "note": "邻段对照。跨章 109，共词 land。",
+ "ask": "结合「repugnance」，观察者看不到什么？",
+ "interpretation": "Ned Land在看到那些衣物后，明显表现出不愿穿戴它们的反感。这一反应表明他可能对这些服饰的材质、风格或象征意义持排斥态度，暗示其文化或个人背景与之冲突。原文未解释他为何反感，也未说明“them”具体指什么，仅明示其情绪反应，而排斥原因属未解之谜。",
+ "anchor": "Ned Land, on seeing them, showed evident repugnance to dress himself i",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 138,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

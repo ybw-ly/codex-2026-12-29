@@ -1,0 +1,50 @@
+{
+ "id": 214,
+ "text": "“Yes, sir,” answered the engineer.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "39",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "engineer",
+  "answered"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "“Yes, sir,” answered the engineer.",
+ "contrast": "",
+ "previous": 0.6182162761688232,
+ "link": 95,
+ "similarity": 0.9782,
+ "note": "邻段对照。跨章 95，共词 engineer。",
+ "ask": "结合「engineer」，答复改变了先前哪项要求？",
+ "interpretation": "该句是工程师对上级指令的直接回应，表明其服从态度。“Yes, sir”为标准职场敬语，体现等级秩序；“answered”说明动作已完成，暗示此前有提问或命令。此句无修饰语，强调简洁与权威性。未说明工程师是否理解指令内容，也未交代上级提问的具体性质。",
+ "anchor": "“Yes, sir,” answered the engineer.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 73,
+  "prompt_tokens": 116,
+  "total_tokens": 189,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

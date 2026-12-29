@@ -1,0 +1,62 @@
+{
+ "id": 149,
+ "text": "And they were opened widely. Both eyes and glasses, a little dazzled, it is true, by the prospect of two thousand dollars, had not an instant’s repose. Day and night they watched the surface of the ocean, and even nyctalopes, whose faculty of seeing in the darkness multiplies their chances a hundredfold, would have had enough to do to gain the prize.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "10",
+   352
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "widely",
+  "faculty",
+  "hundredfold",
+  "prize"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   151
+  ],
+  [
+   151,
+   352
+  ]
+ ],
+ "center": [
+  151,
+  352
+ ],
+ "quote": " Day and night they watched the surface of the ocean, and even nyctalopes, whose faculty of seeing in the darkness multiplies their chances a hundredfold, would have had enough to do to gain the prize.",
+ "contrast": " Both eyes and glasses, a little dazzled, it is true, by the prospect of two thousand dollars, had not an instant’s repose.",
+ "previous": 0.5547724962234497,
+ "link": 1116,
+ "similarity": 0.654,
+ "note": "邻段对照。跨章 1116，向量相近，未命中共词。",
+ "ask": "结合「widely」，动机来自自述还是旁观推断？",
+ "interpretation": "该句强调观察者昼夜不息地监视海面，暗示其任务紧迫且高风险。nyctalope（夜视生物）的提及，通过对比强化人类观察之艰难——即便拥有超常夜视能力者也难胜任，凸显任务难度。明示的是观察强度与自然能力的对比，猜测的是“两千元奖金”是否足以支撑如此高强度投入。原文未解释为何如此执着于海面，亦未说明观察者身份或动机。",
+ "anchor": "Day and night they watched the surface of the ocean, and even nyctalop",
+ "offset": 152,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 195,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "两千元奖金"
+ ]
+}

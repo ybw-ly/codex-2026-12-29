@@ -1,0 +1,50 @@
+{
+ "id": 2040,
+ "text": "“We must ask Captain Nemo,” said Conseil.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "10",
+   41
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "conseil",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "“We must ask Captain Nemo,” said Conseil.",
+ "contrast": "",
+ "previous": 0.4451996088027954,
+ "link": 1912,
+ "similarity": 0.7745,
+ "note": "邻段对照。跨章 1912，共词 conseil, nemo。",
+ "ask": "结合「conseil」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是 Conseil 提出的行动建议，表明他意识到当前问题需由船长 Nemo 决定。该句结构为直接引语，强调 Conseil 的主动提议，暗示他与 Nemo 之间存在沟通层级。明示的是 Conseil 的请求行为，未明示的是 Nemo 是否会回应或是否已知此事。此句未解决 Nemo 当前是否在场或是否愿意介入。",
+ "anchor": "“We must ask Captain Nemo,” said Conseil.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 122,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

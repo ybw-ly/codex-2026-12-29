@@ -1,0 +1,58 @@
+{
+ "id": 1964,
+ "text": "“Is that all? The Nautilus has vast reservoirs; we can fill them, and they will supply us with all the oxygen we want.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "29",
+   119
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "fill",
+  "supply",
+  "oxygen",
+  "want"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   119
+  ]
+ ],
+ "center": [
+  13,
+  119
+ ],
+ "quote": " The Nautilus has vast reservoirs; we can fill them, and they will supply us with all the oxygen we want.”",
+ "contrast": "“Is that all?",
+ "previous": 0.5883630514144897,
+ "link": 2149,
+ "similarity": 0.7257,
+ "note": "邻段对照。跨章 2149，共词 oxygen。",
+ "ask": "结合「fill」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示“鹦鹉螺号拥有大量储氧库”，并说明可通过充填实现持续供氧，暗示其自给自足能力。短语“we can fill them”与“they will supply”构成操作链，强调技术可行性。但原文未说明这些储氧库如何获取、是否需人工维护、或氧气再生机制，这些细节尚无解答。",
+ "anchor": "The Nautilus has vast reservoirs; we can fill them, and they will supp",
+ "offset": 14,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 147,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号拥有大量储氧库"
+ ]
+}

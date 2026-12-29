@@ -1,0 +1,68 @@
+{
+ "id": 1679,
+ "text": "THE ATLANTIC! A VAST sheet of water, whose superficial area covers twenty-five millions of square miles, the length of which is nine thousand miles, with a mean breadth of two thousand seven hundred—an ocean whose parallel winding shores embrace an immense circumference, watered by the largest rivers of the world, the St. Lawrence, the Mississippi, the Amazon, the Plata, the Orinoco, the Niger, the Senegal, the Elbe, the Loire, and the Rhine, which carry water from the most civilized, as well as from the most savage countries! Magnificent field of water, incessantly plowed by vessels of every nation, sheltered by the flags of every nation, and which terminates in those two terrible points so dreaded by mariners, Cape Horn, and the Cape of Tempests!",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "3",
+   758
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "nation",
+  "cape",
+  "thousand",
+  "superficial"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   258
+  ],
+  [
+   258,
+   323
+  ],
+  [
+   323,
+   532
+  ],
+  [
+   532,
+   758
+  ]
+ ],
+ "center": [
+  532,
+  758
+ ],
+ "quote": " Magnificent field of water, incessantly plowed by vessels of every nation, sheltered by the flags of every nation, and which terminates in those two terrible points so dreaded by mariners, Cape Horn, and the Cape of Tempests!",
+ "contrast": " A VAST sheet of water, whose superficial area covers twenty-five millions of square miles, the length of which is nine thousand miles, with a mean breadth of two thousand seven hundred—an ocean whose parallel winding shores embrace an immense c",
+ "previous": 0.6114927530288696,
+ "link": 1848,
+ "similarity": 0.7365,
+ "note": "邻段对照。跨章 1848，共词 water, atlantic, world, immense。",
+ "ask": "结合「nation」，观察者看不到什么？",
+ "interpretation": "该短语描绘海洋作为广阔水域的壮观景象，强调其被各国船只持续航行的动态状态。“plowed”暗示航海活动频繁且具主动性，与“vessels of every nation”形成对比，凸显海洋的国际性与流动性。此描述与后文提及的河流汇入、各国旗帜、险恶海角形成空间与功能上的呼应。但原文未解释为何“plowed”一词被选用，也未说明这种“incessantly”是否隐含对海洋资源或主权的争夺，这一隐含动机未被揭示。",
+ "anchor": "Magnificent field of water, incessantly plowed by vessels of every nat",
+ "offset": 533,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 284,
+  "total_tokens": 405,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

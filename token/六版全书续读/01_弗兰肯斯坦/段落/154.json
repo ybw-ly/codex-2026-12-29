@@ -1,0 +1,52 @@
+{
+ "id": 154,
+ "text": "Like one who, on a lonely road, Doth walk in fear and dread, And, having once turned round, walks on, And turns no more his head; Because he knows a frightful fiend Doth close behind him tread.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "10",
+   193
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "doth",
+  "lonely",
+  "turns",
+  "walks"
+ ],
+ "spans": [
+  [
+   0,
+   193
+  ]
+ ],
+ "center": [
+  0,
+  193
+ ],
+ "quote": "Like one who, on a lonely road, Doth walk in fear and dread, And, having once turned round, walks on, And turns no more his head; Because he knows a frightful fiend Doth close behind him tread.",
+ "contrast": "",
+ "previous": 0.5619088411331177,
+ "link": 547,
+ "similarity": 0.6207,
+ "note": "邻段对照，线索「Because」。跨章 547，向量相近，未命中共词。",
+ "ask": "结合「doth」，动机来自自述还是旁观推断？",
+ "interpretation": "该段落以“Like one who, on a lonely road, Doth walk in fear and dread”开篇，通过类比手法将抽象恐惧具象化为行走在荒僻道路上的旅人。此短语与后文“turns no more his head”形成因果关系，暗示恐惧驱动其持续前行。明示的是恐惧与回避行为，猜测其“fiend”象征心理或社会压力。未解决的问题：为何“turns no more his head”这一动作未被进一步解释？是否隐含心理机制？",
+ "anchor": "Like one who, on a lonely road, Doth walk in fear and dread, And, havi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 170,
+  "total_tokens": 287,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

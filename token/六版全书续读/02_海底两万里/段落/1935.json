@@ -1,0 +1,108 @@
+{
+ "id": 1935,
+ "text": "I feared he would commit some act of violence, which would end in sad consequences. But his anger was turned by the sight of a whale which the Nautilus had just come up with. The creature had not quite escaped from the cachalot’s teeth. I recognized the southern whale by its flat head, which is entirely black. Anatomically, it is distinguished from the white whale and the North Cape whale by the seven cervical vertebrae, and it has two more ribs than its congeners. The unfortunate cetacean was lying on its side, riddled with holes from the bites, and quite dead. From its mutilated fin still hung a young whale which it could not save from the massacre. Its open mouth let the water flow in and out, murmuring like the waves breaking on the shore. Captain Nemo steered close to the corpse of the creature. Two of his men mounted its side, and I saw, not without surprise, that they were drawing from its breasts all the milk which they contained, that is to say, about two or three tons. The captain offered me a cup of the milk, which was still warm. I could not help showing my repugnance to the drink; but he assured me that it was excellent, and not to be distinguished from cow’s milk. I tasted it, and was of his opinion. It was a useful reserve to us, for in the shape of salt butter or cheese it would form an agreeable variety from our ordinary food. From that day I noticed with uneasiness that Ned Land’s ill-will toward Captain Nemo increased, and I resolved to watch the Canadian’s gestures closely.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "73",
+   1518
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "milk",
+  "whale",
+  "distinguished",
+  "creature"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   174
+  ],
+  [
+   174,
+   236
+  ],
+  [
+   236,
+   311
+  ],
+  [
+   311,
+   469
+  ],
+  [
+   469,
+   568
+  ],
+  [
+   568,
+   659
+  ],
+  [
+   659,
+   753
+  ],
+  [
+   753,
+   811
+  ],
+  [
+   811,
+   993
+  ],
+  [
+   993,
+   1057
+  ],
+  [
+   1057,
+   1196
+  ],
+  [
+   1196,
+   1233
+  ],
+  [
+   1233,
+   1365
+  ],
+  [
+   1365,
+   1518
+  ]
+ ],
+ "center": [
+  83,
+  174
+ ],
+ "quote": " But his anger was turned by the sight of a whale which the Nautilus had just come up with.",
+ "contrast": " From that day I noticed with uneasiness that Ned Land’s ill-will toward Captain Nemo increased, and I resolved to watch the Canadian’s gestures closely.",
+ "previous": 0.5848929286003113,
+ "link": 2021,
+ "similarity": 0.8697,
+ "note": "邻段对照，线索「But」。跨章 2021，共词 whale, creature, closely, southern。",
+ "ask": "结合「milk」，动机来自自述还是旁观推断？",
+ "interpretation": "但他的怒火因看到鹦鹉螺号刚捕获的一头鲸而消解。这头鲸尚未完全逃脱抹香鲸的攻击，其扁平黑色的头部特征明确为南半球鲸种，解剖上具七节颈椎及比同类多两根肋骨。鲸尸侧卧，遍体伤痕，尚挂一幼鲸，已无力救之。尼莫船长靠近尸体，两名手下从其乳房抽取约两三吨乳汁，温热如奶，船长邀我品尝，我虽反感，却尝后认同其味如牛乳，可制成盐黄油或奶酪，丰富饮食。此段明示尼莫的冷静与资源利用，暗示陆地人对鲸乳的排斥，但未解释为何尼莫此举会加剧加拿大人对他的敌意。",
+ "anchor": "But his anger was turned by the sight of a whale which the Nautilus ha",
+ "offset": 84,
+ "usage": {
+  "completion_tokens": 179,
+  "prompt_tokens": 455,
+  "total_tokens": 634,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

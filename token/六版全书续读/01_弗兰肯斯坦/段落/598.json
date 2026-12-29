@@ -1,0 +1,68 @@
+{
+ "id": 598,
+ "text": "A fever succeeded to this. I lay for two months on the point of death: my ravings, as I afterwards heard, were frightful; I called myself the murderer of William, of Justine, and of Clerval. Sometimes I entreated my attendants to assist me in the destruction of the fiend by whom I was tormented; and at others I felt the fingers of the monster already grasping my neck, and screamed aloud with agony and terror. Fortunately, as I spoke my native language, Mr. Kirwin alone understood me; but my gestures and bitter cries were sufficient to affright the other witnesses.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "12",
+   570
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "attendants",
+  "cries",
+  "affright",
+  "fortunately"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   190
+  ],
+  [
+   190,
+   412
+  ],
+  [
+   412,
+   460
+  ],
+  [
+   460,
+   570
+  ]
+ ],
+ "center": [
+  26,
+  190
+ ],
+ "quote": " I lay for two months on the point of death: my ravings, as I afterwards heard, were frightful; I called myself the murderer of William, of Justine, and of Clerval.",
+ "contrast": " Kirwin alone understood me; but my gestures and bitter cries were sufficient to affright the other witnesses.",
+ "previous": 0.6361516714096069,
+ "link": 641,
+ "similarity": 0.7582,
+ "note": "邻段对照，线索「but」。跨章 641，共词 others, sometimes, heard。",
+ "ask": "结合「attendants」，动机来自自述还是旁观推断？",
+ "interpretation": "作者描述自己病重期间持续两个月濒临死亡，期间精神失常，言语混乱。他自认杀害了威廉、茱蒂丝和克莱尔，表现出极端的罪恶感与幻觉。这些“ravings”不仅是语言表达，更通过肢体动作和嘶喊影响旁观者，造成恐惧。仅柯林先生能理解其母语，其余人靠行为感知其痛苦。未解问题：为何作者在濒死时反复提及三人的名字，是否暗示其罪责意识与复仇动机？",
+ "anchor": "I lay for two months on the point of death: my ravings, as I afterward",
+ "offset": 27,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 245,
+  "total_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

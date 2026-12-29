@@ -1,0 +1,74 @@
+{
+ "id": 272,
+ "text": "Justine shook her head mournfully. “I do not fear to die,” she said; “that pang is past. God raises my weakness, and gives me courage to endure the worst. I leave a sad and bitter world; and if you remember me, and think of me as of one unjustly condemned, I am resigned to the fate awaiting me. Learn from me, dear lady, to submit in patience to the will of Heaven!”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "26",
+   367
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "mournfully",
+  "pang",
+  "unjustly",
+  "resigned"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   88
+  ],
+  [
+   88,
+   154
+  ],
+  [
+   154,
+   295
+  ],
+  [
+   295,
+   367
+  ]
+ ],
+ "center": [
+  34,
+  88
+ ],
+ "quote": " “I do not fear to die,” she said; “that pang is past.",
+ "contrast": " I leave a sad and bitter world; and if you remember me, and think of me as of one unjustly condemned, I am resigned to the fate awaiting me.",
+ "previous": 0.7869080901145935,
+ "link": 289,
+ "similarity": 0.7719,
+ "note": "延续上段，线索「if」。跨章 289，共词 condemned, justine, world, dear。",
+ "ask": "结合「mournfully」，动机来自自述还是旁观推断？",
+ "interpretation": "她明确宣告自己已无惧死亡，强调“那痛楚已消逝”，表明死亡不再带来肉体或精神上的折磨。此语与后文“神赐我勇气”形成因果，暗示其精神力量来自信仰。她将死亡视为解脱，而非恐惧对象，与“留下苦涩世界”形成对比。未解问题：为何她称“痛楚已过”，却仍用“悲苦世界”形容现实？是否暗示她对生前苦难的持续感知？",
+ "anchor": "“I do not fear to die,” she said; “that pang is past.",
+ "offset": 35,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 207,
+  "total_tokens": 312,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那痛楚已消逝",
+  "神赐我勇气",
+  "留下苦涩世界",
+  "痛楚已过",
+  "悲苦世界"
+ ]
+}

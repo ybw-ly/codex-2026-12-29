@@ -1,0 +1,68 @@
+{
+ "id": 1286,
+ "text": "“But,” I continued, “the particular mollusk which secretes the pearl is the pearl-oyster, the Meleagrina margaritifera, that precious pintadine. The pearl is nothing but a nacreous formation, deposited in a globular form, either adhering to the oyster shell, or buried in the folds of the creature. On the shell it is fast; in the flesh it is loose; but always has for a kernel a small, hard substance, maybe a barren egg, maybe a grain of sand, around which the pearly matter deposits itself year after year successively, and by thin concentric layers.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "37",
+   554
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "pearl",
+  "maybe",
+  "oyster",
+  "year"
+ ],
+ "spans": [
+  [
+   0,
+   144
+  ],
+  [
+   144,
+   298
+  ],
+  [
+   298,
+   543
+  ],
+  [
+   543,
+   554
+  ]
+ ],
+ "center": [
+  0,
+  144
+ ],
+ "quote": "“But,” I continued, “the particular mollusk which secretes the pearl is the pearl-oyster, the Meleagrina margaritifera, that precious pintadine.",
+ "contrast": " On the shell it is fast; in the flesh it is loose; but always has for a kernel a small, hard substance, maybe a barren egg, maybe a grain of sand, around which the pearly matter deposits itself year after year successively, and by thin concentr",
+ "previous": 0.3028029799461365,
+ "link": 815,
+ "similarity": 0.6592,
+ "note": "与上段关联较弱，线索「But」。跨章 815，共词 secretes, deposits, form, small。",
+ "ask": "结合「pearl」，动机来自自述还是旁观推断？",
+ "interpretation": "“但”表明作者在延续前文论述，此处明确指出珍珠的分泌者是特定软体动物——珠母贝（Meleagrina margaritifera），并强调其学名与俗名“珍贵的 pintadine”。该短语承接前文对珍珠形成机制的铺垫，为后文“珍珠是碳酸钙层沉积”提供生物主体。未解决的问题：为何作者特别强调“特定”一词？是否暗示其他软体动物不分泌珍珠？",
+ "anchor": "“But,” I continued, “the particular mollusk which secretes the pearl i",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 248,
+  "total_tokens": 355,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "珍贵的 pintadine",
+  "珍珠是碳酸钙层沉积",
+  "特定"
+ ]
+}

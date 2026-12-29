@@ -1,0 +1,56 @@
+{
+ "id": 2267,
+ "text": "“M. Aronnax, I will answer you to-day as I did seven months ago; whoever enters the Nautilus must never quit it.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "32",
+   113
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "quit",
+  "whoever",
+  "enters",
+  "months"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   113
+  ]
+ ],
+ "center": [
+  3,
+  113
+ ],
+ "quote": " Aronnax, I will answer you to-day as I did seven months ago; whoever enters the Nautilus must never quit it.”",
+ "contrast": "“M.",
+ "previous": 0.5886582732200623,
+ "link": 1093,
+ "similarity": 0.829,
+ "note": "邻段对照。跨章 1093，共词 aronnax, will, nautilus。",
+ "ask": "结合「quit」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明尼摩船长重申了七个月前对阿龙纳斯的承诺：一旦进入鹦鹉螺号，便不可离开。此语既具强制性，也暗示船长对船上规则的绝对掌控。短语“as I did seven months ago”强调重复性，显示该规则已成铁律。但原文未解释为何此规则不可更改，亦未说明船长是否曾允许例外情况。",
+ "anchor": "Aronnax, I will answer you to-day as I did seven months ago; whoever e",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 150,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 98
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

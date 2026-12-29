@@ -1,0 +1,56 @@
+{
+ "id": 1884,
+ "text": "“But remember, that all of us, passengers, sailors, and officers included, would not form a tenth part of that number.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "22",
+   119
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "tenth",
+  "remember",
+  "passengers",
+  "included"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "“But remember, that all of us, passengers, sailors, and officers included, would not form a tenth part of that number.”",
+ "contrast": "",
+ "previous": 0.40189099311828613,
+ "link": 2319,
+ "similarity": 0.5806,
+ "note": "邻段对照，线索「But」。跨章 2319，共词 part。",
+ "ask": "结合「tenth」，动机来自自述还是旁观推断？",
+ "interpretation": "该句强调船上所有人员——乘客、水手与军官——加起来尚不足总人数的十分之一，凸显遇难者数量之庞大。此短语通过“包括”一词将群体明确限定，与前文“all of us”形成对比，强化人数悬殊。但原文未说明“那群人”具体指谁，亦未解释为何仅统计“我们”而排除其他群体，此为未解之点。",
+ "anchor": "“But remember, that all of us, passengers, sailors, and officers inclu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 142,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "包括",
+  "那群人",
+  "我们"
+ ]
+}

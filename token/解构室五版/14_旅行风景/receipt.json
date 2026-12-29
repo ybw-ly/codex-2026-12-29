@@ -1,0 +1,21 @@
+{
+  "source": "edit.json",
+  "source_sha": "83fad4707f2164baa2b0176636e49ce3089e19cced09cd48aaecb9c53c000235",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 14_旅行风景",
+    "id": "made:2b6821cdc1b25b9a4aefec3c3ca5be37",
+    "version": "3bfef07a336568a6"
+  },
+  "output": "forward.txt",
+  "sha": "cb8f37a1d5023f91aeca40fdc5aa743403c408004998c2553a7ae9b7d37b5858"
+}

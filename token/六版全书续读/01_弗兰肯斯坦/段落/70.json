@@ -1,0 +1,54 @@
+{
+ "id": 70,
+ "text": "Such words, you may imagine, strongly excited my curiosity; but the paroxysm of grief that had seized the stranger overcame his weakened powers, and many hours of repose and tranquil conversation were necessary to restore his composure.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "76",
+   236
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "weakened",
+  "imagine",
+  "composure",
+  "paroxysm"
+ ],
+ "spans": [
+  [
+   0,
+   236
+  ]
+ ],
+ "center": [
+  0,
+  236
+ ],
+ "quote": "Such words, you may imagine, strongly excited my curiosity; but the paroxysm of grief that had seized the stranger overcame his weakened powers, and many hours of repose and tranquil conversation were necessary to restore his composure.",
+ "contrast": "",
+ "previous": 0.6067471504211426,
+ "link": 362,
+ "similarity": 0.644,
+ "note": "邻段对照，线索「but」。跨章 362，共词 stranger, hours, words。",
+ "ask": "结合「weakened」，动机来自自述还是旁观推断？",
+ "interpretation": "“Such words, you may imagine, strongly excited my curiosity”表明说话者对对方话语产生强烈兴趣，这是情感反应的明示；“but the paroxysm of grief”则转折指出对方情绪崩溃，形成对比。两者并置说明：话语引发好奇，但情绪状态阻碍表达。未解决的问题是：为何“paroxysm of grief”会“overcome his weakened powers”，其生理或心理机制原文未说明。",
+ "anchor": "Such words, you may imagine, strongly excited my curiosity; but the pa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 163,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "overcome his weakened powers"
+ ]
+}

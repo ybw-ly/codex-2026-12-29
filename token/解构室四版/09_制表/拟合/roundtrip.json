@@ -1,0 +1,21 @@
+{
+  "domain": "拟合",
+  "project": "p9dfafeface3e4fae",
+  "node": "n71e3d16a9be4409a",
+  "rev": 4,
+  "trial": "解构室 · 拟合",
+  "card": "item:4057b51bc260c462438ead4b829ba0b1",
+  "asset": "made:9f8504fc56f388f5e24f6257e86f63d3",
+  "sha": "0c274c0b13313ad9640dbdbcf81827440c6ac615f331c20aa528cdcc700d002d",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

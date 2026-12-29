@@ -1,0 +1,59 @@
+{
+ "id": 1821,
+ "text": "“No, sir; but it wants electricity to make it move, and the where-withal to make the electricity—sodium to feed the elements, coal from which to get the sodium, and a coal mine to supply the coal. And exactly on this spot the sea covers entire forests imbedded during the geological periods, now mineralized, and transformed into coal; for me they are an inexhaustible mine.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "24",
+   375
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "coal",
+  "sodium",
+  "mine",
+  "electricity"
+ ],
+ "spans": [
+  [
+   0,
+   196
+  ],
+  [
+   196,
+   375
+  ]
+ ],
+ "center": [
+  0,
+  196
+ ],
+ "quote": "“No, sir; but it wants electricity to make it move, and the where-withal to make the electricity—sodium to feed the elements, coal from which to get the sodium, and a coal mine to supply the coal.",
+ "contrast": " And exactly on this spot the sea covers entire forests imbedded during the geological periods, now mineralized, and transformed into coal; for me they are an inexhaustible mine.”",
+ "previous": 0.3818854093551636,
+ "link": 534,
+ "similarity": 0.631,
+ "note": "邻段对照，线索「but」。跨章 534，共词 sodium, electricity。",
+ "ask": "结合「coal」，观察者看不到什么？",
+ "interpretation": "“where-withal”指制造电力所需的具体资源，如钠、煤及煤矿。作者强调，仅靠电力无法驱动机器，必须有完整供应链支撑。他指出，此处海底埋藏的古森林经地质作用已转化为煤，构成“取之不尽的矿藏”。明示其资源自给自足，但未说明如何从海底煤层高效开采，也未解释为何“地质时期”森林能直接转化为可用煤。",
+ "anchor": "“No, sir; but it wants electricity to make it move, and the where-with",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 201,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "取之不尽的矿藏",
+  "地质时期"
+ ]
+}

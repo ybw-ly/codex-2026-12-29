@@ -1,0 +1,62 @@
+{
+ "id": 1614,
+ "text": "So these millions had been transported to their address. To what point of the continent? Who was Captain Nemo’s correspondent?",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "83",
+   126
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "transported",
+  "address",
+  "correspondent",
+  "continent"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   88
+  ],
+  [
+   88,
+   126
+  ]
+ ],
+ "center": [
+  0,
+  56
+ ],
+ "quote": "So these millions had been transported to their address.",
+ "contrast": " Who was Captain Nemo’s correspondent?",
+ "previous": 0.4066627621650696,
+ "link": 2287,
+ "similarity": 0.7329,
+ "note": "邻段对照。跨章 2287，共词 nemo。",
+ "ask": "结合「transported」，行动改变了谁的处境？",
+ "interpretation": "该句明示巨额资金已按地址运送，暗示其目的地在大陆某处，但未说明具体位置。与后文“谁是尼摩船长的通信者”形成关联：资金运送需对应收件人，而收件人身份未明，故运输目的与通信者身份存在逻辑缺口。原文未解决的核心问题：运输终点与通信者是否为同一人？或是否存在中间转交环节？",
+ "anchor": "So these millions had been transported to their address.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 135,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "谁是尼摩船长的通信者"
+ ]
+}

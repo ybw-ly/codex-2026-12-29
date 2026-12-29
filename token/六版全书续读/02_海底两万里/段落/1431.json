@@ -1,0 +1,59 @@
+{
+ "id": 1431,
+ "text": "“So, Captain Nemo, it is not the first time you have overrun the Red Sea on board the Nautilus?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "54",
+   96
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "overrun",
+  "board",
+  "time",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "“So, Captain Nemo, it is not the first time you have overrun the Red Sea on board the Nautilus?”",
+ "contrast": "",
+ "previous": 0.3239324390888214,
+ "link": 1722,
+ "similarity": 0.7447,
+ "note": "与上段关联较弱。跨章 1722，共词 nemo。",
+ "ask": "结合「overrun」，答复改变了先前哪项要求？",
+ "interpretation": "该句以“so”开头，暗示前文已有相关对话或事实铺垫，此处是对尼摩船长过往行为的直接质询，聚焦“红海”与“鹦鹉螺号”之关联。动词“overrun”明示其行为具有侵入性，但未说明具体性质（军事/探险），也未交代“非首次”的证据来源。此句未解决“为何红海成为其目标”或“前次行动结果如何”等未明示细节。",
+ "anchor": "“So, Captain Nemo, it is not the first time you have overrun the Red S",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 143,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "so",
+  "红海",
+  "鹦鹉螺号",
+  "非首次",
+  "为何红海成为其目标",
+  "前次行动结果如何"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 1912,
+ "text": "“But, friend Ned;” said Conseil, “why do you not ask Captain Nemo’s permission to chase them? ”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "50",
+   95
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "permission",
+  "chase",
+  "friend",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   95
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "“But, friend Ned;” said Conseil, “why do you not ask Captain Nemo’s permission to chase them?",
+ "contrast": " ”",
+ "previous": 0.6531226634979248,
+ "link": 903,
+ "similarity": 0.8089,
+ "note": "邻段对照，线索「But」。跨章 903，共词 permission, friend, conseil, nemo。",
+ "ask": "结合「permission」，答复改变了先前哪项要求？",
+ "interpretation": "Conseil提醒Ned，追捕目标需征得船长许可，凸显船上权力结构。此句为劝谏，暗示Ned擅自行动可能违规。短语“why do you not ask Captain Nemo’s pe”未完整，但可推断其意在强调“船长的许可”是必要前提。原文未说明Ned为何未请示，也未交代船长对此类行动的态度，留下决策动机与权限边界未解之谜。",
+ "anchor": "“But, friend Ned;” said Conseil, “why do you not ask Captain Nemo’s pe",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 148,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长的许可"
+ ]
+}

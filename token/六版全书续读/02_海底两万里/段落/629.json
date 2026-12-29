@@ -1,0 +1,61 @@
+{
+ "id": 629,
+ "text": "My two brave companions remained petrified at the sight of the wonders spread before them.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "21",
+   90
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "petrified",
+  "spread",
+  "wonders",
+  "brave"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "My two brave companions remained petrified at the sight of the wonders spread before them.",
+ "contrast": "",
+ "previous": 0.40787869691848755,
+ "link": 1783,
+ "similarity": 0.6727,
+ "note": "邻段对照。跨章 1783，共词 petrified。",
+ "ask": "结合「petrified」，观察者看不到什么？",
+ "interpretation": "“我的两位勇敢同伴”本应因“勇敢”而无惧，却“石化般僵住”，形成反差。他们面对“奇迹”时的“石化”状态，暗示奇迹之震撼超出常理，甚至超越理性。此句明示同伴的反应与“奇迹”的冲击力直接相关，但未说明奇迹为何如此骇人，也未解释“勇敢”与“石化”如何共存——这是原文未解的矛盾点。",
+ "anchor": "My two brave companions remained petrified at the sight of the wonders",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 132,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的两位勇敢同伴",
+  "勇敢",
+  "石化般僵住",
+  "奇迹",
+  "石化",
+  "奇迹",
+  "勇敢",
+  "石化"
+ ]
+}

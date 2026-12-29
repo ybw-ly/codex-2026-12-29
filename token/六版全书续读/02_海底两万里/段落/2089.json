@@ -1,0 +1,56 @@
+{
+ "id": 2089,
+ "text": "“Stay here, my friends,” said I, detaining them. “Let us remain together until we are out of this block.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "59",
+   105
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "detaining",
+  "stay",
+  "remain",
+  "block"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   105
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "“Stay here, my friends,” said I, detaining them.",
+ "contrast": " “Let us remain together until we are out of this block.”",
+ "previous": 0.4692109227180481,
+ "link": 1582,
+ "similarity": 0.6496,
+ "note": "邻段对照，线索「until」。跨章 1582，向量相近，未命中共词。",
+ "ask": "结合「detaining」，行动改变了谁的处境？",
+ "interpretation": "说话者主动拦住同伴，用“Stay here, my friends”表达明确指令，同时“detaining them”表明其行为具有强制性或劝阻性质。该短语中的“my friends”暗示关系亲密，但“detaining”又显出紧迫或控制意图，形成语义张力。未说明为何“out of this block”是关键，也未解释“block”具体指代何物，是物理空间还是象征性区域？",
+ "anchor": "“Stay here, my friends,” said I, detaining them.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 141,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

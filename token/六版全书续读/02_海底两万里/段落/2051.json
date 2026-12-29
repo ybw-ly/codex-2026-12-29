@@ -1,0 +1,49 @@
+{
+ "id": 2051,
+ "text": "“Yes.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "21",
+   6
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   6
+  ]
+ ],
+ "center": [
+  0,
+  6
+ ],
+ "quote": "“Yes.”",
+ "contrast": "",
+ "previous": 0.35924234986305237,
+ "link": 1056,
+ "similarity": 0.7982,
+ "note": "与上段关联较弱。跨章 1056，向量相近，未命中共词。",
+ "ask": "结合「“Yes.”」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为简短肯定回应，仅由一个词构成，无附加修饰，表明说话者对前文提问或陈述持明确同意态度。其简洁性暗示语境中可能已存在上下文铺垫，使该回应具备高度语用效率。未说明具体所答内容，亦未揭示情感倾向或语境张力。未解决的问题：该“yes”是否为机械应答，抑或承载深层语用意图？",
+ "anchor": "“Yes.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 104,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes"
+ ]
+}

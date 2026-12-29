@@ -1,0 +1,71 @@
+{
+ "id": 112,
+ "text": "I am portraying this hardy companion as I really knew him. We are old friends now, united in that unchangeable friendship which is born and cemented amid extreme dangers. Ah, brave Ned! I ask no more than to live a hundred years longer, that I may have more time to dwell the longer on your memory.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "14",
+   298
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "hardy",
+  "born",
+  "cemented",
+  "dangers"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   170
+  ],
+  [
+   170,
+   185
+  ],
+  [
+   185,
+   298
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "I am portraying this hardy companion as I really knew him.",
+ "contrast": " We are old friends now, united in that unchangeable friendship which is born and cemented amid extreme dangers.",
+ "previous": 0.564369261264801,
+ "link": 453,
+ "similarity": 0.6514,
+ "note": "邻段对照。跨章 453，向量相近，未命中共词。",
+ "ask": "结合「hardy」，动机来自自述还是旁观推断？",
+ "interpretation": "作者以“我真实认识的”这一限定，强调其描绘的并非虚构形象，而是基于亲身经历的忠实再现。此短语与后文“老友”“共历险境”形成因果：因记忆真实，故情感深厚。但未说明“硬汉同伴”具体身份或作者为何选择“硬汉”这一特质，亦未解释“真实认识”是否涵盖外貌、性格或行为细节，此为原文未解之点。",
+ "anchor": "I am portraying this hardy companion as I really knew him.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 180,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我真实认识的",
+  "老友",
+  "共历险境",
+  "硬汉同伴",
+  "硬汉",
+  "真实认识"
+ ]
+}

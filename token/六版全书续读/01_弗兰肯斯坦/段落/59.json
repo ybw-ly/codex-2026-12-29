@@ -1,0 +1,60 @@
+{
+ "id": 59,
+ "text": "This aroused the stranger’s attention; and he asked a multitude of questions concerning the route which the daemon, as he called him, had pursued. Soon after, when he was alone with me, he said,—“I have, doubtless, excited your curiosity, as well as that of these good people; but you are too considerate to make inquiries.”",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "64",
+   324
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "route",
+  "inquiries",
+  "aroused",
+  "considerate"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   324
+  ]
+ ],
+ "center": [
+  0,
+  146
+ ],
+ "quote": "This aroused the stranger’s attention; and he asked a multitude of questions concerning the route which the daemon, as he called him, had pursued.",
+ "contrast": " Soon after, when he was alone with me, he said,—“I have, doubtless, excited your curiosity, as well as that of these good people; but you are too considerate to make inquiries.”",
+ "previous": 0.42297980189323425,
+ "link": 582,
+ "similarity": 0.6592,
+ "note": "邻段对照，线索「but」。跨章 582，共词 curiosity。",
+ "ask": "结合「route」，答复改变了先前哪项要求？",
+ "interpretation": "这段文字描述陌生人因某事被吸引注意，随即向作者及旁人大量询问“daemon”行经路线。此行为直接触发后续对话，暗示其动机非偶然，可能与“daemon”身份或事件相关。其“多问”行为与后文“你太体贴”形成反差，暗示他虽表面礼貌，实则刻意试探。未解问题：为何他仅在“独自时”才转向作者，是否因群体在场时不便追问？",
+ "anchor": "This aroused the stranger’s attention; and he asked a multitude of que",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 186,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "多问",
+  "你太体贴",
+  "独自时"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": 144,
+ "text": "But I forget that I am moralising in the most interesting part of my tale; and your looks remind me to proceed.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "14",
+   111
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "remind",
+  "moralising",
+  "interesting",
+  "proceed"
+ ],
+ "spans": [
+  [
+   0,
+   111
+  ]
+ ],
+ "center": [
+  0,
+  111
+ ],
+ "quote": "But I forget that I am moralising in the most interesting part of my tale; and your looks remind me to proceed.",
+ "contrast": "",
+ "previous": 0.46951213479042053,
+ "link": 4,
+ "similarity": 0.6235,
+ "note": "邻段对照，线索「But」。跨章 4，向量相近，未命中共词。",
+ "ask": "结合「remind」，观察者看不到什么？",
+ "interpretation": "作者意识到自己在故事最精彩处过度说教，因听众表情而中断自省。此句暗示叙述者自我觉察其道德评判的冗余，与“最有趣部分”形成张力——道德反思本应服务于情节，却在此处显得突兀。未解问题：为何“最有趣部分”需回避道德化？是因情节本身已具道德性，还是作者欲制造反差？",
+ "anchor": "But I forget that I am moralising in the most interesting part of my t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 141,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最有趣部分",
+  "最有趣部分"
+ ]
+}

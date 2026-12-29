@@ -1,0 +1,100 @@
+{
+ "id": 562,
+ "text": "The monster saw my determination in my face, and gnashed his teeth in the impotence of anger. “Shall each man,” cried he, “find a wife for his bosom, and each beast have his mate, and I be alone? I had feelings of affection, and they were requited by detestation and scorn. Man! you may hate; but beware! your hours will pass in dread and misery, and soon the bolt will fall which must ravish from you your happiness for ever. Are you to be happy while I grovel in the intensity of my wretchedness? You can blast my other passions; but revenge remains—revenge, henceforth dearer than light or food! I may die; but first you, my tyrant and tormentor, shall curse the sun that gazes on your misery. Beware; for I am fearless, and therefore powerful. I will watch with the wiliness of a snake, that I may sting with its venom. Man, you shall repent of the injuries you inflict.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "14",
+   875
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "beware",
+  "revenge",
+  "each",
+  "impotence"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   195
+  ],
+  [
+   195,
+   273
+  ],
+  [
+   273,
+   278
+  ],
+  [
+   278,
+   304
+  ],
+  [
+   304,
+   426
+  ],
+  [
+   426,
+   498
+  ],
+  [
+   498,
+   598
+  ],
+  [
+   598,
+   696
+  ],
+  [
+   696,
+   747
+  ],
+  [
+   747,
+   823
+  ],
+  [
+   823,
+   875
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "The monster saw my determination in my face, and gnashed his teeth in the impotence of anger.",
+ "contrast": " you may hate; but beware!",
+ "previous": 0.8348563313484192,
+ "link": 482,
+ "similarity": 0.8484,
+ "note": "延续上段，线索「but」。跨章 482，共词 revenge, injuries, curse, will。",
+ "ask": "结合「beware」，动机来自自述还是旁观推断？",
+ "interpretation": "怪物从说话者坚毅的神情中读出决心，随即因愤怒而咬牙，这动作体现其情绪失控与无力感。此句明示怪物感知到对方意志坚定，而“gnashed his teeth”是其情绪外化，非理性反应，暗示其愤怒被压制。但未说明为何“愤怒”会引发“咬牙”，也未解释“决心”如何具体影响怪物行为，这属于心理机制未解之谜。",
+ "anchor": "The monster saw my determination in my face, and gnashed his teeth in ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 328,
+  "total_tokens": 427,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "愤怒",
+  "咬牙",
+  "决心"
+ ]
+}

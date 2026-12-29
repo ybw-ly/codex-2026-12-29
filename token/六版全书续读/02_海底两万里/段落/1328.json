@@ -1,0 +1,54 @@
+{
+ "id": 1328,
+ "text": "At a sign from him the anchor was dropped, but the chain scarcely ran, for it was little more than a yard deep, and this spot was one of the highest points of the bank of pintadines.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "18",
+   182
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "dropped",
+  "pintadines",
+  "chain",
+  "highest"
+ ],
+ "spans": [
+  [
+   0,
+   182
+  ]
+ ],
+ "center": [
+  0,
+  182
+ ],
+ "quote": "At a sign from him the anchor was dropped, but the chain scarcely ran, for it was little more than a yard deep, and this spot was one of the highest points of the bank of pintadines.",
+ "contrast": "",
+ "previous": 0.5459762811660767,
+ "link": 1985,
+ "similarity": 0.6329,
+ "note": "邻段对照，线索「but」。跨章 1985，向量相近，未命中共词。",
+ "ask": "结合「dropped」，转变之前的必要条件是什么？",
+ "interpretation": "船长示意后抛下锚，但锚链几乎未下沉，因水深不足一码，且此处为“pintadines”河岸的最高点。锚链难沉说明水浅或河床陡峭，与“最高点”形成因果关联。未说明为何此处水深异常，也未解释“pintadines”具体指代，是原文未解之谜。",
+ "anchor": "At a sign from him the anchor was dropped, but the chain scarcely ran,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 159,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最高点"
+ ]
+}

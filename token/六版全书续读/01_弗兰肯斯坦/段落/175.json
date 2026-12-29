@@ -1,0 +1,56 @@
+{
+ "id": 175,
+ "text": "CLERVAL THEN PUT THE following letter into my hands. It was from my own Elizabeth:—",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "2",
+   83
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "following",
+  "letter",
+  "hands",
+  "clerval"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   83
+  ]
+ ],
+ "center": [
+  0,
+  52
+ ],
+ "quote": "CLERVAL THEN PUT THE following letter into my hands.",
+ "contrast": " It was from my own Elizabeth:—",
+ "previous": 0.49746453762054443,
+ "link": 657,
+ "similarity": 0.7298,
+ "note": "邻段对照。跨章 657，共词 letter, elizabeth。",
+ "ask": "结合「following」，答复改变了先前哪项要求？",
+ "interpretation": "克莱尔将一封来自“我”的伊丽莎白的信交到我手中，这一动作表明克莱尔在传递信息，且信件内容可能具有重要性。此句明示了信件的来源与传递者，暗示克莱尔与“我”之间存在某种关系或信任。但未说明克莱尔为何选择此时传递此信，也未解释伊丽莎白为何写信给“我”，这些动机尚待澄清。",
+ "anchor": "CLERVAL THEN PUT THE following letter into my hands.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 133,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

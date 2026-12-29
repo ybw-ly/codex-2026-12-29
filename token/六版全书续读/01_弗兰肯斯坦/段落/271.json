@@ -1,0 +1,102 @@
+{
+ "id": 271,
+ "text": "“Oh, Justine! forgive me for having for one moment distrusted you. Why did you confess? But do not mourn, dear girl. Do not fear. I will proclaim, I will prove your innocence. I will melt the stony hearts of your enemies by my tears and prayers. You shall not die!—You, my playfellow, my companion, my sister, perish on the scaffold! No! no! I never could survive so horrible a misfortune.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "25",
+   390
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "proclaim",
+  "stony",
+  "mourn",
+  "scaffold"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   66
+  ],
+  [
+   66,
+   87
+  ],
+  [
+   87,
+   116
+  ],
+  [
+   116,
+   129
+  ],
+  [
+   129,
+   175
+  ],
+  [
+   175,
+   245
+  ],
+  [
+   245,
+   264
+  ],
+  [
+   264,
+   333
+  ],
+  [
+   333,
+   337
+  ],
+  [
+   337,
+   341
+  ],
+  [
+   341,
+   390
+  ]
+ ],
+ "center": [
+  245,
+  264
+ ],
+ "quote": " You shall not die!",
+ "contrast": " Why did you confess?",
+ "previous": 0.8254843354225159,
+ "link": 289,
+ "similarity": 0.7914,
+ "note": "延续上段，线索「Why」。跨章 289，共词 scaffold, girl, justine, dear。",
+ "ask": "结合「proclaim」，答复改变了先前哪项要求？",
+ "interpretation": "“你不会死！”是角色在情绪崩溃前的激烈誓言，直接回应“你将被处决”的命运判决。前文强调“我将证明你的清白”“以泪水与祈祷融化敌人心”，此句是其承诺的高潮，具强烈情感与道德对抗性。但未说明如何实际阻止处决，也未交代是否有人能执行此誓言，其“不可能生存”的悲叹暗示行动力不足。原文未解决：誓言能否改变现实？谁来执行？",
+ "anchor": "You shall not die!",
+ "offset": 246,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 202,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 96
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你不会死！",
+  "你将被处决",
+  "我将证明你的清白",
+  "以泪水与祈祷融化敌人心",
+  "不可能生存"
+ ]
+}

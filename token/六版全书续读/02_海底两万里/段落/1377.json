@@ -1,0 +1,57 @@
+{
+ "id": 1377,
+ "text": "“That Indian, sir, is an inhabitant of an oppressed country; and I am still, and shall be, to my last breath, one of them!”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "67",
+   123
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "inhabitant",
+  "oppressed",
+  "breath",
+  "country"
+ ],
+ "spans": [
+  [
+   0,
+   123
+  ]
+ ],
+ "center": [
+  0,
+  123
+ ],
+ "quote": "“That Indian, sir, is an inhabitant of an oppressed country; and I am still, and shall be, to my last breath, one of them!”",
+ "contrast": "",
+ "previous": 0.3321661353111267,
+ "link": 2335,
+ "similarity": 0.6193,
+ "note": "与上段关联较弱。跨章 2335，共词 oppressed, country。",
+ "ask": "结合「inhabitant」，观察者看不到什么？",
+ "interpretation": "该句明示说话者将自己与“那个印第安人”并列，强调双方同属“被压迫国家”的居民，构成身份认同的共构。短语“and I am”承接前半句，通过“我亦是”强化立场一致性，暗示政治或道德立场的同步性。但原文未说明“被压迫国家”具体指代何地，亦未解释“我”为何如此认定，此为未解决之具体问题。",
+ "anchor": "“That Indian, sir, is an inhabitant of an oppressed country; and I am ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 151,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那个印第安人",
+  "被压迫国家",
+  "我亦是",
+  "被压迫国家"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": 1490,
+ "text": "I stood, and carefully watched the Canadian’s adversary. This dugong, which also bears the name of the halicore, closely resembles the manatee; its oblong body terminated in a lengthened tail, and its lateral fins in perfect fingers. Its difference from the manatee consisted in its upper jaw, which was armed with two long and pointed teeth, which formed on each side diverging tusks.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "28",
+   385
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "manatee",
+  "lateral",
+  "tusks",
+  "terminated"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   233
+  ],
+  [
+   233,
+   385
+  ]
+ ],
+ "center": [
+  56,
+  233
+ ],
+ "quote": " This dugong, which also bears the name of the halicore, closely resembles the manatee; its oblong body terminated in a lengthened tail, and its lateral fins in perfect fingers.",
+ "contrast": "I stood, and carefully watched the Canadian’s adversary.",
+ "previous": 0.5952185988426208,
+ "link": 1998,
+ "similarity": 0.6582,
+ "note": "邻段对照。跨章 1998，共词 armed, teeth, perfect, watched。",
+ "ask": "结合「manatee」，行动改变了谁的处境？",
+ "interpretation": "该段落明确指出，这种海牛（dugong）也被称为海牛（halicore），外形与海牛相似，强调其身体呈长椭圆形、尾部延长、侧鳍如手指状。此描述通过对比“海牛”与“海牛”（实际为同一物种的不同名称）建立认知锚点，帮助读者理解其形态特征。但原文未解释为何同一物种会拥有两个名称，也未说明“halicore”是否为误译或方言用法。",
+ "anchor": "This dugong, which also bears the name of the halicore, closely resemb",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 201,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海牛",
+  "海牛"
+ ]
+}

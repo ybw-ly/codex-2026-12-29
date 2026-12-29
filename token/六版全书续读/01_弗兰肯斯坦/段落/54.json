@@ -1,0 +1,60 @@
+{
+ "id": 54,
+ "text": "When my guest was a little recovered, I had great trouble to keep off the men, who wished to ask him a thousand questions; but I would not allow him to be tormented by their idle curiosity, in a state of body and mind whose restoration evidently depended upon entire repose. Once, however, the lieutenant asked, Why he had come so far upon the ice in so strange a vehicle?",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "59",
+   372
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "lieutenant",
+  "trouble",
+  "idle",
+  "evidently"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   274
+  ],
+  [
+   274,
+   372
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "When my guest was a little recovered, I had great trouble to keep off the men, who wished to ask him a thousand questions; but I would not allow him to be tormented by their idle curiosity, in a state of body and mind whose restoration evidently",
+ "contrast": " Once, however, the lieutenant asked, Why he had come so far upon the ice in so strange a vehicle?",
+ "previous": 0.602711021900177,
+ "link": 702,
+ "similarity": 0.6685,
+ "note": "邻段对照，线索「but」。跨章 702，共词 however。",
+ "ask": "结合「lieutenant」，答复改变了先前哪项要求？",
+ "interpretation": "当客人稍有恢复时，我费尽周折才阻止众人上前询问，因他身心尚需静养，不容打扰。此句明示“我”为保护客人健康而设防，暗示众人之问属无谓好奇。短语“had great trouble to keep off”强调阻拦之艰难，与后文“lieutenant’s question”形成对比——众人虽被挡，但仍有例外。未解问题：为何“我”如此坚持？是否因客人身份特殊或情境敏感？",
+ "anchor": "When my guest was a little recovered, I had great trouble to keep off ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 197,
+  "total_tokens": 308,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

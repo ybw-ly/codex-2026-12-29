@@ -1,0 +1,57 @@
+{
+ "id": 1315,
+ "text": "“M. Aronnax,” said he, “are you ready to start?”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "5",
+   48
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "start",
+  "ready",
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   48
+  ]
+ ],
+ "center": [
+  3,
+  48
+ ],
+ "quote": " Aronnax,” said he, “are you ready to start?”",
+ "contrast": "“M.",
+ "previous": 0.5251811146736145,
+ "link": 1169,
+ "similarity": 0.8381,
+ "note": "邻段对照。跨章 1169，共词 aronnax。",
+ "ask": "结合「start」，行动改变了谁的处境？",
+ "interpretation": "这句话是尼摩船长对阿龙纳斯的直接询问，语气简洁而紧迫，暗示即将启动某项重要行动。短语“are you ready to start?”表明当前阶段需确认准备状态，与前文的航行或实验设定形成衔接。尼摩船长的“said he”表明其权威性，但未说明具体行动内容，留下“启动何事”的疑问，属原文未明确的悬而未决之点。",
+ "anchor": "Aronnax,” said he, “are you ready to start?”",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 133,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "启动何事"
+ ]
+}

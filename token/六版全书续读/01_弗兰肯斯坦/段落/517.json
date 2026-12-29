@@ -1,0 +1,102 @@
+{
+ "id": 517,
+ "text": "We travelled at the time of the vintage, and heard the song of the labourers, as we glided down the stream. Even I, depressed in mind, and my spirits continually agitated by gloomy feelings, even I was pleased. I lay at the bottom of the boat, and, as I gazed on the cloudless blue sky, I seemed to drink in a tranquillity to which I had long been a stranger. And if these were my sensations, who can describe those of Henry? He felt as if he had been transported to Fairyland, and enjoyed a happiness seldom tasted by man. “I have seen,” he said, “the most beautiful scenes of my own country; I have visited the lakes of Lucerne and Uri, where the snowy mountains descend almost perpendicularly to the water, casting black and impenetrable shades, which would cause a gloomy and mournful appearance, were it not for the most verdant islands that relieve the eye by their gay appearance; I have seen this lake agitated by a tempest, when the wind tore up whirlwinds of water, and gave you an idea of what the waterspout must be on the great ocean; and the waves dash with fury the base of the mountain, where the priest and his mistress were overwhelmed by an avalanche, and where their dying voices are still said to be heard amid the pauses of the nightly wind; I have seen the mountains of La Valais, and the Pays de Vaud: but this country, Victor, pleases me more than all those wonders. The mountains of Switzerland are more majestic and strange; but there is a charm in the banks of this divine river, that I never before saw equalled. Look at that castle which overhangs yon precipice; and that also on the island, almost concealed amongst the foliage of those lovely trees; and now that group of labourers coming from among their vines; and that village half hid in the recess of the mountain. Oh, surely, the spirit that inhabits and guards this place has a soul more in harmony with man than those who pile the glacier, or retire to the inaccessible peaks of the mountains of our own country.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "19",
+   2003
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "labourers",
+  "agitated",
+  "seen",
+  "mountains"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   210
+  ],
+  [
+   210,
+   359
+  ],
+  [
+   359,
+   425
+  ],
+  [
+   425,
+   523
+  ],
+  [
+   523,
+   768
+  ],
+  [
+   768,
+   1013
+  ],
+  [
+   1013,
+   1258
+  ],
+  [
+   1258,
+   1391
+  ],
+  [
+   1391,
+   1541
+  ],
+  [
+   1541,
+   1786
+  ],
+  [
+   1786,
+   1801
+  ],
+  [
+   1801,
+   2003
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "We travelled at the time of the vintage, and heard the song of the labourers, as we glided down the stream.",
+ "contrast": " And if these were my sensations, who can describe those of Henry?",
+ "previous": 0.6921043395996094,
+ "link": 303,
+ "similarity": 0.8167,
+ "note": "延续上段，线索「if」。跨章 303，共词 mountains, mountain, peaks, recess。",
+ "ask": "结合「labourers」，观察者看不到什么？",
+ "interpretation": "我们于采收季节旅行，途中听见劳动者歌声，此景令我虽心绪低落仍感愉悦。歌声与流水声交织，配合晴空，使作者重获久违的宁静。此短语点明旅程时机与感官体验，歌声象征劳动之美，与自然景致共同营造疗愈氛围。但原文未解释为何“采收季”歌声特别动人，亦未说明歌声如何具体影响作者情绪。",
+ "anchor": "We travelled at the time of the vintage, and heard the song of the lab",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 564,
+  "total_tokens": 659,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "采收季"
+ ]
+}

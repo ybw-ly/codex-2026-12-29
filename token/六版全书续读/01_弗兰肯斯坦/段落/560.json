@@ -1,0 +1,65 @@
+{
+ "id": 560,
+ "text": "“Slave, I before reasoned with you, but you have proved yourself unworthy of my condescension. Remember that I have power; you believe yourself miserable, but I can make you so wretched that the light of day will be hateful to you. You are my creator, but I am your master; —obey!”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "12",
+   281
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "unworthy",
+  "obey",
+  "yourself",
+  "hateful"
+ ],
+ "spans": [
+  [
+   0,
+   94
+  ],
+  [
+   94,
+   231
+  ],
+  [
+   231,
+   281
+  ]
+ ],
+ "center": [
+  0,
+  94
+ ],
+ "quote": "“Slave, I before reasoned with you, but you have proved yourself unworthy of my condescension.",
+ "contrast": " You are my creator, but I am your master; —obey!”",
+ "previous": 0.614819347858429,
+ "link": 482,
+ "similarity": 0.7647,
+ "note": "邻段对照，线索「but」。跨章 482，共词 remember, creator, miserable, will。",
+ "ask": "结合「unworthy」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示说话者曾试图理性沟通，但对方行为使其放弃温和态度。短语“unworthy of my condescension”强调说话者自认优越，拒绝继续平等对话。其与后文“我有权力”“你将受我支配”形成逻辑递进：理性失效后，权力压制成为唯一手段。未解决的问题：为何说话者未说明“理性沟通”具体指什么，或如何界定“不值得怜悯”的标准？",
+ "anchor": "“Slave, I before reasoned with you, but you have proved yourself unwor",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 184,
+  "total_tokens": 286,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我有权力",
+  "你将受我支配",
+  "理性沟通",
+  "不值得怜悯"
+ ]
+}

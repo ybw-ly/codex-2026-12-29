@@ -1,0 +1,70 @@
+{
+ "id": 150,
+ "text": "Oh! no mortal could support the horror of that countenance. A mummy again endued with animation could not be so hideous as that wretch. I had gazed on him while unfinished; he was ugly then; but when those muscles and joints were rendered capable of motion, it became a thing such as even Dante could not have conceived.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "5",
+   320
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "mummy",
+  "unfinished",
+  "joints",
+  "muscles"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   59
+  ],
+  [
+   59,
+   135
+  ],
+  [
+   135,
+   320
+  ]
+ ],
+ "center": [
+  59,
+  135
+ ],
+ "quote": " A mummy again endued with animation could not be so hideous as that wretch.",
+ "contrast": " I had gazed on him while unfinished; he was ugly then; but when those muscles and joints were rendered capable of motion, it became a thing such as even Dante could not have conceived.",
+ "previous": 0.6461417078971863,
+ "link": 349,
+ "similarity": 0.7112,
+ "note": "邻段对照，线索「but」。跨章 349，共词 became。",
+ "ask": "结合「mummy」，行动改变了谁的处境？",
+ "interpretation": "该短语强调，即便一个复活的木乃伊——即已死之人重新获得生命——其恐怖程度也远不及眼前之物。作者通过对比，凸显“那怪物”的丑陋已超越常规恐怖范畴，暗示其非自然复活，且形态扭曲至极。此句明示“复活木乃伊”为参照物，但未解释为何木乃伊复活后仍“不如此恐怖”，这构成原文未解之谜：为何“复活”本身不增加恐怖，反而被“未完成状态”所超越？",
+ "anchor": "A mummy again endued with animation could not be so hideous as that wr",
+ "offset": 60,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 188,
+  "total_tokens": 305,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那怪物",
+  "复活木乃伊",
+  "不如此恐怖",
+  "复活",
+  "未完成状态"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 62,
+ "text": "“Conseil,” said I again, beginning with feverish hands to make preparations for my departure.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "10",
+   93
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "feverish",
+  "preparations",
+  "beginning",
+  "departure"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "“Conseil,” said I again, beginning with feverish hands to make preparations for my departure.",
+ "contrast": "",
+ "previous": 0.4919213652610779,
+ "link": 2368,
+ "similarity": 0.6604,
+ "note": "邻段对照。跨章 2368，共词 departure, conseil。",
+ "ask": "结合「feverish」，答复改变了先前哪项要求？",
+ "interpretation": "“Conseil”是说话者再次呼唤助手的名字，表明他正试图唤起对方注意。伴随“feverish hands”（发烧般的手）的动作，暗示其身体状态不佳或情绪焦躁，正着手准备离场。此短语连接了人物状态与行为意图，但未说明为何此时需离场，也未解释“Conseil”为何被重复呼唤，其背后动机仍存疑。",
+ "anchor": "“Conseil,” said I again, beginning with feverish hands to make prepara",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 139,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 96
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

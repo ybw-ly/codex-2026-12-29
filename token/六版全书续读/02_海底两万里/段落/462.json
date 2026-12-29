@@ -1,0 +1,54 @@
+{
+ "id": 462,
+ "text": "“By what name ought I to address you?”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "52",
+   38
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "address",
+  "ought",
+  "name"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "“By what name ought I to address you?”",
+ "contrast": "",
+ "previous": 0.35832369327545166,
+ "link": 551,
+ "similarity": 0.5874,
+ "note": "与上段关联较弱。跨章 551，向量相近，未命中共词。",
+ "ask": "结合「address」，答复改变了先前哪项要求？",
+ "interpretation": "该句为直接疑问，询问对方期望被称呼的名号，体现对话者对身份或称谓的不确定。其语法结构“By what name”强调“以何种名称”，“ought to address you”表明社会礼仪或规范层面的义务。此句常用于初次见面或身份模糊时，隐含对尊重与规范的考量。未解决的问题：为何此时提问而非其他场合？是否暗示身份转换或文化差异？",
+ "anchor": "“By what name ought I to address you?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 121,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "以何种名称",
+  "ought to address you"
+ ]
+}

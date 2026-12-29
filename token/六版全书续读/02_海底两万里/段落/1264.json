@@ -1,0 +1,56 @@
+{
+ "id": 1264,
+ "text": "“Well?” continued Captain Nemo.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "15",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "continued",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   31
+  ]
+ ],
+ "center": [
+  0,
+  7
+ ],
+ "quote": "“Well?”",
+ "contrast": " continued Captain Nemo.",
+ "previous": 0.4356684982776642,
+ "link": 1722,
+ "similarity": 0.8112,
+ "note": "邻段对照。跨章 1722，共词 nemo。",
+ "ask": "结合「continued」，答复改变了先前哪项要求？",
+ "interpretation": "“well?”是尼摩船长在对话中突然停顿后发出的短促疑问，语气中带试探或轻微不满，暗示他期待对方回应但未得预期答案。此短语与前文语境形成张力，凸显其控制欲与沉默下的情绪波动。但未明确说明他为何如此反应，也未交代对方是否意识到被质问，这一心理动机尚待解析。",
+ "anchor": "“Well?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 109,
+  "total_tokens": 198,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "well?"
+ ]
+}

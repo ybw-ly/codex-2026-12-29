@@ -1,0 +1,49 @@
+{
+ "id": 665,
+ "text": "What it meant I could not say.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "16",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "meant"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "What it meant I could not say.",
+ "contrast": "",
+ "previous": 0.3422769010066986,
+ "link": 461,
+ "similarity": 0.6821,
+ "note": "与上段关联较弱。跨章 461，向量相近，未命中共词。",
+ "ask": "结合「meant」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示说话者无法解释“它”的含义，暗示“它”具有某种模糊或未被言明的性质。此句独立存在，未说明“它”指代何物，也未交代为何无法解释，仅表达认知局限。猜测“它”可能涉及未被理解的象征、隐喻或情境，但原文未提供足够线索。核心问题：说话者为何无法说明“它”的意义？是否因信息缺失、主观认知或语言障碍？",
+ "anchor": "What it meant I could not say.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 116,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

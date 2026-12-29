@@ -1,0 +1,68 @@
+{
+ "id": 921,
+ "text": "In a few minutes we were within musket-shot of the coast. The soil was almost entirely madreporical, but certain beds of dried-up torrents strewn with debris of granite showed that this island was of the primary formation. The whole horizon was hidden behind a beautiful curtain of forests. Enormous trees, the trunks of which attained a height of 200 feet, were tied to each other by garlands of bindweed, real natural hammocks, which a light breeze rocked. They were mimosas, ficuses, casuarinæ, teks, hibisci, and palm trees, mingled together in profusion; and under the shelter of their verdant vault grew orchids, leguminous plants, and ferns.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "4",
+   648
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "trees",
+  "madreporical",
+  "garlands",
+  "bindweed"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   222
+  ],
+  [
+   222,
+   290
+  ],
+  [
+   290,
+   458
+  ],
+  [
+   458,
+   648
+  ]
+ ],
+ "center": [
+  458,
+  648
+ ],
+ "quote": " They were mimosas, ficuses, casuarinæ, teks, hibisci, and palm trees, mingled together in profusion; and under the shelter of their verdant vault grew orchids, leguminous plants, and ferns.",
+ "contrast": " The soil was almost entirely madreporical, but certain beds of dried-up torrents strewn with debris of granite showed that this island was of the primary formation.",
+ "previous": 0.5866435766220093,
+ "link": 1990,
+ "similarity": 0.8165,
+ "note": "邻段对照，线索「but」。跨章 1990，共词 strewn, soil, plants, whole。",
+ "ask": "结合「trees」，观察者看不到什么？",
+ "interpretation": "该句列举了岛上森林中主要树种，明确指出其多样性与混生状态。这些树种名称均为植物学名，暗示作者对植被分类有知识基础，且“mingled together in profusion”强调自然混生而非人工栽种。但原文未解释为何这些特定树种能在同一生态位共存，也未说明其分布是否受土壤或气候限制，这构成一个未解答的生态学问题。",
+ "anchor": "They were mimosas, ficuses, casuarinæ, teks, hibisci, and palm trees, ",
+ "offset": 459,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 281,
+  "total_tokens": 376,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

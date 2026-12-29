@@ -1,0 +1,49 @@
+{
+ "id": 1579,
+ "text": "“Why not?”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "47",
+   10
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   10
+  ]
+ ],
+ "center": [
+  0,
+  10
+ ],
+ "quote": "“Why not?”",
+ "contrast": "",
+ "previous": 0.3549313545227051,
+ "link": 713,
+ "similarity": 0.8104,
+ "note": "与上段关联较弱，线索「Why」。跨章 713，向量相近，未命中共词。",
+ "ask": "结合「“Why not?”」，答复改变了先前哪项要求？",
+ "interpretation": "“Why not?” 是一种反问句式，用于表达对某提议或行为的赞同或鼓励，常隐含“为什么不这样做”的劝促意味。它在对话中常作为回应，暗示提议合理或时机成熟。该短语与上下文中的行动建议或情绪态度直接关联，但原文未说明具体情境，因此无法判断其背后动机或是否带有讽刺。未解决的问题是：说话者为何在此时提出此句，是否预设对方已有某种倾向？",
+ "anchor": "“Why not?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 109,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为什么不这样做"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": 458,
+ "text": "“None, sir,” answered the Unknown.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "48",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "none",
+  "unknown",
+  "answered"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "“None, sir,” answered the Unknown.",
+ "contrast": "",
+ "previous": 0.5482218265533447,
+ "link": 1134,
+ "similarity": 0.7811,
+ "note": "邻段对照。跨章 1134，共词 none。",
+ "ask": "结合「none」，答复改变了先前哪项要求？",
+ "interpretation": "“None, sir,” answered the Unknown. 这句是人物直接回应，表明“Unknown”在被问及某事时，明确拒绝或无回应。其简洁语气暗示态度坚决或回避。短语中“None”为否定回答，“sir”体现对对方的尊重或场景正式性。未说明被问何事，也未解释“Unknown”为何如此回应，故其动机或上下文仍存疑。",
+ "anchor": "“None, sir,” answered the Unknown.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 118,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

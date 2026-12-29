@@ -1,0 +1,55 @@
+{
+ "id": 220,
+ "text": "“No, sir,” replied Ned Land; “because we shall not take that beast easily.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "45",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "beast",
+  "easily",
+  "because",
+  "take"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "“No, sir,” replied Ned Land; “because we shall not take that beast easily.”",
+ "contrast": "",
+ "previous": 0.4974895119667053,
+ "link": 1581,
+ "similarity": 0.7895,
+ "note": "邻段对照，线索「because」。跨章 1581，共词 replied, land。",
+ "ask": "结合「beast」，动机来自自述还是旁观推断？",
+ "interpretation": "Ned Land明确拒绝接受某种安排，理由是“我们不会轻易对付那头野兽”。此语暗示他预见到行动将充满困难，且“easily”一词强调其主观判断——他认为目标难以被轻率征服。该回应与前文可能存在的妥协提议形成对抗，但原文未说明“那头野兽”具体指代何物，亦未交代其危险性来源，使读者无法评估其真实威胁程度。",
+ "anchor": "“No, sir,” replied Ned Land; “because we shall not take that beast eas",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 135,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们不会轻易对付那头野兽",
+  "那头野兽"
+ ]
+}

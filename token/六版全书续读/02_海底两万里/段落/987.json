@@ -1,0 +1,64 @@
+{
+ "id": 987,
+ "text": "“By Jove!” exclaimed the Canadian. “Because I have drunk gin for two months, you must needs reproach me!”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "70",
+   105
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "needs",
+  "reproach",
+  "drunk",
+  "jove"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   34
+  ],
+  [
+   34,
+   105
+  ]
+ ],
+ "center": [
+  34,
+  105
+ ],
+ "quote": " “Because I have drunk gin for two months, you must needs reproach me!”",
+ "contrast": " exclaimed the Canadian.",
+ "previous": 0.5351553559303284,
+ "link": 1299,
+ "similarity": 0.7402,
+ "note": "邻段对照，线索「Because」。跨章 1299，共词 canadian。",
+ "ask": "结合「needs」，答复改变了先前哪项要求？",
+ "interpretation": "该句是加拿大人对他人指责的反驳，他以“喝 gin 两个月”为借口，强调自己并非故意犯错，暗示对方无理指责。短语“must needs”是古英语用法，意为“不得不”，此处强化语气，表达“你非得责备我不可”的无奈或反讽。但原文未说明对方为何责备，也未解释“gin”与事件的直接关联，使因果链条模糊。",
+ "anchor": "“Because I have drunk gin for two months, you must needs reproach me!”",
+ "offset": 35,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 144,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "喝 gin 两个月",
+  "不得不",
+  "你非得责备我不可"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": 561,
+ "text": "“The hour of my irresolution is past, and the period of your power is arrived. Your threats cannot move me to do an act of wickedness; but they confirm me in a determination of not creating you a companion in vice. Shall I, in cool blood, set loose upon the earth a dæmon, whose delight is in death and wretchedness? Begone! I am firm, and your words will only exasperate my rage.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "13",
+   381
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "confirm",
+  "creating",
+  "cool",
+  "threats"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   214
+  ],
+  [
+   214,
+   316
+  ],
+  [
+   316,
+   324
+  ],
+  [
+   324,
+   381
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "“The hour of my irresolution is past, and the period of your power is arrived.",
+ "contrast": " Your threats cannot move me to do an act of wickedness; but they confirm me in a determination of not creating you a companion in vice.",
+ "previous": 0.731041669845581,
+ "link": 482,
+ "similarity": 0.8308,
+ "note": "延续上段，线索「but」。跨章 482，共词 hour, cannot, will。",
+ "ask": "结合「confirm」，动机来自自述还是旁观推断？",
+ "interpretation": "此句宣告说话者已摆脱犹豫，进入决断阶段，同时承认对方（“你”）的影响力已至顶点。前者是主观意志的完成，后者是权力关系的转折点。两者并置暗示：说话者不再被动，而是主动掌控局面，但“你的权力”并非来自道德或理性，而是因对方的威胁激发了其反抗意志。未解问题：为何“你的权力”在此语境中被赋予如此正面的语义？是否隐含对对方压迫性力量的承认？",
+ "anchor": "“The hour of my irresolution is past, and the period of your power is ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 209,
+  "total_tokens": 323,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你的权力",
+  "你的权力"
+ ]
+}

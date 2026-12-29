@@ -1,0 +1,62 @@
+{
+ "id": 233,
+ "text": "“I do not know what you mean,” replied my brother, in accents of wonder, “but to us the discovery we have made completes our misery. No one would believe it at first; and even now Elizabeth will not be convinced, notwithstanding all the evidence. Indeed, who would credit that Justine Moritz, who was so amiable, and fond of all the family, could suddenly become capable of so frightful, so appalling a crime?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "39",
+   410
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "credit",
+  "moritz",
+  "appalling",
+  "completes"
+ ],
+ "spans": [
+  [
+   0,
+   132
+  ],
+  [
+   132,
+   246
+  ],
+  [
+   246,
+   410
+  ]
+ ],
+ "center": [
+  246,
+  410
+ ],
+ "quote": " Indeed, who would credit that Justine Moritz, who was so amiable, and fond of all the family, could suddenly become capable of so frightful, so appalling a crime?”",
+ "contrast": "“I do not know what you mean,” replied my brother, in accents of wonder, “but to us the discovery we have made completes our misery.",
+ "previous": 0.5635973811149597,
+ "link": 289,
+ "similarity": 0.7373,
+ "note": "邻段对照，线索「but」。跨章 289，共词 moritz, crime, justine, know。",
+ "ask": "结合「credit」，转变之前的必要条件是什么？",
+ "interpretation": "“Indeed, who would credit that Justine Moritz, who was so amiable, and fond of all the family” 表达了说话者对Justine性格与罪行之间强烈反差的震惊。前文已指出家人难以相信她会犯罪，此句强化这种认知冲突，通过“amiable”与“frightful crime”的对比凸显逻辑断裂。明示的是众人对Justine的不信任，猜测的是为何如此善良的人会被选为嫌疑人。原文未解释其被指控的动机或证据链如何成立。",
+ "anchor": "Indeed, who would credit that Justine Moritz, who was so amiable, and ",
+ "offset": 247,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 210,
+  "total_tokens": 327,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "frightful crime"
+ ]
+}

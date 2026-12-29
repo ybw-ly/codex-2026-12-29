@@ -1,0 +1,49 @@
+{
+ "id": 551,
+ "text": "“By your orders?”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "30",
+   17
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "orders"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“By your orders?”",
+ "contrast": "",
+ "previous": 0.38999515771865845,
+ "link": 1195,
+ "similarity": 0.6041,
+ "note": "邻段对照。跨章 1195，共词 orders。",
+ "ask": "结合「orders」，答复改变了先前哪项要求？",
+ "interpretation": "“By your orders?” 是一句直接引语，表明说话者在确认或质疑某项行动是否依据对方指令执行。该短语常用于军事或正式场合，暗示说话者期待权威回应，同时隐含对命令来源的尊重或质疑。其后文未明确回应者身份或命令内容，故无法判断是服从、挑战还是试探。未解决的问题是：此句是否为真实提问，抑或为礼貌性陈述？",
+ "anchor": "“By your orders?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 111,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

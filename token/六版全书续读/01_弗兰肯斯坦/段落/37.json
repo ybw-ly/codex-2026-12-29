@@ -1,0 +1,64 @@
+{
+ "id": 37,
+ "text": "Adieu, my dear Margaret. Be assured that for my own sake, as well as yours, I will not rashly encounter danger. I will be cool, persevering, and prudent.",
+ "chapter": "Letter III",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "41",
+   153
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "adieu",
+  "cool",
+  "rashly",
+  "yours"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   111
+  ],
+  [
+   111,
+   153
+  ]
+ ],
+ "center": [
+  24,
+  111
+ ],
+ "quote": " Be assured that for my own sake, as well as yours, I will not rashly encounter danger.",
+ "contrast": "Adieu, my dear Margaret.",
+ "previous": 0.5895487070083618,
+ "link": 16,
+ "similarity": 0.7645,
+ "note": "邻段对照。跨章 16，共词 margaret, will, dear。",
+ "ask": "结合「adieu」，行动改变了谁的处境？",
+ "interpretation": "作者明确表达自己不会轻率冒险，既为自身也为对方考虑，强调冷静、坚持与谨慎。此句将“自身”与“对方”并列，凸显双重责任，同时“rashly”与“cool, persevering, and prudent”形成对比，强化克制态度。未解决的问题：为何作者如此强调“自身”？是否暗示他此前曾轻率行事？",
+ "anchor": "Be assured that for my own sake, as well as yours, I will not rashly e",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 158,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自身",
+  "对方",
+  "自身"
+ ]
+}

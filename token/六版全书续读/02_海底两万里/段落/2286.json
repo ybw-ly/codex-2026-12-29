@@ -1,0 +1,87 @@
+{
+ "id": 2286,
+ "text": "I did not expect to find the electric cable in its primitive state, such as it was on leaving the manufactory. The long serpent, covered with the remains of shells, bristling with foraminiferæ, was incrusted with a strong coating which served as a protection against all boring mollusks. It lay quietly sheltered from the motions of the sea, and under a favorable pressure for the transmission of the electric spark which passes from Europe to America in 0.32 of a second. Doubtless this cable will last for a great length of time, for they find that the gutta-percha covering is improved by the sea-water. Besides, on this level, so well chosen, the cable is never so deeply submerged as to cause it to break. The Nautilus followed it to the lowest depth, which was more than 2,212 fathoms, and there it lay without any anchorage and then we reached the spot where the accident had taken place in 1863. The bottom of the ocean then formed a valley about 100 miles broad, in which Mont Blanc might have been placed without its summit appearing above the waves. This valley is closed at the east by a perpendicular wall more than 2,000 yards high. We arrived there on the 28th of May, and the Nautilus was then not more than 120 miles from Ireland.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "8",
+   1247
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "cable",
+  "valley",
+  "find",
+  "spark"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   287
+  ],
+  [
+   287,
+   472
+  ],
+  [
+   472,
+   606
+  ],
+  [
+   606,
+   710
+  ],
+  [
+   710,
+   903
+  ],
+  [
+   903,
+   1060
+  ],
+  [
+   1060,
+   1146
+  ],
+  [
+   1146,
+   1247
+  ]
+ ],
+ "center": [
+  1146,
+  1247
+ ],
+ "quote": " We arrived there on the 28th of May, and the Nautilus was then not more than 120 miles from Ireland.",
+ "contrast": " Besides, on this level, so well chosen, the cable is never so deeply submerged as to cause it to break.",
+ "previous": 0.5732940435409546,
+ "link": 2172,
+ "similarity": 0.7938,
+ "note": "邻段对照。跨章 2172，共词 miles, cause, covered, besides。",
+ "ask": "结合「cable」，转变之前的必要条件是什么？",
+ "interpretation": "五月二十八日抵达该地时，鹦鹉螺号距离爱尔兰仅约120英里，说明其正航行于大西洋中段，接近欧洲大陆边缘。此距离与前文所述“1863年事故地点”形成空间参照，暗示航行目标明确。但原文未说明为何选择此时抵达，亦未解释“120英里”是否为精确测量或估算，存在时间与空间关联性的未解疑问。",
+ "anchor": "We arrived there on the 28th of May, and the Nautilus was then not mor",
+ "offset": 1147,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 414,
+  "total_tokens": 513,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "1863年事故地点",
+  "120英里"
+ ]
+}

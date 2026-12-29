@@ -1,0 +1,21 @@
+{
+  "domain": "17_茶经",
+  "project": "pf0ac947cf1e84f29",
+  "node": "n75dd4a8a1a0f406c",
+  "rev": 4,
+  "trial": "解构室 · 17_茶经",
+  "card": "item:6c64a491cd485ff5c12db8ca44a5f7f6",
+  "asset": "made:b60d128447644c99012acc60fb9a1bad",
+  "sha": "2fe9625750ba5ab3ef57afe0a83e686eabc992b35fdae4ea693e305504590d70",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2301,
+ "text": "“Captain!” said I.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "4",
+   18
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   18
+  ]
+ ],
+ "center": [
+  0,
+  10
+ ],
+ "quote": "“Captain!”",
+ "contrast": " said I.",
+ "previous": 0.6173626184463501,
+ "link": 1012,
+ "similarity": 0.8479,
+ "note": "邻段对照。跨章 1012，向量相近，未命中共词。",
+ "ask": "结合「“Captain!” said I.」，答复改变了先前哪项要求？",
+ "interpretation": "“Captain!” 是角色直接呼喊的称呼，表明说话者正向船长示警或请求回应，具有紧急或正式语境。该短语未说明具体事件，但暗示说话者处于需要立即行动或决策的场景。其与“said I”结合，显示说话者身份为第一人称叙述者，但未揭示为何此刻呼喊船长。原文未解释“Captain”是否为当前唯一应答对象，或是否有其他角色在场。",
+ "anchor": "“Captain!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 109,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

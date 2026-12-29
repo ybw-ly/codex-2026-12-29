@@ -1,0 +1,90 @@
+{
+ "id": 125,
+ "text": "“Because it requires incalculable strength to keep one’s self in these strata and resist the pressure. Listen to me. Let us admit that the pressure of the atmosphere is represented by the weight of a column of water thirty-two feet high. In reality the column of water would be shorter, as we are speaking of sea-water, the density of which is greater than that of fresh water. Very well, when you dive, Ned, as many times thirty-two feet of water as there are above you, so many times does your body bear a pressure equal to that of the atmosphere, that is to say 15 lbs. for each square inch of its surface. It follows, then, that at 320 feet this pressure equals that of 10 atmospheres, of 100 atmospheres at 3,200 feet, and of 1,000 atmospheresat 32,000 feet, that is, about 6 miles; which is equivalent to saying that, if you could attain this depth in the ocean, each square ⅜ of an inch of the surface of your body would bear a pressure of 5,600 lbs. Ah! my brave Ned, do you know how many square inches you carry on the surface of your body?”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "27",
+   1050
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "column",
+  "pressure",
+  "square",
+  "inch"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   116
+  ],
+  [
+   116,
+   237
+  ],
+  [
+   237,
+   377
+  ],
+  [
+   377,
+   572
+  ],
+  [
+   572,
+   609
+  ],
+  [
+   609,
+   854
+  ],
+  [
+   854,
+   957
+  ],
+  [
+   957,
+   961
+  ],
+  [
+   961,
+   1050
+  ]
+ ],
+ "center": [
+  854,
+  957
+ ],
+ "quote": " in the ocean, each square ⅜ of an inch of the surface of your body would bear a pressure of 5,600 lbs.",
+ "contrast": "“Because it requires incalculable strength to keep one’s self in these strata and resist the pressure.",
+ "previous": 0.4559607207775116,
+ "link": 580,
+ "similarity": 0.8126,
+ "note": "邻段对照，线索「Because」。跨章 580，共词 pressure, square, inch, atmospheres。",
+ "ask": "结合「column」，动机来自自述还是旁观推断？",
+ "interpretation": "在海洋中，每平方三分之二英寸的体表面积承受约五千六百磅压力，这是基于前文推导的每平方英寸承受十五磅压力的倍数关系。作者通过水柱高度与深度的换算，将抽象压强具象化，强调人体在深海中承受的极端负荷。但原文未说明“平方三分之二英寸”为何是计算单位，也未解释为何该数值在生理上具有意义，这仍是未解之谜。",
+ "anchor": "in the ocean, each square ⅜ of an inch of the surface of your body wou",
+ "offset": 855,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 391,
+  "total_tokens": 498,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "平方三分之二英寸"
+ ]
+}

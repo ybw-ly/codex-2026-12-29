@@ -1,0 +1,64 @@
+{
+ "id": 277,
+ "text": "Justine assumed an air of cheerfulness, while she with difficulty repressed her bitter tears. She embraced Elizabeth, and said, in a voice of half-suppressed emotion, “Farewell, sweet lady, dearest Elizabeth, my beloved and only friend; may Heaven, in its bounty, bless and preserve you; may this be the last misfortune that you will ever suffer! Live, and be happy, and make others so.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "31",
+   387
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "emotion",
+  "cheerfulness",
+  "assumed",
+  "repressed"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   338
+  ],
+  [
+   338,
+   346
+  ],
+  [
+   346,
+   387
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "Justine assumed an air of cheerfulness, while she with difficulty repressed her bitter tears.",
+ "contrast": " She embraced Elizabeth, and said, in a voice of half-suppressed emotion, “Farewell, sweet lady, dearest Elizabeth, my beloved and only friend; may Heaven, in its bounty, bless and preserve you; may this be the last misfortune that you will ever",
+ "previous": 0.7711523175239563,
+ "link": 243,
+ "similarity": 0.7818,
+ "note": "延续上段。跨章 243，共词 elizabeth, misfortune, last, justine。",
+ "ask": "结合「emotion」，转变之前的必要条件是什么？",
+ "interpretation": "Justine强装欢愉，实则竭力压抑苦涩泪水，此为表面情绪与内在痛苦的矛盾。她拥抱伊丽莎白时语气哽咽，显其情感真实未被掩饰。短语“assumed an air of cheerfulness”与“with difficulty repressed”形成对照，揭示其刻意维持外在体面以应对离别之痛。未解问题：为何她选择在离别时而非更早表达真实情绪？是否因社会规范或对伊丽莎白的尊重？",
+ "anchor": "Justine assumed an air of cheerfulness, while she with difficulty repr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 203,
+  "total_tokens": 316,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

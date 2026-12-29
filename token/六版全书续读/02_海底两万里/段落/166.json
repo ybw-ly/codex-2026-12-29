@@ -1,0 +1,64 @@
+{
+ "id": 166,
+ "text": "“You are right, Conseil. It is a foolish affair after all, and one upon which we entered too lightly. What time lost, what useless emotions! We should have been back in France six months ago.”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "27",
+   192
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "affair",
+  "foolish",
+  "emotions",
+  "lightly"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   101
+  ],
+  [
+   101,
+   140
+  ],
+  [
+   140,
+   192
+  ]
+ ],
+ "center": [
+  140,
+  192
+ ],
+ "quote": " We should have been back in France six months ago.”",
+ "contrast": "“You are right, Conseil.",
+ "previous": 0.5597708225250244,
+ "link": 1693,
+ "similarity": 0.6821,
+ "note": "邻段对照。跨章 1693，共词 right, time。",
+ "ask": "结合「affair」，转变之前的必要条件是什么？",
+ "interpretation": "这句话是叙述者对先前行动的反思，承认因轻率决策导致延误，若早六个月返回法国，便能避免当前损失。此语暗示时间与情感成本被低估，与前文“foolish affair”“too lightly”形成因果呼应。但原文未说明为何六个月是关键节点，也未解释为何不早于此刻悔悟，此时间设定缺乏依据。",
+ "anchor": "We should have been back in France six months ago.”",
+ "offset": 141,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 154,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

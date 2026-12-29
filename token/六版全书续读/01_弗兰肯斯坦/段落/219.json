@@ -1,0 +1,80 @@
+{
+ "id": 219,
+ "text": "The road ran by the side of the lake, which became narrower as I approached my native town. I discovered more distinctly the black sides of Jura, and the bright summit of Mont Blanc. I wept like a child. “Dear mountains! my own beautiful lake! how do you welcome your wanderer? Your summits are clear; the sky and lake are blue and placid. Is this to prognosticate peace, or to mock at my unhappiness?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "25",
+   402
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "lake",
+  "distinctly",
+  "wanderer",
+  "mock"
+ ],
+ "spans": [
+  [
+   0,
+   91
+  ],
+  [
+   91,
+   182
+  ],
+  [
+   182,
+   203
+  ],
+  [
+   203,
+   220
+  ],
+  [
+   220,
+   243
+  ],
+  [
+   243,
+   277
+  ],
+  [
+   277,
+   339
+  ],
+  [
+   339,
+   402
+  ]
+ ],
+ "center": [
+  0,
+  91
+ ],
+ "quote": "The road ran by the side of the lake, which became narrower as I approached my native town.",
+ "contrast": " Your summits are clear; the sky and lake are blue and placid.",
+ "previous": 0.7327753305435181,
+ "link": 517,
+ "similarity": 0.802,
+ "note": "延续上段。跨章 517，共词 lake, blue, black, beautiful。",
+ "ask": "结合「lake」，观察者看不到什么？",
+ "interpretation": "道路紧贴湖岸延伸，越靠近故乡小镇越窄，暗示空间压缩与情感聚焦。湖岸收窄与山景更清晰形成视觉与心理上的双重逼近，强化了“我”对故土的回归感。此句为后续情感爆发铺垫，明示地理变化，暗含心理转变。未解决的问题：为何道路收窄与山景清晰同步发生？是否纯属巧合，或作者刻意安排以强化象征？",
+ "anchor": "The road ran by the side of the lake, which became narrower as I appro",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 212,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

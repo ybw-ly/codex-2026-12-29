@@ -1,0 +1,52 @@
+{
+ "id": 1042,
+ "text": "Shells are all right-handed, with rare exceptions; and when by chance their spiral is left, amateurs are ready to pay their weight in gold.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "44",
+   139
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "handed",
+  "amateurs",
+  "spiral",
+  "exceptions"
+ ],
+ "spans": [
+  [
+   0,
+   139
+  ]
+ ],
+ "center": [
+  0,
+  139
+ ],
+ "quote": "Shells are all right-handed, with rare exceptions; and when by chance their spiral is left, amateurs are ready to pay their weight in gold.",
+ "contrast": "",
+ "previous": 0.5315059423446655,
+ "link": 510,
+ "similarity": 0.5799,
+ "note": "邻段对照。跨章 510，共词 amateurs, rare, shells。",
+ "ask": "结合「handed」，转变之前的必要条件是什么？",
+ "interpretation": "螺壳普遍呈右旋，极少数例外；若偶然出现左旋，爱好者愿以黄金等价交换。此句强调右旋为常态，左旋属罕见且具收藏价值。\"when by chance\" 表示左旋非刻意，属偶然现象，凸显其稀缺性。未解决的问题：为何左旋螺壳在自然界中极少出现？是否与生物发育机制相关？",
+ "anchor": "Shells are all right-handed, with rare exceptions; and when by chance ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 146,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

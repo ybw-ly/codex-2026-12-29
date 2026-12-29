@@ -1,0 +1,56 @@
+{
+ "id": 403,
+ "text": "“That is just like you, friend Conseil,” said Ned impatiently. “You are never out of temper, always calm; you would return thanks before grace, and die of hunger rather than complain!”",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "22",
+   184
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "impatiently",
+  "temper",
+  "complain",
+  "hunger"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   184
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "“That is just like you, friend Conseil,” said Ned impatiently.",
+ "contrast": " “You are never out of temper, always calm; you would return thanks before grace, and die of hunger rather than complain!”",
+ "previous": 0.49504488706588745,
+ "link": 331,
+ "similarity": 0.7396,
+ "note": "邻段对照。跨章 331，共词 calm, friend, conseil。",
+ "ask": "结合「impatiently」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是 Ned 对 Conseil 的直接评价，带有不耐烦语气，意在强调 Conseil 性格一贯的冷静与克制。Ned 用“just like you”暗示这种特质是 Conseil 的固定模式，而“impatiently”则表明 Ned 当下情绪急躁，与 Conseil 的沉稳形成对比。此句为后续描述 Conseil 的行为铺垫，但未解释为何 Ned 此刻特别强调这一点，也未说明 Conseil 是否认同这种评价。",
+ "anchor": "“That is just like you, friend Conseil,” said Ned impatiently.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 157,
+  "total_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

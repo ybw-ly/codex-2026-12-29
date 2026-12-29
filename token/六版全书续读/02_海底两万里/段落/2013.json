@@ -1,0 +1,47 @@
+{
+ "id": 2013,
+ "text": "“Why, captain?”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "36",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“Why, captain?”",
+ "contrast": "",
+ "previous": 0.3237544000148773,
+ "link": 1131,
+ "similarity": 0.8342,
+ "note": "与上段关联较弱，线索「Why」。跨章 1131，向量相近，未命中共词。",
+ "ask": "结合「“Why, captain?”」，答复改变了先前哪项要求？",
+ "interpretation": "“Why, captain?” 是一句直接的疑问，用于打断或质疑对方的陈述，暗示说话者对当前情境或指令感到困惑或不满。它可能隐含对权威的挑战或对逻辑的质疑，但未明确表达立场。该短语与上下文中的角色关系（如船长与下属）相关，但未说明具体事件或情绪来源。原文未解释为何提问，也未交代对方反应，因此无法判断其真实意图或后续发展。",
+ "anchor": "“Why, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 111,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

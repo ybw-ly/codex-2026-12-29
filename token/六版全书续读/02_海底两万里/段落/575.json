@@ -1,0 +1,51 @@
+{
+ "id": 575,
+ "text": "“That is evident.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "14",
+   18
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "evident"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ]
+ ],
+ "center": [
+  0,
+  18
+ ],
+ "quote": "“That is evident.”",
+ "contrast": "",
+ "previous": 0.34936514496803284,
+ "link": 1065,
+ "similarity": 0.6913,
+ "note": "与上段关联较弱。跨章 1065，向量相近，未命中共词。",
+ "ask": "结合「evident」，观察者看不到什么？",
+ "interpretation": "该短语为作者对前文所述事实的明确确认，表明其观点已被充分论证或观察证实。它与前文的陈述形成逻辑闭环，强化结论的确定性。但原文未说明“何事”显而易见，也未交代该判断的依据或受众认知基础，因此读者仍需追问：作者如何得出此判断？其依据是否被充分展示？",
+ "anchor": "“That is evident.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 108,
+  "total_tokens": 193,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "何事"
+ ]
+}

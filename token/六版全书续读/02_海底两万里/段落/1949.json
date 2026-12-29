@@ -1,0 +1,53 @@
+{
+ "id": 1949,
+ "text": "“Yes, sir; it shall go to the pole.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "14",
+   36
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "pole"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ]
+ ],
+ "center": [
+  0,
+  36
+ ],
+ "quote": "“Yes, sir; it shall go to the pole.”",
+ "contrast": "",
+ "previous": 0.4464251399040222,
+ "link": 239,
+ "similarity": 0.654,
+ "note": "邻段对照。跨章 239，向量相近，未命中共词。",
+ "ask": "结合「pole」，行动改变了谁的处境？",
+ "interpretation": "这句话是仆人对主人的确认回应，表明他将执行“送至旗杆”的指令，暗示某种仪式性或象征性动作。短语中的“pole”可能指旗杆或某种垂直结构，与当时社会中“升旗”“悬挂”等行为相关。仆人语气恭敬，显示等级秩序。但原文未说明“pole”具体指代何物，也未解释为何此动作重要，其象征意义或实际用途尚不明确。",
+ "anchor": "“Yes, sir; it shall go to the pole.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 122,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "送至旗杆",
+  "升旗",
+  "悬挂"
+ ]
+}

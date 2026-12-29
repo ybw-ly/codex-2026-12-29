@@ -1,0 +1,67 @@
+{
+ "id": 718,
+ "text": "I pursued him; and for many months this has been my task. Guided by a slight clue I followed the windings of the Rhone, but vainly. The blue Mediterranean appeared; and, by a strange chance, I saw the fiend enter by night and hide himself in a vessel bound for the Black Sea. I took my passage in the same ship; but he escaped, I know not how.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "10",
+   343
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "rhone",
+  "mediterranean",
+  "clue",
+  "windings"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   131
+  ],
+  [
+   131,
+   275
+  ],
+  [
+   275,
+   343
+  ]
+ ],
+ "center": [
+  131,
+  275
+ ],
+ "quote": " The blue Mediterranean appeared; and, by a strange chance, I saw the fiend enter by night and hide himself in a vessel bound for the Black Sea.",
+ "contrast": " Guided by a slight clue I followed the windings of the Rhone, but vainly.",
+ "previous": 0.6044906973838806,
+ "link": 566,
+ "similarity": 0.6973,
+ "note": "邻段对照，线索「but」。跨章 566，向量相近，未命中共词。",
+ "ask": "结合「rhone」，行动改变了谁的处境？",
+ "interpretation": "地中海的湛蓝景象出现时，我偶然目睹了那个恶魔夜间登船，藏身驶向黑海的船只。这一“奇怪的巧合”使我的追踪有了转机，我随即登上了同一艘船，却未能阻止他逃脱。此处“奇怪的巧合”是明示的转折点，连接了地理线索与行动契机。但原文未解释为何“我”能如此精准地目睹其登船，也未说明“他”如何在船上逃脱。",
+ "anchor": "The blue Mediterranean appeared; and, by a strange chance, I saw the f",
+ "offset": 132,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 200,
+  "total_tokens": 304,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "奇怪的巧合",
+  "奇怪的巧合"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": 1619,
+ "text": "“Could there be fire on board?” I asked myself.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "88",
+   47
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "fire",
+  "asked",
+  "board"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   47
+  ]
+ ],
+ "center": [
+  0,
+  31
+ ],
+ "quote": "“Could there be fire on board?”",
+ "contrast": " I asked myself.",
+ "previous": 0.3789495825767517,
+ "link": 270,
+ "similarity": 0.7615,
+ "note": "与上段关联较弱。跨章 270，共词 asked。",
+ "ask": "结合「fire」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是作者内心自问，表明其对船上是否存在火灾的疑虑。此问句非直接陈述，而是心理活动的体现，暗示作者已察觉异常迹象，但尚未确认。它与后文可能的观察或行动形成因果关联，但原文未说明触发该疑问的具体事件。问题在于：作者为何在此时产生此疑虑？是否有明确的视觉或嗅觉线索未被提及？",
+ "anchor": "“Could there be fire on board?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 120,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

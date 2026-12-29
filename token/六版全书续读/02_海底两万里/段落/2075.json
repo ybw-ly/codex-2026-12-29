@@ -1,0 +1,72 @@
+{
+ "id": 2075,
+ "text": "It was then five in the morning; and at that moment a shock was felt at the bows of the Nautilus. I knew that its spur had struck a block of ice. It must have been a false maneuver, for this submarine tunnel, obstructed by blocks, was not very easy navigation. I thought that Captain Nemo, by changing his course, would either turn these obstacles, or else follow the windings of the tunnel. In any case, the road before us could not be entirely blocked. But, contrary to my expectations, the Nautilus took a decided retrograde motion.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "45",
+   535
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "tunnel",
+  "false",
+  "obstructed",
+  "windings"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ],
+  [
+   97,
+   145
+  ],
+  [
+   145,
+   260
+  ],
+  [
+   260,
+   391
+  ],
+  [
+   391,
+   454
+  ],
+  [
+   454,
+   535
+  ]
+ ],
+ "center": [
+  454,
+  535
+ ],
+ "quote": " But, contrary to my expectations, the Nautilus took a decided retrograde motion.",
+ "contrast": " I knew that its spur had struck a block of ice.",
+ "previous": 0.3760784864425659,
+ "link": 1940,
+ "similarity": 0.8538,
+ "note": "与上段关联较弱，线索「But」。跨章 1940，共词 blocked, road, either, morning。",
+ "ask": "结合「tunnel」，转变之前的必要条件是什么？",
+ "interpretation": "此时五点，潜艇前部突然受阻，因撞上冰块。我原以为船长会调整航向绕过障碍或沿隧道迂回前行，毕竟隧道内冰块阻碍明显，但实际潜艇却果断后退。这一动作违背了我的预判，暗示船长另有策略，但为何选择后退而非绕行？原文未解释其动机或技术依据，仅明示行为，未说明原因。",
+ "anchor": "But, contrary to my expectations, the Nautilus took a decided retrogra",
+ "offset": 455,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 234,
+  "total_tokens": 327,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

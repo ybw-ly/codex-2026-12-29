@@ -1,0 +1,59 @@
+{
+ "id": 2363,
+ "text": "“Yes, Ned, yes. We will fly to-night, even if the sea should swallow us up.”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "11",
+   76
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "swallow",
+  "night",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   76
+  ]
+ ],
+ "center": [
+  15,
+  76
+ ],
+ "quote": " We will fly to-night, even if the sea should swallow us up.”",
+ "contrast": "“Yes, Ned, yes.",
+ "previous": 0.6164860725402832,
+ "link": 2277,
+ "similarity": 0.7715,
+ "note": "邻段对照，线索「if」。跨章 2277，共词 will。",
+ "ask": "结合「swallow」，行动改变了谁的处境？",
+ "interpretation": "这句话是决绝的承诺，表明说话者已下定决心当晚启程，无论后果如何。\"fly\" 暗示冒险或逃亡，\"even if the sea should swallow us up\" 是极端假设，强调无惧死亡或失败。此语与前文“yes, Ned, yes”形成情感强化，显示两人已达成共识。未解决的问题：为何选择“fly”而非“run”或“sail”？是否隐含象征意义？",
+ "anchor": "We will fly to-night, even if the sea should swallow us up.”",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 136,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes, Ned, yes",
+  "run",
+  "sail"
+ ]
+}

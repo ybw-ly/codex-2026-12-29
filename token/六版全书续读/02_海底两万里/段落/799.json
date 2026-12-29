@@ -1,0 +1,52 @@
+{
+ "id": 799,
+ "text": "I was then reading a charming book by Jean Macé, “The Slaves of the Stomach,” and I was learning some valuable lessons from it, when Conseil interrupted me.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "24",
+   156
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "lessons",
+  "stomach",
+  "valuable",
+  "interrupted"
+ ],
+ "spans": [
+  [
+   0,
+   156
+  ]
+ ],
+ "center": [
+  0,
+  156
+ ],
+ "quote": "I was then reading a charming book by Jean Macé, “The Slaves of the Stomach,” and I was learning some valuable lessons from it, when Conseil interrupted me.",
+ "contrast": "",
+ "previous": 0.4265548586845398,
+ "link": 2084,
+ "similarity": 0.5882,
+ "note": "邻段对照。跨章 2084，共词 reading, book, conseil。",
+ "ask": "结合「lessons」，转变之前的必要条件是什么？",
+ "interpretation": "作者当时正阅读让·马塞所著的《胃的奴隶》一书，从中汲取有益知识。该短语明确指出作者的阅读行为及其所涉书籍，暗示其正沉浸于某种知识性或反思性活动中。此行为与后文“Conseil interrupted me”形成对比，凸显阅读的专注与被打断的突兀性。未解决的问题：为何作者选择此书？其内容如何影响后续情节？",
+ "anchor": "I was then reading a charming book by Jean Macé, “The Slaves of the St",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 157,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

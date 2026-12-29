@@ -1,0 +1,56 @@
+{
+ "id": 98,
+ "text": "Six bells struck, the pilot got into his boat, and rejoined the little schooner which was waiting under our lee, the fires were made up, the screw beat the waves more rapidly, the frigate skirted the low yellow coast of Long Island; and at eight bells, after having lost sight in the northwest of the lights of Fire Island, she ran at full steam on to the dark waters of the Atlantic.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "46",
+   384
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "bells",
+  "skirted",
+  "rejoined",
+  "lights"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   384
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Six bells struck, the pilot got into his boat, and rejoined the little schooner which was waiting under our lee, the fires were made up, the screw beat the waves more rapidly, the frigate skirted the low yellow coast of Long Island; and at eight",
+ "contrast": " bells, after having lost sight in the northwest of the lights of Fire Island, she ran at full steam on to the dark waters of the Atlantic.",
+ "previous": 0.638219952583313,
+ "link": 161,
+ "similarity": 0.6841,
+ "note": "邻段对照。跨章 161，共词 bells, eight, frigate, struck。",
+ "ask": "结合「bells」，转变之前的必要条件是什么？",
+ "interpretation": "六响钟声敲响时，船长已登船，与停泊在我们船尾侧的小帆船会合。此句明示时间点与关键动作：钟声为航海计时标志，表明行动已进入下一阶段；“rejoined the little schooner”暗示此前有分离，现重新协同。但原文未说明小帆船为何停泊于此、船长为何离开原船，亦未交代其与主船的协作目的，这些细节仍属未解之谜。",
+ "anchor": "Six bells struck, the pilot got into his boat, and rejoined the little",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 201,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,58 @@
+{
+ "id": 152,
+ "text": "But vain excitement! The Abraham Lincoln checked its speed and made for the animal signaled, a simple whale, or common cachalot, which soon disappeared amid a storm of execration.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "13",
+   179
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "signaled",
+  "excitement",
+  "cachalot",
+  "vain"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   179
+  ]
+ ],
+ "center": [
+  20,
+  179
+ ],
+ "quote": " The Abraham Lincoln checked its speed and made for the animal signaled, a simple whale, or common cachalot, which soon disappeared amid a storm of execration.",
+ "contrast": "But vain excitement!",
+ "previous": 0.34810400009155273,
+ "link": 195,
+ "similarity": 0.7429,
+ "note": "与上段关联较弱，线索「But」。跨章 195，共词 disappeared, abraham, lincoln, speed。",
+ "ask": "结合「signaled」，动机来自自述还是旁观推断？",
+ "interpretation": "“the Abraham Lincoln checked its speed and made for the animal signaled” 描述战舰为响应某种信号，主动减速并转向目标鲸鱼。此动作表明舰船受制于某种指令或观察者引导，暗示存在非自主的行动逻辑。动物“signaled”暗示其行为被解读为信号，但未说明是谁或如何解读。问题：为何舰船对鲸鱼反应如此迅速？是否有人在指挥？",
+ "anchor": "The Abraham Lincoln checked its speed and made for the animal signaled",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 149,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Abraham Lincoln checked its speed and made for the animal signaled"
+ ]
+}

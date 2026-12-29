@@ -1,0 +1,62 @@
+{
+ "id": 357,
+ "text": "But in spite of the elegant turns and good accent of the narrator, the German language had no success. At last, nonplussed, I tried to remember my first lessons, and to narrate our adventures in Latin, but with no better success. This last attempt being of no avail, the two strangers exchanged some words in their unknown language and retired.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "34",
+   344
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "success",
+  "language",
+  "accent",
+  "lessons"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   229
+  ],
+  [
+   229,
+   344
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "But in spite of the elegant turns and good accent of the narrator, the German language had no success.",
+ "contrast": " This last attempt being of no avail, the two strangers exchanged some words in their unknown language and retired.",
+ "previous": 0.5469839572906494,
+ "link": 416,
+ "similarity": 0.6117,
+ "note": "邻段对照，线索「But」。跨章 416，共词 latin, german。",
+ "ask": "结合「success」，答复改变了先前哪项要求？",
+ "interpretation": "尽管叙述者语句优美、发音标准，德语仍未能被理解。这表明语言障碍并非源于表达能力，而是语言本身不被对方掌握。叙述者尝试拉丁语后同样失败，说明对方完全不熟悉任何欧洲古典语言。两人最终用未知语言交流并退场，暗示该语言可能属于某种未被记录或已灭绝的方言。原文未解释为何对方不理解拉丁语，也未说明“未知语言”是否为虚构或真实存在。",
+ "anchor": "But in spite of the elegant turns and good accent of the narrator, the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 187,
+  "total_tokens": 291,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未知语言"
+ ]
+}

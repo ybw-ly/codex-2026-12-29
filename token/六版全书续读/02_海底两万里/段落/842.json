@@ -1,0 +1,56 @@
+{
+ "id": 842,
+ "text": "Dillon guessed that he meant La Perouse, whose disappearance had troubled the whole world. He tried to get on to Vanikoro, where according to the Lascar he would find numerous debris of the wreck, but winds and tide prevented him.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "35",
+   230
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "lascar",
+  "guessed",
+  "prevented",
+  "dillon"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   230
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "Dillon guessed that he meant La Perouse, whose disappearance had troubled the whole world.",
+ "contrast": " He tried to get on to Vanikoro, where according to the Lascar he would find numerous debris of the wreck, but winds and tide prevented him.",
+ "previous": 0.6929698586463928,
+ "link": 2319,
+ "similarity": 0.6147,
+ "note": "延续上段，线索「but」。跨章 2319，共词 whole。",
+ "ask": "结合「lascar」，动机来自自述还是旁观推断？",
+ "interpretation": "Dillon推测对方所指为拉佩鲁兹船队，该船队失踪曾引发全球关注。此推测基于对方提及的地点与残骸线索，暗示拉佩鲁兹船队失踪事件在当时具有重大影响。但原文未说明Dillon如何得出此结论，也未解释为何对方提及该船队，存在信息缺失。",
+ "anchor": "Dillon guessed that he meant La Perouse, whose disappearance had troub",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 76,
+  "prompt_tokens": 164,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,60 @@
+{
+ "id": 264,
+ "text": "Soon after we heard that the poor victim had expressed a desire to see my cousin. My father wished her not to go; but said, that he left it to her own judgment and feelings to decide. “Yes,” said Elizabeth, “I will go, although she is guilty; and you, Victor, shall accompany me: I cannot go alone.” The idea of this visit was torture to me, yet I could not refuse.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "18",
+   365
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "decide",
+  "judgment",
+  "accompany",
+  "refuse"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   183
+  ],
+  [
+   183,
+   365
+  ]
+ ],
+ "center": [
+  0,
+  81
+ ],
+ "quote": "Soon after we heard that the poor victim had expressed a desire to see my cousin.",
+ "contrast": " My father wished her not to go; but said, that he left it to her own judgment and feelings to decide.",
+ "previous": 0.5870285034179688,
+ "link": 656,
+ "similarity": 0.7158,
+ "note": "邻段对照，线索「but」。跨章 656，共词 cousin, feelings, elizabeth, father。",
+ "ask": "结合「decide」，动机来自自述还是旁观推断？",
+ "interpretation": "听到受害者希望见我表亲后不久，父亲虽反对，却尊重她的自主权。伊丽莎白坚持要前往，且要求我陪同，尽管这令我痛苦。此短语标志着事件触发点：受害者的愿望直接引发后续行动，成为伊丽莎白决策的依据，也迫使父亲妥协。但原文未说明为何受害者突然提出此请求，亦未解释她为何选择我表亲。",
+ "anchor": "Soon after we heard that the poor victim had expressed a desire to see",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 201,
+  "total_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

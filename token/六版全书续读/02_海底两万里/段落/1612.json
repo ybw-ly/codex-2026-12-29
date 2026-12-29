@@ -1,0 +1,56 @@
+{
+ "id": 1612,
+ "text": "Then I heard steps upon the platform; and I knew they were unfastening the pinnace, and launching it upon the waves. For one instant it struck the side of the Nautilus, then all noise ceased.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "81",
+   191
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "unfastening",
+  "launching",
+  "ceased",
+  "pinnace"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ],
+  [
+   116,
+   191
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "Then I heard steps upon the platform; and I knew they were unfastening the pinnace, and launching it upon the waves.",
+ "contrast": " For one instant it struck the side of the Nautilus, then all noise ceased.",
+ "previous": 0.6693664789199829,
+ "link": 2142,
+ "similarity": 0.7999,
+ "note": "延续上段。跨章 2142，共词 noise, heard, nautilus。",
+ "ask": "结合「unfastening」，行动改变了谁的处境？",
+ "interpretation": "“Then I heard steps upon the platform; and I knew they were unfastening”表明说话者通过听觉感知到平台上的脚步声，并立即推断出有人正在解开船只的缆绳。这一判断依赖于对声音与动作之间因果关系的熟悉，暗示说话者对场景有高度认知。未解决的问题是：为何说话者能如此迅速确认动作，而未见视觉确认？",
+ "anchor": "Then I heard steps upon the platform; and I knew they were unfastening",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 161,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,80 @@
+{
+ "id": 250,
+ "text": "The trial began; and, after the advocate against her had stated the charge, several witnesses were called. Several strange facts combined against her, which might have staggered any one who had not such proof of her innocence as I had. She had been out the whole of the night on which the murder had been committed, and towards morning had been perceived by a market-woman not far from the spot where the body of the murdered child had been afterwards found. The woman asked her what she did there; but she looked very strangely, and only returned a confused and unintelligible answer. She returned to the house about eight o‘clock; and, when one inquired where she had passed the night, she replied that she had been looking for the child, and demanded earnestly if anything had been heard concerning him. When shown the body, she fell into violent hysterics, and kept her bed for several days. The picture was then produced, which the servant had found in her pocket; and when Elizabeth, in a faltering voice, proved that it was the same which, an hour before the child had been missed, she had placed round his neck, a murmur of horror and indignation filled the court.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "4",
+   1172
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "child",
+  "against",
+  "body",
+  "woman"
+ ],
+ "spans": [
+  [
+   0,
+   106
+  ],
+  [
+   106,
+   235
+  ],
+  [
+   235,
+   458
+  ],
+  [
+   458,
+   585
+  ],
+  [
+   585,
+   806
+  ],
+  [
+   806,
+   895
+  ],
+  [
+   895,
+   1140
+  ],
+  [
+   1140,
+   1172
+  ]
+ ],
+ "center": [
+  0,
+  106
+ ],
+ "quote": "The trial began; and, after the advocate against her had stated the charge, several witnesses were called.",
+ "contrast": " The woman asked her what she did there; but she looked very strangely, and only returned a confused and unintelligible answer.",
+ "previous": 0.7055496573448181,
+ "link": 236,
+ "similarity": 0.7614,
+ "note": "延续上段，线索「but」。跨章 236，共词 several, pocket, servant, picture。",
+ "ask": "结合「child」，答复改变了先前哪项要求？",
+ "interpretation": "庭审开始，控方律师陈述指控后，证人相继作证。控方通过多个异常细节构建指控：被告夜间外出、清晨被目击靠近尸体发现地、面对质问反应异常、归家后追问孩子下落、见尸后癔症发作、且口袋内有孩子生前佩戴的画像。这些细节共同构成指控链条，但未解释为何控方未质疑画像的来源或时间矛盾。原文未说明画像是否确为被告所藏，亦未澄清其与孩子失踪时间的关联性。",
+ "anchor": "The trial began; and, after the advocate against her had stated the ch",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 361,
+  "total_tokens": 477,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

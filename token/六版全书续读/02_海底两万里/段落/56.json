@@ -1,0 +1,66 @@
+{
+ "id": 56,
+ "text": "But I had just returned from a fatiguing journey, weary, and longing for repose. I aspired to nothing more than again seeing my country, my friends, my little lodging by the Jardin des Plantes, my dear and precious collections. But nothing could keep me back! I forgot all—fatigue, friends, and collections—and accepted without hesitation the offer of the American government.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "4",
+   376
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "collections",
+  "friends",
+  "weary",
+  "dear"
+ ],
+ "spans": [
+  [
+   0,
+   80
+  ],
+  [
+   80,
+   227
+  ],
+  [
+   227,
+   259
+  ],
+  [
+   259,
+   376
+  ]
+ ],
+ "center": [
+  259,
+  376
+ ],
+ "quote": " I forgot all—fatigue, friends, and collections—and accepted without hesitation the offer of the American government.",
+ "contrast": "But I had just returned from a fatiguing journey, weary, and longing for repose.",
+ "previous": 0.536812424659729,
+ "link": 2368,
+ "similarity": 0.7038,
+ "note": "邻段对照，线索「But」。跨章 2368，共词 returned。",
+ "ask": "结合「collections」，动机来自自述还是旁观推断？",
+ "interpretation": "作者刚经历疲惫旅程，渴望休憩与故土，却因美国政府的邀请，主动放弃所有个人牵挂。此处“forgot all—fatigue, friends, and collections”明示其选择的优先级，凸显其行动的决绝。但为何如此轻易放弃？原文未解释其动机或心理转折，仅陈述结果，留下“为何接受邀请”的未解疑问。",
+ "anchor": "I forgot all—fatigue, friends, and collections—and accepted without he",
+ "offset": 260,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 196,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何接受邀请"
+ ]
+}

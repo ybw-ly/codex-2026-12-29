@@ -1,0 +1,21 @@
+{
+  "domain": "14_旅行风景",
+  "project": "p87e663a1b0054c42",
+  "node": "n2021d402b2da4387",
+  "rev": 4,
+  "trial": "解构室 · 14_旅行风景",
+  "card": "item:6315a80f55b72649339aba6759254b3b",
+  "asset": "made:2b6821cdc1b25b9a4aefec3c3ca5be37",
+  "sha": "cb8f37a1d5023f91aeca40fdc5aa743403c408004998c2553a7ae9b7d37b5858",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

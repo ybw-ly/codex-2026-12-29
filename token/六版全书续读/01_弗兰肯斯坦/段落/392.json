@@ -1,0 +1,76 @@
+{
+ "id": 392,
+ "text": "“The government of France were greatly enraged at the escape of their victim, and spared no pains to detect and punish his deliverer. The plot of Felix was quickly discovered, and De Lacey and Agatha were thrown into prison. The news reached Felix, and roused him from his dream of pleasure. His blind and aged father, and his gentle sister, lay in a noisome dungeon, while he enjoyed the free air and the society of her whom he loved. This idea was torture to him. He quickly arranged with the Turks that if the latter should find a favourable opportunity for escape before Felix could return to Italy, Safie should remain as a boarder at a convent at Leghorn; and then, quitting the lovely Arabian, he hastened to Paris, and delivered himself up to the vengeance of the law, hoping to free De Lacey and Agatha by this proceeding.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "14",
+   831
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "escape",
+  "lacey",
+  "agatha",
+  "felix"
+ ],
+ "spans": [
+  [
+   0,
+   133
+  ],
+  [
+   133,
+   224
+  ],
+  [
+   224,
+   291
+  ],
+  [
+   291,
+   435
+  ],
+  [
+   435,
+   465
+  ],
+  [
+   465,
+   710
+  ],
+  [
+   710,
+   831
+  ]
+ ],
+ "center": [
+  133,
+  224
+ ],
+ "quote": " The plot of Felix was quickly discovered, and De Lacey and Agatha were thrown into prison.",
+ "contrast": " He quickly arranged with the Turks that if the latter should find a favourable opportunity for escape before Felix could return to Italy, Safie should remain as a boarder at a convent at Leghorn; and then, quitting the lovely Arabian, he hasten",
+ "previous": 0.6812172532081604,
+ "link": 438,
+ "similarity": 0.6922,
+ "note": "延续上段，线索「if」。跨章 438，共词 agatha, felix, safie, father。",
+ "ask": "结合「escape」，动机来自自述还是旁观推断？",
+ "interpretation": "法国政府因受害者逃脱而震怒，全力追查并惩罚救他的人。菲利克斯的阴谋很快被揭发，导致德莱斯和阿加莎被捕入狱。这一事件直接触发了菲利克斯的觉醒，他立即与土耳其人达成协议，安排若自己无法及时返回意大利，萨菲将被安置在热那亚修道院，以保其安全。此安排显示他优先考虑亲人处境，而非自身享乐。但原文未说明德莱斯与阿加莎为何被囚，也未交代菲利克斯如何确保萨菲安全抵达修道院。",
+ "anchor": "The plot of Felix was quickly discovered, and De Lacey and Agatha were",
+ "offset": 134,
+ "usage": {
+  "completion_tokens": 131,
+  "prompt_tokens": 295,
+  "total_tokens": 426,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

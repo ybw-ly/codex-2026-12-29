@@ -1,0 +1,84 @@
+{
+ "id": 1345,
+ "text": "Captain Nemo was evidently acquainted with the existence of this bivalve, and seemed to have a particular motive in verifying the actual state of this tridacne. The shells were a little open; the captain came near, and put his dagger between to prevent them from closing; then with his hand he raised the membrane with its fringed edges, which formed a cloak for the creature. There, between the folded plaits, I saw a loose pearl, whose size equaled that of a cocoanut. Its globular shape, perfect clearness, and admirable luster made it altogether a jewel of inestimable value. Carried away by my curiosity I stretched out my hand to seize it, weigh it, and touch it; but the captain stopped me, made a sign of refusal, and quickly withdrew his dagger, and the two shells closed suddenly. I then understood Captain Nemo’s intention. In leaving this pearl hidden in the mantle of the tridacne, he was allowing it to grow slowly. Each year the secretions of the mollusk would add new concentric circles. I estimated its value at £500,000 at least.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "35",
+   1047
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "tridacne",
+  "dagger",
+  "value",
+  "pearl"
+ ],
+ "spans": [
+  [
+   0,
+   160
+  ],
+  [
+   160,
+   376
+  ],
+  [
+   376,
+   470
+  ],
+  [
+   470,
+   579
+  ],
+  [
+   579,
+   790
+  ],
+  [
+   790,
+   834
+  ],
+  [
+   834,
+   929
+  ],
+  [
+   929,
+   1003
+  ],
+  [
+   1003,
+   1047
+  ]
+ ],
+ "center": [
+  0,
+  160
+ ],
+ "quote": "Captain Nemo was evidently acquainted with the existence of this bivalve, and seemed to have a particular motive in verifying the actual state of this tridacne.",
+ "contrast": " Carried away by my curiosity I stretched out my hand to seize it, weigh it, and touch it; but the captain stopped me, made a sign of refusal, and quickly withdrew his dagger, and the two shells closed suddenly.",
+ "previous": 0.7936203479766846,
+ "link": 2172,
+ "similarity": 0.7764,
+ "note": "延续上段，线索「but」。跨章 2172，共词 pearl, touch, evidently, perfect。",
+ "ask": "结合「tridacne」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明尼莫船长清楚这种双壳贝的存在，暗示他并非偶然发现，而是有预谋地接近。他主动阻止贝壳闭合、揭开膜衣，暴露珍珠，说明他对珍珠的生长机制了如指掌。此行为与后文他阻止主角触碰珍珠、并解释珍珠年复一年增值的意图直接关联。未解问题：他为何如此熟悉这种贝类？是否曾研究过？原文未交代其知识来源。",
+ "anchor": "Captain Nemo was evidently acquainted with the existence of this bival",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 352,
+  "total_tokens": 453,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

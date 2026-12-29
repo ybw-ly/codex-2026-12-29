@@ -1,0 +1,52 @@
+{
+ "id": 1396,
+ "text": "I certainly thought that Captain Nemo, arrived at this point, would back out again; but I was mistaken, for he did no such thing, much to my surprise.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "19",
+   150
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "surprise",
+  "mistaken",
+  "arrived",
+  "thing"
+ ],
+ "spans": [
+  [
+   0,
+   150
+  ]
+ ],
+ "center": [
+  0,
+  150
+ ],
+ "quote": "I certainly thought that Captain Nemo, arrived at this point, would back out again; but I was mistaken, for he did no such thing, much to my surprise.",
+ "contrast": "",
+ "previous": 0.3991661071777344,
+ "link": 785,
+ "similarity": 0.7913,
+ "note": "邻段对照，线索「but」。跨章 785，共词 nemo。",
+ "ask": "结合「surprise」，动机来自自述还是旁观推断？",
+ "interpretation": "作者明确表达自己原先确信尼莫船长在当前情境下会退缩，但实际并未如此，令作者惊讶。该短语强调作者主观预期与现实的冲突，凸显尼莫船长行为的不可预测性。未解决的问题是：作者为何如此笃定尼莫会退缩？是否基于此前行为模式或环境压力？",
+ "anchor": "I certainly thought that Captain Nemo, arrived at this point, would ba",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 77,
+  "prompt_tokens": 150,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "codec_type": "video",
+      "duration": "24.000000",
+      "nb_frames": "384"
+    },
+    {
+      "codec_type": "audio",
+      "duration": "24.000000",
+      "nb_frames": "376"
+    },
+    {
+      "codec_type": "subtitle",
+      "duration": "23.480000",
+      "nb_frames": "17"
+    }
+  ],
+  "cuts": [
+    237,
+    117,
+    42,
+    68,
+    146
+  ],
+  "captionCount": 13,
+  "sumError": 0.0,
+  "sha": "7e27a517df7a068076a9c9f816f4883e75474ab24980e278be397e45ae740bdb"
+}

@@ -1,0 +1,72 @@
+{
+ "id": 295,
+ "text": "I passed the bridge of Pélissier, where the ravine, which the river forms, opened before me, and I began to ascend the mountain that overhangs it. Soon after I entered the valley of Chamounix. This valley is more wonderful and sublime, but not so beautiful and picturesque, as that of Servox, through which I had just passed. The high and snowy mountains were its immediate boundaries; but I saw no more ruined castles and fertile fields. Immense glaciers approached the road; I heard the rumbling thunder of the falling avalanche, and marked the smoke of its passage. Mont Blanc, the supreme and magnificent Mont Blanc, raised itself from the surrounding aiguilles, and its tremendous dome overlooked the valley.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "15",
+   713
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "valley",
+  "blanc",
+  "mont",
+  "overhangs"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   192
+  ],
+  [
+   192,
+   325
+  ],
+  [
+   325,
+   438
+  ],
+  [
+   438,
+   568
+  ],
+  [
+   568,
+   713
+  ]
+ ],
+ "center": [
+  0,
+  146
+ ],
+ "quote": "I passed the bridge of Pélissier, where the ravine, which the river forms, opened before me, and I began to ascend the mountain that overhangs it.",
+ "contrast": " This valley is more wonderful and sublime, but not so beautiful and picturesque, as that of Servox, through which I had just passed.",
+ "previous": 0.8049044609069824,
+ "link": 303,
+ "similarity": 0.7708,
+ "note": "延续上段，线索「but」。跨章 303，共词 blanc, mont, surrounding, river。",
+ "ask": "结合「valley」，观察者看不到什么？",
+ "interpretation": "作者经过佩利西耶桥，眼前是河流冲刷形成的峡谷，随即开始攀爬悬于峡谷之上的山体。此句明示地理过渡：从河谷进入山地，为后文进入尚蒙尼谷铺垫。短语“which the river forms”点明峡谷由河流塑造，暗示地貌动态性。但未说明作者为何选择此桥为转折点，亦未解释“ravine”与“mountain”空间关系的视觉逻辑。",
+ "anchor": "I passed the bridge of Pélissier, where the ravine, which the river fo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 270,
+  "total_tokens": 375,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

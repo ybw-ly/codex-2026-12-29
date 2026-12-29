@@ -1,0 +1,84 @@
+{
+ "id": 176,
+ "text": "“My dearest Cousin,—You have been ill, very ill, and even the constant letters of dear kind Henry are not sufficient to reassure me on your account. You are forbidden to write—to hold a pen; yet one word from you, dear Victor, is necessary to calm our apprehensions. For a long time I have thought that each post would bring this line, and my persuasions have restrained my uncle from undertaking a journey to Ingolstadt. I have prevented his encountering the inconveniences and perhaps dangers of so long a journey; yet how often have I regretted not being able to perform it myself! I figure to myself that the task of attending on your sick bed has devolved on some mercenary old nurse, who could never guess your wishes, nor minister to them with the care and affection of your poor cousin. Yet that is over now: Clerval writes that indeed you are getting better. I eagerly hope that you will confirm this intelligence soon in your own handwriting.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "4",
+   952
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "cousin",
+  "reassure",
+  "apprehensions",
+  "persuasions"
+ ],
+ "spans": [
+  [
+   0,
+   148
+  ],
+  [
+   148,
+   266
+  ],
+  [
+   266,
+   421
+  ],
+  [
+   421,
+   584
+  ],
+  [
+   584,
+   794
+  ],
+  [
+   794,
+   867
+  ],
+  [
+   867,
+   952
+  ]
+ ],
+ "center": [
+  0,
+  148
+ ],
+ "quote": "“My dearest Cousin,—You have been ill, very ill, and even the constant letters of dear kind Henry are not sufficient to reassure me on your account.",
+ "contrast": " You are forbidden to write—to hold a pen; yet one word from you, dear Victor, is necessary to calm our apprehensions.",
+ "previous": 0.673176109790802,
+ "link": 647,
+ "similarity": 0.7873,
+ "note": "延续上段，线索「yet」。跨章 647，共词 cousin, uncle, dear, poor。",
+ "ask": "结合「cousin」，答复改变了先前哪项要求？",
+ "interpretation": "这段文字开篇即以“我的最亲爱的表亲”建立亲密关系，随后强调“你病得很重”，并指出“即使亨利频繁来信也难以安抚我”，凸显作者对表兄病情的深切忧虑。短语“even the constant”意为“即使如此持续不断”，与“亨利的信”形成对比，暗示仅靠书信无法缓解焦虑，强化了“必须收到你亲笔字”的迫切性。明示的是情感依赖与通信障碍；猜测的是作者是否因恐惧而过度担忧。未解决的问题：为何作者如此依赖“亲笔字”而非其他形式的确认？",
+ "anchor": "“My dearest Cousin,—You have been ill, very ill, and even the constant",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 135,
+  "prompt_tokens": 318,
+  "total_tokens": 453,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的最亲爱的表亲",
+  "你病得很重",
+  "即使亨利频繁来信也难以安抚我",
+  "即使如此持续不断",
+  "亨利的信",
+  "必须收到你亲笔字",
+  "亲笔字"
+ ]
+}

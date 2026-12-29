@@ -1,0 +1,62 @@
+{
+ "id": 224,
+ "text": "Ned Land went to his post. The fires were increased, the screw revolved forty-three times a minute, and the steam poured out of the valves. We heaved the log, and calculated that the Abraham Lincoln was going at the rate of 18½ miles an hour.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "49",
+   242
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "poured",
+  "heaved",
+  "calculated",
+  "minute"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   139
+  ],
+  [
+   139,
+   242
+  ]
+ ],
+ "center": [
+  139,
+  242
+ ],
+ "quote": " We heaved the log, and calculated that the Abraham Lincoln was going at the rate of 18½ miles an hour.",
+ "contrast": " The fires were increased, the screw revolved forty-three times a minute, and the steam poured out of the valves.",
+ "previous": 0.5477590560913086,
+ "link": 1647,
+ "similarity": 0.7443,
+ "note": "邻段对照。跨章 1647，共词 rate, hour, going, miles。",
+ "ask": "结合「poured」，行动改变了谁的处境？",
+ "interpretation": "“我们抛掷了测速浮标并计算出‘亚伯拉罕·林肯号’航速为18½英里每小时”这一句，说明船员通过抛掷浮标并观察其漂移距离与时间，结合已知水流速度，推算出船的实际航速。此操作依赖于浮标与船体的相对运动，以及对水流的校正。但原文未说明如何校正水流影响，也未提及浮标是否已校准或测量环境是否稳定，这些细节尚待确认。",
+ "anchor": "We heaved the log, and calculated that the Abraham Lincoln was going a",
+ "offset": 140,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 173,
+  "total_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们抛掷了测速浮标并计算出‘亚伯拉罕·林肯号"
+ ]
+}

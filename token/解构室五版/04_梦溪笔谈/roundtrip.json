@@ -1,0 +1,21 @@
+{
+  "domain": "04_梦溪笔谈",
+  "project": "p813eef9f5c454860",
+  "node": "n3e285220af0e400b",
+  "rev": 4,
+  "trial": "解构室 · 04_梦溪笔谈",
+  "card": "item:371316386036f885662f3a6ad5e00919",
+  "asset": "made:d9eb9ac9d0cd40e5410b603570884b49",
+  "sha": "777769a6d03b9a96215f8bd2050c9cbe0a3515be48663f6c5cab96ca5a5e1fc0",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

@@ -1,0 +1,84 @@
+{
+ "id": 1162,
+ "text": "About two o’clock, I was in the drawing-room, busied in arranging my notes, when the captain opened the door and appeared. I bowed. He made a slight inclination in return, without speaking. I resumed my work, hoping that he would perhaps give me some explanation of the events of the preceding night. He made none. I looked at him. He seemed fatigued; his heavy eyes had not been refreshed by sleep; his face looked very sorrowful. He walked to and fro, sat down and got up again, took up a chance book, put it down, consulted his instruments without taking his habitual notes, and seemed restless and uneasy. At last he came up to me, and said:",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "10",
+   645
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "notes",
+  "arranging",
+  "fatigued",
+  "refreshed"
+ ],
+ "spans": [
+  [
+   0,
+   122
+  ],
+  [
+   122,
+   131
+  ],
+  [
+   131,
+   189
+  ],
+  [
+   189,
+   300
+  ],
+  [
+   300,
+   314
+  ],
+  [
+   314,
+   331
+  ],
+  [
+   331,
+   431
+  ],
+  [
+   431,
+   609
+  ],
+  [
+   609,
+   645
+  ]
+ ],
+ "center": [
+  0,
+  122
+ ],
+ "quote": "About two o’clock, I was in the drawing-room, busied in arranging my notes, when the captain opened the door and appeared.",
+ "contrast": " He made a slight inclination in return, without speaking.",
+ "previous": 0.5720247626304626,
+ "link": 2254,
+ "similarity": 0.831,
+ "note": "邻段对照。跨章 2254，共词 door, work, opened, room。",
+ "ask": "结合「notes」，行动改变了谁的处境？",
+ "interpretation": "约两点时，我正身处客厅整理笔记，此时船长推门而入。我致意，他仅以轻微点头回应，未言一语。我继续工作，期待他解释前夜之事，但他始终沉默。他神情疲惫、眼圈发黑、面带哀愁，来回踱步、坐立不安，翻书、查看仪器却未记笔记，显出焦躁。此段明示我与船长的互动及他的异常状态，暗示其心理负担。但未说明他为何沉默，亦未解释前夜事件如何影响他此刻行为。",
+ "anchor": "About two o’clock, I was in the drawing-room, busied in arranging my n",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 127,
+  "prompt_tokens": 265,
+  "total_tokens": 392,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

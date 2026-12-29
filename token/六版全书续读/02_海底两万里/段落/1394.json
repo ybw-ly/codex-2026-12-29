@@ -1,0 +1,56 @@
+{
+ "id": 1394,
+ "text": "We passed along the Arabian coast of Mahrah and Hadramaut, for a distance of six miles, its undulating line of mountains being occasionally relieved by some ancient ruin. The 5th of February we at last entered the Gulf of Aden, a perfect funnel introduced into the neck of Bab-el-mandeb, through which the Indian waters entered the Red Sea.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "17",
+   340
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "entered",
+  "funnel",
+  "introduced",
+  "ruin"
+ ],
+ "spans": [
+  [
+   0,
+   170
+  ],
+  [
+   170,
+   340
+  ]
+ ],
+ "center": [
+  0,
+  170
+ ],
+ "quote": "We passed along the Arabian coast of Mahrah and Hadramaut, for a distance of six miles, its undulating line of mountains being occasionally relieved by some ancient ruin.",
+ "contrast": " The 5th of February we at last entered the Gulf of Aden, a perfect funnel introduced into the neck of Bab-el-mandeb, through which the Indian waters entered the Red Sea.",
+ "previous": 0.6175966858863831,
+ "link": 2161,
+ "similarity": 0.6699,
+ "note": "邻段对照。跨章 2161，共词 mountains, distance, coast, miles。",
+ "ask": "结合「entered」，转变之前的必要条件是什么？",
+ "interpretation": "作者描述了沿马赫拉与哈德拉毛阿拉伯海岸行进六英里，地形起伏，偶见古迹。此短语明确指出地理路径与距离，暗示行进的连续性与地貌特征。古迹的出现与“undulating line of mountains”形成视觉对照，强化地域历史感。但未说明为何选择此段海岸行进，亦未解释古迹是否具功能性或象征性，其历史价值与当前状态仍存疑。",
+ "anchor": "We passed along the Arabian coast of Mahrah and Hadramaut, for a dista",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 193,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

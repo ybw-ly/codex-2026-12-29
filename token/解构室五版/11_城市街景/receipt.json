@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "4dab9b49548029dc6e4c3d1958cd4a5323afacd9b5e1b59c5bce14fc841d92ef",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 384,
+        "height": 384,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 11_城市街景",
+    "id": "made:650c6e8ca9117ad91c01a93f52f45bdd",
+    "version": "9578994e40af9a17"
+  },
+  "output": "forward.png",
+  "sha": "3a296dddace96cfc9fe433b35d0f690a82a58ee8f77fb1e4dafe5d9b85c85e7e"
+}

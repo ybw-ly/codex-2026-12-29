@@ -1,0 +1,62 @@
+{
+ "id": 1253,
+ "text": "ON THE 28TH OF February, when at noon the Nautilus came to the surface of the sea, in 9° 4’ north latitude, there was land in sight about eight miles to westward. The first thing I noticed was a range of mountains about two thousand feet high, the shapes of which were most capricious. On taking the bearings, I knew that we were nearing the island of Ceylon, the pearl which hangs from the lobe of the Indian Peninsula.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "3",
+   420
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "westward",
+  "hangs",
+  "range",
+  "shapes"
+ ],
+ "spans": [
+  [
+   0,
+   162
+  ],
+  [
+   162,
+   285
+  ],
+  [
+   285,
+   420
+  ]
+ ],
+ "center": [
+  0,
+  162
+ ],
+ "quote": "ON THE 28TH OF February, when at noon the Nautilus came to the surface of the sea, in 9° 4’ north latitude, there was land in sight about eight miles to westward.",
+ "contrast": " On taking the bearings, I knew that we were nearing the island of Ceylon, the pearl which hangs from the lobe of the Indian Peninsula.",
+ "previous": 0.4809296429157257,
+ "link": 797,
+ "similarity": 0.7857,
+ "note": "邻段对照。跨章 797，共词 mountains, february, latitude, came。",
+ "ask": "结合「westward」，观察者看不到什么？",
+ "interpretation": "二月二十八日中午，鹦鹉螺号浮出海面，此时位于北纬九度四分，西八海里处可见陆地。此句明示时间、事件与位置，为后续观察山峦与确认接近锡兰岛提供时空锚点。浮出海面暗示此前潜行，与后文“山形奇诡”形成视觉转折。未解决的问题：为何选择正午浮出？是否与观测或导航有关？",
+ "anchor": "ON THE 28TH OF February, when at noon the Nautilus came to the surface",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 221,
+  "total_tokens": 322,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "山形奇诡"
+ ]
+}

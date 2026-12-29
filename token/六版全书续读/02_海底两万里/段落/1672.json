@@ -1,0 +1,56 @@
+{
+ "id": 1672,
+ "text": "There, beneath the rocky and volcanic bottom, lay outspread a living flora of sponges and reddish cydippes, which emitted a slight phosphorescent light, commonly known by the name of sea-cucumbers; and walking comatulæ more than a yard long, the purple of which completely colored the water around.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "31",
+   298
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "rocky",
+  "emitted",
+  "commonly",
+  "purple"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   298
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "There, beneath the rocky and volcanic bottom, lay outspread a living flora of sponges and reddish cydippes, which emitted a slight phosphorescent light, commonly known by the name of sea-cucumbers; and walking comatulæ more than a yard long, the",
+ "contrast": " purple of which completely colored the water around.",
+ "previous": 0.27550482749938965,
+ "link": 744,
+ "similarity": 0.7496,
+ "note": "与上段关联较弱。跨章 744，共词 phosphorescent, bottom, light。",
+ "ask": "结合「rocky」，观察者看不到什么？",
+ "interpretation": "该句描述海底火山岩底之下，铺展着活体的海绵与红色的 cydippes，它们发出微弱磷光。短语“There, beneath the rocky and volcanic bottom”明示地点在火山岩底之下，与后文“lay outspread”形成空间关系，强调生物群落分布之广。但未说明为何此处生物发光，亦未解释火山岩底是否影响其生存，此为原文未解决之具体问题。",
+ "anchor": "There, beneath the rocky and volcanic bottom, lay outspread a living f",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 185,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

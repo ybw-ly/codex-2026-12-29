@@ -1,0 +1,92 @@
+{
+ "id": 43,
+ "text": "The industrial and commercial papers treated the question chiefly from this point of view. The Shipping and Mercantile Gazette, the Lloyds’ List, the Packet-Boat and the Maritime and Colonial Review, all papers devoted to insurance companies which threatened to raise their rates of premium, were unanimous on this point. Public opinion had been pronounced. The United States was the first in the field; and in New York they made preparations for an expedition destined to pursue this narwhal. A frigate of great speed, the Abraham Lincoln, was put in commission, as soon as possible. The arsenals were opened to Commander Farragut, who hastened the arming of his frigate; but, as it always happens, the moment it was decided to pursue the monster, the monster did not appear. For two months no one heard it spoken of. No ship met with it. It seemed as if this unicorn knew of the plots weaving around it. It had been so much talked of, even through the Atlantic cable, that jesters pretended that this slender fly had stopped a telegram on its passage, and was making the most of it.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "19",
+   1084
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "papers",
+  "pursue",
+  "monster",
+  "review"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   321
+  ],
+  [
+   321,
+   357
+  ],
+  [
+   357,
+   493
+  ],
+  [
+   493,
+   584
+  ],
+  [
+   584,
+   776
+  ],
+  [
+   776,
+   818
+  ],
+  [
+   818,
+   839
+  ],
+  [
+   839,
+   905
+  ],
+  [
+   905,
+   1084
+  ]
+ ],
+ "center": [
+  905,
+  1084
+ ],
+ "quote": " It had been so much talked of, even through the Atlantic cable, that jesters pretended that this slender fly had stopped a telegram on its passage, and was making the most of it.",
+ "contrast": " The arsenals were opened to Commander Farragut, who hastened the arming of his frigate; but, as it always happens, the moment it was decided to pursue the monster, the monster did not appear.",
+ "previous": 0.6203579902648926,
+ "link": 2319,
+ "similarity": 0.7872,
+ "note": "邻段对照，线索「but」。跨章 2319，共词 monster, pretended, united, farragut。",
+ "ask": "结合「papers」，行动改变了谁的处境？",
+ "interpretation": "该短语表明，这只“独角鲸”（即鲸鱼）因被过度热议，其名声甚至通过大西洋电报线传播，连玩笑都调侃它能阻断电报。这暗示公众对鲸鱼的狂热已超越现实，形成一种文化现象。电报线的提及强化了信息传播速度之快，但未解释为何鲸鱼未被实际发现，也未说明“玩笑”是否真实存在。原文未解决：为何鲸鱼在被追捕前突然消失，且“玩笑”是否反映当时社会心理。",
+ "anchor": "It had been so much talked of, even through the Atlantic cable, that j",
+ "offset": 906,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 347,
+  "total_tokens": 467,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "独角鲸",
+  "玩笑",
+  "玩笑"
+ ]
+}

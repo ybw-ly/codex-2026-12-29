@@ -1,0 +1,72 @@
+{
+ "id": 416,
+ "text": "After some moments of silence, which not one of us dreamed of breaking, “Gentlemen,” said he, in a calm and penetrating voice, “I speak French, English, German, and Latin equally well. I could, therefore, have answered you at our first interview, but I wished to know you first, then to reflect. The story told by each one, entirely agreeing in the main points, convinced me of your identity. I know now that chance has brought before me M. Pierre Aronnax, Professor of Natural History at the Museum of Paris, intrusted with a scientific mission abroad; Conseil, his servant; and Ned Land, of Canadian origin, harpooner on board the frigate Abraham Lincoln of the navy of the United States of America.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "6",
+   702
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "interview",
+  "intrusted",
+  "mission",
+  "abroad"
+ ],
+ "spans": [
+  [
+   0,
+   184
+  ],
+  [
+   184,
+   295
+  ],
+  [
+   295,
+   392
+  ],
+  [
+   392,
+   440
+  ],
+  [
+   440,
+   685
+  ],
+  [
+   685,
+   702
+  ]
+ ],
+ "center": [
+  0,
+  184
+ ],
+ "quote": "After some moments of silence, which not one of us dreamed of breaking, “Gentlemen,” said he, in a calm and penetrating voice, “I speak French, English, German, and Latin equally well.",
+ "contrast": " I could, therefore, have answered you at our first interview, but I wished to know you first, then to reflect.",
+ "previous": 0.6210159659385681,
+ "link": 2319,
+ "similarity": 0.7276,
+ "note": "邻段对照，线索「therefore」。跨章 2319，共词 identity, united, abraham, lincoln。",
+ "ask": "结合「interview」，答复改变了先前哪项要求？",
+ "interpretation": "沉默持续片刻，无人愿打破，暗示三人对发言者话语的敬畏或心理戒备。此短语为场景铺垫，强调氛围的凝重与人物的克制。发言者随后自我介绍并确认身份，说明沉默是其掌控局面的前奏，也反映三人尚未完全信任对方。但原文未解释为何沉默如此持久，也未说明发言者如何在沉默中获得权威感。",
+ "anchor": "After some moments of silence, which not one of us dreamed of breaking",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 271,
+  "total_tokens": 360,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

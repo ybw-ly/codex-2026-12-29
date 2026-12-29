@@ -1,0 +1,56 @@
+{
+ "id": 421,
+ "text": "“ ‘By your language, stranger, I suppose you are my countryman;—are you French?’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "22",
+   80
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "countryman",
+  "suppose",
+  "french",
+  "language"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   80
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "“ ‘By your language, stranger, I suppose you are my countryman;—are you French?",
+ "contrast": "’",
+ "previous": 0.40324530005455017,
+ "link": 362,
+ "similarity": 0.6432,
+ "note": "邻段对照。跨章 362，共词 language, stranger。",
+ "ask": "结合「countryman」，答复改变了先前哪项要求？",
+ "interpretation": "说话者通过对方的语言推断其国籍，暗示语言是判断身份的依据。此句结构含双重疑问，先假设对方是本国同乡，再确认是否为法国人，体现对话者对语言特征的敏感与身份认同的试探。但未说明说话者自身国籍，也未解释为何仅凭语言就认定对方为“countryman”，此推断逻辑尚存未解之疑。",
+ "anchor": "“ ‘By your language, stranger, I suppose you are my countryman;—are yo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 141,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

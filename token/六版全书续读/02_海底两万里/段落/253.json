@@ -1,0 +1,64 @@
+{
+ "id": 253,
+ "text": "At this moment, leaning on the forecastle bulwark, I saw below me Ned Land grappling the martingale in one hand, brandishing his terrible harpoon in the other, scarcely twenty feet from the motionless animal. Suddenly his arm straightened, and the harpoon was thrown; I heard the sonorous stroke of the weapon, which seemed to have struck a hard body. The electric light went out suddenly, and two enormous waterspouts broke over the bridge of the frigate, rushing like a torrent from stem to stern, overthrowing men, and breaking the lashing of the spars. A fearful shock followed, and, thrown over the rail without having time to stop myself, I fell into the sea.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "78",
+   665
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "thrown",
+  "harpoon",
+  "waterspouts",
+  "lashing"
+ ],
+ "spans": [
+  [
+   0,
+   208
+  ],
+  [
+   208,
+   351
+  ],
+  [
+   351,
+   556
+  ],
+  [
+   556,
+   665
+  ]
+ ],
+ "center": [
+  0,
+  208
+ ],
+ "quote": "At this moment, leaning on the forecastle bulwark, I saw below me Ned Land grappling the martingale in one hand, brandishing his terrible harpoon in the other, scarcely twenty feet from the motionless animal.",
+ "contrast": " A fearful shock followed, and, thrown over the rail without having time to stop myself, I fell into the sea.",
+ "previous": 0.6567701101303101,
+ "link": 1358,
+ "similarity": 0.8232,
+ "note": "邻段对照。跨章 1358，共词 harpoon, fell, enormous, struck。",
+ "ask": "结合「thrown」，转变之前的必要条件是什么？",
+ "interpretation": "此时，我倚靠在艏楼栏杆上，俯视下方，尼德·兰正紧握着套索，另一只手挥舞着致命的鱼叉，距离那静止的巨兽仅二十英尺。这一视角设定使读者与观察者同步，强化了紧张感。尼德的动作是主动攻击的起点，而“below me”暗示观察者居高临下，赋予其权威性。但为何作者选择此特定位置？是否为预示后续坠海？原文未解释观察者为何未被冲击波影响。",
+ "anchor": "At this moment, leaning on the forecastle bulwark, I saw below me Ned ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 267,
+  "total_tokens": 388,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

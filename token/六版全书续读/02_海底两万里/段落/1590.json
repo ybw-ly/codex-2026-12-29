@@ -1,0 +1,84 @@
+{
+ "id": 1590,
+ "text": "Another inhabitant of these seas drew my attention, and led my mind back to recollections of antiquity. It was the remora, that fastens on to the shark’s belly. This little fish, according to the ancients, hooking on to the ship’s bottom, could stop its movements; and one of them, by keeping back Antony’s ship during the battle of Actium, helped Augustus to gain the victory. On how little hangs the destiny of nations! I observed some fine anthiæ, which belong to the order of lutjans, a fish held sacred by the Greeks, who attributed to them the power of hunting the marine monsters from waters they frequented. Their name signifies flower, and they justify their appellation by their shaded colors, their shades comprising the whole gamut of reds, from the paleness of the rose to the brightness of the ruby, and the fugitive tints that clouded their dorsal fin. My eyes could not leave these wonders of the sea, when they were suddenly struck by an unexpected apparition.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "59",
+   977
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "remora",
+  "victory",
+  "hangs",
+  "sacred"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ],
+  [
+   103,
+   160
+  ],
+  [
+   160,
+   377
+  ],
+  [
+   377,
+   421
+  ],
+  [
+   421,
+   615
+  ],
+  [
+   615,
+   860
+  ],
+  [
+   860,
+   867
+  ],
+  [
+   867,
+   977
+  ]
+ ],
+ "center": [
+  103,
+  160
+ ],
+ "quote": " It was the remora, that fastens on to the shark’s belly.",
+ "contrast": "Another inhabitant of these seas drew my attention, and led my mind back to recollections of antiquity.",
+ "previous": 0.7053006291389465,
+ "link": 2172,
+ "similarity": 0.7964,
+ "note": "延续上段。跨章 2172，共词 back, fish, drew, attention。",
+ "ask": "结合「remora」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“吸盘鱼”（remora）附着于鲨鱼腹部的生理特征，与后文古希腊传说中其“钩住船底”形成类比，暗示其行为具有历史象征意义。作者通过“fastens on to the shark’s belly”强调其物理附着机制，为后文“影响战局”的隐喻铺垫。但原文未解释该机制如何在自然中实现，亦未说明为何鲨鱼不排斥此附着，此为未解之点。",
+ "anchor": "It was the remora, that fastens on to the shark’s belly.",
+ "offset": 104,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 332,
+  "total_tokens": 445,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "吸盘鱼",
+  "钩住船底",
+  "影响战局"
+ ]
+}

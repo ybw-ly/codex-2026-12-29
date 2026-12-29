@@ -1,0 +1,21 @@
+{
+  "source": "edit.json",
+  "source_sha": "89b911466406fe3a32ff4b6bcf547894453805bd28ceeeeb1ae85c401c858a10",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 15_软件教程",
+    "id": "made:e35215a953a3294d8fd7ebb1bd394ba7",
+    "version": "fe8deffd5378abef"
+  },
+  "output": "forward.txt",
+  "sha": "d155bd14ff63c3cb75afe785fcb02a4c58ffab2c0a9af2ad85b0836c01a412f2"
+}

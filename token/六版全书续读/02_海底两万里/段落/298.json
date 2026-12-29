@@ -1,0 +1,56 @@
+{
+ "id": 298,
+ "text": "It is certain that I soon came to, thanks to the vigorous rubbings that I received. I half opened my eyes.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "46",
+   106
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "vigorous",
+  "rubbings",
+  "thanks",
+  "received"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   106
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "It is certain that I soon came to, thanks to the vigorous rubbings that I received.",
+ "contrast": " I half opened my eyes.",
+ "previous": 0.6102054715156555,
+ "link": 2370,
+ "similarity": 0.6737,
+ "note": "邻段对照。跨章 2370，共词 eyes。",
+ "ask": "结合「vigorous」，行动改变了谁的处境？",
+ "interpretation": "该句明示作者因剧烈摩擦而迅速恢复意识，强调“vigorous rubbings”是恢复的关键原因。短语“It is certain that”表明作者确信此因果关系，暗示其意识恢复过程明确可溯。但原文未说明摩擦者身份或摩擦目的，亦未解释为何“vigorous”能有效唤醒，这些细节尚待补充。",
+ "anchor": "It is certain that I soon came to, thanks to the vigorous rubbings tha",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 143,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

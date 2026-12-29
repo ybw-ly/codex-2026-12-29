@@ -1,0 +1,29 @@
+[
+  {
+    "vertices": 20122,
+    "triangles": 27777,
+    "materials": 3,
+    "bodies": 28,
+    "springs": 25,
+    "morphs": 19,
+    "adjustedNormals": 1654
+  },
+  {
+    "vertices": 13755,
+    "triangles": 18878,
+    "materials": 3,
+    "bodies": 28,
+    "springs": 25,
+    "morphs": 19,
+    "adjustedNormals": 1654
+  },
+  {
+    "vertices": 8992,
+    "triangles": 13007,
+    "materials": 3,
+    "bodies": 28,
+    "springs": 25,
+    "morphs": 19,
+    "adjustedNormals": 1654
+  }
+]

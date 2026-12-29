@@ -1,0 +1,54 @@
+{
+ "id": 1532,
+ "text": "In less than twenty minutes, the Nautilus, carried along by the torrent, had passed through the Isthmus of Suez.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "70",
+   112
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "torrent",
+  "isthmus",
+  "suez",
+  "along"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "In less than twenty minutes, the Nautilus, carried along by the torrent, had passed through the Isthmus of Suez.",
+ "contrast": "",
+ "previous": 0.5737142562866211,
+ "link": 1398,
+ "similarity": 0.7659,
+ "note": "邻段对照。跨章 1398，共词 suez, twenty, nautilus。",
+ "ask": "结合「torrent」，行动改变了谁的处境？",
+ "interpretation": "在不到二十分钟内，鹦鹉螺号被激流裹挟，穿越了苏伊士运河。此句明示了航行速度之快与自然力量之强，强调“被激流推动”是其快速移动的直接原因。未解决的问题是：为何激流能如此迅速地推动这艘潜艇穿越狭窄的苏伊士运河？原文未说明水流强度或潜艇是否主动调整航向。",
+ "anchor": "In less than twenty minutes, the Nautilus, carried along by the torren",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 143,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被激流推动"
+ ]
+}

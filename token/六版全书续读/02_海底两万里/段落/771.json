@@ -1,0 +1,60 @@
+{
+ "id": 771,
+ "text": "I had remained some steps behind, when I presently saw Captain Nemo coming hurriedly toward me. With his strong hand he bent me to the ground, his companion doing the same to Conseil. At first I knew not what to think of this sudden attack, but I was soon reassured by seeing the captain lie down beside me, and remain immovable.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "23",
+   329
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "presently",
+  "hurriedly",
+  "beside",
+  "reassured"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   183
+  ],
+  [
+   183,
+   329
+  ]
+ ],
+ "center": [
+  183,
+  329
+ ],
+ "quote": " At first I knew not what to think of this sudden attack, but I was soon reassured by seeing the captain lie down beside me, and remain immovable.",
+ "contrast": "I had remained some steps behind, when I presently saw Captain Nemo coming hurriedly toward me.",
+ "previous": 0.6391700506210327,
+ "link": 1338,
+ "similarity": 0.8003,
+ "note": "邻段对照，线索「but」。跨章 1338，共词 hand, nemo。",
+ "ask": "结合「presently」，动机来自自述还是旁观推断？",
+ "interpretation": "我起初对这突如其来的袭击感到困惑，但很快因船长躺在我身旁不动而安心。此处“sudden attack”指船长与同伴强行按倒我与康塞尔的动作，但“reassured”暗示我误判了危险性，因船长躺下后未继续攻击。原文未解释为何船长突然躺下，是否为某种仪式或控制手段，亦未说明我为何迅速改变判断。",
+ "anchor": "At first I knew not what to think of this sudden attack, but I was soo",
+ "offset": 184,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 190,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

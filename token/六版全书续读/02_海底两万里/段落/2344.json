@@ -1,0 +1,68 @@
+{
+ "id": 2344,
+ "text": "The vessel was within two miles of us. It was ever nearing that phosphorescent light which showed the presence of the Nautilus. I could see its green and red lights, and its white lantern hanging from the large mizzenmast. An indistinct vibration quivered through its rigging, showing that the furnaces were heated to the uttermost. Sheaves of sparks and red ashes flew from the funnels, shining in the atmosphere like stars.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "47",
+   425
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "quivered",
+  "heated",
+  "sheaves",
+  "indistinct"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   127
+  ],
+  [
+   127,
+   222
+  ],
+  [
+   222,
+   332
+  ],
+  [
+   332,
+   425
+  ]
+ ],
+ "center": [
+  38,
+  127
+ ],
+ "quote": " It was ever nearing that phosphorescent light which showed the presence of the Nautilus.",
+ "contrast": " Sheaves of sparks and red ashes flew from the funnels, shining in the atmosphere like stars.",
+ "previous": 0.7236098647117615,
+ "link": 1117,
+ "similarity": 0.7946,
+ "note": "延续上段。跨章 1117，共词 phosphorescent, white, vessel, light。",
+ "ask": "结合「quivered」，观察者看不到什么？",
+ "interpretation": "该船正持续逼近那片磷光，此光揭示了鹦鹉螺号的存在。磷光作为视觉标记，暗示船体附近有生物或化学反应，但文中未说明其来源或是否人为制造。此光与船体灯光（绿红白）形成视觉对比，强化了船体的可辨识性。然而，原文未解释为何磷光会随船移动，亦未说明其与鹦鹉螺号动力系统的关系。",
+ "anchor": "It was ever nearing that phosphorescent light which showed the presenc",
+ "offset": 39,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 207,
+  "total_tokens": 306,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

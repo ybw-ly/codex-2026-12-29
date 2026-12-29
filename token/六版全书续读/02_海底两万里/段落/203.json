@@ -1,0 +1,62 @@
+{
+ "id": 203,
+ "text": "Toward two o’clock in the morning, the burning light reappeared, not less intense, about five miles to windward of the Abraham Lincoln. Notwithstanding the distance, and the noise of the wind and sea, one heard distinctly the loud strokes of the animal’s tail, and even its panting breath. It seemed that, at the moment that the enormous narwhal had come to take breath at the surface of the water, the air was ingulfed in its lungs, like the steam in the vast cylinders of a machine of two thousand horsepower.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "28",
+   511
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "breath",
+  "ingulfed",
+  "horsepower",
+  "panting"
+ ],
+ "spans": [
+  [
+   0,
+   135
+  ],
+  [
+   135,
+   289
+  ],
+  [
+   289,
+   511
+  ]
+ ],
+ "center": [
+  0,
+  135
+ ],
+ "quote": "Toward two o’clock in the morning, the burning light reappeared, not less intense, about five miles to windward of the Abraham Lincoln.",
+ "contrast": " It seemed that, at the moment that the enormous narwhal had come to take breath at the surface of the water, the air was ingulfed in its lungs, like the steam in the vast cylinders of a machine of two thousand horsepower.",
+ "previous": 0.2786376178264618,
+ "link": 1976,
+ "similarity": 0.7339,
+ "note": "与上段关联较弱。跨章 1976，共词 thousand, morning, take, five。",
+ "ask": "结合「breath」，观察者看不到什么？",
+ "interpretation": "凌晨两点左右，那燃烧的光再次出现，强度未减，位于亚伯拉罕·林肯号船五英里上风处。尽管距离远且风浪喧嚣，仍能清晰听见鲸鱼尾击水声与喘息。作者用“如两干马力机器的蒸汽”比喻鲸鱼吸气时空气被吸入肺部，强化其巨体与力量感。未解问题：为何光在鲸鱼呼吸时重现？是否与呼吸动作相关？",
+ "anchor": "Toward two o’clock in the morning, the burning light reappeared, not l",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 232,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "如两干马力机器的蒸汽"
+ ]
+}

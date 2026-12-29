@@ -1,0 +1,104 @@
+{
+ "id": 1048,
+ "text": "Conseil was in earnest, but I was not of his opinion. However, the situation had changed some minutes before, and we had not perceived. A score of canoes surrounded the Nautilus. These canoes, scooped out of the trunk of a tree, long, narrow, well adapted for speed, were balanced by means of a long bamboo pole, which floated on the water. They were managed by skillful, half-naked paddlers, and I watched their advance with some uneasiness. It was evident that these Papuans had already had dealings with the Europeans, and knew their ships. But this long iron cylinder anchored in the bay, without masts or chimney, what could they think of it? Nothing good, for at first they kept at a respectful distance. However, seeing it motionless, by degrees they took courage, and sought to familiarize themselves with it. Now this familiarity was precisely what it was necessary to avoid. Our arms, which were noiseless, could only produce a moderate effect on the savages, who have little respect for aught but blustering things. The thunderbolt without the reverberations of thunder would frighten man but little, though the danger lies in the lightning, not in the noise.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "50",
+   1170
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "canoes",
+  "balanced",
+  "respectful",
+  "respect"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ],
+  [
+   53,
+   135
+  ],
+  [
+   135,
+   178
+  ],
+  [
+   178,
+   340
+  ],
+  [
+   340,
+   442
+  ],
+  [
+   442,
+   543
+  ],
+  [
+   543,
+   647
+  ],
+  [
+   647,
+   710
+  ],
+  [
+   710,
+   817
+  ],
+  [
+   817,
+   884
+  ],
+  [
+   884,
+   1026
+  ],
+  [
+   1026,
+   1170
+  ]
+ ],
+ "center": [
+  1026,
+  1170
+ ],
+ "quote": " The thunderbolt without the reverberations of thunder would frighten man but little, though the danger lies in the lightning, not in the noise.",
+ "contrast": "Conseil was in earnest, but I was not of his opinion.",
+ "previous": 0.5135146975517273,
+ "link": 2319,
+ "similarity": 0.8054,
+ "note": "邻段对照，线索「but」。跨章 2319，共词 themselves, distance, knew, nautilus。",
+ "ask": "结合「canoes」，转变之前的必要条件是什么？",
+ "interpretation": "该短语比喻无声的武器（如电击或无声枪械）缺乏威慑力，因原住民畏惧的是“喧嚣”而非“实质危险”。前文指出，纳维亚人（Papuans）熟悉欧洲船只，但对无烟无帆的“铁圆柱”（Nautilus）存疑，故保持距离。后文强调，若他们不惧“无声之雷”，则“闪电”（真实威胁）将无效。此比喻揭示：无声武器在原始文化中难以制造心理震慑，而真正危险在于其物理破坏力。未解问题：为何作者认为“闪电”比“雷声”更危险？是否因技术差异？",
+ "anchor": "The thunderbolt without the reverberations of thunder would frighten m",
+ "offset": 1027,
+ "usage": {
+  "completion_tokens": 148,
+  "prompt_tokens": 370,
+  "total_tokens": 518,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "喧嚣",
+  "实质危险",
+  "铁圆柱",
+  "无声之雷",
+  "闪电",
+  "闪电",
+  "雷声"
+ ]
+}

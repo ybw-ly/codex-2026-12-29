@@ -1,0 +1,43 @@
+{
+  "input": "The War of the Worlds.epub",
+  "size": 998599,
+  "subject": "114 节 · 17950 段 · 1015127 字符。展开14689，转向1170，对话1108，追问555",
+  "engine": "逐段词面线索（需核对语义） · 本机模型精读 5 个代表段",
+  "steps": [
+    {
+      "title": "第 1090 段 · 展开",
+      "why": "‘maternity, against passion of all sorts’语序突兀，若调整为‘maternity, yet against all passions’则语义更连贯，强调母性与激情的对立，原句易引发歧义。",
+      "act": "定位「maternity, against passion of all sorts; unnecessary things now, and things」。沿用上段的「against」；建议核读第 1 句，与主题词重合。把中间的细节抽去，比较起句和落点是否还能直接相连。 可在左侧改写或移动整段。",
+      "check": "对照修改前后的上下文，「things、maternity、passion」所指是否还能接上？",
+      "index": 1089
+    },
+    {
+      "title": "第 4440 段 · 展开",
+      "why": "‘hesitated upon my lips, and listened’中‘and listened’主语不明，若改为‘hesitated upon my lips, and I listened’则主谓清晰，避免歧义，增强代入感。",
+      "act": "定位「that hesitated upon my lips, and listened.」。另起一个观察点；建议核读第 1 句，与主题词重合。把中间的细节抽去，比较起句和落点是否还能直接相连。 可在左侧改写或移动整段。",
+      "check": "对照修改前后的上下文，「hesitated、lips、listened」所指是否还能接上？",
+      "index": 4439
+    },
+    {
+      "title": "第 8745 段 · 转向",
+      "why": "‘slight uneasiness’若改为‘noticeable tension’则情绪强度提升，原句轻描淡写可能削弱氛围张力，调整后更贴合‘人们大多沉默’的压抑感。",
+      "act": "定位「No doubt there was a slight uneasiness in the air, but people for the most part」。另起一个观察点；建议核读第 1 句，信号为「but」。先让步再改写预期。把转折后半句提前，观察读者会失去哪项预期。 可在左侧改写或移动整段。",
+      "check": "对照修改前后的上下文，「doubt、slight、uneasiness」所指是否还能接上？",
+      "index": 8744
+    },
+    {
+      "title": "第 13426 段 · 展开",
+      "why": "‘Dog, for I knew the landlord had a horse and dog cart’中‘dog’突兀，若改为‘a dog, for I knew the landlord had a horse and cart’则语义更准确，避免误导读者以为狗是主要交通工具。",
+      "act": "定位「Dog, for I knew the landlord had a horse and dog cart.」。另起一个观察点；建议核读第 1 句，与主题词重合。把中间的细节抽去，比较起句和落点是否还能直接相连。 可在左侧改写或移动整段。",
+      "check": "对照修改前后的上下文，「perceived、knew、landlord」所指是否还能接上？",
+      "index": 13425
+    },
+    {
+      "title": "第 16958 段 · 转向",
+      "why": "‘But—It’s not’结尾突兀，若补充‘But—It’s not what I expected’则逻辑闭环，暗示转折，原句悬而未决易令读者困惑，调整后情绪更完整。",
+      "act": "定位「after they went away I got off towards Walton across the fields.」。另起一个观察点；建议核读第 1 句，信号为「But」。先让步再改写预期。把转折后半句提前，观察读者会失去哪项预期。 可在左侧改写或移动整段。",
+      "check": "对照修改前后的上下文，「walton、fields、towards」所指是否还能接上？",
+      "index": 16957
+    }
+  ]
+}

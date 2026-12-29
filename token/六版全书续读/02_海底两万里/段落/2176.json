@@ -1,0 +1,54 @@
+{
+ "id": 2176,
+ "text": "“I will never believe that such animals exist,” said Ned.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "7",
+   57
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "exist",
+  "believe",
+  "animals",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ]
+ ],
+ "center": [
+  0,
+  57
+ ],
+ "quote": "“I will never believe that such animals exist,” said Ned.",
+ "contrast": "",
+ "previous": 0.44775381684303284,
+ "link": 220,
+ "similarity": 0.7244,
+ "note": "邻段对照。跨章 220，向量相近，未命中共词。",
+ "ask": "结合「exist」，动机来自自述还是旁观推断？",
+ "interpretation": "Ned明确表达对某种动物存在的绝对否定，语气强烈，暗示其认知框架中该物种不可能存在。此句为直接引语，凸显其个人立场，未提供任何证据或理由，仅作主观断言。该断语与后文可能的反驳或事实呈现形成潜在张力，但原文未展开任何反驳或解释，故未解决“为何Ned如此断言”的动机或依据问题。",
+ "anchor": "“I will never believe that such animals exist,” said Ned.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 124,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何Ned如此断言"
+ ]
+}

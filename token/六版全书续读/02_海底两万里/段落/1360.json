@@ -1,0 +1,52 @@
+{
+ "id": 1360,
+ "text": "But Ned Land had disentangled the captain, who, getting up without any wound, went straight to the Indian, quickly cut the cord which held him to the stone, took him in his arms, and, with a sharp blow of his heel, mounted to the surface.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "50",
+   238
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "cord",
+  "disentangled",
+  "heel",
+  "wound"
+ ],
+ "spans": [
+  [
+   0,
+   238
+  ]
+ ],
+ "center": [
+  0,
+  238
+ ],
+ "quote": "But Ned Land had disentangled the captain, who, getting up without any wound, went straight to the Indian, quickly cut the cord which held him to the stone, took him in his arms, and, with a sharp blow of his heel, mounted to the surface.",
+ "contrast": "",
+ "previous": 0.6232901215553284,
+ "link": 2320,
+ "similarity": 0.7419,
+ "note": "邻段对照，线索「But」。跨章 2320，共词 took, land。",
+ "ask": "结合「cord」，行动改变了谁的处境？",
+ "interpretation": "但内德·兰德已将船长解救出来，后者未受任何伤，立刻起身走向印第安人，迅速割断绑住对方的绳索，将其抱起，以脚跟猛力一蹬，跃至水面。此处“getting up without any”明确描述船长脱离困境后无伤的状态，与“disentangled”形成因果衔接，暗示救援成功且无损。未解决的问题：船长为何能如此迅速行动？是否因先前已备有工具或环境特殊？",
+ "anchor": "But Ned Land had disentangled the captain, who, getting up without any",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 172,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

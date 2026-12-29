@@ -1,0 +1,21 @@
+{
+  "domain": "08_场景搭建",
+  "project": "p57ddd9545fc14245",
+  "node": "nc6e19ce741304e8b",
+  "rev": 4,
+  "trial": "解构室 · 08_场景搭建",
+  "card": "item:2a8a24d125ad6f2f59cc9c59fffb700d",
+  "asset": "made:eed8b6cd924ac810ba911bd0e5fb1745",
+  "sha": "74c51cb63f823ea9dfb34599a41eae9973c88073f33320b18e6937621c1a0080",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

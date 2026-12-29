@@ -1,0 +1,59 @@
+{
+ "id": 1593,
+ "text": "“A man shipwrecked! He must be saved at any price!”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "62",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "shipwrecked",
+  "saved",
+  "price"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   51
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“A man shipwrecked!",
+ "contrast": " He must be saved at any price!”",
+ "previous": 0.3930145800113678,
+ "link": 864,
+ "similarity": 0.6506,
+ "note": "邻段对照。跨章 864，向量相近，未命中共词。",
+ "ask": "结合「shipwrecked」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语为突发性呼喊，明示事件核心：有人遭遇海难，处境危急。其语法结构非完整句子，强调“人”与“遇难”两个要素，暗示救援优先级。与后文“必须不惜一切代价营救”形成因果呼应，凸显紧急性。但未说明遇难者身份、位置或海况，故无法判断救援可行性或资源分配优先级——原文未解决“如何定义‘任何价格’”这一实际操作难题。",
+ "anchor": "“A man shipwrecked!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 123,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "遇难",
+  "必须不惜一切代价营救",
+  "如何定义‘任何价格"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": 246,
+ "text": "“Dearest niece,” said my father, “dry your tears. If she is, as you believe, innocent, rely on the justice of our laws, and the activity with which I shall prevent the slightest shadow of partiality.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "52",
+   200
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "partiality",
+  "niece",
+  "activity",
+  "slightest"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ],
+  [
+   49,
+   200
+  ]
+ ],
+ "center": [
+  0,
+  49
+ ],
+ "quote": "“Dearest niece,” said my father, “dry your tears.",
+ "contrast": " If she is, as you believe, innocent, rely on the justice of our laws, and the activity with which I shall prevent the slightest shadow of partiality.”",
+ "previous": 0.5557137727737427,
+ "link": 257,
+ "similarity": 0.6121,
+ "note": "邻段对照，线索「If」。跨章 257，共词 rely, believe。",
+ "ask": "结合「partiality」，答复改变了先前哪项要求？",
+ "interpretation": "父亲以“最亲爱的侄女”开头，语气亲昵却带有权威，试图安抚对方情绪，同时暗示自己将主导后续行动。此句明示父亲对侄女情感的关切，也预示他将介入案件。其与后文“依靠法律”“防止偏袒”形成逻辑递进：安抚是手段，干预是承诺。未解决的问题：父亲为何如此强调“最亲爱的侄女”，是否暗示他与侄女有特殊关系？",
+ "anchor": "“Dearest niece,” said my father, “dry your tears.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 161,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最亲爱的侄女",
+  "依靠法律",
+  "防止偏袒",
+  "最亲爱的侄女"
+ ]
+}

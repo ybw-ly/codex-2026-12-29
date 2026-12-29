@@ -1,0 +1,60 @@
+{
+ "id": 706,
+ "text": "I trembled with excess of agitation as I said this; there was a frenzy in my manner and something, I doubt not, of that haughty fierceness which the martyrs of old are said to have possessed. But to a Genevan magistrate, whose mind was occupied by far other ideas than those of devotion and heroism, this elevation of mind had much the appearance of madness. He endeavoured to soothe me as a nurse does a child, and reverted to my tale as the effects of delirium.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "29",
+   463
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "heroism",
+  "frenzy",
+  "devotion",
+  "soothe"
+ ],
+ "spans": [
+  [
+   0,
+   191
+  ],
+  [
+   191,
+   358
+  ],
+  [
+   358,
+   463
+  ]
+ ],
+ "center": [
+  0,
+  191
+ ],
+ "quote": "I trembled with excess of agitation as I said this; there was a frenzy in my manner and something, I doubt not, of that haughty fierceness which the martyrs of old are said to have possessed.",
+ "contrast": " But to a Genevan magistrate, whose mind was occupied by far other ideas than those of devotion and heroism, this elevation of mind had much the appearance of madness.",
+ "previous": 0.5297635793685913,
+ "link": 659,
+ "similarity": 0.7282,
+ "note": "邻段对照，线索「But」。跨章 659，共词 madness, possessed。",
+ "ask": "结合「heroism」，动机来自自述还是旁观推断？",
+ "interpretation": "说话者因极度激动而颤抖，举止狂热，甚至带有古代殉道者传说中的傲慢凶猛。这种情绪表现被日内瓦官员视为疯癫，因其思维聚焦于世俗事务，无法理解这种精神亢奋。短语“frenzy”强调其行为失控、情绪激烈，与官员的理性判断形成对比。未解决的问题：为何说话者如此激动？是否有更深层动机未被揭示？",
+ "anchor": "I trembled with excess of agitation as I said this; there was a frenzy",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 222,
+  "total_tokens": 314,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

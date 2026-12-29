@@ -1,0 +1,59 @@
+{
+ "id": 1182,
+ "text": "“You may speak,” said the captain. “This man does not understand French.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "30",
+   73
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "french",
+  "speak",
+  "understand",
+  "does"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   73
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "“You may speak,” said the captain.",
+ "contrast": " “This man does not understand French.”",
+ "previous": 0.388552188873291,
+ "link": 2255,
+ "similarity": 0.7616,
+ "note": "邻段对照。跨章 2255，共词 speak。",
+ "ask": "结合「french」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是船长对某人说的，表明他允许对方发言，同时隐含对当前对话情境的掌控。船长的语气中带有权威性，且后文提到“此人大概不懂法语”，暗示他可能在用英语交流，或是在为后续沟通做铺垫。此处“you may speak”是直接指令，但未说明为何此刻允许发言，也未解释为何对方此前被禁止说话，这构成了原文尚未明确交代的语境缺口。",
+ "anchor": "“You may speak,” said the captain.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 124,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "此人大概不懂法语",
+  "you may speak"
+ ]
+}

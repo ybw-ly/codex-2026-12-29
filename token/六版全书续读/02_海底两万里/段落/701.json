@@ -1,0 +1,62 @@
+{
+ "id": 701,
+ "text": "“I have no further objections to make,” I answered. “I will only ask you one thing, captain—how can you light your road at the bottom of the sea?”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "54",
+   146
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "objections",
+  "road",
+  "further",
+  "thing"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ],
+  [
+   51,
+   146
+  ]
+ ],
+ "center": [
+  51,
+  146
+ ],
+ "quote": " “I will only ask you one thing, captain—how can you light your road at the bottom of the sea?”",
+ "contrast": "“I have no further objections to make,” I answered.",
+ "previous": 0.4837697446346283,
+ "link": 1486,
+ "similarity": 0.7192,
+ "note": "邻段对照。跨章 1486，向量相近，未命中共词。",
+ "ask": "结合「objections」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者在确认无其他异议后，提出一个关键疑问，聚焦于“如何在海底点灯”。此问句隐含对“海底道路照明”这一技术的质疑，暗示说话者对“船长”所声称的海底航行能力存疑。该短语与前文“我无异议”形成转折，将对话焦点转向技术可行性。未解决的问题是：说话者是否已知“海底道路”存在？还是仅凭想象提出质疑？",
+ "anchor": "“I will only ask you one thing, captain—how can you light your road at",
+ "offset": 52,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 153,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "如何在海底点灯",
+  "海底道路照明",
+  "船长",
+  "我无异议",
+  "海底道路"
+ ]
+}

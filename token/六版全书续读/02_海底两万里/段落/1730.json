@@ -1,0 +1,74 @@
+{
+ "id": 1730,
+ "text": "For half a mile around the Nautilus the waters seemed bathed in electric light. The sandy bottom was clean and bright. Some of the ship’s crew in their diving-dresses were clearing away half-rotten barrels and empty cases from the midst of the blackened wrecks. From these cases and from these barrels escaped ingots of gold and silver, cascades of piastres and jewels. The sand was heaped up with them. Laden with their precious booty the men returned to the Nautilus, disposed of their burden, and went back to this inexhaustible fishery of gold and silver.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "54",
+   559
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "cases",
+  "barrels",
+  "silver",
+  "gold"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   118
+  ],
+  [
+   118,
+   261
+  ],
+  [
+   261,
+   369
+  ],
+  [
+   369,
+   403
+  ],
+  [
+   403,
+   559
+  ]
+ ],
+ "center": [
+  403,
+  559
+ ],
+ "quote": " Laden with their precious booty the men returned to the Nautilus, disposed of their burden, and went back to this inexhaustible fishery of gold and silver.",
+ "contrast": "For half a mile around the Nautilus the waters seemed bathed in electric light.",
+ "previous": 0.6274082064628601,
+ "link": 1845,
+ "similarity": 0.8014,
+ "note": "邻段对照。跨章 1845，共词 half, crew, ship, nautilus。",
+ "ask": "结合「cases」，行动改变了谁的处境？",
+ "interpretation": "船员们携带着刚从沉船中打捞出的金银珠宝返回鹦鹉螺号，这些战利品堆满沙地，被他们搬运上船。短语“laden with their precious booty”强调他们满载而归，突显打捞成果之丰。此句承接前文对沉船中财宝的描写，形成因果闭环。但原文未说明这些财宝如何被分配或是否被用于后续航行，这一问题尚未解答。",
+ "anchor": "Laden with their precious booty the men returned to the Nautilus, disp",
+ "offset": 404,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 238,
+  "total_tokens": 340,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "laden with their precious booty"
+ ]
+}

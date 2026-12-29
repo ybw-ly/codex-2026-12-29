@@ -1,0 +1,90 @@
+{
+ "id": 1701,
+ "text": "My dinner was served in my room as usual. I ate but little, I was too preoccupied. I left the table at seven oVigo Bay clock. A hundred and twenty minutes (I counted them) still separated me from the moment in which I was to join Ned Land. My agitation redoubled. My pulse beat violently. I could not remain quiet. I went and came, hoping to calm my troubled spirit by constant movement. The idea of failure in our bold enterprise was the least painful of my anxieties; but the thought of seeing our project discovered before leaving the Nautilus, of being brought before Captain Nemo, irritated, or (what was worse) saddened at my desertion, made my heart beat.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "25",
+   662
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "beat",
+  "irritated",
+  "desertion",
+  "ovigo"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   82
+  ],
+  [
+   82,
+   125
+  ],
+  [
+   125,
+   239
+  ],
+  [
+   239,
+   263
+  ],
+  [
+   263,
+   288
+  ],
+  [
+   288,
+   314
+  ],
+  [
+   314,
+   387
+  ],
+  [
+   387,
+   632
+  ],
+  [
+   632,
+   662
+  ]
+ ],
+ "center": [
+  632,
+  662
+ ],
+ "quote": "desertion, made my heart beat.",
+ "contrast": " I ate but little, I was too preoccupied.",
+ "previous": 0.8284787535667419,
+ "link": 2370,
+ "similarity": 0.8349,
+ "note": "延续上段，线索「but」。跨章 2370，共词 beat, agitation, heart, moment。",
+ "ask": "结合「beat」，动机来自自述还是旁观推断？",
+ "interpretation": "“desertion”在此指主角因计划被发现而可能被尼莫船长视为背叛者，引发内心不安。该词与“made my heart beat”构成因果：对被揭发或被惩罚的恐惧直接导致生理反应。明示的是情绪紧张与身体反应的关联，但未说明主角是否已确知计划将被发现，仅暗示其担忧。原文未解决的问题是：主角为何如此确信“被发现”会发生在离船前？是否基于情报或直觉？",
+ "anchor": "desertion, made my heart beat.",
+ "offset": 632,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 257,
+  "total_tokens": 368,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被发现"
+ ]
+}

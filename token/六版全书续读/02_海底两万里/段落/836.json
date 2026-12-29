@@ -1,0 +1,52 @@
+{
+ "id": 836,
+ "text": "“Easily.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "29",
+   9
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "easily"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ]
+ ],
+ "center": [
+  0,
+  9
+ ],
+ "quote": "“Easily.”",
+ "contrast": "",
+ "previous": 0.35071054100990295,
+ "link": 456,
+ "similarity": 0.6972,
+ "note": "与上段关联较弱。跨章 456，向量相近，未命中共词。",
+ "ask": "结合「easily」，行动改变了谁的处境？",
+ "interpretation": "“Easily.” 是一个副词，用于强调某事完成得毫不费力或无需费神。它常与动词搭配，暗示动作的轻巧或结果的自然达成。在上下文中，它可能回应前文的挑战或质疑，暗示对方低估了当前情境的简单性。然而，原文未说明“容易”是针对何种行为或条件，也未解释为何该行为被视作“容易”，这使读者无法判断其背后的具体语境或隐含对比。",
+ "anchor": "“Easily.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 108,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "容易",
+  "容易"
+ ]
+}

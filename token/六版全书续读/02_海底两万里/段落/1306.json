@@ -1,0 +1,52 @@
+{
+ "id": 1306,
+ "text": "Ned Land had a way of saying “seize” which made my blood run cold.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "57",
+   66
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "seize",
+  "blood",
+  "saying",
+  "cold"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "Ned Land had a way of saying “seize” which made my blood run cold.",
+ "contrast": "",
+ "previous": 0.49086254835128784,
+ "link": 336,
+ "similarity": 0.7362,
+ "note": "邻段对照。跨章 336，共词 land。",
+ "ask": "结合「seize」，行动改变了谁的处境？",
+ "interpretation": "该句明示Ned Land说话时带有特定语调或习惯，使“seize”一词触发叙述者强烈生理反应，暗示其行为具有威胁性或不可控性。此短语与后文情节关联紧密，预示其可能采取暴力行动。但原文未解释为何“seize”一词如此令叙述者恐惧，也未说明Ned Land是否曾实际使用该词执行暴力，属未解决细节。",
+ "anchor": "Ned Land had a way of saying “seize” which made my blood run cold.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 138,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

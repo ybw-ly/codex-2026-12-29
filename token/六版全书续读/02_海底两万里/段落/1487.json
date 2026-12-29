@@ -1,0 +1,51 @@
+{
+ "id": 1487,
+ "text": "“No, sir, but I wish you good sport.”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "25",
+   37
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "sport",
+  "wish",
+  "good"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“No, sir, but I wish you good sport.”",
+ "contrast": "",
+ "previous": 0.4546600878238678,
+ "link": 1609,
+ "similarity": 0.7057,
+ "note": "邻段对照，线索「but」。跨章 1609，共词 wish, good。",
+ "ask": "结合「sport」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是礼貌的拒绝后附加的祝福语，明示说话者虽不参与或不支持对方的行动，但仍愿对方玩得愉快。其结构由否定回应与祝愿构成，体现社会礼仪中的克制与善意。未解决的问题是：为何说话者如此克制，是否暗示其立场或情绪？",
+ "anchor": "“No, sir, but I wish you good sport.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 68,
+  "prompt_tokens": 122,
+  "total_tokens": 190,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

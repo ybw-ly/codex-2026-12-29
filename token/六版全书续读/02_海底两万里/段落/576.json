@@ -1,0 +1,80 @@
+{
+ "id": 576,
+ "text": "“Now, if water is not absolutely incompressible, it is at least capable of very slight compression. Indeed, after the most recent calculations this reduction is only 0.000436 of an atmosphere for each thirty feet of depth. If we want to sink 3,000 feet, I should keep account of the reduction of bulk under a pressure equal to that of a column of water of a thousand feet. The calculation is easily verified. Now, I have supplementary reservoirs capable of holding a hundred tons. Therefore I can sink to a considerable depth. When I wish to rise to the level of the sea, I only let off the water, and empty all the reservoirs if I want the Nautilus to emerge from the tenth part of her total capacity.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "15",
+   702
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "reduction",
+  "capable",
+  "sink",
+  "want"
+ ],
+ "spans": [
+  [
+   0,
+   99
+  ],
+  [
+   99,
+   222
+  ],
+  [
+   222,
+   372
+  ],
+  [
+   372,
+   408
+  ],
+  [
+   408,
+   480
+  ],
+  [
+   480,
+   526
+  ],
+  [
+   526,
+   702
+  ]
+ ],
+ "center": [
+  526,
+  702
+ ],
+ "quote": " When I wish to rise to the level of the sea, I only let off the water, and empty all the reservoirs if I want the Nautilus to emerge from the tenth part of her total capacity.",
+ "contrast": "“Now, if water is not absolutely incompressible, it is at least capable of very slight compression.",
+ "previous": 0.39446115493774414,
+ "link": 125,
+ "similarity": 0.7449,
+ "note": "邻段对照，线索「if」。跨章 125，共词 column, feet, depth, water。",
+ "ask": "结合「reduction」，转变之前的必要条件是什么？",
+ "interpretation": "该句说明潜艇上升机制：通过排出储水舱内水体，减少整体密度，从而实现浮力上升。前文已建立“水可微压缩”与“深度对应压强”的物理基础，此处将压强变化转化为浮力控制手段。明示操作是“放水”，隐含前提是储水舱容量与潜艇浮力平衡关系。未解决的问题：若放水后压强骤降，是否会导致结构失稳或水体回流？",
+ "anchor": "When I wish to rise to the level of the sea, I only let off the water,",
+ "offset": 527,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 280,
+  "total_tokens": 384,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "水可微压缩",
+  "深度对应压强",
+  "放水"
+ ]
+}

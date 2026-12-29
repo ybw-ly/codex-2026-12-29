@@ -1,0 +1,52 @@
+{
+ "id": 693,
+ "text": "“I listen.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "46",
+   11
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "listen"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ]
+ ],
+ "center": [
+  0,
+  11
+ ],
+ "quote": "“I listen.”",
+ "contrast": "",
+ "previous": 0.5053555965423584,
+ "link": 569,
+ "similarity": 0.7072,
+ "note": "邻段对照。跨章 569，向量相近，未命中共词。",
+ "ask": "结合「listen」，答复改变了先前哪项要求？",
+ "interpretation": "“我倾听”是作者以第一人称表达的主动行为，强调其专注接收信息的姿态。该短语简洁有力，暗示对话或互动中角色的开放性，可能用于回应他人、建立信任或准备后续行动。其明示为一种态度，但未说明倾听对象、目的或结果，也未解释为何此刻选择倾听而非其他行为，留下“倾听后将如何行动”的未解问题。",
+ "anchor": "“I listen.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 106,
+  "total_tokens": 197,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我倾听",
+  "倾听后将如何行动"
+ ]
+}

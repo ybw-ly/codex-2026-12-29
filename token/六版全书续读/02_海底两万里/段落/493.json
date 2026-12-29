@@ -1,0 +1,49 @@
+{
+ "id": 493,
+ "text": "“Certainly.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "83",
+   12
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "certainly"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“Certainly.”",
+ "contrast": "",
+ "previous": 0.48036855459213257,
+ "link": 200,
+ "similarity": 0.8831,
+ "note": "邻段对照。跨章 200，共词 certainly。",
+ "ask": "结合「certainly」，行动改变了谁的处境？",
+ "interpretation": "“Certainly.” 是一个简短肯定回应，表明说话者同意或确认某事。它常用于对话中作为礼貌的应答，暗示无异议或准备执行。该短语无附加修饰，说明语境中可能无需进一步解释，但未说明是谁说的、为何说，或后续动作。原文未揭示其在更大语境中的功能或情感色彩，也未说明是否为转折或强调。",
+ "anchor": "“Certainly.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 106,
+  "total_tokens": 197,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

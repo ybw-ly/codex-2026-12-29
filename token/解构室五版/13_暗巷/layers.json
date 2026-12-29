@@ -1,0 +1,58 @@
+{
+  "mode": "polygon",
+  "note": "木门提亮，左灯改暖，井盖提亮。手工多边形近似选区，背面用邻域补绘。",
+  "width": 1032,
+  "height": 580,
+  "changed": 10266,
+  "source": "d345897d5e465c54195e69902fd324602d1beea69fbfd9a3f3862cb56bf0af6b",
+  "layers": [
+    {
+      "name": "邻域补绘底板",
+      "file": "layer_0.png",
+      "pixels": 598560,
+      "sha": "5254f383afd568e51fbd9bf3299e36e2017fa98819bdb74ab48119104c65950e"
+    },
+    {
+      "name": "木门",
+      "file": "layer_1.png",
+      "pixels": 5716,
+      "sha": "40bbcc5485ff39cf2c1ed2346a3fa7f72af3fdb7b7dddd6a68452a3aa93f9240"
+    },
+    {
+      "name": "壁灯",
+      "file": "layer_2.png",
+      "pixels": 1610,
+      "sha": "178bcbfa690426436c1dbca2b50d56bb43c63e67ee335733cf4b5343b6551962"
+    },
+    {
+      "name": "井盖",
+      "file": "layer_3.png",
+      "pixels": 2940,
+      "sha": "8a5fbd5673b0fa5c5bbfb4a284c3029cf6f8eb008d213b3862adfeaadf20438e"
+    },
+    {
+      "name": "垃圾箱",
+      "file": "layer_4.png",
+      "pixels": 11398,
+      "sha": "6ce3433da07b7dd9e8367548e09868a289b1e93ee7986c888e0e2bb57dda8b13"
+    },
+    {
+      "name": "木板",
+      "file": "layer_5.png",
+      "pixels": 6622,
+      "sha": "299e3ce8f69c3e5af18f89f737102772e6aa217c5f74ad12e4007d743f15f8c2"
+    },
+    {
+      "name": "小门",
+      "file": "layer_6.png",
+      "pixels": 28650,
+      "sha": "4530b1983f9a97ceea3941068996b1c1781fb5f96e650e7b97357c86f7ae8da1"
+    },
+    {
+      "name": "纸箱",
+      "file": "layer_7.png",
+      "pixels": 1761,
+      "sha": "8d548c25b88653cb477c6389e2da4eba8765d95f21450f0d67e081fb99d3f522"
+    }
+  ]
+}

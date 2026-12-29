@@ -1,0 +1,53 @@
+{
+ "id": 1814,
+ "text": "“Where are we?” I asked.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "17",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“Where are we?”",
+ "contrast": " I asked.",
+ "previous": 0.4122038781642914,
+ "link": 2357,
+ "similarity": 0.8502,
+ "note": "邻段对照。跨章 2357，共词 asked。",
+ "ask": "结合「asked」，答复改变了先前哪项要求？",
+ "interpretation": "“Where are we?” 是一个直接的定位性提问，表明说话者对当前所处空间或情境缺乏明确认知，可能处于陌生或突发情境中。该短语触发了对话的起点，暗示后续将围绕位置、环境或身份展开。其简洁性强化了紧迫感，但未说明提问者为何感到困惑，也未交代环境特征，因此无法判断是物理位置、心理状态还是叙事转折的起点。",
+ "anchor": "“Where are we?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 113,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 112
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

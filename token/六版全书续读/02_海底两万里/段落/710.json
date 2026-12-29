@@ -1,0 +1,67 @@
+{
+ "id": 710,
+ "text": "“Well, have I not my Rouquayrol reservoir, which can furnish it at need? A tap is all that is required. Besides, M. Aronnax, you must see yourself that during our submarine hunt we can spend but little air and but few balls.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "63",
+   225
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "rouquayrol",
+  "furnish",
+  "balls",
+  "spend"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   103
+  ],
+  [
+   103,
+   115
+  ],
+  [
+   115,
+   225
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "“Well, have I not my Rouquayrol reservoir, which can furnish it at need?",
+ "contrast": " Aronnax, you must see yourself that during our submarine hunt we can spend but little air and but few balls.”",
+ "previous": 0.5215293765068054,
+ "link": 1825,
+ "similarity": 0.7559,
+ "note": "邻段对照，线索「but」。跨章 1825，共词 aronnax, submarine。",
+ "ask": "结合「rouquayrol」，行动改变了谁的处境？",
+ "interpretation": "该句明示说话者拥有Rouquayrol储气装置，可随时供气，只需开阀即可。此装置与前文“潜艇猎杀”场景关联，暗示其在密闭空间内维持空气供给的能力。但原文未说明该装置是否已启用或是否足以应对后续需求，亦未解释其与“少用空气和弹药”的逻辑关系，具体运作机制与容量仍属未解之谜。",
+ "anchor": "“Well, have I not my Rouquayrol reservoir, which can furnish it at nee",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 174,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "潜艇猎杀",
+  "少用空气和弹药"
+ ]
+}

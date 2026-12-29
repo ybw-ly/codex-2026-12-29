@@ -1,0 +1,52 @@
+{
+ "id": 1684,
+ "text": "Ned Land did not answer; his compressed lips and frowning brow showed with him the violent possession this fixed idea had taken of his mind.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "8",
+   140
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "compressed",
+  "frowning",
+  "brow",
+  "lips"
+ ],
+ "spans": [
+  [
+   0,
+   140
+  ]
+ ],
+ "center": [
+  0,
+  140
+ ],
+ "quote": "Ned Land did not answer; his compressed lips and frowning brow showed with him the violent possession this fixed idea had taken of his mind.",
+ "contrast": "",
+ "previous": 0.5279809832572937,
+ "link": 1581,
+ "similarity": 0.7541,
+ "note": "邻段对照。跨章 1581，共词 land。",
+ "ask": "结合「compressed」，动机来自自述还是旁观推断？",
+ "interpretation": "Ned Land未作回应，其紧抿的嘴唇与皱起的眉头，直观呈现了他内心被固执念头占据的状态。此处“showed”表明外在表情直接映射内在情绪，强化其心理状态的外显性。但未说明该念头具体内容，亦未解释为何他选择沉默，这使读者无法判断其行为动机是否合理或可预测。",
+ "anchor": "Ned Land did not answer; his compressed lips and frowning brow showed ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 145,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

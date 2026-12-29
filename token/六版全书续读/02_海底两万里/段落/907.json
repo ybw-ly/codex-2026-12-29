@@ -1,0 +1,64 @@
+{
+ "id": 907,
+ "text": "At eight o’clock, armed with guns and hatchets, we got off the Nautilus. The sea was pretty calm; a slight breeze blew on land. Conseil and I rowing, we sped along quickly, and Ned steered in the straight passage that the breakers left between them. The boat was well handled, and moved rapidly.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "43",
+   295
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "hatchets",
+  "sped",
+  "handled",
+  "pretty"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   127
+  ],
+  [
+   127,
+   249
+  ],
+  [
+   249,
+   295
+  ]
+ ],
+ "center": [
+  127,
+  249
+ ],
+ "quote": " Conseil and I rowing, we sped along quickly, and Ned steered in the straight passage that the breakers left between them.",
+ "contrast": "At eight o’clock, armed with guns and hatchets, we got off the Nautilus.",
+ "previous": 0.6679110527038574,
+ "link": 2033,
+ "similarity": 0.8034,
+ "note": "延续上段。跨章 2033，共词 straight, along, land, conseil。",
+ "ask": "结合「hatchets」，行动改变了谁的处境？",
+ "interpretation": "Conseil和我划桨，我们快速前进，而Ned负责操控方向，避开浪花形成的狭窄通道。此句明示三人分工明确：划桨者提供动力，舵手保障路径安全，体现团队协作。但原文未说明为何选择此特定航道，亦未解释Ned如何精准判断浪间空隙，这些细节尚待补充。",
+ "anchor": "Conseil and I rowing, we sped along quickly, and Ned steered in the st",
+ "offset": 128,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 191,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

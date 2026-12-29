@@ -1,0 +1,68 @@
+{
+ "id": 572,
+ "text": "Nothing could be more complete than the alteration that had taken place in my feelings since the night of the appearance of the daemon. I had before regarded my promise with a gloomy despair, as a thing that, with whatever consequences, must be fulfilled; but I now felt as if a film had been taken from before my eyes, and that I, for the first time, saw clearly. The idea of renewing my labours did not for one instant occur to me; the threat I had heard weighed on my thoughts, but I did not reflect that a voluntary act of mine could avert it. I had resolved in my own mind, that to create another like the fiend I had first made would be an act of the basest and most atrocious selfishness; and I banished from my mind every thought that could lead to a different conclusion.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "24",
+   780
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "film",
+  "clearly",
+  "voluntary",
+  "avert"
+ ],
+ "spans": [
+  [
+   0,
+   135
+  ],
+  [
+   135,
+   364
+  ],
+  [
+   364,
+   547
+  ],
+  [
+   547,
+   780
+  ]
+ ],
+ "center": [
+  0,
+  135
+ ],
+ "quote": "Nothing could be more complete than the alteration that had taken place in my feelings since the night of the appearance of the daemon.",
+ "contrast": " I had before regarded my promise with a gloomy despair, as a thing that, with whatever consequences, must be fulfilled; but I now felt as if a film had been taken from before my eyes, and that I, for the first time, saw clearly.",
+ "previous": 0.6455174088478088,
+ "link": 781,
+ "similarity": 0.7705,
+ "note": "邻段对照，线索「but」。跨章 781，共词 threat, resolved, despair, feelings。",
+ "ask": "结合「film」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语强调作者情感转变之彻底，暗示此前的绝望与现在的清醒形成鲜明对比。作者曾视承诺为不可更改的命运，如今却如“被揭去眼翳”，彻底看清现实。这种转变并非渐进，而是瞬间完成，与后文“绝不考虑重开实验”的决绝态度直接呼应。但原文未解释为何“眼翳”被揭——是外力干预？自我觉醒？还是心理机制？这一因果仍悬而未决。",
+ "anchor": "Nothing could be more complete than the alteration that had taken plac",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 285,
+  "total_tokens": 388,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被揭去眼翳",
+  "绝不考虑重开实验",
+  "眼翳"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 1855,
+ "text": "“Would you like to carry away more than the remembrance?” said Captain Nemo.",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "10",
+   76
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "remembrance",
+  "carry",
+  "away",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   76
+  ]
+ ],
+ "center": [
+  0,
+  57
+ ],
+ "quote": "“Would you like to carry away more than the remembrance?”",
+ "contrast": " said Captain Nemo.",
+ "previous": 0.6016848087310791,
+ "link": 1722,
+ "similarity": 0.8177,
+ "note": "邻段对照。跨章 1722，共词 nemo。",
+ "ask": "结合「remembrance」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是尼莫船长对某人提出的直接询问，暗示他希望对方带走的不仅是记忆，可能还有物质或精神上的遗产。此语在上下文中常出现在告别或沉船场景，与“remembrance”形成对比，强调物质与精神的双重价值。但原文未明确说明“more than the remembrance”具体指什么，也未交代对方是否接受或回应，这一悬而未决的细节使语义留有开放空间。",
+ "anchor": "“Would you like to carry away more than the remembrance?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 131,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

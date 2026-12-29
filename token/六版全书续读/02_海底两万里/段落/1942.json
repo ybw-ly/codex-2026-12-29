@@ -1,0 +1,114 @@
+{
+ "id": 1942,
+ "text": "I knew that to Ned Land, as well as to all other navigators who had preceded us, this was an inevitable obstacle. The sun appearing for an instant at noon, Captain Nemo took an observation as near as possible, which gave our situation at 51° 30’ longitude and 67° 39’ of south latitude. We had advanced one degree more in this antarctic region. Of the liquid surface of the sea there was no longer a glimpse. Under the spur of the Nautilus lay stretched a vast plain, entangled with confused blocks. Here and there sharp points, and slender needles rising to a height of 200 feet; further on a steep shore, hewn as it were with an axe, and clothed with grayish tints; huge mirrors, reflecting a few rays of sunshine, half drowned in the fog. And over this desolate face of nature a stern silence reigned, scarcely broken by the flapping of the wings of petrels and puffins. Everything was frozen—even the noise. The Nautilus was then obliged to stop in its adventurous course amid these fields of ice. In spite of our efforts, in spite of the powerful means employed to break up the ice, the Nautilus remained immovable. Generally, when we can proceed no further, we have return still open to us; but here return was as impossible as advance, for every pass had closed behind us; and for the few moments when we were stationary, we were likely to be entirelyblocked, which did, indeed, happen about two o’clock in the afternoon, the fresh ice forming around its sides with astonishing rapidity. I was obliged to admit that Captain Nemo was more than imprudent. I was on the platform at that moment. The captain had been observing our situation for some time past, when he said to me:",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "7",
+   1683
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "obliged",
+  "situation",
+  "spite",
+  "further"
+ ],
+ "spans": [
+  [
+   0,
+   113
+  ],
+  [
+   113,
+   286
+  ],
+  [
+   286,
+   344
+  ],
+  [
+   344,
+   408
+  ],
+  [
+   408,
+   499
+  ],
+  [
+   499,
+   741
+  ],
+  [
+   741,
+   873
+  ],
+  [
+   873,
+   911
+  ],
+  [
+   911,
+   1001
+  ],
+  [
+   1001,
+   1120
+  ],
+  [
+   1120,
+   1365
+  ],
+  [
+   1365,
+   1494
+  ],
+  [
+   1494,
+   1560
+  ],
+  [
+   1560,
+   1598
+  ],
+  [
+   1598,
+   1683
+  ]
+ ],
+ "center": [
+  0,
+  113
+ ],
+ "quote": "I knew that to Ned Land, as well as to all other navigators who had preceded us, this was an inevitable obstacle.",
+ "contrast": " Generally, when we can proceed no further, we have return still open to us; but here return was as impossible as advance, for every pass had closed behind us; and for the few moments when we were stationary, we were likely to be entirelyblocked",
+ "previous": 0.5494486689567566,
+ "link": 2022,
+ "similarity": 0.8706,
+ "note": "邻段对照，线索「but」。跨章 2022，共词 steep, fields, sharp, liquid。",
+ "ask": "结合「obliged」，观察者看不到什么？",
+ "interpretation": "该句明示作者已知“内德·兰德及其他先驱航海者”均视眼前冰障为“不可避免的障碍”，暗示此地冰况极端且历史经验无法规避。此认知与后文“鹦鹉螺号被迫停泊”形成因果：因冰障阻断前行，且无退路，凸显环境之险恶。但原文未解释为何“所有先驱者”都预判此障碍，亦未说明“不可避免”是否基于科学数据或主观经验，此为未解之点。",
+ "anchor": "I knew that to Ned Land, as well as to all other navigators who had pr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 499,
+  "total_tokens": 615,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "内德·兰德及其他先驱航海者",
+  "不可避免的障碍",
+  "鹦鹉螺号被迫停泊",
+  "所有先驱者",
+  "不可避免"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 2256,
+ "text": "“But I am busy, sir; I am working. I leave you at liberty to shut yourself up; can not I be allowed the same?”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "21",
+   110
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "busy",
+  "working",
+  "yourself",
+  "allowed"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   110
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "“But I am busy, sir; I am working.",
+ "contrast": " I leave you at liberty to shut yourself up; can not I be allowed the same?”",
+ "previous": 0.4524591267108917,
+ "link": 437,
+ "similarity": 0.6648,
+ "note": "邻段对照，线索「But」。跨章 437，向量相近，未命中共词。",
+ "ask": "结合「busy」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是说话者对对方要求的直接回应，强调自身正忙于工作，以此为理由拒绝配合对方的指令。其语气带点辩解与无奈，暗示说话者认为自己有正当理由不被干涉。短语与后文“can not I be allowed the same?”形成对照，构成“你让我关起门来，我也有权如此”的对称逻辑。未解决的问题：说话者“忙”的具体工作内容未说明，是否真有正当理由尚存疑。",
+ "anchor": "“But I am busy, sir; I am working.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 141,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你让我关起门来，我也有权如此"
+ ]
+}

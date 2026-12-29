@@ -1,0 +1,68 @@
+{
+ "id": 582,
+ "text": "While this strange dialogue continued, I perceived the crowd rapidly increase. Their faces expressed a mixture of curiosity and anger, which annoyed, and in some degree alarmed me. I inquired the way to the inn; but no one replied. I then moved forward, and a murmuring sound arose from the crowd as they followed and surrounded me; when an ill-looking man approaching, tapped me on the shoulder, and said, “Come, sir, you must follow me to Mr. Kirwin‘s, to give an account of yourself.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "34",
+   487
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "crowd",
+  "tapped",
+  "shoulder",
+  "approaching"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   180
+  ],
+  [
+   180,
+   231
+  ],
+  [
+   231,
+   444
+  ],
+  [
+   444,
+   487
+  ]
+ ],
+ "center": [
+  231,
+  444
+ ],
+ "quote": " I then moved forward, and a murmuring sound arose from the crowd as they followed and surrounded me; when an ill-looking man approaching, tapped me on the shoulder, and said, “Come, sir, you must follow me to Mr.",
+ "contrast": " I inquired the way to the inn; but no one replied.",
+ "previous": 0.4858633577823639,
+ "link": 614,
+ "similarity": 0.7267,
+ "note": "邻段对照，线索「but」。跨章 614，共词 kirwin。",
+ "ask": "结合「crowd」，答复改变了先前哪项要求？",
+ "interpretation": "我向前移动时，人群发出低语声，表明他们同步跟随我的动作，暗示群体行为受我引导。此声“murmuring”非激烈抗议，而是压抑的、集体性的响应，显示群众尚未形成明确对抗，但已具压迫感。该短语与“crowd rapidly increase”“faces expressed a mixture of curiosity and anger”形成因果：人数增长与情绪复杂性共同促成沉默跟随。未解问题：为何群众未直接质问或阻止，却选择“murmuring”跟随？是否因我身份或环境限制其行动？",
+ "anchor": "I then moved forward, and a murmuring sound arose from the crowd as th",
+ "offset": 232,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 223,
+  "total_tokens": 347,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

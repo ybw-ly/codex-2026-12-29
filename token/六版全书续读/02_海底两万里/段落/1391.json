@@ -1,0 +1,66 @@
+{
+ "id": 1391,
+ "text": "“Well, we shall penetrate into that Atlantic which we do not yet know. Ah! friend Ned, you are getting tired of this journey under the sea: you are surfeited with the incessantly varying spectacle of submarine wonders. For my part, I shall be sorry to see the end of a voyage which it is given to so few men to make.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "14",
+   317
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "varying",
+  "tired",
+  "surfeited",
+  "penetrate"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   74
+  ],
+  [
+   74,
+   218
+  ],
+  [
+   218,
+   317
+  ]
+ ],
+ "center": [
+  74,
+  218
+ ],
+ "quote": " friend Ned, you are getting tired of this journey under the sea: you are surfeited with the incessantly varying spectacle of submarine wonders.",
+ "contrast": "“Well, we shall penetrate into that Atlantic which we do not yet know.",
+ "previous": 0.49770158529281616,
+ "link": 2406,
+ "similarity": 0.7755,
+ "note": "邻段对照，线索「yet」。跨章 2406，共词 wonders。",
+ "ask": "结合「varying」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示Ned对深海旅程已感厌倦，因“incessantly varying spectacle”持续刺激而“surfeited”。作者以“friend Ned”称呼，暗示亲密关系，同时用“for my part”转折，强调自身不舍。此对比凸显作者对未知海洋的执着，与Ned的疲惫形成张力。未解决的问题：为何Ned未表达抗议？作者是否预设读者认同其视角？",
+ "anchor": "friend Ned, you are getting tired of this journey under the sea: you a",
+ "offset": 75,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 188,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "for my part"
+ ]
+}

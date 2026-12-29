@@ -1,0 +1,56 @@
+{
+ "id": 1896,
+ "text": "“In that case, as I have never fished in these seas, I do not know the kind of whale frequenting them.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "34",
+   103
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "fished",
+  "frequenting",
+  "case",
+  "whale"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ]
+ ],
+ "center": [
+  0,
+  103
+ ],
+ "quote": "“In that case, as I have never fished in these seas, I do not know the kind of whale frequenting them.”",
+ "contrast": "",
+ "previous": 0.6409049034118652,
+ "link": 1265,
+ "similarity": 0.6499,
+ "note": "邻段对照。跨章 1265，共词 kind。",
+ "ask": "结合「fished」，观察者看不到什么？",
+ "interpretation": "该句表明说话人因缺乏实际经验而无法判断当地海域常见的鲸种。其逻辑前提是“若无捕鱼经历，则无认知基础”，将个人经验与物种认知直接挂钩。此推论依赖于“捕鱼经验”与“鲸类识别”之间的因果关联，但未说明为何仅捕鱼即可推知鲸种——这构成原文未解决的逻辑缺口：是否所有鲸类皆可通过渔业活动识别？",
+ "anchor": "“In that case, as I have never fished in these seas, I do not know the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 145,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若无捕鱼经历，则无认知基础",
+  "捕鱼经验",
+  "鲸类识别"
+ ]
+}

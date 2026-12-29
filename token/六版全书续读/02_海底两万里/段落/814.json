@@ -1,0 +1,59 @@
+{
+ "id": 814,
+ "text": "Chance had conducted the Nautilus toward the island of Clermont-Tonnerre, one of the most curious of the group that was discovered in 1822 by Captain Bell of the Minerva. I could study now the madreporal system, to which are due the islands in this ocean.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "7",
+   255
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "tonnerre",
+  "clermont",
+  "bell",
+  "system"
+ ],
+ "spans": [
+  [
+   0,
+   170
+  ],
+  [
+   170,
+   255
+  ]
+ ],
+ "center": [
+  0,
+  170
+ ],
+ "quote": "Chance had conducted the Nautilus toward the island of Clermont-Tonnerre, one of the most curious of the group that was discovered in 1822 by Captain Bell of the Minerva.",
+ "contrast": " I could study now the madreporal system, to which are due the islands in this ocean.",
+ "previous": 0.3284759819507599,
+ "link": 1233,
+ "similarity": 0.681,
+ "note": "与上段关联较弱。跨章 1233，共词 curious, island, nautilus。",
+ "ask": "结合「tonnerre」，转变之前的必要条件是什么？",
+ "interpretation": "“Chance had conducted the Nautilus toward the island of Clermont-Tonnerre”表明潜艇航行至该岛纯属偶然，非人为规划。此句强调自然因素引导航程，为后续研究“ madreporal system”（海葵系统）提供地理前提。该岛属1822年发现的群岛，暗示其地质特殊性。未解释为何“偶然”成为研究契机，亦未说明“海葵系统”如何具体影响岛屿形成。",
+ "anchor": "Chance had conducted the Nautilus toward the island of Clermont-Tonner",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 177,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "偶然",
+  "海葵系统"
+ ]
+}

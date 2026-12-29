@@ -1,0 +1,58 @@
+{
+ "id": 508,
+ "text": "Under elegant glass cases, fixed by copper rivets, were classed and labeled the most precious productions of the sea which had ever been presented to the eye of a naturalist. My delight as a professor may be conceived.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "98",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "conceived",
+  "rivets",
+  "presented",
+  "cases"
+ ],
+ "spans": [
+  [
+   0,
+   174
+  ],
+  [
+   174,
+   218
+  ]
+ ],
+ "center": [
+  0,
+  174
+ ],
+ "quote": "Under elegant glass cases, fixed by copper rivets, were classed and labeled the most precious productions of the sea which had ever been presented to the eye of a naturalist.",
+ "contrast": " My delight as a professor may be conceived.",
+ "previous": 0.5045232772827148,
+ "link": 873,
+ "similarity": 0.651,
+ "note": "邻段对照。跨章 873，共词 classed。",
+ "ask": "结合「conceived」，观察者看不到什么？",
+ "interpretation": "玻璃展柜以铜铆钉固定，内陈珍贵海产标本，分类贴签，展现自然历史之精粹。此句以倒装强调陈列之雅致与标本之珍贵，铜铆钉暗示工艺考究，玻璃与铜的材质对比强化视觉层次。未解问题：为何作者特别强调“铜铆钉”而非其他固定方式？是否隐含对传统工艺的怀旧？",
+ "anchor": "Under elegant glass cases, fixed by copper rivets, were classed and la",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 161,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "铜铆钉"
+ ]
+}

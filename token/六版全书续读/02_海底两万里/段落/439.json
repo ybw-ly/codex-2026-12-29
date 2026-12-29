@@ -1,0 +1,54 @@
+{
+ "id": 439,
+ "text": "“We accept,” I answered; “only I will ask your permission, sir, to address one question to you—one only.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "29",
+   105
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "address",
+  "permission",
+  "accept",
+  "question"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ]
+ ],
+ "center": [
+  0,
+  105
+ ],
+ "quote": "“We accept,” I answered; “only I will ask your permission, sir, to address one question to you—one only.”",
+ "contrast": "",
+ "previous": 0.33971989154815674,
+ "link": 701,
+ "similarity": 0.7069,
+ "note": "与上段关联较弱。跨章 701，共词 answered, will。",
+ "ask": "结合「address」，答复改变了先前哪项要求？",
+ "interpretation": "我接受对方条件，但明确保留一项特权：仅此一问需获准许。此句结构上以“我们接受”为表层妥协，实则通过“only I will ask your permission”制造权力不对称——我方虽顺从，却保留唯一主动权。该短语与“sir”形成尊卑张力，暗示对话中隐含的控制博弈。未解问题：为何仅此一问？是否暗示后续无权质询？",
+ "anchor": "“We accept,” I answered; “only I will ask your permission, sir, to add",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 143,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们接受"
+ ]
+}

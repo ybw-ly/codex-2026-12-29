@@ -1,0 +1,67 @@
+{
+ "id": 110,
+ "text": "Who calls himself Canadian calls himself French; and little communicative as Ned Land was, I must admit that he took a certain liking for me. My nationality drew him to me, no doubt. It was an opportunity for him to talk, and for me to hear, that old language of Rabelais, which is still in use in some Canadian provinces. The harpooner’s family was originally from Quebec, and was already a tribe of hardy fishermen when this town belonged to France.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "12",
+   451
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "calls",
+  "liking",
+  "tribe",
+  "hardy"
+ ],
+ "spans": [
+  [
+   0,
+   141
+  ],
+  [
+   141,
+   182
+  ],
+  [
+   182,
+   322
+  ],
+  [
+   322,
+   451
+  ]
+ ],
+ "center": [
+  0,
+  141
+ ],
+ "quote": "Who calls himself Canadian calls himself French; and little communicative as Ned Land was, I must admit that he took a certain liking for me.",
+ "contrast": " The harpooner’s family was originally from Quebec, and was already a tribe of hardy fishermen when this town belonged to France.",
+ "previous": 0.4697391986846924,
+ "link": 416,
+ "similarity": 0.6664,
+ "note": "邻段对照。跨章 416，共词 canadian, french, harpooner, land。",
+ "ask": "结合「calls」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示“自称加拿大人者即自称法国人”，暗示加拿大历史身份与法国渊源。后半句“little communicative as Ned Land was”明示他性格内向，但“took a certain liking for me”表明他因作者国籍而主动亲近。作者将此归因于“nationality drew him to me”，并指出“old language of Rabelais”仍存于部分加拿大省，佐证文化延续性。未解决的问题：为何“自称加拿大人即自称法国人”在当代语境中仍成立？是否仅限于历史语境？",
+ "anchor": "Who calls himself Canadian calls himself French; and little communicat",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 128,
+  "prompt_tokens": 211,
+  "total_tokens": 339,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自称加拿大人者即自称法国人",
+  "自称加拿大人即自称法国人"
+ ]
+}

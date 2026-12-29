@@ -1,0 +1,68 @@
+{
+ "id": 875,
+ "text": "The Torres Straits are nearly thirty-four leagues wide; but they are obstructed by an innumerable quantity of islands, islets, breakers, and rocks, that make its navigation almost impracticable, so that Captain Nemo took all needful precautions to cross them. The Nautilus, floating betwixt wind and water, went at a moderate pace. Her screw, like a cetacean’s tail, beat the waves slowly.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "11",
+   389
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "innumerable",
+  "precautions",
+  "obstructed",
+  "islets"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   259
+  ],
+  [
+   259,
+   331
+  ],
+  [
+   331,
+   389
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The Torres Straits are nearly thirty-four leagues wide; but they are obstructed by an innumerable quantity of islands, islets, breakers, and rocks, that make its navigation almost impracticable, so that Captain Nemo took all needful precautions ",
+ "contrast": " The Nautilus, floating betwixt wind and water, went at a moderate pace.",
+ "previous": 0.6471707224845886,
+ "link": 1105,
+ "similarity": 0.8131,
+ "note": "邻段对照，线索「but」。跨章 1105，共词 torres, slowly, straits, screw。",
+ "ask": "结合「innumerable」，行动改变了谁的处境？",
+ "interpretation": "托雷斯海峡宽约三十四海里，但因遍布无数岛屿、礁石与暗礁，航行几乎不可能，故尼莫船长采取了必要措施穿越。鹦鹉螺号借风浪缓行，螺旋桨如鲸尾般缓慢搅动水面。此句以“宽”与“阻塞”形成对比，凸显自然障碍之严峻，也暗示船长需谨慎应对。未解问题：为何仅“近三十四海里”却称“几乎不可航行”，是否因宽度非唯一障碍？",
+ "anchor": "The Torres Straits are nearly thirty-four leagues wide; but they are o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 207,
+  "total_tokens": 321,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "阻塞",
+  "近三十四海里",
+  "几乎不可航行"
+ ]
+}

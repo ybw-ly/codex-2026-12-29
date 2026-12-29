@@ -1,0 +1,49 @@
+{
+ "id": 1897,
+ "text": "“I have told you, Ned.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "35",
+   23
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "told"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "“I have told you, Ned.”",
+ "contrast": "",
+ "previous": 0.2536577880382538,
+ "link": 308,
+ "similarity": 0.7512,
+ "note": "与上段关联较弱。跨章 308，向量相近，未命中共词。",
+ "ask": "结合「told」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对奈德（Ned）的直接回应，表明此前已向他传达过某项信息或警告，语气带有强调或不耐烦。它暗示双方存在过沟通，且说话者认为奈德应已知晓或理解。此语未说明具体事件，但暗示了说话者对奈德的某种期待或失望。未解决的问题：奈德是否真的理解了？说话者为何在此刻再次强调？",
+ "anchor": "“I have told you, Ned.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 114,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

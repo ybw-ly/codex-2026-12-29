@@ -1,0 +1,49 @@
+{
+ "id": 479,
+ "text": "“You like the sea, captain?”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "69",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“You like the sea, captain?”",
+ "contrast": "",
+ "previous": 0.44412484765052795,
+ "link": 1598,
+ "similarity": 0.7674,
+ "note": "邻段对照。跨章 1598，向量相近，未命中共词。",
+ "ask": "结合「“You like the sea, c」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是对话中对船长的直接提问，表面询问其对海洋的喜好，实则可能暗含试探或建立关系的意图。短语结构简洁，以“you”开头体现对话的互动性，“captain”作为尊称暗示说话者对对方身份的尊重或认知。未明确说明提问目的，但结合语境可能涉及任务分配、情绪引导或角色塑造。未解决的问题：为何此问句在此刻提出？是否与后续情节有直接关联？",
+ "anchor": "“You like the sea, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 115,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "you"
+ ]
+}

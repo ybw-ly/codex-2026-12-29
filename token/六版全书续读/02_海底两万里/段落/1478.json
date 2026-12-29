@@ -1,0 +1,55 @@
+{
+ "id": 1478,
+ "text": "“And you would not be sorry to go back, for one day, to your trade of a fisherman, and to add this cetacean to the list of those you have already killed?”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "16",
+   154
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "list",
+  "trade",
+  "fisherman",
+  "killed"
+ ],
+ "spans": [
+  [
+   0,
+   154
+  ]
+ ],
+ "center": [
+  0,
+  154
+ ],
+ "quote": "“And you would not be sorry to go back, for one day, to your trade of a fisherman, and to add this cetacean to the list of those you have already killed?”",
+ "contrast": "",
+ "previous": 0.24641980230808258,
+ "link": 1919,
+ "similarity": 0.6444,
+ "note": "与上段关联较弱。跨章 1919，共词 already。",
+ "ask": "结合「list」，转变之前的必要条件是什么？",
+ "interpretation": "该短语通过假设性提问，将对话对象拉回其过往职业——渔民，暗示其曾依赖捕鲸为生。此句以“你不会后悔”为前提，暗含对当前行为的道德拷问，同时“for one day”强调可能性而非必然性，使语气更具试探性。它与后文“add this cetacean”形成因果链条：若回归旧业，是否仍愿继续杀戮？原文未解决的问题是：此假设是否基于对方真实经历？是否隐含作者对“渔民”身份的预设？",
+ "anchor": "“And you would not be sorry to go back, for one day, to your trade of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 159,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你不会后悔",
+  "渔民"
+ ]
+}

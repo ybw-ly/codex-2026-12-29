@@ -1,0 +1,69 @@
+{
+ "id": 251,
+ "text": "He gave his orders. The Abraham Lincoln kept up half-steam, and advanced cautiously so as not to awake its adversary. It is no rare thing to meet in the middle of the ocean whales so sound asleep that they can be successfully attacked, and Ned Land had harpooned more than one during its sleep. The Canadian went to take his place again under the bowsprit.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "76",
+   356
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "awake",
+  "bowsprit",
+  "successfully",
+  "harpooned"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   117
+  ],
+  [
+   117,
+   294
+  ],
+  [
+   294,
+   356
+  ]
+ ],
+ "center": [
+  19,
+  117
+ ],
+ "quote": " The Abraham Lincoln kept up half-steam, and advanced cautiously so as not to awake its adversary.",
+ "contrast": " The Canadian went to take his place again under the bowsprit.",
+ "previous": 0.622251570224762,
+ "link": 2319,
+ "similarity": 0.7523,
+ "note": "邻段对照。跨章 2319，共词 attacked, abraham, lincoln, ocean。",
+ "ask": "结合「awake」，行动改变了谁的处境？",
+ "interpretation": "“the Abraham Lincoln kept up half-steam, and advanced cautiously so as”表明船只在保持低速动力的同时，以谨慎姿态推进，避免惊动潜在目标。此举与前文“不惊醒对手”呼应，体现战术克制。Ned Land此前成功捕鲸的经验暗示此策略有效，但未说明为何选择“半蒸汽”而非更慢或更快，也未解释“谨慎推进”是否因敌方感知能力或环境风险，原文未解答这一战术选择的依据。",
+ "anchor": "The Abraham Lincoln kept up half-steam, and advanced cautiously so as ",
+ "offset": 20,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 191,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Abraham Lincoln kept up half-steam, and advanced cautiously so as",
+  "不惊醒对手",
+  "半蒸汽",
+  "谨慎推进"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 1805,
+ "text": "I knew not what to think, when a voice near me said:",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "8",
+   52
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "voice",
+  "knew",
+  "near",
+  "think"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ]
+ ],
+ "center": [
+  0,
+  52
+ ],
+ "quote": "I knew not what to think, when a voice near me said:",
+ "contrast": "",
+ "previous": 0.5568220615386963,
+ "link": 2220,
+ "similarity": 0.6487,
+ "note": "邻段对照。跨章 2220，向量相近，未命中共词。",
+ "ask": "结合「voice」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明说话者正处在一个认知混乱或震惊的状态，因突然听到附近传来的声音而不知如何反应。短语“knew not what to think”强调其心理上的不确定与被动，暗示该声音具有冲击力或意外性。此句为场景铺垫，未说明声音内容或来源，故无法判断其意图或后果。未解决的问题：该声音为何出现？是否预示后续情节？",
+ "anchor": "I knew not what to think, when a voice near me said:",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 128,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

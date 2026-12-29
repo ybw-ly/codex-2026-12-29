@@ -1,0 +1,52 @@
+{
+ "id": 1195,
+ "text": "“We obey your orders, captain.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "43",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "obey",
+  "orders"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ]
+ ],
+ "center": [
+  0,
+  31
+ ],
+ "quote": "“We obey your orders, captain.”",
+ "contrast": "",
+ "previous": 0.4404323399066925,
+ "link": 466,
+ "similarity": 0.7595,
+ "note": "邻段对照。跨章 466，向量相近，未命中共词。",
+ "ask": "结合「obey」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是下属对船长的直接回应，表明服从关系和权威层级。其结构简洁，语气恭敬，通过“we”体现集体服从，“captain”强化身份尊位。该句无修饰语，凸显命令的刚性与执行的无条件性。未说明为何服从、是否有异议或后续行动，故无法判断其背后动机或情境张力。",
+ "anchor": "“We obey your orders, captain.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 114,
+  "total_tokens": 195,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "we"
+ ]
+}

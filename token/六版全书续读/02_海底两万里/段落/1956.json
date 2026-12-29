@@ -1,0 +1,64 @@
+{
+ "id": 1956,
+ "text": "“Under it!” I exclaimed, a sudden idea of the captain’s projects flashing upon my mind. I understood the wonderful qualities of the Nautilus were going to serve us in this super-human enterprise.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "21",
+   195
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "serve",
+  "qualities",
+  "projects",
+  "flashing"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   87
+  ],
+  [
+   87,
+   195
+  ]
+ ],
+ "center": [
+  87,
+  195
+ ],
+ "quote": " I understood the wonderful qualities of the Nautilus were going to serve us in this super-human enterprise.",
+ "contrast": " I exclaimed, a sudden idea of the captain’s projects flashing upon my mind.",
+ "previous": 0.6349422335624695,
+ "link": 1410,
+ "similarity": 0.7447,
+ "note": "邻段对照。跨章 1410，共词 nautilus。",
+ "ask": "结合「serve」，动机来自自述还是旁观推断？",
+ "interpretation": "我意识到“鹦鹉螺号”的非凡能力将服务于这场超乎人类能力的行动。此句表明说话者突然领悟到船长计划的核心依赖于潜艇的特殊性能，如隐蔽性、耐压性或动力系统。该短语与前文“Under it!”呼应，暗示行动将发生在水下。但原文未说明这些“奇妙品质”具体指哪些技术，也未解释为何它们足以支撑“超人任务”。",
+ "anchor": "I understood the wonderful qualities of the Nautilus were going to ser",
+ "offset": 88,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 153,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "奇妙品质",
+  "超人任务"
+ ]
+}

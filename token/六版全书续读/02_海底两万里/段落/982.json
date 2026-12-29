@@ -1,0 +1,54 @@
+{
+ "id": 982,
+ "text": "“If master will examine it, he will see that I have not deserved great merit.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "65",
+   78
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "deserved",
+  "merit",
+  "examine",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "“If master will examine it, he will see that I have not deserved great merit.”",
+ "contrast": "",
+ "previous": 0.4243401288986206,
+ "link": 802,
+ "similarity": 0.6199,
+ "note": "邻段对照，线索「If」。跨章 802，共词 master。",
+ "ask": "结合「deserved」，观察者看不到什么？",
+ "interpretation": "该句表明说话者主动邀请上级审视其行为或成果，承认自身未获应有功绩。此语暗示其自我评价谦逊，或存在未被认可的付出。短语“have not deserved great”与“master will examine”构成因果：若审查属实，则功绩不足。未解决的问题是：为何说话者如此强调“未得应有”，是否隐含对评价体系的质疑？",
+ "anchor": "“If master will examine it, he will see that I have not deserved great",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 132,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未得应有"
+ ]
+}

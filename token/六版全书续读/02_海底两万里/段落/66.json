@@ -1,0 +1,56 @@
+{
+ "id": 66,
+ "text": "“Did you call, sir?” said he, entering.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "14",
+   39
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "entering",
+  "call"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   39
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“Did you call, sir?”",
+ "contrast": " said he, entering.",
+ "previous": 0.4489803910255432,
+ "link": 1607,
+ "similarity": 0.7487,
+ "note": "邻段对照。跨章 1607，向量相近，未命中共词。",
+ "ask": "结合「entering」，答复改变了先前哪项要求？",
+ "interpretation": "“Did you call, sir?” 是仆人进入房间后主动询问的礼貌用语，暗示他刚被召唤或正等待指令。此句结构为一般疑问句，语气恭敬，体现仆人对主人身份的尊重。它与“entering”形成动作衔接，表明仆人进入后立即确认主人意图。未解决的问题：仆人如何得知主人“呼叫”？是否通过其他方式（如铃声）触发？原文未明示触发机制。",
+ "anchor": "“Did you call, sir?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 119,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "呼叫"
+ ]
+}

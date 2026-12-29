@@ -1,0 +1,137 @@
+{
+  "binary": "cut.exe",
+  "sha": "63fcfb76c80d57538312a9637429d5a4b99ac83e8b00d95684609b4c045471e9",
+  "args": [
+    "-f2"
+  ],
+  "events": [
+    {
+      "phase": "观察",
+      "stdin": "a\na\nb\na\n",
+      "stdout": "a\na\nb\na\n",
+      "code": 0,
+      "pid": 104112,
+      "elapsed_ms": 69.32
+    },
+    {
+      "phase": "观察",
+      "stdin": "a\tb\tc\nq\n",
+      "stdout": "b\nq\n",
+      "code": 0,
+      "pid": 125572,
+      "elapsed_ms": 58.44
+    },
+    {
+      "phase": "观察",
+      "stdin": "\tx\nab\tc\nabcd\tZ\n",
+      "stdout": "x\nc\nZ\n",
+      "code": 0,
+      "pid": 127768,
+      "elapsed_ms": 63.95
+    },
+    {
+      "phase": "观察",
+      "stdin": "\n\n",
+      "stdout": "\n\n",
+      "code": 0,
+      "pid": 110312,
+      "elapsed_ms": 64.81
+    },
+    {
+      "phase": "观察",
+      "stdin": "a\t\tc\n",
+      "stdout": "\n",
+      "code": 0,
+      "pid": 124448,
+      "elapsed_ms": 51.76
+    },
+    {
+      "phase": "观察",
+      "stdin": "",
+      "stdout": "",
+      "code": 0,
+      "pid": 124468,
+      "elapsed_ms": 52.32
+    },
+    {
+      "phase": "回归",
+      "stdin": "red\nred\nred\nBLUE\nred\n",
+      "stdout": "red\nred\nred\nBLUE\nred\n",
+      "code": 0,
+      "pid": 114172,
+      "elapsed_ms": 55.53
+    },
+    {
+      "phase": "回归",
+      "stdin": "name\tprice\tunits\ntea\t28\t2\nrice\t\t4\n",
+      "stdout": "price\n28\n\n",
+      "code": 0,
+      "pid": 124948,
+      "elapsed_ms": 63.66
+    },
+    {
+      "phase": "回归",
+      "stdin": "q\t\tz\nabc\tq\n\n\n",
+      "stdout": "\nq\n\n\n",
+      "code": 0,
+      "pid": 96064,
+      "elapsed_ms": 50.68
+    },
+    {
+      "phase": "回归",
+      "stdin": "  x\nx\nX\nx \nx \n",
+      "stdout": "  x\nx\nX\nx \nx \n",
+      "code": 0,
+      "pid": 129008,
+      "elapsed_ms": 44.2
+    },
+    {
+      "phase": "回归",
+      "stdin": "\t\n\t\n\t\t\ta\n",
+      "stdout": "\n\n\n",
+      "code": 0,
+      "pid": 120760,
+      "elapsed_ms": 54.88
+    },
+    {
+      "phase": "回归",
+      "stdin": "abcde\tq\tz\nend",
+      "stdout": "q\nend\n",
+      "code": 0,
+      "pid": 111884,
+      "elapsed_ms": 64.08
+    },
+    {
+      "phase": "新留出",
+      "stdin": "a\tb\t\tc",
+      "stdout": "b\n",
+      "code": 0,
+      "pid": 124372,
+      "elapsed_ms": 66.01
+    },
+    {
+      "phase": "新留出",
+      "stdin": "\tn\t\t\n\nz\t",
+      "stdout": "n\n\n\n",
+      "code": 0,
+      "pid": 116688,
+      "elapsed_ms": 67.18
+    },
+    {
+      "phase": "新留出",
+      "stdin": "1\n1\n1\n2\n2\n1",
+      "stdout": "1\n1\n1\n2\n2\n1\n",
+      "code": 0,
+      "pid": 110652,
+      "elapsed_ms": 64.75
+    },
+    {
+      "phase": "新留出",
+      "stdin": "a\tb\n\t\tz\n",
+      "stdout": "b\n\n",
+      "code": 0,
+      "pid": 121088,
+      "elapsed_ms": 79.13
+    }
+  ]
+}

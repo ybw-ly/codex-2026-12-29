@@ -1,0 +1,54 @@
+{
+ "id": 232,
+ "text": "“Well?” asked the captain of the man at the wheel.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "57",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "wheel",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   50
+  ]
+ ],
+ "center": [
+  7,
+  50
+ ],
+ "quote": " asked the captain of the man at the wheel.",
+ "contrast": "“Well?”",
+ "previous": 0.40646183490753174,
+ "link": 2120,
+ "similarity": 0.8199,
+ "note": "邻段对照。跨章 2120，共词 asked。",
+ "ask": "结合「wheel」，答复改变了先前哪项要求？",
+ "interpretation": "船长向掌舵者发问，表明他正直接介入操作环节，暗示掌舵者可能刚完成某项动作或处于待命状态。此短语突显船长的权威与现场指挥关系，同时“at the wheel”暗示掌舵者是执行者而非决策者。未说明船长问的是什么，也未交代掌舵者反应，故其提问目的与后续行动仍存疑。",
+ "anchor": "asked the captain of the man at the wheel.",
+ "offset": 8,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 123,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

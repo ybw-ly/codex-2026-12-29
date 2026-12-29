@@ -1,0 +1,534 @@
+[
+  {
+    "card": 1,
+    "paragraph": 1,
+    "start": 0,
+    "end": 16,
+    "text": "黎明即起，洒扫庭除，要内外整洁。",
+    "tags": [],
+    "anchors": [
+      "意译"
+    ]
+  },
+  {
+    "card": 1,
+    "paragraph": 1,
+    "start": 16,
+    "end": 32,
+    "text": "既昏便息，关锁门户，必亲自检点。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 1,
+    "paragraph": 1,
+    "start": 32,
+    "end": 44,
+    "text": "一粥一饭，当思来处不易；",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 1,
+    "paragraph": 1,
+    "start": 44,
+    "end": 56,
+    "text": "半丝半缕，恒念物力维艰。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 1,
+    "paragraph": 1,
+    "start": 56,
+    "end": 70,
+    "text": "宜未雨而绸缪，毋临渴而掘井。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 1,
+    "paragraph": 1,
+    "start": 70,
+    "end": 84,
+    "text": "自奉必须俭约，宴客切勿流连。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": [
+      "写法"
+    ]
+  },
+  {
+    "card": 1,
+    "paragraph": 1,
+    "start": 84,
+    "end": 96,
+    "text": "器具质而洁，瓦缶胜金玉；",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 1,
+    "paragraph": 1,
+    "start": 96,
+    "end": 108,
+    "text": "饮食约而精，园蔬愈珍馐。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 2,
+    "paragraph": 2,
+    "start": 0,
+    "end": 10,
+    "text": "勿营华屋，勿谋良田。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 2,
+    "paragraph": 2,
+    "start": 10,
+    "end": 21,
+    "text": "三姑六婆，实淫盗之媒；",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 2,
+    "paragraph": 2,
+    "start": 21,
+    "end": 32,
+    "text": "婢美妾娇，非闺房之福。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 2,
+    "paragraph": 2,
+    "start": 32,
+    "end": 46,
+    "text": "僮仆勿用俊美，妻妾切忌艳妆。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 2,
+    "paragraph": 2,
+    "start": 46,
+    "end": 58,
+    "text": "祖宗虽远，祭祀不可不诚；",
+    "tags": [
+      "转折与例外",
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 2,
+    "paragraph": 2,
+    "start": 58,
+    "end": 70,
+    "text": "子孙虽愚，经书不可不读。",
+    "tags": [
+      "转折与例外",
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 2,
+    "paragraph": 2,
+    "start": 70,
+    "end": 84,
+    "text": "居身务期质朴，教子要有义方。",
+    "tags": [],
+    "anchors": [
+      "意译",
+      "写法"
+    ]
+  },
+  {
+    "card": 2,
+    "paragraph": 2,
+    "start": 84,
+    "end": 98,
+    "text": "勿贪意外之财，勿饮过量之酒。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 0,
+    "end": 11,
+    "text": "与肩挑贸易，毋占便宜；",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": [
+      "意译"
+    ]
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 11,
+    "end": 22,
+    "text": "见贫苦亲邻，须加温恤。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 22,
+    "end": 32,
+    "text": "刻薄成家，理无久享；",
+    "tags": [],
+    "anchors": [
+      "写法"
+    ]
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 32,
+    "end": 42,
+    "text": "伦常乖舛，立见消亡。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 42,
+    "end": 53,
+    "text": "兄弟叔侄，须分多润寡；",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 53,
+    "end": 64,
+    "text": "长幼内外，宜法肃辞严。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 64,
+    "end": 77,
+    "text": "听妇言，乖骨肉，岂是丈夫；",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 77,
+    "end": 90,
+    "text": "重资财，薄父母，不成人子。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 90,
+    "end": 101,
+    "text": "嫁女择佳婿，毋索重聘；",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 3,
+    "paragraph": 3,
+    "start": 101,
+    "end": 112,
+    "text": "娶媳求淑女，勿计厚奁。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 0,
+    "end": 13,
+    "text": "见富贵而生谄容者，最可耻；",
+    "tags": [],
+    "anchors": [
+      "意译"
+    ]
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 13,
+    "end": 26,
+    "text": "遇贫穷而作骄态者，贱莫甚。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 26,
+    "end": 37,
+    "text": "居家戒争讼，讼则终凶；",
+    "tags": [
+      "条件与推论"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 37,
+    "end": 48,
+    "text": "处世戒多言，言多必失。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 48,
+    "end": 68,
+    "text": "毋恃势力而凌逼孤寡，毋贪口腹而恣杀生禽。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": [
+      "写法"
+    ]
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 68,
+    "end": 78,
+    "text": "乖僻自是，悔误必多；",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 78,
+    "end": 88,
+    "text": "颓惰自甘，家道难成。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 88,
+    "end": 99,
+    "text": "狎昵恶少，久必受其累；",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 99,
+    "end": 110,
+    "text": "屈志老成，急则可相依。",
+    "tags": [
+      "条件与推论"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 110,
+    "end": 129,
+    "text": "轻听发言，安知非人之谮诉，当忍耐三思；",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 4,
+    "paragraph": 4,
+    "start": 129,
+    "end": 148,
+    "text": "因事相争，焉知非我之不是，须平心暗想。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 0,
+    "end": 10,
+    "text": "施惠无念，受恩莫忘。",
+    "tags": [],
+    "anchors": [
+      "意译"
+    ]
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 10,
+    "end": 24,
+    "text": "凡事当留余地，得意不宜再往。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 24,
+    "end": 36,
+    "text": "人有喜庆，不可生妒忌心；",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 36,
+    "end": 48,
+    "text": "人有祸患，不可生喜幸心。",
+    "tags": [
+      "取舍与规范"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 48,
+    "end": 58,
+    "text": "善欲人见，不是真善；",
+    "tags": [],
+    "anchors": [
+      "写法"
+    ]
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 58,
+    "end": 68,
+    "text": "恶恐人知，便是大恶。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 68,
+    "end": 80,
+    "text": "见色而起淫心，报在妻女；",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 80,
+    "end": 92,
+    "text": "匿怨而用暗箭，祸延子孙。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 92,
+    "end": 108,
+    "text": "家门和顺，虽饔飧不继，亦有余欢；",
+    "tags": [
+      "转折与例外"
+    ],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 108,
+    "end": 124,
+    "text": "国课早完，即囊橐无余，自得至乐。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 124,
+    "end": 136,
+    "text": "读书志在圣贤，非徒科第；",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 136,
+    "end": 148,
+    "text": "为官心存君国，岂计身家。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 148,
+    "end": 158,
+    "text": "守分安命，顺时听天。",
+    "tags": [],
+    "anchors": []
+  },
+  {
+    "card": 5,
+    "paragraph": 5,
+    "start": 158,
+    "end": 168,
+    "text": "为人若此，庶乎近焉。",
+    "tags": [
+      "条件与推论"
+    ],
+    "anchors": []
+  }
+]

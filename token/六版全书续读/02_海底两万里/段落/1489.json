@@ -1,0 +1,64 @@
+{
+ "id": 1489,
+ "text": "Arrived some cables’ length from the cetacean, the speed slackened, and the oars dipped noiselessly into the quiet waters. Ned Land, harpoon in hand, stood in the fore part of the boat. The harpoon used for striking the whale is generally attached to a very long cord, which runs out rapidly as the wounded creature draws it after him. But here the cord was not more than ten fathoms long, and the extremity was attached to a small barrel, which, by floating, was to show the course the dugong took under the water.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "27",
+   515
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "cord",
+  "attached",
+  "harpoon",
+  "fore"
+ ],
+ "spans": [
+  [
+   0,
+   122
+  ],
+  [
+   122,
+   185
+  ],
+  [
+   185,
+   335
+  ],
+  [
+   335,
+   515
+  ]
+ ],
+ "center": [
+  335,
+  515
+ ],
+ "quote": " But here the cord was not more than ten fathoms long, and the extremity was attached to a small barrel, which, by floating, was to show the course the dugong took under the water.",
+ "contrast": " Ned Land, harpoon in hand, stood in the fore part of the boat.",
+ "previous": 0.6852754354476929,
+ "link": 2195,
+ "similarity": 0.7595,
+ "note": "延续上段，线索「But」。跨章 2195，共词 cord, boat, waters, water。",
+ "ask": "结合「cord」，行动改变了谁的处境？",
+ "interpretation": "此处绳索仅十英寻长，末端连着浮桶，用于标记海牛水下行踪。此设计不同于常规捕鲸绳，后者需长绳拖曳伤兽。浮桶机制暗示目标非鲸类，而是潜行的海牛，且需水面追踪。但为何仅十英寻？若海牛潜深或逃逸，此绳长是否足够？原文未说明浮桶如何确保绳索不缠绕或断裂，亦未解释为何不采用更长绳索。",
+ "anchor": "But here the cord was not more than ten fathoms long, and the extremit",
+ "offset": 336,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 238,
+  "total_tokens": 349,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

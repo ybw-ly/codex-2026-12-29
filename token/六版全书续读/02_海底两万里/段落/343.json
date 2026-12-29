@@ -1,0 +1,69 @@
+{
+ "id": 343,
+ "text": "Whether this person was thirty-five or fifty years of age, I could not say. He was tall, had a large forehead, straight nose, a clearly cut mouth, beautiful teeth, with fine tapered hands, indicative of a highly nervous temperament. This man was certainly the most admirable specimen I had ever met. One particular feature was his eyes, rather far from each other, and which could take in nearly a quarter of the horizon at once.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "20",
+   429
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "nose",
+  "tall",
+  "highly",
+  "forehead"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ],
+  [
+   75,
+   232
+  ],
+  [
+   232,
+   299
+  ],
+  [
+   299,
+   429
+  ]
+ ],
+ "center": [
+  75,
+  232
+ ],
+ "quote": " He was tall, had a large forehead, straight nose, a clearly cut mouth, beautiful teeth, with fine tapered hands, indicative of a highly nervous temperament.",
+ "contrast": "Whether this person was thirty-five or fifty years of age, I could not say.",
+ "previous": 0.6883872151374817,
+ "link": 109,
+ "similarity": 0.685,
+ "note": "延续上段。跨章 109，共词 tall, person, years。",
+ "ask": "结合「nose」，观察者看不到什么？",
+ "interpretation": "该段落通过具体外貌特征刻画人物形象，其中“他高大、额头宽阔、鼻子笔直、嘴唇分明”等描述，旨在突出其体格与面部结构的端正与威严，暗示其内在气质的稳定与权威。这些特征与后文“神经质的手”形成对比，暗示其外在沉稳与内在敏感并存。但原文未解释为何这些外貌特征与“能一眼扫视近四分之一地平线”的眼睛共同构成“最令人钦佩的样本”，这一组合的合理性尚待说明。",
+ "anchor": "He was tall, had a large forehead, straight nose, a clearly cut mouth,",
+ "offset": 76,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 206,
+  "total_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他高大、额头宽阔、鼻子笔直、嘴唇分明",
+  "神经质的手",
+  "能一眼扫视近四分之一地平线",
+  "最令人钦佩的样本"
+ ]
+}

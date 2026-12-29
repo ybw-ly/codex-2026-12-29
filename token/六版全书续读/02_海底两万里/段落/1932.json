@@ -1,0 +1,56 @@
+{
+ "id": 1932,
+ "text": "“It is a massacre of mischievous creatures,” replied the captain; “and the Nautilus is not a butcher’s knife.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "70",
+   110
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "mischievous",
+  "butcher",
+  "massacre",
+  "knife"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "“It is a massacre of mischievous creatures,” replied the captain; “and the Nautilus is not a butcher’s knife.”",
+ "contrast": "",
+ "previous": 0.5485456585884094,
+ "link": 2321,
+ "similarity": 0.7766,
+ "note": "邻段对照。跨章 2321，共词 nautilus。",
+ "ask": "结合「mischievous」，动机来自自述还是旁观推断？",
+ "interpretation": "船长回应称“这是一场恶作剧生物的屠杀”，强调事件性质非人类所为，暗示攻击者非理性或非人类。他紧接着否定“鹦鹉螺号是屠刀”，意在撇清船舰的暴力意图，将责任归于自然或未知力量。此语既为辩护，亦为安抚，但未解释“恶作剧生物”为何被屠杀，也未说明船长是否参与或知情。",
+ "anchor": "“It is a massacre of mischievous creatures,” replied the captain; “and",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 142,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这是一场恶作剧生物的屠杀",
+  "鹦鹉螺号是屠刀",
+  "恶作剧生物"
+ ]
+}

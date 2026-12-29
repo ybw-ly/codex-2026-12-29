@@ -1,0 +1,56 @@
+{
+ "id": 661,
+ "text": "Soon after my arrival, my father spoke of my immediate marriage with Elizabeth. I remained silent.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "27",
+   98
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "immediate",
+  "arrival",
+  "marriage",
+  "silent"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   98
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "Soon after my arrival, my father spoke of my immediate marriage with Elizabeth.",
+ "contrast": " I remained silent.",
+ "previous": 0.5105648040771484,
+ "link": 507,
+ "similarity": 0.721,
+ "note": "邻段对照。跨章 507，共词 immediate, remained, elizabeth, father。",
+ "ask": "结合「immediate」，答复改变了先前哪项要求？",
+ "interpretation": "父亲在“我”刚抵达后不久便提出要立即安排与伊丽莎白的婚姻，这表明他急于推进此事，可能出于家族或社会压力。该短语强调时间紧迫性与父亲的主导性，暗示“我”尚未准备就绪。但原文未说明父亲为何如此急切，也未交代“我”沉默的具体原因，是抗拒、无奈还是默认？",
+ "anchor": "Soon after my arrival, my father spoke of my immediate marriage with E",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 133,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

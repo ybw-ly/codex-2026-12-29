@@ -1,0 +1,52 @@
+{
+ "id": 795,
+ "text": "Nearly every day, for some time, the panels of the drawing-room were opened, and we were never tired of penetrating the mysteries of the submarine world.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "20",
+   153
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "mysteries",
+  "tired",
+  "penetrating",
+  "drawing"
+ ],
+ "spans": [
+  [
+   0,
+   153
+  ]
+ ],
+ "center": [
+  0,
+  153
+ ],
+ "quote": "Nearly every day, for some time, the panels of the drawing-room were opened, and we were never tired of penetrating the mysteries of the submarine world.",
+ "contrast": "",
+ "previous": 0.5459858775138855,
+ "link": 1852,
+ "similarity": 0.6608,
+ "note": "邻段对照。跨章 1852，共词 submarine, time。",
+ "ask": "结合「mysteries」，观察者看不到什么？",
+ "interpretation": "“Nearly every day, for some time”表明频率与持续性，暗示观察行为具有规律性与阶段性；“panels of the drawing-room”指客厅的可开启面板，暗示装置非普通窗户，而是某种特殊设备；“were opened”是动作触发点，启动了后续的“penetrating the mysteries of the submarine world”这一认知过程。未解决的问题：为何这些面板仅在特定时段开启？是否与外部环境或内部机制有关？",
+ "anchor": "Nearly every day, for some time, the panels of the drawing-room were o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 147,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

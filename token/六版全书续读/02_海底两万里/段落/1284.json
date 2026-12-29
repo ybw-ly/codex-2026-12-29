@@ -1,0 +1,54 @@
+{
+ "id": 1284,
+ "text": "“Yes, mussels of certain waters in Scotland, Wales, Ireland, Saxony, Bohemia, and France.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "35",
+   90
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "mussels",
+  "ireland",
+  "scotland",
+  "wales"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "“Yes, mussels of certain waters in Scotland, Wales, Ireland, Saxony, Bohemia, and France.”",
+ "contrast": "",
+ "previous": 0.518154501914978,
+ "link": 2390,
+ "similarity": 0.5164,
+ "note": "邻段对照。跨章 2390，共词 waters。",
+ "ask": "结合「mussels」，观察者看不到什么？",
+ "interpretation": "该短语确认特定水域的贻贝存在，列举了苏格兰、威尔士、爱尔兰、萨克森和波西米亚等地，暗示这些区域的贻贝具有某种共同属性或研究价值。地理范围覆盖西欧与中欧，但未说明“certain waters”的具体标准，也未解释为何仅列这些地区。原文未解决“为何这些地方的贻贝被特别提及”这一问题，也未说明“certain waters”是否指水质、盐度或污染程度。",
+ "anchor": "“Yes, mussels of certain waters in Scotland, Wales, Ireland, Saxony, B",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 141,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何这些地方的贻贝被特别提及"
+ ]
+}

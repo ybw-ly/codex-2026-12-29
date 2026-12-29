@@ -1,0 +1,62 @@
+{
+ "id": 2121,
+ "text": "“Do you not understand,” he replied, “that this congelation of water will help us? Do you not see that, by its solidification, it would burst through this field of ice that imprisons us, as, when it freezes, it bursts the hardest stones? Do you not perceive that it would be an agent of safety instead of destruction?”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "26",
+   318
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "bursts",
+  "hardest",
+  "congelation",
+  "solidification"
+ ],
+ "spans": [
+  [
+   0,
+   82
+  ],
+  [
+   82,
+   237
+  ],
+  [
+   237,
+   318
+  ]
+ ],
+ "center": [
+  0,
+  82
+ ],
+ "quote": "“Do you not understand,” he replied, “that this congelation of water will help us?",
+ "contrast": " Do you not perceive that it would be an agent of safety instead of destruction?”",
+ "previous": 0.4386836290359497,
+ "link": 2056,
+ "similarity": 0.6143,
+ "note": "邻段对照，线索「instead」。跨章 2056，共词 replied, water。",
+ "ask": "结合「bursts」，转变之前的必要条件是什么？",
+ "interpretation": "他以反问句质询对方，强调“水的凝固”这一自然现象的潜在益处。该短语直接引出后文对冰裂解冰封的类比，暗示凝固力可突破物理束缚。明示其逻辑是：水结冰时能破坏坚硬物质，故可破除当前冰封困境。未解决的问题：为何对方未察觉此机制？是否因认知偏差或情境干扰？",
+ "anchor": "“Do you not understand,” he replied, “that this congelation of water w",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 192,
+  "total_tokens": 287,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "水的凝固"
+ ]
+}

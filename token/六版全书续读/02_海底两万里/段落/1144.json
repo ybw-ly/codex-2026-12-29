@@ -1,0 +1,51 @@
+{
+ "id": 1144,
+ "text": "“Yes, my boy.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "39",
+   14
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   14
+  ]
+ ],
+ "center": [
+  0,
+  14
+ ],
+ "quote": "“Yes, my boy.”",
+ "contrast": "",
+ "previous": 0.3595440089702606,
+ "link": 1056,
+ "similarity": 0.7845,
+ "note": "与上段关联较弱。跨章 1056，向量相近，未命中共词。",
+ "ask": "结合「“Yes, my boy.”」，答复改变了先前哪项要求？",
+ "interpretation": "“yes, my boy” 是一句简短的肯定回应，带有亲昵或权威的语气，暗示说话者与听者存在某种亲密或上下级关系。它可能用于安抚、鼓励或确认指令，语境中常伴随情感色彩。该短语与前文未明确的对话对象形成互动，但未说明“boy”具体指谁，也未解释为何用“my”而非“your”或“his”。原文未解决“boy”身份及“my”所指范围，仅明示语气与关系，未揭示深层动机或语境背景。",
+ "anchor": "“Yes, my boy.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 110,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes, my boy",
+  "your",
+  "his"
+ ]
+}

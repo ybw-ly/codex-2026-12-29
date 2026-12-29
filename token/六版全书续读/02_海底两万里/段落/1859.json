@@ -1,0 +1,57 @@
+{
+ "id": 1859,
+ "text": "But the operation being over, Captain Nemo said: “Let us go up; we must not abuse our position, nor expose the Nautilus too long to such great pressure.”",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "14",
+   153
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "abuse",
+  "expose",
+  "operation",
+  "position"
+ ],
+ "spans": [
+  [
+   0,
+   153
+  ]
+ ],
+ "center": [
+  0,
+  153
+ ],
+ "quote": "But the operation being over, Captain Nemo said: “Let us go up; we must not abuse our position, nor expose the Nautilus too long to such great pressure.”",
+ "contrast": "",
+ "previous": 0.5977596044540405,
+ "link": 1523,
+ "similarity": 0.8023,
+ "note": "邻段对照，线索「But」。跨章 1523，共词 nemo。",
+ "ask": "结合「abuse」，动机来自自述还是旁观推断？",
+ "interpretation": "操作结束后，尼莫船长提议上升，强调不可滥用优势或让鹦鹉螺号长期承受高压。此语体现他对潜艇安全的谨慎态度，将“上升”与“避免压力暴露”直接关联。未说明为何“操作”后必须立即上升，也未解释“高压”对潜艇的具体威胁程度。",
+ "anchor": "But the operation being over, Captain Nemo said: “Let us go up; we mus",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 71,
+  "prompt_tokens": 155,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "上升",
+  "避免压力暴露",
+  "操作",
+  "高压"
+ ]
+}

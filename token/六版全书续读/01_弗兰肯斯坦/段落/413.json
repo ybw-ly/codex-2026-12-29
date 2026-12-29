@@ -1,0 +1,68 @@
+{
+ "id": 413,
+ "text": "“The winter advanced, and an entire revolution of the seasons had taken place since I awoke into life. My attention, at this time, was solely directed towards my plan of introducing myself into the cottage of my protectors. I revolved many projects; but that on which I finally fixed was, to enter the dwelling when the blind old man should be alone. I had sagacity enough to discover that the unnatural hideousness of my person was the chief object of horror with those who had formerly beheld me. My voice, although harsh, had nothing terrible in it; I thought, therefore, that if, in the absence of his children, I could gain the good-will and mediation of the old De Lacey, I might, by his means, be tolerated by my younger protectors.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "14",
+   739
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "protectors",
+  "revolution",
+  "seasons",
+  "solely"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   223
+  ],
+  [
+   223,
+   350
+  ],
+  [
+   350,
+   498
+  ],
+  [
+   498,
+   739
+  ]
+ ],
+ "center": [
+  498,
+  739
+ ],
+ "quote": " My voice, although harsh, had nothing terrible in it; I thought, therefore, that if, in the absence of his children, I could gain the good-will and mediation of the old De Lacey, I might, by his means, be tolerated by my younger protectors.",
+ "contrast": " I revolved many projects; but that on which I finally fixed was, to enter the dwelling when the blind old man should be alone.",
+ "previous": 0.7342032790184021,
+ "link": 444,
+ "similarity": 0.8098,
+ "note": "延续上段，线索「but」。跨章 444，共词 lacey, children, person, cottage。",
+ "ask": "结合「protectors」，行动改变了谁的处境？",
+ "interpretation": "弗兰肯斯坦的语音虽粗粝，却无骇人之处，他据此推断，若能在盲眼老人独处时以温和姿态争取其好感，或可借其斡旋获得年轻保护者接纳。此判断基于他对他人恐惧来源的观察——外貌恐怖是主因，而非声音。但原文未说明他如何确保老人独处，亦未交代老人是否真能影响他人态度，其策略可行性存疑。",
+ "anchor": "My voice, although harsh, had nothing terrible in it; I thought, there",
+ "offset": 499,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 278,
+  "total_tokens": 375,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

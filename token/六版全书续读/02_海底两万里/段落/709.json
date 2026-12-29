@@ -1,0 +1,55 @@
+{
+ "id": 709,
+ "text": "“But this air must be rapidly used?”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "62",
+   36
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "used",
+  "rapidly"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ]
+ ],
+ "center": [
+  0,
+  36
+ ],
+ "quote": "“But this air must be rapidly used?”",
+ "contrast": "",
+ "previous": 0.4605170488357544,
+ "link": 535,
+ "similarity": 0.6608,
+ "note": "邻段对照，线索「But」。跨章 535，向量相近，未命中共词。",
+ "ask": "结合「used」，答复改变了先前哪项要求？",
+ "interpretation": "该句为疑问句，明示说话者对“空气必须迅速被使用”的前提提出质疑，暗示前文可能有“空气需快速消耗”的论断。其语境中“必须”一词强调强制性，但疑问语气表明说话者怀疑该前提的合理性或必要性。未解决的问题是：为何空气“必须”被迅速使用？是否有其他因素或条件未被提及？",
+ "anchor": "“But this air must be rapidly used?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 117,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "空气必须迅速被使用",
+  "空气需快速消耗",
+  "必须",
+  "必须"
+ ]
+}

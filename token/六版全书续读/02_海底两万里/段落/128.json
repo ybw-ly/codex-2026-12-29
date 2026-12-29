@@ -1,0 +1,53 @@
+{
+ "id": 128,
+ "text": "“Without my perceiving it?”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "30",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "perceiving"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  27
+ ],
+ "quote": "“Without my perceiving it?”",
+ "contrast": "",
+ "previous": 0.17096416652202606,
+ "link": 1811,
+ "similarity": 0.6033,
+ "note": "与上段关联较弱。跨章 1811，向量相近，未命中共词。",
+ "ask": "结合「perceiving」，观察者看不到什么？",
+ "interpretation": "该短语是角色对某事未被自己察觉的质疑，暗示事件的发生或存在未被其主观意识捕捉。它与前文所述“他人已知”或“客观事实已发生”形成对比，凸显认知与现实的脱节。此句明示角色对自身认知局限的反思，但未说明“未被察觉”的具体事件是什么，也未解释为何角色会如此质疑，这构成原文尚未解决的具体问题。",
+ "anchor": "“Without my perceiving it?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 115,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他人已知",
+  "客观事实已发生",
+  "未被察觉"
+ ]
+}

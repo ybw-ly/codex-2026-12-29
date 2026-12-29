@@ -1,0 +1,60 @@
+{
+ "id": 1844,
+ "text": "“Never mind the gingerbread,” said I; “let us continue our interesting walk.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "47",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "gingerbread",
+  "continue",
+  "interesting",
+  "walk"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "“Never mind the gingerbread,” said I; “let us continue our interesting walk.”",
+ "contrast": "",
+ "previous": 0.5829001665115356,
+ "link": 1954,
+ "similarity": 0.6127,
+ "note": "邻段对照。跨章 1954，向量相近，未命中共词。",
+ "ask": "结合「gingerbread」，行动改变了谁的处境？",
+ "interpretation": "说话者主动打断对“姜饼”的关注，强调继续前行的趣味性，暗示“姜饼”非重点，而“有趣散步”才是当前核心。此语体现行动优先于琐碎事物，但未说明为何“姜饼”被轻视，也未解释“有趣”具体指什么，仅明示态度转换，未解决“有趣”与“姜饼”间潜在矛盾。",
+ "anchor": "“Never mind the gingerbread,” said I; “let us continue our interesting",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 134,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "姜饼",
+  "姜饼",
+  "有趣散步",
+  "姜饼",
+  "有趣",
+  "有趣",
+  "姜饼"
+ ]
+}

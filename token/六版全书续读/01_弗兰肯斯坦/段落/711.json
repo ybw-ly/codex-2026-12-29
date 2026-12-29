@@ -1,0 +1,61 @@
+{
+ "id": 711,
+ "text": "My first resolution was to quit Geneva for ever; my country, which, when I was happy and beloved, was dear to me, now, in my adversity, became hateful. I provided myself with a sum of money, together with a few jewels which had belonged to my mother, and departed.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "3",
+   264
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "adversity",
+  "jewels",
+  "belonged",
+  "hateful"
+ ],
+ "spans": [
+  [
+   0,
+   151
+  ],
+  [
+   151,
+   264
+  ]
+ ],
+ "center": [
+  0,
+  151
+ ],
+ "quote": "My first resolution was to quit Geneva for ever; my country, which, when I was happy and beloved, was dear to me, now, in my adversity, became hateful.",
+ "contrast": " I provided myself with a sum of money, together with a few jewels which had belonged to my mother, and departed.",
+ "previous": 0.5311586856842041,
+ "link": 454,
+ "similarity": 0.7375,
+ "note": "邻段对照。跨章 454，共词 geneva, country。",
+ "ask": "结合「adversity」，行动改变了谁的处境？",
+ "interpretation": "作者首度决意永远离开日内瓦，因身处逆境，故对祖国由爱转恨。此“which”引导的定语从句明确说明“国家”在顺境时令人眷恋，而今却令人厌恶，凸显情感转折。该句与后文“我携款与母遗珠宝离境”形成因果：情绪驱动行动。未解问题：作者为何在“幸福受爱”时爱国家，而“逆境”即刻引发恨意？此因果是否必然？",
+ "anchor": "My first resolution was to quit Geneva for ever; my country, which, wh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 176,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "国家",
+  "我携款与母遗珠宝离境",
+  "幸福受爱",
+  "逆境"
+ ]
+}

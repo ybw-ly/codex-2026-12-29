@@ -1,0 +1,63 @@
+{
+ "id": 553,
+ "text": "As I looked on him, his countenance expressed the utmost extent of malice and treachery. I thought with a sensation of madness on my promise of creating another like to him, and trembling with passion, tore to pieces the thing on which I was engaged. The wretch saw me destroy the creature on whose future existence he depended for happiness, and, with a howl of devilish despair and revenge, withdrew.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "5",
+   402
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "treachery",
+  "creating",
+  "withdrew",
+  "pieces"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ],
+  [
+   88,
+   250
+  ],
+  [
+   250,
+   402
+  ]
+ ],
+ "center": [
+  250,
+  402
+ ],
+ "quote": " The wretch saw me destroy the creature on whose future existence he depended for happiness, and, with a howl of devilish despair and revenge, withdrew.",
+ "contrast": "As I looked on him, his countenance expressed the utmost extent of malice and treachery.",
+ "previous": 0.6961051225662231,
+ "link": 769,
+ "similarity": 0.7755,
+ "note": "延续上段。跨章 769，共词 madness, revenge, expressed, existence。",
+ "ask": "结合「treachery」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明，怪物目睹了创造者摧毁其诞生载体的行为，其存在依赖于该载体。此句明示怪物情绪崩溃、退避，暗示其生存与情感寄托被彻底切断。但原文未解释为何怪物“依赖”该载体——是生理需求？情感纽带？还是契约关系？这一因果未明，且“依赖”一词未说明具体机制，属猜测性推断。",
+ "anchor": "The wretch saw me destroy the creature on whose future existence he de",
+ "offset": 251,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 200,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "依赖",
+  "依赖"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2104,
+ "text": "“On which side?”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "9",
+   16
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "side"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ]
+ ],
+ "center": [
+  0,
+  16
+ ],
+ "quote": "“On which side?”",
+ "contrast": "",
+ "previous": 0.3043101131916046,
+ "link": 1631,
+ "similarity": 0.6189,
+ "note": "与上段关联较弱。跨章 1631，向量相近，未命中共词。",
+ "ask": "结合「side」，答复改变了先前哪项要求？",
+ "interpretation": "“On which side?” 是一个直接询问方位或立场的疑问句，常用于确认某人选择或站队的具体位置。它在对话中常作为转折或追问，暗示前文已提及选择或分歧。该短语本身无隐喻，但其语境可能暗示冲突、立场选择或决策未明。原文未说明提问者身份或被问者立场，因此无法判断其动机或后续发展。",
+ "anchor": "“On which side?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 111,
+  "total_tokens": 203,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

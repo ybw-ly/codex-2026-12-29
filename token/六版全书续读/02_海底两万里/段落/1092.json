@@ -1,0 +1,56 @@
+{
+ "id": 1092,
+ "text": "“Only by leaping over the hatches you have opened.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "94",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "leaping",
+  "hatches",
+  "opened"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ]
+ ],
+ "center": [
+  0,
+  51
+ ],
+ "quote": "“Only by leaping over the hatches you have opened.”",
+ "contrast": "",
+ "previous": 0.44208064675331116,
+ "link": 548,
+ "similarity": 0.6433,
+ "note": "邻段对照。跨章 548，向量相近，未命中共词。",
+ "ask": "结合「leaping」，行动改变了谁的处境？",
+ "interpretation": "该句强调行动必须超越自身制造的障碍，暗示责任与后果的循环：你开启的“舱口”（hatches）代表你主动创造的困境或选择，唯有“跃过”才能突破。此语含隐喻，将抽象困境具象化为物理动作，强化紧迫感。但未说明“舱口”具体指代何种情境，亦未解释“跃过”是否需协作或牺牲，其深层机制尚待厘清。",
+ "anchor": "“Only by leaping over the hatches you have opened.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 126,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "舱口",
+  "跃过",
+  "舱口",
+  "跃过"
+ ]
+}

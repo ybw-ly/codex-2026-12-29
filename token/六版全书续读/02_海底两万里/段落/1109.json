@@ -1,0 +1,63 @@
+{
+ "id": 1109,
+ "text": "Our course was directed to the west, and on the 11th of January we doubled Cape Wessel, situated in 135° longitude and 10° north latitude, which forms the east point of the Gulf of Carpentaria. The reefs were still numerous, but more equalized, and marked on the chart with extreme precision. The Nautilus easily avoided the breakers of Money to port, and the Victoria reefs to starboard, placed at 130° longitude, and on the tenth parallel which we strictly followed.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "4",
+   468
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "reefs",
+  "longitude",
+  "strictly",
+  "avoided"
+ ],
+ "spans": [
+  [
+   0,
+   193
+  ],
+  [
+   193,
+   292
+  ],
+  [
+   292,
+   468
+  ]
+ ],
+ "center": [
+  0,
+  193
+ ],
+ "quote": "Our course was directed to the west, and on the 11th of January we doubled Cape Wessel, situated in 135° longitude and 10° north latitude, which forms the east point of the Gulf of Carpentaria.",
+ "contrast": " The reefs were still numerous, but more equalized, and marked on the chart with extreme precision.",
+ "previous": 0.5386917591094971,
+ "link": 2161,
+ "similarity": 0.7418,
+ "note": "邻段对照，线索「but」。跨章 2161，共词 parallel, forms, cape, north。",
+ "ask": "结合「reefs」，行动改变了谁的处境？",
+ "interpretation": "船队向西航行，于一月十一日绕过位于东经135度、北纬10度的韦塞尔角，该角为卡奔塔利亚湾东端。此地礁石虽仍密集，但分布更均匀，且在海图上标注精确。鹦鹉螺号顺利避开左侧“金钱礁”与右侧“维多利亚礁”，二者位于东经130度、北纬10度，航程中严格沿此纬线航行。未说明为何选择此纬线，亦未解释绕过韦塞尔角后是否调整航向。",
+ "anchor": "Our course was directed to the west, and on the 11th of January we dou",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 231,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "金钱礁",
+  "维多利亚礁"
+ ]
+}

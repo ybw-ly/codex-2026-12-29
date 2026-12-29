@@ -1,0 +1,56 @@
+{
+ "id": 1063,
+ "text": "“It is that to-morrow, at about this hour, we must open the hatches to renew the air of the Nautilus. Now if, at this moment, the Papuans should occupy the platform, I do not see how you could prevent them from entering.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "65",
+   221
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "occupy",
+  "entering",
+  "renew",
+  "papuans"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   221
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "“It is that to-morrow, at about this hour, we must open the hatches to renew the air of the Nautilus.",
+ "contrast": " Now if, at this moment, the Papuans should occupy the platform, I do not see how you could prevent them from entering.”",
+ "previous": 0.3171408772468567,
+ "link": 901,
+ "similarity": 0.7145,
+ "note": "与上段关联较弱，线索「if」。跨章 901，共词 nautilus。",
+ "ask": "结合「occupy」，行动改变了谁的处境？",
+ "interpretation": "明日此时需开启舱门换气，此为既定程序，不可更改。若此时帕皮人占据平台，因无物理阻隔或警报机制，无法阻止其进入。该句明示操作时间与不可控风险，暗示潜艇系统依赖固定周期，而外部威胁未被纳入安全预案。未解决的问题：为何不提前调整换气时间或设置物理屏障？",
+ "anchor": "“It is that to-morrow, at about this hour, we must open the hatches to",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 174,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

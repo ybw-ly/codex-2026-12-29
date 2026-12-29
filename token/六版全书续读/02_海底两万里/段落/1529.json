@@ -1,0 +1,56 @@
+{
+ "id": 1529,
+ "text": "On the walls of the narrow passage I could see nothing but brilliant rays, straight lines, furrows of fire, traced by the great speed, under the brilliant electric light. My heart beat fast.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "67",
+   190
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "brilliant",
+  "traced",
+  "furrows",
+  "fast"
+ ],
+ "spans": [
+  [
+   0,
+   170
+  ],
+  [
+   170,
+   190
+  ]
+ ],
+ "center": [
+  0,
+  170
+ ],
+ "quote": "On the walls of the narrow passage I could see nothing but brilliant rays, straight lines, furrows of fire, traced by the great speed, under the brilliant electric light.",
+ "contrast": " My heart beat fast.",
+ "previous": 0.5849795937538147,
+ "link": 181,
+ "similarity": 0.7002,
+ "note": "邻段对照，线索「but」。跨章 181，共词 light。",
+ "ask": "结合「brilliant」，观察者看不到什么？",
+ "interpretation": "该句描述狭窄通道墙壁上仅呈现明亮光线，如直线与火痕，由高速运动造成，且在电光下更显刺目。此视觉效果与“great speed”直接关联，强调速度带来的视觉冲击。明示的是视觉现象与速度的因果关系，但未解释为何电光会强化这种视觉，也未说明“furrows of fire”是否为比喻或真实物理现象。",
+ "anchor": "On the walls of the narrow passage I could see nothing but brilliant r",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 154,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,58 @@
+{
+ "id": 295,
+ "text": "“I saw,” murmured he—“I saw—but do not talk—reserve all your strength!”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "43",
+   71
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "talk",
+  "murmured",
+  "reserve",
+  "strength"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ]
+ ],
+ "center": [
+  0,
+  71
+ ],
+ "quote": "“I saw,” murmured he—“I saw—but do not talk—reserve all your strength!”",
+ "contrast": "",
+ "previous": 0.4588095545768738,
+ "link": 2322,
+ "similarity": 0.5763,
+ "note": "邻段对照，线索「but」。跨章 2322，向量相近，未命中共词。",
+ "ask": "结合「talk」，动机来自自述还是旁观推断？",
+ "interpretation": "他低语“我看见了”，但随即制止自己说话，强调“不要说话，保存所有力量”。此语暗示他目睹了重大事件，却选择沉默以保体力或避免暴露。前后“我看见了”重复，强化其见证的冲击力，而“不要说话”与“保存力量”构成行动指令，暗示紧迫或危险情境。未解问题：他为何如此急切地阻止自己说话？是因恐惧、伤势，还是策略性沉默？",
+ "anchor": "“I saw,” murmured he—“I saw—but do not talk—reserve all your strength!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 141,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我看见了",
+  "不要说话，保存所有力量",
+  "我看见了",
+  "不要说话",
+  "保存力量"
+ ]
+}

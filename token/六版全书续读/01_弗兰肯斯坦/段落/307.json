@@ -1,0 +1,72 @@
+{
+ "id": 307,
+ "text": "“Abhorred monster! fiend that thou art! the tortures of hell are too mild a vengeance for thy crimes. Wretched devil! you reproach me with your creation; come on, then, that I may extinguish the spark which I so negligently bestowed.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "11",
+   234
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "reproach",
+  "spark",
+  "tortures",
+  "negligently"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   39
+  ],
+  [
+   39,
+   101
+  ],
+  [
+   101,
+   117
+  ],
+  [
+   117,
+   234
+  ]
+ ],
+ "center": [
+  101,
+  117
+ ],
+ "quote": " Wretched devil!",
+ "contrast": " you reproach me with your creation; come on, then, that I may extinguish the spark which I so negligently bestowed.”",
+ "previous": 0.726660966873169,
+ "link": 482,
+ "similarity": 0.7757,
+ "note": "延续上段。跨章 482，共词 fiend。",
+ "ask": "结合「reproach」，答复改变了先前哪项要求？",
+ "interpretation": "“Wretched devil!”是说话者对造物的愤怒控诉，强调其自认的“轻率赐予”引发的后果。此短语与“tortures of hell”“extinguish the spark”形成递进式惩罚逻辑，凸显说话者对失控后果的懊悔与毁灭欲。明示其身份为创造者，但未说明“魔鬼”是否指代造物本身或其人格化投射。原文未解释“wretched”是否含怜悯成分，或仅用于强化谴责。",
+ "anchor": "Wretched devil!",
+ "offset": 102,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 161,
+  "total_tokens": 277,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "轻率赐予",
+  "魔鬼",
+  "wretched"
+ ]
+}

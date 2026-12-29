@@ -1,0 +1,62 @@
+{
+ "id": 344,
+ "text": "“I remember the first time that I did this the young woman, when she opened the door in the morning, appeared greatly astonished on seeing a great pile of wood on the outside. She uttered some words in a loud voice, and the youth joined her, who also expressed surprise. I observed, with pleasure, that he did not go to the forest that day, but spent it in repairing the cottage and cultivating the garden.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "9",
+   406
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "astonished",
+  "pile",
+  "forest",
+  "outside"
+ ],
+ "spans": [
+  [
+   0,
+   175
+  ],
+  [
+   175,
+   270
+  ],
+  [
+   270,
+   406
+  ]
+ ],
+ "center": [
+  0,
+  175
+ ],
+ "quote": "“I remember the first time that I did this the young woman, when she opened the door in the morning, appeared greatly astonished on seeing a great pile of wood on the outside.",
+ "contrast": " I observed, with pleasure, that he did not go to the forest that day, but spent it in repairing the cottage and cultivating the garden.",
+ "previous": 0.6338841915130615,
+ "link": 332,
+ "similarity": 0.7721,
+ "note": "邻段对照，线索「but」。跨章 332，共词 joined, garden, wood, youth。",
+ "ask": "结合「astonished」，行动改变了谁的处境？",
+ "interpretation": "作者回忆首次实施某行为时，年轻女子清晨开门见门外堆满木材，大感惊讶并高声说话，青年也随声附和表示惊讶。作者观察到青年未去森林，转而修缮房屋与整理花园。此处“我 remember the first time that I did this the young woman”明示作者在描述首次执行某事时女子的反应，但“this”具体指代未明，是行为还是结果？作者未解释“我”为何“做”此事，亦未说明该行为对后续事件的影响。",
+ "anchor": "“I remember the first time that I did this the young woman, when she o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 201,
+  "total_tokens": 320,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我 remember the first time that I did this the young woman"
+ ]
+}

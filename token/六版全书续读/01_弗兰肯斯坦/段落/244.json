@@ -1,0 +1,58 @@
+{
+ "id": 244,
+ "text": "“She is innocent, my Elizabeth,” said I, “and that shall be proved; fear nothing, but let your spirits be cheered by the assurance of her acquittal.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "50",
+   149
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "cheered",
+  "assurance",
+  "acquittal",
+  "proved"
+ ],
+ "spans": [
+  [
+   0,
+   149
+  ]
+ ],
+ "center": [
+  0,
+  149
+ ],
+ "quote": "“She is innocent, my Elizabeth,” said I, “and that shall be proved; fear nothing, but let your spirits be cheered by the assurance of her acquittal.”",
+ "contrast": "",
+ "previous": 0.7146424055099487,
+ "link": 268,
+ "similarity": 0.7666,
+ "note": "延续上段，线索「but」。跨章 268，共词 innocent, elizabeth。",
+ "ask": "结合「cheered」，动机来自自述还是旁观推断？",
+ "interpretation": "说话者明确宣称“她无罪”，并承诺将证明这一点，语气坚定，旨在安抚听者。此句结构上以“她无罪”为核心断言，后接“将被证实”强化确定性，同时“别害怕”暗示此前存在担忧。但未说明“如何证明”，也未交代听者为何恐惧，这些细节未在句中展开，构成原文未解决的悬疑。",
+ "anchor": "“She is innocent, my Elizabeth,” said I, “and that shall be proved; fe",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 152,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "她无罪",
+  "她无罪",
+  "将被证实",
+  "别害怕",
+  "如何证明"
+ ]
+}

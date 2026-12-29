@@ -1,0 +1,60 @@
+{
+ "id": 1338,
+ "text": "Then, following the captain’s example, I allowed myself to be dressed in the heavy copper helmet, and our reservoirs of air were at once in activity. An instant after, we were landed, one after the other, in about two feet of water upon an even sand. Captain Nemo made a sign with his hand, and we followed him by a gentle declivity till we disappeared under the waves.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "28",
+   369
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "gentle",
+  "activity",
+  "helmet",
+  "example"
+ ],
+ "spans": [
+  [
+   0,
+   149
+  ],
+  [
+   149,
+   250
+  ],
+  [
+   250,
+   369
+  ]
+ ],
+ "center": [
+  250,
+  369
+ ],
+ "quote": " Captain Nemo made a sign with his hand, and we followed him by a gentle declivity till we disappeared under the waves.",
+ "contrast": "Then, following the captain’s example, I allowed myself to be dressed in the heavy copper helmet, and our reservoirs of air were at once in activity.",
+ "previous": 0.6231442093849182,
+ "link": 767,
+ "similarity": 0.8345,
+ "note": "邻段对照。跨章 767，共词 sand, feet, water, nemo。",
+ "ask": "结合「gentle」，行动改变了谁的处境？",
+ "interpretation": "Captain Nemo用手势示意，众人随之沿缓坡潜入水中。此动作是明确指令，体现其权威与团队服从关系。手势与“gentle declivity”形成空间动态衔接，暗示潜行路径平缓可控。未解问题：手势具体含义未知，是否为预设信号或临时约定？原文未说明其视觉特征或上下文语境。",
+ "anchor": "Captain Nemo made a sign with his hand, and we followed him by a gentl",
+ "offset": 251,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 200,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

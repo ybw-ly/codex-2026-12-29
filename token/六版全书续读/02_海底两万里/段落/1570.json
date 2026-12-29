@@ -1,0 +1,52 @@
+{
+ "id": 1570,
+ "text": "“And you will try and save yourself by swimming?”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "38",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "save",
+  "swimming",
+  "yourself",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ]
+ ],
+ "center": [
+  0,
+  49
+ ],
+ "quote": "“And you will try and save yourself by swimming?”",
+ "contrast": "",
+ "previous": 0.3983026444911957,
+ "link": 1185,
+ "similarity": 0.5885,
+ "note": "邻段对照。跨章 1185，共词 save。",
+ "ask": "结合「save」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是对话中一方对另一方的质疑，暗示对方打算通过游泳自救，但语气带有不信任或讽刺。它与前文情境形成对比，可能预示对方处境危险且缺乏有效手段。该短语未说明对方是否真有游泳能力或是否真的会尝试，属于明示动作意图，但未解释为何游泳是唯一选择，也未说明环境是否允许游泳。",
+ "anchor": "“And you will try and save yourself by swimming?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 121,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

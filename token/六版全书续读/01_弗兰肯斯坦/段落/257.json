@@ -1,0 +1,97 @@
+{
+ "id": 257,
+ "text": "“I am,” said she, “the cousin of the unhappy child who was murdered, or rather his sister, for I was educated by, and have lived with his parents ever since and even long before, his birth. It may, therefore, be judged indecent in me to come forward on this occasion; but when I see a fellow-creature about to perish through the cowardice of her pretended friends, I wish to be allowed to speak, that I may say what I know of her character. I am well acquainted with the accused. I have lived in the same house with her, at one time for five and at another for nearly two years. During all that period she appeared to me the most amiable and benevolent of human creatures. She nursed Madame Frankenstein, my aunt, in her last illness, with the greatest affection and care; and afterwards attended her own mother during a tedious illness, in a manner that excited the admiration of all who knew her; after which she again lived in my uncle’s house, where she was beloved by all the family. She was warmly attached to the child who is now dead, and acted towards him like a most affectionate mother. For my own part, I do not hesitate to say, that, notwithstanding all the evidence produced against her, I believe and rely on her perfect innocence. She had no temptation for such an action: as to the bauble on which the chief proof rests, if she had earnestly desired it, I should have willingly given it to her; so much do I esteem and value her.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "11",
+   1447
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "illness",
+  "lived",
+  "mother",
+  "child"
+ ],
+ "spans": [
+  [
+   0,
+   189
+  ],
+  [
+   189,
+   434
+  ],
+  [
+   434,
+   440
+  ],
+  [
+   440,
+   479
+  ],
+  [
+   479,
+   578
+  ],
+  [
+   578,
+   672
+  ],
+  [
+   672,
+   917
+  ],
+  [
+   917,
+   988
+  ],
+  [
+   988,
+   1097
+  ],
+  [
+   1097,
+   1246
+  ],
+  [
+   1246,
+   1447
+  ]
+ ],
+ "center": [
+  0,
+  189
+ ],
+ "quote": "“I am,” said she, “the cousin of the unhappy child who was murdered, or rather his sister, for I was educated by, and have lived with his parents ever since and even long before, his birth.",
+ "contrast": " It may, therefore, be judged indecent in me to come forward on this occasion; but when I see a fellow-creature about to perish through the cowardice of her pretended friends, I wish to be allowed to speak, that I may say what I know of her char",
+ "previous": 0.6629437804222107,
+ "link": 289,
+ "similarity": 0.8016,
+ "note": "延续上段，线索「therefore」。跨章 289，共词 child, nursed, birth, murdered。",
+ "ask": "结合「illness」，答复改变了先前哪项要求？",
+ "interpretation": "她自称是被谋杀孩童的表亲，实为亲姐妹，因自孩童出生前便与父母同住，受其抚养。此身份使她自认在场合中“不雅”，但为救他人于危难，仍愿发声。她强调与被告共处多年，见证其温柔善良，甚至列举其照顾病患、抚养孩童等行为，以证其无辜。她未解释为何“表亲”身份会引发“不雅”之感，也未说明“不雅”是否为社会规范所致，或仅属个人判断。",
+ "anchor": "“I am,” said she, “the cousin of the unhappy child who was murdered, o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 436,
+  "total_tokens": 560,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不雅",
+  "表亲",
+  "不雅",
+  "不雅"
+ ]
+}

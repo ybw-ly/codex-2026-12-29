@@ -1,0 +1,9 @@
+{
+  "replay": {
+    "frames": 120,
+    "mae": 0.0,
+    "highest_frame_mae": 0.0,
+    "peak": 0
+  },
+  "blender_frame61_mae": 2.936713162535515
+}

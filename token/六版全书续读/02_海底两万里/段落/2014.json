@@ -1,0 +1,55 @@
+{
+ "id": 2014,
+ "text": "“Because then the orb of day describes such lengthened curves, that it is difficult to measure exactly its height above the horizon, and grave errors may be made with instruments.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "37",
+   180
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "errors",
+  "curves",
+  "difficult",
+  "describes"
+ ],
+ "spans": [
+  [
+   0,
+   180
+  ]
+ ],
+ "center": [
+  0,
+  180
+ ],
+ "quote": "“Because then the orb of day describes such lengthened curves, that it is difficult to measure exactly its height above the horizon, and grave errors may be made with instruments.”",
+ "contrast": "",
+ "previous": 0.23405244946479797,
+ "link": 622,
+ "similarity": 0.5972,
+ "note": "与上段关联较弱，线索「Because」。跨章 622，共词 horizon。",
+ "ask": "结合「errors」，观察者看不到什么？",
+ "interpretation": "该句说明日球在特定时段（如黎明或黄昏）轨迹拉长，导致其高度角难以精确测量。短语“describes such lengthened curves”指太阳路径在地平线附近弯曲且延伸，使传统仪器测量误差增大。此现象与观测时间相关，但未说明为何“长度”会直接导致“测量困难”，也未解释仪器如何受此影响。",
+ "anchor": "“Because then the orb of day describes such lengthened curves, that it",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 150,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "长度",
+  "测量困难"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": 212,
+ "text": "The crew waited impatiently for their chief’s orders. The latter, after having observed the animal attentively, called the engineer. The engineer ran to him.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "37",
+   157
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "engineer",
+  "impatiently",
+  "chief",
+  "latter"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ],
+  [
+   53,
+   132
+  ],
+  [
+   132,
+   157
+  ]
+ ],
+ "center": [
+  53,
+  132
+ ],
+ "quote": " The latter, after having observed the animal attentively, called the engineer.",
+ "contrast": "The crew waited impatiently for their chief’s orders.",
+ "previous": 0.4203202724456787,
+ "link": 93,
+ "similarity": 0.7319,
+ "note": "邻段对照。跨章 93，共词 engineer, animal。",
+ "ask": "结合「engineer」，行动改变了谁的处境？",
+ "interpretation": "“the latter”指代前文提到的“chief”，其动作是“after having observed the animal attentively”，表明他先仔细观察动物，随后“called the engineer”，说明决策前有观察环节。此句明示观察与呼叫的因果关系，但未说明为何观察后立即呼叫，也未交代动物状态是否影响决策，该因果机制尚待解释。",
+ "anchor": "The latter, after having observed the animal attentively, called the e",
+ "offset": 54,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 146,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the latter"
+ ]
+}

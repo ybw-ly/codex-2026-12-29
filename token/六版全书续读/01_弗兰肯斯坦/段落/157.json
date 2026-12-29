@@ -1,0 +1,52 @@
+{
+ "id": 157,
+ "text": "“It gives me the greatest delight to see you; but tell me how you left my father, brothers, and Elizabeth.”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "13",
+   107
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "brothers",
+  "gives",
+  "tell",
+  "greatest"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "“It gives me the greatest delight to see you; but tell me how you left my father, brothers, and Elizabeth.”",
+ "contrast": "",
+ "previous": 0.6041414737701416,
+ "link": 229,
+ "similarity": 0.6703,
+ "note": "邻段对照，线索「but」。跨章 229，共词 delight, elizabeth, father。",
+ "ask": "结合「brothers」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表达说话者见到对方时的强烈喜悦，但随即转向关心对方离别时的情形。前半句是情感表达，后半句是转折，引出对过往事件的追问。这种结构暗示说话者重视关系，且对对方的离开有未解之疑。未解决的问题是：说话者为何在表达喜悦后立刻追问离开细节？是否隐含责备或担忧？",
+ "anchor": "“It gives me the greatest delight to see you; but tell me how you left",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 140,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

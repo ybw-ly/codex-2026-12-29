@@ -1,0 +1,54 @@
+{
+ "id": 1580,
+ "text": "“Because Captain Nemo cannot hide from himself that we have not given up all hope of regaining our liberty, and he will be on his guard, above all, in the seas, and in the sight of European coasts.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "48",
+   198
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "regaining",
+  "hide",
+  "guard",
+  "european"
+ ],
+ "spans": [
+  [
+   0,
+   198
+  ]
+ ],
+ "center": [
+  0,
+  198
+ ],
+ "quote": "“Because Captain Nemo cannot hide from himself that we have not given up all hope of regaining our liberty, and he will be on his guard, above all, in the seas, and in the sight of European coasts.”",
+ "contrast": "",
+ "previous": 0.32146596908569336,
+ "link": 1685,
+ "similarity": 0.7821,
+ "note": "与上段关联较弱，线索「Because」。跨章 1685，共词 seas, nemo。",
+ "ask": "结合「regaining」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示尼莫船长无法掩饰自己对众人未放弃夺回自由的意识，暗示其心理状态受此影响。此认知促使他特别警惕海上及欧洲沿岸，构成其防御行为的动机。但原文未说明尼莫为何仍保留“未放弃”的信念，也未解释他如何得知众人仍怀希望，这些属于未解答的心理与信息来源问题。",
+ "anchor": "“Because Captain Nemo cannot hide from himself that we have not given ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 162,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未放弃"
+ ]
+}

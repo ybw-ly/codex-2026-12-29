@@ -1,0 +1,49 @@
+{
+ "id": 1691,
+ "text": "“The sea is bad.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "15",
+   17
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   17
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“The sea is bad.”",
+ "contrast": "",
+ "previous": 0.5554835200309753,
+ "link": 877,
+ "similarity": 0.7744,
+ "note": "邻段对照。跨章 877，向量相近，未命中共词。",
+ "ask": "结合「“The sea is bad.”」，观察者看不到什么？",
+ "interpretation": "该句明示“海况恶劣”，是直接陈述判断，未附加修饰或语境。其与“bad”一词的关联体现为对自然环境的负面评价，但未说明“坏”指风浪、温度或能见度等具体维度。原文未解释“坏”的标准或依据，亦未说明说话者身份或观察视角，故无法判断该判断是否主观或客观。此句缺乏上下文支撑，其“坏”之程度与影响范围仍属未解问题。",
+ "anchor": "“The sea is bad.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 110,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海况恶劣"
+ ]
+}

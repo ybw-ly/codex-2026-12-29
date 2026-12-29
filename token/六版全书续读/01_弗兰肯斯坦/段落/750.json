@@ -1,0 +1,72 @@
+{
+ "id": 750,
+ "text": "My unfortunate guest regards me with the tenderest compassion. He endeavours to fill me with hope; and talks as if life were a possession which he valued. He reminds me how often the same accidents have happened to other navigators who have attempted this sea, and, in spite of myself, he fills me with cheerful auguries. Even the sailors feel the power of his eloquence: when he speaks they no longer despair; he rouses their energies and, while they hear his voice, they believe these vast mountains of ice are mole-hills which will vanish before the resolutions of man. These feelings are transitory; each day of expectation delayed fills them with fear, and I almost dread a mutiny caused by this despair.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "44",
+   709
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "fills",
+  "tenderest",
+  "reminds",
+  "speaks"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   154
+  ],
+  [
+   154,
+   321
+  ],
+  [
+   321,
+   566
+  ],
+  [
+   566,
+   572
+  ],
+  [
+   572,
+   709
+  ]
+ ],
+ "center": [
+  572,
+  709
+ ],
+ "quote": " These feelings are transitory; each day of expectation delayed fills them with fear, and I almost dread a mutiny caused by this despair.",
+ "contrast": " He endeavours to fill me with hope; and talks as if life were a possession which he valued.",
+ "previous": 0.6896733641624451,
+ "link": 69,
+ "similarity": 0.7908,
+ "note": "延续上段，线索「if」。跨章 69，共词 hear, voice, hope, life。",
+ "ask": "结合「fills」，动机来自自述还是旁观推断？",
+ "interpretation": "这些情绪是短暂的，期待的延宕每日加深恐惧，说明乐观情绪随时间消退，而恐惧逐渐累积。前文所述的希望与鼓舞被现实拖累，导致士气波动。明示的是情绪变化与时间推移的关系，猜测的是“我”是否已预见这种情绪崩溃。原文未解决：为何“我”对这种情绪波动如此敏感，是否暗示其自身心理状态？",
+ "anchor": "These feelings are transitory; each day of expectation delayed fills t",
+ "offset": 573,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 261,
+  "total_tokens": 351,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

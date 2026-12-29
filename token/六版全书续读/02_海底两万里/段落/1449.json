@@ -1,0 +1,55 @@
+{
+ "id": 1449,
+ "text": "“Yes, captain, although by this time I ought to have accustomed myself to be surprised at nothing since I have been on board your boat.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "72",
+   136
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "although",
+  "surprised",
+  "accustomed",
+  "ought"
+ ],
+ "spans": [
+  [
+   0,
+   136
+  ]
+ ],
+ "center": [
+  0,
+  136
+ ],
+ "quote": "“Yes, captain, although by this time I ought to have accustomed myself to be surprised at nothing since I have been on board your boat.”",
+ "contrast": "",
+ "previous": 0.2684345245361328,
+ "link": 1265,
+ "similarity": 0.6656,
+ "note": "与上段关联较弱，线索「although」。跨章 1265，向量相近，未命中共词。",
+ "ask": "结合「although」，转变之前的必要条件是什么？",
+ "interpretation": "说话者承认自己本应习惯于对船上发生的事不再惊讶，暗示其经历已足够久，理应麻木。但“ought to have”表明这种“习惯”尚未真正形成，形成反差——他仍常被意外触动。此句暗含对过往事件的回顾，但未说明具体哪件事令他惊讶，也未解释为何“本应习惯”却未实现。",
+ "anchor": "“Yes, captain, although by this time I ought to have accustomed myself",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 142,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "习惯",
+  "本应习惯"
+ ]
+}

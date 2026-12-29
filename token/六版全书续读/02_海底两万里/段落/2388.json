@@ -1,0 +1,62 @@
+{
+ "id": 2388,
+ "text": "The Canadian had stopped in his work. But one word many times repeated, a dreadful word, revealed the cause of the agitation spreading on board the Nautilus. It was not we the crew were looking after!",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "36",
+   200
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "word",
+  "spreading",
+  "revealed",
+  "agitation"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   157
+  ],
+  [
+   157,
+   200
+  ]
+ ],
+ "center": [
+  37,
+  157
+ ],
+ "quote": " But one word many times repeated, a dreadful word, revealed the cause of the agitation spreading on board the Nautilus.",
+ "contrast": "The Canadian had stopped in his work.",
+ "previous": 0.3132481276988983,
+ "link": 2112,
+ "similarity": 0.7906,
+ "note": "与上段关联较弱，线索「But」。跨章 2112，共词 stopped, work, crew, canadian。",
+ "ask": "结合「word」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明，船上骚动的根源并非来自船员自身，而是由一个反复出现、令人恐惧的词触发。这个词的重复暗示其具有强烈冲击力，足以动摇整艘船的秩序。它与“我们船员在照顾谁”形成对比，揭示了责任主体的错位。但原文未说明这个词具体是什么，也未解释为何它能引发如此剧烈反应，这是尚未解决的关键问题。",
+ "anchor": "But one word many times repeated, a dreadful word, revealed the cause ",
+ "offset": 38,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 157,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们船员在照顾谁"
+ ]
+}

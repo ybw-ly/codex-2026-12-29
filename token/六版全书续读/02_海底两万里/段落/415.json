@@ -1,0 +1,66 @@
+{
+ "id": 415,
+ "text": "The commander, leaning against a corner of the table with his arms folded, scanned us with profound attention. Did he hesitate to speak? Did he regret the words which he had just spoken in French? One might almost think so.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "5",
+   223
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "corner",
+  "folded",
+  "scanned",
+  "hesitate"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   136
+  ],
+  [
+   136,
+   196
+  ],
+  [
+   196,
+   223
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "The commander, leaning against a corner of the table with his arms folded, scanned us with profound attention.",
+ "contrast": " Did he regret the words which he had just spoken in French?",
+ "previous": 0.6361730694770813,
+ "link": 1130,
+ "similarity": 0.6774,
+ "note": "邻段对照。跨章 1130，共词 words。",
+ "ask": "结合「corner」，答复改变了先前哪项要求？",
+ "interpretation": "指挥官倚在桌角，双臂交叉，目光专注地审视我们。这一姿态暗示他处于戒备或沉思状态，与后文他是否犹豫发言、是否后悔用法语说话形成心理张力。身体语言强化了其内心的矛盾，但原文未明确说明他是否真的后悔，仅通过“one might almost think so”留下推测空间。",
+ "anchor": "The commander, leaning against a corner of the table with his arms fol",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 160,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "one might almost think so"
+ ]
+}

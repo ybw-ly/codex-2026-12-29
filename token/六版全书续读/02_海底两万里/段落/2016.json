@@ -1,0 +1,59 @@
+{
+ "id": 2016,
+ "text": "“I shall only use my chronometer,” replied Captain Nemo. “If tomorrow, the 21st of March, the disk of the sun, allowing for refraction, is exactly cut by the northern horizon, it will show that I am at the South Pole.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "39",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "chronometer",
+  "disk",
+  "refraction",
+  "allowing"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   218
+  ]
+ ],
+ "center": [
+  56,
+  218
+ ],
+ "quote": " “If tomorrow, the 21st of March, the disk of the sun, allowing for refraction, is exactly cut by the northern horizon, it will show that I am at the South Pole.”",
+ "contrast": "“I shall only use my chronometer,” replied Captain Nemo.",
+ "previous": 0.3417114019393921,
+ "link": 615,
+ "similarity": 0.7689,
+ "note": "与上段关联较弱，线索「If」。跨章 615，共词 will, nemo。",
+ "ask": "结合「chronometer」，行动改变了谁的处境？",
+ "interpretation": "该句明示了尼摩船长计划通过日出时太阳盘面被北地平线“切开”的现象来验证位置。他强调“允许折射”这一修正，说明观测需考虑大气影响，以确保精度。此方法依赖特定日期（3月21日）和地理条件（南纬90度），因此时太阳直射赤道，若在南极观测，太阳应恰好贴地平线升起。但原文未说明为何仅靠此一现象即可确认位置，也未解释如何排除其他纬度可能造成相似现象。",
+ "anchor": "“If tomorrow, the 21st of March, the disk of the sun, allowing for ref",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 175,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "切开",
+  "允许折射"
+ ]
+}

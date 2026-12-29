@@ -1,0 +1,62 @@
+{
+ "id": 354,
+ "text": "To his great disgust, the harpooner did not seem to have made himself more intelligible than I had. Our visitors did not stir. They evidently understood neither the language of Arago nor of Faraday.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "31",
+   198
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "stir",
+  "disgust",
+  "intelligible",
+  "visitors"
+ ],
+ "spans": [
+  [
+   0,
+   99
+  ],
+  [
+   99,
+   126
+  ],
+  [
+   126,
+   198
+  ]
+ ],
+ "center": [
+  126,
+  198
+ ],
+ "quote": " They evidently understood neither the language of Arago nor of Faraday.",
+ "contrast": "To his great disgust, the harpooner did not seem to have made himself more intelligible than I had.",
+ "previous": 0.44155389070510864,
+ "link": 779,
+ "similarity": 0.6619,
+ "note": "邻段对照。跨章 779，共词 seem, language, neither, evidently。",
+ "ask": "结合「stir」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明访客对科学术语毫无理解，连阿拉戈或法拉第的学术语言都听不懂，暗示他们缺乏科学素养。此短语与前文“捕鲸手未更清晰表达”形成对比，强调沟通障碍的根源在听众而非说话者。未解决的问题：为何访客对科学语言如此陌生？是否因文化背景或教育水平所致？原文未提供任何解释。",
+ "anchor": "They evidently understood neither the language of Arago nor of Faraday",
+ "offset": 127,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 156,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "捕鲸手未更清晰表达"
+ ]
+}

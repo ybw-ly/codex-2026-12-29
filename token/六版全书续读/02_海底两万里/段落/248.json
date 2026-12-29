@@ -1,0 +1,64 @@
+{
+ "id": 248,
+ "text": "However, it must be said in praise of the Abraham Lincoln, that she struggled on indefatigably. I cannot reckon the distance she made under three hundred miles during this unlucky day, November the 6th. But night came on, and overshadowed the rough ocean.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "73",
+   255
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "indefatigably",
+  "reckon",
+  "unlucky",
+  "struggled"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   202
+  ],
+  [
+   202,
+   255
+  ]
+ ],
+ "center": [
+  95,
+  202
+ ],
+ "quote": " I cannot reckon the distance she made under three hundred miles during this unlucky day, November the 6th.",
+ "contrast": "However, it must be said in praise of the Abraham Lincoln, that she struggled on indefatigably.",
+ "previous": 0.552093505859375,
+ "link": 87,
+ "similarity": 0.7113,
+ "note": "邻段对照，线索「However」。跨章 87，共词 abraham, lincoln。",
+ "ask": "结合「indefatigably」，行动改变了谁的处境？",
+ "interpretation": "该句明示作者无法确切计算“亚伯拉罕·林肯号”在11月6日当天航行距离，但明确指出其“不足三百海里”。此表述与前文“她顽强坚持”形成呼应，暗示即便在恶劣天气下，船仍持续航行，但航程数据因条件限制而模糊。未解决的问题是：为何作者无法精确计算？是否因夜间视线受限或记录缺失？",
+ "anchor": "I cannot reckon the distance she made under three hundred miles during",
+ "offset": 96,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 168,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号",
+  "不足三百海里",
+  "她顽强坚持"
+ ]
+}

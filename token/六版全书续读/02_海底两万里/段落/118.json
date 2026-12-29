@@ -1,0 +1,67 @@
+{
+ "id": 118,
+ "text": "“That is just what deceives you, professor,” replied Ned. “That the vulgar should believe in extraordinary comets traversing space, and in the existence of antediluvian monsters in the heart of the globe, may well be; but neither astronomers nor geologists believe in such chimeras. As a whaler, I have followed many a cetacean, harpooned a great number, and killed several; but, however strong or well-armed they may have been, neither their tails nor their weapons would have been able even to scratch the iron plates of a steamer.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "20",
+   534
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "neither",
+  "believe",
+  "antediluvian",
+  "harpooned"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   282
+  ],
+  [
+   282,
+   527
+  ],
+  [
+   527,
+   534
+  ]
+ ],
+ "center": [
+  0,
+  57
+ ],
+ "quote": "“That is just what deceives you, professor,” replied Ned.",
+ "contrast": " “That the vulgar should believe in extraordinary comets traversing space, and in the existence of antediluvian monsters in the heart of the globe, may well be; but neither astronomers nor geologists believe in such chimeras.",
+ "previous": 0.7143830060958862,
+ "link": 992,
+ "similarity": 0.7361,
+ "note": "延续上段，线索「but」。跨章 992，共词 professor。",
+ "ask": "结合「neither」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是内德对教授观点的直接反驳，他用“欺骗你”一词点明教授的信念是虚妄的。他随后以鲸鱼和蒸汽船的对比，说明自然现象无需超自然解释，强调科学实证。此语句是整段论证的起点，为后文的反证铺垫。但原文未解释教授具体相信什么，也未说明内德如何确认教授的“欺骗”——这是未解决的细节。",
+ "anchor": "“That is just what deceives you, professor,” replied Ned.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 233,
+  "total_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "欺骗你",
+  "欺骗"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 513,
+ "text": "It was in the latter end of September that I again quitted my native country. My journey had been my own suggestion, and Elizabeth, therefore, acquiesced: but she was filled with disquiet at the idea of my suffering, away from her, the inroads of misery and grief. It had been her care which provided me a companion in Clerval—and yet a man is blind to a thousand minute circumstances, which call forth a woman’s sedulous attention. She longed to bid me hasten my return,—a thousand conflicting emotions rendered her mute as she bade me a tearful silent farewell.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "15",
+   563
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "thousand",
+  "suggestion",
+  "bade",
+  "suffering"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ],
+  [
+   77,
+   264
+  ],
+  [
+   264,
+   432
+  ],
+  [
+   432,
+   563
+  ]
+ ],
+ "center": [
+  77,
+  264
+ ],
+ "quote": " My journey had been my own suggestion, and Elizabeth, therefore, acquiesced: but she was filled with disquiet at the idea of my suffering, away from her, the inroads of misery and grief.",
+ "contrast": "It was in the latter end of September that I again quitted my native country.",
+ "previous": 0.6449897289276123,
+ "link": 114,
+ "similarity": 0.8051,
+ "note": "邻段对照，线索「therefore」。跨章 114，共词 elizabeth。",
+ "ask": "结合「thousand」，动机来自自述还是旁观推断？",
+ "interpretation": "这段文字明确说明旅程是“我”主动提议的，因此伊丽莎白虽不情愿，也只能接受。她对“我”离乡的担忧显而易见，尤其因“我”可能遭遇痛苦，而她无力陪伴。她安排了克拉夫特作为同伴，但“我”对细节的忽视与她细致的关怀形成对比。她渴望“我”早日归返，却因情绪复杂而沉默告别。未解决的问题：为何伊丽莎白明知“我”会忽略细节，仍选择安排克拉夫特而非自己同行？",
+ "anchor": "My journey had been my own suggestion, and Elizabeth, therefore, acqui",
+ "offset": 78,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 239,
+  "total_tokens": 363,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

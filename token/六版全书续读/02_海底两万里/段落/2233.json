@@ -1,0 +1,76 @@
+{
+ "id": 2233,
+ "text": "Ah! how my heart beat with emotion and horror! The formidable beak of a cuttle-fish was open over Ned Land. The unhappy man would be cut in two. I rushed to his succor. But Captain Nemo was before me; his axe disappeared between the two enormous jaws, and, miraculously saved, the Canadian, rising, plunged his harpoon deep into the triple heart of the poulp.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "64",
+   359
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "heart",
+  "unhappy",
+  "saved",
+  "beak"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   46
+  ],
+  [
+   46,
+   107
+  ],
+  [
+   107,
+   144
+  ],
+  [
+   144,
+   168
+  ],
+  [
+   168,
+   359
+  ]
+ ],
+ "center": [
+  168,
+  359
+ ],
+ "quote": " But Captain Nemo was before me; his axe disappeared between the two enormous jaws, and, miraculously saved, the Canadian, rising, plunged his harpoon deep into the triple heart of the poulp.",
+ "contrast": " The unhappy man would be cut in two.",
+ "previous": 0.8092854619026184,
+ "link": 1935,
+ "similarity": 0.8104,
+ "note": "延续上段，线索「But」。跨章 1935，共词 open, canadian, land, nemo。",
+ "ask": "结合「heart」，动机来自自述还是旁观推断？",
+ "interpretation": "此时尼摩船长抢先一步，挥斧插入章鱼巨口，斧头瞬间被夹住消失于两颚之间，暗示其力量之强与动作之迅捷。此动作直接救下加拿大人，形成“先手干预”与“物理阻隔”的双重机制。但斧头为何能“消失”？是否因章鱼口部结构特殊？原文未解释斧头是否被完全吞没或仅卡住，此细节仍存疑。",
+ "anchor": "But Captain Nemo was before me; his axe disappeared between the two en",
+ "offset": 169,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 201,
+  "total_tokens": 303,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "先手干预",
+  "物理阻隔",
+  "消失"
+ ]
+}

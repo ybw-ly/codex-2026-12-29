@@ -1,0 +1,52 @@
+{
+ "id": 597,
+ "text": "The human frame could no longer support the agonies that I endured, and I was carried out of the room in strong convulsions.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "11",
+   124
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "agonies",
+  "convulsions",
+  "strong",
+  "support"
+ ],
+ "spans": [
+  [
+   0,
+   124
+  ]
+ ],
+ "center": [
+  0,
+  124
+ ],
+ "quote": "The human frame could no longer support the agonies that I endured, and I was carried out of the room in strong convulsions.",
+ "contrast": "",
+ "previous": 0.6734222769737244,
+ "link": 690,
+ "similarity": 0.6882,
+ "note": "延续上段。跨章 690，共词 carried, room。",
+ "ask": "结合「agonies」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明身体已无法承受作者所经历的痛苦，强调生理极限被突破。\"human frame\" 指肉体结构，\"support\" 表示承载能力，\"agonies\" 暗示剧烈痛苦，三者构成因果链：痛苦超出身体承受力。未解决的问题是：为何作者未提前预警或寻求帮助？此为明示事实，但动机或外部干预可能性属猜测。",
+ "anchor": "The human frame could no longer support the agonies that I endured, an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 143,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

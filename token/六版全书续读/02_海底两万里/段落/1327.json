@@ -1,0 +1,83 @@
+{
+ "id": 1327,
+ "text": "About half-past five, the first tints on the horizon showed the upper line of coast more distinctly. Flat enough in the east, it rose a little to the south. Five miles still lay between us, and it was indistinct, owing to the mist on the water. At six o’clock it became suddenly daylight, with that rapidity peculiar to tropical regions, which know neither dawn nor twilight. The solar rays pierced the curtain of clouds piled up on the eastern horizon, and the radiant orb rose rapidly. I saw land distinctly, with a few trees scattered here and there. The boat neared Manaar Island, which was rounded to the south. Captain Nemo rose from his seat and watched the sea.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "17",
+   669
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "distinctly",
+  "rose",
+  "piled",
+  "seat"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   156
+  ],
+  [
+   156,
+   244
+  ],
+  [
+   244,
+   375
+  ],
+  [
+   375,
+   487
+  ],
+  [
+   487,
+   553
+  ],
+  [
+   553,
+   616
+  ],
+  [
+   616,
+   669
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "About half-past five, the first tints on the horizon showed the upper line of coast more distinctly.",
+ "contrast": " The boat neared Manaar Island, which was rounded to the south.",
+ "previous": 0.640475869178772,
+ "link": 2022,
+ "similarity": 0.8735,
+ "note": "邻段对照。跨章 2022，共词 distinctly, rose, south, horizon。",
+ "ask": "结合「distinctly」，观察者看不到什么？",
+ "interpretation": "约五点半，地平线初现微光，使海岸轮廓逐渐清晰。此短语点明时间与视觉转折：天光初现时，原本模糊的海岸因光线增强而显现。与后文“五英里外仍朦胧”形成对比，强调雾气对视觉的影响。未解释为何“上岸线”最先清晰——是因光从地平线顶部先穿透雾层？此细节未说明，属原文未解之谜。",
+ "anchor": "About half-past five, the first tints on the horizon showed the upper ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 264,
+  "total_tokens": 366,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "五英里外仍朦胧",
+  "上岸线"
+ ]
+}

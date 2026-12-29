@@ -1,0 +1,66 @@
+{
+ "id": 1739,
+ "text": "“Just so,” said I; “and a warning to those shareholders would be an act of charity. But who knows if it would be well received? What gamblers usually regret above all is less the loss of their money, than of their foolish hopes. After all, I pity them less than the thousands of unfortunates to whom so much riches well distributed would have been profitable, while for them they will be forever barren.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "63",
+   404
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "less",
+  "shareholders",
+  "usually",
+  "hopes"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   127
+  ],
+  [
+   127,
+   228
+  ],
+  [
+   228,
+   404
+  ]
+ ],
+ "center": [
+  228,
+  404
+ ],
+ "quote": " After all, I pity them less than the thousands of unfortunates to whom so much riches well distributed would have been profitable, while for them they will be forever barren.”",
+ "contrast": " But who knows if it would be well received?",
+ "previous": 0.40709221363067627,
+ "link": 2273,
+ "similarity": 0.5915,
+ "note": "邻段对照，线索「But」。跨章 2273，共词 will。",
+ "ask": "结合「less」，转变之前的必要条件是什么？",
+ "interpretation": "“After all, I pity them less than the thousands of unfortunates to whom” 表示说话者在对比两类人：一类是赌徒（前文所指），另一类是“不幸者”，后者因财富分配不均而长期贫困。此短语强调说话者对赌徒的同情程度低于对后者。前者因赌输钱而懊悔，后者因缺乏资源而永远无法受益。此处“unfortunates”明示为经济弱势群体，但“well distributed”与“barren”暗示财富分配机制未被解决，原文未说明如何改变这一机制。",
+ "anchor": "After all, I pity them less than the thousands of unfortunates to whom",
+ "offset": 229,
+ "usage": {
+  "completion_tokens": 131,
+  "prompt_tokens": 205,
+  "total_tokens": 336,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不幸者"
+ ]
+}

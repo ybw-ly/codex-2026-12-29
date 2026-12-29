@@ -1,0 +1,57 @@
+{
+ "id": 1555,
+ "text": "“Then what do you hope for?” demanded the Canadian.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "23",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "demanded",
+  "hope",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   51
+  ]
+ ],
+ "center": [
+  28,
+  51
+ ],
+ "quote": " demanded the Canadian.",
+ "contrast": "“Then what do you hope for?”",
+ "previous": 0.3248671293258667,
+ "link": 1390,
+ "similarity": 0.7616,
+ "note": "与上段关联较弱。跨章 1390，共词 hope, canadian。",
+ "ask": "结合「demanded」，答复改变了先前哪项要求？",
+ "interpretation": "“demanded the Canadian”表明说话者是加拿大人，且语气强硬、带有质问性质，暗示其对前文所述内容不满或期待回应。此短语强化了对话中的对抗感，凸显说话者身份与情绪张力。但原文未说明“希望什么”的具体内容，也未解释为何加拿大人如此质问，其动机与背景仍属未解之谜。",
+ "anchor": "demanded the Canadian.",
+ "offset": 29,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 117,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "希望什么"
+ ]
+}

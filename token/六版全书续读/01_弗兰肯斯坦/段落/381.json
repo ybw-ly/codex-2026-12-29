@@ -1,0 +1,66 @@
+{
+ "id": 381,
+ "text": "“The name of the old man was De Lacey. He was descended from a good family in France, where he had lived for many years in affluence, respected by his superiors and beloved by his equals. His son was bred in the service of his country; and Agatha had ranked with ladies of the highest distinction. A few months before my arrival they had lived in a large and luxurious city called Paris, surrounded by friends, and possessed of every enjoyment which virtue, refinement of intellect, or taste, accompanied by a moderate fortune, could afford.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "3",
+   541
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "lived",
+  "equals",
+  "service",
+  "distinction"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   187
+  ],
+  [
+   187,
+   297
+  ],
+  [
+   297,
+   541
+  ]
+ ],
+ "center": [
+  38,
+  187
+ ],
+ "quote": " He was descended from a good family in France, where he had lived for many years in affluence, respected by his superiors and beloved by his equals.",
+ "contrast": "“The name of the old man was De Lacey.",
+ "previous": 0.42447325587272644,
+ "link": 82,
+ "similarity": 0.7152,
+ "note": "邻段对照。跨章 82，共词 respected, family, years, country。",
+ "ask": "结合「lived」，行动改变了谁的处境？",
+ "interpretation": "德莱斯先生出身法国名门，曾在当地长期生活，享有社会尊重与同辈爱戴。此句明示其家族背景与社会地位，暗示其过往生活稳定体面。与后文“巴黎奢华生活”形成因果衔接，说明其社会资源支撑了后续的优渥处境。但原文未说明他为何离开法国，亦未交代其家族在法国的衰落或迁徙动因，此为未解之点。",
+ "anchor": "He was descended from a good family in France, where he had lived for ",
+ "offset": 39,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 229,
+  "total_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "巴黎奢华生活"
+ ]
+}

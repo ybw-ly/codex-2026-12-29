@@ -1,0 +1,65 @@
+{
+ "id": 525,
+ "text": "“These are the usual nautical instruments,” I replied, “and I know the use of them. But these others, no doubt, answer to the particular requirements of the Nautilus. This dial with the movable needle is a manometer, is it not?”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "4",
+   228
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "dial",
+  "nautical",
+  "movable",
+  "needle"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   166
+  ],
+  [
+   166,
+   228
+  ]
+ ],
+ "center": [
+  166,
+  228
+ ],
+ "quote": " This dial with the movable needle is a manometer, is it not?”",
+ "contrast": " But these others, no doubt, answer to the particular requirements of the Nautilus.",
+ "previous": 0.7708758115768433,
+ "link": 719,
+ "similarity": 0.6882,
+ "note": "延续上段，线索「But」。跨章 719，共词 nautilus。",
+ "ask": "结合「dial」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对眼前仪器的推测，明确指出“带可动指针的仪表”可能为“压力计”，并以疑问句形式征询确认。该判断基于仪表外观与功能的类比推理，但未提供实证。其与前文“普通航海仪器”的对比，暗示此仪表为“鹦鹉螺号”特制设备。未解决的问题是：该仪表是否真为压力计？其测量对象是否为水压？",
+ "anchor": "This dial with the movable needle is a manometer, is it not?”",
+ "offset": 167,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 168,
+  "total_tokens": 269,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "带可动指针的仪表",
+  "压力计",
+  "普通航海仪器",
+  "鹦鹉螺号"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": 2225,
+ "text": "“A difficult enterprise.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "56",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "difficult",
+  "enterprise"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“A difficult enterprise.”",
+ "contrast": "",
+ "previous": 0.42130428552627563,
+ "link": 1767,
+ "similarity": 0.5946,
+ "note": "邻段对照。跨章 1767，向量相近，未命中共词。",
+ "ask": "结合「difficult」，行动改变了谁的处境？",
+ "interpretation": "“一个艰难的事业”是作者对某项任务或目标的直接评价，暗示其复杂性与挑战性。该短语常用于强调行动所需资源、时间或协调的高成本，可能与前文所述的多方利益冲突或技术障碍相关。但原文未说明“艰难”的具体表现，也未解释为何此评价被提出，因此读者无法判断其是否为客观陈述或主观判断。",
+ "anchor": "“A difficult enterprise.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 108,
+  "total_tokens": 198,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "一个艰难的事业",
+  "艰难"
+ ]
+}

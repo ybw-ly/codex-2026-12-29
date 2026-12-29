@@ -1,0 +1,66 @@
+{
+ "id": 603,
+ "text": "“M. Aronnax, an iron vessel costs £45 per ton. Now the Nautilus weighed 1,500. It came therefore to £67,500 and £80,000 more for fitting it up, and about £200,000 with the works of art and the collections it contains.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "42",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "weighed",
+  "collections",
+  "costs",
+  "fitting"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   46
+  ],
+  [
+   46,
+   78
+  ],
+  [
+   78,
+   218
+  ]
+ ],
+ "center": [
+  3,
+  46
+ ],
+ "quote": " Aronnax, an iron vessel costs £45 per ton.",
+ "contrast": " It came therefore to £67,500 and £80,000 more for fitting it up, and about £200,000 with the works of art and the collections it contains.”",
+ "previous": 0.6228861808776855,
+ "link": 1603,
+ "similarity": 0.6721,
+ "note": "邻段对照，线索「therefore」。跨章 1603，向量相近，未命中共词。",
+ "ask": "结合「weighed」，转变之前的必要条件是什么？",
+ "interpretation": "Aronnax指出铁制船体每吨成本为45英镑，这是计算“鹦鹉螺号”基础造价的基准。该船重1500吨，故船体成本为67500英镑，后续加装费用另计。此短语为后续总成本推算提供单价依据，但未说明该单价是否含人工或材料附加费，亦未解释为何铁制船体成本远低于总造价，存在成本构成模糊问题。",
+ "anchor": "Aronnax, an iron vessel costs £45 per ton.",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 190,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

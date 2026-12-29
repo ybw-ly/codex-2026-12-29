@@ -1,0 +1,380 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "end": 161,
+    "frames": 161,
+    "score": 0.0,
+    "motion": 1.104,
+    "meanLight": 126.8
+  },
+  {
+    "id": 2,
+    "start": 161,
+    "end": 182,
+    "frames": 21,
+    "score": 140.39,
+    "motion": 0.351,
+    "meanLight": 205.63
+  },
+  {
+    "id": 3,
+    "start": 182,
+    "end": 218,
+    "frames": 36,
+    "score": 139.28,
+    "motion": 0.533,
+    "meanLight": 102.68
+  },
+  {
+    "id": 4,
+    "start": 218,
+    "end": 258,
+    "frames": 40,
+    "score": 138.29,
+    "motion": 0.458,
+    "meanLight": 190.73
+  },
+  {
+    "id": 5,
+    "start": 258,
+    "end": 795,
+    "frames": 537,
+    "score": 123.87,
+    "motion": 1.161,
+    "meanLight": 104.42
+  },
+  {
+    "id": 6,
+    "start": 795,
+    "end": 1247,
+    "frames": 452,
+    "score": 11.96,
+    "motion": 1.477,
+    "meanLight": 99.16
+  },
+  {
+    "id": 7,
+    "start": 1247,
+    "end": 1712,
+    "frames": 465,
+    "score": 13.47,
+    "motion": 1.068,
+    "meanLight": 100.37
+  },
+  {
+    "id": 8,
+    "start": 1712,
+    "end": 1785,
+    "frames": 73,
+    "score": 131.47,
+    "motion": 0.09,
+    "meanLight": 192.7
+  },
+  {
+    "id": 9,
+    "start": 1785,
+    "end": 3202,
+    "frames": 1417,
+    "score": 124.82,
+    "motion": 1.324,
+    "meanLight": 99.16
+  },
+  {
+    "id": 10,
+    "start": 3202,
+    "end": 3320,
+    "frames": 118,
+    "score": 144.06,
+    "motion": 0.111,
+    "meanLight": 203.26
+  },
+  {
+    "id": 11,
+    "start": 3320,
+    "end": 3391,
+    "frames": 71,
+    "score": 135.46,
+    "motion": 0.865,
+    "meanLight": 101.44
+  },
+  {
+    "id": 12,
+    "start": 3391,
+    "end": 3422,
+    "frames": 31,
+    "score": 133.14,
+    "motion": 0.113,
+    "meanLight": 196.72
+  },
+  {
+    "id": 13,
+    "start": 3422,
+    "end": 3566,
+    "frames": 144,
+    "score": 129.63,
+    "motion": 1.301,
+    "meanLight": 100.87
+  },
+  {
+    "id": 14,
+    "start": 3566,
+    "end": 3586,
+    "frames": 20,
+    "score": 82.53,
+    "motion": 14.853,
+    "meanLight": 75.92
+  },
+  {
+    "id": 15,
+    "start": 3586,
+    "end": 3596,
+    "frames": 10,
+    "score": 60.05,
+    "motion": 16.454,
+    "meanLight": 81.28
+  },
+  {
+    "id": 16,
+    "start": 3596,
+    "end": 3607,
+    "frames": 11,
+    "score": 74.22,
+    "motion": 13.662,
+    "meanLight": 52.58
+  },
+  {
+    "id": 17,
+    "start": 3607,
+    "end": 3617,
+    "frames": 10,
+    "score": 72.18,
+    "motion": 16.07,
+    "meanLight": 39.85
+  },
+  {
+    "id": 18,
+    "start": 3617,
+    "end": 3663,
+    "frames": 46,
+    "score": 29.72,
+    "motion": 2.535,
+    "meanLight": 32.39
+  },
+  {
+    "id": 19,
+    "start": 3663,
+    "end": 3675,
+    "frames": 12,
+    "score": 33.51,
+    "motion": 0.359,
+    "meanLight": 32.49
+  },
+  {
+    "id": 20,
+    "start": 3675,
+    "end": 3714,
+    "frames": 39,
+    "score": 64.28,
+    "motion": 1.237,
+    "meanLight": 68.44
+  },
+  {
+    "id": 21,
+    "start": 3714,
+    "end": 3741,
+    "frames": 27,
+    "score": 75.23,
+    "motion": 5.095,
+    "meanLight": 100.39
+  },
+  {
+    "id": 22,
+    "start": 3741,
+    "end": 3755,
+    "frames": 14,
+    "score": 104.64,
+    "motion": 0.608,
+    "meanLight": 177.68
+  },
+  {
+    "id": 23,
+    "start": 3755,
+    "end": 3762,
+    "frames": 7,
+    "score": 95.67,
+    "motion": 5.669,
+    "meanLight": 117.99
+  },
+  {
+    "id": 24,
+    "start": 3762,
+    "end": 3772,
+    "frames": 10,
+    "score": 70.12,
+    "motion": 1.756,
+    "meanLight": 84.97
+  },
+  {
+    "id": 25,
+    "start": 3772,
+    "end": 3785,
+    "frames": 13,
+    "score": 85.23,
+    "motion": 11.817,
+    "meanLight": 143.62
+  },
+  {
+    "id": 26,
+    "start": 3785,
+    "end": 5558,
+    "frames": 1773,
+    "score": 89.81,
+    "motion": 1.167,
+    "meanLight": 98.96
+  },
+  {
+    "id": 27,
+    "start": 5558,
+    "end": 5733,
+    "frames": 175,
+    "score": 139.22,
+    "motion": 0.085,
+    "meanLight": 197.83
+  },
+  {
+    "id": 28,
+    "start": 5733,
+    "end": 5893,
+    "frames": 160,
+    "score": 131.36,
+    "motion": 1.497,
+    "meanLight": 102.31
+  },
+  {
+    "id": 29,
+    "start": 5893,
+    "end": 6004,
+    "frames": 111,
+    "score": 130.77,
+    "motion": 0.069,
+    "meanLight": 190.68
+  },
+  {
+    "id": 30,
+    "start": 6004,
+    "end": 6116,
+    "frames": 112,
+    "score": 24.44,
+    "motion": 0.215,
+    "meanLight": 188.25
+  },
+  {
+    "id": 31,
+    "start": 6116,
+    "end": 6263,
+    "frames": 147,
+    "score": 126.7,
+    "motion": 1.922,
+    "meanLight": 100.85
+  },
+  {
+    "id": 32,
+    "start": 6263,
+    "end": 6383,
+    "frames": 120,
+    "score": 101.14,
+    "motion": 1.248,
+    "meanLight": 153.11
+  },
+  {
+    "id": 33,
+    "start": 6383,
+    "end": 6734,
+    "frames": 351,
+    "score": 89.52,
+    "motion": 1.338,
+    "meanLight": 101.26
+  },
+  {
+    "id": 34,
+    "start": 6734,
+    "end": 6853,
+    "frames": 119,
+    "score": 141.76,
+    "motion": 0.134,
+    "meanLight": 200.7
+  },
+  {
+    "id": 35,
+    "start": 6853,
+    "end": 6921,
+    "frames": 68,
+    "score": 135.15,
+    "motion": 1.071,
+    "meanLight": 101.58
+  },
+  {
+    "id": 36,
+    "start": 6921,
+    "end": 6980,
+    "frames": 59,
+    "score": 140.77,
+    "motion": 0.17,
+    "meanLight": 201.88
+  },
+  {
+    "id": 37,
+    "start": 6980,
+    "end": 7531,
+    "frames": 551,
+    "score": 134.04,
+    "motion": 0.964,
+    "meanLight": 99.44
+  },
+  {
+    "id": 38,
+    "start": 7531,
+    "end": 7550,
+    "frames": 19,
+    "score": 75.14,
+    "motion": 7.159,
+    "meanLight": 97.99
+  },
+  {
+    "id": 39,
+    "start": 7550,
+    "end": 7574,
+    "frames": 24,
+    "score": 142.32,
+    "motion": 0.102,
+    "meanLight": 204.44
+  },
+  {
+    "id": 40,
+    "start": 7574,
+    "end": 7838,
+    "frames": 264,
+    "score": 139.32,
+    "motion": 2.557,
+    "meanLight": 101.28
+  },
+  {
+    "id": 41,
+    "start": 7838,
+    "end": 7862,
+    "frames": 24,
+    "score": 139.78,
+    "motion": 0.091,
+    "meanLight": 204.49
+  },
+  {
+    "id": 42,
+    "start": 7862,
+    "end": 8366,
+    "frames": 504,
+    "score": 138.94,
+    "motion": 1.716,
+    "meanLight": 100.64
+  }
+]

@@ -1,0 +1,87 @@
+{
+ "id": 436,
+ "text": "“I paused. This, I thought, was the moment of decision, which was to rob me of, or bestow happiness on me for ever. I struggled vainly for firmness sufficient to answer him, but the effort destroyed all my remaining strength; I sank on the chair, and sobbed aloud. At that moment I heard the steps of my younger protectors. I had not a moment to lose; but, seizing the hand of the old man, I cried, ‘Now is the time!—save and protect me! You and your family are the friends whom I seek. Do not you desert me in the hour of trial!’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "37",
+   530
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "moment",
+  "decision",
+  "sobbed",
+  "protect"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   115
+  ],
+  [
+   115,
+   264
+  ],
+  [
+   264,
+   323
+  ],
+  [
+   323,
+   416
+  ],
+  [
+   416,
+   437
+  ],
+  [
+   437,
+   486
+  ],
+  [
+   486,
+   529
+  ],
+  [
+   529,
+   530
+  ]
+ ],
+ "center": [
+  416,
+  437
+ ],
+ "quote": "—save and protect me!",
+ "contrast": " I struggled vainly for firmness sufficient to answer him, but the effort destroyed all my remaining strength; I sank on the chair, and sobbed aloud.",
+ "previous": 0.6304160356521606,
+ "link": 507,
+ "similarity": 0.7706,
+ "note": "邻段对照，线索「but」。跨章 507，共词 family, time。",
+ "ask": "结合「moment」，答复改变了先前哪项要求？",
+ "interpretation": "“save and protect me!” 是主角在濒临崩溃时向年长保护者发出的紧急呼救，直接关联前文“我挣扎着想坚定回应”，但最终无力支撑而瘫坐。此短语凸显主角将生死托付于对方，暗示对方身份特殊（“you and your family are the friends whom I seek”）。但原文未说明为何这位老人能提供庇护，也未交代其是否真的有能力或愿意回应，这是未解决的关键疑问。",
+ "anchor": "—save and protect me!",
+ "offset": 416,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 237,
+  "total_tokens": 340,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我挣扎着想坚定回应",
+  "you and your family are the friends whom I seek"
+ ]
+}

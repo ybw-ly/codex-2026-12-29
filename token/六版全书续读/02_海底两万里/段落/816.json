@@ -1,0 +1,68 @@
+{
+ "id": 816,
+ "text": "Some cable-lengths off the shores of the island of Clermont, I admired the gigantic work accomplished by these microscopical workers. These walls are especially the work of those madrepores known as milleporas, porites, and astræas, These polypi are found particularly in the rough beds of the sea, near the surface; and consequently it is from the upper part that they begin their operations in which they bury themselves by degrees with the debris of the secretions that support them. Such is, at least, Darwin’s theory, who thus explains the formation of the atolls, a superior theory (to my mind) to that given of the foundation of the madreporical works, summits of mountains or volcanoes, that are submerged some feet below the level of the sea.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "9",
+   751
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "theory",
+  "astr",
+  "operations",
+  "secretions"
+ ],
+ "spans": [
+  [
+   0,
+   133
+  ],
+  [
+   133,
+   378
+  ],
+  [
+   378,
+   486
+  ],
+  [
+   486,
+   731
+  ],
+  [
+   731,
+   751
+  ]
+ ],
+ "center": [
+  0,
+  133
+ ],
+ "quote": "Some cable-lengths off the shores of the island of Clermont, I admired the gigantic work accomplished by these microscopical workers.",
+ "contrast": " These walls are especially the work of those madrepores known as milleporas, porites, and astræas, These polypi are found particularly in the rough beds of the sea, near the surface; and consequently it is from the upper part that they begin th",
+ "previous": 0.777040958404541,
+ "link": 1990,
+ "similarity": 0.7131,
+ "note": "延续上段，线索「consequently」。跨章 1990，共词 particularly, found。",
+ "ask": "结合「theory」，观察者看不到什么？",
+ "interpretation": "在克勒蒙特岛海岸外数海里处，作者目睹了微小生物建造巨大结构的景象，这直接引出后文对珊瑚礁形成机制的观察。该短语点明观察位置与距离，暗示作者正从海上远眺，为后续描述珊瑚生长方式提供空间视角。但未说明作者为何选择此地，也未解释“cable-lengths”是否具象征意义，原文未解答。",
+ "anchor": "Some cable-lengths off the shores of the island of Clermont, I admired",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 280,
+  "total_tokens": 375,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

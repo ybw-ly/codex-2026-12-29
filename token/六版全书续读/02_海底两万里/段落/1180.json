@@ -1,0 +1,68 @@
+{
+ "id": 1180,
+ "text": "“What does it signify?” he replied evasively. “A shock has broken one of the levers of the engine, which struck myself. But your opinion as to his state?”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "28",
+   154
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "evasively",
+  "levers",
+  "signify",
+  "engine"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   45
+  ],
+  [
+   45,
+   119
+  ],
+  [
+   119,
+   154
+  ]
+ ],
+ "center": [
+  45,
+  119
+ ],
+ "quote": " “A shock has broken one of the levers of the engine, which struck myself.",
+ "contrast": " But your opinion as to his state?”",
+ "previous": 0.6271176934242249,
+ "link": 2259,
+ "similarity": 0.7184,
+ "note": "邻段对照，线索「But」。跨章 2259，共词 replied。",
+ "ask": "结合「evasively」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“引擎杠杆因冲击断裂并击中说话者”，暗示事故突发且具物理破坏性。短语“which struck myself”语法上应为“which struck me”，属笔误或口误，但语义指向“我被击中”。此细节与前文“evasively”形成张力：回避责任却描述事故，暗示其可能隐瞒真相。未解决的问题：为何仅提及“我”被击中，未说明他人是否受伤或引擎故障是否影响整体运行？",
+ "anchor": "“A shock has broken one of the levers of the engine, which struck myse",
+ "offset": 46,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 155,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "引擎杠杆因冲击断裂并击中说话者",
+  "which struck me",
+  "我被击中"
+ ]
+}

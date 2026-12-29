@@ -1,0 +1,59 @@
+{
+ "id": 690,
+ "text": "“Sir, when I proposed to you to hunt in my submarine forest of Crespo, you evidently thought me mad. Sir, you should never judge lightly of any man.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "43",
+   149
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "lightly",
+  "proposed",
+  "crespo",
+  "judge"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   149
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "“Sir, when I proposed to you to hunt in my submarine forest of Crespo, you evidently thought me mad.",
+ "contrast": " Sir, you should never judge lightly of any man.”",
+ "previous": 0.5057177543640137,
+ "link": 1267,
+ "similarity": 0.6851,
+ "note": "邻段对照。跨章 1267，共词 crespo, hunt, submarine。",
+ "ask": "结合「lightly」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示说话者曾向对方提议在“ Crespo 的水下森林”狩猎，对方当时显然认为此提议荒谬。此短语作为开场白，旨在唤起对方先前的轻蔑态度，为后续辩解铺垫。它与“you evidently thought me mad”形成因果关联，暗示对方的判断是错误的。未解决的问题：为何说话者选择“水下森林”这一具体地点，其象征或实际意义未被解释。",
+ "anchor": "“Sir, when I proposed to you to hunt in my submarine forest of Crespo,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 153,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  " Crespo 的水下森林",
+  "水下森林"
+ ]
+}

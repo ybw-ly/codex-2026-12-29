@@ -1,0 +1,90 @@
+{
+ "id": 330,
+ "text": "“Being thus provided, I resolved to reside in this hovel until something should occur which might alter my determination. It was indeed a paradise compared to the bleak forest, my former residence, the rain-dropping branches, and dank earth. I ate my breakfast with pleasure, and was about to remove a plank to procure myself a little water, when I heard a step, and looking through a small chink, I beheld a young creature, with a pail on her head, passing before my hovel. The girl was young, and of gentle demeanour, unlike what I have since found cottagers and farm-house servants to be. Yet she was meanly dressed, a coarse blue petticoat and a linen jacket being her only garb; her fair hair was plaited, but not adorned: she looked patient, yet sad. I lost sight of her; and in about a quarter of an hour she returned, bearing the pail, which was now partly filled with milk. As she walked along, seemingly incommoded by the burden, a young man met her, whose countenance expressed a deeper despondence. Uttering a few sounds with an air of melancholy, he took the pail from her head, and bore it to the cottage himself. She followed, and they disappeared. Presently I saw the young man again, with some tools in his hand, cross the field behind the cottage: and the girl was also busied, sometimes in the house, and sometimes in the yard.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "15",
+   1346
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "pail",
+  "young",
+  "hovel",
+  "head"
+ ],
+ "spans": [
+  [
+   0,
+   121
+  ],
+  [
+   121,
+   241
+  ],
+  [
+   241,
+   474
+  ],
+  [
+   474,
+   591
+  ],
+  [
+   591,
+   756
+  ],
+  [
+   756,
+   882
+  ],
+  [
+   882,
+   1010
+  ],
+  [
+   1010,
+   1127
+  ],
+  [
+   1127,
+   1163
+  ],
+  [
+   1163,
+   1346
+  ]
+ ],
+ "center": [
+  1163,
+  1346
+ ],
+ "quote": " Presently I saw the young man again, with some tools in his hand, cross the field behind the cottage: and the girl was also busied, sometimes in the house, and sometimes in the yard.",
+ "contrast": "“Being thus provided, I resolved to reside in this hovel until something should occur which might alter my determination.",
+ "previous": 0.7248357534408569,
+ "link": 344,
+ "similarity": 0.7584,
+ "note": "延续上段，线索「until」。跨章 344，共词 young, cottage, forest, expressed。",
+ "ask": "结合「pail」，观察者看不到什么？",
+ "interpretation": "作者此时观察到年轻男子再次出现，手持工具，从屋后穿过田野，暗示其可能从事农活或修缮工作。这一细节与前文女孩送奶、男子接替的互动形成生活场景的延续，强化了两人日常协作的氛围。但原文未说明男子为何“深陷沮丧”，也未解释工具用途或他与女孩关系的性质，这些仍属未解之谜。",
+ "anchor": "Presently I saw the young man again, with some tools in his hand, cros",
+ "offset": 1164,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 428,
+  "total_tokens": 518,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "深陷沮丧"
+ ]
+}

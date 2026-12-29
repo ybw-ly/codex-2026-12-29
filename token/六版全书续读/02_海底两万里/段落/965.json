@@ -1,0 +1,57 @@
+{
+ "id": 965,
+ "text": "“I do not agree with you, friend Ned, for I see only parrots there.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "48",
+   68
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "parrots",
+  "agree",
+  "friend"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "“I do not agree with you, friend Ned, for I see only parrots there.”",
+ "contrast": "",
+ "previous": 0.35461172461509705,
+ "link": 2176,
+ "similarity": 0.7016,
+ "note": "与上段关联较弱。跨章 2176，向量相近，未命中共词。",
+ "ask": "结合「parrots」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对Ned观点的直接反驳，强调自己仅看到“鹦鹉”——即表面模仿、无实质内容的事物。此短语中的“parrots”隐喻空洞重复或缺乏原创性的言论，与“我不同意你”形成因果逻辑：因见“鹦鹉”，故不认同。但未说明“鹦鹉”具体指什么，也未解释Ned原话内容，使“鹦鹉”之喻的指向性存疑。",
+ "anchor": "“I do not agree with you, friend Ned, for I see only parrots there.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 136,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉",
+  "我不同意你",
+  "鹦鹉",
+  "鹦鹉",
+  "鹦鹉"
+ ]
+}

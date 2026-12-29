@@ -1,0 +1,55 @@
+{
+ "id": 2316,
+ "text": "“So please you, sir,” said Ned, “they have recognized the unicorn, and they are firing at us.”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "19",
+   94
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "firing",
+  "unicorn",
+  "please",
+  "recognized"
+ ],
+ "spans": [
+  [
+   0,
+   94
+  ]
+ ],
+ "center": [
+  0,
+  94
+ ],
+ "quote": "“So please you, sir,” said Ned, “they have recognized the unicorn, and they are firing at us.”",
+ "contrast": "",
+ "previous": 0.5555213689804077,
+ "link": 673,
+ "similarity": 0.7379,
+ "note": "邻段对照。跨章 673，向量相近，未命中共词。",
+ "ask": "结合「firing」，答复改变了先前哪项要求？",
+ "interpretation": "“so please you, sir”是Ned对对方的恳求式称呼，表明他正试图说服对方采取行动。后半句“they have recognized the unicorn”说明敌方已确认独角兽的存在，暗示其身份暴露，导致敌方开火。此处“unicorn”是关键识别物，连接了敌方反应与当前危机。未解决的问题：为何Ned如此强调“独角兽”被认出，而未说明其是否真实存在或是否为战术伪装。",
+ "anchor": "“So please you, sir,” said Ned, “they have recognized the unicorn, and",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 140,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "so please you, sir",
+  "独角兽"
+ ]
+}

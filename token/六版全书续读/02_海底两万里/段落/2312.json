@@ -1,0 +1,86 @@
+{
+ "id": 2312,
+ "text": "For a quarter of an hour we watched the ship which was steaming toward us. I could not, however, believe that she could see the Nautilus from that distance, and still less that she could know what this submarine engine was. Soon the Canadian informed me that she was a large armored two-decker ram. A thick black smoke was pouring from her two funnels. Her closely furled sails were stopped to her yards. She hoisted no flag at her mizzen-peak. The distance prevented us from distinguishing the colors of her pennant, which floated like a thin ribbon. She advanced rapidly. If Captain Nemo allowed her to approach, there was a chance of salvation for us.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "15",
+   654
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "distance",
+  "pouring",
+  "furled",
+  "pennant"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   223
+  ],
+  [
+   223,
+   298
+  ],
+  [
+   298,
+   352
+  ],
+  [
+   352,
+   404
+  ],
+  [
+   404,
+   444
+  ],
+  [
+   444,
+   551
+  ],
+  [
+   551,
+   573
+  ],
+  [
+   573,
+   654
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "For a quarter of an hour we watched the ship which was steaming toward us.",
+ "contrast": " I could not, however, believe that she could see the Nautilus from that distance, and still less that she could know what this submarine engine was.",
+ "previous": 0.6320366263389587,
+ "link": 1976,
+ "similarity": 0.8156,
+ "note": "邻段对照，线索「however」。跨章 1976，共词 thick, submarine, toward, yards。",
+ "ask": "结合「distance」，行动改变了谁的处境？",
+ "interpretation": "我们持续观察了一艘朝我们驶来的船只，这表明观察者处于相对静止状态，而船只在主动接近。这一观察持续了十五分钟，暗示双方距离在缩短，但尚未发生直接接触。观察者对船只的识别能力受限于距离，这为后文“无法确认其是否能看见鹦鹉螺号”埋下伏笔。未解决的问题：为何观察者未提前采取行动，如发出信号或移动，以应对潜在威胁？",
+ "anchor": "For a quarter of an hour we watched the ship which was steaming toward",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 257,
+  "total_tokens": 359,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法确认其是否能看见鹦鹉螺号"
+ ]
+}

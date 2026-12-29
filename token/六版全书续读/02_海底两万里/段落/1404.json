@@ -1,0 +1,56 @@
+{
+ "id": 1404,
+ "text": "Other zoöphytes which multiply near the sponges consist principally of medusæ of a most elegant kind. The mollusks were represented by varieties of the calmar (which, according to Orbigny, are peculiar to the Red Sea); and reptiles by the virgata turtle, of the genus of cheloniæ, which furnished a wholesome and delicate food for our table.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "27",
+   341
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "orbigny",
+  "multiply",
+  "principally",
+  "turtle"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   341
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "Other zoöphytes which multiply near the sponges consist principally of medusæ of a most elegant kind.",
+ "contrast": " The mollusks were represented by varieties of the calmar (which, according to Orbigny, are peculiar to the Red Sea); and reptiles by the virgata turtle, of the genus of cheloniæ, which furnished a wholesome and delicate food for our table.",
+ "previous": 0.5531655550003052,
+ "link": 509,
+ "similarity": 0.6987,
+ "note": "邻段对照。跨章 509，共词 sponges, varieties, represented, phytes。",
+ "ask": "结合「orbigny」，观察者看不到什么？",
+ "interpretation": "该短语指出，靠近海绵繁殖的其他腔肠动物主要由一种优雅的水母构成。这表明作者在观察生物分布时，特别强调水母在海绵附近集中出现的现象，暗示二者可能存在生态关联。但原文未解释为何水母偏爱此地，也未说明是否为共生或竞争关系，这一生态机制仍属未解之谜。",
+ "anchor": "Other zoöphytes which multiply near the sponges consist principally of",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 197,
+  "total_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

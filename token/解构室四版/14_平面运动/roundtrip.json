@@ -1,0 +1,21 @@
+{
+  "domain": "14_平面运动",
+  "project": "p086dbf4c51664084",
+  "node": "n0d53997db0c74f00",
+  "rev": 4,
+  "trial": "解构室 · 14_平面运动",
+  "card": "item:2e73140ae43efa03f01a19ede9b78c9a",
+  "asset": "made:5842946067c40d5cbef851ad9e1c7990",
+  "sha": "43b175bf15975e600d7b5238fe0cbc64d68b1ebf86519efadd81b07bff539d4d",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

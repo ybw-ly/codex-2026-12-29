@@ -1,0 +1,59 @@
+{
+ "id": 680,
+ "text": "I consulted the planisphere, and in 32° 40’ north lat., and 157° 50’ west long., I found a small island, recognized in 1801 by Captain Crespo, and marked in the ancient Spanish maps as Rocca de la Plata, the meaning of which is “The Silver Rock.” We were then about eighteen hundred miles from our starting-point, and the course of the Nautilus, a little changed, was bringing it back toward the southeast.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "33",
+   406
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "maps",
+  "meaning",
+  "plata",
+  "eighteen"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   406
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I consulted the planisphere, and in 32° 40’ north lat., and 157° 50’ west long., I found a small island, recognized in 1801 by Captain Crespo, and marked in the ancient Spanish maps as Rocca de la Plata, the meaning of which is “The Silver Rock.",
+ "contrast": "” We were then about eighteen hundred miles from our starting-point, and the course of the Nautilus, a little changed, was bringing it back toward the southeast.",
+ "previous": 0.6187766194343567,
+ "link": 820,
+ "similarity": 0.7461,
+ "note": "邻段对照。跨章 820，共词 island, nautilus。",
+ "ask": "结合「maps」，行动改变了谁的处境？",
+ "interpretation": "作者查阅星图，定位至北纬32度40分、西经157度50分处，发现一座小岛，该岛于1801年由船长Crespo确认，古西班牙地图标注为“Rocca de la Plata”，意为“银岩”。此坐标是航行路线的地理参照点，与“Nautilus”当前航向（东南偏转）形成空间关联。未解问题：为何选择此坐标作为关键节点？是否与前文提及的“银岩”传说或资源有关？",
+ "anchor": "I consulted the planisphere, and in 32° 40’ north lat., and 157° 50’ w",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 237,
+  "total_tokens": 359,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "银岩",
+  "银岩"
+ ]
+}

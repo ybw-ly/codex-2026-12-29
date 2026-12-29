@@ -1,0 +1,62 @@
+{
+ "id": 757,
+ "text": "He spoke this with a voice so modulated to the different feelings expressed in his speech, with an eye so full of lofty design and heroism, that can you wonder that these men were moved? They looked at one another and were unable to reply. I spoke; I told them to retire and consider of what had been said: that I would not lead them farther north if they strenuously desired the contrary; but that I hoped that, with reflection, their courage would return.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "52",
+   457
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "spoke",
+  "heroism",
+  "retire",
+  "farther"
+ ],
+ "spans": [
+  [
+   0,
+   186
+  ],
+  [
+   186,
+   239
+  ],
+  [
+   239,
+   457
+  ]
+ ],
+ "center": [
+  0,
+  186
+ ],
+ "quote": "He spoke this with a voice so modulated to the different feelings expressed in his speech, with an eye so full of lofty design and heroism, that can you wonder that these men were moved?",
+ "contrast": " I spoke; I told them to retire and consider of what had been said: that I would not lead them farther north if they strenuously desired the contrary; but that I hoped that, with reflection, their courage would return.",
+ "previous": 0.6536357402801514,
+ "link": 478,
+ "similarity": 0.6639,
+ "note": "邻段对照，线索「if」。跨章 478，共词 reply, full, unable。",
+ "ask": "结合「spoke」，答复改变了先前哪项要求？",
+ "interpretation": "他说话时声调随情感起伏而调整，眼神充满崇高理想与英雄气概，这使听众深受触动，沉默无言。声调的精准配合情绪，强化了话语感染力，与眼神的庄严形成视听共振。但原文未说明这种声调如何具体实现，也未解释为何听众“无法回应”是情感冲击还是心理震慑，这一机制尚待澄清。",
+ "anchor": "He spoke this with a voice so modulated to the different feelings expr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 211,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法回应"
+ ]
+}

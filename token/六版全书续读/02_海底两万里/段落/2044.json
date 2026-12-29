@@ -1,0 +1,49 @@
+{
+ "id": 2044,
+ "text": "“An incident, captain?”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "14",
+   23
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "incident"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "“An incident, captain?”",
+ "contrast": "",
+ "previous": 0.5165837407112122,
+ "link": 1131,
+ "similarity": 0.7913,
+ "note": "邻段对照。跨章 1131，向量相近，未命中共词。",
+ "ask": "结合「incident」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是船长被问及是否发生意外时的回应，暗示事件可能非寻常。短语“An incident, captain?”表明提问者已察觉异常，而“captain”一词强调身份与责任。此句未明确事件性质，仅以疑问形式引发后续澄清。未解决的问题是：提问者为何如此措辞？是否预设船长知情？",
+ "anchor": "“An incident, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 113,
+  "total_tokens": 195,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

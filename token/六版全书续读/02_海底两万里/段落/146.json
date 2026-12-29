@@ -1,0 +1,63 @@
+{
+ "id": 146,
+ "text": "The ship’s crew agreed with him. And certainly it was possible that they might meet the narwhal in this narrow pass. Many of the sailors affirmed that the monster could not pass there, “that he was too big for that!”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "7",
+   216
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "pass",
+  "affirmed",
+  "agreed",
+  "meet"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   116
+  ],
+  [
+   116,
+   216
+  ]
+ ],
+ "center": [
+  116,
+  216
+ ],
+ "quote": " Many of the sailors affirmed that the monster could not pass there, “that he was too big for that!”",
+ "contrast": " And certainly it was possible that they might meet the narwhal in this narrow pass.",
+ "previous": 0.5110567212104797,
+ "link": 102,
+ "similarity": 0.7268,
+ "note": "邻段对照。跨章 102，共词 meet, sailors, ship。",
+ "ask": "结合「pass」，动机来自自述还是旁观推断？",
+ "interpretation": "多名水手断言怪物无法通过此处，强调其体型过大。此说法与前文“船员认同他”形成对比，暗示部分人持异议。该断言为明示观点，但未说明为何水手如此确信，也未解释“怪物”是否真实存在。原文未解决：水手为何如此笃定体型限制，是否基于经验或传说？",
+ "anchor": "Many of the sailors affirmed that the monster could not pass there, “t",
+ "offset": 117,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 164,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船员认同他",
+  "怪物"
+ ]
+}

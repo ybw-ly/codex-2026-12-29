@@ -1,0 +1,21 @@
+{
+  "domain": "07_去重",
+  "project": "p21420b6e0d7d443c",
+  "node": "n51341c4bb48e4c49",
+  "rev": 4,
+  "trial": "解构室 · 07_去重",
+  "card": "item:6cee1f470196f1ce850a079023540522",
+  "asset": "made:b0b2b021b6a11ee6fdd2247e4c91b096",
+  "sha": "2df1cc4349fab6280ebaa65c95eabdcab4d786bf0153fc6bab034e17f2fad0a2",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

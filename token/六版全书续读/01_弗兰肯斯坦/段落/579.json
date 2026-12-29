@@ -1,0 +1,58 @@
+{
+ "id": 579,
+ "text": "“You will know that soon enough,” replied a man with a hoarse voice. “May be you are come to a place that will not prove much to your taste; but you will not be consulted as to your quarters, I promise you.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "31",
+   207
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "consulted",
+  "quarters",
+  "taste",
+  "hoarse"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   207
+  ]
+ ],
+ "center": [
+  68,
+  207
+ ],
+ "quote": " “May be you are come to a place that will not prove much to your taste; but you will not be consulted as to your quarters, I promise you.”",
+ "contrast": "“You will know that soon enough,” replied a man with a hoarse voice.",
+ "previous": 0.5354069471359253,
+ "link": 431,
+ "similarity": 0.6335,
+ "note": "邻段对照，线索「but」。跨章 431，共词 will。",
+ "ask": "结合「consulted」，答复改变了先前哪项要求？",
+ "interpretation": "该短语暗示说话者预判听者可能对当前环境不满，但语气中带劝诫与无奈。前半句“may be”表推测，后半句“not prove much to your taste”指场所缺乏吸引力，与后文“you will not be consulted as to your quarters”形成因果：因环境不佳，听者无权选择住宿。未解决的问题：为何说话者如此笃定听者会失望？是否基于过往经验？",
+ "anchor": "“May be you are come to a place that will not prove much to your taste",
+ "offset": 69,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 166,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "may be"
+ ]
+}

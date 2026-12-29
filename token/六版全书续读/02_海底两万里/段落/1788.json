@@ -1,0 +1,66 @@
+{
+ "id": 1788,
+ "text": "I looked down the side we had just climbed. The mountain did not rise more than seven or eight hundred feet above the level of the plain; but on the opposite side it commanded from twice that height the depths of this part of the Atlantic. My eyes ranged far over a large space lit by a violent fulguration. In fact, the mountain was a volcano.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "46",
+   344
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "mountain",
+  "ranged",
+  "side",
+  "twice"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   239
+  ],
+  [
+   239,
+   307
+  ],
+  [
+   307,
+   344
+  ]
+ ],
+ "center": [
+  43,
+  239
+ ],
+ "quote": " The mountain did not rise more than seven or eight hundred feet above the level of the plain; but on the opposite side it commanded from twice that height the depths of this part of the Atlantic.",
+ "contrast": "I looked down the side we had just climbed.",
+ "previous": 0.6284740567207336,
+ "link": 1813,
+ "similarity": 0.7274,
+ "note": "邻段对照，线索「but」。跨章 1813，共词 mountain, level, height, above。",
+ "ask": "结合「mountain」，观察者看不到什么？",
+ "interpretation": "该句明示山体相对平原高度仅七到八百英尺，暗示其外观平缓，与后文“对面侧却俯瞰两倍高度的海渊”形成对比，凸显火山地貌的不对称性。此高度数据为判断火山规模提供基准，但未解释为何仅此一侧陡峭，亦未说明火山活动如何导致地形差异，属原文未解之谜。",
+ "anchor": "The mountain did not rise more than seven or eight hundred feet above ",
+ "offset": 44,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 188,
+  "total_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "对面侧却俯瞰两倍高度的海渊"
+ ]
+}

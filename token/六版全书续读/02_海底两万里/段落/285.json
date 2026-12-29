@@ -1,0 +1,68 @@
+{
+ "id": 285,
+ "text": "“Leave my master? Never!” replied he. “I would drown first.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "33",
+   60
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "drown",
+  "leave",
+  "master",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   25
+  ],
+  [
+   25,
+   37
+  ],
+  [
+   37,
+   60
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“Leave my master?",
+ "contrast": " “I would drown first.”",
+ "previous": 0.7533198595046997,
+ "link": 1930,
+ "similarity": 0.7642,
+ "note": "延续上段。跨章 1930，共词 master。",
+ "ask": "结合「drown」，答复改变了先前哪项要求？",
+ "interpretation": "“Leave my master?”是角色对离弃主子这一假设的直接否定，语气强烈，体现其忠诚至极。该短语作为反问句，强化了角色的决绝态度，与后文“我宁愿先淹死”形成因果呼应，凸显其宁死不弃的立场。但原文未说明“主子”身份或情境，仅知角色誓死追随，未解释为何如此忠诚，亦未交代“淹死”是否为真实威胁或比喻。",
+ "anchor": "“Leave my master?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 121,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我宁愿先淹死",
+  "主子",
+  "淹死"
+ ]
+}

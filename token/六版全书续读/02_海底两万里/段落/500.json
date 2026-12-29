@@ -1,0 +1,91 @@
+{
+ "id": 500,
+ "text": "It was a vast four-sided room, thirty feet long, eighteen wide, and fifteen high. A luminous ceiling, decorated with light arabesques, shed a soft clear light over all the marvels accumulated in this museum. For it was in fact a museum, in which an intelligent and prodigal hand had gathered all the treasures of nature and art, with the artistic confusion which distinguishes a painter’s studio. Thirty first-rate pictures, uniformly framed, separated by bright drapery, ornamented the walls, which were hung with tapestry of severe design. I saw works of great value, the greater part of which I had admired in the special collections of Europe, and in the exhibitions of paintings. The several schools of the old masters were represented by a Madonna of Raphael, a Virgin of Leonardo da Vinci, a nymph of Correggio, a woman of Titian, an Adoration of Veronese, an Assumption of Murillo, a portrait of Holbein, a monk of Velasquez, a martyr of Ribeira, a fair of Rubens, two Flemish landscapes of Teniers, three little “genre” pictures of Gérard Dow, Metsu, and Paul Potter, two specimens of Géricault and Prudhon, and some sea-pieces of Backhuysen and Vernet. Among the works of modern painters were pictures with the signatures of Delacroix, Ingres, Decamp, Troyon, Meissonier, Daubigny, etc.; and some admirable statues in marble and bronze, after the finest antique models, stood upon pedestals in the corners of this magnificent museum. Amazement, as the captain of the Nautilus had predicted, had already begun to take possession of me.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "90",
+   1544
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "pictures",
+  "museum",
+  "works",
+  "thirty"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   207
+  ],
+  [
+   207,
+   396
+  ],
+  [
+   396,
+   541
+  ],
+  [
+   541,
+   684
+  ],
+  [
+   684,
+   929
+  ],
+  [
+   929,
+   1162
+  ],
+  [
+   1162,
+   1407
+  ],
+  [
+   1407,
+   1443
+  ],
+  [
+   1443,
+   1544
+  ]
+ ],
+ "center": [
+  81,
+  207
+ ],
+ "quote": " A luminous ceiling, decorated with light arabesques, shed a soft clear light over all the marvels accumulated in this museum.",
+ "contrast": " Amazement, as the captain of the Nautilus had predicted, had already begun to take possession of me.",
+ "previous": 0.5628132224082947,
+ "link": 1858,
+ "similarity": 0.6984,
+ "note": "邻段对照。跨章 1858，共词 flemish, admirable, bright, light。",
+ "ask": "结合「pictures」，观察者看不到什么？",
+ "interpretation": "该段落描述房间顶部的照明装置：一个发光的天花板，饰有浅色卷草纹，散发柔和而清澈的光。此设计不仅营造出宁静氛围，也与“博物馆”空间的收藏性质相呼应——光线如艺术品般精致，强化了空间的神圣感。它与墙上挂画、织锦和雕塑共同构成视觉层次，暗示空间被精心布置。但原文未解释为何选择“浅色卷草纹”而非其他图案，也未说明这种照明是否影响展品的观感或保护。",
+ "anchor": "A luminous ceiling, decorated with light arabesques, shed a soft clear",
+ "offset": 82,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 475,
+  "total_tokens": 591,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "博物馆",
+  "浅色卷草纹"
+ ]
+}

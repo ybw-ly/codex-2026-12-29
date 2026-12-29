@@ -1,0 +1,68 @@
+{
+ "id": 363,
+ "text": "“As night came on, Agatha and the Arabian retired early. When they separated, Felix kissed the hand of the stranger, and said, ‘Good night, sweet Safie.’ He sat up much longer, conversing with his father; and, by the frequent repetition of her name, I conjectured that their lovely guest was the subject of their conversation. I ardently desired to understand them, and bent every faculty towards that purpose, but found it utterly impossible.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "8",
+   443
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "conversing",
+  "separated",
+  "frequent",
+  "kissed"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   301
+  ],
+  [
+   301,
+   326
+  ],
+  [
+   326,
+   443
+  ]
+ ],
+ "center": [
+  56,
+  301
+ ],
+ "quote": " When they separated, Felix kissed the hand of the stranger, and said, ‘Good night, sweet Safie.’ He sat up much longer, conversing with his father; and, by the frequent repetition of her name, I conjectured that their lovely guest was the subje",
+ "contrast": " I ardently desired to understand them, and bent every faculty towards that purpose, but found it utterly impossible.",
+ "previous": 0.7273441553115845,
+ "link": 414,
+ "similarity": 0.7298,
+ "note": "延续上段，线索「but」。跨章 414，共词 agatha, safie, sweet, felix。",
+ "ask": "结合「conversing」，答复改变了先前哪项要求？",
+ "interpretation": "当他们分别时，费利克斯吻了陌生人的手并称其为“甜美的萨菲”。这一举动表明他对萨菲怀有尊敬与情感，暗示其身份特殊。吻手是当时西方社会对女性或尊贵客人的礼节性表达，此处强化了萨菲的“美丽”与“被珍视”地位。费利克斯的称呼“sweet Safie”也暗示他已将她视为亲近之人。但原文未说明为何他如此称呼她，也未解释萨菲为何会出现在此夜，其身份与背景仍属未知。",
+ "anchor": "When they separated, Felix kissed the hand of the stranger, and said, ",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 210,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "甜美的萨菲",
+  "美丽",
+  "被珍视"
+ ]
+}

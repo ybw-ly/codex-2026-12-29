@@ -1,0 +1,57 @@
+{
+ "id": 103,
+ "text": "Besides, Captain Farragut had spoken of a certain sum of two thousand dollars, set apart for whoever should first sight the monster, were he cabin-boy, common seaman, or officer.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "5",
+   178
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "seaman",
+  "officer",
+  "apart",
+  "whoever"
+ ],
+ "spans": [
+  [
+   0,
+   178
+  ]
+ ],
+ "center": [
+  0,
+  178
+ ],
+ "quote": "Besides, Captain Farragut had spoken of a certain sum of two thousand dollars, set apart for whoever should first sight the monster, were he cabin-boy, common seaman, or officer.",
+ "contrast": "",
+ "previous": 0.5298682451248169,
+ "link": 426,
+ "similarity": 0.6252,
+ "note": "邻段对照。跨章 426，共词 farragut。",
+ "ask": "结合「seaman」，动机来自自述还是旁观推断？",
+ "interpretation": "此句明示法拉格特舰长曾承诺悬赏两千美元，奖励首个目击“怪物”的任何人，不论其身份。该悬赏制度强调奖励的普适性，与后文提及的“水手”“军官”形成对比，凸显激励机制的广泛性。但原文未说明该悬赏是否已兑现，亦未交代“怪物”是否被成功目击，故悬赏状态及结果仍属未解之谜。",
+ "anchor": "Besides, Captain Farragut had spoken of a certain sum of two thousand ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 155,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怪物",
+  "水手",
+  "军官",
+  "怪物"
+ ]
+}

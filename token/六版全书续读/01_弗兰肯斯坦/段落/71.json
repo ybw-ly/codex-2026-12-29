@@ -1,0 +1,67 @@
+{
+ "id": 71,
+ "text": "Having conquered the violence of his feelings, he appeared to despise himself for being the slave of passion; and quelling the dark tyranny of despair, he led me again to converse concerning myself personally. He asked me the history of my earlier years. The tale was quickly told: but it awakened various trains of reflection. I spoke of my desire of finding a friend—of my thirst for a more intimate sympathy with a fellow mind than had ever fallen to my lot; and expressed my conviction that a man could boast of little happiness, who did not enjoy this blessing.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "77",
+   566
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "conquered",
+  "despise",
+  "personally",
+  "awakened"
+ ],
+ "spans": [
+  [
+   0,
+   209
+  ],
+  [
+   209,
+   254
+  ],
+  [
+   254,
+   327
+  ],
+  [
+   327,
+   566
+  ]
+ ],
+ "center": [
+  0,
+  209
+ ],
+ "quote": "Having conquered the violence of his feelings, he appeared to despise himself for being the slave of passion; and quelling the dark tyranny of despair, he led me again to converse concerning myself personally.",
+ "contrast": " The tale was quickly told: but it awakened various trains of reflection.",
+ "previous": 0.5905439257621765,
+ "link": 744,
+ "similarity": 0.7659,
+ "note": "邻段对照，线索「but」。跨章 744，共词 passion, fellow, friend, feelings。",
+ "ask": "结合「conquered」，动机来自自述还是旁观推断？",
+ "interpretation": "他已克服情绪的激烈波动，却因此轻视自己曾被激情奴役的状态。这一“征服”行为暗示他已从情感失控中恢复，但“轻视”一词表明他并非完全接纳自我，而是带着某种自我批判的清醒。此短语与后文他引导“我”谈论自身经历形成对照，显示其心理状态的转变。未解问题：他为何在战胜激情后反而贬低自己？这是否源于道德自省，还是心理创伤的残留？",
+ "anchor": "Having conquered the violence of his feelings, he appeared to despise ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 228,
+  "total_tokens": 337,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "征服",
+  "轻视"
+ ]
+}

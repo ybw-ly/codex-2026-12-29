@@ -1,0 +1,52 @@
+{
+ "id": 1686,
+ "text": "Ned Land still looked at me fixedly; at length his fixed lips parted, and he said, “It is for to-night.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "10",
+   104
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "fixedly",
+  "parted",
+  "lips",
+  "fixed"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ]
+ ],
+ "center": [
+  0,
+  104
+ ],
+ "quote": "Ned Land still looked at me fixedly; at length his fixed lips parted, and he said, “It is for to-night.”",
+ "contrast": "",
+ "previous": 0.48844197392463684,
+ "link": 2340,
+ "similarity": 0.8131,
+ "note": "邻段对照。跨章 2340，共词 night, land。",
+ "ask": "结合「fixedly」，答复改变了先前哪项要求？",
+ "interpretation": "Ned Land持续凝视着说话者，表情僵硬，最终嘴唇微张，表明他即将开口。这一动作暗示他情绪压抑或蓄意表达，与“for to-night”形成时间上的紧迫感。他的凝视和沉默的打破显示他正做出关键决定。但原文未说明他为何选择此刻发言，也未解释“for to-night”具体指什么事件或计划。",
+ "anchor": "Ned Land still looked at me fixedly; at length his fixed lips parted, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 146,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

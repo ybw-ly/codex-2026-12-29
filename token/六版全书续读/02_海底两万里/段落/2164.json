@@ -1,0 +1,74 @@
+{
+ "id": 2164,
+ "text": "Notwithstanding this “et cetera,” I must not omit to mention fish that Conseil will long remember, and with good reason. One of our nets had hauled up a sort of very flat ray-fish, which, with the tail cut off, formed a perfect disk, and weighed twenty ounces. It was white underneath, red above, with large round spots of dark blue encircled with black, very glossy skin, terminating in a bilobed fin. Laid out on the platform, it struggled, tried to turn itself by convulsive movements, and made so many efforts that one last turn had nearly sent it into the sea. But Conseil, not wishing to let the fish go, rushed to it, and, before I could prevent him, had seized it with both hands. In a moment he was overthrown, his legs in the air, and half his body paralyzed, crying:",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "19",
+   777
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "turn",
+  "fish",
+  "omit",
+  "terminating"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   260
+  ],
+  [
+   260,
+   402
+  ],
+  [
+   402,
+   565
+  ],
+  [
+   565,
+   688
+  ],
+  [
+   688,
+   777
+  ]
+ ],
+ "center": [
+  565,
+  688
+ ],
+ "quote": " But Conseil, not wishing to let the fish go, rushed to it, and, before I could prevent him, had seized it with both hands.",
+ "contrast": " One of our nets had hauled up a sort of very flat ray-fish, which, with the tail cut off, formed a perfect disk, and weighed twenty ounces.",
+ "previous": 0.5803428888320923,
+ "link": 2232,
+ "similarity": 0.7765,
+ "note": "邻段对照，线索「But」。跨章 2232，共词 fish, black, platform。",
+ "ask": "结合「turn」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil因不愿放走鱼而冲向它，动作之急在“before I could prevent him”中显出他已先于叙述者反应。此句强调动作的突发性与主观意志，与前文“鱼挣扎欲翻转”的动态形成张力。鱼的挣扎与Conseil的冲动构成物理与心理的对抗，但原文未解释为何Conseil如此执着——是出于情感、实用，还是习惯？此动机未明，是当前段落未解之点。",
+ "anchor": "But Conseil, not wishing to let the fish go, rushed to it, and, before",
+ "offset": 566,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 304,
+  "total_tokens": 416,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鱼挣扎欲翻转"
+ ]
+}

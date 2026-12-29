@@ -1,0 +1,54 @@
+{
+ "id": 359,
+ "text": "“It is an infamous shame,” cried Ned Land, who broke out for the twentieth time; “we speak to those rogues in French, English, German, and Latin, and not one of them has the politeness to answer!”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "36",
+   196
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "rogues",
+  "politeness",
+  "latin",
+  "german"
+ ],
+ "spans": [
+  [
+   0,
+   196
+  ]
+ ],
+ "center": [
+  0,
+  196
+ ],
+ "quote": "“It is an infamous shame,” cried Ned Land, who broke out for the twentieth time; “we speak to those rogues in French, English, German, and Latin, and not one of them has the politeness to answer!”",
+ "contrast": "",
+ "previous": 0.2866884171962738,
+ "link": 1147,
+ "similarity": 0.7229,
+ "note": "与上段关联较弱。跨章 1147，共词 land。",
+ "ask": "结合「rogues」，答复改变了先前哪项要求？",
+ "interpretation": "“it is an infamous shame”是内德·兰德情绪爆发的直接表达，强调他对无人回应的愤怒。他“for the twentieth time”重复此行为，显示该事件已持续且反复，凸显其挫败感。此短语与多语言沟通的尝试形成对比，暗示语言并非障碍。未解决的问题：为何对方始终不回应？是否因文化差异或故意无视？",
+ "anchor": "“It is an infamous shame,” cried Ned Land, who broke out for the twent",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 165,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "it is an infamous shame"
+ ]
+}

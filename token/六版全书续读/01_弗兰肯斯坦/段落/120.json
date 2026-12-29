@@ -1,0 +1,76 @@
+{
+ "id": 120,
+ "text": "The next morning I delivered my letters of introduction and paid a visit to some of the principal professors. Chance—or rather the evil influence, the Angel of Destruction, which asserted omnipotent sway over me from the moment I turned my reluctant steps from my father’s door—led me first to M. Krempe, professor of natural philosophy. He was an uncouth man, but deeply embued in the secrets of his science. He asked me several questions concerning my progress in the different branches of science appertaining to natural philosophy. I replied carelessly; and, partly in contempt, mentioned the names of my alchymists as the principal authors I had studied. The professor stared: “Have you,” he said, “really spent your time in studying such nonsense?”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "11",
+   754
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "principal",
+  "professor",
+  "philosophy",
+  "natural"
+ ],
+ "spans": [
+  [
+   0,
+   109
+  ],
+  [
+   109,
+   296
+  ],
+  [
+   296,
+   337
+  ],
+  [
+   337,
+   409
+  ],
+  [
+   409,
+   535
+  ],
+  [
+   535,
+   659
+  ],
+  [
+   659,
+   754
+  ]
+ ],
+ "center": [
+  535,
+  659
+ ],
+ "quote": " I replied carelessly; and, partly in contempt, mentioned the names of my alchymists as the principal authors I had studied.",
+ "contrast": " He was an uncouth man, but deeply embued in the secrets of his science.",
+ "previous": 0.4964858889579773,
+ "link": 132,
+ "similarity": 0.7897,
+ "note": "邻段对照，线索「but」。跨章 132，共词 philosophy, natural, science, krempe。",
+ "ask": "结合「principal」，答复改变了先前哪项要求？",
+ "interpretation": "我敷衍作答，带着轻蔑提到了几位炼金术士的名字。这一行为既暴露了我对科学的浅薄理解，也暗示我对传统学术的不屑，与教授对炼金术的否定形成直接冲突。教授的震惊源于此回应，说明他视炼金术为无稽之谈。但原文未解释为何我如此轻率地提及这些名字，是否另有隐情？",
+ "anchor": "I replied carelessly; and, partly in contempt, mentioned the names of ",
+ "offset": 536,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 273,
+  "total_tokens": 362,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

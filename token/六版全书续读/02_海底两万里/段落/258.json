@@ -1,0 +1,62 @@
+{
+ "id": 258,
+ "text": "“Help! Help!” I shouted, swimming toward the Abraham Lincoln in desperation.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "5",
+   76
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "help",
+  "shouted",
+  "desperation",
+  "swimming"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   13,
+   76
+  ]
+ ],
+ "center": [
+  0,
+  6
+ ],
+ "quote": "“Help!",
+ "contrast": " I shouted, swimming toward the Abraham Lincoln in desperation.",
+ "previous": 0.6054089069366455,
+ "link": 1503,
+ "similarity": 0.6876,
+ "note": "邻段对照。跨章 1503，向量相近，未命中共词。",
+ "ask": "结合「help」，答复改变了先前哪项要求？",
+ "interpretation": "“Help!”是求救呼喊，表明说话者正面临生命危险，情绪极度紧张。此呼喊发生在游泳向“亚伯拉罕·林肯号”靠近时，暗示该船可能是唯一可依赖的救援力量。喊声与动作“swimming toward”形成行为联动，强化求生意图。但原文未说明为何选择这艘船，也未交代船上是否有人回应，故救援是否可行仍存疑。",
+ "anchor": "“Help!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 119,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号"
+ ]
+}

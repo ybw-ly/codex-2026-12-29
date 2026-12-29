@@ -1,0 +1,82 @@
+{
+ "id": 2371,
+ "text": "It was the inspiration of a madman; fortunately I resisted the desire, and stretched myself on my bed to quiet my bodily agitation. My nerves were somewhat calmer, but in my excited brain I saw over again all my existence on board the Nautilus; every incident, either happy or unfortunate, which had happened since my disappearance from the Abraham Lincoln—the submarine hunt, the Torres Straits, the savages of Papua, the running ashore, the coral cemetery, the passage of Suez, the island of Santorin, the Cretan diver, Vigo Bay, Atlantis, the iceberg, the South Pole, the imprisonment in the ice, the fight among the poulps, the storm in the Gulf Stream, the Avenger, and the horrible scene of the vessel sunk with all her crew. All these events passed before my eyes like scenes in a drama. Then Captain Nemo seemed to grow enormously, his features to assume superhuman proportions. He was no longer my equal, but a man of the waters, the genie of the sea.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "19",
+   960
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "resisted",
+  "ashore",
+  "drama",
+  "features"
+ ],
+ "spans": [
+  [
+   0,
+   131
+  ],
+  [
+   131,
+   376
+  ],
+  [
+   376,
+   621
+  ],
+  [
+   621,
+   731
+  ],
+  [
+   731,
+   794
+  ],
+  [
+   794,
+   886
+  ],
+  [
+   886,
+   960
+  ]
+ ],
+ "center": [
+  0,
+  131
+ ],
+ "quote": "It was the inspiration of a madman; fortunately I resisted the desire, and stretched myself on my bed to quiet my bodily agitation.",
+ "contrast": " My nerves were somewhat calmer, but in my excited brain I saw over again all my existence on board the Nautilus; every incident, either happy or unfortunate, which had happened since my disappearance from the Abraham Lincoln—the submarine hunt,",
+ "previous": 0.7860749363899231,
+ "link": 2350,
+ "similarity": 0.803,
+ "note": "延续上段，线索「but」。跨章 2350，共词 longer, nemo, nautilus。",
+ "ask": "结合「resisted」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示叙述者曾被某种强烈冲动驱使，但最终克制了它，选择躺下平复身体激动。此“灵感”被形容为“疯子的”，暗示其非理性或危险，与后文回忆往事、幻视尼莫的超自然形象形成心理张力。叙述者“抵抗欲望”表明其自我控制，但未说明“灵感”具体指向何物，亦未解释为何“疯子”一词被用于形容它，是明示的比喻还是猜测的判断？",
+ "anchor": "It was the inspiration of a madman; fortunately I resisted the desire,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 329,
+  "total_tokens": 443,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "灵感",
+  "疯子的",
+  "抵抗欲望",
+  "灵感",
+  "疯子"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": 1572,
+ "text": "“And in that case?”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "40",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "case"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“And in that case?”",
+ "contrast": "",
+ "previous": 0.3611027002334595,
+ "link": 2078,
+ "similarity": 0.6169,
+ "note": "与上段关联较弱。跨章 2078，向量相近，未命中共词。",
+ "ask": "结合「case」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为转折性提问，用于承接前文假设情境并引出后续推论或反问。它暗示前文已设定某种条件或结果，此处需评估其后果或可能性。其功能是推动对话或论证向更深层展开，常用于逻辑推理或辩论中。原文未说明该假设是否成立，也未给出后续回应，故未解决“该情境是否真实或可接受”的具体问题。",
+ "anchor": "“And in that case?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 111,
+  "total_tokens": 204,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "该情境是否真实或可接受"
+ ]
+}

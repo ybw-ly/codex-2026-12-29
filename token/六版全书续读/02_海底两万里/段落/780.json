@@ -1,0 +1,76 @@
+{
+ "id": 780,
+ "text": "The nets were hauled in. They were a large kind of “chaluts,” like those on the Normandy coast, great pockets that the waves and a chain fixed in the smaller meshes kept open. These pockets, drawn by iron poles, swept through the water, and gathered in everything in their way. That day they brought up curious specimens from those productive coasts—fishing-frogs that, from their comical movements, have acquired the name of buffoons; black commersons, furnished with antennae; trigger-fish, encircled with red bands; orthragorisci, with very subtle venom; some olive-colored lampreys; macrorhynci, covered with silvery scales; trichiuri, the electric power of which is equal to that of the gymnotus and cramp-fish; scaly notopteri, with transverse brown bands; greenish cod; several varieties of gobies, etc.; also some larger fish; a caranx with a prominent head a yard long; several fine bonitos, streaked with blue and silver; and three splendid tunnies, which, in spite of the swiftness of their motion, had not escaped the net.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "5",
+   1034
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "pockets",
+  "bands",
+  "fish",
+  "poles"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   175
+  ],
+  [
+   175,
+   277
+  ],
+  [
+   277,
+   522
+  ],
+  [
+   522,
+   767
+  ],
+  [
+   767,
+   1012
+  ],
+  [
+   1012,
+   1034
+  ]
+ ],
+ "center": [
+  24,
+  175
+ ],
+ "quote": " They were a large kind of “chaluts,” like those on the Normandy coast, great pockets that the waves and a chain fixed in the smaller meshes kept open.",
+ "contrast": "The nets were hauled in.",
+ "previous": 0.6645079851150513,
+ "link": 1649,
+ "similarity": 0.7865,
+ "note": "延续上段。跨章 1649，共词 bands, fish, lampreys, encircled。",
+ "ask": "结合「pockets」，观察者看不到什么？",
+ "interpretation": "该段落描述渔网为“chaluts”型，类比诺曼底海岸所用，结构为大口袋状，靠波浪与铁链固定小网目保持张开。这种设计使网具能如扫帚般拖行水面，高效捕获各类鱼种。短语“like those on the Normandy coast”明确说明其构造参照现实渔具，暗示功能与效率的实用性。但原文未解释为何选择诺曼底式设计，亦未说明该网在特定海域的适应性或是否为当地特制。",
+ "anchor": "They were a large kind of “chaluts,” like those on the Normandy coast,",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 368,
+  "total_tokens": 489,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": 1110,
+ "text": "On the 13th of January, Captain Nemo arrived in the Sea of Timor, and recognized the island of that name in 122° longitude.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "5",
+   123
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "timor",
+  "longitude",
+  "january",
+  "recognized"
+ ],
+ "spans": [
+  [
+   0,
+   123
+  ]
+ ],
+ "center": [
+  0,
+  123
+ ],
+ "quote": "On the 13th of January, Captain Nemo arrived in the Sea of Timor, and recognized the island of that name in 122° longitude.",
+ "contrast": "",
+ "previous": 0.5442835092544556,
+ "link": 2026,
+ "similarity": 0.7345,
+ "note": "邻段对照。跨章 2026，共词 nemo。",
+ "ask": "结合「timor」，行动改变了谁的处境？",
+ "interpretation": "1月13日，尼莫船长抵达帝汶海，明确其地理坐标为122°经度，确认了帝汶岛的存在。此句明示其航行至该海域并完成定位，暗示其具备精确导航能力。但未说明为何选择此时抵达，亦未解释其在帝汶海的具体目的，如是否为补给、观测或规避追捕，此动机仍属原文未解之谜。",
+ "anchor": "On the 13th of January, Captain Nemo arrived in the Sea of Timor, and ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 157,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

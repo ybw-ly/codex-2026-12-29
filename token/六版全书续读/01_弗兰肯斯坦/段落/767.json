@@ -1,0 +1,65 @@
+{
+ "id": 767,
+ "text": "“Do so, if you will; but I will not. You may give up your purpose, but mine is assigned to me by Heaven, and I dare not. I am weak; but surely the spirits who assist my vengeance will endow me with sufficient strength.” Saying this, he endeavoured to spring from the bed, but the exertion was too great for him; he fell back and fainted.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "63",
+   337
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "saying",
+  "weak",
+  "assigned",
+  "endow"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   120
+  ],
+  [
+   120,
+   337
+  ]
+ ],
+ "center": [
+  120,
+  337
+ ],
+ "quote": " I am weak; but surely the spirits who assist my vengeance will endow me with sufficient strength.” Saying this, he endeavoured to spring from the bed, but the exertion was too great for him; he fell back and fainted.",
+ "contrast": "“Do so, if you will; but I will not.",
+ "previous": 0.6514602303504944,
+ "link": 69,
+ "similarity": 0.7145,
+ "note": "邻段对照，线索「if」。跨章 69，共词 will, give, mine。",
+ "ask": "结合「saying」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明说话者承认自身肉体虚弱，但强调复仇之灵将赋予其力量，形成“肉体弱 vs 精神强”的对比。此语与前文“天命不可违”呼应，强化其不可动摇的决心。后文“他试图起身却晕倒”印证其身体极限，暗示超自然力量尚未生效。未解问题：这些“复仇之灵”是否真实存在？其力量是否足以支撑其誓言？",
+ "anchor": "I am weak; but surely the spirits who assist my vengeance will endow m",
+ "offset": 121,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 200,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "肉体弱 vs 精神强",
+  "天命不可违",
+  "他试图起身却晕倒",
+  "复仇之灵"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 326,
+ "text": "THIS FORCIBLE ABDUCTION, so roughly carried out, was accomplished with the rapidity of lightning. I shivered all over. Whom had we to deal with? No doubt some new sort of pirates, who explored the sea in their own way.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "3",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "pirates",
+  "roughly",
+  "deal",
+  "explored"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ],
+  [
+   97,
+   118
+  ],
+  [
+   118,
+   144
+  ],
+  [
+   144,
+   218
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "THIS FORCIBLE ABDUCTION, so roughly carried out, was accomplished with the rapidity of lightning.",
+ "contrast": " No doubt some new sort of pirates, who explored the sea in their own way.",
+ "previous": 0.44576311111450195,
+ "link": 2319,
+ "similarity": 0.7681,
+ "note": "邻段对照。跨章 2319，共词 doubt。",
+ "ask": "结合「pirates」，行动改变了谁的处境？",
+ "interpretation": "该短语强调劫持行为的粗暴与迅捷，暗示执行者缺乏常规手段，动作如闪电般突然。作者通过“shivered all over”传达自身震惊，强化事件的突兀性。此描述与后文“new sort of pirates”形成因果：粗暴迅捷的手段暗示非传统海盗。未解问题：为何劫持者选择如此极端方式，是否与目标或环境有关？",
+ "anchor": "THIS FORCIBLE ABDUCTION, so roughly carried out, was accomplished with",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 171,
+  "total_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

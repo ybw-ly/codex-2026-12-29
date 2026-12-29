@@ -1,0 +1,41 @@
+[
+  {
+    "id": "type0",
+    "text": "如何有效阅读？",
+    "x": 636.5,
+    "y": 296.5,
+    "width": 755,
+    "height": 99.19,
+    "color": "#443122",
+    "outline": 0,
+    "shadow": 0,
+    "opacity": 1,
+    "score": 0.994
+  },
+  {
+    "id": "type1",
+    "text": "包刚升",
+    "x": 640.5,
+    "y": 482.5,
+    "width": 117,
+    "height": 40.95,
+    "color": "#443122",
+    "outline": 0,
+    "shadow": 0,
+    "opacity": 1,
+    "score": 0.999
+  },
+  {
+    "id": "type2",
+    "text": "复旦大学国际关系与公共事务学院教授",
+    "x": 641.0,
+    "y": 541.5,
+    "width": 644,
+    "height": 35.49,
+    "color": "#443122",
+    "outline": 0,
+    "shadow": 0,
+    "opacity": 1,
+    "score": 0.975
+  }
+]

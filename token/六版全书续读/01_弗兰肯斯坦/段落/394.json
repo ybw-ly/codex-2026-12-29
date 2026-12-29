@@ -1,0 +1,60 @@
+{
+ "id": 394,
+ "text": "“They found a miserable asylum in the cottage in Germany where I discovered them. Felix soon learned that the treacherous Turk, for whom he and his family endured such unheard-of oppression, on discovering that his deliverer was thus reduced to poverty and ruin, became a traitor to good feeling and honour, and had quitted Italy with his daughter, insultingly sending Felix a pittance of money, to aid him, as he said, in some plan of future maintenance.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "16",
+   455
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "oppression",
+  "maintenance",
+  "discovering",
+  "reduced"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   326
+  ],
+  [
+   326,
+   455
+  ]
+ ],
+ "center": [
+  81,
+  326
+ ],
+ "quote": " Felix soon learned that the treacherous Turk, for whom he and his family endured such unheard-of oppression, on discovering that his deliverer was thus reduced to poverty and ruin, became a traitor to good feeling and honour, and had quitted It",
+ "contrast": "“They found a miserable asylum in the cottage in Germany where I discovered them.",
+ "previous": 0.5840577483177185,
+ "link": 91,
+ "similarity": 0.6609,
+ "note": "邻段对照。跨章 91，共词 poverty, became, soon, found。",
+ "ask": "结合「oppression」，动机来自自述还是旁观推断？",
+ "interpretation": "Felix迅速得知，那个曾对他及其家人施加残酷压迫的背叛者——土耳其人，在发现救他的人如今穷困潦倒后，竟背信弃义，携女儿离开意大利，并轻蔑地寄来少量钱款，声称用于未来谋生。此处“for whom he and his family endured such unheard-of oppression”明确点出土耳其人是压迫者，而Felix是受害者，其“soon learned”表明认知转折，暗示后续情感或行动变化。未解决的问题：为何Felix未立即报复或追索？",
+ "anchor": "Felix soon learned that the treacherous Turk, for whom he and his fami",
+ "offset": 82,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 213,
+  "total_tokens": 331,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

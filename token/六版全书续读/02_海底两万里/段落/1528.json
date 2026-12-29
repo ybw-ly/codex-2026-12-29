@@ -1,0 +1,75 @@
+{
+ "id": 1528,
+ "text": "At a quarter past ten, the captain himself took the helm. A large gallery, black and deep, opened before us. The Nautilus went boldly into it. A strange roaring was heard round its sides. It was the waters of the Red Sea, which the incline of the tunnel precipitated violently toward the Mediterranean. The Nautilus went with the torrent, rapid as an arrow, in spite of the efforts of the machinery, which, in order to offer more effective resistance, beat the waves with reversed screw.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "66",
+   487
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "gallery",
+  "incline",
+  "arrow",
+  "roaring"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   108
+  ],
+  [
+   108,
+   142
+  ],
+  [
+   142,
+   187
+  ],
+  [
+   187,
+   302
+  ],
+  [
+   302,
+   487
+  ]
+ ],
+ "center": [
+  108,
+  142
+ ],
+ "quote": " The Nautilus went boldly into it.",
+ "contrast": "At a quarter past ten, the captain himself took the helm.",
+ "previous": 0.5152204036712646,
+ "link": 2075,
+ "similarity": 0.8215,
+ "note": "邻段对照。跨章 2075，共词 tunnel, took, nautilus。",
+ "ask": "结合「gallery」，转变之前的必要条件是什么？",
+ "interpretation": "“the Nautilus went boldly into it”描述潜艇主动驶入一个黑暗深邃的隧道，体现其无畏姿态。此句与前后文形成因果：前文“captain took the helm”表明决策由船长主导，后文“strange roaring”和“precipitated violently”说明隧道内水流湍急，环境危险。但原文未解释为何船长选择此时进入，也未说明“boldly”是否基于对水流的预判或冒险判断。",
+ "anchor": "The Nautilus went boldly into it.",
+ "offset": 109,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 212,
+  "total_tokens": 317,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Nautilus went boldly into it",
+  "captain took the helm"
+ ]
+}

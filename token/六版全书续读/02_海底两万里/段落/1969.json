@@ -1,0 +1,56 @@
+{
+ "id": 1969,
+ "text": "“Ah! sir, you are full of ideas to-day.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "34",
+   40
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "ideas",
+  "full"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   40
+  ]
+ ],
+ "center": [
+  4,
+  40
+ ],
+ "quote": " sir, you are full of ideas to-day.”",
+ "contrast": "“Ah!",
+ "previous": 0.5752253532409668,
+ "link": 1838,
+ "similarity": 0.7312,
+ "note": "邻段对照。跨章 1838，向量相近，未命中共词。",
+ "ask": "结合「ideas」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是对话中一方对另一方当日创意频出的直接回应，带有轻微惊讶或赞赏语气。“sir”表明说话者对对方持尊重态度，“full of ideas”强调对方思维活跃、提案密集，“to-day”限定时间，暗示这是当日新现象。该短语与上下文互动有关，可能预示后续讨论将围绕创意展开。但原文未说明对方是否真“满脑子想法”，也未解释为何此刻特别突出。",
+ "anchor": "sir, you are full of ideas to-day.”",
+ "offset": 5,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 124,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "满脑子想法"
+ ]
+}

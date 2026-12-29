@@ -1,0 +1,154 @@
+{
+  "release": {
+    "backup": "E:\\agentworkplace3\\creation-base\\backups\\reverse-20261229-194606",
+    "md5": {
+      "main.js": {
+        "original": "0bcaea8f86d6dffadac67dfc6a5cdd77",
+        "installed": "f2ee44b8d88faf85ba622714e3299be9"
+      },
+      "base.css": {
+        "original": "2f3960e03601cc3bb886fb2e12c79ec2",
+        "installed": "ef8be9fef5bceb6ea4c1935b9b11889f"
+      }
+    },
+    "count": 45,
+    "unchanged": true
+  },
+  "cases": [
+    {
+      "case": "维修工位",
+      "package": "1_维修工位.zip",
+      "steps": 9,
+      "artifact": {
+        "id": "cbed2028-ed82-4c32-9955-50f72f7d463d",
+        "name": "合成画.png",
+        "size": 419768,
+        "sha": "a401e26deaf2e3c6184270d04ed1f2433ee5a5bcf16a5bb6ee81ca46ea419b6b",
+        "proof": {
+          "op": "resize",
+          "args": {
+            "width": 774,
+            "height": 435,
+            "fit": "fill"
+          },
+          "id": "made:3254b34668cf30140c35646473073233",
+          "version": "00c43226cc1a7e11",
+          "sha": "a401e26deaf2e3c6184270d04ed1f2433ee5a5bcf16a5bb6ee81ca46ea419b6b"
+        }
+      },
+      "sha256": "d88eba12366e6bef52f4ed537d78ad398297da59f05069e7c94b9bd24c54ee75"
+    },
+    {
+      "case": "翻盖工具箱",
+      "package": "2_工具箱.zip",
+      "steps": 7,
+      "artifact": {
+        "id": "79eb0dc2-dd65-4155-a07a-334bff86578c",
+        "name": "装配体.glb",
+        "size": 407012,
+        "sha": "e4320650e0ba4b2aed99eda67f9e6821f3220e314ef782f9d680853a4b7733aa",
+        "proof": {
+          "op": "transform",
+          "args": {
+            "yaw": 15,
+            "axis": "x",
+            "length": 3,
+            "pivot": "floor"
+          },
+          "id": "made:cd7bd9b75a06143e7ed01a5d50f12497",
+          "version": "3ab670a65e00b979",
+          "sha": "e4320650e0ba4b2aed99eda67f9e6821f3220e314ef782f9d680853a4b7733aa"
+        }
+      },
+      "sha256": "4d688d4a99507c81ef787c401bebb470a14deb3644ce310a908997e4836358bf"
+    },
+    {
+      "case": "弗兰肯斯坦 · 家世与晚婚",
+      "package": "3_弗兰肯斯坦.zip",
+      "steps": 5,
+      "artifact": {
+        "id": "8f134502-7ca3-4c61-94b4-3518e4cf8168",
+        "name": "修订稿.txt",
+        "size": 3043,
+        "sha": "7b79163ab43bc4497ad390e36a6c94a550f8d13ccaab3239369fc1f02ce8bdbd",
+        "proof": {
+          "op": "replace",
+          "args": {
+            "rules": "改稿=>修订稿"
+          },
+          "id": "made:751f206d6382c81a2ace59f2b8bb1188",
+          "version": "3a8f0ad7d33be04c",
+          "sha": "7b79163ab43bc4497ad390e36a6c94a550f8d13ccaab3239369fc1f02ce8bdbd"
+        }
+      },
+      "sha256": "0e6648075492f695a7b416fb38d8cfc908b3436cdf43e3f4647dc256268d2512"
+    },
+    {
+      "case": "写作工作室 · 移动段落",
+      "package": "4_写作工作室.zip",
+      "steps": 3,
+      "artifact": {
+        "id": "49f18d75-997b-4a3b-9f4b-03ae52717e19",
+        "name": "可操作练习.html",
+        "size": 2773,
+        "sha": "278b17350cfe8953827f12fba0ed868fc9cb1b0b1beed086f225192bfd84fcbe",
+        "proof": {
+          "op": "replace",
+          "args": {
+            "rules": "<title>=> <title>练习版 · "
+          },
+          "id": "made:89b8b0a99cb91bfde46d834df72f6a49",
+          "version": "e771a030081209f0",
+          "sha": "278b17350cfe8953827f12fba0ed868fc9cb1b0b1beed086f225192bfd84fcbe"
+        }
+      },
+      "sha256": "0321bbf1f54019a3a63f93c925ae14a70a116bbbc8b5f800d38af6b65e9f0297"
+    },
+    {
+      "case": "同步空间 · 操作演示",
+      "package": "5_同步空间.zip",
+      "steps": 5,
+      "artifact": {
+        "id": "80ba42dd-91ed-428f-9e44-a211cdd0fcbf",
+        "name": "短片.webm",
+        "size": 2513627,
+        "sha": "b9feaf5be15189068709866de7538b0da8012abf90f8f9d0d17f38ff6be749b1",
+        "proof": {
+          "op": "replace",
+          "args": {
+            "rules": "字幕工作稿=>字幕交付稿"
+          },
+          "id": "made:84f69935c4c637b2b682d109c0fff380",
+          "version": "28e77f3af6eb7a84",
+          "sha": "3690ce84f80681d058449593d846a9c859f1c5e246321fa0ba44d3610c870604"
+        }
+      },
+      "sha256": "16239cf3a0259d2653c49b734d146cc6c3d6c18206cbc3b1f07ad54511d07919"
+    },
+    {
+      "case": "扫描兔 · 从基本体到网格",
+      "package": "6_扫描兔.zip",
+      "steps": 7,
+      "artifact": {
+        "id": "e29a87cf-24af-4f2e-9071-b7c457a3c7cb",
+        "name": "装配体.glb",
+        "size": 1280812,
+        "sha": "58866bd863d8b7a31d97d36fe896d2d8406974c6469761298d3d9e293905d15e",
+        "proof": {
+          "op": "transform",
+          "args": {
+            "yaw": 15,
+            "axis": "x",
+            "length": 3,
+            "pivot": "floor"
+          },
+          "id": "made:ff67207fc6d8d535639ec7773db3e20b",
+          "version": "bef3a12459596a3a",
+          "sha": "58866bd863d8b7a31d97d36fe896d2d8406974c6469761298d3d9e293905d15e"
+        }
+      },
+      "sha256": "d320ec78a7caf9d904130d2fa7d6fbc0d769c21b6c4e1b5cc8ce354ac134f1bd"
+    }
+  ],
+  "scope": "19628 隔离库加工和回读，8826 静态校验与独立浏览器双页同步"
+}

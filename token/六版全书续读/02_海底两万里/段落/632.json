@@ -1,0 +1,60 @@
+{
+ "id": 632,
+ "text": "“But, M. Aronnax,” said Ned Land, “can you tell me how many men there are on board? Ten, twenty, fifty, a hundred?”",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "24",
+   115
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "fifty",
+  "tell",
+  "hundred",
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   8
+  ],
+  [
+   8,
+   83
+  ],
+  [
+   83,
+   115
+  ]
+ ],
+ "center": [
+  8,
+  83
+ ],
+ "quote": " Aronnax,” said Ned Land, “can you tell me how many men there are on board?",
+ "contrast": "“But, M.",
+ "previous": 0.4649839401245117,
+ "link": 1868,
+ "similarity": 0.7144,
+ "note": "邻段对照，线索「But」。跨章 1868，共词 board。",
+ "ask": "结合「fifty」，答复改变了先前哪项要求？",
+ "interpretation": "Ned Land直接向Aronnax质询船上具体人数，显露出他对船员规模的强烈好奇或怀疑。此句为对话开篇，暗示他可能对当前情境存疑，或试图通过人数判断船的性质。Aronnax未立即回应，表明他或有意回避，或尚未掌握确切数字。此处未说明Aronnax是否知情，也未解释为何Ned Land如此关注人数，这构成原文尚未解决的具体问题：Ned Land的动机与Aronnax的沉默意图为何？",
+ "anchor": "Aronnax,” said Ned Land, “can you tell me how many men there are on bo",
+ "offset": 9,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 156,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

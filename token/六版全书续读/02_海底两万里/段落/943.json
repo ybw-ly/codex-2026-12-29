@@ -1,0 +1,59 @@
+{
+ "id": 943,
+ "text": "“Taste it, friend Ned, taste it as you want. We are here to make experiments—make them.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "26",
+   88
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "taste",
+  "make",
+  "experiments",
+  "want"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ],
+  [
+   44,
+   88
+  ]
+ ],
+ "center": [
+  0,
+  44
+ ],
+ "quote": "“Taste it, friend Ned, taste it as you want.",
+ "contrast": " We are here to make experiments—make them.”",
+ "previous": 0.43170127272605896,
+ "link": 1887,
+ "similarity": 0.6376,
+ "note": "邻段对照。跨章 1887，共词 taste, make。",
+ "ask": "结合「taste」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是实验者对Ned的直接指令，强调自由选择权，同时暗示实验性质。语气中带命令与包容，表明实验者不干涉Ned的体验方式，但目的明确——“我们在此做实验”。此语境下，“taste it as you want”是实验设计的一部分，允许变量控制。未解决的问题：为何实验者如此强调“你愿意怎么尝”，是否暗示味道本身非关键，而体验过程才是实验目标？",
+ "anchor": "“Taste it, friend Ned, taste it as you want.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 138,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们在此做实验",
+  "你愿意怎么尝"
+ ]
+}

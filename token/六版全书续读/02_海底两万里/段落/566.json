@@ -1,0 +1,59 @@
+{
+ "id": 566,
+ "text": "“When I made the plans for this submarine vessel, I meant that nine-tenths should be submerged; consequently, it ought only to displace nine-tenths of its bulk, that is to say, only to weigh that number of tons. I ought not, therefore, to have exceeded that weight, constructing it on the aforesaid dimensions.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "5",
+   310
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "tenths",
+  "ought",
+  "nine",
+  "exceeded"
+ ],
+ "spans": [
+  [
+   0,
+   211
+  ],
+  [
+   211,
+   310
+  ]
+ ],
+ "center": [
+  0,
+  211
+ ],
+ "quote": "“When I made the plans for this submarine vessel, I meant that nine-tenths should be submerged; consequently, it ought only to displace nine-tenths of its bulk, that is to say, only to weigh that number of tons.",
+ "contrast": " I ought not, therefore, to have exceeded that weight, constructing it on the aforesaid dimensions.",
+ "previous": 0.5536051392555237,
+ "link": 1344,
+ "similarity": 0.581,
+ "note": "邻段对照，线索「consequently」。跨章 1344，共词 consequently, dimensions, weight, submarine。",
+ "ask": "结合「tenths」，观察者看不到什么？",
+ "interpretation": "该句明示作者在设计潜艇时，原意是使其九成体积浸入水中，故排水量应等于九成重量。此意图直接关联后续“仅应称重若干吨”及“不应超重”的推论，构成设计初衷与工程约束的逻辑链条。未解决的问题：作者如何确保实际建造中未突破该重量限制？是否因材料或工艺偏差导致超重？",
+ "anchor": "“When I made the plans for this submarine vessel, I meant that nine-te",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 187,
+  "total_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "仅应称重若干吨",
+  "不应超重"
+ ]
+}

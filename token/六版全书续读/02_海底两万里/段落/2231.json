@@ -1,0 +1,110 @@
+{
+ "id": 2231,
+ "text": "What a scene! The unhappy man, seized by the tentacle, and fixed to the suckers, was balanced in the air at the caprice of this enormous trunk. He rattled in his throat, he was stifled, he cried, “Help! Help!” These words, spoken in French, startled me! I had a fellow-countryman on board, perhaps several! That heartrending cry! I shall hear it all my life. The unfortunate man was lost. Who could rescue him from that powerful pressure? However, Captain Nemo had rushed to the poulp, and with one blow of the axe had cut through one arm. His lieutenant struggled furiously against other monsters that crept on the flanks of the Nautilus. The crew fought with their axes. The Canadian, Conseil, and I buried our weapons in the fleshy masses; a strong smell of musk penetrated the atmosphere. It was horrible!",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "62",
+   809
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "help",
+  "balanced",
+  "rescue",
+  "tentacle"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   143
+  ],
+  [
+   143,
+   202
+  ],
+  [
+   202,
+   209
+  ],
+  [
+   209,
+   253
+  ],
+  [
+   253,
+   306
+  ],
+  [
+   306,
+   329
+  ],
+  [
+   329,
+   358
+  ],
+  [
+   358,
+   388
+  ],
+  [
+   388,
+   438
+  ],
+  [
+   438,
+   539
+  ],
+  [
+   539,
+   639
+  ],
+  [
+   639,
+   672
+  ],
+  [
+   672,
+   792
+  ],
+  [
+   792,
+   809
+  ]
+ ],
+ "center": [
+  13,
+  143
+ ],
+ "quote": " The unhappy man, seized by the tentacle, and fixed to the suckers, was balanced in the air at the caprice of this enormous trunk.",
+ "contrast": " However, Captain Nemo had rushed to the poulp, and with one blow of the axe had cut through one arm.",
+ "previous": 0.7700113654136658,
+ "link": 2145,
+ "similarity": 0.8214,
+ "note": "延续上段，线索「However」。跨章 2145，共词 penetrated, atmosphere, powerful, against。",
+ "ask": "结合「help」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语描述一名男子被章鱼触手缠住、吸盘固定在空中的具体状态，强调其无助与被悬吊的物理处境。此状态直接导致他窒息呼救，引发“我”的震惊——因他讲法语暗示同乡在场。该短语是后续救援行动的起点，与“Captain Nemo挥斧斩断触手”形成因果链。未解决的问题：为何章鱼未立即释放受害者？其生理机制是否允许吸盘在受力时松脱？",
+ "anchor": "The unhappy man, seized by the tentacle, and fixed to the suckers, was",
+ "offset": 14,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 308,
+  "total_tokens": 421,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Captain Nemo挥斧斩断触手"
+ ]
+}

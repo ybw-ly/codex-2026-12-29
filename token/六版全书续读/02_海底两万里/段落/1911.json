@@ -1,0 +1,71 @@
+{
+ "id": 1911,
+ "text": "“Ah!” suddenly exclaimed Ned Land. “It is not one whale; there are ten—there are twenty—it is a whole troop! And I not able to do anything! Hands and feet tied!”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "49",
+   161
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "tied",
+  "troop",
+  "anything",
+  "whale"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   34
+  ],
+  [
+   34,
+   108
+  ],
+  [
+   108,
+   139
+  ],
+  [
+   139,
+   161
+  ]
+ ],
+ "center": [
+  5,
+  34
+ ],
+ "quote": " suddenly exclaimed Ned Land.",
+ "contrast": " “It is not one whale; there are ten—there are twenty—it is a whole troop!",
+ "previous": 0.4351710379123688,
+ "link": 992,
+ "similarity": 0.8045,
+ "note": "邻段对照。跨章 992，共词 land。",
+ "ask": "结合「tied」，行动改变了谁的处境？",
+ "interpretation": "Ned Land突然惊呼，表明他目睹了超出预期的突发状况——一群鲸鱼而非单个目标。这一反应凸显他作为捕鲸手的震惊与无力感，与后文“无法行动”形成因果。短语“suddenly”强调事件突兀性，暗示观察者未及准备，强化了场景的紧迫感。但原文未说明他为何“突然”如此反应，是否因视觉冲击或预感危险，尚无明确依据。",
+ "anchor": "suddenly exclaimed Ned Land.",
+ "offset": 6,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 148,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法行动",
+  "突然"
+ ]
+}

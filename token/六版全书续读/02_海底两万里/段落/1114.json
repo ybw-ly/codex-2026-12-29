@@ -1,0 +1,56 @@
+{
+ "id": 1114,
+ "text": "It was thus that, either by overloading her reservoirs, or by descending obliquely by means of her inclined planes the Nautilus successively attained the depth of three, four, five, seven, nine, and ten thousand yards, and the definite result of this experience was, that the sea preserved an average temperature of four degrees and a half, at a depth of five thousand fathoms, under all latitudes.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "9",
+   398
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "thousand",
+  "definite",
+  "obliquely",
+  "preserved"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   398
+  ]
+ ],
+ "center": [
+  245,
+  398
+ ],
+ "quote": " this experience was, that the sea preserved an average temperature of four degrees and a half, at a depth of five thousand fathoms, under all latitudes.",
+ "contrast": "It was thus that, either by overloading her reservoirs, or by descending obliquely by means of her inclined planes the Nautilus successively attained the depth of three, four, five, seven, nine, and ten thousand yards, and the definite result of",
+ "previous": 0.6734451055526733,
+ "link": 796,
+ "similarity": 0.8412,
+ "note": "延续上段。跨章 796，共词 depth, latitudes, planes, inclined。",
+ "ask": "结合「thousand」，转变之前的必要条件是什么？",
+ "interpretation": "这段文字描述鹦鹉螺号通过不同方式下潜至多个深度后，其观测结果表明：在五万英尺深海处，海水平均温度恒定为四点五度，且不受纬度影响。短语“this experience was, that the sea preserved an average temperature of”明确总结了前文下潜实验的直接观测结果，即温度稳定性。但原文未解释为何该温度在五万英尺处稳定，也未说明不同纬度下温度是否完全一致，存在未解答的机制问题。",
+ "anchor": "this experience was, that the sea preserved an average temperature of ",
+ "offset": 246,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 200,
+  "total_tokens": 316,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": 1178,
+ "text": "There was both contusion and suffusion of the brain. His breathing was slow, and some spasmodic movements of the muscles agitated his face. I felt his pulse. It was intermittent. The extremities of the body were growing cold already, and I saw death must inevitably ensue. After dressing the unfortunate man’s wounds, I readjusted the bandages on his head, and turned to Captain Nemo.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "26",
+   384
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "intermittent",
+  "growing",
+  "bandages",
+  "pulse"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   139
+  ],
+  [
+   139,
+   157
+  ],
+  [
+   157,
+   178
+  ],
+  [
+   178,
+   272
+  ],
+  [
+   272,
+   384
+  ]
+ ],
+ "center": [
+  52,
+  139
+ ],
+ "quote": " His breathing was slow, and some spasmodic movements of the muscles agitated his face.",
+ "contrast": " After dressing the unfortunate man’s wounds, I readjusted the bandages on his head, and turned to Captain Nemo.",
+ "previous": 0.7755357623100281,
+ "link": 2145,
+ "similarity": 0.811,
+ "note": "延续上段。跨章 2145，共词 muscles, face, felt, nemo。",
+ "ask": "结合「intermittent」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述死者生命体征衰竭：呼吸缓慢，伴随肌肉不自主抽动，暗示中枢神经受损或濒死状态。与前文“脑部挫伤与充血”呼应，说明脑损伤导致呼吸与运动控制失常。后文“脉搏间歇”“四肢冰冷”进一步佐证死亡不可逆。未解问题：为何肌肉抽动未伴随意识活动？是否为脑干反射？原文未明确神经机制。",
+ "anchor": "His breathing was slow, and some spasmodic movements of the muscles ag",
+ "offset": 53,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 201,
+  "total_tokens": 300,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "脑部挫伤与充血",
+  "脉搏间歇",
+  "四肢冰冷"
+ ]
+}

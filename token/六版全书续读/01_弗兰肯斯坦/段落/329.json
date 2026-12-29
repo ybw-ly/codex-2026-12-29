@@ -1,0 +1,64 @@
+{
+ "id": 329,
+ "text": "“Having thus arranged my dwelling, and carpeted it with clean straw, I retired; for I saw the figure of a man at a distance, and I remembered too well my treatment the night before to trust myself in his power. I had first, however, provided for my sustenance for that day, by a loaf of coarse bread, which I purloined, and a cup with which I could drink, more conveniently than from my hand, of the pure water which flowed by my retreat. The floor was a little raised, so that it was kept perfectly dry, and by its vicinity to the chimney of the cottage it was tolerably warm.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "14",
+   577
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "clean",
+  "sustenance",
+  "loaf",
+  "chimney"
+ ],
+ "spans": [
+  [
+   0,
+   210
+  ],
+  [
+   210,
+   438
+  ],
+  [
+   438,
+   577
+  ]
+ ],
+ "center": [
+  0,
+  210
+ ],
+ "quote": "“Having thus arranged my dwelling, and carpeted it with clean straw, I retired; for I saw the figure of a man at a distance, and I remembered too well my treatment the night before to trust myself in his power.",
+ "contrast": " I had first, however, provided for my sustenance for that day, by a loaf of coarse bread, which I purloined, and a cup with which I could drink, more conveniently than from my hand, of the pure water which flowed by my retreat.",
+ "previous": 0.7562606334686279,
+ "link": 544,
+ "similarity": 0.7205,
+ "note": "延续上段，线索「however」。跨章 544，向量相近，未命中共词。",
+ "ask": "结合「clean」，观察者看不到什么？",
+ "interpretation": "作者在完成居所布置后，以干净的稻草铺地，既防潮又保暖，体现其对生存环境的细致准备。稻草作为临时“地毯”，与“稍高地面”“靠近烟囱”共同构成干燥温暖的栖身之所，凸显其生存策略的务实性。但原文未说明稻草如何获取或是否具备防虫功能，亦未解释为何选择稻草而非其他材料，这些细节尚待补充。",
+ "anchor": "“Having thus arranged my dwelling, and carpeted it with clean straw, I",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 248,
+  "total_tokens": 346,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "地毯",
+  "稍高地面",
+  "靠近烟囱"
+ ]
+}

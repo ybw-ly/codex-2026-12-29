@@ -1,0 +1,79 @@
+{
+ "id": 1676,
+ "text": "On the 18th of February, about three o’clock in the morning, we were at the entrance of the Straits of Gibraltar. There once existed two currents—an upper one, long since recognized, which conveys the waters of the ocean into the basin of the Mediterranean; and a lower counter-current, which reasoning has now shown to exist. Indeed, the volume of water in the Mediterranean, incessantly added to by the waves of the Atlantic, and by rivers falling into it, would each year raise the level of this sea, for its evaporation is not sufficient to restore the equilibrium. As it is not so, we must necessarily admit the existence of an under-current, which empties into the basin of the Atlantic, through the Straits of Gibraltar, the surplus waters of the Mediterranean. A fact, indeed; and it was this counter-current by which the Nautilus profited. It advanced rapidly by the narrow pass. For one instant I caught a glimpse of the beautiful ruins of the temple of Hercules, buried in the ground, according to Pliny, and with the low island which supports it; and a few minutes later we were floating on the Atlantic.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "35",
+   1116
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "counter",
+  "current",
+  "gibraltar",
+  "atlantic"
+ ],
+ "spans": [
+  [
+   0,
+   113
+  ],
+  [
+   113,
+   326
+  ],
+  [
+   326,
+   569
+  ],
+  [
+   569,
+   768
+  ],
+  [
+   768,
+   848
+  ],
+  [
+   848,
+   888
+  ],
+  [
+   888,
+   1116
+  ]
+ ],
+ "center": [
+  569,
+  768
+ ],
+ "quote": " As it is not so, we must necessarily admit the existence of an under-current, which empties into the basin of the Atlantic, through the Straits of Gibraltar, the surplus waters of the Mediterranean.",
+ "contrast": "On the 18th of February, about three o’clock in the morning, we were at the entrance of the Straits of Gibraltar.",
+ "previous": 0.7391079068183899,
+ "link": 1848,
+ "similarity": 0.7983,
+ "note": "延续上段。跨章 1848，共词 current, atlantic, basin, pass。",
+ "ask": "结合「counter」，转变之前的必要条件是什么？",
+ "interpretation": "该句通过排除法论证地中海水位未升高的原因，指出若无蒸发补偿机制，水体应持续上升，但实际未发生，故必须存在下层逆流以排出多余水量。此推论直接支撑前文对“下层逆流”的科学认知，并解释“鹦鹉螺号”借其快速穿越直布罗陀海峡的物理基础。未解决的问题：该逆流具体流速与流量如何量化？原文未提供数据支撑。",
+ "anchor": "As it is not so, we must necessarily admit the existence of an under-c",
+ "offset": 570,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 354,
+  "total_tokens": 457,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "下层逆流",
+  "鹦鹉螺号"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": 687,
+ "text": "When I recovered, I found myself surrounded by the people of the inn; their countenances expressed a breathless terror: but the horror of others appeared only as a mockery, a shadow of the feelings that oppressed me. I escaped from them to the room where lay the body of Elizabeth, my love, my wife, so lately living, so dear, so worthy. She had been moved from the posture in which I had first beheld her; and now, as she lay, her head upon her arm, and a handkerchief thrown across her face and neck, I might have supposed her asleep. I rushed towards her, and embraced her with ardour; but the deadly languor and coldness of the limbs told me that what I now held in my arms had ceased to be the Elizabeth whom I had loved and cherished. The murderous mark of the fiend’s grasp was on her neck, and the breath had ceased to issue from her lips.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "10",
+   847
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "neck",
+  "ceased",
+  "asleep",
+  "murderous"
+ ],
+ "spans": [
+  [
+   0,
+   216
+  ],
+  [
+   216,
+   337
+  ],
+  [
+   337,
+   536
+  ],
+  [
+   536,
+   740
+  ],
+  [
+   740,
+   847
+  ]
+ ],
+ "center": [
+  0,
+  216
+ ],
+ "quote": "When I recovered, I found myself surrounded by the people of the inn; their countenances expressed a breathless terror: but the horror of others appeared only as a mockery, a shadow of the feelings that oppressed me.",
+ "contrast": " The murderous mark of the fiend’s grasp was on her neck, and the breath had ceased to issue from her lips.",
+ "previous": 0.7235720157623291,
+ "link": 204,
+ "similarity": 0.7703,
+ "note": "延续上段，线索「but」。跨章 204，共词 neck, elizabeth, room。",
+ "ask": "结合「neck」，动机来自自述还是旁观推断？",
+ "interpretation": "作者苏醒后发现自己被客栈众人包围，其面部表情流露出惊恐，但这种恐惧对他而言只是表象，无法触及他内心真实的创伤。这一场景暗示他刚经历剧烈冲击，众人反应与他情绪形成对比，凸显他心理状态的孤立与扭曲。未解决的问题：为何众人反应如此统一？是否暗示某种集体性事件或作者心理投射？",
+ "anchor": "When I recovered, I found myself surrounded by the people of the inn; ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 310,
+  "total_tokens": 393,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

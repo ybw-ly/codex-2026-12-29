@@ -1,0 +1,49 @@
+{
+ "id": 1423,
+ "text": "“Willingly.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "46",
+   12
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "willingly"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“Willingly.”",
+ "contrast": "",
+ "previous": 0.3309662938117981,
+ "link": 1766,
+ "similarity": 0.7418,
+ "note": "与上段关联较弱。跨章 1766，共词 willingly。",
+ "ask": "结合「willingly」，行动改变了谁的处境？",
+ "interpretation": "“Willingly.” 是一个副词，表明行为出自自愿，非被迫。它常用于强调主体主动选择某事，常与责任、牺牲或承诺相关。在上下文中，它可能暗示说话者明知后果仍选择行动，强化其道德或情感立场。但原文未说明该词所修饰的具体行为，也未交代其语境中的动机或后果，因此无法判断其是否带有隐含的代价或矛盾。",
+ "anchor": "“Willingly.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 110,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

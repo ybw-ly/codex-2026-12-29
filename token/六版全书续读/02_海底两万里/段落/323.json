@@ -1,0 +1,54 @@
+{
+ "id": 323,
+ "text": "Some moments after, eight strong men with masked faces appeared noiselessly and drew us down into their formidable machine.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "71",
+   123
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "faces",
+  "masked",
+  "noiselessly",
+  "drew"
+ ],
+ "spans": [
+  [
+   0,
+   123
+  ]
+ ],
+ "center": [
+  0,
+  123
+ ],
+ "quote": "Some moments after, eight strong men with masked faces appeared noiselessly and drew us down into their formidable machine.",
+ "contrast": "",
+ "previous": 0.4983917772769928,
+ "link": 774,
+ "similarity": 0.5855,
+ "note": "邻段对照。跨章 774，共词 moments。",
+ "ask": "结合「faces」，行动改变了谁的处境？",
+ "interpretation": "数分钟后，八名体格强壮、戴面具的男子无声现身，将我们拖入一台庞大机器。此处“noisel”应为“noiselessly”的残缺，暗示行动隐蔽，强化压迫感。面具与“无声”结合，暗示身份不可辨识，制造悬念。但原文未说明该机器用途或为何选择此方式劫持，其运作机制与目的仍属未解之谜。",
+ "anchor": "Some moments after, eight strong men with masked faces appeared noisel",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 135,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无声"
+ ]
+}

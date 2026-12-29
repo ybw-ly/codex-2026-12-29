@@ -1,0 +1,58 @@
+{
+ "id": 1104,
+ "text": "Meanwhile, the exasperated Papuans had beaten a retreat, paralyzed with terror. As for us, half-laughing, we consoled and rubbed the unfortunate Ned Land, who swore like one possessed.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "106",
+   184
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "beaten",
+  "swore",
+  "retreat",
+  "laughing"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   184
+  ]
+ ],
+ "center": [
+  79,
+  184
+ ],
+ "quote": " As for us, half-laughing, we consoled and rubbed the unfortunate Ned Land, who swore like one possessed.",
+ "contrast": "Meanwhile, the exasperated Papuans had beaten a retreat, paralyzed with terror.",
+ "previous": 0.4946258068084717,
+ "link": 1500,
+ "similarity": 0.7391,
+ "note": "邻段对照。跨章 1500，共词 unfortunate, land。",
+ "ask": "结合「beaten」，动机来自自述还是旁观推断？",
+ "interpretation": "“as for us, half-laughing”表明叙述者与同伴在目睹帕皮人溃逃后情绪复杂：既因对方恐惧而退却感到荒谬，又因自身处境安全而略带戏谑。他们“consoled and rubbed” Ned Land，显示其伤势或情绪受挫，而“unfortunate”一词暗示Ned Land虽被同伴安抚，却仍处于被动或受责备状态。此句未解释为何Ned Land被如此对待，也未说明“half-laughing”是否源于对帕皮人恐惧的嘲讽或对自身行为的自嘲。",
+ "anchor": "As for us, half-laughing, we consoled and rubbed the unfortunate Ned L",
+ "offset": 80,
+ "usage": {
+  "completion_tokens": 134,
+  "prompt_tokens": 163,
+  "total_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "as for us, half-laughing"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "domain": "07_奶牛",
+  "project": "p396c19f466604117",
+  "node": "nc8eb3ab003c44b45",
+  "rev": 4,
+  "trial": "解构室 · 07_奶牛",
+  "card": "item:10f8a31f6cff6a40f575346bb403b0b0",
+  "asset": "made:11783f3e435da29cae689efd57115d50",
+  "sha": "bf470825184001993eaa3e45bbd944826b2f4ae0b776520b8697c316013c5d56",
+  "ops": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.5,
+        "reverse": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

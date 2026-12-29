@@ -1,0 +1,70 @@
+{
+ "id": 155,
+ "text": "Continuing thus, I came at length opposite to the inn at which the various diligencesand carriages usually stopped. Here I paused, I knew not why; but I remained some minutes with my eyes fixed on a coach that was coming towards me from the other end of the street. As it drew nearer, I observed that it was the Swiss diligence: it stopped just where I was standing, and, on the door being opened, I perceived Henry Clerval, who, on seeing me, instantly sprung out. “My dear Frankenstein,” exclaimed he, “how glad I am to see you! how fortunate that you should be here at the very moment of my alighting!”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "11",
+   605
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "stopped",
+  "continuing",
+  "usually",
+  "coach"
+ ],
+ "spans": [
+  [
+   0,
+   115
+  ],
+  [
+   115,
+   265
+  ],
+  [
+   265,
+   465
+  ],
+  [
+   465,
+   530
+  ],
+  [
+   530,
+   605
+  ]
+ ],
+ "center": [
+  0,
+  115
+ ],
+ "quote": "Continuing thus, I came at length opposite to the inn at which the various diligencesand carriages usually stopped.",
+ "contrast": " Here I paused, I knew not why; but I remained some minutes with my eyes fixed on a coach that was coming towards me from the other end of the street.",
+ "previous": 0.44737881422042847,
+ "link": 515,
+ "similarity": 0.7405,
+ "note": "邻段对照，线索「why」。跨章 515，共词 observed, frankenstein, came, clerval。",
+ "ask": "结合「stopped」，行动改变了谁的处境？",
+ "interpretation": "作者持续前行，最终抵达一家客栈前——此地是马车与轿子常停靠之处。此处“opposite to the inn”明确点出位置，暗示他此前沿街行进，且“various diligences and carriages usually stopped”说明该地为交通节点，具有功能性。他“paused, I knew not why”表明行为突兀，无明确动机，但后续“observed that it was the Swiss diligence”显示其注意力被特定对象吸引。此短语为场景铺垫，引出后续相遇。未解问题：为何他偏偏在此处停下？是否与后续情节有预设关联？",
+ "anchor": "Continuing thus, I came at length opposite to the inn at which the var",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 138,
+  "prompt_tokens": 255,
+  "total_tokens": 393,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "various diligences and carriages usually stopped"
+ ]
+}

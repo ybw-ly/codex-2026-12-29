@@ -1,0 +1,72 @@
+{
+ "id": 1637,
+ "text": "I returned to the glass. The Nautilus was no longer moving, the heat was becoming unbearable. The sea, which till now had been white, was red, owing to the presence of salts of iron. In spite of the ship’s being hermetically sealed, an insupportable smell of sulphur filled the saloon, and the brilliancy of the electricity was entirely extinguished by bright scarlet flames. I was in a bath, I was choking, I was broiled.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "106",
+   422
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "salts",
+  "choking",
+  "flames",
+  "bath"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   93
+  ],
+  [
+   93,
+   182
+  ],
+  [
+   182,
+   375
+  ],
+  [
+   375,
+   422
+  ]
+ ],
+ "center": [
+  24,
+  93
+ ],
+ "quote": " The Nautilus was no longer moving, the heat was becoming unbearable.",
+ "contrast": " The sea, which till now had been white, was red, owing to the presence of salts of iron.",
+ "previous": 0.47599324584007263,
+ "link": 2073,
+ "similarity": 0.8208,
+ "note": "邻段对照。跨章 2073，共词 glass, nautilus。",
+ "ask": "结合「salts」，转变之前的必要条件是什么？",
+ "interpretation": "潜艇已停止前行，舱内温度急剧升高，暗示外部环境剧变。此句与后文“海水变红”“硫磺味弥漫”“电光熄灭”共同构成灾难性环境的铺垫，说明机械系统失效与化学反应失控。但原文未解释为何潜艇突然停止，也未说明热源来自何处，是外部海水异常还是内部故障，尚无明确因果。",
+ "anchor": "The Nautilus was no longer moving, the heat was becoming unbearable.",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 214,
+  "total_tokens": 302,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海水变红",
+  "硫磺味弥漫",
+  "电光熄灭"
+ ]
+}

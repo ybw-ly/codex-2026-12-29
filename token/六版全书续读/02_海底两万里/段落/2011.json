@@ -1,0 +1,126 @@
+{
+ "id": 2011,
+ "text": "As I passed near these curious animals, I could examine them leisurely, for they did not move, Their skins were thick and rugged, of a yellowish tint, approaching to red; their hair was short and scant. Some of them were four yards and a quarter long. Quieter and less timid than their congeners of the north, they did not, like them, place sentinels round the outskirts of their encampment. After examining this city of morses, I began to think of returning. It was eleven o’clock, and if Captain Nemo found the conditions favorable for observations, I wished to be present at the operation. We followeda narrow pathway running along the summit of the steep shore. At half-past eleven we had reached the place where we landed. The boat had run aground bringing the captain. I saw him standing on a block of basalt, his instruments near him, his eyes fixed on the northern horizon, near which the sun was then describing a lengthened curve. I took my place beside him, and waited without speaking. Noon arrived, and, as before, the sun did not appear. It was a fatality. Observations were still wanting. If not accomplished tomorrow, we must give up all idea of taking any. We were indeed exactly at the 20th of March. To-morrow, the 21 st, would be the equinox: the sun would disappear behind the horizon for six months, and with its disappearance the long polar night would begin. Since the September equinox it had emerged from the northern horizon, rising by lengthened spirals up to the 21 st of December. At this period, the summer solstice of the northern regions, it had begun to descend, and tomorrow was to shed its last rays upon them. I communicated my fears and observations to Captain Nemo.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "34",
+   1704
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "equinox",
+  "observations",
+  "northern",
+  "tomorrow"
+ ],
+ "spans": [
+  [
+   0,
+   202
+  ],
+  [
+   202,
+   251
+  ],
+  [
+   251,
+   391
+  ],
+  [
+   391,
+   459
+  ],
+  [
+   459,
+   592
+  ],
+  [
+   592,
+   665
+  ],
+  [
+   665,
+   727
+  ],
+  [
+   727,
+   774
+  ],
+  [
+   774,
+   940
+  ],
+  [
+   940,
+   997
+  ],
+  [
+   997,
+   1051
+  ],
+  [
+   1051,
+   1070
+  ],
+  [
+   1070,
+   1103
+  ],
+  [
+   1103,
+   1173
+  ],
+  [
+   1173,
+   1218
+  ],
+  [
+   1218,
+   1382
+  ],
+  [
+   1382,
+   1510
+  ],
+  [
+   1510,
+   1646
+  ],
+  [
+   1646,
+   1704
+  ]
+ ],
+ "center": [
+  459,
+  592
+ ],
+ "quote": " It was eleven o’clock, and if Captain Nemo found the conditions favorable for observations, I wished to be present at the operation.",
+ "contrast": "As I passed near these curious animals, I could examine them leisurely, for they did not move, Their skins were thick and rugged, of a yellowish tint, approaching to red; their hair was short and scant.",
+ "previous": 0.6360759735107422,
+ "link": 2033,
+ "similarity": 0.8834,
+ "note": "邻段对照，线索「if」。跨章 2033，共词 morses, polar, begun, regions。",
+ "ask": "结合「equinox」，观察者看不到什么？",
+ "interpretation": "十一时，尼摩船长若认为观测条件合适，作者希望在场参与。此句明示作者对观测的重视与配合态度，暗示其对船长决策的尊重。时间点与后续“中午太阳未现”形成因果关联，凸显观测窗口的紧迫性。未解决的问题：作者为何未主动询问船长是否已决定观测？是否因船长沉默或作者默认其权威？",
+ "anchor": "It was eleven o’clock, and if Captain Nemo found the conditions favora",
+ "offset": 460,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 497,
+  "total_tokens": 587,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "中午太阳未现"
+ ]
+}

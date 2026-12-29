@@ -1,0 +1,64 @@
+{
+ "id": 159,
+ "text": "Two days passed, the steam was at half-pressure; a thousand schemes were tried to attract the attention and stimulate the apathy of the animal in case it should be met in those parts. Large quantities of bacon were trailed in the wake of the ship, to the great satisfaction (I must say) of the sharks. Small craft radiated in all directions round the Abraham Lincoln as she lay to, and did not leave a spot of the sea unexplored. But the night of the 4th of November arrived without the unveiling of this submarine mystery.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "20",
+   523
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "schemes",
+  "quantities",
+  "craft",
+  "unexplored"
+ ],
+ "spans": [
+  [
+   0,
+   183
+  ],
+  [
+   183,
+   301
+  ],
+  [
+   301,
+   429
+  ],
+  [
+   429,
+   523
+  ]
+ ],
+ "center": [
+  429,
+  523
+ ],
+ "quote": " But the night of the 4th of November arrived without the unveiling of this submarine mystery.",
+ "contrast": "Two days passed, the steam was at half-pressure; a thousand schemes were tried to attract the attention and stimulate the apathy of the animal in case it should be met in those parts.",
+ "previous": 0.7150498628616333,
+ "link": 1976,
+ "similarity": 0.7686,
+ "note": "延续上段，线索「But」。跨章 1976，共词 tried, thousand, submarine, night。",
+ "ask": "结合「schemes」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语表明，尽管此前已采取多种措施（如投放猪油、派出小艇搜寻），但到11月4日晚，潜艇仍未被发现或揭露。此句是事件的转折点，强调所有努力均告失败，时间点“4th of November”具明确性，而“unveiling”暗示期待中的揭露未发生。原文未解释为何搜寻失败，也未说明是否因潜艇隐藏得当或搜索方法不足，此问题尚待解答。",
+ "anchor": "But the night of the 4th of November arrived without the unveiling of ",
+ "offset": 430,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 228,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

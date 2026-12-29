@@ -1,0 +1,57 @@
+{
+ "id": 2127,
+ "text": "“Boiling water!” he muttered.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "32",
+   29
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "muttered",
+  "boiling",
+  "water"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   29
+  ]
+ ],
+ "center": [
+  0,
+  16
+ ],
+ "quote": "“Boiling water!”",
+ "contrast": " he muttered.",
+ "previous": 0.5704832673072815,
+ "link": 289,
+ "similarity": 0.695,
+ "note": "邻段对照。跨章 289，向量相近，未命中共词。",
+ "ask": "结合「muttered」，答复改变了先前哪项要求？",
+ "interpretation": "他低语“沸水”，表明意识到水已沸腾，可能预示即将进行煮食或实验。此短语为直接引语，强调其紧迫或警觉情绪，与“muttered”形成对比——低声却具警示性。未说明为何如此反应，也未交代水是否异常或环境是否危险，故其动机与背景仍存疑。",
+ "anchor": "“Boiling water!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 113,
+  "total_tokens": 194,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "沸水"
+ ]
+}

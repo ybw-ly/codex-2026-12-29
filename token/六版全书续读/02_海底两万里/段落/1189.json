@@ -1,0 +1,56 @@
+{
+ "id": 1189,
+ "text": "“You can go now, M. Aronnax,” said the captain.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "37",
+   47
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   47
+  ]
+ ],
+ "center": [
+  19,
+  47
+ ],
+ "quote": " Aronnax,” said the captain.",
+ "contrast": "“You can go now, M.",
+ "previous": 0.3120613396167755,
+ "link": 1053,
+ "similarity": 0.8012,
+ "note": "与上段关联较弱。跨章 1053，共词 aronnax。",
+ "ask": "结合「aronnax」，行动改变了谁的处境？",
+ "interpretation": "“M. Aronnax,” said the captain”表明说话者正式称呼对方，暗示双方关系具有等级或任务性质。此句为命令式结尾，结合前文“you can go now”可知，这是对Aronnax的许可或送别指令。称呼中的“M.”是法语“monsieur”的缩写，体现当时社会礼仪。但原文未说明Aronnax是否已执行任务或是否需返回，其后续行动未交代。",
+ "anchor": "Aronnax,” said the captain.",
+ "offset": 20,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 124,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "you can go now",
+  "monsieur"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": 1634,
+ "text": "“Nothing is ever ended in the volcanic parts of the sea,” replied Captain Nemo; “and the globe is always being worked by subterranean fires. Already, in the nineteenth year of our era, according to Cassiodorus and Pliny, a new island, Theia (the divine), appeared in the very place where these islets have recently been formed. Then they sank under the waves, to rise again in the year 69, when they again subsided. Since that time to our days, the Plutonian work has been suspended. But, on the 3d of February, 1866, a new island, which they named George Island, emerged from the midst of the sulphurous vapor near Nea Kamenni, and settled again the 6th of the same month. Seven days after, the 13th of February, the island of Aphroessa appeared, leaving between Nea Kamenni and itself a canal ten yards broad. I was in these seas when the phenomenon occurred, and I was able therefore to observe all the different phases. The island of Aphroessa, of round form, measured 300 feet in diameter, and thirty feet in height. It was composed of black and vitreous lava, mixed with fragments of felspar. And lastly, on the 10th of March, a smaller island, called Reka, showed itself near Nea Kamenni, and since then these three have joined together, forming but one and the same island.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "103",
+   1282
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "kamenni",
+  "island",
+  "aphroessa",
+  "year"
+ ],
+ "spans": [
+  [
+   0,
+   140
+  ],
+  [
+   140,
+   327
+  ],
+  [
+   327,
+   415
+  ],
+  [
+   415,
+   483
+  ],
+  [
+   483,
+   673
+  ],
+  [
+   673,
+   811
+  ],
+  [
+   811,
+   923
+  ],
+  [
+   923,
+   1021
+  ],
+  [
+   1021,
+   1098
+  ],
+  [
+   1098,
+   1282
+  ]
+ ],
+ "center": [
+  1098,
+  1282
+ ],
+ "quote": " And lastly, on the 10th of March, a smaller island, called Reka, showed itself near Nea Kamenni, and since then these three have joined together, forming but one and the same island.”",
+ "contrast": " But, on the 3d of February, 1866, a new island, which they named George Island, emerged from the midst of the sulphurous vapor near Nea Kamenni, and settled again the 6th of the same month.",
+ "previous": 0.5707650780677795,
+ "link": 2159,
+ "similarity": 0.7928,
+ "note": "邻段对照，线索「But」。跨章 2159，共词 named, measured, feet, march。",
+ "ask": "结合「kamenni」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“Reka”是1866年3月10日出现的第三座岛屿，位置靠近Nea Kamenni，且规模小于前两座。它与前文所述的George Island和Aphroessa在时间与空间上形成连续性，最终三岛合并为一。原文未解释Reka为何“较小”、其成分是否与前两岛相同，亦未说明三岛合并的具体机制或地质原因。",
+ "anchor": "And lastly, on the 10th of March, a smaller island, called Reka, showe",
+ "offset": 1099,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 440,
+  "total_tokens": 541,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "较小"
+ ]
+}

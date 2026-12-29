@@ -1,0 +1,124 @@
+{
+ "id": 27,
+ "text": "The master is a person of an excellent disposition, and is remarkablein the ship for his gentleness and the mildness of his discipline. This circumstance, added to his well known integrity and dauntless courage, made me very desirous to engage him. A youth passed in solitude, my best years spent under your gentle and feminine fosterage, has so refined the groundwork of my character that I cannot overcome an intense distaste to the usual brutality exercised on board ship: I have never believed it to be necessary; and when I heard of a mariner equally noted for his kindliness of heart, and the respect and obedience paid to him by his crew, I felt myself peculiarly fortunate in being able to secure his services. I heard of him first in rather a romantic manner, from a lady who owes to him the happiness of her life. This, briefly, is his story. Some years ago he loved a young Russian lady of moderate fortune; and having amassed a considerable sum in prize-money, the father of the girl consented to the match. He saw his mistress once before the destined ceremony; but she was bathed in tears, and, throwing herself at his feet, entreated him to spare her, confessing at the same time that she loved another, but that he was poor, and that her father would never consent to the union. My generous friend reassured the suppliant, and on being informed of the name of her lover, instantly abandoned his pursuit. He had already bought a farm with his money, on which he had designed to pass the remainder of his life; but he bestowed the whole on his rival, together with the remains of his prize-money to purchase stock, and then himself solicited the young woman’s father to consent to her marriage with her lover. But the old man decidedly refused, thinking himself bound in honour to my friend; who, when he found the father inexorable, quitted his country, nor returned until he heard that his former mistress was married according to her inclinations. “What a noble fellow!” you will exclaim. He is so; but then he is wholly uneducated: he is as silent as a Turk, and a kind of ignorant carelessness attends him, which, while it renders his conduct the more astonishing, detracts from the interest and sympathy which otherwise he would command.",
+ "chapter": "Letter II",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "30",
+   2257
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "prize",
+  "mistress",
+  "money",
+  "ship"
+ ],
+ "spans": [
+  [
+   0,
+   135
+  ],
+  [
+   135,
+   248
+  ],
+  [
+   248,
+   493
+  ],
+  [
+   493,
+   718
+  ],
+  [
+   718,
+   823
+  ],
+  [
+   823,
+   852
+  ],
+  [
+   852,
+   1019
+  ],
+  [
+   1019,
+   1264
+  ],
+  [
+   1264,
+   1294
+  ],
+  [
+   1294,
+   1419
+  ],
+  [
+   1419,
+   1664
+  ],
+  [
+   1664,
+   1723
+  ],
+  [
+   1723,
+   1964
+  ],
+  [
+   1964,
+   1987
+  ],
+  [
+   1987,
+   2005
+  ],
+  [
+   2005,
+   2250
+  ],
+  [
+   2250,
+   2257
+  ]
+ ],
+ "center": [
+  0,
+  135
+ ],
+ "quote": "The master is a person of an excellent disposition, and is remarkablein the ship for his gentleness and the mildness of his discipline.",
+ "contrast": " He saw his mistress once before the destined ceremony; but she was bathed in tears, and, throwing herself at his feet, entreated him to spare her, confessing at the same time that she loved another, but that he was poor, and that her father wou",
+ "previous": 0.7417208552360535,
+ "link": 83,
+ "similarity": 0.7712,
+ "note": "延续上段，线索「but」。跨章 83，共词 loved, disposition, paid, father。",
+ "ask": "结合「prize」，行动改变了谁的处境？",
+ "interpretation": "该段落明示“船长性格优良，以温和著称”，此描述与后文其“正直无畏”“赢得船员尊敬”形成支撑，凸显其人格魅力。作者称其“令人渴望追随”，暗示其行为模式具感染力。但原文未解释“温和”如何具体影响船员服从，亦未说明“无教育”与“行为崇高”间是否存在矛盾，此为未解之问。",
+ "anchor": "The master is a person of an excellent disposition, and is remarkablei",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 590,
+  "total_tokens": 686,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长性格优良，以温和著称",
+  "正直无畏",
+  "赢得船员尊敬",
+  "令人渴望追随",
+  "温和",
+  "无教育",
+  "行为崇高"
+ ]
+}

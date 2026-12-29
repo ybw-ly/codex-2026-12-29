@@ -1,0 +1,68 @@
+{
+ "id": 1113,
+ "text": "During this period of the voyage, Captain Nemo made some interesting experiments on the varied temperature of the sea, in different beds. Under ordinary conditions, these observations are made by means of rather complicated instruments, and with somewhat doubtful results, by means of thermometrical sounding-leads, the glasses often breaking under the pressure of the water, or an apparatus grounded on the variations of the resistance of metals to the electric currents. Results so obtained could not be correctly calculated. On the contrary, Captain Nemo went himself to test the temperature in the depths of the sea, and his thermometer, placed in communication with the different sheets of water, gave him the required degree immediately and accurately.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "8",
+   758
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "results",
+  "temperature",
+  "different",
+  "means"
+ ],
+ "spans": [
+  [
+   0,
+   137
+  ],
+  [
+   137,
+   382
+  ],
+  [
+   382,
+   472
+  ],
+  [
+   472,
+   527
+  ],
+  [
+   527,
+   758
+  ]
+ ],
+ "center": [
+  0,
+  137
+ ],
+ "quote": "During this period of the voyage, Captain Nemo made some interesting experiments on the varied temperature of the sea, in different beds.",
+ "contrast": " Under ordinary conditions, these observations are made by means of rather complicated instruments, and with somewhat doubtful results, by means of thermometrical sounding-leads, the glasses often breaking under the pressure of the water, or an ",
+ "previous": 0.5971395969390869,
+ "link": 2132,
+ "similarity": 0.7751,
+ "note": "邻段对照。跨章 2132，共词 thermometer, degree, water, electric。",
+ "ask": "结合「results」，动机来自自述还是旁观推断？",
+ "interpretation": "在航行此阶段，尼莫船长亲自下潜测量不同水层温度，摒弃了传统易损或误差大的仪器，改用可直接读取的精密温度计，实现即时准确测量。此举凸显其技术自主性与实验严谨性，但原文未说明其温度计如何抵抗深海压力，亦未解释为何该设备能优于传统方法，此为未解技术细节。",
+ "anchor": "During this period of the voyage, Captain Nemo made some interesting e",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 251,
+  "total_tokens": 339,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

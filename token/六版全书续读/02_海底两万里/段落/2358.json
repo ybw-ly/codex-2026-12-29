@@ -1,0 +1,68 @@
+{
+ "id": 2358,
+ "text": "“To-night. All inspection on board the Nautilus seems to have ceased. All appear to be stupefied. You will be ready, sir?”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "6",
+   122
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "stupefied",
+  "inspection",
+  "ceased",
+  "seems"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   69
+  ],
+  [
+   69,
+   97
+  ],
+  [
+   97,
+   122
+  ]
+ ],
+ "center": [
+  10,
+  69
+ ],
+ "quote": " All inspection on board the Nautilus seems to have ceased.",
+ "contrast": " You will be ready, sir?”",
+ "previous": 0.5244571566581726,
+ "link": 1690,
+ "similarity": 0.7737,
+ "note": "邻段对照。跨章 1690，共词 ready, night, will, nautilus。",
+ "ask": "结合「stupefied」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明潜艇“鹦鹉螺号”上所有检查活动已停止，暗示船员或乘客进入某种非正常状态，可能因环境或事件影响导致警觉性下降。此描述与后文“所有人都显得麻木”形成因果关联，暗示检查暂停是因众人精神恍惚所致。但原文未说明为何检查停止，也未解释“麻木”是否为生理或心理反应，这一因果链条尚存未解之谜。",
+ "anchor": "All inspection on board the Nautilus seems to have ceased.",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 144,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "所有人都显得麻木",
+  "麻木"
+ ]
+}

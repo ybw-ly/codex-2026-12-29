@@ -1,0 +1,7 @@
+[
+  {
+    "name": "取第 2 列",
+    "expr": "\"\" .join(((line.split(\"\\t\")+[\"\"]*2)[2-1] if \"\\t\" in line else line)+\"\\n\" for line in lines)",
+    "errors": []
+  }
+]

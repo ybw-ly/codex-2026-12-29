@@ -1,0 +1,60 @@
+{
+ "id": 1802,
+ "text": "Among bony fish Conseil noticed some blackish makairas about three yards long, armed at the upper jaw with a piercing sword; other bright-colored creatures, known in the time of Aristotle by the name of the sea-dragon, which are dangerous to capture on account of the spikes on their back; also some coryphænes with brown backs marked with little blue stripes and surrounded with a gold border; some beautiful dorades, and swordfish four-and-twenty feet long, swimming in troops, fierce animals, but rather herbivorous than carnivorous.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "5",
+   536
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "coryph",
+  "dorades",
+  "swordfish",
+  "fierce"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   490
+  ],
+  [
+   490,
+   536
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Among bony fish Conseil noticed some blackish makairas about three yards long, armed at the upper jaw with a piercing sword; other bright-colored creatures, known in the time of Aristotle by the name of the sea-dragon, which are dangerous to cap",
+ "contrast": "mals, but rather herbivorous than carnivorous.",
+ "previous": 0.7130650281906128,
+ "link": 1231,
+ "similarity": 0.7403,
+ "note": "延续上段，线索「but」。跨章 1231，共词 spikes, backs, bright, colored。",
+ "ask": "结合「coryph」，观察者看不到什么？",
+ "interpretation": "Conseil在观察骨鱼类时，注意到一些黑色的“makaira”，长约三码，上颌带有穿刺状剑形结构。此短语明确指出观察对象的种类、颜色、尺寸与关键形态特征，为后续描述其他鱼类提供对比参照。未说明这些makaira是否具攻击性或生态习性，也未解释为何“bony fish”下仅列举此物种，是原文未解决的细节问题。",
+ "anchor": "Among bony fish Conseil noticed some blackish makairas about three yar",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 232,
+  "total_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

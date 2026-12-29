@@ -1,0 +1,53 @@
+{
+ "id": 1807,
+ "text": "“Ah! Captain,” I answered, “where are we?”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "10",
+   42
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "answered"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   42
+  ]
+ ],
+ "center": [
+  4,
+  42
+ ],
+ "quote": " Captain,” I answered, “where are we?”",
+ "contrast": "“Ah!",
+ "previous": 0.50314861536026,
+ "link": 1086,
+ "similarity": 0.762,
+ "note": "邻段对照。跨章 1086，向量相近，未命中共词。",
+ "ask": "结合「answered」，答复改变了先前哪项要求？",
+ "interpretation": "说话者以“Captain”称呼对方，表明对方身份具有权威性，而“where are we?”则显示其对当前处境的困惑或寻求定位。此句结构简洁，通过直接提问建立互动，暗示说话者可能刚经历某种突变或转移。未说明为何突然问及位置，也未解释“Captain”为何在此语境中被如此称呼，这引发一个未解答的问题：说话者与对方的关系及当前情境的性质是什么？",
+ "anchor": "Captain,” I answered, “where are we?”",
+ "offset": 5,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 124,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

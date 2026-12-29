@@ -1,0 +1,51 @@
+{
+ "id": 1668,
+ "text": "“In how many centuries?”",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "27",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "centuries"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“In how many centuries?”",
+ "contrast": "",
+ "previous": 0.2718042731285095,
+ "link": 1021,
+ "similarity": 0.6702,
+ "note": "与上段关联较弱。跨章 1021，向量相近，未命中共词。",
+ "ask": "结合「centuries」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为疑问句，用于询问某一事件或现象跨越的时间跨度，单位为“世纪”。它常出现在需要量化历史或周期性变化的语境中，暗示提问者期待一个具体数字。其与“centuries”形成语义关联，强调时间长度的量化。但原文未说明所指对象，无法判断是自然现象、文明兴衰还是其他事件，此为未解决的具体问题。",
+ "anchor": "“In how many centuries?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 111,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "世纪"
+ ]
+}

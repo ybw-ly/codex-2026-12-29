@@ -1,0 +1,59 @@
+{
+ "id": 542,
+ "text": "Having parted from my friend, I determined to visit some remote spot of Scotland, and finish my work in solitude. I did not doubt but that the monster followed me, and would discover himself to me when I should have finished, that he might receive his companion.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "18",
+   262
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "remote",
+  "finish",
+  "scotland",
+  "parted"
+ ],
+ "spans": [
+  [
+   0,
+   113
+  ],
+  [
+   113,
+   262
+  ]
+ ],
+ "center": [
+  0,
+  113
+ ],
+ "quote": "Having parted from my friend, I determined to visit some remote spot of Scotland, and finish my work in solitude.",
+ "contrast": " I did not doubt but that the monster followed me, and would discover himself to me when I should have finished, that he might receive his companion.",
+ "previous": 0.6504188179969788,
+ "link": 510,
+ "similarity": 0.7578,
+ "note": "邻段对照，线索「but」。跨章 510，共词 solitude, companion, friend。",
+ "ask": "结合「remote」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在与朋友分别后，决意前往苏格兰偏远之地，以独处完成工作。此决定既体现其对孤独环境的主动选择，也隐含对未知危险的预判——他确信怪物会跟随自己，待其完成工作后现身。该短语为后续情节埋下伏笔，暗示作者的行动与怪物的动机存在因果关联。但原文未明确说明“远程地点”为何能阻止或延缓怪物的行动，亦未解释其为何选择“完成工作”作为触发点。",
+ "anchor": "Having parted from my friend, I determined to visit some remote spot o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 167,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "远程地点",
+  "完成工作"
+ ]
+}

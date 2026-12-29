@@ -1,0 +1,61 @@
+{
+ "id": 652,
+ "text": "“Do not let this letter disturb you; do not answer tomorrow, or the next day, or even until you come, if it will give you pain. My uncle will send me news of your health; and if I see but one smile on your lips when we meet, occasioned by this or any other exertion of mine, I shall need no other happiness.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "17",
+   307
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "send",
+  "occasioned",
+  "tomorrow",
+  "disturb"
+ ],
+ "spans": [
+  [
+   0,
+   127
+  ],
+  [
+   127,
+   307
+  ]
+ ],
+ "center": [
+  127,
+  307
+ ],
+ "quote": " My uncle will send me news of your health; and if I see but one smile on your lips when we meet, occasioned by this or any other exertion of mine, I shall need no other happiness.",
+ "contrast": "“Do not let this letter disturb you; do not answer tomorrow, or the next day, or even until you come, if it will give you pain.",
+ "previous": 0.7001146078109741,
+ "link": 176,
+ "similarity": 0.7502,
+ "note": "延续上段，线索「until」。跨章 176，共词 uncle, will。",
+ "ask": "结合「send」，答复改变了先前哪项要求？",
+ "interpretation": "作者明确表示，叔叔会传递对方健康状况的消息，体现对对方安危的关切。后半句“若见面时仅见你唇边一丝笑意”，即无论因何事，只要对方露出微笑，作者即满足。此句将“健康消息”与“微笑”并置，暗示作者以情感回应替代实际关怀，未解决的问题是：为何作者如此强调“仅一个微笑”，是否隐含对对方长期沉默或冷漠的担忧？",
+ "anchor": "My uncle will send me news of your health; and if I see but one smile ",
+ "offset": 128,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 193,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若见面时仅见你唇边一丝笑意",
+  "健康消息",
+  "微笑",
+  "仅一个微笑"
+ ]
+}

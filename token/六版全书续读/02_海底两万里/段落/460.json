@@ -1,0 +1,87 @@
+{
+ "id": 460,
+ "text": "“Now, permit me to finish what I have to say to you. I know you, M. Aronnax. You and your companions will not, perhaps, have so much to complain of in the chance which has bound you to my fate. You will find among the books which are my favorite study the work which you have published on ‘the depths of the sea.’ I have often read it. You have carried your work as far as terrestrial science permitted you. But you do not know all—you have not seen all. Let me tell you then, professor, that you will not regret the time passed on board my vessel. You are going to visit the land of marvels.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "50",
+   593
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "favorite",
+  "published",
+  "permitted",
+  "work"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ],
+  [
+   52,
+   67
+  ],
+  [
+   67,
+   76
+  ],
+  [
+   76,
+   193
+  ],
+  [
+   193,
+   335
+  ],
+  [
+   335,
+   407
+  ],
+  [
+   407,
+   454
+  ],
+  [
+   454,
+   548
+  ],
+  [
+   548,
+   593
+  ]
+ ],
+ "center": [
+  454,
+  548
+ ],
+ "quote": " Let me tell you then, professor, that you will not regret the time passed on board my vessel.",
+ "contrast": " But you do not know all—you have not seen all.",
+ "previous": 0.37163203954696655,
+ "link": 890,
+ "similarity": 0.7908,
+ "note": "与上段关联较弱，线索「But」。跨章 890，共词 marvels, will, aronnax。",
+ "ask": "结合「favorite」，观察者看不到什么？",
+ "interpretation": "该句是叙述者对阿龙纳斯教授的直接承诺，强调其将经历一段无悔的旅程。前文已铺垫教授对海洋研究的极限认知，此处通过“you will not regret”强化未来体验的价值，暗示未知将超越现有知识。与“you have not seen all”形成因果：未见之物将弥补未知之缺。但原文未解释“奇迹之地”具体为何，亦未说明为何“不后悔”能成立——若无明确回报机制，承诺仍属模糊承诺。",
+ "anchor": "Let me tell you then, professor, that you will not regret the time pas",
+ "offset": 455,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 255,
+  "total_tokens": 369,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "奇迹之地",
+  "不后悔"
+ ]
+}

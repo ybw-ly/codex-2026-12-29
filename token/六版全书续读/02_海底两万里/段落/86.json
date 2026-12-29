@@ -1,0 +1,54 @@
+{
+ "id": 86,
+ "text": "I bowed, and desired to be conducted to the cabin destined for me.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "34",
+   66
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "desired",
+  "bowed",
+  "conducted",
+  "destined"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "I bowed, and desired to be conducted to the cabin destined for me.",
+ "contrast": "",
+ "previous": 0.5002530217170715,
+ "link": 2254,
+ "similarity": 0.6651,
+ "note": "邻段对照。跨章 2254，向量相近，未命中共词。",
+ "ask": "结合「desired」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“我鞠躬并请求被引导至分配给我的小屋”，体现人物谦恭姿态与对安排的顺从。动作“bow”与“desired to be conducted”构成礼节性互动，暗示场景中存在等级秩序。短语“destined for me”强调分配的既定性，但未说明分配依据或小屋状态。原文未解释为何此人主动要求引导，亦未交代“destined”是否为临时或永久安排。",
+ "anchor": "I bowed, and desired to be conducted to the cabin destined for me.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 130,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我鞠躬并请求被引导至分配给我的小屋"
+ ]
+}

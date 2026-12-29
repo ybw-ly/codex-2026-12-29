@@ -1,0 +1,55 @@
+{
+ "id": 1179,
+ "text": "“What caused this wound?” I asked.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "27",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "wound",
+  "caused",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“What caused this wound?”",
+ "contrast": " I asked.",
+ "previous": 0.5127107501029968,
+ "link": 886,
+ "similarity": 0.7944,
+ "note": "邻段对照。跨章 886，共词 asked。",
+ "ask": "结合「wound」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者直接针对一个伤口提出因果追问，意在探究其成因。它表明说话者已观察到伤口，并将注意力转向其来源，暗示此前已有视觉或情境铺垫。该短语与“wound”形成直接关联，强调事件的物理痕迹与背后动因之间的逻辑关系。但原文未说明伤口何时何地出现、是否为暴力所致，或是否有目击者，这些细节尚待补充。",
+ "anchor": "“What caused this wound?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 113,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

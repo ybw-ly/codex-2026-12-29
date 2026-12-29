@@ -1,0 +1,60 @@
+{
+ "id": 2338,
+ "text": "“Good!” said Ned. “What is this vessel?”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "41",
+   40
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "good",
+  "vessel"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   17,
+   40
+  ]
+ ],
+ "center": [
+  17,
+  40
+ ],
+ "quote": " “What is this vessel?”",
+ "contrast": " said Ned.",
+ "previous": 0.5460241436958313,
+ "link": 2188,
+ "similarity": 0.7742,
+ "note": "邻段对照。跨章 2188，共词 good。",
+ "ask": "结合「good」，答复改变了先前哪项要求？",
+ "interpretation": "“what is this vessel?”是Ned对眼前器物的直接质询，体现其观察力与求知欲。该句承接前文“Good!”的肯定反应，暗示器物具有特殊价值或功能。此问句结构简单，却隐含对器物属性、用途或来源的探究意图。原文未交代该器物具体为何物，亦未说明Ned为何如此关注，故其背后动机与器物真实身份仍属未解之谜。",
+ "anchor": "“What is this vessel?”",
+ "offset": 18,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 118,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 96
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what is this vessel?"
+ ]
+}

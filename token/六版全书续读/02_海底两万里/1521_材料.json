@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1521",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 28 章 · 1521 Captain Nemo led",
+     "e": "Captain Nemo led me toward the central staircase; halfway down he opened a door, traversed the upper deck, and landed in the pilot’s cage, which it may be remembered rose at the extremity of the platform. It was a cabin measuring six feet square, very much like that occupied by the pilot on the steamboats of the Mississippi or Hudson. In the midst worked a wheel, placed vertically, and caught to the tiller-rope, which ran to the back of the Nautilus. Four light-ports with lenticular glasses, let in a groove in the partition of the cabin, allowed the man at the wheel to see in all directions.",
+     "loc": "第 28 章 · 1521 · 先定位原文再独立生成",
+     "n": "尼莫船长带我走向中央楼梯，行至半途时打开一扇门，进入上层甲板并抵达驾驶舱。此动作暗示他熟悉船内结构，且有意引导我参观关键区域。门的位置在楼梯中段，说明驾驶舱并非直接可达，需经特定路径。未说明为何选此时开门，或是否为战术安排。原文未解释他为何在此刻展示驾驶舱，亦未说明该舱与船体其他部分的关联性。",
+     "role": "原文",
+     "match": "Captain Nemo led me toward the central staircase; halfway down he open",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1522 Outside, the sea",
+     "e": "This cabin was dark, but soon my eyes accustomed themselves to the obscurity, and I perceived the pilot, a strong man, with his hands resting on the spokes of the wheel. Outside, the sea appeared vividly lit up by the lantern, which shed its rays from the back of the cabin to the other extremity of the platform.",
+     "loc": "第 28 章 · 1522 · 先定位原文再独立生成",
+     "n": "海面被灯笼照亮，光线从船舱后方延伸至平台尽头，形成鲜明视觉对比。灯笼作为光源，其光束方向与舱内黑暗环境构成反差，凸显了“vividly lit up”的视觉效果。但原文未说明灯笼为何能照亮如此远距离的海面，也未解释其光源强度或位置是否合理。",
+     "role": "原文",
+     "match": "Outside, the sea appeared vividly lit up by the lantern, which shed it",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1523 “Now,” said Capt",
+     "e": "“Now,” said Captain Nemo, “let us try to make our passage.”",
+     "loc": "第 28 章 · 1523 · 先定位原文再独立生成",
+     "n": "这句话是尼摩船长在关键时刻下达的行动指令，表明他决定立即执行航行计划。其中“now”强调紧迫性，“make our passage”指开辟或完成航程，暗示此前可能有延误或障碍。该句连接前文的准备状态与后文的实际行动，但未说明具体障碍或目标地点，也未解释为何此刻必须出发，这使读者无法判断其决策的充分性。",
+     "role": "原文",
+     "match": "“Now,” said Captain Nemo, “let us try to make our passage.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　now"
+    },
+    {
+     "t": "第 28 章 · 1524 Electric wires c",
+     "e": "Electric wires connected the pilot’s cage with the machinery-room, and from there the captain could communicate simultaneously to his Nautilus the direction and the speed. He pressed a metal knob, and at once the speed of the screw diminished.",
+     "loc": "第 28 章 · 1524 · 先定位原文再独立生成",
+     "n": "电导线连接了驾驶舱与机械室，使船长能通过电控系统同步操控潜艇的航向与速度。这一设计实现了远程操控，无需人工干预机械部分。电导线是信号传输的物理载体，连接两个关键空间，确保指令即时传递。但原文未说明电导线是否具备双向反馈功能，也未解释其抗干扰能力或故障应对机制。",
+     "role": "原文",
+     "match": "Electric wires connected the pilot’s cage with the machinery-room, and",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1525 I looked in sile",
+     "e": "I looked in silence at the high straight wall we were running by at this moment, the immovable base of a massive sandy coast. We followed it thus for an hour only some few yards off.",
+     "loc": "第 28 章 · 1525 · 先定位原文再独立生成",
+     "n": "作者静默凝视身旁高耸笔直的墙，那是沙岸的稳固基底，众人沿其旁疾行仅一小时，距离不过数码。此“高直之墙”实为海岸地貌特征，其“不可撼动”暗示地质稳定，而“静默凝视”则凸显观察者对自然力量的敬畏。未解之问：为何作者强调“沉默”，是否暗示心理状态或环境压迫？",
+     "role": "原文",
+     "match": "I looked in silence at the high straight wall we were running by at th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　高直之墙 / 不可撼动 / 静默凝视 / 沉默"
+    },
+    {
+     "t": "第 28 章 · 1526 Captain Nemo did",
+     "e": "Captain Nemo did not take his eye from the knob, suspended by its two concentric circles in the cabin. At a simple gesture the pilot modified the course of the Nautilus every instant.",
+     "loc": "第 28 章 · 1526 · 先定位原文再独立生成",
+     "n": "尼莫船长始终注视着悬于舱内、由两层同心圆支撑的操纵杆，这表明他全神贯注于航行控制。操纵杆的精密结构暗示其功能高度集成，而“不移视线”强调他对航向的绝对掌控。此细节凸显机械操作与人类意志的结合，但未说明为何该装置需双层圆环设计，其结构原理仍存疑。",
+     "role": "原文",
+     "match": "Captain Nemo did not take his eye from the knob, suspended by its two ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不移视线"
+    },
+    {
+     "t": "第 28 章 · 1527 I had placed mys",
+     "e": "I had placed myself at the port scuttle, and saw some magnificent substructures of coral, zoöphytes, seaweed, and fucus, agitating their enormous claws, which stretched out from the fissures of the rock.",
+     "loc": "第 28 章 · 1527 · 先定位原文再独立生成",
+     "n": "作者位于船舱排水口处，俯视水下，目睹珊瑚、腔肠动物、海藻与海带等生物附着于岩缝，其巨大附肢随水流摆动。此短语点明观察位置与视角，使读者感知水下景象的沉浸感。但未说明为何选择该位置，亦未解释“magnificent subs”是否指代特定物种或视觉效果，其“壮丽”之评价缺乏客观依据。",
+     "role": "原文",
+     "match": "I had placed myself at the port scuttle, and saw some magnificent subs",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　壮丽"
+    },
+    {
+     "t": "第 28 章 · 1528 The Nautilus wen",
+     "e": "At a quarter past ten, the captain himself took the helm. A large gallery, black and deep, opened before us. The Nautilus went boldly into it. A strange roaring was heard round its sides. It was the waters of the Red Sea, which the incline of the tunnel precipitated violently toward the Mediterranean. The Nautilus went with the torrent, rapid as an arrow, in spite of the efforts of the machinery, which, in order to offer more effective resistance, beat the waves with reversed screw.",
+     "loc": "第 28 章 · 1528 · 先定位原文再独立生成",
+     "n": "“the Nautilus went boldly into it”描述潜艇主动驶入一个黑暗深邃的隧道，体现其无畏姿态。此句与前后文形成因果：前文“captain took the helm”表明决策由船长主导，后文“strange roaring”和“precipitated violently”说明隧道内水流湍急，环境危险。但原文未解释为何船长选择此时进入，也未说明“boldly”是否基于对水流的预判或冒险判断。",
+     "role": "原文",
+     "match": "The Nautilus went boldly into it.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the Nautilus went boldly into it / captain took the helm"
+    },
+    {
+     "t": "第 28 章 · 1529 On the walls of ",
+     "e": "On the walls of the narrow passage I could see nothing but brilliant rays, straight lines, furrows of fire, traced by the great speed, under the brilliant electric light. My heart beat fast.",
+     "loc": "第 28 章 · 1529 · 先定位原文再独立生成",
+     "n": "该句描述狭窄通道墙壁上仅呈现明亮光线，如直线与火痕，由高速运动造成，且在电光下更显刺目。此视觉效果与“great speed”直接关联，强调速度带来的视觉冲击。明示的是视觉现象与速度的因果关系，但未解释为何电光会强化这种视觉，也未说明“furrows of fire”是否为比喻或真实物理现象。",
+     "role": "原文",
+     "match": "On the walls of the narrow passage I could see nothing but brilliant r",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1530 At thirty-five m",
+     "e": "At thirty-five minutes past ten, Captain Nemo quitted the helm; and, turning to me, said:",
+     "loc": "第 28 章 · 1530 · 先定位原文再独立生成",
+     "n": "十点三十五分，尼莫船长离开舵盘，转向说话。此句明示时间与动作，暗示他主动结束操控，可能因任务完成或准备下一步。\"quitted the helm\" 表明他放弃指挥权，与后文转向说话形成行为转换。未说明为何此时交接，也未交代是否有人接替，此为原文未解之点。",
+     "role": "原文",
+     "match": "At thirty-five minutes past ten, Captain Nemo quitted the helm; and, t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1531 “The Mediterrane",
+     "e": "“The Mediterranean!”",
+     "loc": "第 28 章 · 1531 · 先定位原文再独立生成",
+     "n": "“地中海！”这一短语是突然的呼喊，具有强烈情感或戏剧性色彩，可能暗示人物对地理空间的强烈反应或对某种情境的惊觉。它与前文未明确交代的语境形成断裂，暗示场景转换或情绪转折。该呼喊未说明是谁发出的，也未解释为何如此激动，留下“谁在何时因何而呼喊”的未解问题。明示的是呼喊内容，猜测的是动机与背景。",
+     "role": "原文",
+     "match": "“The Mediterranean!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　地中海！ / 谁在何时因何而呼喊"
+    },
+    {
+     "t": "第 28 章 · 1532 In less than twe",
+     "e": "In less than twenty minutes, the Nautilus, carried along by the torrent, had passed through the Isthmus of Suez.",
+     "loc": "第 28 章 · 1532 · 先定位原文再独立生成",
+     "n": "在不到二十分钟内，鹦鹉螺号被激流裹挟，穿越了苏伊士运河。此句明示了航行速度之快与自然力量之强，强调“被激流推动”是其快速移动的直接原因。未解决的问题是：为何激流能如此迅速地推动这艘潜艇穿越狭窄的苏伊士运河？原文未说明水流强度或潜艇是否主动调整航向。",
+     "role": "原文",
+     "match": "In less than twenty minutes, the Nautilus, carried along by the torren",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被激流推动"
+    },
+    {
+     "t": "第 29 章 · 1535 THE NEXT DAY, TH",
+     "e": "THE NEXT DAY, THE 12th of February, at the dawn of day, the Nautilus rose to the surface. I hastened on to the platform. Three miles to the south the dim outline of Pelusium was to be seen. A torrent had carriedus from one sea to the other. About seven o’clock Ned and Conseil joined me.",
+     "loc": "第 29 章 · 1535 · 先定位原文再独立生成",
+     "n": "次日二月十二日黎明，鹦鹉螺号浮出水面，时间点明确，暗示航行已进入新阶段。此句为事件起点，后续描写从南三英里处可见佩鲁西姆轮廓，说明位置已转移至新海域。时间与地理坐标共同构建场景，但未说明为何选择此时浮出水面，亦未解释为何选择此方向航行，是作者未解答的行动动机问题。",
+     "role": "原文",
+     "match": "THE NEXT DAY, THE 12th of February, at the dawn of day, the Nautilus r",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1536 “Well, Sir Natur",
+     "e": "“Well, Sir Naturalist,” said the Canadian, in a slightly jovial tone, “and the Mediterranean?”",
+     "loc": "第 29 章 · 1536 · 先定位原文再独立生成",
+     "n": "该句是加拿大人对“自然学家先生”的回应，语气略带调侃，暗示对话中存在某种延续性或转折。其“jovial tone”表明说话者虽提问，但态度轻松，可能意在缓和前文严肃氛围或引出新话题。此短语与后文“the Mediterranean?”形成语义衔接，显示提问者正将讨论从某地理或生态主题转向地中海区域。未解决的问题：为何加拿大人在此时提及地中海？是否与前文讨论的物种或环境有关？",
+     "role": "原文",
+     "match": "“Well, Sir Naturalist,” said the Canadian, in a slightly jovial tone, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自然学家先生"
+    },
+    {
+     "t": "第 29 章 · 1537 “We are floating",
+     "e": "“We are floating on its surface, friend Ned.”",
+     "loc": "第 29 章 · 1537 · 先定位原文再独立生成",
+     "n": "这句话是角色对“Ned”的直接对话，明示当前场景中两人正漂浮于某物表面，暗示环境非陆地，可能为水面或某种液体介质。短语中的“floating”强调无支撑的漂浮状态，“its surface”指向一个未明确的主体，可能是湖、海或虚构世界中的液体体。未解决的问题是：这个“its”具体指代什么？原文未交代该液体的性质或来源，也未说明漂浮的机制或目的。",
+     "role": "原文",
+     "match": "“We are floating on its surface, friend Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1538 “This very night",
+     "e": "“What!” said Conseil. “This very night?”",
+     "loc": "第 29 章 · 1538 · 先定位原文再独立生成",
+     "n": "“this very night?” 表达的是 Conseil 对时间紧迫性的惊讶与确认，暗示事件即将在当晚发生，而非未来。该短语强化了场景的突发性与危机感，与前文可能铺垫的危险或行动计划形成呼应。但原文未说明为何 Conseil 会如此震惊，也未交代“今晚”具体指什么事件，其紧迫性来源尚不明确。",
+     "role": "原文",
+     "match": "“This very night?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　this very night? / 今晚"
+    },
+    {
+     "t": "第 29 章 · 1539 “Yes, this very ",
+     "e": "“Yes, this very night; in a few minutes we have passed this impassable isthmus.”",
+     "loc": "第 29 章 · 1539 · 先定位原文再独立生成",
+     "n": "“yes, this very night”强调时间紧迫性，暗示行动必须在当晚完成；“in a few minutes we have passed”表明动作已完成，且时间极短，凸显穿越的果断与危险性。“impassable isthmus”是地理障碍，说明此前被认为无法通过，如今却被克服，形成强烈对比。未解决的问题：为何如此险要之地能被如此迅速通过？是否有特殊手段或环境变化？",
+     "role": "原文",
+     "match": "“Yes, this very night; in a few minutes we have passed this impassable",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes, this very night"
+    },
+    {
+     "t": "第 29 章 · 1540 “I do not believ",
+     "e": "“I do not believe it,” replied the Canadian.",
+     "loc": "第 29 章 · 1540 · 先定位原文再独立生成",
+     "n": "该句为直接引语，加拿大人以否定态度回应某事，表明其不认同前文所述内容。此回应独立成句，强调其立场，且“replied”暗示该回应是对话中的一环，需结合上下文理解所反对的具体对象。原文未说明“它”指何事，亦未交代加拿大人态度的成因，故其拒绝理由与背景仍属未知。",
+     "role": "原文",
+     "match": "“I do not believe it,” replied the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1541 “Then you are wr",
+     "e": "“Then you are wrong, Master Land,” I continued; “this low coast which rounds off to the south is the Egyptian coast. And you, who have such good eyes, Ned, you can see the jetty of Port Said stretching into the sea.”",
+     "loc": "第 29 章 · 1541 · 先定位原文再独立生成",
+     "n": "“Then you are wrong, Master Land”表明说话者正在纠正“Master Land”的地理判断，其后“this low coast which rounds off to the south is the Egyptian coast”明确指出该低矮海岸线为埃及海岸，与前文认知相悖。此句通过否定对方观点，引出新地理事实，强化论证逻辑。但原文未说明“Master Land”为何误判，也未解释为何说话者能如此肯定，存在认知依据缺失问题。",
+     "role": "原文",
+     "match": "“Then you are wrong, Master Land,” I continued; “this low coast which ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1542 The Canadian loo",
+     "e": "The Canadian looked attentively.",
+     "loc": "第 29 章 · 1542 · 先定位原文再独立生成",
+     "n": "该句明示加拿大人正专注地观察某物或某人，其“attentively”强调观察的认真程度，暗示他可能在评估或判断。此动作未说明观察对象或目的，也未交代后续反应，因此无法判断其观察是否成功或是否影响情节发展。原文未解决的问题是：他为何如此专注？观察结果是否重要？",
+     "role": "原文",
+     "match": "The Canadian looked attentively.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1543 We are in the Me",
+     "e": "“Certainly you are right, sir, and your captain is a first-rate man. We are in the Mediterranean. Good! Now, if you please, let us talk of our own little affair, but so that no one hears us.”",
+     "loc": "第 29 章 · 1543 · 先定位原文再独立生成",
+     "n": "“我们身处地中海”表明当前地理环境，暗示双方对话的私密性与临时性，因该区域多为公海或中立水域，便于秘密交流。此句承接前文对船长的肯定，转而聚焦“我们自己的小事情”，强化对话的私密与紧急。但未说明为何选择此处谈私事，也未解释“小事情”具体指什么，仍存疑点：为何地中海特别适合保密？",
+     "role": "原文",
+     "match": "We are in the Mediterranean.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们身处地中海 / 我们自己的小事情 / 小事情"
+    },
+    {
+     "t": "第 29 章 · 1544 I saw what the C",
+     "e": "I saw what the Canadian wanted, and, in my case, I thought it better to let him talk, as he wished it; so we all three went and sat down near the lantern, where we were less exposed to the spray of the blades.",
+     "loc": "第 29 章 · 1544 · 先定位原文再独立生成",
+     "n": "作者观察到加拿大人想说的意图，自己选择顺从，不打断他。这一决定使三人移至灯笼旁，减少被风浪喷溅的风险。该短语表明作者主动让渡话语权，以换取环境安全，体现实用主义决策。但未说明加拿大人具体想说什么，也未解释为何“喷溅”是关键考量，这使动机与风险的关联仍存疑。",
+     "role": "原文",
+     "match": "I saw what the Canadian wanted, and, in my case, I thought it better t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　喷溅"
+    },
+    {
+     "t": "第 29 章 · 1545 “Now, Ned, we li",
+     "e": "“Now, Ned, we listen; what have you to tell us?”",
+     "loc": "第 29 章 · 1545 · 先定位原文再独立生成",
+     "n": "这句话是对话的开场白，语气正式而专注，表明说话者已准备好倾听对方陈述。它直接点明“Ned”为当前发言者，同时“we listen”暗示群体在场，具有集体决策或审问的语境。“what have you to tell us?”则要求对方提供信息，带有期待或质询意味。该短语未说明听者身份或Ned的立场，也未解释为何此刻必须发言，是明示的对话结构，但未解决“为何此时听”或“听者目的为何”等未明示问题。",
+     "role": "原文",
+     "match": "“Now, Ned, we listen; what have you to tell us?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何此时听 / 听者目的为何"
+    },
+    {
+     "t": "第 29 章 · 1546 We are in Europe",
+     "e": "“What I have to tell you is very simple. We are in Europe; and before Captain Nemo’s caprices drag us once more to the bottom of the Polar seas, or lead us into Oceania, I ask to leave the Nautilus.”",
+     "loc": "第 29 章 · 1546 · 先定位原文再独立生成",
+     "n": "当前段落中，说话者强调当前位置在欧洲，暗示地理上的安全与可控性。短语“We are in Europe”与后半句“before Captain Nemo’s caprices drag us...”形成对比：前者是现实锚点，后者是潜在危险。前者为明示事实，后者是猜测性警告。未解决的问题是：说话者如何确信Nemo不会立即改变航向？是否基于对Nemo性格的预判？",
+     "role": "原文",
+     "match": "We are in Europe; and before Captain Nemo’s caprices drag us once more",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1547 I wished in no w",
+     "e": "I wished in no way to shackle the liberty of my companions, but I certainly felt no desire to leave Captain Nemo.",
+     "loc": "第 29 章 · 1547 · 先定位原文再独立生成",
+     "n": "该句明示说话者不愿限制同伴自由，但同时承认对尼莫船长有情感依附。前后形成对比：前者强调尊重他人自主权，后者隐含个人情感羁绊。这种矛盾暗示角色内心挣扎，但未说明为何“不希望束缚”却“不愿离开”，未解释情感与理性如何权衡，也未交代尼莫船长是否知晓或回应这种矛盾。",
+     "role": "原文",
+     "match": "I wished in no way to shackle the liberty of my companions, but I cert",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不希望束缚 / 不愿离开"
+    },
+    {
+     "t": "第 29 章 · 1548 And I could not ",
+     "e": "Thanks to him, and thanks to his apparatus, I was each day nearer the completion of my submarine studies; and I was rewriting my book of submarine depths in its very element. Should I ever again have such an opportunity of observing the wonders of the ocean? No, certainly not! And I could not bring myself to the idea of abandoning the Nautilus before the cycle of investigation was accomplished.",
+     "loc": "第 29 章 · 1548 · 先定位原文再独立生成",
+     "n": "该短语表明说话者情感上无法接受放弃“鹦鹉螺号”，其根源在于此前借助该船完成的海洋研究已深入其核心，使他不断接近目标。此句与前文“每天更接近完成研究”形成因果，强调心理依附。未解决的问题：为何他如此执着于完成“调查周期”，而未考虑其他可能性？此为明示情感，但动机未明。",
+     "role": "原文",
+     "match": "And I could not bring myself to the idea of abandoning the Nautilus be",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 每天更接近完成研究 / 调查周期"
+    },
+    {
+     "t": "第 29 章 · 1549 “Friend Ned, ans",
+     "e": "“Friend Ned, answer me frankly, are you tired of being on board? Are you sorry that destiny has thrown us into Captain Nemo’s hands?”",
+     "loc": "第 29 章 · 1549 · 先定位原文再独立生成",
+     "n": "说话者以“Friend Ned”称呼对方，语气亲近但带质询，要求对方“answer me frankly”，强调诚实回应。后半句“are you tired of being on board?”聚焦于 Ned 对当前处境的主观感受，暗示其可能厌倦或不满。此句通过直接质问，试图引发对方情绪或立场的暴露，为后续关于“命运”与“船长”的追问铺垫。未解决的问题：说话者为何如此急切要求 Ned 回应？是否另有隐情？",
+     "role": "原文",
+     "match": "“Friend Ned, answer me frankly, are you tired of being on board?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　命运 / 船长"
+    },
+    {
+     "t": "第 29 章 · 1550 The Canadian rem",
+     "e": "The Canadian remained some moments without answering. Then crossing his arms, he said:",
+     "loc": "第 29 章 · 1550 · 先定位原文再独立生成",
+     "n": "该句明示加拿大人沉默片刻未作回应，暗示其内心犹豫或情绪压抑。此动作与后文“crossing his arms”形成心理与肢体的衔接，强化其防御或沉思状态。但未说明沉默持续时长或触发原因，亦未解释其后续行为动机，故“为何沉默”及“沉默是否预示拒绝”仍属原文未解之谜。",
+     "role": "原文",
+     "match": "The Canadian remained some moments without answering.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何沉默 / 沉默是否预示拒绝"
+    },
+    {
+     "t": "第 29 章 · 1551 “Frankly, I do n",
+     "e": "“Frankly, I do not regret this journey under the seas. I shall be glad to have made it; but now that it is made, let us have done with it. That is my idea.”",
+     "loc": "第 29 章 · 1551 · 先定位原文再独立生成",
+     "n": "该句明示说话者坦率承认自己不后悔潜海之旅，但后半句“let us have done with it”暗示其已达成目的，希望就此终结。短语“Frankly”强化其直率态度，与后文“my idea”形成对比——前者是情感表态，后者是理性收束。未解决的问题：为何他强调“不后悔”，却同时主张“结束”？这是否矛盾？或另有隐情？",
+     "role": "原文",
+     "match": "“Frankly, I do not regret this journey under the seas.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不后悔 / 结束"
+    },
+    {
+     "t": "第 29 章 · 1552 “It will come to",
+     "e": "“It will come to an end, Ned.”",
+     "loc": "第 29 章 · 1552 · 先定位原文再独立生成",
+     "n": "这句话是说话者对奈德的直接宣告，暗示某场冲突或状态即将终结。其语气带有终结性与预示感，可能针对战争、政治危机或个人命运。Ned作为听者，被赋予了角色关联，暗示他将经历或见证这一终结。但未说明“它”具体指什么，也未交代说话者身份或动机，因此“它”所指对象仍属未解之谜。",
+     "role": "原文",
+     "match": "“It will come to an end, Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1553 “Where and when?",
+     "e": "“Where and when?”",
+     "loc": "第 29 章 · 1553 · 先定位原文再独立生成",
+     "n": "“Where and when?” 是一个直接提问时空坐标的问题，常用于确认事件发生的地点与时间。它在对话中常作为信息缺口的填补工具，暗示说话者尚未掌握完整上下文。该短语本身无修饰，强调简洁与功能性，但其背后隐含对具体细节的期待。未解决的问题是：提问者为何仅聚焦于地点与时间，而忽略其他可能的关键要素？",
+     "role": "原文",
+     "match": "“Where and when?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1554 “Where I do not ",
+     "e": "“Where I do not know, when I cannot say; or, rather, I suppose it will end when these seas have nothing more to teach us.”",
+     "loc": "第 29 章 · 1554 · 先定位原文再独立生成",
+     "n": "该短语表达一种认知的边界：作者承认自身知识的局限，无法明确断言某事结局，转而推测其可能在“海洋不再有新知识可传授”时终结。此推测与前文“未知”“不能言说”形成递进，暗示探索的尽头是自然的沉默。未解决的问题：作者为何将“海洋”作为知识终结的象征？是否隐含对人类探索能力的反思？",
+     "role": "原文",
+     "match": "“Where I do not know, when I cannot say; or, rather, I suppose it will",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　海洋不再有新知识可传授 / 未知 / 不能言说 / 海洋"
+    },
+    {
+     "t": "第 29 章 · 1555 demanded the Can",
+     "e": "“Then what do you hope for?” demanded the Canadian.",
+     "loc": "第 29 章 · 1555 · 先定位原文再独立生成",
+     "n": "“demanded the Canadian”表明说话者是加拿大人，且语气强硬、带有质问性质，暗示其对前文所述内容不满或期待回应。此短语强化了对话中的对抗感，凸显说话者身份与情绪张力。但原文未说明“希望什么”的具体内容，也未解释为何加拿大人如此质问，其动机与背景仍属未解之谜。",
+     "role": "原文",
+     "match": "demanded the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　希望什么"
+    },
+    {
+     "t": "第 29 章 · 1556 “That circumstan",
+     "e": "“That circumstances may occur as well six months hence as now by which we may and ought to profit.”",
+     "loc": "第 29 章 · 1556 · 先定位原文再独立生成",
+     "n": "该短语表达一种对未来的可能性判断，即“六个月内或当下都可能出现同样有利的情形”。它强调时机的可重复性与可利用性，暗示当前应主动把握机会，而非等待未来。此句与“we may and ought to profit”形成因果：因未来可能重现有利情境，故当下应行动以获益。未解决的问题：原文未说明“有利情境”具体指什么，亦未界定“应”与“可”的道德或现实权重。",
+     "role": "原文",
+     "match": "“That circumstances may occur as well six months hence as now by which",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　六个月内或当下都可能出现同样有利的情形 / 有利情境"
+    },
+    {
+     "t": "第 29 章 · 1557 “Oh,” said Ned L",
+     "e": "“Oh,” said Ned Land, “and where shall we be in six months, if you please, Sir Naturalist?”",
+     "loc": "第 29 章 · 1557 · 先定位原文再独立生成",
+     "n": "“哦，”尼德·兰问道，“先生，六个月后我们会在哪里？”此句以口语化语气引出对未来的疑问，暗示角色对当前处境的不确定与急切。短语“where shall we be”与“if you please”构成礼貌性提问，体现角色对自然学家的尊重，同时隐含对航行目标的质疑。未解决的问题：尼德·兰为何特别关注六个月后的位置？是否与他个人目标或对自由的渴望相关？",
+     "role": "原文",
+     "match": "“Oh,” said Ned Land, “and where shall we be in six months, if you plea",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　哦， / 先生，六个月后我们会在哪里？"
+    },
+    {
+     "t": "第 29 章 · 1558 “Perhaps in Chin",
+     "e": "“Perhaps in China; you know the Nautilus is a rapid traveler. It goes through water as swallows through the air, or as an express on the land. It does not fear frequented seas; who can say that it may not beat the coasts of France, England, or America, on which flight may be attempted as advantageously as here.”",
+     "loc": "第 29 章 · 1558 · 先定位原文再独立生成",
+     "n": "该句以“Perhaps in China”开启，暗示对东方地理的不确定态度，但随即用“you know the Nautilus is a rapid traveler”转向对潜艇性能的肯定，通过类比“如燕穿空、如陆上快车”强调其速度优势。此短语与后文“不惧繁忙海域”形成因果：速度赋予其突破地理限制的能力。未解决的问题是：为何作者特意提及中国？是否暗示其作为潜在目标或象征性空间？",
+     "role": "原文",
+     "match": "“Perhaps in China; you know the Nautilus is a rapid traveler.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　如燕穿空、如陆上快车 / 不惧繁忙海域"
+    },
+    {
+     "t": "第 29 章 · 1559 You speak in the",
+     "e": "“M. Aronnax,” replied the Canadian, “your arguments are rotten at the foundation. You speak in the future, ‘We shall be there! We shall be here!’ I speak in the present, ‘We are here, and we must profit by it.’ ”",
+     "loc": "第 29 章 · 1559 · 先定位原文再独立生成",
+     "n": "该短语体现加拿大人对阿龙纳斯的反驳态度，强调后者以未来可能性为依据的乐观预期，而前者则立足当下现实，主张即刻行动。短语中的“shall”暗示一种尚未发生的、主观设想的未来，与“we are here”形成时间与态度的对立。原文未解决的问题是：为何加拿大人如此坚决否定“未来”概念，是否隐含对当前处境的悲观或对行动效率的质疑？",
+     "role": "原文",
+     "match": "You speak in the future, ‘We shall be there!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　we are here / 未来"
+    },
+    {
+     "t": "第 29 章 · 1560 Ned Land’s logic",
+     "e": "Ned Land’s logic pressed me hard, and I felt myself beaten on that ground. I knew not what argument would now tell in my favor.",
+     "loc": "第 29 章 · 1560 · 先定位原文再独立生成",
+     "n": "Ned Land的逻辑极具说服力，使叙述者在理性层面感到无力反驳。此句明示叙述者在论点交锋中处于劣势，其“被击败”的感受暗示Land的推理严密且具压倒性。该短语与后文“我不知何以自辩”形成因果衔接，凸显逻辑对抗的后果。未解决的问题：叙述者为何未提前预判Land的论点？其心理准备是否不足？",
+     "role": "原文",
+     "match": "Ned Land’s logic pressed me hard, and I felt myself beaten on that gro",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被击败 / 我不知何以自辩"
+    },
+    {
+     "t": "第 29 章 · 1561 “Sir,” continued",
+     "e": "“Sir,” continued Ned, “let us suppose an impossibility; if Captain Nemo should this day offer you your liberty, would you accept it?”",
+     "loc": "第 29 章 · 1561 · 先定位原文再独立生成",
+     "n": "“Sir,” continued Ned，表明说话者在正式场合中仍保持礼貌，延续对话。假设“Captain Nemo”此刻提供自由，是虚构情境，用于测试对方立场。此假设强调“不可能”的前提，暗示现实中的不可行性，但通过它引出道德或情感抉择。未解决的问题：Ned为何选择此假设？是否为试探，或有深层动机？",
+     "role": "原文",
+     "match": "“Sir,” continued Ned, “let us suppose an impossibility; if Captain Nem",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不可能"
+    },
+    {
+     "t": "第 29 章 · 1562 “I do not know,”",
+     "e": "“I do not know,” I answered.",
+     "loc": "第 29 章 · 1562 · 先定位原文再独立生成",
+     "n": "该句为人物直接回应，明示其拒绝提供信息或承认无知。短语“I do not know”构成核心否定，表明说话者缺乏认知或不愿透露；“I answered”则确认该回应是主动作出的，非被动反应。此句与上下文互动有关，但原文未说明提问内容或对方反应，故无法判断其是否出于回避、诚实或策略。未解决的问题：该回答是否具有防御性？是否暗示后续情节？",
+     "role": "原文",
+     "match": "“I do not know,” I answered.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1563 “And if,” he add",
+     "e": "“And if,” he added, “the offer he made you this day was never to be renewed, would you accept it?”",
+     "loc": "第 29 章 · 1563 · 先定位原文再独立生成",
+     "n": "该句通过“if”引导假设，强调“今日之约永不复续”的极端条件，迫使对方在无退路下抉择，凸显谈判的紧迫性。短语“he made you this day”明确指向当日具体提议，与“never to be renewed”形成时间与承诺的双重限定。但原文未说明“他”是谁、提议内容为何，亦未交代对方是否真会接受，此为未解之问。",
+     "role": "原文",
+     "match": "“And if,” he added, “the offer he made you this day was never to be re",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　今日之约永不复续"
+    },
+    {
+     "t": "第 29 章 · 1564 We must not rely",
+     "e": "“Friend Ned, this is my answer. Your reasoning is against me. We must not rely on Captain Nemo’s goodwill. Common prudence forbids him to set us at liberty. On the other side, prudence bids us profit by the first opportunity to leave the Nautilus.”",
+     "loc": "第 29 章 · 1564 · 先定位原文再独立生成",
+     "n": "该句明确表达对尼莫船长善意的不信任，与前文“Friend Ned, this is my answer. Your reasoning is against me”形成立场对立。后文“common prudence forbids him to set us at liberty”进一步佐证：即便尼莫有释放之意，理性也认为不可依赖。此句与“profit by the first opportunity to leave”构成行动逻辑——不依赖他人，主动脱身。未解决的问题：为何“prudence”能否定尼莫的善意？是否因过往行为？",
+     "role": "原文",
+     "match": "We must not rely on Captain Nemo’s goodwill.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　common prudence forbids him to set us at liberty"
+    },
+    {
+     "t": "第 29 章 · 1565 Aronnax, that is",
+     "e": "“Well, M. Aronnax, that is wisely said.”",
+     "loc": "第 29 章 · 1565 · 先定位原文再独立生成",
+     "n": "“that is wisely said”是对Aronnax观点的肯定，表明说话者认可其判断的合理性。此短语暗示对话中Aronnax刚发表过一个谨慎或有洞察力的见解，而对方以“wise”评价，强化了其判断的价值。但原文未说明Aronnax具体说了什么，也未交代说话者为何如此评价，因此无法判断“wisely”是否基于事实或主观偏好。",
+     "role": "原文",
+     "match": "Aronnax, that is wisely said.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1566 The occasion mus",
+     "e": "“Only one observation—just one. The occasion must be serious, and our first attempt must succeed; if it fails, we shall never find another, and Captain Nemo will never forgive us.”",
+     "loc": "第 29 章 · 1566 · 先定位原文再独立生成",
+     "n": "“the occasion must be serious”表明此行动关乎重大使命，不容轻率；“our first attempt must succeed”强调首次尝试的不可逆性，暗示失败将导致永久性后果。后半句“if it fails, we shall never find another”强化了机会的稀缺性，与“Captain Nemo will never forgive us”形成情感与责任的双重压力。未解决的问题：为何Nemo如此在意这次尝试？其动机是否与外部威胁或内部矛盾相关？",
+     "role": "原文",
+     "match": "The occasion must be serious, and our first attempt must succeed; if i",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the occasion must be serious"
+    },
+    {
+     "t": "第 29 章 · 1567 “But your observ",
+     "e": "“All that is true,” replied the Canadian. “But your observation applies equally to all attempts at flight, whether in two years’ time, or in two days. But the question is still this: if a favorable opportunity presents itself, it must be seized.”",
+     "loc": "第 29 章 · 1567 · 先定位原文再独立生成",
+     "n": "该句指出，对方关于“飞行尝试”的观察具有普遍性，无论时间长短，皆适用。这暗示飞行成功与否不取决于时机长短，而在于是否抓住有利时机。此语承接前文“所有真实之事”，并以“无论两年或两天”强化其普适性，为后文“必须抓住机会”铺垫逻辑。但原文未明确“有利机会”的定义或如何判断其存在，亦未说明为何时间跨度不影响其本质。",
+     "role": "原文",
+     "match": "“But your observation applies equally to all attempts at flight, wheth",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　飞行尝试 / 所有真实之事 / 无论两年或两天 / 必须抓住机会 / 有利机会"
+    },
+    {
+     "t": "第 29 章 · 1568 And now, Ned, wi",
+     "e": "“Agreed! And now, Ned, will you tell me what you mean by a favorable opportunity?”",
+     "loc": "第 29 章 · 1568 · 先定位原文再独立生成",
+     "n": "这句话是提问者在确认前文共识后，转向 Ned 要求其澄清“有利时机”的具体含义。此短语带有质询语气，暗示 Ned 的说法尚不明确，需进一步解释。它与前文“Agreed!”形成转折，从共识转向追问，凸显对话中对关键概念的重视。未解决的问题是：Ned 所指的“有利时机”是否包含主观判断，还是有客观标准？",
+     "role": "原文",
+     "match": "And now, Ned, will you tell me what you mean by a favorable opportunit",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　有利时机 / 有利时机"
+    },
+    {
+     "t": "第 29 章 · 1569 “It will be that",
+     "e": "“It will be that which, on a dark night, will bring the Nautilus a short distance from some European coast.”",
+     "loc": "第 29 章 · 1569 · 先定位原文再独立生成",
+     "n": "该句描述一种自然现象将引导鹦鹉螺号在黑夜中靠近欧洲海岸。短语“it will be that which”指代前文所述的某种自然力量或现象，其作用是使船只在无光条件下被牵引至近岸。此机制依赖环境条件（如暗夜），暗示其非主动操控。但原文未说明该现象具体为何，亦未解释为何仅在欧洲海岸有效，存在未解之谜。",
+     "role": "原文",
+     "match": "“It will be that which, on a dark night, will bring the Nautilus a sho",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　it will be that which"
+    },
+    {
+     "t": "第 29 章 · 1570 “And you will tr",
+     "e": "“And you will try and save yourself by swimming?”",
+     "loc": "第 29 章 · 1570 · 先定位原文再独立生成",
+     "n": "这句话是对话中一方对另一方的质疑，暗示对方打算通过游泳自救，但语气带有不信任或讽刺。它与前文情境形成对比，可能预示对方处境危险且缺乏有效手段。该短语未说明对方是否真有游泳能力或是否真的会尝试，属于明示动作意图，但未解释为何游泳是唯一选择，也未说明环境是否允许游泳。",
+     "role": "原文",
+     "match": "“And you will try and save yourself by swimming?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1571 “Yes, if we were",
+     "e": "“Yes, if we were near enough to the bank, and if the vessel was floating at the time. Not if the bank was far away, and the boat was under the water.”",
+     "loc": "第 29 章 · 1571 · 先定位原文再独立生成",
+     "n": "该短语明确条件：若靠近河岸且船只漂浮，则成立。前后句形成对比，强调“距离”与“状态”双重前提。前半句为肯定条件，后半句否定远距离与沉没情形，凸显逻辑依赖性。未解决的问题：为何“靠近”与“漂浮”是唯一有效组合？是否排除其他中间状态？",
+     "role": "原文",
+     "match": "“Yes, if we were near enough to the bank, and if the vessel was floati",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　距离 / 状态 / 靠近 / 漂浮"
+    },
+    {
+     "t": "第 29 章 · 1572 “And in that cas",
+     "e": "“And in that case?”",
+     "loc": "第 29 章 · 1572 · 先定位原文再独立生成",
+     "n": "该短语为转折性提问，用于承接前文假设情境并引出后续推论或反问。它暗示前文已设定某种条件或结果，此处需评估其后果或可能性。其功能是推动对话或论证向更深层展开，常用于逻辑推理或辩论中。原文未说明该假设是否成立，也未给出后续回应，故未解决“该情境是否真实或可接受”的具体问题。",
+     "role": "原文",
+     "match": "“And in that case?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　该情境是否真实或可接受"
+    },
+    {
+     "t": "第 29 章 · 1573 “In that case, I",
+     "e": "“In that case, I should seek to make myself master of the pinnace. I know how it is worked. We must get inside, and the bolts once drawn, we shall come to the surface of the water, without even the pilot, who is in the bows, perceiving our flight.”",
+     "loc": "第 29 章 · 1573 · 先定位原文再独立生成",
+     "n": "该句表明说话者在特定情境下将主动夺取小艇的控制权，其掌握操作方法是行动前提。此决策依赖于后续步骤——进入艇内、拉动舱门栓、浮出水面——并预设艇上人员（尤其是舵手）不会察觉。明示的是行动目标与技术可行性，隐含的是对他人警觉性的低估。未解决的问题是：如何在不被发现的情况下实施夺取，且无明确手段说明如何规避艇上人员的反应。",
+     "role": "原文",
+     "match": "“In that case, I should seek to make myself master of the pinnace.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1574 “Well, Ned, watc",
+     "e": "“Well, Ned, watch for the opportunity; but do not forget that a hitch will ruin us.”",
+     "loc": "第 29 章 · 1574 · 先定位原文再独立生成",
+     "n": "这句话提醒Ned要抓住时机，但必须警惕意外干扰。其中“a hitch”指可能破坏计划的突发状况，与“watch for the opportunity”形成对比：前者强调主动把握，后者强调风险防范。两者共同构成行动与风险的辩证关系。原文未说明“hitch”的具体性质，也未交代Ned如何判断时机与风险的临界点，这仍是未解之问。",
+     "role": "原文",
+     "match": "“Well, Ned, watch for the opportunity; but do not forget that a hitch ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1575 “I will not forg",
+     "e": "“I will not forget, sir.”",
+     "loc": "第 29 章 · 1575 · 先定位原文再独立生成",
+     "n": "这句话是直接引语，表明说话者以坚定态度承诺铭记某事，带有对听者的尊重（“sir”）。它可能用于强调承诺的不可撤销性，或作为情感转折点，暗示此前经历具有重大影响。该短语与上下文中的事件或人物关系紧密相连，但原文未说明“忘记”具体指什么，也未交代“sir”身份及事件背景，因此无法判断其情感色彩或实际后果。",
+     "role": "原文",
+     "match": "“I will not forget, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　忘记"
+    },
+    {
+     "t": "第 29 章 · 1576 “And now, Ned, w",
+     "e": "“And now, Ned, would you like to know what I think of your project?”",
+     "loc": "第 29 章 · 1576 · 先定位原文再独立生成",
+     "n": "这句话是说话者在正式场合中主动转向对方，以“现在”为时间节点，制造一种期待感，暗示此前已有铺垫或评价。称呼“Ned”体现关系亲近或熟悉，而“would you like to know”则带有试探性，暗示评价可能非全然正面。短语整体结构为邀请式提问，但隐含权力或主导权——说话者掌握评价主动权。未解决的问题：说话者是否已形成评价，或是否在等待Ned的反应再决定是否披露。",
+     "role": "原文",
+     "match": "“And now, Ned, would you like to know what I think of your project?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　现在"
+    },
+    {
+     "t": "第 29 章 · 1577 “Certainly, M.",
+     "e": "“Certainly, M. Aronnax.”",
+     "loc": "第 29 章 · 1577 · 先定位原文再独立生成",
+     "n": "“Certainly, M.”是角色对称呼的直接回应，表明其态度恭敬且顺从，符合当时社会礼仪中对“先生”的尊重用法。该短语常用于正式对话中，暗示说话者接受对方指令或认可其权威。但原文未说明回应对象是谁，也未交代该回应是否带有情绪或目的，因此无法判断其是否隐含拒绝或犹豫。未解决的问题：该回应是否为被动服从，还是主动表达合作意愿？",
+     "role": "原文",
+     "match": "“Certainly, M.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　先生"
+    },
+    {
+     "t": "第 29 章 · 1578 “Well, I think—I",
+     "e": "“Well, I think—I do not say I hope—I think that this favorable opportunity will never present itself.”",
+     "loc": "第 29 章 · 1578 · 先定位原文再独立生成",
+     "n": "该句通过重复“think”强调说话者对机会的主观判断，而非表达愿望（“do not say I hope”），凸显其谨慎与确定性。短语“favorable opportunity”是核心对象，前文“well”暗示语境转折，后接“never present itself”构成否定预测，暗示机会稀缺或不可重复。未解决的问题：为何说话者如此笃定机会“永不重现”，是否基于经验或情绪？",
+     "role": "原文",
+     "match": "“Well, I think—I do not say I hope—I think that this favorable opportu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well / 永不重现"
+    },
+    {
+     "t": "第 29 章 · 1579 “Why not?”",
+     "e": "“Why not?”",
+     "loc": "第 29 章 · 1579 · 先定位原文再独立生成",
+     "n": "“Why not?” 是一种反问句式，用于表达对某提议或行为的赞同或鼓励，常隐含“为什么不这样做”的劝促意味。它在对话中常作为回应，暗示提议合理或时机成熟。该短语与上下文中的行动建议或情绪态度直接关联，但原文未说明具体情境，因此无法判断其背后动机或是否带有讽刺。未解决的问题是：说话者为何在此时提出此句，是否预设对方已有某种倾向？",
+     "role": "原文",
+     "match": "“Why not?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为什么不这样做"
+    },
+    {
+     "t": "第 29 章 · 1580 “Because Captain",
+     "e": "“Because Captain Nemo cannot hide from himself that we have not given up all hope of regaining our liberty, and he will be on his guard, above all, in the seas, and in the sight of European coasts.”",
+     "loc": "第 29 章 · 1580 · 先定位原文再独立生成",
+     "n": "该句明示尼莫船长无法掩饰自己对众人未放弃夺回自由的意识，暗示其心理状态受此影响。此认知促使他特别警惕海上及欧洲沿岸，构成其防御行为的动机。但原文未说明尼莫为何仍保留“未放弃”的信念，也未解释他如何得知众人仍怀希望，这些属于未解答的心理与信息来源问题。",
+     "role": "原文",
+     "match": "“Because Captain Nemo cannot hide from himself that we have not given ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未放弃"
+    },
+    {
+     "t": "第 29 章 · 1581 “We shall see,” ",
+     "e": "“We shall see,” replied Ned Land, shaking his head determinedly.",
+     "loc": "第 29 章 · 1581 · 先定位原文再独立生成",
+     "n": "这句话是内德·兰德在面对未知或不可控局面时的典型回应，他摇头表示不认同或不信任当前方案，同时“we shall see”暗示保留态度，强调结果未定。动作“shaking his head determinedly”强化其固执与决断，表明他虽不赞同，但已下定决心。未解决的问题：他究竟在拒绝什么？是计划、权威，还是某种潜在风险？原文未明确其反对对象。",
+     "role": "原文",
+     "match": "“We shall see,” replied Ned Land, shaking his head determinedly.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　we shall see"
+    },
+    {
+     "t": "第 29 章 · 1582 “And now, Ned La",
+     "e": "“And now, Ned Land,” I added, “let us stop here. Not another word on the subject. The day that you are ready, come and let us know, and we will follow you. I rely entirely upon you.”",
+     "loc": "第 29 章 · 1582 · 先定位原文再独立生成",
+     "n": "这句话是叙述者对尼德·兰的直接回应，标志着对话中关于某议题的终结。叙述者用“let us stop here”明确划清界限，暗示不再讨论，同时保留后续行动的开放性。此短语与后文“not another word on the subject”形成递进，强化了决断语气。但未说明“此处”具体指代何地或何时，也未解释为何此刻必须停止，这是原文未解决的语境空白。",
+     "role": "原文",
+     "match": "“And now, Ned Land,” I added, “let us stop here.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　not another word on the subject / 此处"
+    },
+    {
+     "t": "第 29 章 · 1583 Or, if the Nauti",
+     "e": "Thus ended a conversation which, at no very distant time, led to such grave results. I must say here that facts seemed to confirm my foresight, to the Canadian’s great despair. Did Captain Nemo distrust us in these frequented seas, or did he only wish to hide himself from the numerous vessels of all nations, which plowed the Mediterranean? I could not tell; but we were oftener between waters, and far from the coast. Or, if the Nautilus did emerge, nothing was to be seen but the pilot’s cage; and sometimes it went to great depths, for, between the Grecian Archipelago and Asia Minor, we could not touch the bottom by more than a thousand fathoms.",
+     "loc": "第 29 章 · 1583 · 先定位原文再独立生成",
+     "n": "当鹦鹉螺号浮出水面时，仅可见驾驶舱，暗示其隐蔽性与神秘感。此细节强化了船长尼莫的谨慎或避世意图，与前文“在繁忙海域仍被回避”形成呼应。明示尼莫规避人类接触，但未解释为何仅露驾驶舱而非全船，亦未说明其是否故意制造神秘感。原文未解决：驾驶舱为何始终可见，而船体不露？",
+     "role": "原文",
+     "match": "Or, if the Nautilus did emerge, nothing was to be seen but the pilot’s",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在繁忙海域仍被回避"
+    },
+    {
+     "t": "第 29 章 · 1584 Thus I only knew",
+     "e": "Thus I only knew we were near the island of Carpathos, one of the Sporades, by Captain Nemo reciting these lines from Virgil: as he pointed to a spot on the planisphere.",
+     "loc": "第 29 章 · 1584 · 先定位原文再独立生成",
+     "n": "作者仅通过尼莫船长引用维吉尔诗句并指向海图上的某点，才得知接近卡帕多西亚岛——该岛属于斯波拉德群岛。此句明示作者缺乏直接地理认知，依赖船长的文学引用与地图指示。但未说明尼莫为何选择维吉尔诗句，也未解释该诗句与岛屿位置的关联性，这构成原文未解之谜。",
+     "role": "原文",
+     "match": "Thus I only knew we were near the island of Carpathos, one of the Spor",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1585 Est in Carpathio",
+     "e": "Est in Carpathio Neptuni gurgite vates, Cæruleus Proteus,",
+     "loc": "第 29 章 · 1585 · 先定位原文再独立生成",
+     "n": "该短语为拉丁文，意为“在喀尔巴阡山脉的海神之渊，有预言家，即蓝色的普罗透斯”。其中“Carpathio”指喀尔巴阡山脉，“Neptuni gurgite”喻海神之渊，“vates”为预言家，“Cæruleus Proteus”指蓝色的普罗透斯——神话中变幻莫测的海神。此句以神话意象构建地理与神性的融合，暗示该地具有神秘预言力量。但原文未说明“蓝色”如何与“普罗透斯”关联，亦未解释为何喀尔巴阡山脉被赋予海神之渊的意象。",
+     "role": "原文",
+     "match": "Est in Carpathio Neptuni gurgite vates, Cæruleus Proteus,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在喀尔巴阡山脉的海神之渊，有预言家，即蓝色的普罗透斯 / 蓝色 / 普罗透斯"
+    },
+    {
+     "t": "第 29 章 · 1586 It was indeed th",
+     "e": "It was indeed the ancient abode of Proteus, the old shepherd of Neptune’s flocks, now the island of Scarpanto, situated between Rhodes and Crete. I saw nothing but the granite base through the glass panels of the saloon.",
+     "loc": "第 29 章 · 1586 · 先定位原文再独立生成",
+     "n": "该句明示此地曾是海神波塞冬牧神普罗透斯的居所，现为斯卡潘托岛，位于罗得与克里特之间。短语“the ancient abode of Proteus”将神话意象与地理现实结合，暗示此处有历史或文化象征意义。但原文未说明为何作者称其“确实”是普罗透斯居所，亦未解释普罗透斯与该岛现存状态的关联，此神话归属是否确凿仍存疑。",
+     "role": "原文",
+     "match": "It was indeed the ancient abode of Proteus, the old shepherd of Neptun",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　确实"
+    },
+    {
+     "t": "第 29 章 · 1587 The next day, th",
+     "e": "The next day, the 14th of February, I resolved to employ some hours in studying the fishes of the archipelago; but for some reason or other, the panels remained hermetically sealed. Upon taking the course of the Nautilus I found that we were going toward Candia, the ancient isle of Crete. At the time I embarked on the Abraham Lincoln, the whole of this island had risen in insurrection against the despotism of the Turks. But how the insurgents had fared since that time I was absolutely ignorant, and it was not Captain Nemo, deprived of all land communications, who could tell me.",
+     "loc": "第 29 章 · 1587 · 先定位原文再独立生成",
+     "n": "次日二月十四日，主角决定抽出时间研究群岛鱼类，但舱门密封，无法外出。此句为行动起点，暗示其研究计划受制于环境限制。与后文“我们正驶向克里特岛”形成空间与时间上的衔接，但未说明为何研究计划被搁置或为何密封。原文未解释主角为何在航行途中突然转向研究鱼类，也未交代密封舱门是否与船长意图相关，此为未解细节。",
+     "role": "原文",
+     "match": "The next day, the 14th of February, I resolved to employ some hours in",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们正驶向克里特岛"
+    },
+    {
+     "t": "第 29 章 · 1588 I made no allusi",
+     "e": "I made no allusion to this event when that night I found myself alone with him in the saloon. Besides, he seemed to be taciturn and preoccupied. Then, contrary to his custom, he ordered both panels to be opened, and going from one to the other, observed the mass of waters attentively. To what end I could not guess; so, on my side, I employed my time in studying the fish passing before my eyes.",
+     "loc": "第 29 章 · 1588 · 先定位原文再独立生成",
+     "n": "作者当晚在沙龙中独处时未提及该事件，表明他当时未将此事与后续行为关联，或有意回避。此短语强调作者的沉默与疏离，与后文“他沉默专注”形成对照，暗示作者未参与或未察觉其动机。未解决的问题：作者为何选择不提及？是否因他当时无暇顾及，或有意隐瞒？",
+     "role": "原文",
+     "match": "I made no allusion to this event when that night I found myself alone ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他沉默专注"
+    },
+    {
+     "t": "第 29 章 · 1589 Among others, I ",
+     "e": "Among others, I remarked some gobies, mentioned by Aristotle, and commonly known by the name of sea-braches which are more particularly met with in the salt waters lying near the Delta of the Nile. Near them rolled some seabream, half-phosphorescent, a kind of sparus, which the Egyptians ranked among their sacred animals, whose arrival in the waters of their river announced a fertile overflow, and was celebrated by religious ceremonies. I also noticed some cheilines about nine inches long, a bony fish with transparent shell, whose livid color is mixed with red spots; they are great eaters of marine vegetation, which gives them an exquisite flavor. These cheilines were much sought after by the epicures of ancient Rome; the inside, dressed with the soft roe of the lamprey, peacocks’ brains, and tongues of the phenicoptera, composed that divine dish of which Vitellius was so enamored.",
+     "loc": "第 29 章 · 1589 · 先定位原文再独立生成",
+     "n": "作者在观察中提及了部分鱼类，其中“gobies”被明确指出曾由亚里士多德记载，且在尼罗河三角洲附近的咸水中常见。此短语将古希腊文献与实地观察结合，暗示作者在验证或延续古典自然知识。但未说明为何“among others”后仅列举gobies，是否暗示其他物种未被记录或未被重视，原文未解答。",
+     "role": "原文",
+     "match": "Among others, I remarked some gobies, mentioned by Aristotle, and comm",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　among others"
+    },
+    {
+     "t": "第 29 章 · 1590 It was the remor",
+     "e": "Another inhabitant of these seas drew my attention, and led my mind back to recollections of antiquity. It was the remora, that fastens on to the shark’s belly. This little fish, according to the ancients, hooking on to the ship’s bottom, could stop its movements; and one of them, by keeping back Antony’s ship during the battle of Actium, helped Augustus to gain the victory. On how little hangs the destiny of nations! I observed some fine anthiæ, which belong to the order of lutjans, a fish held sacred by the Greeks, who attributed to them the power of hunting the marine monsters from waters they frequented. Their name signifies flower, and they justify their appellation by their shaded colors, their shades comprising the whole gamut of reds, from the paleness of the rose to the brightness of the ruby, and the fugitive tints that clouded their dorsal fin. My eyes could not leave these wonders of the sea, when they were suddenly struck by an unexpected apparition.",
+     "loc": "第 29 章 · 1590 · 先定位原文再独立生成",
+     "n": "该句明示“吸盘鱼”（remora）附着于鲨鱼腹部的生理特征，与后文古希腊传说中其“钩住船底”形成类比，暗示其行为具有历史象征意义。作者通过“fastens on to the shark’s belly”强调其物理附着机制，为后文“影响战局”的隐喻铺垫。但原文未解释该机制如何在自然中实现，亦未说明为何鲨鱼不排斥此附着，此为未解之点。",
+     "role": "原文",
+     "match": "It was the remora, that fastens on to the shark’s belly.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　吸盘鱼 / 钩住船底 / 影响战局"
+    },
+    {
+     "t": "第 29 章 · 1591 In the midst of ",
+     "e": "In the midst of the waters a man appeared, a diver, carrying at his belt a leathern purse. It was not a body abandoned to the waves; it was a living man, swimming with a strong hand, disappearing occasionally to take breath at the surface.",
+     "loc": "第 29 章 · 1591 · 先定位原文再独立生成",
+     "n": "该句明示一个活人于水中浮现，身着潜水装束，腰间系有皮囊，动作有力且周期性浮出换气，暗示其主动潜水而非溺亡。皮囊可能用于携带物品或工具，与“diver”身份形成功能关联。未解决的问题：为何此人腰间携带皮囊？其用途是否与潜水行为直接相关？原文未说明皮囊内容或目的。",
+     "role": "原文",
+     "match": "In the midst of the waters a man appeared, a diver, carrying at his be",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1592 I turned toward ",
+     "e": "I turned toward Captain Nemo, and in an agitated voice exclaimed:",
+     "loc": "第 29 章 · 1592 · 先定位原文再独立生成",
+     "n": "我转向尼莫船长，语气激动地喊道：这一句明示了说话者情绪紧张，动作上转向对方，暗示即将有重要或紧急的表达。\"agitated voice\" 表明情绪波动，可能因危机或冲突触发。\"exclaimed\" 暗示内容具有突发性或强烈性。但原文未说明具体喊什么，也未交代为何转向尼莫，这使我们无法判断事件性质或人物动机。",
+     "role": "原文",
+     "match": "I turned toward Captain Nemo, and in an agitated voice exclaimed:",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1593 “A man shipwreck",
+     "e": "“A man shipwrecked! He must be saved at any price!”",
+     "loc": "第 29 章 · 1593 · 先定位原文再独立生成",
+     "n": "该短语为突发性呼喊，明示事件核心：有人遭遇海难，处境危急。其语法结构非完整句子，强调“人”与“遇难”两个要素，暗示救援优先级。与后文“必须不惜一切代价营救”形成因果呼应，凸显紧急性。但未说明遇难者身份、位置或海况，故无法判断救援可行性或资源分配优先级——原文未解决“如何定义‘任何价格’”这一实际操作难题。",
+     "role": "原文",
+     "match": "“A man shipwrecked!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　遇难 / 必须不惜一切代价营救 / 如何定义‘任何价格"
+    },
+    {
+     "t": "第 29 章 · 1594 The captain did ",
+     "e": "The captain did not answer me, but came and leaned against the panel.",
+     "loc": "第 29 章 · 1594 · 先定位原文再独立生成",
+     "n": "该句描述船长未回应说话者，而是起身靠在控制面板上，动作暗示其情绪或态度的转变。未回答表明沟通中断，靠面板则可能象征其专注或回避。两者结合暗示船长正处理内部事务或情绪波动。原文未说明其为何沉默或靠面板，也未解释面板是否具特殊意义，此细节未被解答。",
+     "role": "原文",
+     "match": "The captain did not answer me, but came and leaned against the panel.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1595 The man had appr",
+     "e": "The man had approached, and with his face flattened against the glass, was looking at us.",
+     "loc": "第 29 章 · 1595 · 先定位原文再独立生成",
+     "n": "该句描述一个男人靠近玻璃窗，脸部紧贴玻璃观察内部。\"had approached\" 表示过去完成时，暗示他此前已移动至当前位置；\"with his face flattened against the glass\" 是方式状语，强调其观察姿态的专注与距离之近。两者结合暗示观察行为具有持续性与侵入性。未说明他为何如此观察，也未交代观察对象的反应，这是原文未解决的细节。",
+     "role": "原文",
+     "match": "The man had approached, and with his face flattened against the glass,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1596 To my great amaz",
+     "e": "To my great amazement, Captain Nemo signed to him. The diver answered with his hand, mounted immediately to the surface of the water, and did not appear again.",
+     "loc": "第 29 章 · 1596 · 先定位原文再独立生成",
+     "n": "“to my great amazement”表明叙述者对眼前情景感到震惊，暗示该行为违背常理或预期。Captain Nemo主动用手势与潜水员沟通，说明他并非冷漠或不近人情，而是有意识地回应对方。此举动在当时情境下显得异常，强化了Nemo神秘而有控制力的形象。但未说明Nemo为何选择手势而非语言，也未解释潜水员是否理解其意图，这仍是未解之谜。",
+     "role": "原文",
+     "match": "To my great amazement, Captain Nemo signed to him.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　to my great amazement"
+    },
+    {
+     "t": "第 29 章 · 1597 “It is Nicholas ",
+     "e": "“Do not be uncomfortable,” said Captain Nemo. “It is Nicholas of Cape Matapan; surnamed Pesca. He is well known in all the Cyclades. A bold diver! Water is his element, and he lives more in it than on land, going continually from one island to another, even as far as Crete.”",
+     "loc": "第 29 章 · 1597 · 先定位原文再独立生成",
+     "n": "该句明示尼古拉斯是来自马塔潘角、绰号“Pesca”的人物，其名号在基克拉泽群岛广为人知，暗示其身份具有地域辨识度。绰号“Pesca”（意为“渔夫”）与后文“水是他的元素”形成语义关联，强化其与海洋的紧密联系。但原文未说明“Pesca”是否为正式姓氏或仅是外号，亦未解释为何“Cape Matapan”与“Cyclades”之间存在地理关联，此点尚待澄清。",
+     "role": "原文",
+     "match": "“It is Nicholas of Cape Matapan; surnamed Pesca.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　渔夫 / 水是他的元素"
+    },
+    {
+     "t": "第 29 章 · 1598 “You know him, c",
+     "e": "“You know him, captain?”",
+     "loc": "第 29 章 · 1598 · 先定位原文再独立生成",
+     "n": "这句话是提问者对“船长”提出的一个直接疑问，意在确认对方是否认识某人。其结构简洁，语气中性但隐含期待回应。短语中的“him”指代前文提及的某人，而“captain”则表明对话对象身份，暗示场景可能在船上或涉及权威角色。未说明“他”的身份或提问者动机，也未解释为何此刻需要确认认识与否。一个未解决的问题是：提问者为何在此刻强调“你认识他”？",
+     "role": "原文",
+     "match": "“You know him, captain?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船长 / 你认识他"
+    },
+    {
+     "t": "第 29 章 · 1599 “Why not, M.",
+     "e": "“Why not, M. Aronnax?”",
+     "loc": "第 29 章 · 1599 · 先定位原文再独立生成",
+     "n": "“Why not, M. Aronnax?” 是一句直接回应的反问句，语气中带点鼓励或质疑，暗示对方的提议或想法是可行的。它与前文的对话情境紧密相连，表明说话者对阿龙纳斯先生的建议持开放态度，但未明确表态支持或反对。该短语未解决的问题是：说话者是否真正认同此提议，还是仅在试探对方反应？",
+     "role": "原文",
+     "match": "“Why not, M.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 29 章 · 1600 Near this piece ",
+     "e": "Saying which, Captain Nemo went toward a piece of furniture standing near the left panel of the saloon. Near this piece of furniture, I saw a chest bound with iron, on the cover of which was a copper plate, bearing the cipher of the Nautilus with its device.",
+     "loc": "第 29 章 · 1600 · 先定位原文再独立生成",
+     "n": "我注意到靠近那件家具处有一个铁箍包裹的箱子，箱盖上嵌有铜牌，刻着鹦鹉螺号的徽记。此细节暗示该箱具特殊用途，可能关联船长的私密或军事物品。铜牌与徽记的并置强化其身份象征意义。但原文未说明箱内物品或为何此处放置，亦未解释船长为何此时走向该家具。",
+     "role": "原文",
+     "match": "Near this piece of furniture, I saw a chest bound with iron, on the co",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

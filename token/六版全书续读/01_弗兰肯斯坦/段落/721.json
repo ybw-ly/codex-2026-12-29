@@ -1,0 +1,101 @@
+{
+ "id": 721,
+ "text": "My life, as it passed thus, was indeed hateful to me, and it was during sleep alone that I could taste joy. 0 blessed sleep! often, when most miserable, I sank to repose, and my dreams lulled me even to rapture. The spirits that guarded me had provided these moments, or rather hours, of happiness, that I might retain strength to fulfill my pilgrimage. Deprived of this respite, I should have sunk under my hardships. During the day I was sustained and inspirited by the hope of night: for in sleep I saw my friends, my wife, and my beloved country; again I saw the benevolent countenance of my father, heard the silver tones of my Elizabeth’s voice, and beheld Clerval enjoying health and youth. Often, when wearied by a toilsome march, I persuaded myself that I was dreaming until night should come, and that I should then enjoy reality in the arms of my dearest friends. What agonising fondness did I feel for them! how did I cling to their dear forms, as sometimes they haunted even my waking hours, and persuade myself that they still lived! At such moments vengeance, that burned within me, died in my heart, and I pursued my path towards the destruction of the daemon more as a task enjoined by heaven, as the mechanical impulse of some power of which I was unconscious, than as the ardent desire of my soul.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "13",
+   1316
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "sleep",
+  "moments",
+  "lulled",
+  "guarded"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   124
+  ],
+  [
+   124,
+   211
+  ],
+  [
+   211,
+   353
+  ],
+  [
+   353,
+   418
+  ],
+  [
+   418,
+   663
+  ],
+  [
+   663,
+   697
+  ],
+  [
+   697,
+   874
+  ],
+  [
+   874,
+   919
+  ],
+  [
+   919,
+   1047
+  ],
+  [
+   1047,
+   1292
+  ],
+  [
+   1292,
+   1316
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "My life, as it passed thus, was indeed hateful to me, and it was during sleep alone that I could taste joy.",
+ "contrast": " Often, when wearied by a toilsome march, I persuaded myself that I was dreaming until night should come, and that I should then enjoy reality in the arms of my dearest friends.",
+ "previous": 0.5721254348754883,
+ "link": 630,
+ "similarity": 0.8116,
+ "note": "邻段对照，线索「until」。跨章 630，共词 hours, often, friends, clerval。",
+ "ask": "结合「sleep」，动机来自自述还是旁观推断？",
+ "interpretation": "作者直陈其生存状态之苦，称“我的生活如此度过，实则令我憎恶”，并强调唯有睡眠带来慰藉。此句明示其日间处境的绝望，与后文“梦中重逢亲友”形成对比，凸显睡眠作为精神支柱的功能。但未解释为何“如此度过”即引发憎恶，亦未说明“睡眠”如何具体缓解其心理创伤，此为原文未解之关键。",
+ "anchor": "My life, as it passed thus, was indeed hateful to me, and it was durin",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 414,
+  "total_tokens": 511,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的生活如此度过，实则令我憎恶",
+  "梦中重逢亲友",
+  "如此度过",
+  "睡眠"
+ ]
+}

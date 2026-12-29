@@ -1,0 +1,58 @@
+{
+ "id": 428,
+ "text": "“ ‘I am about to undertake that task; and it is on that account that I feel so many overwhelming terrors. I tenderly love these friends; I have, unknown to them, been for many months in the habits of daily kindness towards them; but they believe that I wish to injure them, and it is that prejudice which I wish to overcome.’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "29",
+   325
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "wish",
+  "terrors",
+  "injure",
+  "prejudice"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ],
+  [
+   105,
+   325
+  ]
+ ],
+ "center": [
+  105,
+  325
+ ],
+ "quote": " I tenderly love these friends; I have, unknown to them, been for many months in the habits of daily kindness towards them; but they believe that I wish to injure them, and it is that prejudice which I wish to overcome.’",
+ "contrast": "“ ‘I am about to undertake that task; and it is on that account that I feel so many overwhelming terrors.",
+ "previous": 0.5065711140632629,
+ "link": 29,
+ "similarity": 0.7393,
+ "note": "邻段对照，线索「but」。跨章 29，共词 love。",
+ "ask": "结合「wish」，动机来自自述还是旁观推断？",
+ "interpretation": "作者坦言自己深爱这些朋友，却长期默默以善意对待他们，而对方却误以为他怀有恶意。这种“未知的善意”构成核心矛盾：行为本身是真诚的，但认知被误解，导致恐惧与障碍。作者试图通过行动消除偏见，但未说明为何对方会如此误解，也未解释这种误解是否可逆。",
+ "anchor": "I tenderly love these friends; I have, unknown to them, been for many ",
+ "offset": 106,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 193,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未知的善意"
+ ]
+}

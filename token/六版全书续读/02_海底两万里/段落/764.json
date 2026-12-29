@@ -1,0 +1,60 @@
+{
+ "id": 764,
+ "text": "Captain Nemo was still plunging into the dark depths of the forest, whose trees were getting scarcer at every step. I noticed that vegetable life disappeared sooner than animal life. The medusæ had already abandoned the arid soil, from which a great number of animals, zoöphytes, articulata, mollusks, and fishes, still obtained sustenance.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "16",
+   340
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "articulata",
+  "plunging",
+  "life",
+  "sooner"
+ ],
+ "spans": [
+  [
+   0,
+   115
+  ],
+  [
+   115,
+   182
+  ],
+  [
+   182,
+   340
+  ]
+ ],
+ "center": [
+  0,
+  115
+ ],
+ "quote": "Captain Nemo was still plunging into the dark depths of the forest, whose trees were getting scarcer at every step.",
+ "contrast": " The medusæ had already abandoned the arid soil, from which a great number of animals, zoöphytes, articulata, mollusks, and fishes, still obtained sustenance.",
+ "previous": 0.5816545486450195,
+ "link": 2159,
+ "similarity": 0.7936,
+ "note": "邻段对照。跨章 2159，共词 medus, mollusks, phytes, great。",
+ "ask": "结合「articulata」，观察者看不到什么？",
+ "interpretation": "Captain Nemo持续深入森林幽暗深处，树木随行进渐稀，暗示环境恶化。植物生命早于动物消退，说明生态链断裂。水母已弃荒土，但动物、软体动物、鱼类仍依赖其生存，形成矛盾。此短语强调Nemo的主动探索与环境的被动退化。未解问题：为何植物先衰而动物仍存？是否因水下生态特殊？",
+ "anchor": "Captain Nemo was still plunging into the dark depths of the forest, wh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 193,
+  "total_tokens": 287,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

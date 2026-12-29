@@ -1,0 +1,62 @@
+{
+ "id": 2376,
+ "text": "I must not hesitate, even if Captain Nemo himself should rise before me. I opened my door carefully; and even then, as it turned on its hinges, it seemed to me to make a dreadful noise. Perhaps it only existed in my own imagination.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "24",
+   232
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "hesitate",
+  "existed",
+  "hinges",
+  "imagination"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   185
+  ],
+  [
+   185,
+   232
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "I must not hesitate, even if Captain Nemo himself should rise before me.",
+ "contrast": " I opened my door carefully; and even then, as it turned on its hinges, it seemed to me to make a dreadful noise.",
+ "previous": 0.5405561327934265,
+ "link": 2348,
+ "similarity": 0.7324,
+ "note": "邻段对照，线索「if」。跨章 2348，共词 noise, door。",
+ "ask": "结合「hesitate」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表达说话者决心克服恐惧，即使面对尼莫船长本人也不退缩。此决心与后文“我小心开门”形成张力：前者是心理上的决断，后者是行为上的谨慎，暗示其内心仍存畏惧。短语中的“even if”强调极端情境下的坚持，但未说明为何尼莫船长的出现会构成如此障碍，原文未解释其具体威胁或象征意义。",
+ "anchor": "I must not hesitate, even if Captain Nemo himself should rise before m",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 167,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我小心开门"
+ ]
+}

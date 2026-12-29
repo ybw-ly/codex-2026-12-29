@@ -1,0 +1,62 @@
+{
+ "id": 843,
+ "text": "Dillon returned to Calcutta. There he interested the Asiatic Society and the Indian Company in his discovery. A vessel, to which was given the name of the Récherché, was put at his disposal, and he set out, January 23, 1827, accompanied by a French agent.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "36",
+   255
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "asiatic",
+  "calcutta",
+  "society",
+  "discovery"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   109
+  ],
+  [
+   109,
+   255
+  ]
+ ],
+ "center": [
+  109,
+  255
+ ],
+ "quote": " A vessel, to which was given the name of the Récherché, was put at his disposal, and he set out, January 23, 1827, accompanied by a French agent.",
+ "contrast": "Dillon returned to Calcutta.",
+ "previous": 0.6082268953323364,
+ "link": 1865,
+ "similarity": 0.5703,
+ "note": "邻段对照。跨章 1865，共词 returned。",
+ "ask": "结合「asiatic」，行动改变了谁的处境？",
+ "interpretation": "迪隆回到加尔各答后，获得亚洲协会与印度公司支持，后者为他提供一艘名为“Récherché”的船只。该船名直接关联其探索任务，暗示官方对其发现的认可与资助。明示的是船只被“提供”给迪隆，暗示其行动获得机构背书。未解决的问题是：为何选择此船名？是否与法国或印度方有特定象征意义？",
+ "anchor": "A vessel, to which was given the name of the Récherché, was put at his",
+ "offset": 110,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 185,
+  "total_tokens": 275,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "提供"
+ ]
+}

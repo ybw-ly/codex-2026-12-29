@@ -1,0 +1,74 @@
+{
+ "id": 16,
+ "text": "And now, dear Margaret, do I not deserve to accomplish some great purpose? My life might have been passed in ease and luxury; but I preferred glory to every enticement that wealth placed in my path. Oh, that some encouraging voice would answer in the affirmative ! My courage and my resolution is firm; but my hopes fluctuate and my spirits are often depressed. I am about to proceed on a long and difficult voyage, the emergencies of which will demand all my fortitude: I am required not only to raise the spirits of others, but sometimes to sustain my own, when theirs are failing.",
+ "chapter": "Letter I",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "18",
+   583
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "accomplish",
+  "affirmative",
+  "difficult",
+  "spirits"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   198
+  ],
+  [
+   198,
+   264
+  ],
+  [
+   264,
+   361
+  ],
+  [
+   361,
+   583
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "And now, dear Margaret, do I not deserve to accomplish some great purpose?",
+ "contrast": " My life might have been passed in ease and luxury; but I preferred glory to every enticement that wealth placed in my path.",
+ "previous": 0.6839926838874817,
+ "link": 37,
+ "similarity": 0.7645,
+ "note": "延续上段，线索「but」。跨章 37，共词 margaret, dear, will。",
+ "ask": "结合「accomplish」，答复改变了先前哪项要求？",
+ "interpretation": "作者以“我是否配得上成就伟大事业”开篇，直指自我价值的确认，语气中充满期待与自我质疑。此句为后续自白铺垫，强调他主动选择艰苦而非安逸，将荣耀置于财富之上，形成价值取向的明示。但未说明“伟大事业”具体为何，亦未回应“是否配得上”的客观标准，仅靠主观信念支撑，留下“何谓伟大”与“配不配得上”的悬而未决之问。",
+ "anchor": "And now, dear Margaret, do I not deserve to accomplish some great purp",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 238,
+  "total_tokens": 350,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我是否配得上成就伟大事业",
+  "伟大事业",
+  "是否配得上",
+  "何谓伟大",
+  "配不配得上"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 1574,
+ "text": "“Well, Ned, watch for the opportunity; but do not forget that a hitch will ruin us.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "42",
+   84
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "ruin",
+  "watch",
+  "hitch",
+  "forget"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ]
+ ],
+ "center": [
+  0,
+  84
+ ],
+ "quote": "“Well, Ned, watch for the opportunity; but do not forget that a hitch will ruin us.”",
+ "contrast": "",
+ "previous": 0.46952661871910095,
+ "link": 2081,
+ "similarity": 0.727,
+ "note": "邻段对照，线索「but」。跨章 2081，共词 will。",
+ "ask": "结合「ruin」，转变之前的必要条件是什么？",
+ "interpretation": "这句话提醒Ned要抓住时机，但必须警惕意外干扰。其中“a hitch”指可能破坏计划的突发状况，与“watch for the opportunity”形成对比：前者强调主动把握，后者强调风险防范。两者共同构成行动与风险的辩证关系。原文未说明“hitch”的具体性质，也未交代Ned如何判断时机与风险的临界点，这仍是未解之问。",
+ "anchor": "“Well, Ned, watch for the opportunity; but do not forget that a hitch ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 137,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

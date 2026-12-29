@@ -1,0 +1,49 @@
+{
+ "id": 1091,
+ "text": "“How?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "93",
+   6
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   6
+  ]
+ ],
+ "center": [
+  0,
+  6
+ ],
+ "quote": "“How?”",
+ "contrast": "",
+ "previous": 0.5433073043823242,
+ "link": 1727,
+ "similarity": 0.7776,
+ "note": "邻段对照。跨章 1727，向量相近，未命中共词。",
+ "ask": "结合「“How?”」，答复改变了先前哪项要求？",
+ "interpretation": "“如何？”这一短语在对话中作为疑问词，直接指向前文未明确说明的手段或方式，暗示提问者期待具体操作或解释。它与上下文形成互动，要求对方补充行为逻辑或因果链条。但原文未交代提问者所指对象，也未说明其提问动机，因此无法判断该疑问是针对方法、结果还是隐含假设，这构成一个未解决的语义缺口。",
+ "anchor": "“How?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 105,
+  "total_tokens": 198,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "如何？"
+ ]
+}

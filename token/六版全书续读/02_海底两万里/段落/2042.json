@@ -1,0 +1,50 @@
+{
+ "id": 2042,
+ "text": "“Follow me,” said I to my companions.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "12",
+   37
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "follow",
+  "companions"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“Follow me,” said I to my companions.",
+ "contrast": "",
+ "previous": 0.3072218894958496,
+ "link": 2365,
+ "similarity": 0.723,
+ "note": "与上段关联较弱。跨章 2365，共词 follow。",
+ "ask": "结合「follow」，行动改变了谁的处境？",
+ "interpretation": "这句话是叙述者直接向同伴发出的指令，表明他正引领行动，具有主导性。其结构为直接引语，强调说话者身份“我”，并以“Follow me”作为核心动作指令，暗示即将发生集体移动或任务启动。此句明示了角色关系与行动方向，但未说明为何此时发出指令、同伴是否自愿或是否知晓后续目标，这些动机与情境仍属未解。",
+ "anchor": "“Follow me,” said I to my companions.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 120,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

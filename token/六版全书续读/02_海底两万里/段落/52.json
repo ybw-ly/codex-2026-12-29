@@ -1,0 +1,50 @@
+{
+ "id": 52,
+ "text": "SECRETARY OF MARINE",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "30",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "secretary",
+  "marine"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "SECRETARY OF MARINE",
+ "contrast": "",
+ "previous": 0.6619343161582947,
+ "link": 1793,
+ "similarity": 0.6336,
+ "note": "延续上段。跨章 1793，向量相近，未命中共词。",
+ "ask": "结合「secretary」，转变之前的必要条件是什么？",
+ "interpretation": "“SECRETARY OF MARINE”是美国历史上曾设的一个政府职位，负责管理海军陆战队相关事务。该职位在1834年至1947年间存在，后被并入国防部体系。其设立背景与当时军事组织架构调整有关，但原文未说明为何该职位在1947年被撤销，也未提及它与现役海军陆战队指挥体系的关联性。",
+ "anchor": "SECRETARY OF MARINE",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 111,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

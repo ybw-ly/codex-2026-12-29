@@ -1,0 +1,54 @@
+{
+ "id": 317,
+ "text": "“As long as it sails horizontally,” muttered Ned Land, “I do not mind; but if it takes a fancy to dive, I would not give two straws for my life.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "65",
+   145
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "horizontally",
+  "muttered",
+  "dive",
+  "sails"
+ ],
+ "spans": [
+  [
+   0,
+   145
+  ]
+ ],
+ "center": [
+  0,
+  145
+ ],
+ "quote": "“As long as it sails horizontally,” muttered Ned Land, “I do not mind; but if it takes a fancy to dive, I would not give two straws for my life.”",
+ "contrast": "",
+ "previous": 0.41542601585388184,
+ "link": 2313,
+ "similarity": 0.8297,
+ "note": "邻段对照，线索「but」。跨章 2313，共词 land。",
+ "ask": "结合「horizontally」，动机来自自述还是旁观推断？",
+ "interpretation": "尼德·兰在潜艇水平航行时并无异议，这表明他接受平稳移动，但隐含对垂直机动的抗拒。他用“muttered”暗示不满情绪，且“as long as”构成条件限制，说明其容忍度有明确边界。该句与后文“dive”形成对比，凸显他对下沉动作的恐惧。未解决的问题：为何他如此惧怕下潜？是否与过往经历有关？",
+ "anchor": "“As long as it sails horizontally,” muttered Ned Land, “I do not mind;",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 154,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "as long as"
+ ]
+}

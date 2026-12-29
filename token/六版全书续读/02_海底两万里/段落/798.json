@@ -1,0 +1,64 @@
+{
+ "id": 798,
+ "text": "During the daytime of the 11th of December, I was busy reading in the large drawing-room. Ned Land and Conseil watched the luminous water through the half-open panels. The Nautilus was immovable. While its reservoirs were filled, it kept at a depth of 1,000 yards, a region rarely visited in the ocean, and in which large fish were seldom seen.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "23",
+   344
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "busy",
+  "seldom",
+  "rarely",
+  "visited"
+ ],
+ "spans": [
+  [
+   0,
+   89
+  ],
+  [
+   89,
+   167
+  ],
+  [
+   167,
+   195
+  ],
+  [
+   195,
+   344
+  ]
+ ],
+ "center": [
+  195,
+  344
+ ],
+ "quote": " While its reservoirs were filled, it kept at a depth of 1,000 yards, a region rarely visited in the ocean, and in which large fish were seldom seen.",
+ "contrast": "During the daytime of the 11th of December, I was busy reading in the large drawing-room.",
+ "previous": 0.7405004501342773,
+ "link": 2172,
+ "similarity": 0.7845,
+ "note": "延续上段。跨章 2172，共词 rarely, large, panels, kept。",
+ "ask": "结合「busy」，观察者看不到什么？",
+ "interpretation": "当潜艇的储水器充水时，它保持在一千码深的海域，这是极少有人造访的区域，大型鱼类也罕见。此句说明潜艇为维持浮力或调整深度，正通过注水稳定在该深度，暗示其具备主动调节机制。一千码深属极端环境，强调此处生态稀疏。未解问题：为何选择此深度？是否与外部环境或内部系统有关？",
+ "anchor": "While its reservoirs were filled, it kept at a depth of 1,000 yards, a",
+ "offset": 196,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 205,
+  "total_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

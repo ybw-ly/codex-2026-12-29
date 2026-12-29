@@ -1,0 +1,82 @@
+{
+ "id": 1130,
+ "text": "Had I unwittingly provoked this fit of anger? Did this incomprehensible person imagine that I had discovered some forbidden secret? No; I was not the object of this hatred, for he was not looking at me, his eye was steadily fixed upon the impenetrable point of the horizon. At last Captain Nemo recovered himself. His agitation subsided. He addressed some words in a foreign language to his lieutenant, then turned to me. “M. Aronnax,” he said, in rather an imperious tone, “I require you to keep one of the conditions that bind you to me.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "25",
+   540
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "provoked",
+  "forbidden",
+  "subsided",
+  "foreign"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   131
+  ],
+  [
+   131,
+   273
+  ],
+  [
+   273,
+   313
+  ],
+  [
+   313,
+   337
+  ],
+  [
+   337,
+   421
+  ],
+  [
+   421,
+   425
+  ],
+  [
+   425,
+   540
+  ]
+ ],
+ "center": [
+  425,
+  540
+ ],
+ "quote": " Aronnax,” he said, in rather an imperious tone, “I require you to keep one of the conditions that bind you to me.”",
+ "contrast": "Had I unwittingly provoked this fit of anger?",
+ "previous": 0.7174831628799438,
+ "link": 2254,
+ "similarity": 0.7559,
+ "note": "延续上段。跨章 2254，共词 turned, nemo。",
+ "ask": "结合「provoked」，动机来自自述还是旁观推断？",
+ "interpretation": "Aronnax被以略带命令的语气要求遵守某项约束，这表明Nemo虽已平复情绪，但仍维持权威姿态。此前他凝视远方、情绪激动，此刻转向Aronnax并下达指令，暗示该要求与先前冲突有关。但原文未说明“条件”具体内容，也未解释为何此时提出，是明示的命令还是隐含的威胁？",
+ "anchor": "Aronnax,” he said, in rather an imperious tone, “I require you to keep",
+ "offset": 426,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 244,
+  "total_tokens": 331,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "条件"
+ ]
+}

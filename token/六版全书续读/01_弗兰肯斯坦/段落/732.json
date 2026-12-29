@@ -1,0 +1,68 @@
+{
+ "id": 732,
+ "text": "But this was not the time for delay: I disencumbered the dogs of their dead companion, gave them a plentiful portion of food; and, after an hour’s rest, which was absolutely necessary, and yet which was bitterly irksome to me, I continued my route. The sledge was still visible; nor did I again lose sight of it except at the moments when for a short time some ice-rock concealed it with its intervening crags. I indeed perceptibly gained on it; and when, after nearly two days’ journey, I beheld my enemy at no more than a mile distant, my heart bounded within me.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "24",
+   565
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "absolutely",
+  "route",
+  "mile",
+  "bounded"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   248
+  ],
+  [
+   248,
+   410
+  ],
+  [
+   410,
+   565
+  ]
+ ],
+ "center": [
+  410,
+  565
+ ],
+ "quote": " I indeed perceptibly gained on it; and when, after nearly two days’ journey, I beheld my enemy at no more than a mile distant, my heart bounded within me.",
+ "contrast": "But this was not the time for delay: I disencumbered the dogs of their dead companion, gave them a plentiful portion of food; and, after an hour’s rest, which was absolutely necessary, and yet which was bitterly irksome to me, I continued my rou",
+ "previous": 0.7390969395637512,
+ "link": 46,
+ "similarity": 0.7132,
+ "note": "延续上段，线索「But」。跨章 46，共词 mile, dogs, distant, sledge。",
+ "ask": "结合「absolutely」，行动改变了谁的处境？",
+ "interpretation": "作者明确描述自己在近两天的跋涉后，已明显缩短与雪橇的距离，最终逼近至一英里内，内心激动。此句强调“可感知的追赶”与“距离缩短”的因果关系，暗示其体力与意志的持续支撑。但原文未说明为何雪橇在前、作者在后，却能“明显追上”，也未解释雪橇是否仍在移动或是否被遗弃，这是未解决的细节。",
+ "anchor": "I indeed perceptibly gained on it; and when, after nearly two days’ jo",
+ "offset": 411,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 247,
+  "total_tokens": 346,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "可感知的追赶",
+  "距离缩短",
+  "明显追上"
+ ]
+}

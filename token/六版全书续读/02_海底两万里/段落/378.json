@@ -1,0 +1,62 @@
+{
+ "id": 378,
+ "text": "However, everything has an end, everything passes away, even the hunger of people who have not eaten for fifteen hours. Our appetites satisfied, we felt overcome with sleep.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "57",
+   173
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "everything",
+  "appetites",
+  "overcome",
+  "hunger"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   173
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "However, everything has an end, everything passes away, even the hunger of people who have not eaten for fifteen hours.",
+ "contrast": " Our appetites satisfied, we felt overcome with sleep.",
+ "previous": 0.670143187046051,
+ "link": 760,
+ "similarity": 0.7227,
+ "note": "延续上段，线索「However」。跨章 760，共词 sleep, felt, hours。",
+ "ask": "结合「everything」，动机来自自述还是旁观推断？",
+ "interpretation": "然而，一切终有尽头，万物皆会消逝，连十五小时未进食者的饥饿也不例外。此句以“饥饿”为具象例证，强调生命体验的短暂性，与后文“饱食后困倦”形成因果闭环。饥饿作为生理需求，其消退暗示感官欲望的自然终结。但原文未解释“消逝”如何具体转化成“困倦”，亦未说明“一切”是否包含非生物现象。",
+ "anchor": "However, everything has an end, everything passes away, even the hunge",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 150,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "饥饿",
+  "饱食后困倦",
+  "消逝",
+  "困倦",
+  "一切"
+ ]
+}

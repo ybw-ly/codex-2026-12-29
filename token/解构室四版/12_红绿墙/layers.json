@@ -1,0 +1,28 @@
+{
+  "mode": "wall",
+  "note": "单张室内渲染。手工指定透视四边形，分离墙面颜色和灰度底，边缘近似。镜中倒影和间接光未随墙色重算。",
+  "width": 256,
+  "height": 256,
+  "changed": 9264,
+  "source": "90e58787e133035b27003a6861115d50ea5d7feea9946d214b0327bc50623e4c",
+  "layers": [
+    {
+      "name": "空间和去色墙底",
+      "file": "layer_0.png",
+      "pixels": 65536,
+      "sha": "994a27376419cef0a1435ab8196fcff880b02b8c3b387234420d95153930c3e8"
+    },
+    {
+      "name": "左墙",
+      "file": "layer_1.png",
+      "pixels": 9309,
+      "sha": "4fbefe2c2882005602200949c1c84a64dba3fb7067c619160a878104c2656cf7"
+    },
+    {
+      "name": "右墙",
+      "file": "layer_2.png",
+      "pixels": 9265,
+      "sha": "e1dc83ff58cef1fd872d6901f18f95b407fec30e9a9056977e736948d34a0f69"
+    }
+  ]
+}

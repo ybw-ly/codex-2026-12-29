@@ -1,0 +1,73 @@
+{
+ "id": 2238,
+ "text": "THIS TERRIBLE SCENE OF the 20th of April none of us can ever forget. I have written it under the influence of violent emotion. Since then I have revised the recital; I have read it to Conseil and to the Canadian. They found it exact as to facts, but insufficient as to effect. To paint such pictures, one must have the pen of the most illustrious of our poets, the author of “The Toilers of the Deep.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "3",
+   401
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "illustrious",
+  "insufficient",
+  "paint",
+  "pictures"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   126
+  ],
+  [
+   126,
+   212
+  ],
+  [
+   212,
+   276
+  ],
+  [
+   276,
+   401
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "THIS TERRIBLE SCENE OF the 20th of April none of us can ever forget.",
+ "contrast": " They found it exact as to facts, but insufficient as to effect.",
+ "previous": 0.4399590492248535,
+ "link": 2319,
+ "similarity": 0.6587,
+ "note": "邻段对照，线索「but」。跨章 2319，共词 none, terrible, canadian。",
+ "ask": "结合「illustrious」，观察者看不到什么？",
+ "interpretation": "作者开篇强调四月二十日那场惨烈场景是众人永难忘怀的，此句为全段情感基调。其后说明自己曾因情绪激动写作，后经修订并朗读给他人听，确认事实无误但“效果不足”，暗示文字未能充分传达震撼。此短语与后文“需如深海诗人之笔”形成因果：因记忆深刻，故欲以诗性笔触重绘。未解问题：为何作者称“事实准确”却仍觉“效果不足”？是否因读者感受差异或自身表达局限？",
+ "anchor": "THIS TERRIBLE SCENE OF the 20th of April none of us can ever forget.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 127,
+  "prompt_tokens": 218,
+  "total_tokens": 345,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "效果不足",
+  "需如深海诗人之笔",
+  "事实准确",
+  "效果不足"
+ ]
+}

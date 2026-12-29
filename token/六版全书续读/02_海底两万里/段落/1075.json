@@ -1,0 +1,60 @@
+{
+ "id": 1075,
+ "text": "“My boy,” said I, “when I feigned to believe that his Nautilus was threatened by the natives of Papua, the captain answered me very sarcastically. I have but one thing to say to you: Have confidence in him, and go to sleep in peace.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "77",
+   233
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "peace",
+  "papua",
+  "confidence",
+  "feigned"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   233
+  ]
+ ],
+ "center": [
+  0,
+  146
+ ],
+ "quote": "“My boy,” said I, “when I feigned to believe that his Nautilus was threatened by the natives of Papua, the captain answered me very sarcastically.",
+ "contrast": " I have but one thing to say to you: Have confidence in him, and go to sleep in peace.”",
+ "previous": 0.47073057293891907,
+ "link": 1954,
+ "similarity": 0.7099,
+ "note": "邻段对照，线索「but」。跨章 1954，共词 believe, nautilus。",
+ "ask": "结合「peace」，动机来自自述还是旁观推断？",
+ "interpretation": "“我的孩子”，我说，“当我假装相信他的鹦鹉螺号正被巴布亚土著威胁时，船长回应我非常讽刺。我只有一句话送给你：相信他，安心入睡。”此处“my boy”是说话者对听者的亲昵称呼，暗示信任与安抚；“feigned to believe”表明说话者故意制造假象以测试船长反应；“Nautilus”是船名，也是船长的象征；“sarcastic”显示船长对假危机的不屑，暗示其自信与掌控力。未解决的问题：为何说话者要故意制造假象？是否为测试或另有目的？",
+ "anchor": "“My boy,” said I, “when I feigned to believe that his Nautilus was thr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 139,
+  "prompt_tokens": 174,
+  "total_tokens": 313,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的孩子",
+  "当我假装相信他的鹦鹉螺号正被巴布亚土著威胁时，船长回应我非常讽刺。我只有一句话送给你：相信他，安心入睡。",
+  "my boy"
+ ]
+}

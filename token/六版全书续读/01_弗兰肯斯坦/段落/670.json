@@ -1,0 +1,62 @@
+{
+ "id": 670,
+ "text": "Elizabeth seemed happy; my tranquil demeanour contributed greatly to calm her mind. But on the day that was to fulfil my wishes and my destiny she was melancholy, and a presentiment of evil pervaded her; and perhaps also she thought of the dreadful secret which I had promised to reveal to her on the following day. My father was in the meantime overjoyed, and, in the bustle of preparation, only recognised in the melancholy of his niece the diffidence of a bride.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "36",
+   465
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "melancholy",
+  "contributed",
+  "presentiment",
+  "reveal"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   315
+  ],
+  [
+   315,
+   465
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "Elizabeth seemed happy; my tranquil demeanour contributed greatly to calm her mind.",
+ "contrast": " But on the day that was to fulfil my wishes and my destiny she was melancholy, and a presentiment of evil pervaded her; and perhaps also she thought of the dreadful secret which I had promised to reveal to her on the following day.",
+ "previous": 0.5492824912071228,
+ "link": 243,
+ "similarity": 0.7203,
+ "note": "邻段对照，线索「But」。跨章 243，共词 perhaps, happy, elizabeth。",
+ "ask": "结合「melancholy」，动机来自自述还是旁观推断？",
+ "interpretation": "伊丽莎白表面看似愉悦，而我的平静举止在很大程度上安抚了她。这一描述表明，我的情绪状态直接影响了她的心理状态，暗示我刻意维持冷静以稳定她的情绪。但后文转折指出，当天她情绪低落，预感不祥，说明我的“平静”未能持续或已失效。原文未解释为何我的平静在关键时刻失效，也未说明她是否因其他因素（如秘密）而忧郁。",
+ "anchor": "Elizabeth seemed happy; my tranquil demeanour contributed greatly to c",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 212,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "平静"
+ ]
+}

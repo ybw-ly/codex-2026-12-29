@@ -1,0 +1,21 @@
+{
+  "domain": "10_素材管理器",
+  "project": "p37efc29978ac49e1",
+  "node": "nb4925acce22a4beb",
+  "rev": 4,
+  "trial": "解构室 · 10_素材管理器",
+  "card": "item:3b5aa8390b7823d7f3819035d17483d1",
+  "asset": "made:c20f062907fbc3c452d02496ecac4ffa",
+  "sha": "c1335038db6a278a60e7891eb142d28c5a00481f7b23b0801a1a7da407b5e3fb",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

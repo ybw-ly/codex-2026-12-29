@@ -1,0 +1,86 @@
+{
+ "id": 253,
+ "text": "She then related that, by the permission of Elizabeth, she had passed the evening of the night on which the murder had been committed at the house of an aunt at Chêne, a village situated at about a league from Geneva. On her return, at about nine o‘clock, she met a man, who asked her if she had seen anything of the child who was lost. She was alarmed by this account, and passed several hours in looking for him, when the gates of Geneva were shut, and she was forced to remain several hours of the night in a barn belonging to a cottage, being unwilling to call up the inhabitants, to whom she was well known. Most of the night she spent here watching; towards morning she believed that she slept for a few minutes; some steps disturbed her, and she awoke. It was dawn, and she quitted her asylum, that she might again endeavour to find my brother. If she had gone near the spot where his body lay, it was without her knowledge. That she had been bewildered when questioned by the market-woman was not surprising, since she had passed a sleepless night, and the fate of poor William was yet uncertain. Concerning the picture she could give no account.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "7",
+   1154
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "account",
+  "barn",
+  "market",
+  "surprising"
+ ],
+ "spans": [
+  [
+   0,
+   217
+  ],
+  [
+   217,
+   336
+  ],
+  [
+   336,
+   581
+  ],
+  [
+   581,
+   612
+  ],
+  [
+   612,
+   759
+  ],
+  [
+   759,
+   851
+  ],
+  [
+   851,
+   931
+  ],
+  [
+   931,
+   1104
+  ],
+  [
+   1104,
+   1154
+  ]
+ ],
+ "center": [
+  931,
+  1104
+ ],
+ "quote": " That she had been bewildered when questioned by the market-woman was not surprising, since she had passed a sleepless night, and the fate of poor William was yet uncertain.",
+ "contrast": " On her return, at about nine o‘clock, she met a man, who asked her if she had seen anything of the child who was lost.",
+ "previous": 0.5304164886474609,
+ "link": 205,
+ "similarity": 0.7873,
+ "note": "邻段对照，线索「if」。跨章 205，共词 picture, evening, gone, william。",
+ "ask": "结合「account」，行动改变了谁的处境？",
+ "interpretation": "她因彻夜未眠而神志恍惚，面对市场妇人询问时反应迟钝，这与她此前在谷仓中守夜、身心俱疲的状态直接相关。原文明示她“相信自己仅睡了几分钟”，随后被脚步惊醒，说明其精神状态极不稳定。但未解释为何市场妇人会问她关于威廉的事，也未说明她为何在迷糊中无法准确回应。这一细节虽合理，但未解决她为何被问及此事，以及她是否曾接触过尸体。",
+ "anchor": "That she had been bewildered when questioned by the market-woman was n",
+ "offset": 932,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 367,
+  "total_tokens": 483,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "相信自己仅睡了几分钟"
+ ]
+}

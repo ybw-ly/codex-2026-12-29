@@ -1,0 +1,60 @@
+{
+ "id": 1959,
+ "text": "“Very nearly, sir; for one foot of iceberg above the sea there are three below it. If these ice mountains are not more than 300 feet above the surface, they are not more than 900 beneath. And what are 900 feet to the Nautilus?”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "24",
+   227
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "above",
+  "feet",
+  "foot",
+  "mountains"
+ ],
+ "spans": [
+  [
+   0,
+   82
+  ],
+  [
+   82,
+   187
+  ],
+  [
+   187,
+   227
+  ]
+ ],
+ "center": [
+  0,
+  82
+ ],
+ "quote": "“Very nearly, sir; for one foot of iceberg above the sea there are three below it.",
+ "contrast": " If these ice mountains are not more than 300 feet above the surface, they are not more than 900 beneath.",
+ "previous": 0.7047564387321472,
+ "link": 1853,
+ "similarity": 0.6506,
+ "note": "延续上段，线索「If」。跨章 1853，共词 above, mountains, three, surface。",
+ "ask": "结合「above」，观察者看不到什么？",
+ "interpretation": "该短语说明冰山露出海面部分与水下部分的比例关系，即海面以上一英尺对应水下三英尺。此比例用于推算冰山总高度，若海面以上不超过300英尺，则水下可达900英尺。但未说明为何该比例恒定，也未解释冰山结构是否均匀，这在现实中可能受冰层密度与形态影响，原文未对此提出质疑或补充。",
+ "anchor": "“Very nearly, sir; for one foot of iceberg above the sea there are thr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 179,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

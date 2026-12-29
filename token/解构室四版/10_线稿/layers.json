@@ -1,0 +1,34 @@
+{
+  "mode": "line",
+  "note": "单张线稿。按纸色和人工框区拆分，另拟合可编辑 SVG 直线。曲线、标注、尺寸约束不在 SVG 中。",
+  "width": 1197,
+  "height": 1600,
+  "changed": 22483,
+  "source": "5e6e02f4388846894d64018e312907e14040f69f717ad00c569fc1148f9f6d04",
+  "layers": [
+    {
+      "name": "纸面",
+      "file": "layer_0.png",
+      "pixels": 1915200,
+      "sha": "044eef4519f3377ee7b5f3f25746f53947d2b7c8ba1311bb39f9ad1d6e535c49"
+    },
+    {
+      "name": "其余线条与尺寸",
+      "file": "layer_1.png",
+      "pixels": 79301,
+      "sha": "2205ab1c165c2e97beb49d81fe39a9a5c60fa2decf4a1fb4f573b92c260ad505"
+    },
+    {
+      "name": "清洗区",
+      "file": "layer_2.png",
+      "pixels": 19265,
+      "sha": "05a7c27ed682d399ac0e2daf0922f94d32721db71d7bbb8fdb3f93fa8659dc59"
+    },
+    {
+      "name": "灶台",
+      "file": "layer_3.png",
+      "pixels": 15113,
+      "sha": "2c6cb79575e67d77096402741bde03282cf7871858e5634ffdd6d6fc70a68b02"
+    }
+  ]
+}

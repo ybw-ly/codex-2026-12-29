@@ -1,0 +1,58 @@
+{
+ "id": 1390,
+ "text": "“And once at the Cape of Good Hope?” asked the Canadian, with peculiar emphasis.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "13",
+   80
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "emphasis",
+  "hope",
+  "peculiar",
+  "cape"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   80
+  ]
+ ],
+ "center": [
+  0,
+  36
+ ],
+ "quote": "“And once at the Cape of Good Hope?”",
+ "contrast": " asked the Canadian, with peculiar emphasis.",
+ "previous": 0.46828150749206543,
+ "link": 1555,
+ "similarity": 0.7616,
+ "note": "邻段对照。跨章 1555，共词 hope, canadian。",
+ "ask": "结合「emphasis」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是加拿大人提出的一个具体疑问，带有特别强调语气，暗示其对“好望角”这一地理节点的特殊关注。此问句承接前文可能涉及的航行或历史事件，意在确认某人是否曾抵达该地。其强调语气表明该地点在对话中具有关键意义，但原文未说明为何如此重要，也未解释该地点与当前讨论主题的直接关联，因此读者无法判断其背后动机或上下文逻辑。",
+ "anchor": "“And once at the Cape of Good Hope?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 126,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "好望角"
+ ]
+}

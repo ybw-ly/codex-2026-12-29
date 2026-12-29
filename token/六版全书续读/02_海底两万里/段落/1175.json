@@ -1,0 +1,52 @@
+{
+ "id": 1175,
+ "text": "Captain Nemo conducted me to the poop of the Nautilus, and took me into a cabin situated near the sailors’ quarters.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "23",
+   116
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "quarters",
+  "conducted",
+  "poop",
+  "situated"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "Captain Nemo conducted me to the poop of the Nautilus, and took me into a cabin situated near the sailors’ quarters.",
+ "contrast": "",
+ "previous": 0.4586852490901947,
+ "link": 1314,
+ "similarity": 0.8118,
+ "note": "邻段对照。跨章 1314，共词 nemo。",
+ "ask": "结合「quarters」，动机来自自述还是旁观推断？",
+ "interpretation": "“Captain Nemo conducted me to the poop of the Nautilus”表明Nemo亲自引导主角前往潜艇尾部甲板，此动作体现其掌控力与对访客的安排。后接“took me into a cabin”说明他进一步带主角进入靠近水手区的舱室，暗示该处非核心区域，可能为过渡或观察空间。未说明为何选择此位置，也未解释“conducted”是否含礼节或强制意味，动机尚不明确。",
+ "anchor": "Captain Nemo conducted me to the poop of the Nautilus, and took me int",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 143,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

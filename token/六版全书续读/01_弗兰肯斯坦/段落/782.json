@@ -1,0 +1,84 @@
+{
+ "id": 782,
+ "text": "I was at first touched by the expressions of his misery; yet, when I called to mind what Frankenstein had said of his powers of eloquence and persuasion, and when I again cast my eyes on the lifeless form of my friend, indignation was rekindled within me. “Wretch!” I said, “it is well that you come here to whine over the desolation that you have made. You throw a torch into a pile of buildings; and when they are consumed you sit among the ruins and lament the fall. Hypocritical fiend! if he whom you mourn still lived, still would he be the object, again would he become the prey, of your accursed vengeance. It is not pity that you feel; you lament only because the victim of your malignity is withdrawn from your power.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "78",
+   726
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "lament",
+  "persuasion",
+  "expressions",
+  "ruins"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   255
+  ],
+  [
+   255,
+   265
+  ],
+  [
+   265,
+   353
+  ],
+  [
+   353,
+   469
+  ],
+  [
+   469,
+   489
+  ],
+  [
+   489,
+   613
+  ],
+  [
+   613,
+   726
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I was at first touched by the expressions of his misery; yet, when I called to mind what Frankenstein had said of his powers of eloquence and persuasion, and when I again cast my eyes on the lifeless form of my friend, indignation was rekindled ",
+ "contrast": " It is not pity that you feel; you lament only because the victim of your malignity is withdrawn from your power.",
+ "previous": 0.789246141910553,
+ "link": 482,
+ "similarity": 0.831,
+ "note": "延续上段，线索「yet」。跨章 482，共词 pity, because, fiend。",
+ "ask": "结合「lament」，答复改变了先前哪项要求？",
+ "interpretation": "作者起初被对方的悲痛所触动，但随即因回忆弗兰肯斯坦曾夸耀的口才与说服力，以及眼前朋友已成死尸的事实，愤怒重新燃起。此处“touched”与“yet”形成转折，揭示情感从同情转向谴责，暗示作者对“怜悯”的质疑。但为何作者仅凭“口才”与“尸体”就断定对方虚伪？原文未解释其判断依据，仅明示情绪转变，未说明逻辑链条。",
+ "anchor": "I was at first touched by the expressions of his misery; yet, when I c",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 285,
+  "total_tokens": 394,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怜悯",
+  "口才",
+  "尸体"
+ ]
+}

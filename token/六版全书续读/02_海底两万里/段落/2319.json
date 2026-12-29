@@ -1,0 +1,130 @@
+{
+ "id": 2319,
+ "text": "A whole flood of light burst upon my mind. Doubtless they knew now how to believe the stories of the pretended monster. No doubt, on board the Abraham Lincoln, when the Canadian struck it with the harpoon, Commander Farragut had recognized in the supposed narwhal a submarine vessel, more dangerous than a supernatural cetacean. Yes, it must have been so; and on every sea they were now seeking this engine of destruction. Terrible indeed if, as we supposed, Captain Nemo employed the Nautilus in works of vengeance! On the night when we were imprisoned in that cell, in the midst of the Indian Ocean, had he not attacked some vessel? The man buried in the coral cemetery, had he not been a victim to the shock caused by the Nautilus? Yes, I repeat it, it must be so. One part of the mysterious existence of Captain Nemo had been unveiled; and, if his identity had not been recognized, at least, the nations united against him were no longer hunting a chimerical creature, but a man who had vowed a deadly hatred against them. All the formidable past rose before me. Instead of meeting friends on board the approaching ship, we could only expect pitiless enemies. But the shot rattled about us. Some of them struck the sea and ricochetted, losing themselves in the distance. But none touched the Nautilus. The vessel was not more than three miles from us. In spite of the serious cannonade, Captain Nemo did not appear on the platform; but, if one of the conical projectiles had struck the shell of the Nautilus, it would have been fatal. The Canadian then said, “Sir, we must do all we can to get out of this dilemma. Let us signal them. They will then, perhaps, understand that we are honest folks.”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "22",
+   1701
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "supposed",
+  "struck",
+  "recognized",
+  "cannonade"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ],
+  [
+   42,
+   119
+  ],
+  [
+   119,
+   328
+  ],
+  [
+   328,
+   422
+  ],
+  [
+   422,
+   516
+  ],
+  [
+   516,
+   634
+  ],
+  [
+   634,
+   734
+  ],
+  [
+   734,
+   767
+  ],
+  [
+   767,
+   1012
+  ],
+  [
+   1012,
+   1026
+  ],
+  [
+   1026,
+   1066
+  ],
+  [
+   1066,
+   1163
+  ],
+  [
+   1163,
+   1194
+  ],
+  [
+   1194,
+   1274
+  ],
+  [
+   1274,
+   1305
+  ],
+  [
+   1305,
+   1355
+  ],
+  [
+   1355,
+   1538
+  ],
+  [
+   1538,
+   1618
+  ],
+  [
+   1618,
+   1638
+  ],
+  [
+   1638,
+   1701
+  ]
+ ],
+ "center": [
+  1355,
+  1538
+ ],
+ "quote": " In spite of the serious cannonade, Captain Nemo did not appear on the platform; but, if one of the conical projectiles had struck the shell of the Nautilus, it would have been fatal.",
+ "contrast": " Terrible indeed if, as we supposed, Captain Nemo employed the Nautilus in works of vengeance!",
+ "previous": 0.5072428584098816,
+ "link": 2355,
+ "similarity": 0.8268,
+ "note": "邻段对照，线索「if」。跨章 2355，共词 vengeance, destruction, board, canadian。",
+ "ask": "结合「supposed」，动机来自自述还是旁观推断？",
+ "interpretation": "尽管炮击激烈，尼莫船长未现身甲板，暗示其冷静掌控局势，或有意回避冲突。此行为与前文“他可能正从事复仇行动”形成张力——若其为复仇者，为何不主动示威？同时，炮弹未击中潜艇，说明其防御严密，但未回应信号，暗示其不信任或漠视对方意图。未解决的问题：尼莫为何选择沉默？是战术考量，还是心理层面的冷漠？此点原文未予解释。",
+ "anchor": "In spite of the serious cannonade, Captain Nemo did not appear on the ",
+ "offset": 1356,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 493,
+  "total_tokens": 604,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他可能正从事复仇行动"
+ ]
+}

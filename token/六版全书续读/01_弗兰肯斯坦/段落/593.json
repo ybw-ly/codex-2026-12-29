@@ -1,0 +1,60 @@
+{
+ "id": 593,
+ "text": "Another woman confirmed the account of the fishermen having brought the body into her house; it was not cold. They put it into a bed, and rubbed it; and Daniel went to the town for an apothecary, but life was quite gone.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "7",
+   220
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "fishermen",
+  "daniel",
+  "rubbed",
+  "apothecary"
+ ],
+ "spans": [
+  [
+   0,
+   109
+  ],
+  [
+   109,
+   220
+  ]
+ ],
+ "center": [
+  0,
+  109
+ ],
+ "quote": "Another woman confirmed the account of the fishermen having brought the body into her house; it was not cold.",
+ "contrast": " They put it into a bed, and rubbed it; and Daniel went to the town for an apothecary, but life was quite gone.",
+ "previous": 0.6539758443832397,
+ "link": 52,
+ "similarity": 0.6721,
+ "note": "邻段对照，线索「but」。跨章 52，共词 body, brought, life。",
+ "ask": "结合「fishermen」，行动改变了谁的处境？",
+ "interpretation": "另一位女性证实了渔夫将尸体带入她家的说法，表明该事件有旁证支持，增强其可信度。此细节与后文“尸体未冷”“被擦拭”“丹尼尔寻药”等形成连贯叙事，暗示事件发生不久且有人为干预。但原文未说明该女性为何知晓细节，也未交代她与渔夫或丹尼尔的关系，其证词动机与可靠性仍存疑。",
+ "anchor": "Another woman confirmed the account of the fishermen having brought th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 162,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "尸体未冷",
+  "被擦拭",
+  "丹尼尔寻药"
+ ]
+}

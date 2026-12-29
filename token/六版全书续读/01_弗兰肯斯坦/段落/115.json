@@ -1,0 +1,68 @@
+{
+ "id": 115,
+ "text": "She indeed veiled her grief, and strove to act the comforter to us all. She looked steadily on life, and assumed its duties with courage and zeal. She devoted herself to those whom she had been taught to call her uncle and cousins. Never was she so enchanting as at this time when she recalled the sunshine of her smiles and spent them upon us. She forgot even her own regret in her endeavours to make us forget.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "6",
+   412
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "comforter",
+  "forgot",
+  "strove",
+  "enchanting"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ],
+  [
+   71,
+   146
+  ],
+  [
+   146,
+   231
+  ],
+  [
+   231,
+   344
+  ],
+  [
+   344,
+   412
+  ]
+ ],
+ "center": [
+  0,
+  71
+ ],
+ "quote": "She indeed veiled her grief, and strove to act the comforter to us all.",
+ "contrast": " Never was she so enchanting as at this time when she recalled the sunshine of her smiles and spent them upon us.",
+ "previous": 0.5350510478019714,
+ "link": 249,
+ "similarity": 0.7191,
+ "note": "邻段对照。跨章 249，共词 herself, courage。",
+ "ask": "结合「comforter」，动机来自自述还是旁观推断？",
+ "interpretation": "她确实掩饰了自己的悲伤，努力扮演安慰他人的角色。这一行为表明她主动压抑个人情绪，转而承担起抚慰他人的责任。她“veiled her grief”是明示的自我克制，“strove to act the comforter”则显示其主动选择角色转换。这种行为与后文“forgot even her own regret”形成递进，但原文未解释她为何如此刻意掩饰，也未说明她是否真正获得他人认同。",
+ "anchor": "She indeed veiled her grief, and strove to act the comforter to us all",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 209,
+  "total_tokens": 308,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

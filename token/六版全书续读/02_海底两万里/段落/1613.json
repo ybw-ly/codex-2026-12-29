@@ -1,0 +1,54 @@
+{
+ "id": 1613,
+ "text": "Two hours after, the same noise, the same going and coming was renewed; the boat was hoisted on board, replaced in its socket, and the Nautilus again plunged under the waves.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "82",
+   174
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "hoisted",
+  "socket",
+  "replaced",
+  "renewed"
+ ],
+ "spans": [
+  [
+   0,
+   174
+  ]
+ ],
+ "center": [
+  0,
+  174
+ ],
+ "quote": "Two hours after, the same noise, the same going and coming was renewed; the boat was hoisted on board, replaced in its socket, and the Nautilus again plunged under the waves.",
+ "contrast": "",
+ "previous": 0.7166837453842163,
+ "link": 2142,
+ "similarity": 0.7641,
+ "note": "延续上段。跨章 2142，共词 noise, board, nautilus。",
+ "ask": "结合「hoisted」，转变之前的必要条件是什么？",
+ "interpretation": "两小时后，相同的声音与上下移动的动作再次出现，表明潜艇重复了此前的潜入与升出程序。这一重复暗示操作具有规律性，可能为例行检查或任务准备。原文未说明为何需如此频繁重复，也未解释“相同声音”是否代表机械故障或正常运作，存在未解答的动机问题。",
+ "anchor": "Two hours after, the same noise, the same going and coming was renewed",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 74,
+  "prompt_tokens": 154,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "相同声音"
+ ]
+}

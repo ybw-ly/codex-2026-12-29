@@ -1,0 +1,53 @@
+{
+ "id": 2118,
+ "text": "“Yes; but what is to be done?”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "23",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "done"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“Yes; but what is to be done?”",
+ "contrast": "",
+ "previous": 0.3745293617248535,
+ "link": 221,
+ "similarity": 0.6687,
+ "note": "与上段关联较弱，线索「but」。跨章 221，向量相近，未命中共词。",
+ "ask": "结合「done」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是对话中一个转折性提问，承接前文“是的”这一肯定回应，随即抛出行动导向的疑问，暗示前文虽认可某种事实或立场，但尚未解决实际执行问题。它强调“行动必要性”，常用于批判性或务实语境中，凸显问题未被解决。原文未明确说明“该做什么”，仅提出疑问，留下决策空白。",
+ "anchor": "“Yes; but what is to be done?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 119,
+  "total_tokens": 206,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "是的",
+  "行动必要性",
+  "该做什么"
+ ]
+}

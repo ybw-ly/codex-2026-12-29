@@ -1,0 +1,60 @@
+{
+ "id": 274,
+ "text": "I could not answer. “No, Justine,” said Elizabeth; “he is more convinced of your innocence than I was; for even when he heard that you had confessed, he did not credit it.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "28",
+   172
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "confessed",
+  "credit",
+  "convinced",
+  "innocence"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   172
+  ]
+ ],
+ "center": [
+  19,
+  172
+ ],
+ "quote": " “No, Justine,” said Elizabeth; “he is more convinced of your innocence than I was; for even when he heard that you had confessed, he did not credit it.”",
+ "contrast": "I could not answer.",
+ "previous": 0.6125490665435791,
+ "link": 237,
+ "similarity": 0.7448,
+ "note": "邻段对照。跨章 237，共词 justine。",
+ "ask": "结合「confessed」，答复改变了先前哪项要求？",
+ "interpretation": "伊丽莎白反驳了“我无法回答”的沉默，明确指出“不，朱西特”，并强调那位男士比她更确信朱西特的清白。她指出，即使听到朱西特“认罪”，他仍不信。这表明他的判断基于独立认知，而非他人证词。但原文未说明他为何如此坚定，也未交代他是否曾与朱西特直接对话，这些细节尚待补充。",
+ "anchor": "“No, Justine,” said Elizabeth; “he is more convinced of your innocence",
+ "offset": 20,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 158,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我无法回答",
+  "不，朱西特",
+  "认罪"
+ ]
+}

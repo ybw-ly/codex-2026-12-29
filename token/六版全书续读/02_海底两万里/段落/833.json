@@ -1,0 +1,55 @@
+{
+ "id": 833,
+ "text": "Just then Captain Nemo asked me what I knew about the wreck of La Perouse.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "26",
+   74
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "wreck",
+  "perouse",
+  "knew",
+  "just"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "Just then Captain Nemo asked me what I knew about the wreck of La Perouse.",
+ "contrast": "",
+ "previous": 0.525952935218811,
+ "link": 2294,
+ "similarity": 0.7223,
+ "note": "邻段对照。跨章 2294，共词 knew, nemo。",
+ "ask": "结合「wreck」，答复改变了先前哪项要求？",
+ "interpretation": "此时尼莫船长突然询问我对“拉佩鲁兹号”沉船的了解。这一提问打断了先前的叙述，暗示他有意测试或引导我提供信息。该短语“Just then”强调时机的突兀性，表明此问非预设情节，而是现场触发。但未说明尼莫为何此刻提出此问题，也未交代“拉佩鲁兹号”与他个人或潜艇任务的关联，这仍是未解之谜。",
+ "anchor": "Just then Captain Nemo asked me what I knew about the wreck of La Pero",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 134,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "拉佩鲁兹号",
+  "拉佩鲁兹号"
+ ]
+}

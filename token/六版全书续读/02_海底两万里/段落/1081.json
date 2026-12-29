@@ -1,0 +1,58 @@
+{
+ "id": 1081,
+ "text": "I worked in my room till noon, without having seen Captain Nemo, even for an instant. On board no preparations for departure were visible.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "83",
+   138
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "preparations",
+  "visible",
+  "worked",
+  "departure"
+ ],
+ "spans": [
+  [
+   0,
+   85
+  ],
+  [
+   85,
+   138
+  ]
+ ],
+ "center": [
+  0,
+  85
+ ],
+ "quote": "I worked in my room till noon, without having seen Captain Nemo, even for an instant.",
+ "contrast": " On board no preparations for departure were visible.",
+ "previous": 0.6524049043655396,
+ "link": 2341,
+ "similarity": 0.7755,
+ "note": "邻段对照。跨章 2341，共词 board, nemo。",
+ "ask": "结合「preparations」，行动改变了谁的处境？",
+ "interpretation": "作者在房间工作至中午，期间未与尼莫船长有任何接触，连一瞬未见。此句强调作者的孤立状态，暗示船长刻意回避或未参与船上事务。与后文“船上无离港准备”形成对照，暗示船长可能在隐瞒行程或故意拖延。未解决的问题：为何作者未见船长，却未察觉船长的缺席？是否因作者被刻意隔离？",
+ "anchor": "I worked in my room till noon, without having seen Captain Nemo, even ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 146,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船上无离港准备"
+ ]
+}

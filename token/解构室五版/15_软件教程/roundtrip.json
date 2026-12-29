@@ -1,0 +1,21 @@
+{
+  "domain": "15_软件教程",
+  "project": "pf72a422b976c4195",
+  "node": "n7a19ccf6de5b471c",
+  "rev": 4,
+  "trial": "解构室 · 15_软件教程",
+  "card": "item:a184608be856af00fa82fe2d34be3d31",
+  "asset": "made:e35215a953a3294d8fd7ebb1bd394ba7",
+  "sha": "d155bd14ff63c3cb75afe785fcb02a4c58ffab2c0a9af2ad85b0836c01a412f2",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

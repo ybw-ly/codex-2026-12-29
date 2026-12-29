@@ -1,0 +1,56 @@
+{
+ "id": 469,
+ "text": "“ ‘Frankenstein! you belong then to my enemy—to him towards whom I have sworn eternal revenge; you shall be my first victim.’",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "31",
+   125
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "sworn",
+  "belong",
+  "eternal",
+  "victim"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   125
+  ]
+ ],
+ "center": [
+  16,
+  125
+ ],
+ "quote": " you belong then to my enemy—to him towards whom I have sworn eternal revenge; you shall be my first victim.’",
+ "contrast": "“ ‘Frankenstein!",
+ "previous": 0.7545252442359924,
+ "link": 778,
+ "similarity": 0.7546,
+ "note": "延续上段。跨章 778，共词 victim, frankenstein。",
+ "ask": "结合「sworn」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示弗兰肯斯坦是说话者敌人的财产，且说话者已向该敌人宣誓复仇。短语“to him towards whom I have sworn eternal revenge”明确指向复仇对象，与“you belong then to my enemy”构成因果逻辑：因敌人的存在，弗兰肯斯坦成为其目标。未解决的问题是：说话者为何将复仇对象与弗兰肯斯坦的归属直接绑定？是否暗示复仇对象曾制造或操控弗兰肯斯坦？",
+ "anchor": "you belong then to my enemy—to him towards whom I have sworn eternal r",
+ "offset": 17,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 144,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

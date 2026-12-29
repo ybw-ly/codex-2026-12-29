@@ -1,0 +1,67 @@
+{
+ "id": 2053,
+ "text": "“From a caprice of nature, not from the ignorance of man. Not a mistake has been made in the working. But we cannot prevent equilibrium from producing its effects. We may brave human laws, but we cannot resist natural ones.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "23",
+   224
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "cannot",
+  "mistake",
+  "caprice",
+  "effects"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   101
+  ],
+  [
+   101,
+   163
+  ],
+  [
+   163,
+   224
+  ]
+ ],
+ "center": [
+  163,
+  224
+ ],
+ "quote": " We may brave human laws, but we cannot resist natural ones.”",
+ "contrast": " But we cannot prevent equilibrium from producing its effects.",
+ "previous": 0.3296728730201721,
+ "link": 2123,
+ "similarity": 0.6434,
+ "note": "与上段关联较弱，线索「But」。跨章 2123，共词 nature。",
+ "ask": "结合「cannot」，转变之前的必要条件是什么？",
+ "interpretation": "该句强调人类可挑战社会规则，却无法对抗自然法则。前文指出自然的“任性”与人类无过失，暗示自然力量自主运行，而人类行为仅能影响结果，不能逆转自然规律。此句强化了自然法则的绝对性与不可违抗性，与前文“均衡必然生效”形成逻辑闭环。未解决的问题：为何自然法则如此不可违抗？是否所有自然现象都具同等不可控性？",
+ "anchor": "We may brave human laws, but we cannot resist natural ones.”",
+ "offset": 164,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 161,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "任性",
+  "均衡必然生效"
+ ]
+}

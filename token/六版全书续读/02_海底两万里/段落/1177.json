@@ -1,0 +1,78 @@
+{
+ "id": 1177,
+ "text": "I leaned over him. He was not only ill, he was wounded. His head, swathed in bandages covered with blood, lay on a pillow. I undid the bandages, and the wounded man looked at me with his large eyes and gave no sign of pain as I did it. It was a horrible wound. The skull, shattered by some deadly weapon, left the brain exposed, which was much injured. Clots of blood had formed in the bruised and broken mass, in color like the dregs of wine.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "25",
+   443
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "bandages",
+  "wounded",
+  "blood",
+  "pain"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   55
+  ],
+  [
+   55,
+   122
+  ],
+  [
+   122,
+   235
+  ],
+  [
+   235,
+   260
+  ],
+  [
+   260,
+   352
+  ],
+  [
+   352,
+   443
+  ]
+ ],
+ "center": [
+  55,
+  122
+ ],
+ "quote": " His head, swathed in bandages covered with blood, lay on a pillow.",
+ "contrast": " It was a horrible wound.",
+ "previous": 0.5060601234436035,
+ "link": 2397,
+ "similarity": 0.699,
+ "note": "邻段对照。跨章 2397，共词 head。",
+ "ask": "结合「bandages」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示伤者头部被血迹斑斑的绷带包裹，枕于枕头上，暗示其伤势严重且已接受初步处理。此描写与后文“颅骨破碎、脑组织外露”形成因果关联，说明伤者已无法动弹，仅靠被动观察。但原文未解释为何伤者未因头部暴露而昏迷或失血过多，也未说明绷带为何未被及时更换，这构成未解细节。",
+ "anchor": "His head, swathed in bandages covered with blood, lay on a pillow.",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 226,
+  "total_tokens": 327,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "颅骨破碎、脑组织外露"
+ ]
+}

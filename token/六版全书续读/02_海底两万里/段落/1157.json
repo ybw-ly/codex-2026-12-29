@@ -1,0 +1,62 @@
+{
+ "id": 1157,
+ "text": "Ned Land and Conseil waited there for me. I questioned them; they knew nothing. Lost in a heavy sleep in which they had been totally unconscious, they had been astonished at finding themselves in their cabin.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "5",
+   208
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "totally",
+  "unconscious",
+  "questioned",
+  "finding"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   79
+  ],
+  [
+   79,
+   208
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "Ned Land and Conseil waited there for me.",
+ "contrast": " Lost in a heavy sleep in which they had been totally unconscious, they had been astonished at finding themselves in their cabin.",
+ "previous": 0.5099489688873291,
+ "link": 1826,
+ "similarity": 0.7566,
+ "note": "邻段对照。跨章 1826，共词 finding, astonished, cabin, land。",
+ "ask": "结合「totally」，答复改变了先前哪项要求？",
+ "interpretation": "Ned Land 和 Conseil 在那里等我，表明他们主动守候，暗示此前可能有任务或约定。此句明示两人位置与状态，与后文“他们一无所知”形成对比——他们虽在场却无记忆，凸显事件突兀性。未解问题：为何他们选择在此处等待？是否因预知我归来？或仅属巧合？",
+ "anchor": "Ned Land and Conseil waited there for me.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 154,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们一无所知"
+ ]
+}

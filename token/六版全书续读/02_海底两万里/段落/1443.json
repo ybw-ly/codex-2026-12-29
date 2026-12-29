@@ -1,0 +1,56 @@
+{
+ "id": 1443,
+ "text": "“Yes, honor to the great citizen!” I replied, surprised by the manner in which Captain Nemo had just spoken.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "66",
+   108
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "manner",
+  "citizen",
+  "spoken",
+  "surprised"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   108
+  ]
+ ],
+ "center": [
+  34,
+  108
+ ],
+ "quote": " I replied, surprised by the manner in which Captain Nemo had just spoken.",
+ "contrast": "“Yes, honor to the great citizen!”",
+ "previous": 0.6526228785514832,
+ "link": 785,
+ "similarity": 0.7623,
+ "note": "邻段对照。跨章 785，共词 nemo。",
+ "ask": "结合「manner」，答复改变了先前哪项要求？",
+ "interpretation": "我回应时感到惊讶，因尼莫船长方才的措辞方式。此句明示“我”的情绪反应，且“manner in which”强调尼莫话语的语气或风格异常，暗示其言辞与预期不符。该惊讶源于尼莫的正式或庄重措辞，与前文情境形成反差。但原文未说明“我”为何预期尼莫会如此说话，亦未解释尼莫为何突然如此表达。",
+ "anchor": "I replied, surprised by the manner in which Captain Nemo had just spok",
+ "offset": 35,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 140,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

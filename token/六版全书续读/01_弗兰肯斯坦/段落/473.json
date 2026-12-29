@@ -1,0 +1,58 @@
+{
+ "id": 473,
+ "text": "“Can you wonder that such thoughts transported me with rage? I only wonder that at that moment, instead of venting my sensations in exclamations and agony, I did not rush among mankind and perish in the attempt to destroy them.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "35",
+   227
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "wonder",
+  "exclamations",
+  "rush",
+  "transported"
+ ],
+ "spans": [
+  [
+   0,
+   60
+  ],
+  [
+   60,
+   227
+  ]
+ ],
+ "center": [
+  60,
+  227
+ ],
+ "quote": " I only wonder that at that moment, instead of venting my sensations in exclamations and agony, I did not rush among mankind and perish in the attempt to destroy them.",
+ "contrast": "“Can you wonder that such thoughts transported me with rage?",
+ "previous": 0.5071840286254883,
+ "link": 567,
+ "similarity": 0.705,
+ "note": "邻段对照，线索「instead」。跨章 567，共词 rage。",
+ "ask": "结合「wonder」，动机来自自述还是旁观推断？",
+ "interpretation": "作者反思自己当时未以激烈言辞或行动宣泄愤怒，而是压抑情绪。此句强调“仅感到遗憾”，暗示其本可采取极端行为。短语“venting my sensations in”与“exclamations and agony”构成对比，凸显其克制的异常性。未解问题：为何作者选择压抑而非行动？是否因理性克制或恐惧后果？",
+ "anchor": "I only wonder that at that moment, instead of venting my sensations in",
+ "offset": 61,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 163,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "仅感到遗憾"
+ ]
+}

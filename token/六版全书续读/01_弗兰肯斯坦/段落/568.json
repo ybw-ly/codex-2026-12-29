@@ -1,0 +1,70 @@
+{
+ "id": 568,
+ "text": "The night passed away, and the sun rose from the ocean; my feelings became calmer, if it may be called calmness, when the violence of rage sinks into the depths of despair. I left the house, the horrid scene of the last night’s contention, and walked on the beach of the sea, which I almost regarded as an insuperable barrier between me and my fellow-creatures; nay, a wish that such should prove the fact stole across me. I desired that I might pass my life on that barren rock, wearily, it is true, but uninterrupted by any sudden shock of misery. If I returned, it was to be sacrificed, or to see those whom I most loved die under the grasp of a daemon whom I had myself created.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "20",
+   682
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "calmness",
+  "sinks",
+  "sacrificed",
+  "calmer"
+ ],
+ "spans": [
+  [
+   0,
+   172
+  ],
+  [
+   172,
+   417
+  ],
+  [
+   417,
+   422
+  ],
+  [
+   422,
+   549
+  ],
+  [
+   549,
+   682
+  ]
+ ],
+ "center": [
+  0,
+  172
+ ],
+ "quote": "The night passed away, and the sun rose from the ocean; my feelings became calmer, if it may be called calmness, when the violence of rage sinks into the depths of despair.",
+ "contrast": " If I returned, it was to be sacrificed, or to see those whom I most loved die under the grasp of a daemon whom I had myself created.",
+ "previous": 0.782576322555542,
+ "link": 226,
+ "similarity": 0.8117,
+ "note": "延续上段，线索「if」。跨章 226，共词 night, despair。",
+ "ask": "结合「calmness」，动机来自自述还是旁观推断？",
+ "interpretation": "夜幕消逝，日出海面，我的情绪趋于平静——若可称之为平静，那是暴怒沉入绝望深渊后的余烬。此句以自然景象为引，暗示内心从激烈冲突中抽离，但“平静”实为虚饰，因后文即揭露其仍深陷绝望。日出象征时间流转与旧日争执的终结，却未改变主角对人类社会的疏离感。未解之问：为何自然之变竟无法抚平其精神创伤？",
+ "anchor": "The night passed away, and the sun rose from the ocean; my feelings be",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 274,
+  "total_tokens": 385,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "平静"
+ ]
+}

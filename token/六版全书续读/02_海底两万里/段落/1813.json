@@ -1,0 +1,88 @@
+{
+ "id": 1813,
+ "text": "I stood on the platform and waited. The darkness was so complete that I could not even see Captain Nemo; but looking to the zenith, exactly above my head, I seemed to catch an undecided gleam, a kind of twilight filling a circular hole. At this instant the lantern was lit, and its vividness dispelled the faint light. I closed my dazzled eyes for an instant, and then looked again. The Nautilus was stationary, floating near a mountain which formed a sort of quay. The lake then supporting it was a lake imprisoned by a circle of walls, measuring two miles in diameter and six in circumference. Its level (the manometer showed) could only be the same as the outside level, for there must necessarily be a communication between the lake and the sea. The high partitions, leaning forward on their base, grew into a vaulted roof bearing the shape of an immense funnel turned upside down, the height being about five or six hundred yards. At the summit was a circular orifice, by which I had caught the slight gleam of light, evidently daylight.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "16",
+   1042
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "lake",
+  "gleam",
+  "circular",
+  "level"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   236
+  ],
+  [
+   236,
+   318
+  ],
+  [
+   318,
+   382
+  ],
+  [
+   382,
+   465
+  ],
+  [
+   465,
+   595
+  ],
+  [
+   595,
+   749
+  ],
+  [
+   749,
+   935
+  ],
+  [
+   935,
+   1042
+  ]
+ ],
+ "center": [
+  35,
+  236
+ ],
+ "quote": " The darkness was so complete that I could not even see Captain Nemo; but looking to the zenith, exactly above my head, I seemed to catch an undecided gleam, a kind of twilight filling a circular hole.",
+ "contrast": "I stood on the platform and waited.",
+ "previous": 0.5921118259429932,
+ "link": 2022,
+ "similarity": 0.8475,
+ "note": "邻段对照，线索「but」。跨章 2022，共词 summit, height, immense, looked。",
+ "ask": "结合「lake」，观察者看不到什么？",
+ "interpretation": "黑暗程度极高，连船长尼摩都看不见，说明环境极度幽闭，视觉受限。此句与后文“我抬头看见微光”形成对比，暗示光源来自上方的圆形开口，而非人工照明。该细节为后续揭示“鹦鹉螺号”悬浮于封闭湖面、与外界海水连通埋下伏笔。但原文未解释为何黑暗中仍能“看见微光”，未说明该光是否为自然光或反射光。",
+ "anchor": "The darkness was so complete that I could not even see Captain Nemo; b",
+ "offset": 36,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 337,
+  "total_tokens": 439,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我抬头看见微光",
+  "鹦鹉螺号",
+  "看见微光"
+ ]
+}

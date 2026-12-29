@@ -1,0 +1,54 @@
+{
+ "id": 2255,
+ "text": "“To speak to you, captain.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "20",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "speak"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  27
+ ],
+ "quote": "“To speak to you, captain.”",
+ "contrast": "",
+ "previous": 0.6116237044334412,
+ "link": 466,
+ "similarity": 0.7762,
+ "note": "邻段对照。跨章 466，向量相近，未命中共词。",
+ "ask": "结合「speak」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接引语，表明说话者正向“船长”提出沟通请求，语态正式且具命令感，暗示说话者身份可能低于船长或处于汇报状态。其结构“to speak to you”强调“与你交谈”的目的性，而非闲聊，常用于紧急或正式场合。未说明说话者为何此刻开口，也未交代船长是否回应，故“沟通是否被接受”仍是未解问题。",
+ "anchor": "“To speak to you, captain.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 114,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长",
+  "to speak to you",
+  "与你交谈",
+  "沟通是否被接受"
+ ]
+}

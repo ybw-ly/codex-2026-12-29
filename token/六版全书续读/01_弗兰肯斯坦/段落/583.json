@@ -1,0 +1,66 @@
+{
+ "id": 583,
+ "text": "“Who is Mr. Kirwin? Why am I to give an account of myself? Is not this a free country?”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "35",
+   87
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "kirwin",
+  "give",
+  "account",
+  "free"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   19
+  ],
+  [
+   19,
+   58
+  ],
+  [
+   58,
+   87
+  ]
+ ],
+ "center": [
+  58,
+  87
+ ],
+ "quote": " Is not this a free country?”",
+ "contrast": " Why am I to give an account of myself?",
+ "previous": 0.5853883028030396,
+ "link": 435,
+ "similarity": 0.6818,
+ "note": "邻段对照，线索「Why」。跨章 435，向量相近，未命中共词。",
+ "ask": "结合「kirwin」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是角色对自身被要求交代身份的质疑，通过反问句式强调对自由权利的捍卫。它与前文“Who is Mr. Kirwin?”“Why am I to give an account of myself?”形成递进，将个人权利置于制度框架下审视。明示的是角色对自由的主张，但未说明其是否确信所在国家真正自由，也未解释“自由”在该语境中的具体边界。",
+ "anchor": "Is not this a free country?”",
+ "offset": 59,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 133,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自由"
+ ]
+}

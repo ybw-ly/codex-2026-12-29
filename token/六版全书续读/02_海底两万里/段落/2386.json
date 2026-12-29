@@ -1,0 +1,70 @@
+{
+ "id": 2386,
+ "text": "Suddenly a noise within was heard. Voices were answering each other loudly. What was the matter? Had they discovered our flight? I felt Ned Land slipping a dagger into my hand.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "34",
+   176
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "voices",
+  "loudly",
+  "slipping",
+  "answering"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   75
+  ],
+  [
+   75,
+   96
+  ],
+  [
+   96,
+   128
+  ],
+  [
+   128,
+   176
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "Suddenly a noise within was heard.",
+ "contrast": " Had they discovered our flight?",
+ "previous": 0.534330427646637,
+ "link": 2319,
+ "similarity": 0.7489,
+ "note": "邻段对照。跨章 2319，向量相近，未命中共词。",
+ "ask": "结合「voices」，答复改变了先前哪项要求？",
+ "interpretation": "突然听到内部传来声响，表明舱内已发生异常活动，暗示有人察觉或正在行动。此句为事件触发点，引出后续紧张反应，如声音来源不明引发主角疑虑，进而导致Ned Land准备武器。但原文未说明声响具体性质或来源，亦未解释为何“内部”会突然发声，此细节尚待澄清。",
+ "anchor": "Suddenly a noise within was heard.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 143,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "内部"
+ ]
+}

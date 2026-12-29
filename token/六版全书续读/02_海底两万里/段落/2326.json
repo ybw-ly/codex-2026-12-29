@@ -1,0 +1,49 @@
+{
+ "id": 2326,
+ "text": "“You will not do that?”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "29",
+   23
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "“You will not do that?”",
+ "contrast": "",
+ "previous": 0.43148306012153625,
+ "link": 2015,
+ "similarity": 0.6968,
+ "note": "邻段对照。跨章 2015，共词 will。",
+ "ask": "结合「will」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接引语，表达说话者对对方即将采取某种行为的强烈反对或惊讶。其语气带有质问与否定，暗示说话者认为对方的行为不可接受或出乎意料。短语结构为将来时否定疑问句，常用于阻止或质疑即将发生的动作。未说明说话者身份或对方具体行为，故无法判断语境中的权力关系或动机。未解决的问题：为何说话者如此强烈反对？是否涉及道德、利益或情感因素？",
+ "anchor": "“You will not do that?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 113,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

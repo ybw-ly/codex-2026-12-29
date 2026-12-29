@@ -1,0 +1,78 @@
+{
+ "id": 158,
+ "text": "This promise was made on the 2d of November. It had the effect of rallying the ship’s crew. The ocean was watched with renewed attention. Each one wished for a last glance in which to sum up his remembrance. Glasses were used with feverish activity. It was a grand defiance given to the giant narwhal, and he could scarcely fail to answer the summons and “appear”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "19",
+   363
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "feverish",
+  "defiance",
+  "glance",
+  "activity"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ],
+  [
+   44,
+   91
+  ],
+  [
+   91,
+   137
+  ],
+  [
+   137,
+   207
+  ],
+  [
+   207,
+   249
+  ],
+  [
+   249,
+   363
+  ]
+ ],
+ "center": [
+  91,
+  137
+ ],
+ "quote": " The ocean was watched with renewed attention.",
+ "contrast": "This promise was made on the 2d of November.",
+ "previous": 0.6930128335952759,
+ "link": 2345,
+ "similarity": 0.7579,
+ "note": "延续上段。跨章 2345，共词 ship。",
+ "ask": "结合「feverish」，行动改变了谁的处境？",
+ "interpretation": "船员们在十一月二日承诺的激励下，重新专注地观察海洋，渴望在最后时刻凝视大海以铭记过往。这种“重新关注”并非偶然，而是承诺激发的集体心理反应，与“酒杯频繁使用”“向独角鲸宣战”等行为共同构成仪式性准备。但原文未说明为何“重新关注”会引发“宣战”——是否因海洋异常？或仅心理暗示？此因果尚未明确。",
+ "anchor": "The ocean was watched with renewed attention.",
+ "offset": 92,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 189,
+  "total_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "重新关注",
+  "酒杯频繁使用",
+  "向独角鲸宣战",
+  "重新关注",
+  "宣战"
+ ]
+}

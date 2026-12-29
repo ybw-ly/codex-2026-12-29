@@ -1,0 +1,78 @@
+{
+ "id": 510,
+ "text": "A somewhat nervous conchyliologist would certainly have fainted before other more numerous cases, in which were classified the specimens of mollusks. It was a collection of inestimable value, which time fails me to describe minutely. Among these specimens, I will quote from memory only the elegant royal hammer-fish of the Indian Ocean, whose regular white spots stood out brightly on a red and brown ground, an imperial spondyle, bright colored, bristling with spines, a rare specimen in the European museums (I estimated its value at not less than £1,000); a common hammer-fish of the seas of New Holland, which is only procured with difficulty; exotic buccardia of Senegal; fragile white bivalve shells, which a breath might shatter like a soap-bubble; several varieties of the aspirgillum of Java, a kind of calcareous tube, edged with leafy folds, and much debated by amateurs; a whole series of trochi, some a greenish-yellow, found in the American seas, others a reddish-brown, natives of Australian waters; others from the Gulf of Mexico, remarkable for their imbricated shell; stellari found in the Southern Seas; and last, the rarest of all, the magnificent spur of New Zealand; and every description of delicate and fragile shells to which science has given appropriate names.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "100",
+   1288
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "hammer",
+  "fragile",
+  "value",
+  "brown"
+ ],
+ "spans": [
+  [
+   0,
+   149
+  ],
+  [
+   149,
+   233
+  ],
+  [
+   233,
+   478
+  ],
+  [
+   478,
+   723
+  ],
+  [
+   723,
+   968
+  ],
+  [
+   968,
+   1213
+  ],
+  [
+   1213,
+   1288
+  ]
+ ],
+ "center": [
+  0,
+  149
+ ],
+ "quote": "A somewhat nervous conchyliologist would certainly have fainted before other more numerous cases, in which were classified the specimens of mollusks.",
+ "contrast": " a reddish-brown, natives of Australian waters; others from the Gulf of Mexico, remarkable for their imbricated shell; stellari found in the Southern Seas; and last, the rarest of all, the magnificent spur of New Zealand; and every description o",
+ "previous": 0.7051177024841309,
+ "link": 873,
+ "similarity": 0.751,
+ "note": "延续上段。跨章 873，共词 specimens, others, found, fish。",
+ "ask": "结合「hammer」，观察者看不到什么？",
+ "interpretation": "该短语暗示，若一位对软体动物壳类稍显紧张的收藏家面对如此庞大且珍贵的标本群，恐怕会因震撼而晕厥。此句为夸张修辞，强调标本数量之多、价值之高，与后文列举的各具特色的贝壳形成对比。明示的是收藏之壮观，猜测的是作者借此暗示其个人对收藏的狂热或对自然之美的敬畏。未解决的问题：为何作者不直接描述收藏的震撼，而用“晕厥”这一极端反应？",
+ "anchor": "A somewhat nervous conchyliologist would certainly have fainted before",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 401,
+  "total_tokens": 518,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "晕厥"
+ ]
+}

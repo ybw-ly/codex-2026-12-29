@@ -1,0 +1,72 @@
+{
+ "id": 437,
+ "text": "“Yes, sir; it is this. It is possible that certain events, unforeseen, may oblige me to consign you to your cabins for some hours or some days, as the case may be. As I desire never to use violence, I expect from you, more than all the others, a passive obedience. In thus acting, I take all the responsibility: I acquit you entirely, for I make it an impossibility for you to see what ought not to be seen. Do you accept this condition?”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "27",
+   438
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "oblige",
+  "unforeseen",
+  "cabins",
+  "responsibility"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ],
+  [
+   22,
+   163
+  ],
+  [
+   163,
+   264
+  ],
+  [
+   264,
+   407
+  ],
+  [
+   407,
+   438
+  ]
+ ],
+ "center": [
+  264,
+  407
+ ],
+ "quote": " In thus acting, I take all the responsibility: I acquit you entirely, for I make it an impossibility for you to see what ought not to be seen.",
+ "contrast": " It is possible that certain events, unforeseen, may oblige me to consign you to your cabins for some hours or some days, as the case may be.",
+ "previous": 0.6508297324180603,
+ "link": 2275,
+ "similarity": 0.7336,
+ "note": "邻段对照。跨章 2275，向量相近，未命中共词。",
+ "ask": "结合「oblige」，转变之前的必要条件是什么？",
+ "interpretation": "该句表明说话者在采取行动时主动承担全部责任，同时声明对方完全免责。此短语与前文“我绝不使用暴力”及“你将被隔离”形成逻辑闭环：为避免暴力，他选择隔离措施，而隔离的后果由他一人承担，对方无须负责。明示责任归属，但未解释为何“完全免责”在法律或道德上成立，亦未说明若对方反抗是否仍适用此免责条款。",
+ "anchor": "In thus acting, I take all the responsibility: I acquit you entirely, ",
+ "offset": 265,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 223,
+  "total_tokens": 323,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我绝不使用暴力",
+  "你将被隔离",
+  "完全免责"
+ ]
+}

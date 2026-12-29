@@ -1,0 +1,60 @@
+{
+ "id": 51,
+ "text": "You may conceive my astonishment on hearing such a question addressed to me from a man on the brink of destruction, and to whom I should have supposed that my vessel would have been a resource which he would not have exchanged for the most precious wealth the earth can afford. I replied, however, that we were on a voyage of discovery towards the northern pole.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "56",
+   362
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "brink",
+  "precious",
+  "pole",
+  "resource"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   277
+  ],
+  [
+   277,
+   362
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "You may conceive my astonishment on hearing such a question addressed to me from a man on the brink of destruction, and to whom I should have supposed that my vessel would have been a resource which he would not have exchanged for the most preci",
+ "contrast": " I replied, however, that we were on a voyage of discovery towards the northern pole.",
+ "previous": 0.6022742390632629,
+ "link": 12,
+ "similarity": 0.732,
+ "note": "邻段对照，线索「however」。跨章 12，共词 pole, northern, voyage, discovery。",
+ "ask": "结合「brink」，答复改变了先前哪项要求？",
+ "interpretation": "听到此人从濒临毁灭的境地向我提出如此问题，我感到震惊——他本应视我的船只如救命稻草，而非舍弃。此句明示说话者对对方行为的意外与不解，暗示对方处境危急却仍关注无关紧要之事。未解之问：为何此人明知危险仍执着于提问？其动机是否另有隐情？",
+ "anchor": "You may conceive my astonishment on hearing such a question addressed ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 185,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

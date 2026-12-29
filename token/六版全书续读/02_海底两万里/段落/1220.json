@@ -1,0 +1,75 @@
+{
+ "id": 1220,
+ "text": "WE NOW COME TO the second part of our journey under the sea. The first ended with the moving scene in the coral cemetery, which left such a deep impression on my mind. Thus, in the midst of this great sea, Captain Nemo’s life was passing even to his grave, which he had prepared in one of its deepest abysses. There, not one of the ocean’s monsters could trouble the last sleep of the crew of the Nautilus, of those friends riveted to each other in death as in life. “Nor any man either,” had added the captain. Still the same fierce, implacable defiance toward human society!",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "3",
+   576
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "deepest",
+  "riveted",
+  "fierce",
+  "defiance"
+ ],
+ "spans": [
+  [
+   0,
+   60
+  ],
+  [
+   60,
+   167
+  ],
+  [
+   167,
+   309
+  ],
+  [
+   309,
+   466
+  ],
+  [
+   466,
+   511
+  ],
+  [
+   511,
+   576
+  ]
+ ],
+ "center": [
+  167,
+  309
+ ],
+ "quote": " Thus, in the midst of this great sea, Captain Nemo’s life was passing even to his grave, which he had prepared in one of its deepest abysses.",
+ "contrast": " The first ended with the moving scene in the coral cemetery, which left such a deep impression on my mind.",
+ "previous": 0.4580601453781128,
+ "link": 864,
+ "similarity": 0.7825,
+ "note": "邻段对照。跨章 864，共词 death, grave, coral, last。",
+ "ask": "结合「deepest」，动机来自自述还是旁观推断？",
+ "interpretation": "“Thus, in the midst of this great sea, Captain Nemo’s life was passing” 描述了尼莫船长在深海中走向生命终点的场景，呼应前文珊瑚墓地的悲壮氛围。此句强调其生命在自然浩瀚中终结，与“他已在深渊中为自己准备坟墓”形成空间与时间上的统一。明示其孤独与决绝，但未解释为何选择此地，亦未说明“生命流逝”是否包含主动或被动意味，是作者未解的细节。",
+ "anchor": "Thus, in the midst of this great sea, Captain Nemo’s life was passing ",
+ "offset": 168,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 249,
+  "total_tokens": 364,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他已在深渊中为自己准备坟墓",
+  "生命流逝"
+ ]
+}

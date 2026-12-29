@@ -1,0 +1,57 @@
+{
+ "id": 808,
+ "text": "However, the Nautilus, turning, went round the submerged vessel, and in one instant I read on the stern—The Florida, Sunder-land.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "33",
+   129
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "florida",
+  "sunder",
+  "read",
+  "submerged"
+ ],
+ "spans": [
+  [
+   0,
+   129
+  ]
+ ],
+ "center": [
+  0,
+  129
+ ],
+ "quote": "However, the Nautilus, turning, went round the submerged vessel, and in one instant I read on the stern—The Florida, Sunder-land.",
+ "contrast": "",
+ "previous": 0.49802300333976746,
+ "link": 1466,
+ "similarity": 0.6985,
+ "note": "邻段对照，线索「However」。跨章 1466，共词 nautilus。",
+ "ask": "结合「florida」，转变之前的必要条件是什么？",
+ "interpretation": "“然而，鹦鹉螺号转向，绕过那艘潜行的船只，瞬间我便看清船尾——‘佛罗里达号，桑德兰’。”此句描述主角在鹦鹉螺号绕行时，迅速辨认出敌舰标识。动作“转向”“绕过”“瞬间看清”暗示视觉与机动的同步性，凸显观察的突然性与准确性。未解问题：为何主角能如此迅速识别船尾标识？是否因距离近或标识醒目？",
+ "anchor": "However, the Nautilus, turning, went round the submerged vessel, and i",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 147,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "然而，鹦鹉螺号转向，绕过那艘潜行的船只，瞬间我便看清船尾——‘佛罗里达号，桑德兰",
+  "转向",
+  "绕过",
+  "瞬间看清"
+ ]
+}

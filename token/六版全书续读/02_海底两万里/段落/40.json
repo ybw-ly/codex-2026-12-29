@@ -1,0 +1,68 @@
+{
+ "id": 40,
+ "text": "“Indeed the narwhal is armed with a sort of ivory sword, a halberd, according to the expression of certain naturalists. The principal tusk has the hardness of steel. Some of these tusks have been found buried in the bodies of whales, which the unicorn always attacks with success. Others have been drawn out, not without trouble, from the bottoms of ships, which they had pierced through and through, as a gimlet pierces a barrel. The Museum of the Faculty of Medicine of Paris possesses one of these defensive weapons, two yards and a quarter in length, and fifteen inches in diameter at the base.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "16",
+   598
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "ivory",
+  "medicine",
+  "defensive",
+  "halberd"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   165
+  ],
+  [
+   165,
+   280
+  ],
+  [
+   280,
+   430
+  ],
+  [
+   430,
+   598
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "“Indeed the narwhal is armed with a sort of ivory sword, a halberd, according to the expression of certain naturalists.",
+ "contrast": " The principal tusk has the hardness of steel.",
+ "previous": 0.6919936537742615,
+ "link": 1929,
+ "similarity": 0.6718,
+ "note": "延续上段。跨章 1929，共词 tusks, bodies, armed, inches。",
+ "ask": "结合「ivory」，动机来自自述还是旁观推断？",
+ "interpretation": "该段明示narwhal拥有类似象牙剑的主獠牙，自然学家称其为“halberd”（戟），强调其硬度如钢。此獠牙常被发现插在鲸鱼体内或穿破船体，暗示其攻击性。巴黎医学院博物馆藏有一件两英尺余长、基部十五英寸宽的獠牙，佐证其作为武器的实物存在。未解决的问题：为何narwhal选择攻击鲸鱼而非其他猎物？其攻击行为是否具规律性？",
+ "anchor": "“Indeed the narwhal is armed with a sort of ivory sword, a halberd, ac",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 249,
+  "total_tokens": 363,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

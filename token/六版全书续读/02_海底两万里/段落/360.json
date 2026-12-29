@@ -1,0 +1,52 @@
+{
+ "id": 360,
+ "text": "“Calm yourself,” I said to the impetuous Ned, “anger will do no good.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "37",
+   70
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "impetuous",
+  "anger",
+  "yourself",
+  "calm"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ]
+ ],
+ "center": [
+  0,
+  70
+ ],
+ "quote": "“Calm yourself,” I said to the impetuous Ned, “anger will do no good.”",
+ "contrast": "",
+ "previous": 0.5489953756332397,
+ "link": 403,
+ "similarity": 0.7188,
+ "note": "邻段对照。跨章 403，共词 calm。",
+ "ask": "结合「impetuous」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是说话者对冲动的奈德发出的劝诫，明确指出愤怒无益，旨在平息其情绪。短语“Calm yourself”是直接指令，与“impetuous Ned”形成因果关系——后者性格急躁，前者试图纠正。后半句“anger will do no good”是理性劝导，强化前半句目的。未解决的问题：说话者为何选择此时劝阻？是否有更深层动机未被提及？",
+ "anchor": "“Calm yourself,” I said to the impetuous Ned, “anger will do no good.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 142,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

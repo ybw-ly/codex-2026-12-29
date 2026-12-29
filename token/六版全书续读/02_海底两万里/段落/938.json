@@ -1,0 +1,62 @@
+{
+ "id": 938,
+ "text": "“I would not trust you,” replied Conseil. “But enough. We must absolutely bring down some game to satisfy this cannibal, or else, one of these fine mornings, master will find only pieces of his servant to serve him.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "21",
+   216
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "satisfy",
+  "cannibal",
+  "trust",
+  "serve"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   54
+  ],
+  [
+   54,
+   216
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "“I would not trust you,” replied Conseil.",
+ "contrast": " “But enough.",
+ "previous": 0.6446839570999146,
+ "link": 271,
+ "similarity": 0.7217,
+ "note": "邻段对照，线索「But」。跨章 271，共词 master, replied, conseil。",
+ "ask": "结合「satisfy」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil明确表达对某人的不信任，这是他对当前情境的直接反应。该句作为对话的起始，与后文“我们必须捕获猎物”的紧迫性形成张力，暗示信任缺失可能影响团队协作。明示的是Conseil的立场，猜测的是他为何不信任对方——是否因过往经历或当前行为？原文未解释其不信任的具体原因。",
+ "anchor": "“I would not trust you,” replied Conseil.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 158,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们必须捕获猎物"
+ ]
+}

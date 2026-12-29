@@ -1,0 +1,60 @@
+{
+ "id": 160,
+ "text": "The next day, the 5th of November, at twelve, the delay would (morally speaking) expire; after that time, Commander Farragut, faithful to his promise, was to turn the course to the southeast and abandon forever the northern regions of the Pacific.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "21",
+   247
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "delay",
+  "abandon",
+  "faithful",
+  "promise"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   247
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The next day, the 5th of November, at twelve, the delay would (morally speaking) expire; after that time, Commander Farragut, faithful to his promise, was to turn the course to the southeast and abandon forever the northern regions of the Pacifi",
+ "contrast": "c.",
+ "previous": 0.5846816897392273,
+ "link": 92,
+ "similarity": 0.6713,
+ "note": "邻段对照。跨章 92，共词 farragut, commander。",
+ "ask": "结合「delay」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“十一月五日中午”为道德上延迟的截止点，暗示此前的等待具有某种道义约束。此时间点与“指挥官法拉格特”后续行动形成因果关联——他将在此后转向东南，放弃北太平洋。但原文未说明“道德延迟”具体指什么，也未解释为何此时间点具有决定性，其道德依据未被展开。",
+ "anchor": "The next day, the 5th of November, at twelve, the delay would (morally",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 176,
+  "total_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "十一月五日中午",
+  "指挥官法拉格特",
+  "道德延迟"
+ ]
+}

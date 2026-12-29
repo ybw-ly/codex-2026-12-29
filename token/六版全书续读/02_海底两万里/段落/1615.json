@@ -1,0 +1,56 @@
+{
+ "id": 1615,
+ "text": "The next day, I related to Conseil and the Canadian the events of the night, which had excited my curiosity to the highest degree. My companions were not less surprised than myself.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "84",
+   181
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "related",
+  "excited",
+  "curiosity",
+  "highest"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   181
+  ]
+ ],
+ "center": [
+  0,
+  130
+ ],
+ "quote": "The next day, I related to Conseil and the Canadian the events of the night, which had excited my curiosity to the highest degree.",
+ "contrast": " My companions were not less surprised than myself.",
+ "previous": 0.3785589337348938,
+ "link": 1139,
+ "similarity": 0.7355,
+ "note": "与上段关联较弱。跨章 1139，共词 companions。",
+ "ask": "结合「related」，转变之前的必要条件是什么？",
+ "interpretation": "次日，我向康赛尔和加拿大人讲述了前夜发生的事件，这些事件激发了我极大的好奇心。此句明示叙述者主动向同伴复述经历，体现事件重要性及叙述者主导性。与“excited my curiosity to the highest degree”呼应，说明事件非寻常。但未说明为何选择此二人作为听众，也未交代复述时的具体语气或反应细节，此为原文未解之点。",
+ "anchor": "The next day, I related to Conseil and the Canadian the events of the ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 154,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

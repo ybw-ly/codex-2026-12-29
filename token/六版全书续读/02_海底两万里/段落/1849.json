@@ -1,0 +1,72 @@
+{
+ "id": 1849,
+ "text": "I share Maury’s opinion, and I was able to study the phenomenon in the very midst, where vessels rarely penetrate. Above us floated products of all kinds, heaped up among these brownish plants; trunks of trees torn from the Andes or the Rocky Mountains, and floated by the Amazon or the Mississippi; numerous wrecks, remains of keels, or ships’ bottoms, side planks stove in, and so weighted with shells and barnacles that they could not again rise to the surface. And time will one day justify Maury’s other opinion, that these substances thus accumulated for ages will become petrified by the action of the water, and will then form inexhaustible coal mines—a precious reserve prepared by far-seeing nature for the moment when men shall have exhausted the mines of continents.",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "4",
+   778
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "mines",
+  "maury",
+  "floated",
+  "opinion"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   359
+  ],
+  [
+   359,
+   464
+  ],
+  [
+   464,
+   709
+  ],
+  [
+   709,
+   778
+  ]
+ ],
+ "center": [
+  464,
+  709
+ ],
+ "quote": " And time will one day justify Maury’s other opinion, that these substances thus accumulated for ages will become petrified by the action of the water, and will then form inexhaustible coal mines—a precious reserve prepared by far-seeing nature ",
+ "contrast": " Above us floated products of all kinds, heaped up among these brownish plants; trunks of trees torn from the Andes or the Rocky Mountains, and floated by the Amazon or the Mississippi; numerous wrecks, remains of keels, or ships’ bottoms, side ",
+ "previous": 0.651891827583313,
+ "link": 2159,
+ "similarity": 0.7639,
+ "note": "邻段对照。跨章 2159，共词 mountains, seeing, numerous, vessels。",
+ "ask": "结合「mines」，观察者看不到什么？",
+ "interpretation": "该句指出，时间终将验证马里亚·马尔（Maury）的另一观点：长期沉积的有机物质将在水的作用下石化，最终形成可开采的煤层。此观点与前文所述的“漂浮物堆积”直接关联，强调这些物质的地质转化潜力。原文明示“时间将验证”，但未说明转化机制或所需时间尺度，亦未解释为何“远见的自然”会如此安排，这是未解决的具体问题。",
+ "anchor": "And time will one day justify Maury’s other opinion, that these substa",
+ "offset": 465,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 281,
+  "total_tokens": 385,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "漂浮物堆积",
+  "时间将验证",
+  "远见的自然"
+ ]
+}

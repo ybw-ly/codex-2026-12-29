@@ -1,0 +1,59 @@
+{
+ "id": 1765,
+ "text": "“You have hitherto only visited the submarine depths by daylight, under the brightness of the sun. Would it suit you to see them in the darkness of the night?”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "23",
+   159
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "hitherto",
+  "suit",
+  "visited",
+  "daylight"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   159
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "“You have hitherto only visited the submarine depths by daylight, under the brightness of the sun.",
+ "contrast": " Would it suit you to see them in the darkness of the night?”",
+ "previous": 0.33539262413978577,
+ "link": 1243,
+ "similarity": 0.6816,
+ "note": "与上段关联较弱。跨章 1243，向量相近，未命中共词。",
+ "ask": "结合「hitherto」，观察者看不到什么？",
+ "interpretation": "该句明示读者此前仅在日光下潜入深海，暗示其经验受限于视觉条件。短语“by daylight”与“under the brightness of the sun”形成重复强调，凸显当前认知的局限性。此设定为后文“夜间潜游”的对比铺垫，暗示未知环境将挑战既有认知。但原文未说明为何夜间潜行对读者而言是“新体验”，也未解释其潜在风险或技术可行性。",
+ "anchor": "“You have hitherto only visited the submarine depths by daylight, unde",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 149,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "夜间潜游",
+  "新体验"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": 1125,
+ "text": "The Nautilus was then some hundreds of miles from the nearest coast.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "20",
+   68
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "nearest",
+  "hundreds",
+  "coast",
+  "miles"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "The Nautilus was then some hundreds of miles from the nearest coast.",
+ "contrast": "",
+ "previous": 0.5862011909484863,
+ "link": 2160,
+ "similarity": 0.8251,
+ "note": "邻段对照。跨章 2160，共词 coast, miles, nautilus。",
+ "ask": "结合「nearest」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“鹦鹉螺号”当时距离最近海岸线数百英里，暗示其处于远离陆地的海域，为后续可能发生的孤立事件或紧急情况埋下伏笔。此距离数据强化了环境的险远与行动的紧迫性，但未说明为何此时距岸如此之远，也未解释此距离是否影响其当前任务或生存状态，这一因果关系尚待补充。",
+ "anchor": "The Nautilus was then some hundreds of miles from the nearest coast.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 128,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

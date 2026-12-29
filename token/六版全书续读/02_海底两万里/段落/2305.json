@@ -1,0 +1,63 @@
+{
+ "id": 2305,
+ "text": "I looked in the direction of the vessel I had already seen. It was nearing the Nautilus, and we could see that it was putting on steam. It was within six miles of us.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "8",
+   166
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "putting",
+  "nearing",
+  "direction",
+  "within"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   135
+  ],
+  [
+   135,
+   166
+  ]
+ ],
+ "center": [
+  59,
+  135
+ ],
+ "quote": " It was nearing the Nautilus, and we could see that it was putting on steam.",
+ "contrast": " It was within six miles of us.",
+ "previous": 0.37986916303634644,
+ "link": 2292,
+ "similarity": 0.7869,
+ "note": "与上段关联较弱。跨章 2292，共词 nearing, seen, vessel, nautilus。",
+ "ask": "结合「putting」，行动改变了谁的处境？",
+ "interpretation": "该句描述一艘船只正接近“鹦鹉螺号”，且明显正在加蒸汽，距离仅六海里。此细节暗示对方船舰具备动力且意图接近，可能构成潜在威胁或互动。加蒸汽表明其处于行动状态，非静态观察。但原文未说明为何该船选择此时接近，也未解释“鹦鹉螺号”是否已察觉或准备应对，这一动态意图尚无明确回应。",
+ "anchor": "It was nearing the Nautilus, and we could see that it was putting on s",
+ "offset": 60,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 156,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "鹦鹉螺号"
+ ]
+}

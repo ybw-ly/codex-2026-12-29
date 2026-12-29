@@ -1,0 +1,56 @@
+{
+ "id": 386,
+ "text": "“I have copies of these letters; for I found means, during my residence in the hovel, to procure the implements of writing; and the letters were often in the hands of Felix or Agatha. Before I depart, I will give them to you, they will prove the truth of my tale; but at present, as the sun is already far declined, I shall only have time to repeat the substance of them to you.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "8",
+   378
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "letters",
+  "writing",
+  "substance",
+  "copies"
+ ],
+ "spans": [
+  [
+   0,
+   183
+  ],
+  [
+   183,
+   378
+  ]
+ ],
+ "center": [
+  0,
+  183
+ ],
+ "quote": "“I have copies of these letters; for I found means, during my residence in the hovel, to procure the implements of writing; and the letters were often in the hands of Felix or Agatha.",
+ "contrast": " Before I depart, I will give them to you, they will prove the truth of my tale; but at present, as the sun is already far declined, I shall only have time to repeat the substance of them to you.",
+ "previous": 0.5680294036865234,
+ "link": 403,
+ "similarity": 0.7065,
+ "note": "邻段对照，线索「but」。跨章 403，共词 hovel, during, found。",
+ "ask": "结合「letters」，答复改变了先前哪项要求？",
+ "interpretation": "作者在居所期间设法获取了书写工具，并通过费利克斯或阿加莎之手接触到这些信件，因此能复制它们。此短语表明作者并非仅凭记忆叙述，而是有实证材料支撑其故事。复制信件将作为真相的佐证，但当前因日落临近，仅能概括内容。未解决的问题：作者如何在简陋居所中获得书写工具？是否暗示他人协助？",
+ "anchor": "“I have copies of these letters; for I found means, during my residenc",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 203,
+  "total_tokens": 299,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

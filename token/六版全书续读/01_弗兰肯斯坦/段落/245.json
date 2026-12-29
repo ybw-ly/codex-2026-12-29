@@ -1,0 +1,56 @@
+{
+ "id": 245,
+ "text": "“How kind and generous you are! every one else believes in her guilt, and that made me wretched, for I knew that it was impossible: and to see every one else prejudiced in so deadly a manner rendered me hopeless and despairing.” She wept.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "51",
+   238
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "else",
+  "prejudiced",
+  "hopeless",
+  "despairing"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   238
+  ]
+ ],
+ "center": [
+  31,
+  238
+ ],
+ "quote": " every one else believes in her guilt, and that made me wretched, for I knew that it was impossible: and to see every one else prejudiced in so deadly a manner rendered me hopeless and despairing.” She wept.",
+ "contrast": "“How kind and generous you are!",
+ "previous": 0.532608687877655,
+ "link": 289,
+ "similarity": 0.7358,
+ "note": "邻段对照。跨章 289，向量相近，未命中共词。",
+ "ask": "结合「else」，动机来自自述还是旁观推断？",
+ "interpretation": "众人皆信她有罪，这令我痛苦，因我知道不可能。此句明示“我”因他人偏见而陷入绝望，情感与认知冲突构成核心矛盾。此处“wretched”直指心理状态，与“impossible”形成逻辑张力，暗示“我”坚持真相却无力改变。未解问题：为何“我”明知不可能仍不公开反驳？是否因社会压力或自身无力？",
+ "anchor": "every one else believes in her guilt, and that made me wretched, for I",
+ "offset": 32,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 171,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

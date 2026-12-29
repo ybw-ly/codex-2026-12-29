@@ -1,0 +1,57 @@
+{
+ "id": 2152,
+ "text": "“My friends,” said I, “we are bound one to the other forever, and I am under infinite obligations to you.”",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "7",
+   106
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "infinite",
+  "obligations",
+  "forever",
+  "bound"
+ ],
+ "spans": [
+  [
+   0,
+   106
+  ]
+ ],
+ "center": [
+  0,
+  106
+ ],
+ "quote": "“My friends,” said I, “we are bound one to the other forever, and I am under infinite obligations to you.”",
+ "contrast": "",
+ "previous": 0.5548608303070068,
+ "link": 2347,
+ "similarity": 0.5993,
+ "note": "邻段对照。跨章 2347，共词 friends。",
+ "ask": "结合「infinite」，答复改变了先前哪项要求？",
+ "interpretation": "说话者以“我的朋友们”开头，强调彼此间永恒的羁绊，并明确表示自己对朋友负有无限责任。此句结构上以称呼引出情感承诺，逻辑上将“绑定”与“义务”并置，暗示关系的不可逆性。但“无限义务”是否意味着道德或法律层面的约束？原文未说明义务的具体性质或触发条件，这一模糊性构成未解决的核心问题。",
+ "anchor": "“My friends,” said I, “we are bound one to the other forever, and I am",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 144,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的朋友们",
+  "绑定",
+  "义务",
+  "无限义务"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": 725,
+ "text": "The triumph of my enemy increased with the difficulty of my labours. One inscription that he left was in these words:—“Prepare! your toils only begin: wrap yourself in furs and provide food; for we shall soon enter upon a journey where your sufferings will satisfy my everlasting hatred.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "17",
+   288
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "furs",
+  "provide",
+  "everlasting",
+  "inscription"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   127
+  ],
+  [
+   127,
+   288
+  ]
+ ],
+ "center": [
+  127,
+  288
+ ],
+ "quote": " your toils only begin: wrap yourself in furs and provide food; for we shall soon enter upon a journey where your sufferings will satisfy my everlasting hatred.”",
+ "contrast": " One inscription that he left was in these words:—“Prepare!",
+ "previous": 0.5973352789878845,
+ "link": 562,
+ "similarity": 0.7122,
+ "note": "邻段对照。跨章 562，共词 food, soon, will。",
+ "ask": "结合「furs」，动机来自自述还是旁观推断？",
+ "interpretation": "敌人的胜利随我劳苦加深而增长，其铭文警告“你们的辛劳才刚刚开始”，并命令裹裘备粮，因“我们即将启程，你们的苦难将满足我永恒的仇恨”。此句以“your toils only begin”为转折，强调苦难将延续，而“wrap yourself in furs and provide food”是具体应对措施，暗示环境严酷。但未说明“我们”为何能预知未来苦难，也未解释“永恒仇恨”的来源。",
+ "anchor": "your toils only begin: wrap yourself in furs and provide food; for we ",
+ "offset": 128,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 179,
+  "total_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你们的辛劳才刚刚开始",
+  "我们即将启程，你们的苦难将满足我永恒的仇恨",
+  "我们",
+  "永恒仇恨"
+ ]
+}

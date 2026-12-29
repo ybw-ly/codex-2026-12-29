@@ -1,0 +1,52 @@
+{
+ "id": 1835,
+ "text": "“But, friend Ned,” said Conseil, “if the passage had not been under the sea, the Nautilus could not have gone through it.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "38",
+   122
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "gone",
+  "passage",
+  "friend",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   122
+  ]
+ ],
+ "center": [
+  0,
+  122
+ ],
+ "quote": "“But, friend Ned,” said Conseil, “if the passage had not been under the sea, the Nautilus could not have gone through it.”",
+ "contrast": "",
+ "previous": 0.6575982570648193,
+ "link": 903,
+ "similarity": 0.7429,
+ "note": "邻段对照，线索「But」。跨章 903，共词 friend, conseil。",
+ "ask": "结合「gone」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil强调通道必须在海底，否则鹦鹉螺号无法通行，凸显其航行依赖水下路径。此句为假设性陈述，暗示通道的地理属性是航行前提。明示通道位置与船体结构适配性，但未解释为何海底路径唯一可行，亦未说明若通道在陆地是否可改造船体应对。",
+ "anchor": "“But, friend Ned,” said Conseil, “if the passage had not been under th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 148,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

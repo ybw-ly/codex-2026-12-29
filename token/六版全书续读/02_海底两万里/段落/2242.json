@@ -1,0 +1,110 @@
+{
+ "id": 2242,
+ "text": "I must add that, during the night, the phosphorescent waters of the Gulf Stream rivaled the electric power of our watch-light, especially in the stormy weather that threatened us so frequently. May 8th, we were still crossing Cape Hatteras, at the height of North Carolina. The width of the Gulf Stream there is seventy-five miles, and its depth 210 yards. The Nautilus still went at random; all supervision seemed abandoned. I thought that, under these circumstances, escape would be possible. Indeed, the inhabited shores offered anywhere an easy refuge. The sea was incessantly plowed by the steamers that ply between New York or Boston and the Gulf of Mexico, and overrun day and night by the little schooners coasting about the several parts of the American coast. We could hope to be picked up. It was a favorable opportunity, notwithstanding the thirty miles that separated the Nautilus from the coasts of the Union. One unfortunate circumstance thwarted the Canadian’s plans. The weather was very bad. We were nearing those shores where tempests are so frequent, that country of waterspouts and cyclones actually engendered by the current of the Gulf Stream. To tempt the sea in a frail boat was certain destruction! Ned Land owned this himself. He fretted, seized with nostalgia that flight only could cure.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "7",
+   1316
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "stream",
+  "gulf",
+  "weather",
+  "shores"
+ ],
+ "spans": [
+  [
+   0,
+   193
+  ],
+  [
+   193,
+   273
+  ],
+  [
+   273,
+   356
+  ],
+  [
+   356,
+   425
+  ],
+  [
+   425,
+   494
+  ],
+  [
+   494,
+   556
+  ],
+  [
+   556,
+   769
+  ],
+  [
+   769,
+   800
+  ],
+  [
+   800,
+   923
+  ],
+  [
+   923,
+   983
+  ],
+  [
+   983,
+   1009
+  ],
+  [
+   1009,
+   1166
+  ],
+  [
+   1166,
+   1224
+  ],
+  [
+   1224,
+   1253
+  ],
+  [
+   1253,
+   1316
+  ]
+ ],
+ "center": [
+  0,
+  193
+ ],
+ "quote": "I must add that, during the night, the phosphorescent waters of the Gulf Stream rivaled the electric power of our watch-light, especially in the stormy weather that threatened us so frequently.",
+ "contrast": " To tempt the sea in a frail boat was certain destruction!",
+ "previous": 0.584722638130188,
+ "link": 2281,
+ "similarity": 0.865,
+ "note": "邻段对照。跨章 2281，共词 shores, york, escape, hope。",
+ "ask": "结合「stream」，动机来自自述还是旁观推断？",
+ "interpretation": "夜间，加勒比海流的磷光水面亮度竟与船上的电灯相当，尤其在风暴频发时更显诡异。此景暗示环境危险，却也凸显自然奇观。作者用“rivaled the electric power”强调磷光之强，与后文“风暴威胁”形成张力，暗示自然力量的不可控。但未解释为何磷光在风暴中更盛，亦未说明其对航行安全的实际影响，此为原文未解之谜。",
+ "anchor": "I must add that, during the night, the phosphorescent waters of the Gu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 394,
+  "total_tokens": 501,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "风暴威胁"
+ ]
+}

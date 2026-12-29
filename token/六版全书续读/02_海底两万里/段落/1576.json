@@ -1,0 +1,53 @@
+{
+ "id": 1576,
+ "text": "“And now, Ned, would you like to know what I think of your project?”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "44",
+   68
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "project",
+  "think",
+  "know"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "“And now, Ned, would you like to know what I think of your project?”",
+ "contrast": "",
+ "previous": 0.309108167886734,
+ "link": 2248,
+ "similarity": 0.686,
+ "note": "与上段关联较弱。跨章 2248，向量相近，未命中共词。",
+ "ask": "结合「project」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者在正式场合中主动转向对方，以“现在”为时间节点，制造一种期待感，暗示此前已有铺垫或评价。称呼“Ned”体现关系亲近或熟悉，而“would you like to know”则带有试探性，暗示评价可能非全然正面。短语整体结构为邀请式提问，但隐含权力或主导权——说话者掌握评价主动权。未解决的问题：说话者是否已形成评价，或是否在等待Ned的反应再决定是否披露。",
+ "anchor": "“And now, Ned, would you like to know what I think of your project?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 135,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "现在"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+  "sha": "59f94b2b394b31f424babb5e81f13439faa91074688b5a4a61db82ed46f45325",
+  "rig": [
+    {
+      "id": 5,
+      "name": "body",
+      "parent": "Controls",
+      "vertices": 30054
+    },
+    {
+      "id": 3,
+      "name": "neck",
+      "parent": "body",
+      "vertices": 5157
+    },
+    {
+      "id": 2,
+      "name": "head",
+      "parent": "neck",
+      "vertices": 10057
+    },
+    {
+      "id": 0,
+      "name": "far_ear",
+      "parent": "head",
+      "vertices": 3403
+    },
+    {
+      "id": 1,
+      "name": "near_ear",
+      "parent": "head",
+      "vertices": 2530
+    },
+    {
+      "id": 4,
+      "name": "tail",
+      "parent": "body",
+      "vertices": 2833
+    }
+  ],
+  "vertices": 34834,
+  "weightError": 1.1920928955078125e-07,
+  "clips": [
+    {
+      "name": "Controls",
+      "index": 0,
+      "duration": 1.6,
+      "channels": 18,
+      "keys": 271
+    }
+  ],
+  "meshes": 1
+}

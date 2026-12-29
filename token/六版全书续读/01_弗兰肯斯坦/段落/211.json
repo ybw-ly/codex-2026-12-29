@@ -1,0 +1,60 @@
+{
+ "id": 211,
+ "text": "“My dear Frankenstein,” exclaimed Henry, when he perceived me weep with bitterness, “are you always to be unhappy? My dear friend, what has happened?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "17",
+   150
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "bitterness",
+  "weep",
+  "happened",
+  "dear"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   150
+  ]
+ ],
+ "center": [
+  0,
+  114
+ ],
+ "quote": "“My dear Frankenstein,” exclaimed Henry, when he perceived me weep with bitterness, “are you always to be unhappy?",
+ "contrast": " My dear friend, what has happened?”",
+ "previous": 0.46615442633628845,
+ "link": 782,
+ "similarity": 0.709,
+ "note": "邻段对照。跨章 782，共词 frankenstein, friend。",
+ "ask": "结合「bitterness」，答复改变了先前哪项要求？",
+ "interpretation": "亨利在目睹弗兰肯斯坦哭泣时，以“我亲爱的弗兰肯斯坦”开头，语气急切，显出关切。此短语中的“my dear”带有亲密与同情，暗示他视对方为朋友，而非仅是实验对象。他“perceived me weep”表明情绪已外显，触发了他的反应。但原文未说明为何弗兰肯斯坦会哭，也未解释亨利为何用“Frankenstein”而非“my dear friend”称呼，这暗示两人关系中存在未言明的张力。",
+ "anchor": "“My dear Frankenstein,” exclaimed Henry, when he perceived me weep wit",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 149,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我亲爱的弗兰肯斯坦",
+  "my dear",
+  "my dear friend"
+ ]
+}

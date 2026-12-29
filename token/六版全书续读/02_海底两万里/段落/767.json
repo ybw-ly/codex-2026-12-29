@@ -1,0 +1,68 @@
+{
+ "id": 767,
+ "text": "Captain Nemo’s companion took the beast, threw it over his shoulder, and we continued our journey. For one hour a plain of sand lay stretched before us. Sometimes it rose to within two yards and some inches of the surface of the water. I then saw our image clearly reflected, drawn inversely, and above us appeared an identical group reflecting our movements and our actions; in a word, like us in every point, except that they walked with their heads downward and their feet in the air.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "19",
+   487
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "image",
+  "identical",
+  "actions",
+  "downward"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   152
+  ],
+  [
+   152,
+   235
+  ],
+  [
+   235,
+   480
+  ],
+  [
+   480,
+   487
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "Captain Nemo’s companion took the beast, threw it over his shoulder, and we continued our journey.",
+ "contrast": " I then saw our image clearly reflected, drawn inversely, and above us appeared an identical group reflecting our movements and our actions; in a word, like us in every point, except that they walked with their heads downward and their feet in t",
+ "previous": 0.811560869216919,
+ "link": 2022,
+ "similarity": 0.8501,
+ "note": "延续上段，线索「except」。跨章 2022，共词 heads, rose, took, feet。",
+ "ask": "结合「image」，行动改变了谁的处境？",
+ "interpretation": "该句描述了尼莫船长的同伴将某种生物扛起并抛过肩头的动作，暗示其具有重量或危险性。此动作后，场景转入沙地平原，水面倒影出现，形成上下颠倒的镜像世界。动作与后续视觉现象无直接因果，但可能暗示环境突变或视角转换。未解释“beast”为何被抛、其性质及与倒影现象的关联。",
+ "anchor": "Captain Nemo’s companion took the beast, threw it over his shoulder, a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 217,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

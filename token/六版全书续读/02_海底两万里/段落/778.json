@@ -1,0 +1,57 @@
+{
+ "id": 778,
+ "text": "THE NEXT MORNING, THE 18th of November, I had quite recovered from my fatigues of the day before, and I went up on to the platform, just as the second lieutenant was uttering his daily phrase.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "3",
+   192
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "recovered",
+  "fatigues",
+  "phrase",
+  "uttering"
+ ],
+ "spans": [
+  [
+   0,
+   192
+  ]
+ ],
+ "center": [
+  0,
+  192
+ ],
+ "quote": "THE NEXT MORNING, THE 18th of November, I had quite recovered from my fatigues of the day before, and I went up on to the platform, just as the second lieutenant was uttering his daily phrase.",
+ "contrast": "",
+ "previous": 0.31358659267425537,
+ "link": 1026,
+ "similarity": 0.6777,
+ "note": "与上段关联较弱。跨章 1026，共词 morning, platform, went。",
+ "ask": "结合「recovered」，行动改变了谁的处境？",
+ "interpretation": "次日清晨，十一月十八日，我已完全恢复前一日的疲惫，登上平台时恰逢副官每日例行用语。此句明示时间与状态转折：从“疲惫”到“恢复”，暗示前一日经历消耗性活动，而“次日”与“18th”构成时间锚点，强化事件连续性。未解问题：为何“完全恢复”需强调？是否隐含前日活动强度或心理压力？",
+ "anchor": "THE NEXT MORNING, THE 18th of November, I had quite recovered from my ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 168,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "疲惫",
+  "恢复",
+  "次日",
+  "完全恢复"
+ ]
+}

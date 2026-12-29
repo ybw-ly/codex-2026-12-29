@@ -1,0 +1,70 @@
+{
+ "id": 633,
+ "text": "“I cannot answer you, Mr. Land; it is better to abandon for a time all idea of seizing the Nautilus or escaping from it. This ship is a masterpiece of modern industry, and I should be sorry not to have seen it. Many people would accept the situation forced upon us, if only to move among such wonders. So be quiet and let us try and see what passes around us.”",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "25",
+   360
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "escaping",
+  "abandon",
+  "modern",
+  "seizing"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   120
+  ],
+  [
+   120,
+   210
+  ],
+  [
+   210,
+   301
+  ],
+  [
+   301,
+   360
+  ]
+ ],
+ "center": [
+  25,
+  120
+ ],
+ "quote": " Land; it is better to abandon for a time all idea of seizing the Nautilus or escaping from it.",
+ "contrast": " Many people would accept the situation forced upon us, if only to move among such wonders.",
+ "previous": 0.5545520186424255,
+ "link": 2406,
+ "similarity": 0.7961,
+ "note": "邻段对照，线索「if」。跨章 2406，共词 wonders, answer, nautilus。",
+ "ask": "结合「escaping」，观察者看不到什么？",
+ "interpretation": "陆先生，暂时放弃夺取鹦鹉螺号或逃出它的念头更明智。这艘船是现代工业的杰作，作者不愿错过目睹它的机会。多数人若能置身其中，即便被迫也会欣然接受。此语暗示当前处境无法改变，不如静观其变。未解决的问题：为何作者如此笃定“暂时放弃”是唯一合理选择？是否因船体结构或动力系统已使其无法逃脱？",
+ "anchor": "Land; it is better to abandon for a time all idea of seizing the Nauti",
+ "offset": 26,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 199,
+  "total_tokens": 294,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "暂时放弃"
+ ]
+}

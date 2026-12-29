@@ -1,0 +1,64 @@
+{
+ "id": 1823,
+ "text": "“Exactly so. These mines extend under the waves like the mines of Newcastle. Here, in their diving-dresses, pickaxe and shovel in hand, my men extract the coal, which I do not even ask from the mines of the earth. When I burn this combustible for the manufacture of sodium, the smoke, escaping from the crater of the mountain, gives it the appearance of a still active volcano.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "26",
+   378
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "mines",
+  "burn",
+  "extend",
+  "manufacture"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   76
+  ],
+  [
+   76,
+   213
+  ],
+  [
+   213,
+   378
+  ]
+ ],
+ "center": [
+  12,
+  76
+ ],
+ "quote": " These mines extend under the waves like the mines of Newcastle.",
+ "contrast": " When I burn this combustible for the manufacture of sodium, the smoke, escaping from the crater of the mountain, gives it the appearance of a still active volcano.”",
+ "previous": 0.5349588394165039,
+ "link": 1849,
+ "similarity": 0.6636,
+ "note": "邻段对照。跨章 1849，共词 mines, coal。",
+ "ask": "结合「mines」，观察者看不到什么？",
+ "interpretation": "该短语明示煤矿位于水下，其结构与纽卡斯尔煤矿相似，暗示开采方式与陆地煤矿一致。作者通过类比强调水下煤层的可采性，同时暗示其规模与传统煤矿相当。但原文未说明为何选择纽卡斯尔作为参照，也未解释水下开采技术是否与陆地相同，这构成一个未解决的技术细节问题。",
+ "anchor": "These mines extend under the waves like the mines of Newcastle.",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 195,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": 793,
+ "text": "Having said this, Captain Nemo went toward the panel, and disappeared down the ladder. I followed him, and went into the large drawing-room. The screw was immediately put in motion, and the log gave twenty miles an hour.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "18",
+   220
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "ladder",
+  "went",
+  "motion",
+  "immediately"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   140
+  ],
+  [
+   140,
+   220
+  ]
+ ],
+ "center": [
+  0,
+  86
+ ],
+ "quote": "Having said this, Captain Nemo went toward the panel, and disappeared down the ladder.",
+ "contrast": " The screw was immediately put in motion, and the log gave twenty miles an hour.",
+ "previous": 0.4584490656852722,
+ "link": 2217,
+ "similarity": 0.8148,
+ "note": "邻段对照。跨章 2217，共词 went, panel, drawing, followed。",
+ "ask": "结合「ladder」，行动改变了谁的处境？",
+ "interpretation": "“Having said this”表明前文陈述完毕，Nemo随即行动，体现其果断性格。他走向控制面板并消失于梯子，暗示其熟悉设备且行动隐蔽。此动作与后文潜艇启动、航速提升形成因果链，显示其掌控全局。但未说明他为何“消失”——是进入舱室还是故意隐匿？原文未解释其消失的动机或视觉细节。",
+ "anchor": "Having said this, Captain Nemo went toward the panel, and disappeared ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 162,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "消失"
+ ]
+}

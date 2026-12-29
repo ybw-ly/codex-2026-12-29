@@ -1,0 +1,51 @@
+{
+ "id": 1184,
+ "text": "“He will be dead in two hours.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "32",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "dead",
+  "hours",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ]
+ ],
+ "center": [
+  0,
+  31
+ ],
+ "quote": "“He will be dead in two hours.”",
+ "contrast": "",
+ "previous": 0.39085885882377625,
+ "link": 67,
+ "similarity": 0.6156,
+ "note": "邻段对照。跨章 67，共词 hours。",
+ "ask": "结合「dead」，行动改变了谁的处境？",
+ "interpretation": "该句明示一个确定的死亡时间点，即两小时后，语气带有预言性或宣告性，暗示说话者掌握关键信息或处于权威位置。其与“dead”构成的未来完成时态，强调事件必然性。但原文未说明为何此人会死、说话者身份、是否已采取行动，亦未交代环境或动机，这些均属未解决的具体问题。",
+ "anchor": "“He will be dead in two hours.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 116,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

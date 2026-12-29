@@ -1,0 +1,56 @@
+{
+ "id": 289,
+ "text": "“Did you hear?” I murmured.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "37",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "murmured",
+  "hear"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“Did you hear?”",
+ "contrast": " I murmured.",
+ "previous": 0.5788929462432861,
+ "link": 2215,
+ "similarity": 0.7054,
+ "note": "邻段对照。跨章 2215，向量相近，未命中共词。",
+ "ask": "结合「murmured」，答复改变了先前哪项要求？",
+ "interpretation": "“Did you hear?” 是说话者向对方提出的一个疑问句，暗示其刚刚听到或察觉到某件值得关注的事。该短语语气轻柔（murmured），表明说话者可能在私下或情绪克制地传递信息，暗示事件具有私密性或紧迫性。它与后文未展开的“所闻之事”形成悬念，但原文未说明具体所指，也未交代对方是否回应或事件性质，因此无法判断其真实性或影响范围。",
+ "anchor": "“Did you hear?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 114,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "所闻之事"
+ ]
+}

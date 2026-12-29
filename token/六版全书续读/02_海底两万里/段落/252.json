@@ -1,0 +1,60 @@
+{
+ "id": 252,
+ "text": "The frigate approached noiselessly, stopped at two cables’ length from the animal, and following its track. No one breathed; a deep silence reigned on the bridge. We were not a hundred feet from the burning focus, the light of which increased and dazzled our eyes.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "77",
+   264
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "focus",
+  "noiselessly",
+  "breathed",
+  "reigned"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   162
+  ],
+  [
+   162,
+   264
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "The frigate approached noiselessly, stopped at two cables’ length from the animal, and following its track.",
+ "contrast": " We were not a hundred feet from the burning focus, the light of which increased and dazzled our eyes.",
+ "previous": 0.6106497049331665,
+ "link": 286,
+ "similarity": 0.7513,
+ "note": "邻段对照。跨章 286，共词 frigate, light。",
+ "ask": "结合「focus」，动机来自自述还是旁观推断？",
+ "interpretation": "舰艇无声接近，停在距动物两海缆之遥，暗示其行动隐蔽且精准，为后续观察或干预做准备。此距离既非过近引发警觉，亦非过远丧失控制，体现战术考量。明示舰艇动作与距离设定，但未说明为何选此距离，或动物是否察觉，属未解细节。",
+ "anchor": "The frigate approached noiselessly, stopped at two cables’ length from",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 171,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

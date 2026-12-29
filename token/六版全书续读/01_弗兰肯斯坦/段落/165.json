@@ -1,0 +1,66 @@
+{
+ "id": 165,
+ "text": "This was the commencement of a nervous fever, which confined me for several months. During all that time Henry was my only nurse. I afterwards learned that, knowing my father’s advanced age, and unfitness for so long a journey, and how wretched my sickness would make Elizabeth, he spared them this grief by concealing the extent of my disorder. He knew that I could not have a more kind and attentive nurse than himself; and, firm in the hope he felt of my recovery, he did not doubt that, instead of doing harm, he performed the kindest action that he could towards them.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "21",
+   573
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "nurse",
+  "concealing",
+  "disorder",
+  "attentive"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   129
+  ],
+  [
+   129,
+   345
+  ],
+  [
+   345,
+   573
+  ]
+ ],
+ "center": [
+  83,
+  129
+ ],
+ "quote": " During all that time Henry was my only nurse.",
+ "contrast": " He knew that I could not have a more kind and attentive nurse than himself; and, firm in the hope he felt of my recovery, he did not doubt that, instead of doing harm, he performed the kindest action that he could towards them.",
+ "previous": 0.5937766432762146,
+ "link": 629,
+ "similarity": 0.7181,
+ "note": "邻段对照，线索「instead」。跨章 629，共词 time, father。",
+ "ask": "结合「nurse」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示亨利在作者病中是唯一照料者，强调其角色的排他性。前文提到作者病重数月，后文解释亨利隐瞒病情以保护父亲与妹妹，说明他承担护理责任的同时也承担道德责任。此句与“他深知自己是最佳护理者”形成因果：因无人替代，故他主动承担。未解决的问题：为何作者未提及其他可能的护理者？是否因亨利刻意排除他人？",
+ "anchor": "During all that time Henry was my only nurse.",
+ "offset": 84,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 232,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他深知自己是最佳护理者"
+ ]
+}

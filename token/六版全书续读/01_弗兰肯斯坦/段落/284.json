@@ -1,0 +1,68 @@
+{
+ "id": 284,
+ "text": "My father observed with pain the alteration perceptible in my disposition and habits, and endeavoured by arguments deduced from the feelings of his serene conscience and guiltless life, to inspire me with fortitude, and awaken in me the courage to dispel the dark cloud which brooded over me. “Do you think, Victor,” said he, “that I do not suffer also? No one could love a child more than I loved your brother” (tears came into his eyes as he spoke); “but is it not a duty to the survivors, that we should refrain from augmenting their unhappiness by an appearance of immoderate grief? It is also a duty owed to yourself; for excessive sorrow prevents improvement or enjoyment, or even the discharge of daily usefulness, without which no man is fit for society.”",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "4",
+   763
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "duty",
+  "awaken",
+  "dispel",
+  "brooded"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   292
+  ],
+  [
+   292,
+   353
+  ],
+  [
+   353,
+   586
+  ],
+  [
+   586,
+   763
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "My father observed with pain the alteration perceptible in my disposition and habits, and endeavoured by arguments deduced from the feelings of his serene conscience and guiltless life, to inspire me with fortitude, and awaken in me the courage ",
+ "contrast": " No one could love a child more than I loved your brother” (tears came into his eyes as he spoke); “but is it not a duty to the survivors, that we should refrain from augmenting their unhappiness by an appearance of immoderate grief?",
+ "previous": 0.6181356906890869,
+ "link": 484,
+ "similarity": 0.7454,
+ "note": "邻段对照，线索「but」。跨章 484，向量相近，未命中共词。",
+ "ask": "结合「duty」，动机来自自述还是旁观推断？",
+ "interpretation": "父亲察觉到我性格与习惯的明显变化，感到痛苦。他试图用自身清白无愧的良知和理性劝导我振作，以减轻自身和他人的悲痛。他强调克制哀伤是责任，因过度悲伤会妨碍生活与社会功能。此处“alteration perceptible”指父亲可感知的、外显的行为或情绪变化，是其劝导的起点。但原文未说明这种变化具体为何，亦未解释父亲为何如此敏锐察觉。",
+ "anchor": "My father observed with pain the alteration perceptible in my disposit",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 278,
+  "total_tokens": 384,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

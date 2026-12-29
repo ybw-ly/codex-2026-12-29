@@ -1,0 +1,64 @@
+{
+ "id": 618,
+ "text": "I know not by what chain of thought the idea presented itself, but it instantly darted into my mind that the murderer had come to mock at my misery, and taunt me with the death of Clerval, as a new incitement for me to comply with his hellish desires. I put my hand before my eyes and cried out in agony—",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "32",
+   304
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "chain",
+  "mock",
+  "darted",
+  "desires"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   251
+  ],
+  [
+   251,
+   304
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I know not by what chain of thought the idea presented itself, but it instantly darted into my mind that the murderer had come to mock at my misery, and taunt me with the death of Clerval, as a new incitement for me to comply with his hellish de",
+ "contrast": " I put my hand before my eyes and cried out in agony—",
+ "previous": 0.36833399534225464,
+ "link": 781,
+ "similarity": 0.7706,
+ "note": "与上段关联较弱，线索「but」。跨章 781，共词 clerval。",
+ "ask": "结合「chain」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语表明叙述者对自身思维过程缺乏清晰认知，仅知某个念头“瞬间浮现”，暗示其心理状态混乱或情绪驱动。此句与后文“凶手来嘲弄我”形成因果衔接，说明念头并非理性推导，而是情绪化直觉。未解决的问题：为何此念头“瞬间”出现？是否因长期压抑或特定触发点？此为明示，触发机制未明。",
+ "anchor": "I know not by what chain of thought the idea presented itself, but it ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 189,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "瞬间浮现",
+  "凶手来嘲弄我",
+  "瞬间"
+ ]
+}

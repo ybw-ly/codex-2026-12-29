@@ -1,0 +1,57 @@
+{
+ "id": 631,
+ "text": "“My friends,” I answered, making a sign to them to enter, “you are not in Canada, but on board the Nautilus, fifty yards below the level of the sea.”",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "23",
+   149
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "canada",
+  "enter",
+  "sign",
+  "making"
+ ],
+ "spans": [
+  [
+   0,
+   149
+  ]
+ ],
+ "center": [
+  0,
+  149
+ ],
+ "quote": "“My friends,” I answered, making a sign to them to enter, “you are not in Canada, but on board the Nautilus, fifty yards below the level of the sea.”",
+ "contrast": "",
+ "previous": 0.5486767292022705,
+ "link": 1905,
+ "similarity": 0.6994,
+ "note": "邻段对照，线索「but」。跨章 1905，共词 nautilus。",
+ "ask": "结合「canada」，答复改变了先前哪项要求？",
+ "interpretation": "我以“我的朋友们”开头回应，同时用手势示意他们进入，表明我正主动引导他们进入一个新空间。紧接着，我用“你们不在加拿大”这一句否定他们当前的地理认知，直接颠覆其原有参照系，建立“在鹦鹉螺号”这一新现实。此短语通过身份转换与空间重构，强化了叙事的戏剧性与神秘感。但原文未说明我为何能如此肯定他们“不在加拿大”，也未解释手势与话语之间的具体关联。",
+ "anchor": "“My friends,” I answered, making a sign to them to enter, “you are not",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 155,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的朋友们",
+  "你们不在加拿大",
+  "在鹦鹉螺号",
+  "不在加拿大"
+ ]
+}

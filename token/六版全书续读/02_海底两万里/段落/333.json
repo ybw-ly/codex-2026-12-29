@@ -1,0 +1,64 @@
+{
+ "id": 333,
+ "text": "“Do not excite yourself, Ned,” I said to the harpooner, “and do not compromise us by useless violence. Who knows that they will not listen to us? Let us rather try to find out where we are.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "10",
+   190
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "excite",
+  "compromise",
+  "listen",
+  "useless"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   145
+  ],
+  [
+   145,
+   190
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "“Do not excite yourself, Ned,” I said to the harpooner, “and do not compromise us by useless violence.",
+ "contrast": " Let us rather try to find out where we are.”",
+ "previous": 0.5818301439285278,
+ "link": 2319,
+ "similarity": 0.7086,
+ "note": "邻段对照。跨章 2319，共词 will。",
+ "ask": "结合「excite」，动机来自自述还是旁观推断？",
+ "interpretation": "我劝诫捕鲸手Ned保持冷静，避免因无谓暴力暴露我们处境。此语暗示当前局势尚存谈判空间，而非必须对抗。我强调“谁晓得他们会不会听我们”表明我仍抱持希望，试图通过探明位置来化解危机。但未说明“他们”是谁，也未交代为何暴力会“暴露我们”，这些细节仍悬而未决。",
+ "anchor": "“Do not excite yourself, Ned,” I said to the harpooner, “and do not co",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 170,
+  "total_tokens": 257,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "谁晓得他们会不会听我们",
+  "他们",
+  "暴露我们"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": 328,
+ "text": "“As soon as morning dawned, I crept from my kennel, that I might view the adjacent cottage, and discover if I could remain in the habitation I had found. It was situated against the back of the cottage, and surrounded on the sides which were exposed by a pig-sty and a clear pool of water. One part was open, and by that I had crept in; but now I covered every crevice by which I might be perceived with stones and wood, yet in such a manner that I might move them on occasion to pass out: all the light I enjoyed came through the sty, and that was sufficient for me.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "13",
+   567
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "crept",
+  "pool",
+  "crevice",
+  "cottage"
+ ],
+ "spans": [
+  [
+   0,
+   153
+  ],
+  [
+   153,
+   289
+  ],
+  [
+   289,
+   534
+  ],
+  [
+   534,
+   567
+  ]
+ ],
+ "center": [
+  0,
+  153
+ ],
+ "quote": "“As soon as morning dawned, I crept from my kennel, that I might view the adjacent cottage, and discover if I could remain in the habitation I had found.",
+ "contrast": " One part was open, and by that I had crept in; but now I covered every crevice by which I might be perceived with stones and wood, yet in such a manner that I might move them on occasion to pass out: all the light I enjoyed came through the sty",
+ "previous": 0.5644710659980774,
+ "link": 446,
+ "similarity": 0.7547,
+ "note": "邻段对照，线索「if」。跨章 446，共词 crept, cottage。",
+ "ask": "结合「crept」，观察者看不到什么？",
+ "interpretation": "清晨一亮，我便从狗窝中悄悄爬出，目的是观察邻近小屋，判断能否继续占据。此句明示“我”行动的触发条件（晨光）与动机（观察小屋），暗示“我”对居所的占有欲。动作“crept”体现谨慎，与后文“覆盖缝隙”形成行为连贯性。未解问题：为何“我”如此迫切想确认能否留下？是否因恐惧被发现或期待长期占据？",
+ "anchor": "“As soon as morning dawned, I crept from my kennel, that I might view ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 252,
+  "total_tokens": 358,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "覆盖缝隙"
+ ]
+}

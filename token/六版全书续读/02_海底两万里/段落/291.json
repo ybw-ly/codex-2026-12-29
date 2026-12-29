@@ -1,0 +1,52 @@
+{
+ "id": 291,
+ "text": "And Conseil gave one more despairing call.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "39",
+   42
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "despairing",
+  "call",
+  "gave",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ]
+ ],
+ "center": [
+  0,
+  42
+ ],
+ "quote": "And Conseil gave one more despairing call.",
+ "contrast": "",
+ "previous": 0.2971600890159607,
+ "link": 64,
+ "similarity": 0.7569,
+ "note": "与上段关联较弱。跨章 64，共词 conseil。",
+ "ask": "结合「despairing」，转变之前的必要条件是什么？",
+ "interpretation": "这句话表明康塞尔在绝望中再次发出呼喊，暗示他已濒临崩溃边缘。此句与前文情境形成递进，显示其情绪从焦虑转为彻底绝望。短语“despairing call”强调呼喊的无力与悲怆，与环境压迫感相呼应。但原文未说明呼喊是否被回应，也未交代康塞尔是否仍存生还希望，这一转折的后果尚无交代。",
+ "anchor": "And Conseil gave one more despairing call.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 120,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

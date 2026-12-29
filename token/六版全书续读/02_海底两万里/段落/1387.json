@@ -1,0 +1,53 @@
+{
+ "id": 1387,
+ "text": "“But I never said we were going back to Europe.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "10",
+   48
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "europe",
+  "back",
+  "going"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "“But I never said we were going back to Europe.”",
+ "contrast": "",
+ "previous": 0.5007448792457581,
+ "link": 1757,
+ "similarity": 0.5564,
+ "note": "邻段对照，线索「But」。跨章 1757，共词 europe。",
+ "ask": "结合「europe」，行动改变了谁的处境？",
+ "interpretation": "这句话是直接反驳先前可能存在的误解，明确否定“返回欧洲”的说法。说话者强调自己从未提出此计划，暗示此前讨论中可能存在误传或他人曲解。短语中的“never said”具有否定性断言，与“were going back to Europe”构成具体否定对象。未解决的问题是：为何对方会误以为说话者支持或提议返回欧洲？",
+ "anchor": "“But I never said we were going back to Europe.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 122,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "返回欧洲"
+ ]
+}

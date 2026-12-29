@@ -1,0 +1,76 @@
+{
+ "id": 367,
+ "text": "“My brave Ned, that country is not clearly indicated on the map of the world; but I admit that the nationality of the two strangers is hard to determine. Neither English, French, nor German, that is quite certain. However, I am inclined to think that the commander and his companion were born in low latitudes. There is southern blood in them. But I cannot decide by their appearance whether they are Spaniards, Turks, Arabians, or Indians. As to their language, it is quite incomprehensible.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "44",
+   493
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "determine",
+  "born",
+  "spaniards",
+  "turks"
+ ],
+ "spans": [
+  [
+   0,
+   153
+  ],
+  [
+   153,
+   213
+  ],
+  [
+   213,
+   310
+  ],
+  [
+   310,
+   343
+  ],
+  [
+   343,
+   440
+  ],
+  [
+   440,
+   493
+  ]
+ ],
+ "center": [
+  0,
+  153
+ ],
+ "quote": "“My brave Ned, that country is not clearly indicated on the map of the world; but I admit that the nationality of the two strangers is hard to determine.",
+ "contrast": " But I cannot decide by their appearance whether they are Spaniards, Turks, Arabians, or Indians.",
+ "previous": 0.5268612504005432,
+ "link": 779,
+ "similarity": 0.6796,
+ "note": "邻段对照，线索「but」。跨章 779，共词 language, neither。",
+ "ask": "结合「determine」，观察者看不到什么？",
+ "interpretation": "这句话表明说话者对“那片土地”在世界地图上的位置存疑，暗示其地理坐标模糊或未被正式标注。此表述与后文“国籍难定”形成因果：因位置不明，故无法确认其所属国家。说话者虽称“勇敢的内德”，实则暗含调侃或无奈。未解决的问题是：为何地图未标示该地？是否因政治或历史原因？此为明示事实，但原因未明。",
+ "anchor": "“My brave Ned, that country is not clearly indicated on the map of the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 220,
+  "total_tokens": 323,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那片土地",
+  "国籍难定",
+  "勇敢的内德"
+ ]
+}

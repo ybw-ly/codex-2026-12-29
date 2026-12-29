@@ -1,0 +1,77 @@
+{
+ "id": 2260,
+ "text": "We were at cross-purposes. But before I could reply, he showed me an open manuscript on his table, and said, in a more serious tone, “Here, M. Aronnax, is a manuscript written in several languages. It contains the sum of my studies of the sea; and, if it please God, it shall not perish with me. This manuscript, signed with my name, completed with the history of my life, will be shut up in a little insubmersible case. The last survivor of all of us on board the Nautilus will throw this case into the sea, and it will go whither it is borne by the waves.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "25",
+   558
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "manuscript",
+  "case",
+  "purposes",
+  "languages"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   142
+  ],
+  [
+   142,
+   197
+  ],
+  [
+   197,
+   295
+  ],
+  [
+   295,
+   420
+  ],
+  [
+   420,
+   558
+  ]
+ ],
+ "center": [
+  420,
+  558
+ ],
+ "quote": " The last survivor of all of us on board the Nautilus will throw this case into the sea, and it will go whither it is borne by the waves.”",
+ "contrast": " But before I could reply, he showed me an open manuscript on his table, and said, in a more serious tone, “Here, M.",
+ "previous": 0.5530378222465515,
+ "link": 488,
+ "similarity": 0.7853,
+ "note": "邻段对照，线索「But」。跨章 488，共词 aronnax, last, nautilus。",
+ "ask": "结合「manuscript」，转变之前的必要条件是什么？",
+ "interpretation": "该短语描述一个遗嘱式安排：在“鹦鹉螺号”上最后幸存者将把装有作者手稿的防水盒投入大海，由自然力量决定其去向。此安排与前文“我们立场相左”形成转折，强调作者对知识传承的执着。明示的是遗嘱执行者与容器特性，但未说明“最后幸存者”如何确认身份或为何选择此方式，亦未解释“随波逐流”是否具象征意义。",
+ "anchor": "The last survivor of all of us on board the Nautilus will throw this c",
+ "offset": 421,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 253,
+  "total_tokens": 362,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "我们立场相左",
+  "最后幸存者",
+  "随波逐流"
+ ]
+}

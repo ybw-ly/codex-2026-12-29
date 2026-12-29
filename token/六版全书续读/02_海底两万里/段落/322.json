@@ -1,0 +1,62 @@
+{
+ "id": 322,
+ "text": "Happily the sinking movement ceased. Suddenly a noise, like iron works violently pushed aside, came from the interior of the boat. One iron plate was moved, a man appeared, uttered an odd cry, and disappeared immediately.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "70",
+   221
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "iron",
+  "aside",
+  "pushed",
+  "ceased"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   130
+  ],
+  [
+   130,
+   221
+  ]
+ ],
+ "center": [
+  36,
+  130
+ ],
+ "quote": " Suddenly a noise, like iron works violently pushed aside, came from the interior of the boat.",
+ "contrast": " One iron plate was moved, a man appeared, uttered an odd cry, and disappeared immediately.",
+ "previous": 0.525469183921814,
+ "link": 1612,
+ "similarity": 0.7525,
+ "note": "邻段对照。跨章 1612，共词 ceased, noise。",
+ "ask": "结合「iron」，行动改变了谁的处境？",
+ "interpretation": "该句描述舱内突然响起一声巨响，类比铁器被猛烈推开的声响，暗示内部结构被强行移动。此声响与后文“铁板移动、人现身”形成因果关联，暗示某种机械或人为力量触发了舱内变化。但原文未说明是谁或什么力量导致铁板移动，也未解释为何人现身又瞬间消失，其动机与机制仍属未解之谜。",
+ "anchor": "Suddenly a noise, like iron works violently pushed aside, came from th",
+ "offset": 37,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 160,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "铁板移动、人现身"
+ ]
+}

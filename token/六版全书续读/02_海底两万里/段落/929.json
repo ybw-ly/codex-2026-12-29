@@ -1,0 +1,62 @@
+{
+ "id": 929,
+ "text": "“One word only, Master Land,” I said to the harpooner, who was beginning to ravage another cocoanut-tree. “Cocoanuts are good things, but before filling the canoe with them, it would be wise to reconnoiter and see if the island does not produce some substance not less useful. Fresh vegetables would be welcome on board the Nautilus.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "12",
+   334
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "cocoanut",
+  "cocoanuts",
+  "vegetables",
+  "welcome"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ],
+  [
+   105,
+   276
+  ],
+  [
+   276,
+   334
+  ]
+ ],
+ "center": [
+  105,
+  276
+ ],
+ "quote": " “Cocoanuts are good things, but before filling the canoe with them, it would be wise to reconnoiter and see if the island does not produce some substance not less useful.",
+ "contrast": "“One word only, Master Land,” I said to the harpooner, who was beginning to ravage another cocoanut-tree.",
+ "previous": 0.5779880881309509,
+ "link": 1031,
+ "similarity": 0.7083,
+ "note": "邻段对照，线索「but」。跨章 1031，共词 canoe, island, nautilus。",
+ "ask": "结合「cocoanut」，答复改变了先前哪项要求？",
+ "interpretation": "说话者提醒捕鲸手，椰子虽好，但不应只顾收集，应先侦察岛屿是否有更实用之物。此语暗示资源利用需优先级判断，非单纯采集。与后文“新鲜蔬菜”形成对比，凸显实用价值的多元性。未解决的问题：为何说话者未提及当前已知资源，是否隐含对现有物资的不满？",
+ "anchor": "“Cocoanuts are good things, but before filling the canoe with them, it",
+ "offset": 106,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 192,
+  "total_tokens": 275,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "新鲜蔬菜"
+ ]
+}

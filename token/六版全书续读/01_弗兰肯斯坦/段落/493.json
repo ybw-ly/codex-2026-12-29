@@ -1,0 +1,54 @@
+{
+ "id": 493,
+ "text": "“I consent to your demand, on your solemn oath to quit Europe for ever, and every other place in the neighbourhood of man, as soon as I shall deliver into your hands a female who will accompany you in your exile.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "17",
+   213
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "europe",
+  "neighbourhood",
+  "deliver",
+  "female"
+ ],
+ "spans": [
+  [
+   0,
+   213
+  ]
+ ],
+ "center": [
+  0,
+  213
+ ],
+ "quote": "“I consent to your demand, on your solemn oath to quit Europe for ever, and every other place in the neighbourhood of man, as soon as I shall deliver into your hands a female who will accompany you in your exile.”",
+ "contrast": "",
+ "previous": 0.5203239917755127,
+ "link": 570,
+ "similarity": 0.6405,
+ "note": "邻段对照。跨章 570，共词 quit。",
+ "ask": "结合「europe」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明说话者有条件地接受对方的要求，其核心条件是对方必须以庄严誓言永久离开欧洲及人类聚居区。此承诺构成交易的担保，确保说话者交付女性后对方不会反悔。明示的是交易结构与约束机制，但未说明为何说话者愿意以如此极端条件交换，也未解释“人类聚居区”是否包含非欧洲地区，此为原文未解决之具体问题。",
+ "anchor": "“I consent to your demand, on your solemn oath to quit Europe for ever",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 160,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "人类聚居区"
+ ]
+}

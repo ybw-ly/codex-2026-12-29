@@ -1,0 +1,49 @@
+{
+ "id": 472,
+ "text": "附：黃丹",
+ "chapter": "鉛",
+ "source": [
+  [
+   "OEBPS/6272271799654352539_25273-0-2.txt.html",
+   "id00472",
+   4
+  ]
+ ],
+ "heading": false,
+ "role": "史料事例",
+ "alternative": "推理辨误",
+ "terms": [
+  "黃丹"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ]
+ ],
+ "center": [
+  0,
+  4
+ ],
+ "quote": "附：黃丹",
+ "contrast": "",
+ "previous": 0.4394535720348358,
+ "link": 526,
+ "similarity": 0.66,
+ "note": "邻段对照。跨章 526，共词 黃丹。",
+ "ask": "结合「黃丹」，记载来自亲历还是转述？",
+ "interpretation": "“附：黃丹”为文末附注，表明下文将补充说明“黃丹”这一术语，可能涉及其成分、用途或历史。该短语与前文无直接逻辑关联，仅作补充提示。其“附”字暗示正文未尽，需结合后续内容理解。当前段落未解释“黃丹”，亦未说明为何需附注，此为原文未解决之具体问题。",
+ "anchor": "附：黃丹",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 109,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

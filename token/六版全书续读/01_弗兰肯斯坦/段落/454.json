@@ -1,0 +1,78 @@
+{
+ "id": 454,
+ "text": "“And now, with the world before me, whither should I bend my steps? I resolved to fly far from the scene of my misfortunes; but to me, hated and despised, every country must be equally horrible. At length the thought of you crossed my mind. I learned from your papers that you were my father, my creator; and to whom could I apply with more fitness than to him who had given me life? Among the lessons that Felix had bestowed upon Safie, geography had not been omitted. I had learned from these the relative situations of the different countries of the earth. You had mentioned Geneva as the name of your native town; and towards this place I resolved to proceed.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "16",
+   663
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "learned",
+  "despised",
+  "geography",
+  "relative"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   194
+  ],
+  [
+   194,
+   240
+  ],
+  [
+   240,
+   383
+  ],
+  [
+   383,
+   469
+  ],
+  [
+   469,
+   559
+  ],
+  [
+   559,
+   663
+  ]
+ ],
+ "center": [
+  559,
+  663
+ ],
+ "quote": " You had mentioned Geneva as the name of your native town; and towards this place I resolved to proceed.",
+ "contrast": " I resolved to fly far from the scene of my misfortunes; but to me, hated and despised, every country must be equally horrible.",
+ "previous": 0.5442059636116028,
+ "link": 508,
+ "similarity": 0.7681,
+ "note": "邻段对照，线索「but」。跨章 508，共词 country, father。",
+ "ask": "结合「learned」，观察者看不到什么？",
+ "interpretation": "“you had mentioned Geneva as the name of your native town”是作者基于对父亲文献的阅读所获得的明确信息，直接促成其选择前往日内瓦的决定。“towards this place I resolved to proceed”表明行动方向已确立，地理知识（来自Felix对Safie的教育）使该决策具备可操作性。但原文未说明作者如何确认父亲文献的真实性，亦未解释为何日内瓦在情感上优于其他可能目的地。",
+ "anchor": "You had mentioned Geneva as the name of your native town; and towards ",
+ "offset": 560,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 258,
+  "total_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "you had mentioned Geneva as the name of your native town"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 2109,
+ "text": "“Good, Ned!” and I held out my hand to the Canadian.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "14",
+   52
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "held",
+  "good",
+  "hand",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   52
+  ]
+ ],
+ "center": [
+  12,
+  52
+ ],
+ "quote": " and I held out my hand to the Canadian.",
+ "contrast": "“Good, Ned!”",
+ "previous": 0.6106520891189575,
+ "link": 2188,
+ "similarity": 0.699,
+ "note": "邻段对照。跨章 2188，共词 good。",
+ "ask": "结合「held」，答复改变了先前哪项要求？",
+ "interpretation": "“and I held out my hand to the Canadian”表明说话者主动伸出手，意图与加拿大人建立直接互动，可能象征友好、合作或协议达成。此动作紧接前文“Good, Ned!”，暗示对Ned的回应或认可，而“Canadian”身份则明确对方国籍，强化场景中的跨文化元素。未说明该动作是否被接受或后续反应，故无法判断互动是否成功。",
+ "anchor": "and I held out my hand to the Canadian.",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 125,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

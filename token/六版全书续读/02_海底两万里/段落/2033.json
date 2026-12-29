@@ -1,0 +1,158 @@
+{
+ "id": 2033,
+ "text": "THE NEXT DAY, THE 22d of March, at six in the morning, preparations for departure were begun. The last gleams of twilight were melting into night. The cold was great; the constellations shone with wonderful intensity. In the zenith glittered that wondrous Southern Cross—the polar bear of antarctic regions. The thermometer showed twelve degrees below zero, and when the wind freshened, it was most biting. Flakes of ice increased on the open water. The sea seemed everywhere alike. Numerous blackish patches spread on the surface, showing the formation of fresh ice. Evidently the southern basin, frozen during the six winter months, was absolutely inaccessible. What became of the whales in that time? Doubtless they went beneath the icebergs, seeking more practicable seas. As to the seals and morses, accustomed to live in a hard climate, they remained on these icy shores. These creatures have the instinct to break holes in the ice-fields, and to keep them open. To these holes they come for breath; when the birds, driven away by the cold, have emigrated to the north, these sea mammals remain sole masters of the polar continent. But the reservoirs were filling with water, and the Nautilus was slowly descending. At 1,000 feet deep it stopped; its screw beat the waves, and it advanced straight toward the north, at a speed of fifteen miles an hour. Toward night it was already floating under the immense body of an iceberg. At three in the morning I was awakened by a violent shock. I sat up in my bed and listened in the darkness, when I was thrown into the middle of the room. The Nautilus, after having struck, had rebounded violently. I groped along the partition, and by the staircase to the saloon, which was lit by the luminous ceiling. The furniture was upset. Fortunately the windows were firmly set, and had held fast. The pictures on the starboard side, from being no longer vertical, were clinging to the paper, while those of the port side were hanging at least a foot from the wall. The Nautilus was lying on its starboard side perfectly motionless. I heard footsteps, and a confusion of voices; but Captain Nemo did not appear. As I was leaving the saloon, Ned Land and Conseil entered.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "3",
+   2211
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "holes",
+  "polar",
+  "starboard",
+  "side"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   146
+  ],
+  [
+   146,
+   217
+  ],
+  [
+   217,
+   307
+  ],
+  [
+   307,
+   406
+  ],
+  [
+   406,
+   449
+  ],
+  [
+   449,
+   482
+  ],
+  [
+   482,
+   567
+  ],
+  [
+   567,
+   663
+  ],
+  [
+   663,
+   703
+  ],
+  [
+   703,
+   776
+  ],
+  [
+   776,
+   877
+  ],
+  [
+   877,
+   968
+  ],
+  [
+   968,
+   1137
+  ],
+  [
+   1137,
+   1221
+  ],
+  [
+   1221,
+   1358
+  ],
+  [
+   1358,
+   1433
+  ],
+  [
+   1433,
+   1492
+  ],
+  [
+   1492,
+   1588
+  ],
+  [
+   1588,
+   1648
+  ],
+  [
+   1648,
+   1753
+  ],
+  [
+   1753,
+   1778
+  ],
+  [
+   1778,
+   1838
+  ],
+  [
+   1838,
+   2006
+  ],
+  [
+   2006,
+   2073
+  ],
+  [
+   2073,
+   2152
+  ],
+  [
+   2152,
+   2211
+  ]
+ ],
+ "center": [
+  1358,
+  1433
+ ],
+ "quote": " Toward night it was already floating under the immense body of an iceberg.",
+ "contrast": " But the reservoirs were filling with water, and the Nautilus was slowly descending.",
+ "previous": 0.4334423542022705,
+ "link": 1976,
+ "similarity": 0.9157,
+ "note": "邻段对照，线索「But」。跨章 1976，共词 polar, morning, open, saloon。",
+ "ask": "结合「holes」，行动改变了谁的处境？",
+ "interpretation": "“Toward night it was already floating under the immense body of an iceberg” 描述潜艇在傍晚时分潜入巨大冰山下方，暗示其正穿越冰封海域。此句与前文“海面结冰、鲸鱼与海豹栖息冰下”形成空间呼应，说明潜艇已进入极地冰区。但原文未解释为何选择此时潜行，也未说明冰山是否对航行构成威胁，或是否为刻意规避冰层。此句明示位置与时间，但未解决潜艇如何安全通过冰山的潜在风险。",
+ "anchor": "Toward night it was already floating under the immense body of an iceb",
+ "offset": 1359,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 599,
+  "total_tokens": 722,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海面结冰、鲸鱼与海豹栖息冰下"
+ ]
+}

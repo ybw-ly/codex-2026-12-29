@@ -1,0 +1,51 @@
+{
+ "id": 1879,
+ "text": "“Never mind,” said Ned Land urgently.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "17",
+   37
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "urgently",
+  "mind",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“Never mind,” said Ned Land urgently.",
+ "contrast": "",
+ "previous": 0.304931104183197,
+ "link": 1581,
+ "similarity": 0.7889,
+ "note": "与上段关联较弱。跨章 1581，共词 land。",
+ "ask": "结合「urgently」，答复改变了先前哪项要求？",
+ "interpretation": "“Never mind”是Ned Land在紧急情境下说出的简短回应，语气急促（urgently），暗示他试图打断或压制某种讨论，可能涉及危险或紧迫行动。此语句明示其情绪紧张，但未说明他针对何人何事，也未揭示其真实意图是否为安抚、拒绝或警告。原文未交代“Never mind”是否被他人接受或后续行动如何展开，留下语义与情境的未解缺口。",
+ "anchor": "“Never mind,” said Ned Land urgently.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 118,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

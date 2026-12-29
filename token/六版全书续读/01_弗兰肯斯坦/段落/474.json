@@ -1,0 +1,72 @@
+{
+ "id": 474,
+ "text": "“While I was overcome by these feelings, I left the spot where I had committed the murder, and seeking a more secluded hiding-place, I entered a barn which had appeared to me to be empty. A woman was sleeping on some straw; she was young: not indeed so beautiful as her whose portrait I held; but of an agreeable aspect and blooming in the loveliness of youth and health. Here, I thought, is one of those whose joy-imparting smiles are bestowed on all but me. And then I bent over her, and whispered, ‘Awake, fairest, thy lover is near—he who would give his life but to obtain one look of affection from thine eyes: my beloved, awake!’",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "36",
+   635
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "awake",
+  "seeking",
+  "barn",
+  "empty"
+ ],
+ "spans": [
+  [
+   0,
+   187
+  ],
+  [
+   187,
+   371
+  ],
+  [
+   371,
+   459
+  ],
+  [
+   459,
+   634
+  ],
+  [
+   634,
+   635
+  ]
+ ],
+ "center": [
+  459,
+  634
+ ],
+ "quote": " And then I bent over her, and whispered, ‘Awake, fairest, thy lover is near—he who would give his life but to obtain one look of affection from thine eyes: my beloved, awake!",
+ "contrast": " A woman was sleeping on some straw; she was young: not indeed so beautiful as her whose portrait I held; but of an agreeable aspect and blooming in the loveliness of youth and health.",
+ "previous": 0.5158185362815857,
+ "link": 290,
+ "similarity": 0.7352,
+ "note": "邻段对照，线索「but」。跨章 290，向量相近，未命中共词。",
+ "ask": "结合「awake」，观察者看不到什么？",
+ "interpretation": "作者描述自己潜入谷仓后，俯身贴近熟睡女子并低声唤醒她，用“最美丽”和“情人”等词营造亲密氛围，暗示其意图并非单纯求救或惊扰，而是带有情感操控色彩。此句与前文“寻求隐秘藏身之处”形成心理转折——从逃避到主动介入。未解决的问题：为何此时选择唤醒而非直接逃离？是否因情感冲动或预设后续行动？",
+ "anchor": "And then I bent over her, and whispered, ‘Awake, fairest, thy lover is",
+ "offset": 460,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 270,
+  "total_tokens": 368,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最美丽",
+  "情人",
+  "寻求隐秘藏身之处"
+ ]
+}

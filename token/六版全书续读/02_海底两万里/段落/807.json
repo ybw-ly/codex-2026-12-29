@@ -1,0 +1,63 @@
+{
+ "id": 807,
+ "text": "What a scene! We were dumb; our hearts beat fast before this shipwreck, taken as it were from life, and photographed in its last moments. And I saw already, coming toward it with hungry eyes, enormous sharks, attracted by the human flesh.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "32",
+   238
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "shipwreck",
+  "hungry",
+  "dumb",
+  "attracted"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   137
+  ],
+  [
+   137,
+   238
+  ]
+ ],
+ "center": [
+  13,
+  137
+ ],
+ "quote": " We were dumb; our hearts beat fast before this shipwreck, taken as it were from life, and photographed in its last moments.",
+ "contrast": " And I saw already, coming toward it with hungry eyes, enormous sharks, attracted by the human flesh.",
+ "previous": 0.6679197549819946,
+ "link": 2351,
+ "similarity": 0.7721,
+ "note": "延续上段。跨章 2351，共词 human, eyes, last。",
+ "ask": "结合「shipwreck」，观察者看不到什么？",
+ "interpretation": "我们当时惊呆了，心跳加速，目睹这艘船在沉没前被真实捕捉的瞬间。短语“taken as it were from life”强调画面如真实记录般震撼，暗示摄影技术或时机之精准，使观众产生身临其境之感。但未说明为何“我们”如此反应，也未解释“从生命中取景”是否指摄影手法或自然巧合。",
+ "anchor": "We were dumb; our hearts beat fast before this shipwreck, taken as it ",
+ "offset": 14,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 171,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们",
+  "从生命中取景"
+ ]
+}

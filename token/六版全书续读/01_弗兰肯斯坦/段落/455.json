@@ -1,0 +1,79 @@
+{
+ "id": 455,
+ "text": "“But how was I to direct myself? I knew that I must travel in a south-westerly direction to reach my destination; but the sun was my only guide. I did not know the names of the towns that I was to pass through, nor could I ask information from a single human being; but I did not despair. From you only could I hope for succour, although towards you I felt no sentiment but that of hatred. Unfeeling, heartless creator! you had endowed me with perceptions and passions, and then cast me abroad an object for the scorn and horror of mankind. But on you only had I any claim for pity and redress, and from you I determined to seek that justice which I vainly attempted to gain from any other being that wore the human form.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "17",
+   721
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "destination",
+  "succour",
+  "heartless",
+  "towns"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   144
+  ],
+  [
+   144,
+   288
+  ],
+  [
+   288,
+   389
+  ],
+  [
+   389,
+   419
+  ],
+  [
+   419,
+   540
+  ],
+  [
+   540,
+   721
+  ]
+ ],
+ "center": [
+  32,
+  144
+ ],
+ "quote": " I knew that I must travel in a south-westerly direction to reach my destination; but the sun was my only guide.",
+ "contrast": "“But how was I to direct myself?",
+ "previous": 0.7400117516517639,
+ "link": 728,
+ "similarity": 0.7509,
+ "note": "延续上段，线索「But」。跨章 728，共词 information, despair, hope。",
+ "ask": "结合「destination」，动机来自自述还是旁观推断？",
+ "interpretation": "作者明确知晓行进方向为西南，这是其抵达目的地的必要条件，但缺乏地理知识与人类协助，仅凭太阳导航。此认知与“无名城镇”“无人可问”形成对比，凸显其处境孤立。他虽恨造物主，仍寄望于其获得救赎，暗示方向认知是其唯一可依赖的理性基础。未解问题：为何仅凭太阳能准确判断西南方向，而无其他参照物？",
+ "anchor": "I knew that I must travel in a south-westerly direction to reach my de",
+ "offset": 33,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 278,
+  "total_tokens": 378,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无名城镇",
+  "无人可问"
+ ]
+}

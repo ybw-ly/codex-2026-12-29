@@ -1,0 +1,59 @@
+{
+ "id": 949,
+ "text": "“Very well, prepare yourself for a juicy thing. If you do not come for more, I am no longer the king of harpooners.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "32",
+   116
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "harpooners",
+  "prepare",
+  "king",
+  "juicy"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   116
+  ]
+ ],
+ "center": [
+  47,
+  116
+ ],
+ "quote": " If you do not come for more, I am no longer the king of harpooners.”",
+ "contrast": "“Very well, prepare yourself for a juicy thing.",
+ "previous": 0.4683825373649597,
+ "link": 222,
+ "similarity": 0.7093,
+ "note": "邻段对照，线索「If」。跨章 222，向量相近，未命中共词。",
+ "ask": "结合「harpooners」，行动改变了谁的处境？",
+ "interpretation": "这句话是说话者对听者的警告或挑战，暗示若对方不继续追求更多利益或冒险，说话者将失去其“捕鲸者之王”的地位。此语境中，“king of harpooners”象征权威与主导权，与“come for more”形成条件关系——不行动即丧失地位。明示的是权力转移的条件，但未说明“更多”具体指什么，也未解释为何失去地位即等于失去权力。",
+ "anchor": "If you do not come for more, I am no longer the king of harpooners.”",
+ "offset": 48,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 149,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "捕鲸者之王",
+  "更多"
+ ]
+}

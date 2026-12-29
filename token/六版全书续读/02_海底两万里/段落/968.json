@@ -1,0 +1,65 @@
+{
+ "id": 968,
+ "text": "Indeed, under the thick foliage of this wood, a world of parrots were flying from branch to branch, only needing a careful education to speak the human language. For the moment, they were chattering with parrots of all colors, and grave cockatoos, who seemed to meditate upon some philosophical problem, while brilliant red lories passed like a piece of bunting carried away by the breeze; Papuans, with the finest azure colors, and in all a variety of winged things most charming to behold, but few eatable.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "51",
+   508
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "parrots",
+  "branch",
+  "colors",
+  "education"
+ ],
+ "spans": [
+  [
+   0,
+   161
+  ],
+  [
+   161,
+   406
+  ],
+  [
+   406,
+   508
+  ]
+ ],
+ "center": [
+  0,
+  161
+ ],
+ "quote": "Indeed, under the thick foliage of this wood, a world of parrots were flying from branch to branch, only needing a careful education to speak the human language.",
+ "contrast": "e finest azure colors, and in all a variety of winged things most charming to behold, but few eatable.",
+ "previous": 0.5047802925109863,
+ "link": 1991,
+ "similarity": 0.7492,
+ "note": "邻段对照，线索「but」。跨章 1991，共词 winged, passed。",
+ "ask": "结合「parrots」，观察者看不到什么？",
+ "interpretation": "该短语明示作者正以“确实”开头，强调下文所见之景真实存在。其后“under the thick foliage of this wood”点明观察场景——浓密树冠下的森林，暗示视觉被遮蔽，需仰视或穿透枝叶才能看见。短语“a world of parrots were”将鹦鹉群比作“世界”，赋予其动态与丰盛感，暗示其数量之多、色彩之绚烂。此句为后续描写不同种类鹦鹉的铺垫，但未解释为何“确实”在此处强调，亦未说明作者为何选择“世界”这一抽象词形容鸟类群落。",
+ "anchor": "Indeed, under the thick foliage of this wood, a world of parrots were ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 142,
+  "prompt_tokens": 228,
+  "total_tokens": 370,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "确实",
+  "世界",
+  "确实",
+  "世界"
+ ]
+}

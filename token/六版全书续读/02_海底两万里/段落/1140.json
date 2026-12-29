@@ -1,0 +1,58 @@
+{
+ "id": 1140,
+ "text": "Meanwhile, I was absorbed in my own reflections, and could think of nothing but the strange fear depicted in the captain’s countenance. I was utterly at a loss to account for it, when my cogitations were disturbed by these words from Ned Land:",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "35",
+   243
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "disturbed",
+  "absorbed",
+  "reflections",
+  "countenance"
+ ],
+ "spans": [
+  [
+   0,
+   135
+  ],
+  [
+   135,
+   243
+  ]
+ ],
+ "center": [
+  0,
+  135
+ ],
+ "quote": "Meanwhile, I was absorbed in my own reflections, and could think of nothing but the strange fear depicted in the captain’s countenance.",
+ "contrast": " I was utterly at a loss to account for it, when my cogitations were disturbed by these words from Ned Land:",
+ "previous": 0.5429090857505798,
+ "link": 1796,
+ "similarity": 0.7141,
+ "note": "邻段对照，线索「but」。跨章 1796，共词 strange。",
+ "ask": "结合「disturbed」，动机来自自述还是旁观推断？",
+ "interpretation": "此时我正沉溺于自我思索，全神贯注于船长脸上那莫名的恐惧，竟无从解释。此句明示“我”被内心思绪占据，与后文“Ned Land打断”形成对比，凸显“我”思维的专注与孤立。但为何“我”对船长恐惧如此执着？是否暗示“我”自身亦有隐忧？原文未解释“我”为何如此聚焦于船长情绪，留下心理动机未解之谜。",
+ "anchor": "Meanwhile, I was absorbed in my own reflections, and could think of no",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 166,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Ned Land打断"
+ ]
+}

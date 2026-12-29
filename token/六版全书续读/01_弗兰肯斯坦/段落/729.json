@@ -1,0 +1,55 @@
+{
+ "id": 729,
+ "text": "I exchanged my land-sledge for one fashioned for the inequalities of the Frozen Ocean; and purchasing a plentiful stock of provisions, I departed from land.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "21",
+   156
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "land",
+  "fashioned",
+  "inequalities",
+  "stock"
+ ],
+ "spans": [
+  [
+   0,
+   156
+  ]
+ ],
+ "center": [
+  0,
+  156
+ ],
+ "quote": "I exchanged my land-sledge for one fashioned for the inequalities of the Frozen Ocean; and purchasing a plentiful stock of provisions, I departed from land.",
+ "contrast": "",
+ "previous": 0.5740280151367188,
+ "link": 324,
+ "similarity": 0.7066,
+ "note": "邻段对照。跨章 324，向量相近，未命中共词。",
+ "ask": "结合「land」，观察者看不到什么？",
+ "interpretation": "作者将陆地雪橇换为专为冰海不平地形设计的雪橇，表明其已从陆地转向海洋环境。此行为与后文“购买充足补给”“离开陆地”形成行动链，体现适应新环境的准备。换雪橇是关键过渡动作，暗示地形变化对工具需求的改变。但原文未说明为何选择此特定雪橇，亦未交代换雪橇的交易细节或成本，这些信息尚待补充。",
+ "anchor": "I exchanged my land-sledge for one fashioned for the inequalities of t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 144,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "购买充足补给",
+  "离开陆地"
+ ]
+}

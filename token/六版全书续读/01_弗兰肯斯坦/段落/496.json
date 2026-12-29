@@ -1,0 +1,81 @@
+{
+ "id": 496,
+ "text": "His tale had occupied the whole day; and the sun was upon the verge of the horizon when he departed. I knew that I ought to hasten my descent towards the valley, as I should soon be encompassed in darkness; but my heart was heavy, and my steps slow. The labour of winding among the little paths of the mountains, and fixing my feet firmly as I advanced, perplexed me, occupied as I was by the emotions which the occurrences of the day had produced. Night was far advanced when I came to the half-way resting-place, and seated myself beside the fountain. The stars shone at intervals, as the clouds passed from over them; the dark pines rose before me, and every here and there a broken tree lay on the ground: it was a scene of wonderful solemnity, and stirred strange thoughts within me. I wept bitterly; and clasping my hands in agony, I exclaimed, “Oh! stars, and clouds, and winds, ye are all about to mock me: if ye really pity me, crush sensation and memory; let me become as nought; but if not, depart, depart, and leave me in darkness.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "20",
+   1044
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "depart",
+  "stars",
+  "advanced",
+  "clouds"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   249
+  ],
+  [
+   249,
+   448
+  ],
+  [
+   448,
+   553
+  ],
+  [
+   553,
+   788
+  ],
+  [
+   788,
+   855
+  ],
+  [
+   855,
+   1044
+  ]
+ ],
+ "center": [
+  100,
+  249
+ ],
+ "quote": " I knew that I ought to hasten my descent towards the valley, as I should soon be encompassed in darkness; but my heart was heavy, and my steps slow.",
+ "contrast": "His tale had occupied the whole day; and the sun was upon the verge of the horizon when he departed.",
+ "previous": 0.6832901835441589,
+ "link": 574,
+ "similarity": 0.8327,
+ "note": "延续上段，线索「but」。跨章 574，共词 clouds, exclaimed, scene, little。",
+ "ask": "结合「depart」，观察者看不到什么？",
+ "interpretation": "作者明知应加快下山速度以免陷入黑暗，却因情绪沉重而行动迟缓，凸显心理矛盾。此认知与“应速行”形成明示的理性判断，与“步履迟缓”的行为构成张力，暗示情感压倒理性。环境描写（星云、松林、断木）强化孤寂氛围，但未解释为何“情感”会如此强烈，亦未说明“黑暗”象征何物，使情绪根源仍悬而未决。",
+ "anchor": "I knew that I ought to hasten my descent towards the valley, as I shou",
+ "offset": 101,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 356,
+  "total_tokens": 461,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "应速行",
+  "步履迟缓",
+  "情感",
+  "黑暗"
+ ]
+}

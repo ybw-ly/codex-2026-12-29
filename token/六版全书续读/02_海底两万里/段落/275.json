@@ -1,0 +1,63 @@
+{
+ "id": 275,
+ "text": "“Yes, broken by the monster’s teeth. It is the only injury the Abraham Lincoln has sustained. But it is a bad lookout for us—she no longer answers her helm.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "22",
+   157
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "injury",
+  "sustained",
+  "answers",
+  "lookout"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ],
+  [
+   36,
+   93
+  ],
+  [
+   93,
+   157
+  ]
+ ],
+ "center": [
+  36,
+  93
+ ],
+ "quote": " It is the only injury the Abraham Lincoln has sustained.",
+ "contrast": " But it is a bad lookout for us—she no longer answers her helm.”",
+ "previous": 0.5579677224159241,
+ "link": 2319,
+ "similarity": 0.7176,
+ "note": "邻段对照，线索「But」。跨章 2319，共词 monster, abraham, lincoln, longer。",
+ "ask": "结合「injury」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“亚伯拉罕·林肯号”仅受此一处损伤，强调其损伤的唯一性与严重性。此表述与后文“她不再回应舵令”形成因果关联——单一损伤导致关键操控失效，暗示损伤位置或性质具有致命性。但原文未说明损伤具体部位或为何仅此一处，亦未解释为何此伤足以瘫痪舵机，这是尚未解决的具体问题。",
+ "anchor": "It is the only injury the Abraham Lincoln has sustained.",
+ "offset": 37,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 147,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号",
+  "她不再回应舵令"
+ ]
+}

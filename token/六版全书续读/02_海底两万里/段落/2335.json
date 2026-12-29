@@ -1,0 +1,76 @@
+{
+ "id": 2335,
+ "text": "“I am the law, and I am the judge! I am the oppressed, and there is the oppressor! Through him I have lost all that I loved, cherished, and venerated—country, wife, children, father, and mother. I saw all perish! All that I hate is there! Say no more!”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "38",
+   252
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "wife",
+  "children",
+  "father",
+  "loved"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   82
+  ],
+  [
+   82,
+   194
+  ],
+  [
+   194,
+   212
+  ],
+  [
+   212,
+   238
+  ],
+  [
+   238,
+   252
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "“I am the law, and I am the judge!",
+ "contrast": " Through him I have lost all that I loved, cherished, and venerated—country, wife, children, father, and mother.",
+ "previous": 0.48045483231544495,
+ "link": 453,
+ "similarity": 0.7177,
+ "note": "邻段对照。跨章 453，向量相近，未命中共词。",
+ "ask": "结合「wife」，观察者看不到什么？",
+ "interpretation": "该短语表明说话者将自身等同于法律与审判者，强调其权威性与裁决权。结合后文“我就是被压迫者”，暗示其身份双重性：既是执行正义者，也是受害者。此宣言与“我失去一切”形成张力，暗示法律在此情境中已失效或被扭曲。未解决的问题：为何说话者同时是法律与受害者？其“法官”身份是否合法？",
+ "anchor": "“I am the law, and I am the judge!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 178,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我就是被压迫者",
+  "我失去一切",
+  "法官"
+ ]
+}

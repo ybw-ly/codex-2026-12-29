@@ -1,0 +1,74 @@
+{
+ "id": 1363,
+ "text": "Happily, with the captain’s and Conseil’s sharp friction, I saw consciousness return by degrees. He opened his eyes. What was his surprise, his terror even, at seeing four great copper heads leaning over him! And, above all, what must he have thought when Captain Nemo, drawing from the pocket of his dress a bag of pearls, placed it in his hand! This munificent charity from the man of the waters to the poor Cingalese was accepted with a trembling hand. His wondering eyes showed that he knew not to what superhuman beings he owed both fortune and life.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "53",
+   555
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "superhuman",
+  "consciousness",
+  "charity",
+  "accepted"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ],
+  [
+   96,
+   116
+  ],
+  [
+   116,
+   208
+  ],
+  [
+   208,
+   346
+  ],
+  [
+   346,
+   455
+  ],
+  [
+   455,
+   555
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "Happily, with the captain’s and Conseil’s sharp friction, I saw consciousness return by degrees.",
+ "contrast": " His wondering eyes showed that he knew not to what superhuman beings he owed both fortune and life.",
+ "previous": 0.6909087896347046,
+ "link": 1935,
+ "similarity": 0.7562,
+ "note": "延续上段。跨章 1935，共词 surprise, drawing, nemo。",
+ "ask": "结合「superhuman」，动机来自自述还是旁观推断？",
+ "interpretation": "“Happily, with the captain’s and Conseil’s sharp friction”表明作者观察到两人之间紧张互动，但“Happily”暗示这种摩擦并未导致负面后果，反而促成了主角意识恢复。摩擦可能指他们对伤者态度不同，但作者以“Happily”强调其积极结果。未解问题：为何“sharp friction”会“happily”促成恢复？是否摩擦本身有治疗作用？或仅为作者主观评价？",
+ "anchor": "Happily, with the captain’s and Conseil’s sharp friction, I saw consci",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 242,
+  "total_tokens": 343,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "happily"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 648,
+ "text": "“Yet I fear that the same feelings now exist that made you so miserable a year ago, even perhaps augmented by time. I would not disturb you at this period when so many misfortunes weigh upon you; but a conversation that I had with my uncle previous to his departure renders some explanation necessary before we meet.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "13",
+   316
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "augmented",
+  "previous",
+  "renders",
+  "explanation"
+ ],
+ "spans": [
+  [
+   0,
+   115
+  ],
+  [
+   115,
+   316
+  ]
+ ],
+ "center": [
+  115,
+  316
+ ],
+ "quote": " I would not disturb you at this period when so many misfortunes weigh upon you; but a conversation that I had with my uncle previous to his departure renders some explanation necessary before we meet.",
+ "contrast": "“Yet I fear that the same feelings now exist that made you so miserable a year ago, even perhaps augmented by time.",
+ "previous": 0.7103903293609619,
+ "link": 217,
+ "similarity": 0.7297,
+ "note": "延续上段，线索「Yet」。跨章 217，共词 fear, feelings, time。",
+ "ask": "结合「augmented」，转变之前的必要条件是什么？",
+ "interpretation": "作者明确表示不愿在此时打扰对方，因对方正承受多重不幸。此句与前文“恐惧相同情绪重现”形成因果：担忧对方情绪恶化，故主动回避。同时，后文提及与叔叔的谈话需解释，暗示此句为过渡，为后续说明铺垫。未解决的问题：为何作者明知对方痛苦仍坚持解释？是否另有隐情？",
+ "anchor": "I would not disturb you at this period when so many misfortunes weigh ",
+ "offset": 116,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 180,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "恐惧相同情绪重现"
+ ]
+}

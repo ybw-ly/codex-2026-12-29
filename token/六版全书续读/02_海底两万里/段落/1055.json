@@ -1,0 +1,63 @@
+{
+ "id": 1055,
+ "text": "“Ah!” said Captain Nemo quietly. “They are come with their canoes?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "57",
+   67
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "canoes",
+  "quietly",
+  "come",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   32
+  ],
+  [
+   32,
+   67
+  ]
+ ],
+ "center": [
+  5,
+  32
+ ],
+ "quote": " said Captain Nemo quietly.",
+ "contrast": " “They are come with their canoes?”",
+ "previous": 0.5046772360801697,
+ "link": 1947,
+ "similarity": 0.7967,
+ "note": "邻段对照。跨章 1947，共词 nemo。",
+ "ask": "结合「canoes」，答复改变了先前哪项要求？",
+ "interpretation": "“said Captain Nemo quietly”表明说话者情绪克制，语调低沉，暗示其对当前情境的警觉或隐忍。此短语与后文“他们带着独木舟来了”形成张力，暗示Nemo已预判对方行动，但选择不声张。明示的是Nemo的反应方式，猜测其内心是否已有应对策略。原文未交代他为何如此安静，也未说明“他们”是否为威胁或盟友。",
+ "anchor": "said Captain Nemo quietly.",
+ "offset": 6,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 125,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们带着独木舟来了",
+  "他们"
+ ]
+}

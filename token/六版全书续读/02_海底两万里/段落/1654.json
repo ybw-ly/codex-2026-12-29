@@ -1,0 +1,55 @@
+{
+ "id": 1654,
+ "text": "The Nautilus had to maneuver very carefully so as not to strike against this submarine barrier.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "13",
+   95
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "barrier",
+  "maneuver",
+  "strike",
+  "carefully"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "The Nautilus had to maneuver very carefully so as not to strike against this submarine barrier.",
+ "contrast": "",
+ "previous": 0.5738306641578674,
+ "link": 2075,
+ "similarity": 0.8012,
+ "note": "邻段对照。跨章 2075，共词 maneuver, submarine, nautilus。",
+ "ask": "结合「barrier」，转变之前的必要条件是什么？",
+ "interpretation": "“the Nautilus had to maneuver very carefully so as not to strike against”表明潜艇需谨慎操作以避开障碍物，暗示该障碍物具有危险性且位置固定。此句强调行动的必要性，与前文提及的“submarine barrier”形成因果关系。未说明障碍物材质或具体威胁程度，亦未解释为何“非常小心”是唯一可行方案。",
+ "anchor": "The Nautilus had to maneuver very carefully so as not to strike agains",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 133,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Nautilus had to maneuver very carefully so as not to strike against",
+  "非常小心"
+ ]
+}

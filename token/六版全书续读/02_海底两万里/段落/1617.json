@@ -1,0 +1,78 @@
+{
+ "id": 1617,
+ "text": "To that there was no possible answer. I returned to the saloon after having breakfast, and set to work. Till five o’clock in the evening, I employed myself in arranging my notes. At that moment (ought I to attribute it to some peculiar idiosyncrasy?) I felt so great a heat that I was obliged to take off my coat of byssus! It was strange, for we were not under low latitudes; and even then, the Nautilus, submerged as it was, ought to experience no change of temperature. I looked at the manometer; it showed a depth of sixty feet, to which atmospheric heat could never attain.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "86",
+   578
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "heat",
+  "ought",
+  "arranging",
+  "attribute"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   103
+  ],
+  [
+   103,
+   178
+  ],
+  [
+   178,
+   249
+  ],
+  [
+   249,
+   323
+  ],
+  [
+   323,
+   472
+  ],
+  [
+   472,
+   578
+  ]
+ ],
+ "center": [
+  472,
+  578
+ ],
+ "quote": " I looked at the manometer; it showed a depth of sixty feet, to which atmospheric heat could never attain.",
+ "contrast": " I returned to the saloon after having breakfast, and set to work.",
+ "previous": 0.4071759879589081,
+ "link": 1804,
+ "similarity": 0.7746,
+ "note": "邻段对照。跨章 1804，共词 manometer, returned, looked, clock。",
+ "ask": "结合「heat」，动机来自自述还是旁观推断？",
+ "interpretation": "我查看了气压计，显示深度为六十英尺，这个深度本不该受大气热影响。此处“to which atmospheric heat could never attain”强调自然热源无法穿透至该水深，与前文“我脱掉亚麻外套因异常炎热”形成矛盾——既然水下应恒温，为何会热到脱衣？明示的是仪器读数与物理常识的冲突，猜测是热源是否来自船内设备或未知机制。原文未解释热为何出现。",
+ "anchor": "I looked at the manometer; it showed a depth of sixty feet, to which a",
+ "offset": 473,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 253,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我脱掉亚麻外套因异常炎热"
+ ]
+}

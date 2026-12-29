@@ -1,0 +1,53 @@
+{
+ "id": 1419,
+ "text": "“It is true,” said I; “but were not their fears exaggerated?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "42",
+   61
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "fears",
+  "exaggerated",
+  "true"
+ ],
+ "spans": [
+  [
+   0,
+   61
+  ]
+ ],
+ "center": [
+  0,
+  61
+ ],
+ "quote": "“It is true,” said I; “but were not their fears exaggerated?”",
+ "contrast": "",
+ "previous": 0.41677969694137573,
+ "link": 2218,
+ "similarity": 0.6,
+ "note": "邻段对照，线索「but」。跨章 2218，向量相近，未命中共词。",
+ "ask": "结合「fears」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是叙述者对前文所述恐惧的回应，承认部分事实成立，但质疑其程度是否被放大。其中“It is true”表明他认同某种前提，而“were not their fears exaggerated?”则暗示他怀疑情绪反应过度。两者构成转折，体现其理性反思态度。但原文未说明“恐惧”具体指什么，也未解释为何他如此判断，因此读者无法确认其评价是否客观。",
+ "anchor": "“It is true,” said I; “but were not their fears exaggerated?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 131,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "恐惧"
+ ]
+}

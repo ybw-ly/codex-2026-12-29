@@ -1,0 +1,68 @@
+{
+ "id": 632,
+ "text": "My father was enraptured on finding me freed from the vexations of a criminal charge, that I was again allowed to breathe the fresh atmosphere, and permitted to return to my native country. I did not participate in these feelings; for to me the walls of a dungeon or a palace were alike hateful. The cup of life was poisoned for ever; and although the sun shone upon me as upon the happy and gay of heart, I saw around me nothing but a dense and frightful darkness, penetrated by no light but the glimmer of two eyes that glared upon me. Sometimes they were the expressive eyes of Henry languishing in death, the dark orbs nearly covered by the lids, and the long black lashes that fringed them; sometimes it was the watery, clouded eyes of the monster as I first saw them in my chamber at Ingolstadt.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "46",
+   801
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "enraptured",
+  "participate",
+  "poisoned",
+  "glimmer"
+ ],
+ "spans": [
+  [
+   0,
+   189
+  ],
+  [
+   189,
+   295
+  ],
+  [
+   295,
+   537
+  ],
+  [
+   537,
+   782
+  ],
+  [
+   782,
+   801
+  ]
+ ],
+ "center": [
+  0,
+  189
+ ],
+ "quote": "My father was enraptured on finding me freed from the vexations of a criminal charge, that I was again allowed to breathe the fresh atmosphere, and permitted to return to my native country.",
+ "contrast": " The cup of life was poisoned for ever; and although the sun shone upon me as upon the happy and gay of heart, I saw around me nothing but a dense and frightful darkness, penetrated by no light but the glimmer of two eyes that glared upon me.",
+ "previous": 0.6635713577270508,
+ "link": 149,
+ "similarity": 0.732,
+ "note": "延续上段，线索「although」。跨章 149，共词 eyes, ingolstadt, covered, nearly。",
+ "ask": "结合「enraptured」，观察者看不到什么？",
+ "interpretation": "父亲因发现我摆脱了刑事指控的困扰、重获自由并得以返回故土而欣喜若狂。这与“我”毫无共鸣，因我对牢狱或宫殿皆无差别厌恶，生命之杯已永远被毒害。父亲的喜悦与“我”的黑暗感知形成鲜明对比，凸显二者情感世界的割裂。原文未解释父亲为何如此激动，也未说明“我”为何对自由毫无感激——这背后动机未被揭示。",
+ "anchor": "My father was enraptured on finding me freed from the vexations of a c",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 291,
+  "total_tokens": 391,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

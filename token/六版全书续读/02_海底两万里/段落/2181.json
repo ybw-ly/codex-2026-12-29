@@ -1,0 +1,49 @@
+{
+ "id": 2181,
+ "text": "“With my own eyes.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "12",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "eyes"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“With my own eyes.”",
+ "contrast": "",
+ "previous": 0.7736911177635193,
+ "link": 400,
+ "similarity": 0.6383,
+ "note": "延续上段。跨章 400，向量相近，未命中共词。",
+ "ask": "结合「eyes」，观察者看不到什么？",
+ "interpretation": "“With my own eyes.”强调亲眼所见，排除他人转述或间接证据，凸显观察者主观在场的真实性。此短语常用于强化证词或陈述的可靠性，暗示说话人拒绝依赖传闻或推断。但原文未说明该观察是否受情绪影响，也未交代观察环境是否客观，因此无法判断其证言是否完全可信。",
+ "anchor": "“With my own eyes.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 112,
+  "total_tokens": 192,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

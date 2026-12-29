@@ -1,0 +1,55 @@
+{
+ "id": 642,
+ "text": "“You wished to see, friend Ned; well, you see now.”",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "34",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "wished",
+  "friend"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ]
+ ],
+ "center": [
+  0,
+  51
+ ],
+ "quote": "“You wished to see, friend Ned; well, you see now.”",
+ "contrast": "",
+ "previous": 0.3222130537033081,
+ "link": 1897,
+ "similarity": 0.7298,
+ "note": "与上段关联较弱。跨章 1897，向量相近，未命中共词。",
+ "ask": "结合「wished」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对 Ned 的回应，表明 Ned 的愿望已达成，且带有轻微的讽刺或无奈。短语“you wished to see”暗示 Ned 曾主动要求目睹某事，而“well, you see now”则确认该事已呈现，但语气中可能隐含“你早该知道”或“你果然没看懂”的意味。未明确说明 Ned 看到的是什么，也未解释为何说话者用此方式回应，留下“Ned 的动机与期待是否被满足”的疑问。",
+ "anchor": "“You wished to see, friend Ned; well, you see now.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 128,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "you wished to see",
+  "你早该知道",
+  "你果然没看懂",
+  "Ned 的动机与期待是否被满足"
+ ]
+}

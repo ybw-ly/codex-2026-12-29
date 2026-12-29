@@ -1,0 +1,37 @@
+{
+  "source_sha": "50fd1a9d72a5a2497cf2aeafe90ca639b9de11cc09a8aeb2846bb3add2a754af",
+  "width": 1384,
+  "height": 944,
+  "frames": 120,
+  "fps": 24.0,
+  "tracks": [
+    {
+      "file": "第1栏",
+      "proxy": "part1.mp4",
+      "left": 24,
+      "top": 112,
+      "width": 440,
+      "height": 776,
+      "enabled": true
+    },
+    {
+      "file": "第2栏",
+      "proxy": "part2.mp4",
+      "left": 476,
+      "top": 112,
+      "width": 440,
+      "height": 776,
+      "enabled": false
+    },
+    {
+      "file": "第3栏",
+      "proxy": "part3.mp4",
+      "left": 920,
+      "top": 112,
+      "width": 440,
+      "height": 776,
+      "enabled": true
+    }
+  ],
+  "mode": "columns"
+}

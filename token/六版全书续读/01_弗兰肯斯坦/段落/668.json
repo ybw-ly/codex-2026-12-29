@@ -1,0 +1,68 @@
+{
+ "id": 668,
+ "text": "Preparations were made for the event; congratulatory visits were received; and all wore a smiling appearance. I shut up, as well as I could, in my own heart the anxiety that preyed there, and entered with seeming earnestness into the plans of my father, although they might only serve as the decorations of my tragedy. Through my father’s exertions, a part of the inheritance of Elizabeth had been restored to her by the Austrian government. A small possession on the shores of Como belonged to her. It was agreed that, immediately after our union, we should proceed to Villa Lavenza, and spend our first days of happiness beside the beautiful lake near which it stood.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "34",
+   669
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "preparations",
+  "congratulatory",
+  "seeming",
+  "como"
+ ],
+ "spans": [
+  [
+   0,
+   109
+  ],
+  [
+   109,
+   318
+  ],
+  [
+   318,
+   441
+  ],
+  [
+   441,
+   499
+  ],
+  [
+   499,
+   669
+  ]
+ ],
+ "center": [
+  499,
+  669
+ ],
+ "quote": " It was agreed that, immediately after our union, we should proceed to Villa Lavenza, and spend our first days of happiness beside the beautiful lake near which it stood.",
+ "contrast": " I shut up, as well as I could, in my own heart the anxiety that preyed there, and entered with seeming earnestness into the plans of my father, although they might only serve as the decorations of my tragedy.",
+ "previous": 0.646632969379425,
+ "link": 91,
+ "similarity": 0.7473,
+ "note": "邻段对照，线索「although」。跨章 91，共词 villa, lavenza, beautiful, father。",
+ "ask": "结合「preparations」，行动改变了谁的处境？",
+ "interpretation": "该短语表明双方已达成协议，婚礼后即刻前往维拉拉文萨。此安排与前文父亲努力恢复伊丽莎白部分遗产、以及他们即将在科莫湖畔共度初婚之日的设定直接关联，体现计划的仪式性与情感寄托。但原文未说明为何选择此地，也未交代实际行程是否受阻或是否如期执行，这一细节尚无解答。",
+ "anchor": "It was agreed that, immediately after our union, we should proceed to ",
+ "offset": 500,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 254,
+  "total_tokens": 346,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

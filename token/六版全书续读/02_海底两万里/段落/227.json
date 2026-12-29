@@ -1,0 +1,50 @@
+{
+ "id": 227,
+ "text": "The engineer was again called.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "52",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "engineer",
+  "called"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "The engineer was again called.",
+ "contrast": "",
+ "previous": 0.3632719814777374,
+ "link": 95,
+ "similarity": 0.65,
+ "note": "与上段关联较弱。跨章 95，共词 engineer。",
+ "ask": "结合「engineer」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明工程师被再次召唤，暗示此前已有过一次召唤，且当前事件与之前相关。\"again\" 明确指出重复性，说明问题未解决或情况再度出现。此句未说明原因或结果，仅陈述事实，因此无法判断是否紧急或是否为同一问题。未解决的具体问题是：为何工程师需再次被召唤？是否因前次处理无效？",
+ "anchor": "The engineer was again called.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 112,
+  "total_tokens": 196,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,64 @@
+{
+ "id": 977,
+ "text": "“Let us continue hunting,” replied Conseil. “Let us go toward the sea. We have arrived at the first declivities of the mountains, and I think we had better regain the region of forests.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "60",
+   186
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "hunting",
+  "regain",
+  "declivities",
+  "continue"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   70
+  ],
+  [
+   70,
+   186
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "“Let us continue hunting,” replied Conseil.",
+ "contrast": " We have arrived at the first declivities of the mountains, and I think we had better regain the region of forests.”",
+ "previous": 0.4163333475589752,
+ "link": 2156,
+ "similarity": 0.7355,
+ "note": "邻段对照。跨章 2156，共词 conseil。",
+ "ask": "结合「hunting」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil主动提议继续狩猎，表明他仍处于行动主导状态，且目标明确——向海方向推进。此句为回应前文情境，暗示狩猎未结束，也预示后续行动将结合地形变化（如山麓与森林区域）。该提议与“向海”“森林”形成空间逻辑，但未说明为何选择此路径，也未解释“狩猎”对象或目的，原文未解答此动机。",
+ "anchor": "“Let us continue hunting,” replied Conseil.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 152,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "向海",
+  "森林",
+  "狩猎"
+ ]
+}

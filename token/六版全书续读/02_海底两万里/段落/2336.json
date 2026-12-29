@@ -1,0 +1,54 @@
+{
+ "id": 2336,
+ "text": "I cast a last look at the man-of-war, which was putting on steam, and rejoined Ned and Conseil.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "39",
+   95
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "rejoined",
+  "putting",
+  "cast",
+  "steam"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "I cast a last look at the man-of-war, which was putting on steam, and rejoined Ned and Conseil.",
+ "contrast": "",
+ "previous": 0.3626960515975952,
+ "link": 1324,
+ "similarity": 0.6885,
+ "note": "与上段关联较弱。跨章 1324，共词 cast, conseil。",
+ "ask": "结合「rejoined」，转变之前的必要条件是什么？",
+ "interpretation": "作者用“cast a last look”表明主角正告别即将启程的军舰，暗示其即将离开或任务即将开始。“which was putting on steam”说明军舰正在准备航行，蒸汽动力正被激活，这是当时军舰启动的典型方式。此句连接了主角的观察动作与军舰的物理状态，暗示时间紧迫、行动即将展开。但原文未说明主角为何“最后看一眼”，也未交代其后续行动是否与军舰启航相关。",
+ "anchor": "I cast a last look at the man-of-war, which was putting on steam, and ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 144,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最后看一眼"
+ ]
+}

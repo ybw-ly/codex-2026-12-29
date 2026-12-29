@@ -1,0 +1,21 @@
+{
+  "domain": "双版排程 · 轨迹回放",
+  "project": "p50fd0a72022545b1",
+  "node": "n5c46df9f48064a4e",
+  "rev": 4,
+  "trial": "解构室 · 双版排程 · 轨迹回放",
+  "card": "item:5be4e12b670d2849cb43c6cae7582198",
+  "asset": "made:bdea843c6e3680ba214fe8af4726d2b5",
+  "sha": "38c5a90e81a73e72fe011abf10d3460cd63fbd0b2ed5fd31ef3ec0266d0fda77",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

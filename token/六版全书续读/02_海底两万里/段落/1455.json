@@ -1,0 +1,49 @@
+{
+ "id": 1455,
+ "text": "“Beneath it!”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "78",
+   13
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "beneath"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ]
+ ],
+ "center": [
+  0,
+  13
+ ],
+ "quote": "“Beneath it!”",
+ "contrast": "",
+ "previous": 0.6581764817237854,
+ "link": 985,
+ "similarity": 0.6199,
+ "note": "邻段对照。跨章 985，向量相近，未命中共词。",
+ "ask": "结合「beneath」，转变之前的必要条件是什么？",
+ "interpretation": "“Beneath it!” 是一个简短的指令性呼喊，直指某物下方隐藏的区域或结构。它暗示存在一个未被察觉的层面，可能涉及物理空间或隐喻意义。该短语与上下文中的视觉或动作线索紧密关联，如某人突然低头或工具指向地面。但原文未说明“它”具体指代何物，也未解释为何此呼喊具有紧迫性或权威性，其发出者身份与动机仍属未解之谜。",
+ "anchor": "“Beneath it!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 113,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

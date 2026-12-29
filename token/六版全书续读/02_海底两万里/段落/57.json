@@ -1,0 +1,62 @@
+{
+ "id": 57,
+ "text": "“Besides,” thought I, “all roads lead back to Europe; and the unicorn may be amiable enough to hurry me toward the coast of France. This worthy animal may allow itself to be caught in the seas of Europe (for my particular benefit), and I will not bring back less than half a yard of his ivory halberd to the Museum of Natural History.” But in the meanwhile I must seek this narwhal in the North Pacific Ocean, which, to return to France, was taking the road to the antipodes.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "5",
+   475
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "europe",
+  "france",
+  "ivory",
+  "amiable"
+ ],
+ "spans": [
+  [
+   0,
+   131
+  ],
+  [
+   131,
+   376
+  ],
+  [
+   376,
+   475
+  ]
+ ],
+ "center": [
+  0,
+  131
+ ],
+ "quote": "“Besides,” thought I, “all roads lead back to Europe; and the unicorn may be amiable enough to hurry me toward the coast of France.",
+ "contrast": " This worthy animal may allow itself to be caught in the seas of Europe (for my particular benefit), and I will not bring back less than half a yard of his ivory halberd to the Museum of Natural History.” But in the meanwhile I must seek this na",
+ "previous": 0.5487266182899475,
+ "link": 1111,
+ "similarity": 0.6961,
+ "note": "邻段对照，线索「But」。跨章 1111，共词 europe, back, return, pacific。",
+ "ask": "结合「europe」，动机来自自述还是旁观推断？",
+ "interpretation": "“Besides,” thought I，表明作者在权衡多个选项后仍坚持核心目标——欧洲。此处“all roads lead back to Europe”是明示的逻辑推断，暗示无论路径如何，最终都会回归欧洲。独角兽作为象征性目标，被作者赋予实际功能：引导其前往法国海岸。此句将神话生物与现实地理目标绑定，强化了“独角兽”作为导航工具的隐喻。未解决的问题：作者为何认定独角兽会主动配合其计划？其行为动机是否合理？",
+ "anchor": "“Besides,” thought I, “all roads lead back to Europe; and the unicorn ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 227,
+  "total_tokens": 337,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "独角兽"
+ ]
+}

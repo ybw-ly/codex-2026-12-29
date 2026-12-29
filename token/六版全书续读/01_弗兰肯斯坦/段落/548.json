@@ -1,0 +1,56 @@
+{
+ "id": 548,
+ "text": "In the meantime I worked on, and my labour was already considerably advanced. I looked towards its completion with a tremulous and eager hope, which I dared not trust myself to question, but which was intermixed with obscure forebodings of evil, that made my heart sicken in my bosom.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "24",
+   284
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "forebodings",
+  "considerably",
+  "eager",
+  "completion"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ],
+  [
+   77,
+   284
+  ]
+ ],
+ "center": [
+  77,
+  284
+ ],
+ "quote": " I looked towards its completion with a tremulous and eager hope, which I dared not trust myself to question, but which was intermixed with obscure forebodings of evil, that made my heart sicken in my bosom.",
+ "contrast": "In the meantime I worked on, and my labour was already considerably advanced.",
+ "previous": 0.5894331932067871,
+ "link": 140,
+ "similarity": 0.7538,
+ "note": "邻段对照，线索「but」。跨章 140，共词 hope。",
+ "ask": "结合「forebodings」，动机来自自述还是旁观推断？",
+ "interpretation": "作者凝视着自己尚未完成的工作，心中充满既激动又不安的期待。这种希望“tremulous and eager”表明其情绪矛盾：既渴望成果，又因未知风险而战栗。该短语与后文“obscure forebodings”形成张力，前者是积极情感，后者是消极预感，共同构成心理状态的复杂性。但原文未说明这种希望为何“tremulous”，也未解释“evil”的具体来源。",
+ "anchor": "I looked towards its completion with a tremulous and eager hope, which",
+ "offset": 78,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 175,
+  "total_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

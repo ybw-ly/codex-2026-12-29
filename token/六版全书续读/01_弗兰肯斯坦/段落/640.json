@@ -1,0 +1,68 @@
+{
+ "id": 640,
+ "text": "“Alas! my father,” said I, “how little do you know me. Human beings, their feelings and passions, would indeed be degraded if such a wretch as I felt pride. Justine, poor unhappy Justine, was as innocent as I, and she suffered the same charge; she died for it; and I am the cause of this—I murdered her. William, Justine, and Henry—they all died by my hands.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "4",
+   359
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "justine",
+  "died",
+  "degraded",
+  "pride"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   54
+  ],
+  [
+   54,
+   156
+  ],
+  [
+   156,
+   303
+  ],
+  [
+   303,
+   359
+  ]
+ ],
+ "center": [
+  156,
+  303
+ ],
+ "quote": " Justine, poor unhappy Justine, was as innocent as I, and she suffered the same charge; she died for it; and I am the cause of this—I murdered her.",
+ "contrast": " Human beings, their feelings and passions, would indeed be degraded if such a wretch as I felt pride.",
+ "previous": 0.5687429904937744,
+ "link": 289,
+ "similarity": 0.8001,
+ "note": "邻段对照，线索「if」。跨章 289，共词 justine, innocent, alas, suffered。",
+ "ask": "结合「justine」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示Justine与“我”同样无辜，却因同一指控而承受致命后果。此对比强化了“我”的罪责与道德堕落，暗示“我”以自身罪行反衬其无辜者之冤死。但原文未解释“我”为何认定Justine无辜——是否基于证据？或仅出于自我合理化？此点未被澄清。",
+ "anchor": "Justine, poor unhappy Justine, was as innocent as I, and she suffered ",
+ "offset": 157,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 209,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

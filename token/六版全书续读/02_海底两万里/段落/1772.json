@@ -1,0 +1,54 @@
+{
+ "id": 1772,
+ "text": "“They will be useless,” he replied.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "30",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "useless",
+  "replied",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  35
+ ],
+ "quote": "“They will be useless,” he replied.",
+ "contrast": "",
+ "previous": 0.3222624957561493,
+ "link": 1332,
+ "similarity": 0.6338,
+ "note": "与上段关联较弱。跨章 1332，共词 useless, replied, will。",
+ "ask": "结合「useless」，答复改变了先前哪项要求？",
+ "interpretation": "该句为直接引语，表明说话者对某事物持否定评价，认为其无用。从语境看，此回应可能针对前文提及的计划、工具或人，暗示其无法达成预期目标。短语“they will be useless”与“he replied”构成完整陈述，强调说话者的判断力与态度。但原文未说明“they”具体指代何物，亦未交代其为何被判定无用，此为未解决之具体问题。",
+ "anchor": "“They will be useless,” he replied.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 116,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "they will be useless",
+  "they"
+ ]
+}

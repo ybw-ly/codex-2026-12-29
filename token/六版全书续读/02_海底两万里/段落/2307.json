@@ -1,0 +1,56 @@
+{
+ "id": 2307,
+ "text": "“By its rigging, and the height of its lower masts,” said the Canadian, “I bet she is a ship of war. May it reach us; and, if necessary, sink this cursed Nautilus.”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "10",
+   164
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "cursed",
+  "rigging",
+  "masts",
+  "sink"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   164
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "“By its rigging, and the height of its lower masts,” said the Canadian, “I bet she is a ship of war.",
+ "contrast": " May it reach us; and, if necessary, sink this cursed Nautilus.”",
+ "previous": 0.5737888216972351,
+ "link": 2036,
+ "similarity": 0.768,
+ "note": "邻段对照，线索「if」。跨章 2036，共词 canadian, nautilus。",
+ "ask": "结合「cursed」，观察者看不到什么？",
+ "interpretation": "该加拿大人通过观察船只的帆具配置与下层桅杆高度，推断其为军舰。此判断基于航海经验中军舰常具高大桅杆与复杂帆具以增强作战能力。他将此观察与自身处境关联，表达对敌舰逼近的敌意。但原文未说明他如何确认桅杆高度与帆具结构是否符合军舰标准，亦未解释为何仅凭这两项特征即可断定其为战舰。",
+ "anchor": "“By its rigging, and the height of its lower masts,” said the Canadian",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 163,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

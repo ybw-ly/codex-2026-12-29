@@ -1,0 +1,71 @@
+{
+ "id": 1841,
+ "text": "I approached, and was bound to believe my own eyes. There, at a hole bored in one of the dragon trees, were some thousands of these ingenious insects, so common in all the Canaries, and whose produce is so much esteemed. Naturally enough, the Canadian wished to gather the honey, and I could not well oppose his wish. A quantity of dry leaves, mixed with sulphur, he lit with a spark from his flint, and he began to smoke out the bees. The humming ceased by degrees, and the hive eventually yielded several pounds of the sweetest honey, with which Ned Land filled his haversack.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "44",
+   578
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "honey",
+  "canaries",
+  "naturally",
+  "oppose"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ],
+  [
+   51,
+   220
+  ],
+  [
+   220,
+   317
+  ],
+  [
+   317,
+   435
+  ],
+  [
+   435,
+   578
+  ]
+ ],
+ "center": [
+  435,
+  578
+ ],
+ "quote": " The humming ceased by degrees, and the hive eventually yielded several pounds of the sweetest honey, with which Ned Land filled his haversack.",
+ "contrast": " There, at a hole bored in one of the dragon trees, were some thousands of these ingenious insects, so common in all the Canaries, and whose produce is so much esteemed.",
+ "previous": 0.5939455032348633,
+ "link": 973,
+ "similarity": 0.731,
+ "note": "邻段对照。跨章 973，向量相近，未命中共词。",
+ "ask": "结合「honey」，动机来自自述还是旁观推断？",
+ "interpretation": "蜂群在烟熏后逐渐安静，最终蜂巢产出数磅蜂蜜，说明烟熏有效驱散蜜蜂并促使蜂蜜流出。此过程依赖烟雾的渐进作用，而非暴力驱赶，体现自然控制方式。但原文未说明为何烟熏后蜂蜜能“最终”流出，未解释蜂巢结构或蜜蜂行为如何配合此过程，亦未提及蜂蜜为何“最甜”，存在未解机制。",
+ "anchor": "The humming ceased by degrees, and the hive eventually yielded several",
+ "offset": 436,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 240,
+  "total_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最终",
+  "最甜"
+ ]
+}

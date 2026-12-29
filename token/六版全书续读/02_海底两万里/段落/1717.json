@@ -1,0 +1,70 @@
+{
+ "id": 1717,
+ "text": "“Sir, if you have no objection, we will go back to 1702. You cannot be ignorant that your king, Louis XIV, thinking that the gesture of a potentate was sufficient to bring the Pyrenees under his yoke, had imposed the Duke of Anjou, his grandson, on the Spaniards. This prince reigned more or less badly under the name of Philip V, and had a strong party against him abroad. Indeed, the preceding year, the royal houses of Holland, Austria, and England had concluded a treaty of alliance at the Hague, with the intention of plucking the crown of Spain from the head of Philip V, and placing it on that of an archduke to whom they prematurely gave the title of Charles III.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "41",
+   671
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "philip",
+  "objection",
+  "yoke",
+  "spaniards"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   263
+  ],
+  [
+   263,
+   373
+  ],
+  [
+   373,
+   618
+  ],
+  [
+   618,
+   671
+  ]
+ ],
+ "center": [
+  56,
+  263
+ ],
+ "quote": " You cannot be ignorant that your king, Louis XIV, thinking that the gesture of a potentate was sufficient to bring the Pyrenees under his yoke, had imposed the Duke of Anjou, his grandson, on the Spaniards.",
+ "contrast": "“Sir, if you have no objection, we will go back to 1702.",
+ "previous": 0.34824666380882263,
+ "link": 1865,
+ "similarity": 0.5798,
+ "note": "与上段关联较弱，线索「if」。跨章 1865，共词 less。",
+ "ask": "结合「philip」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示路易十四曾试图通过安排其孙子安茹公爵继承西班牙王位，以武力或政治姿态确立对比利牛斯山脉以南的控制。此行为引发欧洲列强联合反对，尤其荷兰、奥地利与英国于前一年缔结海牙同盟，意图废黜腓力五世并扶植奥地利的查理三世。短语“you cannot be ignorant”强调对方应知此历史事实，暗示其对法国王室的意图缺乏认知。未解决的问题：为何路易十四未预见此联盟的迅速形成？",
+ "anchor": "You cannot be ignorant that your king, Louis XIV, thinking that the ge",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 272,
+  "total_tokens": 396,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "you cannot be ignorant"
+ ]
+}

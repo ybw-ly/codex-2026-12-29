@@ -1,0 +1,62 @@
+{
+ "id": 1426,
+ "text": "“Here it is, M. Aronnax. According to my idea, we must see in this appellation of the Red Sea a translation of the Hebrew word ‘Edom’; and if the ancients gave it that name, it was on account of the particular color of its waters.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "49",
+   231
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "appellation",
+  "translation",
+  "hebrew",
+  "edom"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   24
+  ],
+  [
+   24,
+   231
+  ]
+ ],
+ "center": [
+  24,
+  231
+ ],
+ "quote": " According to my idea, we must see in this appellation of the Red Sea a translation of the Hebrew word ‘Edom’; and if the ancients gave it that name, it was on account of the particular color of its waters.”",
+ "contrast": " Aronnax.",
+ "previous": 0.42040228843688965,
+ "link": 1577,
+ "similarity": 0.682,
+ "note": "邻段对照，线索「if」。跨章 1577，共词 aronnax。",
+ "ask": "结合「appellation」，行动改变了谁的处境？",
+ "interpretation": "该句表明说话者提出一种解释：将“红海”这一名称视为对希伯来语“Edom”的翻译。此解释依赖于古代命名者观察到海水的特殊颜色，从而赋予其名称。该短语是作者提出的推论核心，将地名与自然特征直接关联。但原文未说明“Edom”是否确指颜色，亦未提供语言学或历史证据支持此翻译假说，因此其合理性尚存疑问。",
+ "anchor": "According to my idea, we must see in this appellation of the Red Sea a",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 177,
+  "total_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "红海"
+ ]
+}

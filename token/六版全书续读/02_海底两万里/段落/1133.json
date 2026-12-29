@@ -1,0 +1,61 @@
+{
+ "id": 1133,
+ "text": "“You are the master,” I replied, looking steadily at him. “But may I ask you one question?”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "28",
+   91
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "steadily",
+  "looking",
+  "question",
+  "master"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   91
+  ]
+ ],
+ "center": [
+  0,
+  57
+ ],
+ "quote": "“You are the master,” I replied, looking steadily at him.",
+ "contrast": " “But may I ask you one question?”",
+ "previous": 0.43867233395576477,
+ "link": 802,
+ "similarity": 0.7009,
+ "note": "邻段对照，线索「But」。跨章 802，共词 master。",
+ "ask": "结合「steadily」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是角色对“你才是主人”的直接回应，同时通过“凝视”这一动作强化了态度的坚定与不卑不亢。短语中的“looking steadily at him”暗示对话者虽承认对方地位，但并未完全屈从，保留了心理上的对等性。此句未解释“为何承认主人身份”，也未说明“凝视”是否带有挑衅或尊重的意图，是明示态度，但未揭示动机或后续行为逻辑。",
+ "anchor": "“You are the master,” I replied, looking steadily at him.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 136,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你才是主人",
+  "凝视",
+  "为何承认主人身份",
+  "凝视"
+ ]
+}

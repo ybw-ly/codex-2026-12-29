@@ -1,0 +1,58 @@
+{
+ "id": 2062,
+ "text": "“But are we floating?” I asked.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "32",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "floating",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ],
+  [
+   22,
+   31
+  ]
+ ],
+ "center": [
+  0,
+  22
+ ],
+ "quote": "“But are we floating?”",
+ "contrast": " I asked.",
+ "previous": 0.3471912145614624,
+ "link": 1631,
+ "similarity": 0.8348,
+ "note": "与上段关联较弱，线索「But」。跨章 1631，共词 asked。",
+ "ask": "结合「floating」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者对自身所处状态的质疑，暗示可能正悬浮于空中或脱离常规环境。短语以“but”开头，表明与前文存在转折或对比，可能前文描述了某种稳定或地面状态。此问句带有不确定性和探索意图，未明确“我们”是否真的在漂浮，也未说明“浮”的物理或象征含义。原文未解释“浮”的依据，也未回应“我们”指代范围，是悬而未决的疑问。",
+ "anchor": "“But are we floating?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 113,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "but",
+  "我们",
+  "我们"
+ ]
+}

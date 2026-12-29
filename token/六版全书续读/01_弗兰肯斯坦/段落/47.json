@@ -1,0 +1,62 @@
+{
+ "id": 47,
+ "text": "This appearance excited our unqualified wonder. We were, as we believed, many hundred miles from any land; but this apparition seemed to denote that it was not, in reality, so distant as we had supposed. Shut in, however, by ice, it was impossible to follow his track, which we had observed with the greatest attention.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "52",
+   319
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "hundred",
+  "track",
+  "apparition",
+  "unqualified"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   203
+  ],
+  [
+   203,
+   319
+  ]
+ ],
+ "center": [
+  47,
+  203
+ ],
+ "quote": " We were, as we believed, many hundred miles from any land; but this apparition seemed to denote that it was not, in reality, so distant as we had supposed.",
+ "contrast": " Shut in, however, by ice, it was impossible to follow his track, which we had observed with the greatest attention.",
+ "previous": 0.8023190498352051,
+ "link": 727,
+ "similarity": 0.6884,
+ "note": "延续上段，线索「but」。跨章 727，共词 land, appearance。",
+ "ask": "结合「hundred」，观察者看不到什么？",
+ "interpretation": "我们当时确信离任何陆地有数百英里之遥，但这一景象却暗示实际距离可能没那么远。此句明示了探险者对地理距离的主观认知与眼前现象的矛盾。冰封环境使追踪变得不可能，凸显自然障碍与认知错位的张力。未解问题：为何该“景象”能推翻距离判断？其具体形态或信号机制未被说明。",
+ "anchor": "We were, as we believed, many hundred miles from any land; but this ap",
+ "offset": 48,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 186,
+  "total_tokens": 277,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "景象"
+ ]
+}

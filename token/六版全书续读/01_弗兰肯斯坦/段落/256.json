@@ -1,0 +1,56 @@
+{
+ "id": 256,
+ "text": "Several witnesses were called, who had known her for many years, and they spoke well of her; but fear and hatred of the crime of which they supposed her guilty rendered them timorous, and unwilling to come forward. Elizabeth saw even this last resource, her excellent dispositions and irreproachable conduct, about to fail the accused, when, although violently agitated, she desired permission to address the court.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "10",
+   415
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "address",
+  "unwilling",
+  "resource",
+  "permission"
+ ],
+ "spans": [
+  [
+   0,
+   214
+  ],
+  [
+   214,
+   415
+  ]
+ ],
+ "center": [
+  0,
+  214
+ ],
+ "quote": "Several witnesses were called, who had known her for many years, and they spoke well of her; but fear and hatred of the crime of which they supposed her guilty rendered them timorous, and unwilling to come forward.",
+ "contrast": " Elizabeth saw even this last resource, her excellent dispositions and irreproachable conduct, about to fail the accused, when, although violently agitated, she desired permission to address the court.",
+ "previous": 0.6097620129585266,
+ "link": 235,
+ "similarity": 0.6752,
+ "note": "邻段对照，线索「but」。跨章 235，共词 fear, several。",
+ "ask": "结合「address」，动机来自自述还是旁观推断？",
+ "interpretation": "数名证人被传唤，皆与她相识多年，对其评价良好；但因恐惧或憎恨她被指控之罪，他们怯于作证。此为明示事实，证人态度受情绪影响。短语“who had known her for many years”强调其社会关系的长期性，与后文“timorous”形成对比，暗示证人虽熟悉她却不敢作证。未解问题：为何这些长期关系未转化为有力证词？是否因指控本身已使关系扭曲？",
+ "anchor": "Several witnesses were called, who had known her for many years, and t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 197,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

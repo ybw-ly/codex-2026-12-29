@@ -1,0 +1,52 @@
+{
+ "id": 45,
+ "text": "Three hours before the Abraham Lincoln left Brooklyn pier, I received a letter worded as follows:",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "21",
+   97
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "pier",
+  "brooklyn",
+  "worded",
+  "follows"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "Three hours before the Abraham Lincoln left Brooklyn pier, I received a letter worded as follows:",
+ "contrast": "",
+ "previous": 0.4064660668373108,
+ "link": 92,
+ "similarity": 0.6402,
+ "note": "邻段对照。跨章 92，共词 pier, brooklyn, abraham, lincoln。",
+ "ask": "结合「pier」，行动改变了谁的处境？",
+ "interpretation": "该句明示作者在亚伯拉罕·林肯号离港前三个小时收到一封信，暗示时间紧迫与事件关联性。此短语作为时间锚点，将信件接收与船离港绑定，强化叙事张力。但未说明信件内容或作者是否已读，亦未交代为何此时间点收信具特殊意义，故原文未解其信件目的与作者反应。",
+ "anchor": "Three hours before the Abraham Lincoln left Brooklyn pier, I received ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 132,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,79 @@
+{
+ "id": 518,
+ "text": "Clerval! beloved friend! even now it delights me to record your words, and to dwell on the praise of which you are so eminently deserving. He was a being formed in the “very poetry of nature.” His wild and enthusiastic imagination was chastened by the sensibility of his heart. His soul overflowed with ardent affections, and his friendship was of that devoted and wondrous nature that the worldly-minded teach us to look for only in the imagination. But even human sympathies were not sufficient to satisfy his eager mind. The scenery of external nature, which others regard only with admiration, he loved with ardour:—",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "20",
+   620
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "imagination",
+  "nature",
+  "praise",
+  "minded"
+ ],
+ "spans": [
+  [
+   0,
+   8
+  ],
+  [
+   8,
+   24
+  ],
+  [
+   24,
+   138
+  ],
+  [
+   138,
+   277
+  ],
+  [
+   277,
+   450
+  ],
+  [
+   450,
+   523
+  ],
+  [
+   523,
+   620
+  ]
+ ],
+ "center": [
+  523,
+  620
+ ],
+ "quote": " The scenery of external nature, which others regard only with admiration, he loved with ardour:—",
+ "contrast": " But even human sympathies were not sufficient to satisfy his eager mind.",
+ "previous": 0.6641426682472229,
+ "link": 98,
+ "similarity": 0.7569,
+ "note": "延续上段，线索「But」。跨章 98，共词 nature, ardour, soul, clerval。",
+ "ask": "结合「imagination」，观察者看不到什么？",
+ "interpretation": "该句明示克勒瓦尔对自然景观怀有炽热情感，而他人仅止于欣赏。此对比凸显其情感深度与独特性，呼应前文“诗性自然”的设定。但原文未解释为何他“热衷”自然，是否因精神需求未被人际满足？此问题未在段落中解答。",
+ "anchor": "The scenery of external nature, which others regard only with admirati",
+ "offset": 524,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 244,
+  "total_tokens": 319,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "诗性自然",
+  "热衷"
+ ]
+}

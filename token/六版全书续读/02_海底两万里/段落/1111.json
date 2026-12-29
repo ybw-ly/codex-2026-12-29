@@ -1,0 +1,84 @@
+{
+ "id": 1111,
+ "text": "From this point the direction of the Nautilus inclined toward the southwest. Her head was set for the Indian Ocean. Where would the fancy of Captain Nemo carry us next? Would he return to the coast of Asia, or would he approach again the shores of Europe? Improbable conjectures both, for a man who fled from inhabited continents. Then, would he descend to the south? Was he going to double the Cape of Good Hope, then Cape Horn, and finally go as far as the antarctic pole? Would he come back at last to the Pacific, where his Nautilus could sail free and independently? Time would show.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "6",
+   588
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "cape",
+  "improbable",
+  "finally",
+  "southwest"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ],
+  [
+   76,
+   115
+  ],
+  [
+   115,
+   168
+  ],
+  [
+   168,
+   255
+  ],
+  [
+   255,
+   330
+  ],
+  [
+   330,
+   367
+  ],
+  [
+   367,
+   474
+  ],
+  [
+   474,
+   571
+  ],
+  [
+   571,
+   588
+  ]
+ ],
+ "center": [
+  0,
+  76
+ ],
+ "quote": "From this point the direction of the Nautilus inclined toward the southwest.",
+ "contrast": " Would he return to the coast of Asia, or would he approach again the shores of Europe?",
+ "previous": 0.594296932220459,
+ "link": 2287,
+ "similarity": 0.8187,
+ "note": "邻段对照。跨章 2287，共词 cape, show, shores, south。",
+ "ask": "结合「cape」，行动改变了谁的处境？",
+ "interpretation": "从该点起，鹦鹉螺号航向转向西南，目标为印度洋。这一转向暗示其脱离此前的亚洲或欧洲沿海路径，转向更南或更远的海域。作者通过“inclined toward the southwest”明确其航向变化，同时以疑问句引出后续可能的航线，如绕好望角、经合恩角或抵达南极。但未说明为何选择西南而非其他方向，也未解释其规避大陆的深层动机，此为原文未解之谜。",
+ "anchor": "From this point the direction of the Nautilus inclined toward the sout",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 243,
+  "total_tokens": 353,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

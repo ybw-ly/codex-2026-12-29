@@ -1,0 +1,77 @@
+{
+ "id": 748,
+ "text": "My beloved Sister,-I write to you encompassed by peril and ignorant whether I am ever doomed to see again dear England, and the dearer friends that inhabit it. I am surrounded by mountains of ice which admit of no escape and threaten every moment to crush my vessel. The brave fellows whom I have persuaded to be my companions look towards me for aid; but I have none to bestow. There is something terribly appalling in our situation, yet my courage and hopes do not desert me. Yet it is terrible to reflect that the lives of all these men are endangered through me. If we are lost, my mad schemes are the cause.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "42",
+   612
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "brave",
+  "fellows",
+  "terribly",
+  "peril"
+ ],
+ "spans": [
+  [
+   0,
+   159
+  ],
+  [
+   159,
+   266
+  ],
+  [
+   266,
+   378
+  ],
+  [
+   378,
+   477
+  ],
+  [
+   477,
+   566
+  ],
+  [
+   566,
+   612
+  ]
+ ],
+ "center": [
+  0,
+  159
+ ],
+ "quote": "My beloved Sister,-I write to you encompassed by peril and ignorant whether I am ever doomed to see again dear England, and the dearer friends that inhabit it.",
+ "contrast": " The brave fellows whom I have persuaded to be my companions look towards me for aid; but I have none to bestow.",
+ "previous": 0.250606507062912,
+ "link": 35,
+ "similarity": 0.7975,
+ "note": "与上段关联较弱，线索「but」。跨章 35，共词 write, england, sister, dear。",
+ "ask": "结合「brave」，动机来自自述还是旁观推断？",
+ "interpretation": "作者以“我亲爱的姐姐”开头，表明书信对象，随即点明自身处境：被危险包围，且不知能否再回英格兰。此短语“encompassed by peril”直指当前生存危机，与后文“冰山围困”“无路可逃”形成具象呼应；“ignorant whether I am ever doomed to see again”则暗示未知命运，强化情绪张力。明示处境之险，隐含责任之重——后文自责“我的疯狂计划导致众人危难”。未解问题：作者如何在无援之境维持勇气？是否因信仰或信念支撑？",
+ "anchor": "My beloved Sister,-I write to you encompassed by peril and ignorant wh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 137,
+  "prompt_tokens": 244,
+  "total_tokens": 381,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我亲爱的姐姐",
+  "冰山围困",
+  "无路可逃",
+  "我的疯狂计划导致众人危难"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": 1645,
+ "text": "It is upon these banks, and on these waters, says Michelet, that man is renewed in one of the most powerful climates of the globe. But, beautiful as it was, I could only take a rapid glance at the basin whose superficial area is two millions of square yards. Even Captain Nemo’s knowledge was lost to me, for this enigmatical person did not appear once during our passage at full speed. I estimated the course which the Nautilus took under the waves of the sea at about six hundred leagues, and it was accomplished in forty-eight hours. Starting on the morning of the 16th of February from the shores of Greece, we had crossed the Straits of Gibraltar by sunrise on the 18th.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "4",
+   675
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "superficial",
+  "enigmatical",
+  "sunrise",
+  "climates"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   258
+  ],
+  [
+   258,
+   386
+  ],
+  [
+   386,
+   536
+  ],
+  [
+   536,
+   675
+  ]
+ ],
+ "center": [
+  536,
+  675
+ ],
+ "quote": " Starting on the morning of the 16th of February from the shores of Greece, we had crossed the Straits of Gibraltar by sunrise on the 18th.",
+ "contrast": " But, beautiful as it was, I could only take a rapid glance at the basin whose superficial area is two millions of square yards.",
+ "previous": 0.6195687055587769,
+ "link": 1976,
+ "similarity": 0.7807,
+ "note": "邻段对照，线索「But」。跨章 1976，共词 renewed, rapid, passage, once。",
+ "ask": "结合「superficial」，行动改变了谁的处境？",
+ "interpretation": "这段文字明确指出，鹦鹉螺号于二月十六日上午从希腊海岸启程，翌日拂晓即穿越直布罗陀海峡。此时间线与后文“四十八小时内航行六百海里”形成速度佐证，暗示其行进效率极高。但原文未说明为何选择此日期启航，亦未解释希腊海岸具体位置如何影响航程规划，这些细节仍属未解之谜。",
+ "anchor": "Starting on the morning of the 16th of February from the shores of Gre",
+ "offset": 537,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 267,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "四十八小时内航行六百海里"
+ ]
+}

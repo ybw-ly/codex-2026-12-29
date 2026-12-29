@@ -1,0 +1,60 @@
+{
+ "id": 1353,
+ "text": "This scene lasted but a few seconds; the shark returned, and, turning on his back, prepared himself for cutting the Indian in two, when I saw Captain Nemo rise suddenly, and then, dagger in hand, walk straight to the monster, ready to fight face to face with him. The very moment the shark was going to snap the unhappy fisherman in two, he perceived his new adversary, and, turning over, made straight toward him.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "43",
+   414
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "shark",
+  "straight",
+  "turning",
+  "face"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   263
+  ],
+  [
+   263,
+   414
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "This scene lasted but a few seconds; the shark returned, and, turning on his back, prepared himself for cutting the Indian in two, when I saw Captain Nemo rise suddenly, and then, dagger in hand, walk straight to the monster, ready to fight face",
+ "contrast": " The very moment the shark was going to snap the unhappy fisherman in two, he perceived his new adversary, and, turning over, made straight toward him.",
+ "previous": 0.6999208927154541,
+ "link": 1935,
+ "similarity": 0.7529,
+ "note": "延续上段，线索「but」。跨章 1935，共词 toward, nemo。",
+ "ask": "结合「shark」，行动改变了谁的处境？",
+ "interpretation": "这一场景仅持续数秒，鲨鱼重返，翻转身体准备撕裂印度渔民。此时，尼莫船长突然起身，手持匕首直面鲨鱼，形成正面对抗。鲨鱼感知新威胁后立即翻转朝向船长。此段强调动作的迅捷与转折，凸显船长干预的及时性。但原文未说明船长为何能预判鲨鱼动向，也未交代其武器是否足以对抗鲨鱼。",
+ "anchor": "This scene lasted but a few seconds; the shark returned, and, turning ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 207,
+  "total_tokens": 307,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

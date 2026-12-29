@@ -1,0 +1,68 @@
+{
+ "id": 398,
+ "text": "“When alone, Safie resolved in her own mind the plan of conduct that it would become her to pursue in this emergency. A residence in Turkey was abhorrent to her; her religion and her feelings were alike adverse to it. By some papers of her father, which fell into her hands, she heard of the exile of her lover, and learnt the name of the spot where he then resided. She hesitated some time, but at length she formed her determination. Taking with her some jewels that belonged to her, and a sum of money, she quitted Italy with an attendant, a native of Leghorn, but who understood the common language of Turkey, and departed for Germany.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "20",
+   639
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "turkey",
+  "religion",
+  "alike",
+  "jewels"
+ ],
+ "spans": [
+  [
+   0,
+   117
+  ],
+  [
+   117,
+   217
+  ],
+  [
+   217,
+   366
+  ],
+  [
+   366,
+   435
+  ],
+  [
+   435,
+   639
+  ]
+ ],
+ "center": [
+  435,
+  639
+ ],
+ "quote": " Taking with her some jewels that belonged to her, and a sum of money, she quitted Italy with an attendant, a native of Leghorn, but who understood the common language of Turkey, and departed for Germany.",
+ "contrast": " She hesitated some time, but at length she formed her determination.",
+ "previous": 0.6850153207778931,
+ "link": 513,
+ "similarity": 0.6972,
+ "note": "延续上段，线索「but」。跨章 513，共词 quitted, native。",
+ "ask": "结合「turkey」，行动改变了谁的处境？",
+ "interpretation": "萨菲在决定前往德国前，携带了属于自己的珠宝和一笔钱财，这表明她并非仓促逃离，而是有计划地准备物资，以确保旅途安全与生活所需。此举与她对土耳其的排斥形成对比，凸显其行动的自主性与务实性。但原文未说明这些财物是否足以支撑她在德国的生存，也未交代她如何获取资金或珠宝的来源，属于未解细节。",
+ "anchor": "Taking with her some jewels that belonged to her, and a sum of money, ",
+ "offset": 436,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 257,
+  "total_tokens": 349,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

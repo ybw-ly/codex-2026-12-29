@@ -1,0 +1,54 @@
+{
+ "id": 1870,
+ "text": "“I should say that its working does not require a large crew.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "8",
+   62
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "require",
+  "working",
+  "does",
+  "crew"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "“I should say that its working does not require a large crew.”",
+ "contrast": "",
+ "previous": 0.3200696110725403,
+ "link": 530,
+ "similarity": 0.57,
+ "note": "与上段关联较弱。跨章 530，向量相近，未命中共词。",
+ "ask": "结合「require」，行动改变了谁的处境？",
+ "interpretation": "该句明示作者对某设备或系统的操作无需大量人力，暗示其设计或流程具备自动化或简化操作的特点。短语“its working”指代前文提及的系统或机器，而“large crew”则与人力成本或复杂性形成对比。未解决的问题是：作者未说明“其工作方式”具体如何实现低人力需求，也未解释该系统是否在特定条件下才适用。",
+ "anchor": "“I should say that its working does not require a large crew.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 126,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "其工作方式"
+ ]
+}

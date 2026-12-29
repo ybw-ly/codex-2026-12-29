@@ -1,0 +1,56 @@
+{
+ "id": 830,
+ "text": "Followed by Captain Nemo, I went up on to the platform, and greedily scanned the horizon.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "23",
+   89
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "greedily",
+  "scanned",
+  "followed",
+  "horizon"
+ ],
+ "spans": [
+  [
+   0,
+   89
+  ]
+ ],
+ "center": [
+  0,
+  89
+ ],
+ "quote": "Followed by Captain Nemo, I went up on to the platform, and greedily scanned the horizon.",
+ "contrast": "",
+ "previous": 0.340939462184906,
+ "link": 2019,
+ "similarity": 0.7811,
+ "note": "与上段关联较弱。跨章 2019，共词 platform, went, nemo。",
+ "ask": "结合「greedily」，观察者看不到什么？",
+ "interpretation": "我跟随尼摩船长登上平台，贪婪地扫视地平线。此句明示“我”在尼摩船长之后行动，且“贪婪地”暗示急切探索或观察。该短语与“平台”“地平线”构成空间与行为关联，暗示观察目标在远方。未解决的问题：为何“我”如此贪婪？是否因未知危险或新发现？",
+ "anchor": "Followed by Captain Nemo, I went up on to the platform, and greedily s",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 141,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "贪婪地",
+  "平台",
+  "地平线"
+ ]
+}

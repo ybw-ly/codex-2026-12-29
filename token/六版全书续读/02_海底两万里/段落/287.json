@@ -1,0 +1,72 @@
+{
+ "id": 287,
+ "text": "I would have cried out. But what good would it have been at such a distance? My swollen lips could utter no sounds. Conseil could articulate some words, and I heard him repeat at intervals, “Help! Help!”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "35",
+   203
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "help",
+  "sounds",
+  "intervals",
+  "swollen"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   76
+  ],
+  [
+   76,
+   115
+  ],
+  [
+   115,
+   196
+  ],
+  [
+   196,
+   203
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "I would have cried out.",
+ "contrast": " But what good would it have been at such a distance?",
+ "previous": 0.6083824634552002,
+ "link": 2145,
+ "similarity": 0.7187,
+ "note": "邻段对照，线索「But」。跨章 2145，共词 lips, heard, conseil。",
+ "ask": "结合「help」，答复改变了先前哪项要求？",
+ "interpretation": "“我本想呼喊”表明说话者有强烈表达需求，但因生理限制（肿胀的嘴唇）无法发声，凸显其无助。此句与后文“距离太远”“无法发声”形成因果，强调环境与身体双重阻碍。明示的是主观意愿，猜测的是呼喊是否能被听见。未解决的问题：为何作者未描写他人反应或呼喊是否被感知？",
+ "anchor": "I would have cried out.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 153,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我本想呼喊",
+  "距离太远",
+  "无法发声"
+ ]
+}

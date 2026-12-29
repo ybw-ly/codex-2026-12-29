@@ -1,0 +1,21 @@
+{
+  "source": "reading.md",
+  "source_sha": "aa90a0fe6d3fbdcf166fec69edde34616cc42ae47f9ba0db9e21395d47507daa",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 03_朱子治家格言",
+    "id": "made:4efa815b19108cd16de0fbb81bd8c59a",
+    "version": "b9f035e590576b28"
+  },
+  "output": "forward.md",
+  "sha": "f4506d21be9ff85a02af6df0b9986fef00cb6fc92651c3600cfdb2290f249180"
+}

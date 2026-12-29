@@ -1,0 +1,56 @@
+{
+ "id": 596,
+ "text": "“Ah, commander! your Nautilus is certainly a marvelous boat.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "35",
+   61
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "marvelous",
+  "certainly",
+  "commander",
+  "boat"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   61
+  ]
+ ],
+ "center": [
+  15,
+  61
+ ],
+ "quote": " your Nautilus is certainly a marvelous boat.”",
+ "contrast": "“Ah, commander!",
+ "previous": 0.5700819492340088,
+ "link": 1410,
+ "similarity": 0.8258,
+ "note": "邻段对照。跨章 1410，共词 boat, nautilus。",
+ "ask": "结合「marvelous」，答复改变了先前哪项要求？",
+ "interpretation": "该句为他人对指挥官所乘潜艇“Nautilus”的赞美，明示其被视作非凡之物，暗示说话者认可其性能或外观。短语“your Nautilus”强调所有权与专属感，“certainly”强化确定性，“marvelous boat”则突出其超凡属性。但原文未说明为何如此评价，也未交代“Nautilus”是否真实存在或其具体功能，尚存未解之问：此赞美是否基于实际观察，抑或出于恭维？",
+ "anchor": "your Nautilus is certainly a marvelous boat.”",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 123,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": 682,
+ "text": "“If Captain Nemo does sometimes go on dry ground,” said I, “he at least chooses desert islands.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "35",
+   96
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "desert",
+  "chooses",
+  "ground",
+  "sometimes"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "“If Captain Nemo does sometimes go on dry ground,” said I, “he at least chooses desert islands.”",
+ "contrast": "",
+ "previous": 0.42468419671058655,
+ "link": 1396,
+ "similarity": 0.7443,
+ "note": "邻段对照，线索「If」。跨章 1396，共词 nemo。",
+ "ask": "结合「desert」，行动改变了谁的处境？",
+ "interpretation": "这句话是叙述者对尼莫船长行为的观察与推断，暗示其虽极少上陆，但若必须，会选择荒岛以规避人类社会。此语承接前文对尼莫隐居性质的铺垫，通过“至少”一词强化其谨慎与克制。但原文未说明“沙漠岛屿”是否真实存在或尼莫是否曾实际登陆，亦未解释其选择荒岛的动机，此点仍属未解之谜。",
+ "anchor": "“If Captain Nemo does sometimes go on dry ground,” said I, “he at leas",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 141,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "至少",
+  "沙漠岛屿"
+ ]
+}

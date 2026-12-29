@@ -1,0 +1,57 @@
+{
+ "id": 1275,
+ "text": "“As to the fishing itself,” I asked, “or the incidents—which?”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "26",
+   62
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "incidents",
+  "fishing",
+  "itself",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "“As to the fishing itself,” I asked, “or the incidents—which?”",
+ "contrast": "",
+ "previous": 0.5566847324371338,
+ "link": 270,
+ "similarity": 0.6951,
+ "note": "邻段对照。跨章 270，共词 asked。",
+ "ask": "结合「incidents」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者在区分“捕鱼本身”与“相关事件”的范畴，通过“which?”强调选择性追问，暗示前文提及的“捕鱼”可能包含多个层面。短语“as to”引导话题限定，而“or the incidents”构成并列选项，表明提问者试图厘清叙述焦点。未解决的问题：提问者为何如此区分？是否暗示后文将聚焦事件而非过程？",
+ "anchor": "“As to the fishing itself,” I asked, “or the incidents—which?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 131,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "捕鱼本身",
+  "相关事件",
+  "捕鱼",
+  "as to"
+ ]
+}

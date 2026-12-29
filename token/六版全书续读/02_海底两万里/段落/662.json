@@ -1,0 +1,64 @@
+{
+ "id": 662,
+ "text": "By degrees the fog disappeared under the action of the sun’s rays, the radiant orb rose from behind the eastern horizon. The sea flamed under its glance like a train of gunpowder. The clouds scattered in the heights were colored with lively tints of beautiful shades, and numerous “mare’s tails,” which betokened wind for that day. But what was wind to this Nautilus, which tempests could not frighten!",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "13",
+   402
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "wind",
+  "gunpowder",
+  "heights",
+  "mare"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   179
+  ],
+  [
+   179,
+   331
+  ],
+  [
+   331,
+   402
+  ]
+ ],
+ "center": [
+  179,
+  331
+ ],
+ "quote": " The clouds scattered in the heights were colored with lively tints of beautiful shades, and numerous “mare’s tails,” which betokened wind for that day.",
+ "contrast": " But what was wind to this Nautilus, which tempests could not frighten!",
+ "previous": 0.6562804579734802,
+ "link": 2278,
+ "similarity": 0.8213,
+ "note": "邻段对照，线索「But」。跨章 2278，共词 wind, tempests, clouds, disappeared。",
+ "ask": "结合「wind」，观察者看不到什么？",
+ "interpretation": "太阳升起后，云层在高处被染上鲜艳色彩，这是光线穿透云层、反射大气成分所致，与“mare’s tails”预示风向形成视觉呼应。但原文未解释为何“lively tints”特指高处云层，而非低空或海面，也未说明色彩变化是否与风速或湿度直接相关，这一因果机制尚无明确说明。",
+ "anchor": "The clouds scattered in the heights were colored with lively tints of ",
+ "offset": 180,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 203,
+  "total_tokens": 291,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

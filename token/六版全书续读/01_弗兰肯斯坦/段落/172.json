@@ -1,0 +1,58 @@
+{
+ "id": 172,
+ "text": "“Is that all, my dear Henry? How could you suppose that my first thoughts would not fly towards those dear, dear friends whom I love, and who are so deserving of my love.”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "28",
+   171
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "deserving",
+  "dear",
+  "suppose",
+  "love"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   171
+  ]
+ ],
+ "center": [
+  28,
+  171
+ ],
+ "quote": " How could you suppose that my first thoughts would not fly towards those dear, dear friends whom I love, and who are so deserving of my love.”",
+ "contrast": "“Is that all, my dear Henry?",
+ "previous": 0.4853958487510681,
+ "link": 176,
+ "similarity": 0.6563,
+ "note": "邻段对照。跨章 176，共词 dear, henry。",
+ "ask": "结合「deserving」，答复改变了先前哪项要求？",
+ "interpretation": "该短语通过反问语气强调说话者对听者假设的否定，暗示对方低估了自己对特定朋友的情感。\"fly towards\" 以拟人化手法强化情感的自然流向，与“dear, dear friends”形成情感浓度的呼应。但原文未明确说明这些“朋友”是否已知身份，也未解释为何“first thoughts”被强调，这使读者无法判断情感优先级的合理性。",
+ "anchor": "How could you suppose that my first thoughts would not fly towards tho",
+ "offset": 29,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 152,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "朋友"
+ ]
+}

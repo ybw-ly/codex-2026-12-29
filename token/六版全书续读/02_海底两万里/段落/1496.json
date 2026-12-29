@@ -1,0 +1,62 @@
+{
+ "id": 1496,
+ "text": "“My harpoon! My harpoon!” cried Ned Land.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "34",
+   41
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "harpoon",
+  "cried",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   25
+  ],
+  [
+   25,
+   41
+  ]
+ ],
+ "center": [
+  12,
+  25
+ ],
+ "quote": " My harpoon!”",
+ "contrast": " cried Ned Land.",
+ "previous": 0.5412149429321289,
+ "link": 673,
+ "similarity": 0.7818,
+ "note": "邻段对照。跨章 673，向量相近，未命中共词。",
+ "ask": "结合「harpoon」，行动改变了谁的处境？",
+ "interpretation": "“我的鱼叉！”是尼德·兰在发现鱼叉丢失或被夺时的惊呼，直接体现他对工具的依赖与情绪的急迫。此呼喊与前文“我的鱼叉”形成重复强调，强化其重要性。但原文未说明鱼叉为何丢失、是否被他人夺走，或他是否已确认物品状态，这些细节未被解答。",
+ "anchor": "My harpoon!”",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 116,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的鱼叉！",
+  "我的鱼叉"
+ ]
+}

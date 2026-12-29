@@ -1,0 +1,63 @@
+{
+ "id": 1247,
+ "text": "“No, my boy; and the whiteness which surprises you is caused only by the presence of myriads of infusoria, a sort of luminous little worm, gelatinous and without color, of the thickness of a hair, and whose length is not more than the seven-one-thousandths of an inch. These insects adhere to one another sometimes for several leagues.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "30",
+   336
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "worm",
+  "gelatinous",
+  "infusoria",
+  "insects"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   268
+  ],
+  [
+   268,
+   336
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“No, my boy; and the whiteness which surprises you is caused only by the presence of myriads of infusoria, a sort of luminous little worm, gelatinous and without color, of the thickness of a hair, and whose length is not more than the seven-one-",
+ "contrast": " These insects adhere to one another sometimes for several leagues.”",
+ "previous": 0.37395212054252625,
+ "link": 1118,
+ "similarity": 0.7037,
+ "note": "与上段关联较弱。跨章 1118，共词 infusoria。",
+ "ask": "结合「worm」，观察者看不到什么？",
+ "interpretation": "“不，孩子；你感到惊讶的白色，仅由无数原生动物造成。”这句话直接解释了视觉现象的成因——白色并非物质本身的颜色，而是微小生物（原生动物）大量聚集反射光线所致。这些生物无色透明、体小如发丝、长度极短，其群聚状态导致视觉上的白色。原文未解释为何这些生物会如此密集分布，也未说明“几英里”距离内如何维持附着状态，属于未解决的细节。",
+ "anchor": "“No, my boy; and the whiteness which surprises you is caused only by t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 196,
+  "total_tokens": 305,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不，孩子；你感到惊讶的白色，仅由无数原生动物造成。",
+  "几英里"
+ ]
+}

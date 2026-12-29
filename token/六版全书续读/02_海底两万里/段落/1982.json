@@ -1,0 +1,58 @@
+{
+ "id": 1982,
+ "text": "“I do not know,” he replied. “At noon I will take our bearings.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "5",
+   64
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "bearings",
+  "noon",
+  "take",
+  "know"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   64
+  ]
+ ],
+ "center": [
+  28,
+  64
+ ],
+ "quote": " “At noon I will take our bearings.”",
+ "contrast": "“I do not know,” he replied.",
+ "previous": 0.5659620761871338,
+ "link": 615,
+ "similarity": 0.7224,
+ "note": "邻段对照。跨章 615，共词 bearings, take, will。",
+ "ask": "结合「bearings」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明说话者计划在正午时分测定方位，这是航海或陆地导航中常用的做法，因太阳在正午时位于天顶附近，便于精确校准方向。此行动与前文“我不知道”形成转折，暗示他虽不确定当前位置，但有明确的后续步骤。未解决的问题是：他为何选择正午而非其他时段？是否因设备限制或传统习惯？",
+ "anchor": "“At noon I will take our bearings.”",
+ "offset": 29,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 125,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我不知道"
+ ]
+}

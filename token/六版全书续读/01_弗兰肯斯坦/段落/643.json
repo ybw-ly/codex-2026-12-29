@@ -1,0 +1,63 @@
+{
+ "id": 643,
+ "text": "“I am not mad,” I cried energetically; “the sun and the heavens, who have viewed my operations, can bear witness of my truth. I am the assassin of those most innocent victims; they died by my machinations. A thousand times would I have shed my own blood, drop by drop, to have saved their lives; but I could not, my father, indeed I could not sacrifice the whole human race.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "7",
+   375
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "drop",
+  "assassin",
+  "witness",
+  "machinations"
+ ],
+ "spans": [
+  [
+   0,
+   125
+  ],
+  [
+   125,
+   205
+  ],
+  [
+   205,
+   375
+  ]
+ ],
+ "center": [
+  205,
+  375
+ ],
+ "quote": " A thousand times would I have shed my own blood, drop by drop, to have saved their lives; but I could not, my father, indeed I could not sacrifice the whole human race.”",
+ "contrast": "“I am not mad,” I cried energetically; “the sun and the heavens, who have viewed my operations, can bear witness of my truth.",
+ "previous": 0.5091975927352905,
+ "link": 785,
+ "similarity": 0.7085,
+ "note": "邻段对照，线索「but」。跨章 785，共词 innocent。",
+ "ask": "结合「drop」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示说话者愿为救无辜者甘愿自残，强调其道德挣扎之深。短语“drop by drop”具象化牺牲之缓慢与持续，强化其痛苦与决心。此句与前文“我非疯癫”形成对比，用极端牺牲反衬其理性与悲悯。但原文未解释为何“无法牺牲全人类”，此矛盾未解：若其动机纯善，为何不牺牲部分人类？",
+ "anchor": "A thousand times would I have shed my own blood, drop by drop, to have",
+ "offset": 206,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 204,
+  "total_tokens": 303,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我非疯癫",
+  "无法牺牲全人类"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 522,
+ "text": "Beyond Cologne we descended to the plains of Holland; and we resolved to post the remainder of our way; for the wind was contrary, and the stream of the river was too gentle to aid us.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "25",
+   184
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "plains",
+  "post",
+  "contrary",
+  "remainder"
+ ],
+ "spans": [
+  [
+   0,
+   184
+  ]
+ ],
+ "center": [
+  0,
+  184
+ ],
+ "quote": "Beyond Cologne we descended to the plains of Holland; and we resolved to post the remainder of our way; for the wind was contrary, and the stream of the river was too gentle to aid us.",
+ "contrast": "",
+ "previous": 0.3118613362312317,
+ "link": 222,
+ "similarity": 0.6134,
+ "note": "与上段关联较弱。跨章 222，共词 resolved。",
+ "ask": "结合「plains」，观察者看不到什么？",
+ "interpretation": "我们越过科隆进入荷兰平原，决定停泊剩余航程，因风向不利，且河流流速太缓无法助航。此句明示航行受自然条件制约，决定停泊是理性应对。但未说明为何“平原”与“风向”直接关联，亦未解释“太缓”是否指水位或流速，这些细节未被解答。",
+ "anchor": "Beyond Cologne we descended to the plains of Holland; and we resolved ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 154,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "平原",
+  "风向",
+  "太缓"
+ ]
+}

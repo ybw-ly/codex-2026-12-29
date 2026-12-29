@@ -1,0 +1,58 @@
+{
+  "mode": "polygon",
+  "note": "工具箱转紫，抽屉冷调。手工多边形近似选区，背面用邻域补绘。",
+  "width": 1032,
+  "height": 580,
+  "changed": 24507,
+  "source": "0dad01345e365fd2ac1a645905dfdc3e104c193aa3d3c7b036762f818a2c6fdd",
+  "layers": [
+    {
+      "name": "邻域补绘底板",
+      "file": "layer_0.png",
+      "pixels": 598560,
+      "sha": "363838f9f6dca2af72e75916e65164a69b7799091d65d8143ffadd1058fdec12"
+    },
+    {
+      "name": "工具箱",
+      "file": "layer_1.png",
+      "pixels": 9823,
+      "sha": "8e9e24e42e716f5e86c8e0403c68786f99af5b1ec81ccafa48b2bcf45c8cccf8"
+    },
+    {
+      "name": "凳面",
+      "file": "layer_2.png",
+      "pixels": 1810,
+      "sha": "c08e3933c45186fb12dfc3e1be6dfa0b2fb3d9d5c4322aa04b68bc4c1bcb38f3"
+    },
+    {
+      "name": "抽屉",
+      "file": "layer_3.png",
+      "pixels": 14684,
+      "sha": "f6833c592c36e0a384263b2511e7733903e89fb1573c08da8060d842a3b94cac"
+    },
+    {
+      "name": "电箱",
+      "file": "layer_4.png",
+      "pixels": 6243,
+      "sha": "d0efc52b6a0f5b27c05b4ef2c586ee93146324f59525eb484ef8d8537f5d66aa"
+    },
+    {
+      "name": "蓝桶",
+      "file": "layer_5.png",
+      "pixels": 6884,
+      "sha": "809aa1d2fb7bbba14b7b464cbe1fdc7e8ff5f0aef3b4ed09a64086944d6ee32c"
+    },
+    {
+      "name": "洗剂",
+      "file": "layer_6.png",
+      "pixels": 5946,
+      "sha": "bf0949f34164ab5c2cd014581c489d690fa118d23b57593b07dafa1245fc154e"
+    },
+    {
+      "name": "镖盘",
+      "file": "layer_7.png",
+      "pixels": 2392,
+      "sha": "311b2bc01144fc4d31eef33ffb970142270ee00ebe9d00f181eac470b369df17"
+    }
+  ]
+}

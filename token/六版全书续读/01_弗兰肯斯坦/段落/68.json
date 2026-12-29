@@ -1,0 +1,73 @@
+{
+ "id": 68,
+ "text": "My affection for my guest increases every day. He excites at once my admiration and my pity to an astonishing degree. How can I see so noble a creature destroyed by misery, without feeling the most poignant grief? He is so gentle, yet so wise; his mind is so cultivated; and when he speaks, although his words are culled with the choicest art, yet they flow with rapidity and unparalleled eloquence.",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "74",
+   399
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "poignant",
+  "speaks",
+  "rapidity",
+  "cultivated"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   117
+  ],
+  [
+   117,
+   213
+  ],
+  [
+   213,
+   399
+  ]
+ ],
+ "center": [
+  46,
+  117
+ ],
+ "quote": " He excites at once my admiration and my pity to an astonishing degree.",
+ "contrast": " He is so gentle, yet so wise; his mind is so cultivated; and when he speaks, although his words are culled with the choicest art, yet they flow with rapidity and unparalleled eloquence.",
+ "previous": 0.19382311403751373,
+ "link": 743,
+ "similarity": 0.73,
+ "note": "与上段关联较弱，线索「yet」。跨章 743，共词 eloquence, pity, noble, creature。",
+ "ask": "结合「poignant」，观察者看不到什么？",
+ "interpretation": "该句明示作者对客人的双重情感：钦佩与怜悯，且程度“惊人”。前文“affection increases every day”为情感铺垫，后文“noble creature destroyed by misery”解释为何生怜悯，而“gentle yet wise”“cultivated mind”“eloquent speech”则具体支撑“admiration”的来源。未解决的问题：作者为何用“astonishing degree”而非“extreme”或“profound”，是否暗示情感强度超出理性认知？",
+ "anchor": "He excites at once my admiration and my pity to an astonishing degree.",
+ "offset": 47,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 202,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "惊人",
+  "affection increases every day",
+  "noble creature destroyed by misery",
+  "gentle yet wise",
+  "cultivated mind",
+  "eloquent speech",
+  "extreme",
+  "profound"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": 702,
+ "text": "This address caused a considerable change in the physiognomy of my own auditor. He had heard my story with that half kind of belief that is given to a tale of spirits and supernatural events; but when he was called upon to act officially in consequence, the whole tide of his incredulity returned. He, however, answered mildly, “I would willingly afford you every aid in your pursuit; but the creature of whom you speak appears to have powers which would put all my exertions to defiance. Who can follow an animal which can traverse the sea of ice, and inhabit caves and dens where no man would venture to intrude? Besides, some months have elapsed since the commission of his crimes, and no one can conjecture to what place he has wandered, or what region he may now inhabit.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "25",
+   777
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "inhabit",
+  "physiognomy",
+  "tide",
+  "traverse"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   297
+  ],
+  [
+   297,
+   488
+  ],
+  [
+   488,
+   614
+  ],
+  [
+   614,
+   777
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "This address caused a considerable change in the physiognomy of my own auditor.",
+ "contrast": " He had heard my story with that half kind of belief that is given to a tale of spirits and supernatural events; but when he was called upon to act officially in consequence, the whole tide of his incredulity returned.",
+ "previous": 0.5824910402297974,
+ "link": 595,
+ "similarity": 0.7356,
+ "note": "邻段对照，线索「but」。跨章 595，共词 place。",
+ "ask": "结合「inhabit」，行动改变了谁的处境？",
+ "interpretation": "这段文字中，“This address caused a considerable change in the physiognomy of my own auditor”表明说话者（叙述者）的听众在听到其陈述后，面部表情和神态发生了明显转变。此前听众虽半信半疑，但当被要求采取官方行动时，其不信任感重新浮现。这一变化暗示听众从被动接受转向主动抗拒，但其态度仍保持克制。原文未解释为何“physiognomy”（面部神态）能准确反映其心理转变，也未说明听众是否真正理解了叙述者的意图或证据。",
+ "anchor": "This address caused a considerable change in the physiognomy of my own",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 278,
+  "total_tokens": 402,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

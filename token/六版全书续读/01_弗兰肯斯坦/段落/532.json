@@ -1,0 +1,88 @@
+{
+ "id": 532,
+ "text": "From thence we proceeded to Oxford. As we entered this city, our minds were filled with the remembrance of the events that had been transacted there more than a century and a half before. It was here that Charles I. had collected his forces. This city had remained faithful to him, after the whole nation had forsaken his cause to join the standard of parliament and liberty. The memory of that unfortunate king, and his companions, the amiable Falkland, the insolent Goring, his queen, and son, gave a peculiar interest to every part of the city, which they might be supposed to have inhabited. The spirit of elder days found a dwelling here, and we delighted to trace its footsteps. If these feelings had not found an imaginary gratification, the appearance of the city had yet in itself sufficient beauty to obtain our admiration. The colleges are ancient and picturesque; the streets are almost magnificent; and the lovely Isis, which flows beside it through meadows of exquisite verdure, is spread forth into a placid expanse of waters, which reflects its majestic assemblage of towers, and spires, and domes, embosomed among aged trees.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "8",
+   1142
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "city",
+  "century",
+  "forces",
+  "elder"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   187
+  ],
+  [
+   187,
+   215
+  ],
+  [
+   215,
+   241
+  ],
+  [
+   241,
+   375
+  ],
+  [
+   375,
+   595
+  ],
+  [
+   595,
+   684
+  ],
+  [
+   684,
+   833
+  ],
+  [
+   833,
+   1078
+  ],
+  [
+   1078,
+   1142
+  ]
+ ],
+ "center": [
+  35,
+  187
+ ],
+ "quote": " As we entered this city, our minds were filled with the remembrance of the events that had been transacted there more than a century and a half before.",
+ "contrast": " If these feelings had not found an imaginary gratification, the appearance of the city had yet in itself sufficient beauty to obtain our admiration.",
+ "previous": 0.6474478840827942,
+ "link": 523,
+ "similarity": 0.7383,
+ "note": "邻段对照，线索「If」。跨章 523，共词 remembrance, interest, proceeded, almost。",
+ "ask": "结合「city」，行动改变了谁的处境？",
+ "interpretation": "进入城市时，作者及其同伴因历史记忆而情绪激荡，尤其聚焦于160多年前查理一世在此集结军队、坚持王权的往事。此句引出后文对忠诚者与叛徒的追忆，赋予城市历史厚度。明示的是心理状态与历史联想，暗示作者对王权象征的复杂情感。未解决的问题：为何仅提及查理一世及其随从，未提及其他同期事件或城市其他历史角色？",
+ "anchor": "As we entered this city, our minds were filled with the remembrance of",
+ "offset": 36,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 354,
+  "total_tokens": 455,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

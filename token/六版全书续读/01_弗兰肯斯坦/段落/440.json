@@ -1,0 +1,73 @@
+{
+ "id": 440,
+ "text": "CURSED, CURSED CREATOR! why did I live? Why, in that instant, did I not extinguish the spark of existence which you had so wantonly bestowed? I know not; despair had not yet taken possession of me; my feelings were those of rage and revenge. I could with pleasure have destroyed the cottage and its inhabitants, and have glutted myself with their shrieks and misery.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "2",
+   366
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "cursed",
+  "wantonly",
+  "spark",
+  "glutted"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   39
+  ],
+  [
+   39,
+   141
+  ],
+  [
+   141,
+   241
+  ],
+  [
+   241,
+   366
+  ]
+ ],
+ "center": [
+  39,
+  141
+ ],
+ "quote": " Why, in that instant, did I not extinguish the spark of existence which you had so wantonly bestowed?",
+ "contrast": " why did I live?",
+ "previous": 0.5177792310714722,
+ "link": 781,
+ "similarity": 0.7616,
+ "note": "邻段对照，线索「why」。跨章 781，共词 existence, despair, feelings。",
+ "ask": "结合「cursed」，转变之前的必要条件是什么？",
+ "interpretation": "该句表达主角在目睹创造者所为后，瞬间产生毁灭冲动，却未付诸行动。他明知自己可终结生命之“火花”，却因尚未陷入绝望，转而滋生复仇之怒。此句与后文“我愿摧毁小屋及其居民”形成因果：未灭存在之火，源于尚未被绝望吞噬。未解之问：为何他选择“未灭”而非“即灭”？是否因道德挣扎或情绪未达临界点？",
+ "anchor": "Why, in that instant, did I not extinguish the spark of existence whic",
+ "offset": 40,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 199,
+  "total_tokens": 305,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "火花",
+  "我愿摧毁小屋及其居民",
+  "未灭",
+  "即灭"
+ ]
+}

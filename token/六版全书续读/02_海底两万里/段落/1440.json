@@ -1,0 +1,92 @@
+{
+ "id": 1440,
+ "text": "“Very likely; but useful to the whole world,” said Captain Nemo. “The ancients well understood the utility of a communication between the Red Sea and the Mediterranean for their commercial affairs; but they did not think of digging a canal direct, and took the Nile as an intermediate. Very probably the canal which united the Nile to the Red Sea was begun by Sesostris, if we may believe tradition. One thing is certain, that in the year 615 before Jesus Christ, Necos undertook the works of an alimentary canal to the waters of the Nile, across the plain of Egypt, looking toward Arabia. It took four days to go up this canal, and it was so wide that two triremes could go abreast. It was carried on by Darius, the son of Hystaspes, and probably finished by Ptolemy II. Strabo saw it navigated; but its decline from the point of departure, near Bubastes, to the Red Sea was so slight that it was only navigable for a few months in the year. This canal answered all commercial purposes to the age of Antoninus, when it was abandoned and blocked up with sand. Restored by order of the Caliph Omar, it was definitively destroyed in 761 or 762 by Caliph Al-Mansor, who wished to prevent the arrival of provisions to Mohammed-ben-Abdallah, who had revolted against him. During the expedition into Egypt, your General Bonaparte discovered traces of the works in the Desert of Suez; and, surprised by the tide, he nearly perished before regaining Hadjaroth, at the very place where Moses had encamped three thousand years before him.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "63",
+   1529
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "canal",
+  "nile",
+  "commercial",
+  "egypt"
+ ],
+ "spans": [
+  [
+   0,
+   64
+  ],
+  [
+   64,
+   285
+  ],
+  [
+   285,
+   399
+  ],
+  [
+   399,
+   589
+  ],
+  [
+   589,
+   683
+  ],
+  [
+   683,
+   771
+  ],
+  [
+   771,
+   942
+  ],
+  [
+   942,
+   1059
+  ],
+  [
+   1059,
+   1266
+  ],
+  [
+   1266,
+   1511
+  ],
+  [
+   1511,
+   1529
+  ]
+ ],
+ "center": [
+  64,
+  285
+ ],
+ "quote": " “The ancients well understood the utility of a communication between the Red Sea and the Mediterranean for their commercial affairs; but they did not think of digging a canal direct, and took the Nile as an intermediate.",
+ "contrast": "“Very likely; but useful to the whole world,” said Captain Nemo.",
+ "previous": 0.6946769952774048,
+ "link": 2240,
+ "similarity": 0.755,
+ "note": "延续上段，线索「but」。跨章 2240，共词 canal, certain, days, waters。",
+ "ask": "结合「canal」，转变之前的必要条件是什么？",
+ "interpretation": "古人清楚认识到红海与地中海之间水道的实用价值，但未选择直接开凿运河，而是借助尼罗河作为中介。这一认知推动了后世对尼罗河-红海运河的尝试，如塞索斯特里斯或内克奥斯所启动的工程，虽因水文条件限制仅能季节通航，却长期支撑商业活动。其衰败与政治干预（如哈里发封锁）最终导致废弃。未解问题：为何古人明知直接开凿更高效，却始终未付诸实践？",
+ "anchor": "“The ancients well understood the utility of a communication between t",
+ "offset": 65,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 470,
+  "total_tokens": 587,
+  "prompt_tokens_details": {
+   "cached_tokens": 96
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

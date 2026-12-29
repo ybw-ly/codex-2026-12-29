@@ -1,0 +1,6 @@
+{
+  "observed": 6,
+  "regression": 6,
+  "new_holdout": 4,
+  "exact": 16
+}

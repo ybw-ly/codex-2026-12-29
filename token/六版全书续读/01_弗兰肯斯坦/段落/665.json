@@ -1,0 +1,72 @@
+{
+ "id": 665,
+ "text": "Such were the lessons of my father. But to me the remembrance of the threat returned: nor can you wonder that, omnipotent as the fiend had yet been in his deeds of blood, I should almost regard him as invincible, and that when he had pronounced the words, “I shall be with you on your wedding-night,” I should regard the threatened fate as unavoidable. But death was no evil to me if the loss of Elizabeth were balanced with it; and I therefore, with a contented and even cheerful countenance, agreed with my father that, if my cousin would consent, the ceremony should take place in ten days, and thus put, as I imagined, the seal to my fate.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "31",
+   643
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "regard",
+  "fate",
+  "deeds",
+  "balanced"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   280
+  ],
+  [
+   280,
+   352
+  ],
+  [
+   352,
+   597
+  ],
+  [
+   597,
+   643
+  ]
+ ],
+ "center": [
+  597,
+  643
+ ],
+ "quote": " thus put, as I imagined, the seal to my fate.",
+ "contrast": " But to me the remembrance of the threat returned: nor can you wonder that, omnipotent as the fiend had yet been in his deeds of blood, I should almost regard him as invincible, and that when he had pronounced the words, “I shall be with you on ",
+ "previous": 0.5831775665283203,
+ "link": 507,
+ "similarity": 0.7784,
+ "note": "邻段对照，线索「But」。跨章 507，共词 father, elizabeth。",
+ "ask": "结合「regard」，转变之前的必要条件是什么？",
+ "interpretation": "“thus put, as I imagined, the seal to my fate”表明叙述者主观认为自己已通过同意婚礼安排，正式锁定了命运走向。此短语与前文“我几乎视他为不可战胜”“死亡若能换得伊丽莎白之失则无惧”形成心理因果：他主动接受婚期，是因认定威胁不可逆，且以死亡为代价换取所爱之物。但原文未说明他是否真正理解“封印命运”的后果，亦未交代此决定是否被他人察觉或影响。",
+ "anchor": "thus put, as I imagined, the seal to my fate.",
+ "offset": 598,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 257,
+  "total_tokens": 376,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我几乎视他为不可战胜",
+  "死亡若能换得伊丽莎白之失则无惧",
+  "封印命运"
+ ]
+}

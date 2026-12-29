@@ -1,0 +1,65 @@
+{
+ "id": 1630,
+ "text": "The panels opened, and I saw the sea entirely white all round. A sulphurous smoke was curling amid the waves, which boiled like water in a copper. I placed my hand on one of the panes of glass, but the heat was so great that I quickly took it off again.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "99",
+   253
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "sulphurous",
+  "panes",
+  "curling",
+  "boiled"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   146
+  ],
+  [
+   146,
+   253
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "The panels opened, and I saw the sea entirely white all round.",
+ "contrast": " I placed my hand on one of the panes of glass, but the heat was so great that I quickly took it off again.",
+ "previous": 0.3737667500972748,
+ "link": 2292,
+ "similarity": 0.735,
+ "note": "与上段关联较弱，线索「but」。跨章 2292，共词 panels, glass, round, opened。",
+ "ask": "结合「sulphurous」，观察者看不到什么？",
+ "interpretation": "面板开启后，视野中海面全白，暗示环境极端异常，非自然海况。此句为视觉观察起点，与后文“硫磺烟”“沸腾如铜锅”形成感官递进，强化场景的超现实与危险性。明示“海白”为视觉现象，但未解释为何“全白”，是自然反射、冰层、还是人为干扰？原文未解答此视觉异常的成因。",
+ "anchor": "The panels opened, and I saw the sea entirely white all round.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 174,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "硫磺烟",
+  "沸腾如铜锅",
+  "海白",
+  "全白"
+ ]
+}

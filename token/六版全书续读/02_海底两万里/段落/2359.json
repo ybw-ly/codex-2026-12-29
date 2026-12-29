@@ -1,0 +1,50 @@
+{
+ "id": 2359,
+ "text": "“Yes; where are we?”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "7",
+   20
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   20
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“Yes; where are we?”",
+ "contrast": "",
+ "previous": 0.4756505787372589,
+ "link": 1631,
+ "similarity": 0.7819,
+ "note": "邻段对照。跨章 1631，向量相近，未命中共词。",
+ "ask": "结合「“Yes; where are we?”」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是对话中一方的回应，带有确认语气，同时提出空间定位疑问，暗示对话者刚经历场景转换或记忆中断。其“yes”表明认同前文，但“where are we?”则制造认知断层，凸显角色对当前环境的陌生感。此句未解释为何产生空间错位，也未说明角色为何未主动确认位置，仅呈现情绪与情境的突兀转折，留下“为何未提前察觉”的未解问题。",
+ "anchor": "“Yes; where are we?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 113,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes",
+  "为何未提前察觉"
+ ]
+}

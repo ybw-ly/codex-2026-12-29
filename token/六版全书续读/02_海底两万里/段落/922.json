@@ -1,0 +1,58 @@
+{
+ "id": 922,
+ "text": "But without noticing all these beautiful specimens of Papuan flora, the Canadian abandoned the agreeable for the useful. He discovered a cocoa-tree, beat down some of the fruit, broke them, and we drank the milk and ate the nut with a satisfaction that protested against the ordinary food on the Nautilus.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "5",
+   305
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "papuan",
+  "fruit",
+  "satisfaction",
+  "noticing"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   305
+  ]
+ ],
+ "center": [
+  0,
+  120
+ ],
+ "quote": "But without noticing all these beautiful specimens of Papuan flora, the Canadian abandoned the agreeable for the useful.",
+ "contrast": " He discovered a cocoa-tree, beat down some of the fruit, broke them, and we drank the milk and ate the nut with a satisfaction that protested against the ordinary food on the Nautilus.",
+ "previous": 0.5735750198364258,
+ "link": 1031,
+ "similarity": 0.7223,
+ "note": "邻段对照，线索「But」。跨章 1031，共词 beautiful, canadian, nautilus。",
+ "ask": "结合「papuan」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示加拿大人未留意巴布亚地区丰富的植物景观，却转而追求实用价值，如发现可可树并采集果实。此行为凸显其功利取向，与“美丽植物”形成对比，暗示自然观赏价值被忽略。未解决的问题：为何他如此轻视自然之美？是否因生存压力或任务驱动？",
+ "anchor": "But without noticing all these beautiful specimens of Papuan flora, th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 77,
+  "prompt_tokens": 174,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "美丽植物"
+ ]
+}

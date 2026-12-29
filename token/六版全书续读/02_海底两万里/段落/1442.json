@@ -1,0 +1,80 @@
+{
+ "id": 1442,
+ "text": "“Yes, M. Aronnax, you have the right to be proud of your countryman. Such a man brings more honor to a nation than great captains. He began, like so many others, with disgust and rebuffs; but he has triumphed, for he has the genius of will. And it is sad to think that a work like that, which ought to have been an international work, and which would have sufficed to make a reign illustrious, should have succeeded by the energy of one man. All honor to M. Lesseps!”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "65",
+   467
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "honor",
+  "proud",
+  "brings",
+  "genius"
+ ],
+ "spans": [
+  [
+   0,
+   8
+  ],
+  [
+   8,
+   68
+  ],
+  [
+   68,
+   130
+  ],
+  [
+   130,
+   240
+  ],
+  [
+   240,
+   441
+  ],
+  [
+   441,
+   457
+  ],
+  [
+   457,
+   467
+  ]
+ ],
+ "center": [
+  68,
+  130
+ ],
+ "quote": " Such a man brings more honor to a nation than great captains.",
+ "contrast": " He began, like so many others, with disgust and rebuffs; but he has triumphed, for he has the genius of will.",
+ "previous": 0.5751776695251465,
+ "link": 1213,
+ "similarity": 0.7061,
+ "note": "邻段对照，线索「but」。跨章 1213，共词 aronnax。",
+ "ask": "结合「honor」，行动改变了谁的处境？",
+ "interpretation": "该句强调此人对国家的贡献超越了传统军事统帅。前文提到他从被轻视起步，却凭意志力成功，暗示其成就非靠武力或传统权威，而是个人精神力量。与“国际工程本应集体完成”形成对比，凸显其个人价值。但原文未解释为何“伟大统帅”在当时社会仍被默认为国家荣誉象征，也未说明为何“个人意志”能抵消集体协作的正当性。",
+ "anchor": "Such a man brings more honor to a nation than great captains.",
+ "offset": 69,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 228,
+  "total_tokens": 331,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "国际工程本应集体完成",
+  "伟大统帅",
+  "个人意志"
+ ]
+}

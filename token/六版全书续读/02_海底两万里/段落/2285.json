@@ -1,0 +1,64 @@
+{
+ "id": 2285,
+ "text": "On the 23d of July the Great Eastern was not more than 500 miles from Newfoundland, when they telegraphed from Ireland news of the armistice concluded between Prussia and Austria after Sadowa. On the 27th, in the midst of heavy fogs, they reached the port of Heart’s Content. The enterprise was successfully terminated; and for its first dispatch young America addressed old Europe in these words of wisdom so rarely understood: “Glory to God in the highest, and on earth peace, good-will toward men.”",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "7",
+   501
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "austria",
+  "newfoundland",
+  "prussia",
+  "successfully"
+ ],
+ "spans": [
+  [
+   0,
+   192
+  ],
+  [
+   192,
+   275
+  ],
+  [
+   275,
+   501
+  ]
+ ],
+ "center": [
+  0,
+  192
+ ],
+ "quote": "On the 23d of July the Great Eastern was not more than 500 miles from Newfoundland, when they telegraphed from Ireland news of the armistice concluded between Prussia and Austria after Sadowa.",
+ "contrast": " The enterprise was successfully terminated; and for its first dispatch young America addressed old Europe in these words of wisdom so rarely understood: “Glory to God in the highest, and on earth peace, good-will toward men.”",
+ "previous": 0.6304084658622742,
+ "link": 2242,
+ "similarity": 0.6372,
+ "note": "邻段对照。跨章 2242，共词 between, miles。",
+ "ask": "结合「austria」，转变之前的必要条件是什么？",
+ "interpretation": "七月二十三日，大东方号距纽芬兰仅五百英里，此时已收到爱尔兰发来的电报，通报普奥在萨多瓦停战。此句明示船只位置与外部事件同步，暗示其航行恰逢重大国际转折。五百英里距离为地理锚点，强化“在途”状态，与后文抵达港口形成时间线。未解问题：为何此距离被特意强调？是否为凸显其“及时”或“巧合”？",
+ "anchor": "On the 23d of July the Great Eastern was not more than 500 miles from ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 238,
+  "total_tokens": 342,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在途",
+  "及时",
+  "巧合"
+ ]
+}

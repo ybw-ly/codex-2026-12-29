@@ -1,0 +1,23 @@
+{
+  "domain": "头部改件",
+  "project": "p6696d61470cb4202",
+  "node": "n6acaede81a4048f9",
+  "rev": 4,
+  "trial": "解构室 · 头部改件",
+  "card": "item:1cae7f8ace776eb04531711fd995459d",
+  "asset": "made:5690d66252c241808a40cb75478d4f88",
+  "sha": "ac0521119ee04bf91d93d1d82f743a02495aaaad9ff6cb37fb3ba926e32e6fd7",
+  "ops": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1,
+        "reverse": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

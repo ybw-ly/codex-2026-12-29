@@ -1,0 +1,56 @@
+{
+ "id": 2107,
+ "text": "“My friends,” I said, “our situation is serious, but I rely on your courage and energy.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "12",
+   88
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "courage",
+  "rely",
+  "energy",
+  "serious"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ]
+ ],
+ "center": [
+  0,
+  88
+ ],
+ "quote": "“My friends,” I said, “our situation is serious, but I rely on your courage and energy.”",
+ "contrast": "",
+ "previous": 0.2843379080295563,
+ "link": 363,
+ "similarity": 0.6647,
+ "note": "与上段关联较弱，线索「but」。跨章 363，共词 friends。",
+ "ask": "结合「courage」，动机来自自述还是旁观推断？",
+ "interpretation": "说话者以“我的朋友们”开头，表明对听众的亲近与信任，随后承认处境严峻，但强调自身对听众勇气与活力的依赖。此句结构上先设危机，再转为信心激励，形成转折。短语“我依靠你们的勇气和能量”是核心，它将听众的特质与应对危机的能动性绑定。未解决的问题：为何仅强调“勇气和能量”，未提其他可能关键因素如资源或策略？",
+ "anchor": "“My friends,” I said, “our situation is serious, but I rely on your co",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 139,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的朋友们",
+  "我依靠你们的勇气和能量",
+  "勇气和能量"
+ ]
+}

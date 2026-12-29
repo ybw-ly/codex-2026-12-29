@@ -1,0 +1,55 @@
+{
+ "id": 1077,
+ "text": "“No, my friend. What is Ned Land doing?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "79",
+   40
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "doing",
+  "friend",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   40
+  ]
+ ],
+ "center": [
+  15,
+  40
+ ],
+ "quote": " What is Ned Land doing?”",
+ "contrast": "“No, my friend.",
+ "previous": 0.49410727620124817,
+ "link": 2194,
+ "similarity": 0.7873,
+ "note": "邻段对照。跨章 2194，共词 land。",
+ "ask": "结合「doing」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是对话中一句直接提问，用于打断前文并聚焦于角色Ned Land当前的行为状态。它暗示说话者对Ned Land的举动感到意外或不解，可能预示其行为与情境不符。此句未解释具体动作，仅设问，需结合上下文推断其意图。未解决的问题是：说话者为何突然关注Ned Land？是否因他即将采取行动？",
+ "anchor": "What is Ned Land doing?”",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 118,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

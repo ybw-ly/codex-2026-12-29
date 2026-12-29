@@ -1,0 +1,59 @@
+{
+ "id": 1416,
+ "text": "“It is true,” I answered; “your boat is at least a century before its time, perhaps an era. What a misfortune that the secret of such an invention should die with its inventor!”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "39",
+   177
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "misfortune",
+  "century",
+  "invention",
+  "inventor"
+ ],
+ "spans": [
+  [
+   0,
+   91
+  ],
+  [
+   91,
+   177
+  ]
+ ],
+ "center": [
+  0,
+  91
+ ],
+ "quote": "“It is true,” I answered; “your boat is at least a century before its time, perhaps an era.",
+ "contrast": " What a misfortune that the secret of such an invention should die with its inventor!”",
+ "previous": 0.6256190538406372,
+ "link": 2406,
+ "similarity": 0.6434,
+ "note": "邻段对照。跨章 2406，向量相近，未命中共词。",
+ "ask": "结合「misfortune」，转变之前的必要条件是什么？",
+ "interpretation": "我回应承认对方船只的年代远超其时代，称其至少领先一个世纪，甚至一个时代。此语暗示发明的先进性与历史错位，强调其技术突破性。但未说明为何“领先一个世纪”是客观事实，也未解释“时代”在此处的精确含义。原文未解答该技术为何在当时无法被理解或复制。",
+ "anchor": "“It is true,” I answered; “your boat is at least a century before its ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 159,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "领先一个世纪",
+  "时代"
+ ]
+}

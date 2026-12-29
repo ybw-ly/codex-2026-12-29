@@ -1,0 +1,54 @@
+{
+ "id": 627,
+ "text": "The name of my unfortunate and murdered friend was an agitation too great to be endured in my weak state; I shed tears.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "41",
+   119
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "weak",
+  "shed",
+  "agitation",
+  "name"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "The name of my unfortunate and murdered friend was an agitation too great to be endured in my weak state; I shed tears.",
+ "contrast": "",
+ "previous": 0.5269583463668823,
+ "link": 714,
+ "similarity": 0.6774,
+ "note": "邻段对照。跨章 714，向量相近，未命中共词。",
+ "ask": "结合「weak」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语表明，叙述者因朋友之名触发强烈情绪反应，此名唤起的“ agitation”（激动/扰动）超出了其身心承受极限，故致泪下。此“agitation”与“unfortunate and murdered friend”直接关联，凸显情感冲击力。未解决的问题：为何仅“名字”便引发如此剧烈反应？是否暗示叙述者曾与死者有特殊关系？",
+ "anchor": "The name of my unfortunate and murdered friend was an agitation too gr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 138,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "名字"
+ ]
+}

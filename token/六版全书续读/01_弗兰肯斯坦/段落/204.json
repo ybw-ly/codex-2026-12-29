@@ -1,0 +1,70 @@
+{
+ "id": 204,
+ "text": "“He was conveyed home, and the anguish that was visible in my countenance betrayed the secret to Elizabeth. She was very earnest to see the corpse. At first I attempted to prevent her; but she persisted, and entering the room where it lay, hastily examined the neck of the victim, and clasping her hands exclaimed, ‘O God! I have murdered my darling child!’",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "9",
+   357
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "betrayed",
+  "clasping",
+  "earnest",
+  "prevent"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   147
+  ],
+  [
+   147,
+   322
+  ],
+  [
+   322,
+   356
+  ],
+  [
+   356,
+   357
+  ]
+ ],
+ "center": [
+  107,
+  147
+ ],
+ "quote": " She was very earnest to see the corpse.",
+ "contrast": " At first I attempted to prevent her; but she persisted, and entering the room where it lay, hastily examined the neck of the victim, and clasping her hands exclaimed, ‘O God!",
+ "previous": 0.7159135341644287,
+ "link": 290,
+ "similarity": 0.784,
+ "note": "延续上段，线索「but」。跨章 290，共词 anguish, countenance, elizabeth。",
+ "ask": "结合「betrayed」，动机来自自述还是旁观推断？",
+ "interpretation": "她迫切想见尸体，这一行为直接暴露了她对死者身份的确认与情感冲击。她的坚持迫使叙述者无法阻止，暗示她已掌握关键信息。此句与后文她检查颈部、惊呼“我杀了我亲爱的孩子”形成因果：她的急切是行动动机，而检查动作则触发了心理崩溃。原文未解释她为何如此急切，也未说明她如何得知死者是自己的孩子。",
+ "anchor": "She was very earnest to see the corpse.",
+ "offset": 108,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 186,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我杀了我亲爱的孩子"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": 355,
+ "text": "Very much embarrassed, after having vainly exhausted our philological resources, I knew not what part to take, when Conseil said:",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "32",
+   129
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "embarrassed",
+  "vainly",
+  "philological",
+  "resources"
+ ],
+ "spans": [
+  [
+   0,
+   129
+  ]
+ ],
+ "center": [
+  0,
+  129
+ ],
+ "quote": "Very much embarrassed, after having vainly exhausted our philological resources, I knew not what part to take, when Conseil said:",
+ "contrast": "",
+ "previous": 0.4918590188026428,
+ "link": 1221,
+ "similarity": 0.6426,
+ "note": "邻段对照。跨章 1221，共词 conseil。",
+ "ask": "结合「embarrassed」，转变之前的必要条件是什么？",
+ "interpretation": "作者因语言学手段无果而极度尴尬，此状态由“vainly exhausted our philological resources”直接引发，暗示此前尝试用学术方法破解谜题失败。该短语与后文Conseil的介入形成转折，凸显作者陷入困境时的被动。未解问题：为何仅凭“语言学资源”就足以判定失败？是否排除了其他解释路径？",
+ "anchor": "Very much embarrassed, after having vainly exhausted our philological ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 140,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "语言学资源"
+ ]
+}

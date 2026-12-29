@@ -1,0 +1,59 @@
+{
+ "id": 422,
+ "text": "I detected a restrained irritation in these words. But to these recriminations I had a very natural answer to make, and I made it.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "12",
+   130
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "restrained",
+  "irritation",
+  "recriminations",
+  "detected"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ],
+  [
+   50,
+   130
+  ]
+ ],
+ "center": [
+  50,
+  130
+ ],
+ "quote": " But to these recriminations I had a very natural answer to make, and I made it.",
+ "contrast": "I detected a restrained irritation in these words.",
+ "previous": 0.5219969153404236,
+ "link": 35,
+ "similarity": 0.6368,
+ "note": "邻段对照，线索「But」。跨章 35，共词 natural。",
+ "ask": "结合「restrained」，动机来自自述还是旁观推断？",
+ "interpretation": "作者察觉到对方话语中的克制愤怒，随即回应，其回应“非常自然”，暗示反应非刻意或情绪化，而是基于合理立场。此句承接前文“restrained irritation”，表明作者虽感知对方情绪，却未被激怒，反而主动应对。未说明作者具体如何回应，亦未解释为何“自然”，是明示的行动转折，但动机与方式仍存疑。",
+ "anchor": "But to these recriminations I had a very natural answer to make, and I",
+ "offset": 51,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 146,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "非常自然",
+  "自然"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 2270,
+ "text": "“But everywhere the slave has the right to regain his liberty.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "35",
+   63
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "everywhere",
+  "regain",
+  "slave",
+  "liberty"
+ ],
+ "spans": [
+  [
+   0,
+   63
+  ]
+ ],
+ "center": [
+  0,
+  63
+ ],
+ "quote": "“But everywhere the slave has the right to regain his liberty.”",
+ "contrast": "",
+ "previous": 0.37940701842308044,
+ "link": 435,
+ "similarity": 0.5332,
+ "note": "与上段关联较弱，线索「But」。跨章 435，共词 liberty, right。",
+ "ask": "结合「everywhere」，行动改变了谁的处境？",
+ "interpretation": "该句明示奴隶在任何地方都有重获自由的权利，强调法律或制度层面赋予的普遍性。但未说明此权利是否实际可执行，亦未提及不同地区或政权对此权利的承认程度。原文未解决的问题是：若奴隶身处压迫性政权下，此权利如何被保障？是否依赖外部干预或国际法？",
+ "anchor": "“But everywhere the slave has the right to regain his liberty.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 76,
+  "prompt_tokens": 124,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

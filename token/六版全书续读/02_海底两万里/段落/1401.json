@@ -1,0 +1,72 @@
+{
+ "id": 1401,
+ "text": "The Nautilus then approached the African shore, where the depth of the sea was greater. There, between two waters clear as crystal, through the open panels we were allowed to contemplate the beautiful bushes of brilliant coral, and large blocks of rock clothed with a splendid fur of green algæ and fuci. What an indescribable spectacle, and what variety of sites and landscapes along these sand-banks and volcanic islands which bound the Lybian coast! But where these shrubs appeared in all their beauty was on the eastern coast, which the Nautilus soon gained. It was on the coast of Tehama, for there not only did this display of zoöphytes flourish beneath the level of the sea, but they also formed picturesque interlacings which unfolded themselves about sixty feet above the surface, more capricious but less highly colored than those whose freshness was kept up by the vital power of the waters.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "24",
+   902
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "coast",
+  "contemplate",
+  "landscapes",
+  "lybian"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   304
+  ],
+  [
+   304,
+   452
+  ],
+  [
+   452,
+   562
+  ],
+  [
+   562,
+   807
+  ],
+  [
+   807,
+   902
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "The Nautilus then approached the African shore, where the depth of the sea was greater.",
+ "contrast": " But where these shrubs appeared in all their beauty was on the eastern coast, which the Nautilus soon gained.",
+ "previous": 0.3511887490749359,
+ "link": 2159,
+ "similarity": 0.8227,
+ "note": "与上段关联较弱，线索「But」。跨章 2159，共词 coast, splendid, fuci, waters。",
+ "ask": "结合「coast」，观察者看不到什么？",
+ "interpretation": "“the Nautilus then approached the African shore, where the depth of the sea was greater”表明潜艇正驶向非洲沿岸，且该区域水深较其他地方更显著。这一地理特征为后文珊瑚与藻类的繁茂提供了必要条件，因深水区更利于海洋生物生长。作者明示潜艇转向非洲海岸，暗示其探索目的。但未解释为何选择此处，亦未说明深度变化如何直接影响生物分布，此为原文未解决之具体问题。",
+ "anchor": "The Nautilus then approached the African shore, where the depth of the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 299,
+  "total_tokens": 405,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

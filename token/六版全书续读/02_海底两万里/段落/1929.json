@@ -1,0 +1,216 @@
+{
+ "id": 1929,
+ "text": "Mouth and teeth! No one could better describe the macrocephalous cachalot, which is sometimes more than seventy-five feet long. Its enormous head occupies one-third of its entire body. Better armed than the whale, whose upper jaw is furnished only with whale-bone, it is supplied with twenty-five large tusks, about eight inches long, cylindrical and conical at the top, each weighing two pounds. It is in the upper part of this enormous head, in great cavities divided by cartilages, that is to be found from six to eight hundred pounds of that precious oil called spermaceti. The cachalot is a disagreeable creature, more tadpole than fish, according to Fredol’s description. It is badly formed, the whole of its left side being (if we may say it) a “failure,” and being only able to see with its right eye. But the formidable troop was nearing us. They had seen the whales and were preparing to attack them. One could judge beforehand that the cachalots would be victorious, not only because they were better built for attack than their inoffensive adversaries, but also because they could remain longer underwater without coming to the surface. There was only just time to go to the help of the whales. The Nautilus went underwater. Conseil, Ned Land, and I took our places before the window in the saloon, and Captain Nemo joined the pilot in his cage to work his apparatus as an engine of destruction. Soon I felt the beatings of the screw quicken, and our speed increased. The battle between the cachalots and the whales had already begun when the Nautilus arrived. They did not at first show any fear at the sight of this new monster joining in the conflict. But they soon had to guard against its blows. What a battle! The Nautilus was nothing but a formidable harpoon, brandished by the hand of its captain. It hurled itself against the fleshy mass, passing through from one part to the other, leaving behind it two quivering halves of the animal. It could not feel the formidable blows from their tails upon its sides, nor the shock which it produced itself, much more. One cachalot killed, it ran at the next, tacked on the spot that it might not miss its prey, going forward and backward, answering to its helm, plunging when the cetacean dived into the deep waters, coming up with it when it returned to the surface, striking it front or sideways, cutting or tearing in all directions, and at any pace, piercing it with its terrible spur. What carnage! What a noise on the surface of the waves! What sharp hissing, and what snorting peculiar to these enraged animals! In the midst of these waters generally so peaceful their tails made perfect billows. For one hour this wholesale massacre continued, from which the cachalots could not escape. Several times ten or twelve united tried to crush the Nautilus by their weight. From the window we could see their enormous mouths studded with tusks, and their formidable eyes. Ned Land could not contain himself, he threatened and swore at them. We could feel them clinging to our vessel like dogs worrying a wild boar in a copse. But the Nautilus, working its screw, carried them here and there, or to the upper levels of the ocean, without caring for their enormous weight, nor the powerful strain on the vessel. At length, the mass of cachalots broke up, the waves became quiet, and I felt that we were rising to the surface. The panel opened, and we hurried on to the platform. The sea was covered with mutilated bodies. A formidable explosion could not have divided and torn this fleshy mass with more violence. We were floating amid gigantic bodies, bluish on the back and white underneath, covered with enormous protuberances. Some terrified cachalots were flying toward the horizon. The waves were dyed red for several miles, and the Nautilus floated in a sea of blood. Captain Nemo joined us.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "67",
+   3860
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "cachalots",
+  "cachalot",
+  "formidable",
+  "tusks"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   127
+  ],
+  [
+   127,
+   184
+  ],
+  [
+   184,
+   396
+  ],
+  [
+   396,
+   577
+  ],
+  [
+   577,
+   677
+  ],
+  [
+   677,
+   809
+  ],
+  [
+   809,
+   850
+  ],
+  [
+   850,
+   910
+  ],
+  [
+   910,
+   1148
+  ],
+  [
+   1148,
+   1206
+  ],
+  [
+   1206,
+   1236
+  ],
+  [
+   1236,
+   1407
+  ],
+  [
+   1407,
+   1479
+  ],
+  [
+   1479,
+   1572
+  ],
+  [
+   1572,
+   1666
+  ],
+  [
+   1666,
+   1712
+  ],
+  [
+   1712,
+   1727
+  ],
+  [
+   1727,
+   1817
+  ],
+  [
+   1817,
+   1957
+  ],
+  [
+   1957,
+   2080
+  ],
+  [
+   2080,
+   2325
+  ],
+  [
+   2325,
+   2452
+  ],
+  [
+   2452,
+   2466
+  ],
+  [
+   2466,
+   2508
+  ],
+  [
+   2508,
+   2581
+  ],
+  [
+   2581,
+   2666
+  ],
+  [
+   2666,
+   2757
+  ],
+  [
+   2757,
+   2837
+  ],
+  [
+   2837,
+   2935
+  ],
+  [
+   2935,
+   3004
+  ],
+  [
+   3004,
+   3089
+  ],
+  [
+   3089,
+   3273
+  ],
+  [
+   3273,
+   3387
+  ],
+  [
+   3387,
+   3440
+  ],
+  [
+   3440,
+   3483
+  ],
+  [
+   3483,
+   3575
+  ],
+  [
+   3575,
+   3692
+  ],
+  [
+   3692,
+   3749
+  ],
+  [
+   3749,
+   3836
+  ],
+  [
+   3836,
+   3860
+  ]
+ ],
+ "center": [
+  3749,
+  3836
+ ],
+ "quote": " The waves were dyed red for several miles, and the Nautilus floated in a sea of blood.",
+ "contrast": " It is badly formed, the whole of its left side being (if we may say it) a “failure,” and being only able to see with its right eye.",
+ "previous": 0.7199362516403198,
+ "link": 1119,
+ "similarity": 0.8342,
+ "note": "延续上段，线索「if」。跨章 1119，共词 formidable, surface, waves, several。",
+ "ask": "结合「cachalots」，动机来自自述还是旁观推断？",
+ "interpretation": "这段文字描述了“纳utilus号”介入齿鲸与抹香鲸之战后，战场惨烈的景象。短语“The waves were dyed red for several miles, and the Nautilus floated in”明示了战斗造成的血腥后果：海水被染红数英里，暗示大量血液来自被撕裂的抹香鲸尸体。此句与前文“cachalots killed”“wholesale massacre”形成因果，强调战斗规模之大。但原文未解释为何血液能染红如此广阔海域，也未说明“Nautilus floated in”是否指其漂浮于血海中，还是仅象征性地“置身其中”。",
+ "anchor": "The waves were dyed red for several miles, and the Nautilus floated in",
+ "offset": 3750,
+ "usage": {
+  "completion_tokens": 141,
+  "prompt_tokens": 951,
+  "total_tokens": 1092,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "纳utilus号",
+  "cachalots killed",
+  "置身其中"
+ ]
+}

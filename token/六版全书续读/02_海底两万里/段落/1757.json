@@ -1,0 +1,72 @@
+{
+ "id": 1757,
+ "text": "The Canadian returned to Conseil. As soon as I was dressed, I went into the saloon. The compass was not reassuring. The course of the Nautilus was S.S.W. We were turning our backs on Europe.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "15",
+   190
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "reassuring",
+  "backs",
+  "compass",
+  "dressed"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ],
+  [
+   33,
+   83
+  ],
+  [
+   83,
+   115
+  ],
+  [
+   115,
+   153
+  ],
+  [
+   153,
+   190
+  ]
+ ],
+ "center": [
+  115,
+  153
+ ],
+ "quote": " The course of the Nautilus was S.S.W.",
+ "contrast": "The Canadian returned to Conseil.",
+ "previous": 0.4759807288646698,
+ "link": 2369,
+ "similarity": 0.7974,
+ "note": "邻段对照。跨章 2369，共词 returned, course, saloon, went。",
+ "ask": "结合「reassuring」，转变之前的必要条件是什么？",
+ "interpretation": "该句明确指出“鹦鹉螺号”的航向为西南偏西（S.S.W.），与前文“我们背对欧洲”形成空间逻辑关联，暗示船只正远离大陆。此航向数据与指南针状态“不令人安心”相呼应，强化了航行的异常性。但原文未解释为何选择此航向，亦未说明是否受外部指令或自然因素驱动，这一决策动机尚无解答。",
+ "anchor": "The course of the Nautilus was S.S.W.",
+ "offset": 116,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 157,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "我们背对欧洲",
+  "不令人安心"
+ ]
+}

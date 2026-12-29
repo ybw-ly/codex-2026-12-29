@@ -1,0 +1,63 @@
+{
+ "id": 1211,
+ "text": "As soon as I had changed my clothes, I went up on to the platform, and, a prey to conflicting emotions, I sat down near the binnacle. Captain Nemo joined me. I rose and said to him:",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "59",
+   181
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "prey",
+  "emotions",
+  "conflicting",
+  "binnacle"
+ ],
+ "spans": [
+  [
+   0,
+   133
+  ],
+  [
+   133,
+   157
+  ],
+  [
+   157,
+   181
+  ]
+ ],
+ "center": [
+  0,
+  133
+ ],
+ "quote": "As soon as I had changed my clothes, I went up on to the platform, and, a prey to conflicting emotions, I sat down near the binnacle.",
+ "contrast": " Captain Nemo joined me.",
+ "previous": 0.6098795533180237,
+ "link": 2254,
+ "similarity": 0.7756,
+ "note": "邻段对照。跨章 2254，共词 went, nemo。",
+ "ask": "结合「prey」，动机来自自述还是旁观推断？",
+ "interpretation": "作者描述刚换完衣后立即登上平台，暗示行动迅捷且目的明确，可能为观察或准备后续行动。此句与后文“我坐在罗盘仪旁”形成空间与心理状态的衔接，显示角色在情绪波动中仍保持行动力。未说明为何换衣后立刻登平台，亦未解释“罗盘仪旁”是否具象征意义，此动机尚待原文补充。",
+ "anchor": "As soon as I had changed my clothes, I went up on to the platform, and",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 164,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我坐在罗盘仪旁",
+  "罗盘仪旁"
+ ]
+}

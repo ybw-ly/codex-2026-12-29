@@ -1,0 +1,21 @@
+{
+  "source": "edit.py",
+  "source_sha": "a052c1e4ee249d14fd307653383cf53c0b960ff2100f6c4b01147d4e9cc17708",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 08_分栏",
+    "id": "made:f6800a3a8be69791c0c90d1a8a8c7216",
+    "version": "94de8112d2df7d48"
+  },
+  "output": "forward.txt",
+  "sha": "2fb1f81808ed3713fd5e1064021ef76cc2bb886a24c77b9effca1321cc0bc25a"
+}

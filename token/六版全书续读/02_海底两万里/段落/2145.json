@@ -1,0 +1,176 @@
+{
+ "id": 2145,
+ "text": "Half stretched upon a divan in the library, I was suffocating. My face was purple, my lips blue, my faculties suspended. I neither saw nor heard. All notion of time had gone from my mind. My muscles could not contract. I do not know how many hours passed thus, but I was conscious of the agony that was coming over me. I felt as if I was going to die. Suddenly I came to. Some breaths of air penetrated my lungs. Had we risen to the surface of the waves? Were we free of the iceberg? No; Ned and Conseil, my two brave friends, were sacrificing themselves to save me. Some particles of air still remained at the bottom of one apparatus. Instead of using it, they had kept it for me, and while they were being suffocated, they gave me life drop by drop. I wanted to push back the thing; they held my hands, and for some moments I breathed freely. I looked at the clock; it was eleven in the morning. It ought to be the 28th of March. The Nautilus went at a frightful pace, forty miles an hour. It literally tore through the water. Where was Captain Nemo? Had he succumbed? Were his companions dead with him? At the moment, the manometer indicated that we were not more than twenty feet from the surface. A mere plate of ice separated us from the atmosphere; could we not break it? Perhaps. In any case the Nautilus was going to attempt it. I felt that it was in an oblique position, lowering the stern, and raising the bows. The introduction of water had been the means of disturbing its equilibrium. Then, impelled by its powerful screw, it attacked the ice-field from beneath like a formidable battering-ram. It broke it by backing and then rushing forward against the field, which gradually gave way; and at last, dashing suddenly against it, shot forward on the icy field, that crushed beneath its weight. The panel was opened—one might say torn off—and the pure air came in in abundance to all parts of the Nautilus.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "50",
+   1919
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "field",
+  "drop",
+  "forward",
+  "beneath"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   120
+  ],
+  [
+   120,
+   145
+  ],
+  [
+   145,
+   187
+  ],
+  [
+   187,
+   218
+  ],
+  [
+   218,
+   318
+  ],
+  [
+   318,
+   351
+  ],
+  [
+   351,
+   371
+  ],
+  [
+   371,
+   412
+  ],
+  [
+   412,
+   454
+  ],
+  [
+   454,
+   483
+  ],
+  [
+   483,
+   566
+  ],
+  [
+   566,
+   635
+  ],
+  [
+   635,
+   751
+  ],
+  [
+   751,
+   844
+  ],
+  [
+   844,
+   897
+  ],
+  [
+   897,
+   931
+  ],
+  [
+   931,
+   991
+  ],
+  [
+   991,
+   1028
+  ],
+  [
+   1028,
+   1052
+  ],
+  [
+   1052,
+   1070
+  ],
+  [
+   1070,
+   1105
+  ],
+  [
+   1105,
+   1201
+  ],
+  [
+   1201,
+   1278
+  ],
+  [
+   1278,
+   1287
+  ],
+  [
+   1287,
+   1337
+  ],
+  [
+   1337,
+   1422
+  ],
+  [
+   1422,
+   1498
+  ],
+  [
+   1498,
+   1608
+  ],
+  [
+   1608,
+   1807
+  ],
+  [
+   1807,
+   1919
+  ]
+ ],
+ "center": [
+  1807,
+  1919
+ ],
+ "quote": " The panel was opened—one might say torn off—and the pure air came in in abundance to all parts of the Nautilus.",
+ "contrast": " I do not know how many hours passed thus, but I was conscious of the agony that was coming over me.",
+ "previous": 0.8609311580657959,
+ "link": 1152,
+ "similarity": 0.8884,
+ "note": "延续上段，线索「but」。跨章 1152，共词 felt, surface, gone, water。",
+ "ask": "结合「field」，转变之前的必要条件是什么？",
+ "interpretation": "当潜艇冲破冰层后，舱门被强行打开，大量空气涌入，使舱内恢复呼吸条件。这一动作是潜艇物理结构突破冰封后的直接结果，与之前“用螺旋桨冲击冰面”“倾斜船体”等机械操作紧密相连。原文未说明舱门是被谁打开，也未解释为何“撕裂”一词暗示了动作的暴力性，这是否意味着舱内人员主动破坏舱门？",
+ "anchor": "The panel was opened—one might say torn off—and the pure air came in i",
+ "offset": 1808,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 552,
+  "total_tokens": 650,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "用螺旋桨冲击冰面",
+  "倾斜船体",
+  "撕裂"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": 1116,
+ "text": "My companions and I then witnessed a curious spectacle. The hatches of the saloon were open, and as the beacon-light of the Nautilus was not in action, a dim obscurity reigned, in the midst of the waters. I observed the state of the sea under these conditions, and the largest fish appeared to me no more than scarcely defined shadows, when the Nautilus found herself suddenly transported into full light. I thought at first that the beacon had been lighted, and was casting its electric radiance into the liquid mass. I was mistaken, and after a rapid survey perceived my error.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "11",
+   579
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "beacon",
+  "casting",
+  "error",
+  "defined"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   204
+  ],
+  [
+   204,
+   405
+  ],
+  [
+   405,
+   518
+  ],
+  [
+   518,
+   579
+  ]
+ ],
+ "center": [
+  55,
+  204
+ ],
+ "quote": " The hatches of the saloon were open, and as the beacon-light of the Nautilus was not in action, a dim obscurity reigned, in the midst of the waters.",
+ "contrast": "My companions and I then witnessed a curious spectacle.",
+ "previous": 0.6820720434188843,
+ "link": 2292,
+ "similarity": 0.8239,
+ "note": "延续上段。跨章 2292，共词 saloon, nautilus。",
+ "ask": "结合「beacon」，转变之前的必要条件是什么？",
+ "interpretation": "舱门敞开，而鹦鹉螺号的灯塔未亮，导致水下一片昏暗。作者观察到海面在无光条件下鱼群如模糊影子，但当船突然进入强光时，误以为是灯塔电光所致。实则灯塔未开，光来自外部。此段明示环境与视觉错觉，但未解释为何“突然进入强光”且未说明光源真实来源。",
+ "anchor": "The hatches of the saloon were open, and as the beacon-light of the Na",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 240,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "突然进入强光"
+ ]
+}

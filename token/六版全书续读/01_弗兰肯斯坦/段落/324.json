@@ -1,0 +1,77 @@
+{
+ "id": 324,
+ "text": "“Food, however, became scarce; and I often spent the whole day searching in vain for a few acorns to assuage the pangs of hunger. When I found this, I resolved to quit the place that I had hitherto inhabited, to seek for one where the few wants I experienced would be more easily satisfied. In this emigration, I exceedingly lamented the loss of the fire which I had obtained through accident, and knew not how to reproduce it. I gave several hours to the serious consideration of this difficulty; but I was obliged to relinquish all attempt to supply it; and, wrapping myself up in my cloak, I struck across the wood towards the setting sun. I passed three days in three rambles, and at length discovered the open country. A great fall of snow had taken place the night before, and the fields were of one uniform white; the appearance was disconsolate, and I found my feet chilled by the cold damp substance that covered the ground.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "9",
+   933
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "three",
+  "acorns",
+  "pangs",
+  "exceedingly"
+ ],
+ "spans": [
+  [
+   0,
+   129
+  ],
+  [
+   129,
+   290
+  ],
+  [
+   290,
+   427
+  ],
+  [
+   427,
+   642
+  ],
+  [
+   642,
+   723
+  ],
+  [
+   723,
+   933
+  ]
+ ],
+ "center": [
+  0,
+  129
+ ],
+ "quote": "“Food, however, became scarce; and I often spent the whole day searching in vain for a few acorns to assuage the pangs of hunger.",
+ "contrast": " I passed three days in three rambles, and at length discovered the open country.",
+ "previous": 0.7251453399658203,
+ "link": 456,
+ "similarity": 0.8172,
+ "note": "延续上段，线索「however」。跨章 456，共词 found, snow, food, country。",
+ "ask": "结合「three」，观察者看不到什么？",
+ "interpretation": "该段落明示“食物变得稀缺”，主角每日耗尽时间徒劳搜寻橡果，凸显生存压力。此短语与后文“迁徙决定”直接关联——因饥饿难耐，他被迫离开原居地。但未说明为何“食物稀缺”是迁徙的唯一动因，亦未解释其如何在无火状态下维持生存，暗示作者未解决“无火如何应对寒冷”这一矛盾。",
+ "anchor": "“Food, however, became scarce; and I often spent the whole day searchi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 320,
+  "total_tokens": 415,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "食物变得稀缺",
+  "迁徙决定",
+  "食物稀缺",
+  "无火如何应对寒冷"
+ ]
+}

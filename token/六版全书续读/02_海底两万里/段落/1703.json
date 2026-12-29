@@ -1,0 +1,85 @@
+{
+ "id": 1703,
+ "text": "In passing through the saloon, I came near the door, let into the angle, which opened into the captain’s room. To my great surprise this door was ajar. I drew back, involuntarily. If Captain Nemo should be in his room, he could see me. But, hearing no noise, I drew nearer. The room was deserted. I pushed open the door, and took some steps forward. Still the same monk-like severity of aspect.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "27",
+   394
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "drew",
+  "door",
+  "room",
+  "monk"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   151
+  ],
+  [
+   151,
+   179
+  ],
+  [
+   179,
+   235
+  ],
+  [
+   235,
+   273
+  ],
+  [
+   273,
+   296
+  ],
+  [
+   296,
+   349
+  ],
+  [
+   349,
+   394
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "In passing through the saloon, I came near the door, let into the angle, which opened into the captain’s room.",
+ "contrast": " If Captain Nemo should be in his room, he could see me.",
+ "previous": 0.676642119884491,
+ "link": 2377,
+ "similarity": 0.8355,
+ "note": "延续上段，线索「If」。跨章 2377，共词 door, opened, saloon, nemo。",
+ "ask": "结合「drew」，观察者看不到什么？",
+ "interpretation": "作者在穿过沙龙时接近一扇嵌入角落的门，该门通向船长舱室。此描述强调空间布局与作者的行动路径，暗示其有意接近但保持警惕。门“嵌入角落”暗示隐蔽性，与后文“门半开”形成张力，强化悬念。作者未说明为何“无意中”靠近，仅称“出于惊讶”，属明示。未解释门为何半开，是否有人故意为之，仍属未解之谜。",
+ "anchor": "In passing through the saloon, I came near the door, let into the angl",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 212,
+  "total_tokens": 319,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "嵌入角落",
+  "门半开",
+  "无意中",
+  "出于惊讶"
+ ]
+}

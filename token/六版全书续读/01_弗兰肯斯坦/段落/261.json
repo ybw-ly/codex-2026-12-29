@@ -1,0 +1,67 @@
+{
+ "id": 261,
+ "text": "This was strange and unexpected intelligence; what could it mean? Had my eyes deceived me? and was I really as mad as the whole world would believe me to be, if I disclosed the object of my suspicions? I hastened to return home, and Elizabeth eagerly demanded the result.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "15",
+   271
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "unexpected",
+  "disclosed",
+  "intelligence",
+  "deceived"
+ ],
+ "spans": [
+  [
+   0,
+   65
+  ],
+  [
+   65,
+   90
+  ],
+  [
+   90,
+   201
+  ],
+  [
+   201,
+   271
+  ]
+ ],
+ "center": [
+  90,
+  201
+ ],
+ "quote": " and was I really as mad as the whole world would believe me to be, if I disclosed the object of my suspicions?",
+ "contrast": " I hastened to return home, and Elizabeth eagerly demanded the result.",
+ "previous": 0.5194852352142334,
+ "link": 649,
+ "similarity": 0.7053,
+ "note": "邻段对照，线索「if」。跨章 649，共词 really, elizabeth。",
+ "ask": "结合「unexpected」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表达主角对自我精神状态的怀疑，担忧若公开怀疑对象会被视为疯癫。此句承接前文“奇怪的智慧”引发的困惑，将视觉感知与社会评价挂钩，暗示主角的判断可能被误解。明示的是自我质疑与外界偏见的冲突，但未解决的问题是：为何“整个世界”会如此评价他？是否因社会结构或文化背景导致认知偏差？",
+ "anchor": "and was I really as mad as the whole world would believe me to be, if ",
+ "offset": 91,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 175,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "奇怪的智慧",
+  "整个世界"
+ ]
+}

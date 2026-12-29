@@ -1,0 +1,71 @@
+{
+ "id": 1597,
+ "text": "“Do not be uncomfortable,” said Captain Nemo. “It is Nicholas of Cape Matapan; surnamed Pesca. He is well known in all the Cyclades. A bold diver! Water is his element, and he lives more in it than on land, going continually from one island to another, even as far as Crete.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "66",
+   275
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "uncomfortable",
+  "matapan",
+  "lives",
+  "continually"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   94
+  ],
+  [
+   94,
+   132
+  ],
+  [
+   132,
+   146
+  ],
+  [
+   146,
+   275
+  ]
+ ],
+ "center": [
+  45,
+  94
+ ],
+ "quote": " “It is Nicholas of Cape Matapan; surnamed Pesca.",
+ "contrast": " Water is his element, and he lives more in it than on land, going continually from one island to another, even as far as Crete.”",
+ "previous": 0.7142630219459534,
+ "link": 2240,
+ "similarity": 0.752,
+ "note": "延续上段。跨章 2240，共词 nemo。",
+ "ask": "结合「uncomfortable」，行动改变了谁的处境？",
+ "interpretation": "该句明示尼古拉斯是来自马塔潘角、绰号“Pesca”的人物，其名号在基克拉泽群岛广为人知，暗示其身份具有地域辨识度。绰号“Pesca”（意为“渔夫”）与后文“水是他的元素”形成语义关联，强化其与海洋的紧密联系。但原文未说明“Pesca”是否为正式姓氏或仅是外号，亦未解释为何“Cape Matapan”与“Cyclades”之间存在地理关联，此点尚待澄清。",
+ "anchor": "“It is Nicholas of Cape Matapan; surnamed Pesca.",
+ "offset": 46,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 184,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "渔夫",
+  "水是他的元素"
+ ]
+}

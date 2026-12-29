@@ -1,0 +1,62 @@
+{
+ "id": 1105,
+ "text": "But, at this moment, the Nautilus, raised by the last waves of the tide, quitted her coral bed exactly at the fortieth minute fixed by the captain. Her screw swept the waters slowly and majestically. Her speed increased gradually, and sailing on the surface of the ocean, she quitted safe and sound the dangerous passes of the Straits of Torres.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "107",
+   345
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "quitted",
+  "swept",
+  "safe",
+  "minute"
+ ],
+ "spans": [
+  [
+   0,
+   147
+  ],
+  [
+   147,
+   199
+  ],
+  [
+   199,
+   345
+  ]
+ ],
+ "center": [
+  0,
+  147
+ ],
+ "quote": "But, at this moment, the Nautilus, raised by the last waves of the tide, quitted her coral bed exactly at the fortieth minute fixed by the captain.",
+ "contrast": " Her speed increased gradually, and sailing on the surface of the ocean, she quitted safe and sound the dangerous passes of the Straits of Torres.",
+ "previous": 0.4644034802913666,
+ "link": 875,
+ "similarity": 0.8131,
+ "note": "邻段对照，线索「But」。跨章 875，共词 torres, slowly, straits, screw。",
+ "ask": "结合「quitted」，行动改变了谁的处境？",
+ "interpretation": "此刻，鹦鹉螺号随潮汐最后一波上升，恰在船长设定的第四十分钟准时离岸。此短语强调时间精确性与自然力量的协同，暗示船长对潮汐的精密计算。但未说明“最后一波”如何被感知或测量，也未解释为何必须在此刻启航，是未解的技术或战术细节。",
+ "anchor": "But, at this moment, the Nautilus, raised by the last waves of the tid",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 195,
+  "total_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最后一波"
+ ]
+}

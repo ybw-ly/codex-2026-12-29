@@ -1,0 +1,56 @@
+{
+ "id": 2391,
+ "text": "It is thither that the Nautilus, voluntarily or involuntarily, had been run by the captain.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "39",
+   91
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "voluntarily",
+  "involuntarily",
+  "thither",
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   91
+  ]
+ ],
+ "center": [
+  0,
+  91
+ ],
+ "quote": "It is thither that the Nautilus, voluntarily or involuntarily, had been run by the captain.",
+ "contrast": "",
+ "previous": 0.6252197027206421,
+ "link": 1852,
+ "similarity": 0.7597,
+ "note": "邻段对照。跨章 1852，共词 nautilus。",
+ "ask": "结合「voluntarily」，转变之前的必要条件是什么？",
+ "interpretation": "“thither”指代前文提及的某处，此处强调鹦鹉螺号被船长主动或被动地驶向该地。短语“voluntarily or involuntarily”表明船长行为的非自主性，暗示其决策可能受外部因素影响。此句未说明“该处”具体为何地，亦未解释为何“自愿或非自愿”均成立，留下“船长真实意图与外部操控关系”的未解问题。",
+ "anchor": "It is thither that the Nautilus, voluntarily or involuntarily, had bee",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 139,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "该处",
+  "自愿或非自愿",
+  "船长真实意图与外部操控关系"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": 1507,
+ "text": "I heard its teeth grind on the iron plate, and the dugong disappeared, carrying the harpoon with him. But the barrel soon returned to the surface, and shortly after the body of the animal, turned on its back. The boat came up with it, took it in tow, and made straight for the Nautilus.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "45",
+   286
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "shortly",
+  "barrel",
+  "carrying",
+  "grind"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   208
+  ],
+  [
+   208,
+   286
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "I heard its teeth grind on the iron plate, and the dugong disappeared, carrying the harpoon with him.",
+ "contrast": " But the barrel soon returned to the surface, and shortly after the body of the animal, turned on its back.",
+ "previous": 0.6894010901451111,
+ "link": 2195,
+ "similarity": 0.7666,
+ "note": "延续上段，线索「But」。跨章 2195，共词 disappeared, body, animal, boat。",
+ "ask": "结合「shortly」，转变之前的必要条件是什么？",
+ "interpretation": "听到海牛牙齿摩擦铁板的声音，表明它正被铁板刺穿或夹住，随即消失，暗示其被猎杀并拖入水中。这一声响是猎杀过程的直接证据，与后文“携带鱼叉消失”形成因果链。但未说明铁板为何能刺穿海牛，也未解释为何海牛会主动吞下鱼叉，这些细节未在原文中解答。",
+ "anchor": "I heard its teeth grind on the iron plate, and the dugong disappeared,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 182,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "携带鱼叉消失"
+ ]
+}

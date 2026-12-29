@@ -1,0 +1,68 @@
+{
+ "id": 657,
+ "text": "The next day, 10th of November, the same desertion, the same solitude. I did not see one of the ship’s crew; Ned and Conseil spent the greater part of the day with me. They were astonished at the inexplicable absence of the captain. Was this singular man ill? Had he altered his intentions with regard to us?",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "8",
+   308
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "desertion",
+  "solitude",
+  "spent",
+  "intentions"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   167
+  ],
+  [
+   167,
+   232
+  ],
+  [
+   232,
+   259
+  ],
+  [
+   259,
+   308
+  ]
+ ],
+ "center": [
+  70,
+  167
+ ],
+ "quote": " I did not see one of the ship’s crew; Ned and Conseil spent the greater part of the day with me.",
+ "contrast": "The next day, 10th of November, the same desertion, the same solitude.",
+ "previous": 0.3948778808116913,
+ "link": 2355,
+ "similarity": 0.7753,
+ "note": "邻段对照。跨章 2355，共词 crew, part, conseil。",
+ "ask": "结合「desertion」，转变之前的必要条件是什么？",
+ "interpretation": "次日，十一月十日，荒漠依旧，孤寂如常。我未见船员任何一人，内德与孔塞伊大半日陪伴左右，对船长莫名缺席深感诧异。此句明示我与船员分离状态，暗示船长缺席非偶然，引发对船长健康或意图的猜测。但原文未说明船长是否真有病或是否已改变计划，亦未交代其去向，此问题尚待解答。",
+ "anchor": "I did not see one of the ship’s crew; Ned and Conseil spent the greate",
+ "offset": 71,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 192,
+  "total_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

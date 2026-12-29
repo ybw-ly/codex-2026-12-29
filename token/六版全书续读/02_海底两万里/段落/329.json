@@ -1,0 +1,52 @@
+{
+ "id": 329,
+ "text": "Meanwhile, Ned Land, furious at these proceedings, gave free vent to his indignation.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "6",
+   85
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "proceedings",
+  "furious",
+  "meanwhile",
+  "vent"
+ ],
+ "spans": [
+  [
+   0,
+   85
+  ]
+ ],
+ "center": [
+  0,
+  85
+ ],
+ "quote": "Meanwhile, Ned Land, furious at these proceedings, gave free vent to his indignation.",
+ "contrast": "",
+ "previous": 0.2836254835128784,
+ "link": 1500,
+ "similarity": 0.734,
+ "note": "与上段关联较弱。跨章 1500，共词 land。",
+ "ask": "结合「proceedings」，答复改变了先前哪项要求？",
+ "interpretation": "此时，内德·兰德因这些事态愤懑不已，情绪失控地发泄怒火。此句明示他情绪激烈且行为外显，与前文“proceedings”形成因果关系——他愤怒源于所见所闻。但原文未说明他具体针对谁或何种行为，也未交代其发泄方式是否被他人阻止或后果如何，这使读者无法判断其行为的后续影响或动机深度。",
+ "anchor": "Meanwhile, Ned Land, furious at these proceedings, gave free vent to h",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 133,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,58 @@
+{
+ "id": 1698,
+ "text": "I must therefore take my part, and prepare for flight. My luggage was not heavy; my notes, nothing more.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "22",
+   104
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "luggage",
+  "prepare",
+  "notes",
+  "therefore"
+ ],
+ "spans": [
+  [
+   0,
+   54
+  ],
+  [
+   54,
+   104
+  ]
+ ],
+ "center": [
+  54,
+  104
+ ],
+ "quote": " My luggage was not heavy; my notes, nothing more.",
+ "contrast": "I must therefore take my part, and prepare for flight.",
+ "previous": 0.5301720499992371,
+ "link": 2370,
+ "similarity": 0.6767,
+ "note": "邻段对照，线索「therefore」。跨章 2370，共词 notes。",
+ "ask": "结合「luggage」，行动改变了谁的处境？",
+ "interpretation": "这句话表明说话者行李轻便，仅携带必要文件，暗示其行动迅速、准备充分，可能为紧急撤离或重要任务。轻行李与“notes”并列，强调实用而非冗余。但未说明为何“必须准备逃亡”，也未解释“notes”具体内容或其重要性，读者无法判断其行动动机或潜在风险。",
+ "anchor": "My luggage was not heavy; my notes, nothing more.",
+ "offset": 55,
+ "usage": {
+  "completion_tokens": 77,
+  "prompt_tokens": 136,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "必须准备逃亡"
+ ]
+}

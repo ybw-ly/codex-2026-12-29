@@ -1,0 +1,68 @@
+{
+ "id": 1351,
+ "text": "I understood his dread. A gigantic shadow appeared just above the unfortunate diver. It was a shark of enormous size advancing diagonally, his eyes on fire, and his jaws open. I was mute with horror and unable to move.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "41",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "advancing",
+  "dread",
+  "diagonally",
+  "unable"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   84
+  ],
+  [
+   84,
+   175
+  ],
+  [
+   175,
+   218
+  ]
+ ],
+ "center": [
+  23,
+  84
+ ],
+ "quote": " A gigantic shadow appeared just above the unfortunate diver.",
+ "contrast": " I was mute with horror and unable to move.",
+ "previous": 0.6740846633911133,
+ "link": 762,
+ "similarity": 0.7698,
+ "note": "延续上段。跨章 762，共词 horror, diver, eyes。",
+ "ask": "结合「advancing」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述鲨鱼逼近时的视觉冲击，其“巨大阴影”直接覆盖潜水者上方，强化了压迫感与危险性。短语“just above”暗示鲨鱼位置极近，与后文“眼睛发火、张嘴”形成动态威胁链。明示鲨鱼体型庞大、动作迅猛，但未说明为何阴影“巨大”而未被其他感官（如声音）察觉，暗示作者未解释环境为何无预警机制。",
+ "anchor": "A gigantic shadow appeared just above the unfortunate diver.",
+ "offset": 24,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 156,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "巨大阴影",
+  "眼睛发火、张嘴",
+  "巨大"
+ ]
+}

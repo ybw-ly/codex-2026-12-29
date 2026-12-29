@@ -1,0 +1,58 @@
+{
+ "id": 116,
+ "text": "The harpooner looked at me fixedly for some moments before answering, struck his broad forehead with his hand (a habit of his), as if to collect himself, and said at last, “Perhaps I have, Mr. Aronnax.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "18",
+   202
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "collect",
+  "fixedly",
+  "answering",
+  "forehead"
+ ],
+ "spans": [
+  [
+   0,
+   192
+  ],
+  [
+   192,
+   202
+  ]
+ ],
+ "center": [
+  0,
+  192
+ ],
+ "quote": "The harpooner looked at me fixedly for some moments before answering, struck his broad forehead with his hand (a habit of his), as if to collect himself, and said at last, “Perhaps I have, Mr.",
+ "contrast": " Aronnax.”",
+ "previous": 0.40592890977859497,
+ "link": 722,
+ "similarity": 0.7057,
+ "note": "邻段对照，线索「if」。跨章 722，共词 harpooner, aronnax。",
+ "ask": "结合「collect」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述捕鲸手在回应前凝视说话者数秒，暗示其内心正权衡或酝酿回应，动作具仪式感。凝视行为与后文“敲额头”动作共同构成其心理准备的外显，强化其沉默后的郑重态度。但未说明为何凝视，是否因怀疑、尊重或犹豫，属明示动作，动机未明。",
+ "anchor": "The harpooner looked at me fixedly for some moments before answering, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 166,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "敲额头"
+ ]
+}

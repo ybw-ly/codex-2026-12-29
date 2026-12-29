@@ -1,0 +1,66 @@
+{
+ "id": 689,
+ "text": "The report of the pistol brought a crowd into the room. I pointed to the spot where he had disappeared, and we followed the track with boats; nets were cast, but in vain. After passing several hours, we returned hopeless, most of my companions believing it to have been a form conjured up by my fancy. After having landed, they proceeded to search the country, parties going in different directions among the woods and vines.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "12",
+   425
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "report",
+  "boats",
+  "believing",
+  "conjured"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   170
+  ],
+  [
+   170,
+   301
+  ],
+  [
+   301,
+   425
+  ]
+ ],
+ "center": [
+  55,
+  170
+ ],
+ "quote": " I pointed to the spot where he had disappeared, and we followed the track with boats; nets were cast, but in vain.",
+ "contrast": "The report of the pistol brought a crowd into the room.",
+ "previous": 0.6409162878990173,
+ "link": 589,
+ "similarity": 0.7045,
+ "note": "邻段对照，线索「but」。跨章 589，共词 companions, vain, spot, followed。",
+ "ask": "结合「report」，行动改变了谁的处境？",
+ "interpretation": "我指向他消失的地方，众人随之乘船追踪。此动作触发集体行动，暗示观察者确认了失踪位置，推动后续搜寻。但“tr”未完整，原文应为“track”，与“nets were cast, but in vain”形成对比：视觉追踪失败后转为物理搜捕，仍无果。未解决的问题：为何众人未在最初就怀疑“幻象”说，而是在登陆后才分散搜索？",
+ "anchor": "I pointed to the spot where he had disappeared, and we followed the tr",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 202,
+  "total_tokens": 299,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "幻象"
+ ]
+}

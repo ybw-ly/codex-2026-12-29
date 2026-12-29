@@ -1,0 +1,58 @@
+{
+ "id": 470,
+ "text": "In the center of the room was a table richly laid out. Captain Nemo indicated the place I was to occupy.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "60",
+   104
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "occupy",
+  "richly",
+  "laid",
+  "center"
+ ],
+ "spans": [
+  [
+   0,
+   54
+  ],
+  [
+   54,
+   104
+  ]
+ ],
+ "center": [
+  54,
+  104
+ ],
+ "quote": " Captain Nemo indicated the place I was to occupy.",
+ "contrast": "In the center of the room was a table richly laid out.",
+ "previous": 0.5339990854263306,
+ "link": 1142,
+ "similarity": 0.7609,
+ "note": "邻段对照。跨章 1142，共词 laid, table, nemo。",
+ "ask": "结合「occupy」，行动改变了谁的处境？",
+ "interpretation": "尼莫船长指定了我应坐的位置，这一动作表明他掌控着空间秩序，暗示其权威性。他通过手势明确分配座位，体现仪式感与等级制度。该短语与前文“房间中央的丰盛餐桌”形成视觉与权力的呼应，但未说明为何他选择此位置，也未解释我是否被赋予特殊角色，这一意图未在文中明确揭示。",
+ "anchor": "Captain Nemo indicated the place I was to occupy.",
+ "offset": 55,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 136,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "房间中央的丰盛餐桌"
+ ]
+}

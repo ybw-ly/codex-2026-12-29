@@ -1,0 +1,66 @@
+{
+ "id": 190,
+ "text": "“Mr. Aronnax,” he said, “I do not know with what formidable being I have to deal, and I will not imprudently risk my frigate in the midst of this darkness. Besides, how attack this unknown thing, how defend one’s self from it? Wait for daylight, and the scene will change.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "15",
+   273
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "deal",
+  "defend",
+  "self",
+  "imprudently"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   155
+  ],
+  [
+   155,
+   226
+  ],
+  [
+   226,
+   273
+  ]
+ ],
+ "center": [
+  4,
+  155
+ ],
+ "quote": " Aronnax,” he said, “I do not know with what formidable being I have to deal, and I will not imprudently risk my frigate in the midst of this darkness.",
+ "contrast": " Wait for daylight, and the scene will change.”",
+ "previous": 0.46090224385261536,
+ "link": 425,
+ "similarity": 0.7237,
+ "note": "邻段对照。跨章 425，共词 frigate, aronnax。",
+ "ask": "结合「deal」，动机来自自述还是旁观推断？",
+ "interpretation": "说话者对Aronnax坦言，尚不知自己面对的是何种强大存在，暗示其未知且危险。此语表明当前处境充满不确定性，故拒绝贸然行动。他将“formidable being”与“frigate”“darkness”并置，凸显敌我悬殊与环境不利。但未说明该“being”是否具攻击性或是否可被识别，亦未解释为何“等待天亮”能改变局势——这仍是未解之谜。",
+ "anchor": "Aronnax,” he said, “I do not know with what formidable being I have to",
+ "offset": 5,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 188,
+  "total_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "等待天亮"
+ ]
+}

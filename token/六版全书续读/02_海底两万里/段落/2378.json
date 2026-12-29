@@ -1,0 +1,61 @@
+{
+ "id": 2378,
+ "text": "I crept along the carpet, avoiding the slightest sound which might betray my presence. I was at least five minutes reaching the door, at the opposite side, opening into the library.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "26",
+   181
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "avoiding",
+  "betray",
+  "reaching",
+  "crept"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   181
+  ]
+ ],
+ "center": [
+  86,
+  181
+ ],
+ "quote": " I was at least five minutes reaching the door, at the opposite side, opening into the library.",
+ "contrast": "I crept along the carpet, avoiding the slightest sound which might betray my presence.",
+ "previous": 0.6505438089370728,
+ "link": 1708,
+ "similarity": 0.7495,
+ "note": "邻段对照。跨章 1708，共词 library, door。",
+ "ask": "结合「avoiding」，行动改变了谁的处境？",
+ "interpretation": "作者描述自己悄悄移动至对面的门，强调“至少五分钟”的时间跨度，暗示路径之长或行动之谨慎。此句与前文“避免任何声响”形成因果：耗时久意味着更需克制。但未说明为何门在“对面”，也未解释为何“至少五分钟”是精确估算，而非主观感受。原文未解答空间布局与时间消耗之间的具体关联。",
+ "anchor": "I was at least five minutes reaching the door, at the opposite side, o",
+ "offset": 87,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 153,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 96
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "至少五分钟",
+  "避免任何声响",
+  "对面",
+  "至少五分钟"
+ ]
+}

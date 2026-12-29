@@ -1,0 +1,70 @@
+{
+ "id": 527,
+ "text": "If this journey had taken place during my days of study and happiness, it would have afforded me inexpressible pleasure. But a blight had come over my existence, and I only visited these people for the sake of the information they might give me on the subject in which my interest was so terribly profound. Company was irksome to me; when alone, I could fill my mind with the sights of heaven and earth; the voice of Henry soothed me, and I could thus cheat myself into a transitory peace. But busy uninteresting joyous faces brought back despair to my heart. I saw an insurmountable barrier placed between me and my fellow-men; this barrier was sealed with the blood of William and Justine; and to reflect on the events connected with those names filled my soul with anguish.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "3",
+   776
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "barrier",
+  "inexpressible",
+  "blight",
+  "terribly"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   306
+  ],
+  [
+   306,
+   489
+  ],
+  [
+   489,
+   559
+  ],
+  [
+   559,
+   776
+  ]
+ ],
+ "center": [
+  559,
+  776
+ ],
+ "quote": " I saw an insurmountable barrier placed between me and my fellow-men; this barrier was sealed with the blood of William and Justine; and to reflect on the events connected with those names filled my soul with anguish.",
+ "contrast": "If this journey had taken place during my days of study and happiness, it would have afforded me inexpressible pleasure.",
+ "previous": 0.5978187918663025,
+ "link": 217,
+ "similarity": 0.7999,
+ "note": "邻段对照，线索「If」。跨章 217，共词 taken, journey, place, during。",
+ "ask": "结合「barrier」，转变之前的必要条件是什么？",
+ "interpretation": "作者目睹自己与他人之间横亘着一道无法逾越的隔阂，这隔阂源于威廉与朱斯汀之死，其象征意义是情感与认知的断裂。他因深陷于对事件的执念而无法与人共情，社交令他痛苦，独处则成为他逃避现实的手段。此处“barrier”是血的具象化，明示其存在，但未说明为何“血”能构成隔阂，也未解释他如何从“血”过渡到“无法逾越”。",
+ "anchor": "I saw an insurmountable barrier placed between me and my fellow-men; t",
+ "offset": 560,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 283,
+  "total_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法逾越"
+ ]
+}

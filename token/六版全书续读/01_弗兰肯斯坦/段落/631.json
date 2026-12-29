@@ -1,0 +1,75 @@
+{
+ "id": 631,
+ "text": "The season of the assizes approached. I had already been three months in prison; and although I was still weak, and in continual danger of a relapse, I was obliged to travel nearly a hundred miles to the county-town where the court was held. Mr. Kirwin charged himself with every care of collecting witnesses and arranging my defence. I was spared the disgrace of appearing publicly as a criminal, as the case was not brought before the court that decides on life and death. The grand jury rejected the bill on its being proved that I was on the Orkney Islands at the hour the body of my friend was found; and a fortnight after my removal I was liberated from prison.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "45",
+   667
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "court",
+  "prison",
+  "relapse",
+  "disgrace"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   241
+  ],
+  [
+   241,
+   245
+  ],
+  [
+   245,
+   334
+  ],
+  [
+   334,
+   474
+  ],
+  [
+   474,
+   667
+  ]
+ ],
+ "center": [
+  474,
+  667
+ ],
+ "quote": " The grand jury rejected the bill on its being proved that I was on the Orkney Islands at the hour the body of my friend was found; and a fortnight after my removal I was liberated from prison.",
+ "contrast": " I had already been three months in prison; and although I was still weak, and in continual danger of a relapse, I was obliged to travel nearly a hundred miles to the county-town where the court was held.",
+ "previous": 0.6181589961051941,
+ "link": 248,
+ "similarity": 0.7559,
+ "note": "邻段对照，线索「although」。跨章 248，共词 court, witnesses, obliged, death。",
+ "ask": "结合「court」，行动改变了谁的处境？",
+ "interpretation": "大陪审团因证明确凿——作者当时身处奥克尼群岛——而驳回了起诉书。此短语点明案件被终止的核心依据，即时间与地点的不可抵赖性。作者未被送上生死判决的法庭，说明案件性质非死刑案，而大陪审团的驳回直接导致其获释。但原文未解释为何大陪审团未进一步调查作者是否“故意隐瞒”或“伪造证词”，此疑点未被解答。",
+ "anchor": "The grand jury rejected the bill on its being proved that I was on the",
+ "offset": 475,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 255,
+  "total_tokens": 362,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "故意隐瞒",
+  "伪造证词"
+ ]
+}

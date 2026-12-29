@@ -1,0 +1,90 @@
+{
+ "id": 1776,
+ "text": "But the rosy light which guided us increased and lit up the horizon. The presence of this fire under water puzzled me in the highest degree. Was it some electric effulgence? Was I going toward a natural phenomenon as yet unknown to the savants of the earth? Or even (for this thought crossed my brain) had the hand of man aught to do with this conflagration? Had he fanned this flame? Was I to meet in these depths companions and friends of Captain Nemo whom he was going to visit, and who, like him, led this strange existence? Should I find down there a whole colony of exiles, who, weary of the miseries of this earth, had sought and found independence in the deep ocean? All these foolish and unreasonable ideas pursued me. And in this condition of mind, overexcited by the succession of wonders continually passing before my eyes, I should not have been surprised to meet at the bottom of the sea one of those submarine towns of which Captain Nemo dreamed.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "34",
+   961
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "meet",
+  "earth",
+  "colony",
+  "weary"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   140
+  ],
+  [
+   140,
+   173
+  ],
+  [
+   173,
+   257
+  ],
+  [
+   257,
+   358
+  ],
+  [
+   358,
+   384
+  ],
+  [
+   384,
+   528
+  ],
+  [
+   528,
+   674
+  ],
+  [
+   674,
+   727
+  ],
+  [
+   727,
+   961
+  ]
+ ],
+ "center": [
+  68,
+  140
+ ],
+ "quote": " The presence of this fire under water puzzled me in the highest degree.",
+ "contrast": "But the rosy light which guided us increased and lit up the horizon.",
+ "previous": 0.6721534132957458,
+ "link": 2159,
+ "similarity": 0.7966,
+ "note": "延续上段，线索「But」。跨章 2159，共词 going, bottom, thought, submarine。",
+ "ask": "结合「meet」，动机来自自述还是旁观推断？",
+ "interpretation": "水下火光令我极度困惑，因它违背常识，引发我对其成因的多重猜想：电光、未知自然现象，或人类所为。这些推测与后文对海底文明的想象形成递进，暗示作者正从现象推导可能性。但原文未明确火光是否真实存在，亦未解释其物理机制，仅停留在主观困惑层面，未解决“为何水下能有火”的科学矛盾。",
+ "anchor": "The presence of this fire under water puzzled me in the highest degree",
+ "offset": 69,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 321,
+  "total_tokens": 416,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何水下能有火"
+ ]
+}

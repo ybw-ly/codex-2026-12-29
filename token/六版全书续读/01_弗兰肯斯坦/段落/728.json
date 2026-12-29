@@ -1,0 +1,68 @@
+{
+ "id": 728,
+ "text": "On hearing this information, I suffered a temporary access of despair. He had escaped me; and I must commence a destructive and almost endless journey across the mountainous ices of the ocean—amidst cold that few of the inhabitants could long endure, and which I, the native of a genial and sunny climate, could not hope to survive. Yet at the idea that the fiend should live and be triumphant, my rage and vengeance returned, and, like a mighty tide, overwhelmed every other feeling. After a slight repose, during which the spirits of the dead hovered round and instigated me to toil and revenge, I prepared for my journey.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "20",
+   624
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "temporary",
+  "access",
+  "endless",
+  "ices"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   315
+  ],
+  [
+   315,
+   332
+  ],
+  [
+   332,
+   484
+  ],
+  [
+   484,
+   624
+  ]
+ ],
+ "center": [
+  484,
+  624
+ ],
+ "quote": " After a slight repose, during which the spirits of the dead hovered round and instigated me to toil and revenge, I prepared for my journey.",
+ "contrast": " Yet at the idea that the fiend should live and be triumphant, my rage and vengeance returned, and, like a mighty tide, overwhelmed every other feeling.",
+ "previous": 0.7020905613899231,
+ "link": 567,
+ "similarity": 0.8118,
+ "note": "延续上段，线索「Yet」。跨章 567，共词 endless, ocean, suffered, revenge。",
+ "ask": "结合「temporary」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在经历绝望后短暂休整，期间亡灵环绕并鼓动其继续劳作与复仇。此短语强调休整非真正休息，而是超自然力量的介入，强化其复仇意志的不可阻挡性。亡灵的“hovered round”暗示非自愿的驱策，与前文“rage and vengeance returned”形成因果衔接。未解问题：为何亡灵仅在休整时出现，而非持续干扰？是否暗示作者心理状态的阶段性？",
+ "anchor": "After a slight repose, during which the spirits of the dead hovered ro",
+ "offset": 485,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 250,
+  "total_tokens": 354,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

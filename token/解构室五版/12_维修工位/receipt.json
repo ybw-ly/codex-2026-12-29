@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "c2aa0d0cfe71c20fb537b3eae646d149bd7fdbdb9b72981ff0fe6fa65ef90f51",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 774,
+        "height": 435,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 12_维修工位",
+    "id": "made:e899fdae08a6af362485d29234944ac1",
+    "version": "2b34ce865b03b9b6"
+  },
+  "output": "forward.png",
+  "sha": "b84dfe02e0a6947609f084d121f873c006a9a97e60b191188b0c05b632c0d052"
+}

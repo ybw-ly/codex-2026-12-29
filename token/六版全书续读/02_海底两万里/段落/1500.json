@@ -1,0 +1,62 @@
+{
+ "id": 1500,
+ "text": "Imagine the passion which excited impatient Ned Land! He hurled at the unfortunate creature the most energetic expletives in the English tongue. For my part I was only vexed to see the dugong escape all our attacks.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "38",
+   215
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "passion",
+  "energetic",
+  "vexed",
+  "attacks"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ],
+  [
+   53,
+   144
+  ],
+  [
+   144,
+   215
+  ]
+ ],
+ "center": [
+  0,
+  53
+ ],
+ "quote": "Imagine the passion which excited impatient Ned Land!",
+ "contrast": " For my part I was only vexed to see the dugong escape all our attacks.",
+ "previous": 0.6039366126060486,
+ "link": 236,
+ "similarity": 0.8054,
+ "note": "邻段对照。跨章 236，共词 land。",
+ "ask": "结合「passion」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示尼德·兰因急躁而情绪激昂，其行为表现为对猎物的激烈斥骂，凸显其冲动性格。短语“Imagine the passion”引导读者想象其情绪强度，与后文“hurled expletives”形成因果呼应，强化其愤怒的外显行为。但原文未解释为何他如此愤怒——是否因未捕获猎物？或另有隐情？此问题未被解答。",
+ "anchor": "Imagine the passion which excited impatient Ned Land!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 154,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "hurled expletives"
+ ]
+}

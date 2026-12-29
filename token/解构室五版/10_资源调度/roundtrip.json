@@ -1,0 +1,21 @@
+{
+  "domain": "10_资源调度",
+  "project": "p7f530bd1398f4781",
+  "node": "nffa45370c8c54d14",
+  "rev": 4,
+  "trial": "解构室 · 10_资源调度",
+  "card": "item:f445023ec627ec145310ee801e0b0f2a",
+  "asset": "made:2baf4e597482ac964894326911a0680b",
+  "sha": "48241239748719569e5285085da4e1a41c8997cd9cdc50119146fa4862bf91af",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

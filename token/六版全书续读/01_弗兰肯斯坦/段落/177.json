@@ -1,0 +1,87 @@
+{
+ "id": 177,
+ "text": "“Get well—and return to us. You will find a happy, cheerful home, and friends who love you dearly. Your father’s health is vigorous, and he asks but to see you—but to be assured that you are well; and not a care will ever cloud his benevolent countenance. How pleased you would be to remark the improvement of our Ernest! He is now sixteen, and full of activity and spirit. He is desirous to be a true Swiss, and to enter into foreign service; but we cannot part with him, at least until his elder brother return to us. My uncle is not pleased with the idea of a military career in a distant country; but Ernest never had your powers of application. He looks upon study as an odious fetter;—his time is spent in the open air, climbing the hills or rowing on the lake. I fear that he will become an idler, unless we yield the point, and permit him to enter on the profession which he has selected.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "5",
+   896
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "pleased",
+  "ernest",
+  "enter",
+  "foreign"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ],
+  [
+   27,
+   98
+  ],
+  [
+   98,
+   255
+  ],
+  [
+   255,
+   321
+  ],
+  [
+   321,
+   373
+  ],
+  [
+   373,
+   519
+  ],
+  [
+   519,
+   649
+  ],
+  [
+   649,
+   767
+  ],
+  [
+   767,
+   896
+  ]
+ ],
+ "center": [
+  98,
+  255
+ ],
+ "quote": " Your father’s health is vigorous, and he asks but to see you—but to be assured that you are well; and not a care will ever cloud his benevolent countenance.",
+ "contrast": " I fear that he will become an idler, unless we yield the point, and permit him to enter on the profession which he has selected.",
+ "previous": 0.7106871604919434,
+ "link": 27,
+ "similarity": 0.7438,
+ "note": "延续上段，线索「but」。跨章 27，共词 desirous, will, spent, cannot。",
+ "ask": "结合「pleased」，答复改变了先前哪项要求？",
+ "interpretation": "父亲身体康健，仅愿见你一面，确认你无恙，便无其他牵挂。此句明示父亲健康状况良好，且其心愿极简——仅求见你以安心。与后文“不忧愁”“慈祥面容”呼应，强化家庭氛围之安宁。但未说明父亲为何如此急切想见，是否因离别之久或另有隐情，原文未解。",
+ "anchor": "Your father’s health is vigorous, and he asks but to see you—but to be",
+ "offset": 99,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 323,
+  "total_tokens": 414,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不忧愁",
+  "慈祥面容"
+ ]
+}

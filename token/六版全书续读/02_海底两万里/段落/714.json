@@ -1,0 +1,66 @@
+{
+ "id": 714,
+ "text": "“Because the balls sent by this gun are not ordinary balls, but little cases of glass (invented by Leniebroek, an Austrian chemist), of which I have a large supply. These glass cases are covered with a case of steel, and weighted with a pellet of lead; they are real Leyden bottles, into which the electricity is forced to a very high tension. With the slightest shock they are discharged, and the animal, however strong it may be, falls dead. I must tell you that these cases are size number four, and that the charge for an ordinary gun would be ten.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "67",
+   553
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "cases",
+  "balls",
+  "ordinary",
+  "glass"
+ ],
+ "spans": [
+  [
+   0,
+   164
+  ],
+  [
+   164,
+   343
+  ],
+  [
+   343,
+   443
+  ],
+  [
+   443,
+   553
+  ]
+ ],
+ "center": [
+  0,
+  164
+ ],
+ "quote": "“Because the balls sent by this gun are not ordinary balls, but little cases of glass (invented by Leniebroek, an Austrian chemist), of which I have a large supply.",
+ "contrast": " I must tell you that these cases are size number four, and that the charge for an ordinary gun would be ten.”",
+ "previous": 0.2700706124305725,
+ "link": 730,
+ "similarity": 0.6956,
+ "note": "与上段关联较弱，线索「Because」。跨章 730，共词 balls, forced, steel, large。",
+ "ask": "结合「cases」，转变之前的必要条件是什么？",
+ "interpretation": "该段落明示“枪弹非寻常”，实为玻璃小盒，由奥地利化学家Leniebroek发明，外覆钢壳、内含铅弹，构成莱顿瓶结构，可蓄电至高电压。此设计使微小电击即可致动物死亡。短语“not ordinary balls”强调其非传统弹药，与后文“Leyden bottles”“discharged”等形成因果链。未解决的问题：为何选择玻璃材质而非其他绝缘体？其电荷储存机制是否依赖特定环境？",
+ "anchor": "“Because the balls sent by this gun are not ordinary balls, but little",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 238,
+  "total_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "枪弹非寻常"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": 305,
+ "text": "“Devil,” I exclaimed, “do you dare approach me? and do not you fear the fierce vengeance of my arm wreaked on your miserable head? Begone, vile insect! or rather, stay, that I may trample you to dust! and, oh! that I could, with the extinction of your miserable existence, restore those victims whom you have so diabolically murdered!”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "9",
+   335
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "fierce",
+  "insect",
+  "trample",
+  "dust"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   130
+  ],
+  [
+   130,
+   151
+  ],
+  [
+   151,
+   200
+  ],
+  [
+   200,
+   209
+  ],
+  [
+   209,
+   335
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "“Devil,” I exclaimed, “do you dare approach me?",
+ "contrast": " that I could, with the extinction of your miserable existence, restore those victims whom you have so diabolically murdered!”",
+ "previous": 0.6695786118507385,
+ "link": 562,
+ "similarity": 0.8034,
+ "note": "延续上段。跨章 562，向量相近，未命中共词。",
+ "ask": "结合「fierce」，答复改变了先前哪项要求？",
+ "interpretation": "说话者以“Devil”直呼对方，语气充满愤怒与威胁，表明其视对方为邪恶存在。此短语开启全段情绪，后续动作如“trample you to dust”与“restore those victims”皆由此愤怒驱动。明示其心理状态为极度仇恨与复仇欲，但未说明“Devil”为何被如此称呼，亦未解释对方是否真有魔鬼般行为。原文未解决“为何此称呼恰在此刻出现”的语境逻辑。",
+ "anchor": "“Devil,” I exclaimed, “do you dare approach me?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 195,
+  "total_tokens": 301,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何此称呼恰在此刻出现"
+ ]
+}

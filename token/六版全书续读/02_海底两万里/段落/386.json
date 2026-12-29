@@ -1,0 +1,70 @@
+{
+ "id": 386,
+ "text": "It became necessary to renew the atmosphere of our prison, and no doubt the whole in the submarine boat. That gave rise to a question in my mind. How would the commander of this floating dwelling-place proceed? Would he obtain air by chemical means, in getting by heat the oxygen contained in chlorate of potash, and in absorbing carbonic acid by caustic potash? Or, a more convenient, economical, and consequently more probable alternative, would he be satisfied to rise and take breath at the surface of the water, like a cetacean, and so renew for twenty-four hours the atmospheric provision?",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "5",
+   595
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "potash",
+  "renew",
+  "rise",
+  "chemical"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ],
+  [
+   104,
+   145
+  ],
+  [
+   145,
+   210
+  ],
+  [
+   210,
+   362
+  ],
+  [
+   362,
+   595
+  ]
+ ],
+ "center": [
+  362,
+  595
+ ],
+ "quote": " Or, a more convenient, economical, and consequently more probable alternative, would he be satisfied to rise and take breath at the surface of the water, like a cetacean, and so renew for twenty-four hours the atmospheric provision?",
+ "contrast": "It became necessary to renew the atmosphere of our prison, and no doubt the whole in the submarine boat.",
+ "previous": 0.6955285668373108,
+ "link": 2116,
+ "similarity": 0.7382,
+ "note": "延续上段，线索「consequently」。跨章 2116，共词 potash, chemical, caustic, acid。",
+ "ask": "结合「potash」，动机来自自述还是旁观推断？",
+ "interpretation": "作者提出，潜艇指挥官若需更新舱内空气，可选择化学制氧并吸收二氧化碳，但更便捷经济、因而更可能的方式是浮出水面呼吸。此处“more convenient, economical, and consequently more probable”强调替代方案在实用性和成本上的优势，暗示作者倾向后者。但原文未说明为何“浮出水面”在潜艇环境中实际可行，也未评估其风险或限制，这一矛盾尚未解决。",
+ "anchor": "Or, a more convenient, economical, and consequently more probable alte",
+ "offset": 363,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 237,
+  "total_tokens": 331,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "浮出水面"
+ ]
+}

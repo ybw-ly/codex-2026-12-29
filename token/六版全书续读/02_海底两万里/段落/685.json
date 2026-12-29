@@ -1,0 +1,58 @@
+{
+ "id": 685,
+ "text": "The next morning, the 17th of November, on awakening I felt that the Nautilus was perfectly still. I dressed quickly and entered the saloon.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "38",
+   140
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "awakening",
+  "november",
+  "dressed",
+  "perfectly"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   140
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "The next morning, the 17th of November, on awakening I felt that the Nautilus was perfectly still.",
+ "contrast": " I dressed quickly and entered the saloon.",
+ "previous": 0.536473274230957,
+ "link": 1313,
+ "similarity": 0.7634,
+ "note": "邻段对照。跨章 1313，共词 dressed, next, morning, saloon。",
+ "ask": "结合「awakening」，行动改变了谁的处境？",
+ "interpretation": "次日清晨十一月十七日，作者苏醒时感知到鹦鹉螺号静止不动，随即穿衣进入沙龙。此句明示时间与状态，暗示船体未受外力扰动，可能处于潜航或停泊状态。但未说明为何“静止”、是否人为操控，亦未交代环境是否异常。此现象与后文行动关联尚不明，需确认静止是否为常态或异常。",
+ "anchor": "The next morning, the 17th of November, on awakening I felt that the N",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 152,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "静止"
+ ]
+}

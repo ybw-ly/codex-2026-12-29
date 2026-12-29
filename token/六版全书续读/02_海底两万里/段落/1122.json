@@ -1,0 +1,76 @@
+{
+ "id": 1122,
+ "text": "On the 18th of January, the Nautilus was in 105° longitude and 15° south latitude. The weather was threatening, the sea rough and rolling. There was a strong east wind. The barometer, which had been going down for some days, foreboded a coming storm. I went up on the platform just as the second lieutenant was taking the measure of the horary angles, and waited, according to habit, till the daily phrase was said. But, on this day, it was exchanged for another phrase not less incomprehensible. Almost directly, I saw Captain Nemo appear, with a glass, looking toward the horizon.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "17",
+   582
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "phrase",
+  "threatening",
+  "exchanged",
+  "barometer"
+ ],
+ "spans": [
+  [
+   0,
+   82
+  ],
+  [
+   82,
+   138
+  ],
+  [
+   138,
+   168
+  ],
+  [
+   168,
+   250
+  ],
+  [
+   250,
+   415
+  ],
+  [
+   415,
+   496
+  ],
+  [
+   496,
+   582
+  ]
+ ],
+ "center": [
+  0,
+  82
+ ],
+ "quote": "On the 18th of January, the Nautilus was in 105° longitude and 15° south latitude.",
+ "contrast": " But, on this day, it was exchanged for another phrase not less incomprehensible.",
+ "previous": 0.4408647418022156,
+ "link": 2022,
+ "similarity": 0.8734,
+ "note": "邻段对照，线索「But」。跨章 2022，共词 barometer, east, taking, glass。",
+ "ask": "结合「phrase」，行动改变了谁的处境？",
+ "interpretation": "18日，鹦鹉螺号位于东经105度、南纬15度，正值风暴前兆，海况恶劣，东风强劲，气压持续下降。此时主角登上平台，恰逢副舰长测量时角，本应等待日常用语，却意外听到另一句陌生话语。随后，尼摩船长持镜凝望地平线。该坐标暗示航行位置，与恶劣天气形成张力，暗示船长可能在观察风暴或寻找目标。未解问题是：为何此地坐标与异常天气同时出现？是否与船长的观测目的相关？",
+ "anchor": "On the 18th of January, the Nautilus was in 105° longitude and 15° sou",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 264,
+  "total_tokens": 394,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

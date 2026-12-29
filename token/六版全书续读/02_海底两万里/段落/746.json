@@ -1,0 +1,78 @@
+{
+ "id": 746,
+ "text": "We had quitted the Nautilus about an hour and a half. It was near noon; I knew by the perpendicularity of the sun’s rays, which were no longer refracted. The magical colors disappeared by degrees, and the shades of emerald and sapphire were effaced. We walked with a regular step, which rang upon the ground with astonishing intensity; the slightest noise was transmitted with a quickness to which the ear is unaccustomed on the earth; indeed, water is a better conductor of sound than air, in the ratio of four to one. At this period the earth sloped downward; the light took a uniform tint. We were at a depth of a hundred and five yards and twenty inches, undergoing a pressure of six atmospheres.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "30",
+   700
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "earth",
+  "perpendicularity",
+  "unaccustomed",
+  "downward"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ],
+  [
+   53,
+   153
+  ],
+  [
+   153,
+   249
+  ],
+  [
+   249,
+   494
+  ],
+  [
+   494,
+   519
+  ],
+  [
+   519,
+   592
+  ],
+  [
+   592,
+   700
+  ]
+ ],
+ "center": [
+  0,
+  53
+ ],
+ "quote": "We had quitted the Nautilus about an hour and a half.",
+ "contrast": " At this period the earth sloped downward; the light took a uniform tint.",
+ "previous": 0.6646883487701416,
+ "link": 2022,
+ "similarity": 0.8193,
+ "note": "延续上段。跨章 2022，共词 unaccustomed, degrees, rays, took。",
+ "ask": "结合「earth」，转变之前的必要条件是什么？",
+ "interpretation": "离开鹦鹉螺号约一个半小时后，叙述者已深入海底，此时接近正午，阳光垂直照射，折射消失，色彩渐褪，环境声效异常敏锐，水体传导声波效率远超空气。此句为时间锚点，确立后续所有观察与数据的起始基准，如深度与压力值。但未说明为何“约一个半小时”后才开始记录这些现象，是否因设备校准或环境适应？",
+ "anchor": "We had quitted the Nautilus about an hour and a half.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 268,
+  "total_tokens": 366,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "约一个半小时"
+ ]
+}

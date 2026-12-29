@@ -1,0 +1,55 @@
+{
+ "id": 1259,
+ "text": "“Well, sir,” said Captain Nemo, “you and your companions shall visit the Bank of Manaar, and if by chance some fisherman should be there, we shall see him at work.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "10",
+   164
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "manaar",
+  "fisherman",
+  "visit",
+  "bank"
+ ],
+ "spans": [
+  [
+   0,
+   164
+  ]
+ ],
+ "center": [
+  0,
+  164
+ ],
+ "quote": "“Well, sir,” said Captain Nemo, “you and your companions shall visit the Bank of Manaar, and if by chance some fisherman should be there, we shall see him at work.”",
+ "contrast": "",
+ "previous": 0.6041268110275269,
+ "link": 1523,
+ "similarity": 0.7668,
+ "note": "邻段对照，线索「if」。跨章 1523，共词 nemo。",
+ "ask": "结合「manaar」，答复改变了先前哪项要求？",
+ "interpretation": "“well, sir”是礼貌性开场，暗示对话者身份特殊，需尊重；“shall visit”表明计划具有强制性或安排性，非自愿。此句明示Nemo已决定带众人前往Manaar银行，且隐含“若遇渔民则观察其作业”的目的。未解决的问题：为何选择此地？是否与Nemo的隐秘任务相关？",
+ "anchor": "“Well, sir,” said Captain Nemo, “you and your companions shall visit t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 157,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "well, sir",
+  "若遇渔民则观察其作业"
+ ]
+}

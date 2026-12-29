@@ -1,0 +1,49 @@
+{
+ "id": 2356,
+ "text": "I sat up.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "4",
+   9
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   9
+  ]
+ ],
+ "center": [
+  0,
+  9
+ ],
+ "quote": "I sat up.",
+ "contrast": "",
+ "previous": 0.6197667121887207,
+ "link": 1162,
+ "similarity": 0.6755,
+ "note": "邻段对照。跨章 1162，向量相近，未命中共词。",
+ "ask": "结合「I sat up.」，行动改变了谁的处境？",
+ "interpretation": "“我坐直了”是身体动作的直接描述，暗示人物从躺卧或低姿态中突然起身，可能因警觉、惊吓或意识到某事。该动作常与后续心理或情节转折关联，如准备应对突发状况。但原文未说明为何起身、谁或什么触发此动作，也未交代环境或人物情绪，因此无法判断其动机或影响。",
+ "anchor": "I sat up.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 108,
+  "total_tokens": 193,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我坐直了"
+ ]
+}

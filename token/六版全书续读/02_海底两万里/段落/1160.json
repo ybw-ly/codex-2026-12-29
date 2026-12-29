@@ -1,0 +1,52 @@
+{
+ "id": 1160,
+ "text": "As for Captain Nemo, he did not appear.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "8",
+   39
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "appear",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ]
+ ],
+ "center": [
+  0,
+  39
+ ],
+ "quote": "As for Captain Nemo, he did not appear.",
+ "contrast": "",
+ "previous": 0.3077959418296814,
+ "link": 1081,
+ "similarity": 0.6952,
+ "note": "与上段关联较弱。跨章 1081，共词 nemo。",
+ "ask": "结合「appear」，行动改变了谁的处境？",
+ "interpretation": "该句明示尼莫船长未现身，与前文提及的他缺席形成呼应，暗示其隐匿或回避。此句无动作描写，仅陈述状态，与上下文“众人期待他登场”形成对比，强化神秘感。未解释为何缺席，也未说明后续是否会出现，是原文未解决的悬念。",
+ "anchor": "As for Captain Nemo, he did not appear.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 74,
+  "prompt_tokens": 122,
+  "total_tokens": 196,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "众人期待他登场"
+ ]
+}

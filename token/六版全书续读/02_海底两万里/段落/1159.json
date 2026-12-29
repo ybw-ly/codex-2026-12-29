@@ -1,0 +1,54 @@
+{
+ "id": 1159,
+ "text": "The second lieutenant then came on to the platform, and gave the usual order below.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "7",
+   83
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "usual",
+  "lieutenant",
+  "order",
+  "below"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "The second lieutenant then came on to the platform, and gave the usual order below.",
+ "contrast": "",
+ "previous": 0.39100807905197144,
+ "link": 212,
+ "similarity": 0.5936,
+ "note": "邻段对照。跨章 212，向量相近，未命中共词。",
+ "ask": "结合「usual」，行动改变了谁的处境？",
+ "interpretation": "副官登上平台后下达了常规指令，表明此动作是例行程序，暗示该场景中指挥流程已标准化。\"usual\" 说明此前类似情境中已形成固定操作，与平台位置、身份等级及军事纪律相关。但原文未说明“常规指令”具体内容，也未解释为何此时必须由副官执行，其权限或上下文依据尚不明确。",
+ "anchor": "The second lieutenant then came on to the platform, and gave the usual",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 131,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "常规指令"
+ ]
+}

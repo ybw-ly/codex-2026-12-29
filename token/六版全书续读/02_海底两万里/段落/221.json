@@ -1,0 +1,47 @@
+{
+ "id": 221,
+ "text": "“What shall we do then?”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "46",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“What shall we do then?”",
+ "contrast": "",
+ "previous": 0.3496399521827698,
+ "link": 2015,
+ "similarity": 0.8602,
+ "note": "与上段关联较弱。跨章 2015，向量相近，未命中共词。",
+ "ask": "结合「“What shall we do th」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是人物在面临困境时提出的直接质问，暗示前文已存在未解决的危机或抉择。它连接前文的矛盾情境，推动对话转向行动方案。其“shall”体现紧迫性，“then”强调时间上的延续性，暗示当前状态需立即应对。但原文未说明此问句是针对谁、在何种情境下提出，也未交代后续回应或解决方案，导致行动路径仍悬而未决。",
+ "anchor": "“What shall we do then?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 113,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

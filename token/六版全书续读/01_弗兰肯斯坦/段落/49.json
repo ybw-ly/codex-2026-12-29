@@ -1,0 +1,70 @@
+{
+ "id": 49,
+ "text": "In the morning, however, as soon as it was light, I went upon deck, and found all the sailors busy on one side of the vessel, apparently talking to some one in the sea. It was, in fact, a sledge, like that we had seen before, which had drifted towards us in the night, on a large fragment of ice. Only one dog remained alive; but there was a human being within it, whom the sailors were persuading to enter the vessel. He was not, as the other traveller seemed to be, a savage inhabitant of some undiscovered island, but an European. When I appeared on deck, the master said, “Here is our captain, and he will not allow you to perish on the open sea.”",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "54",
+   651
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "deck",
+  "sailors",
+  "vessel",
+  "talking"
+ ],
+ "spans": [
+  [
+   0,
+   168
+  ],
+  [
+   168,
+   296
+  ],
+  [
+   296,
+   418
+  ],
+  [
+   418,
+   533
+  ],
+  [
+   533,
+   651
+  ]
+ ],
+ "center": [
+  0,
+  168
+ ],
+ "quote": "In the morning, however, as soon as it was light, I went upon deck, and found all the sailors busy on one side of the vessel, apparently talking to some one in the sea.",
+ "contrast": " When I appeared on deck, the master said, “Here is our captain, and he will not allow you to perish on the open sea.”",
+ "previous": 0.6496893167495728,
+ "link": 754,
+ "similarity": 0.7289,
+ "note": "邻段对照，线索「however」。跨章 754，共词 sailors, vessel, morning。",
+ "ask": "结合「deck」，答复改变了先前哪项要求？",
+ "interpretation": "清晨天刚亮，我登上甲板，发现水手们正忙于一侧，似乎在与海中某人交谈。他们实际在处理一只随冰块漂来的雪橇，上面有一名欧洲人而非原始居民。我现身时，船长主动说明，他不会让此人死于海上。此句明示“我”是观察者，且行动发生在天亮后，与前文“夜间漂流”形成时间衔接，但未解释为何“我”此时才登甲板，也未说明船长为何如此果断介入。",
+ "anchor": "In the morning, however, as soon as it was light, I went upon deck, an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 273,
+  "total_tokens": 393,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "夜间漂流"
+ ]
+}

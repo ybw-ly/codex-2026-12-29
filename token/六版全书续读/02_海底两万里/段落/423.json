@@ -1,0 +1,69 @@
+{
+ "id": 423,
+ "text": "“Sir,” said I, “no doubt you are ignorant of the discussions which have taken place concerning you in America and Europe. You do not know that divers accidents, caused by collisions with your submarine machine, have excited public feeling in the two continents. I omit the hypotheses without number by which it was sought to explain the inexplicable phenomenon of which you alone possess the secret. But you must understand that, in pursuing you over the high seas of the Pacific, the Abraham Lincoln believed itself to be chasing some powerful sea-monster, of which it was necessary to rid the ocean at any price.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "13",
+   615
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "discussions",
+  "concerning",
+  "accidents",
+  "collisions"
+ ],
+ "spans": [
+  [
+   0,
+   121
+  ],
+  [
+   121,
+   261
+  ],
+  [
+   261,
+   399
+  ],
+  [
+   399,
+   615
+  ]
+ ],
+ "center": [
+  399,
+  615
+ ],
+ "quote": " But you must understand that, in pursuing you over the high seas of the Pacific, the Abraham Lincoln believed itself to be chasing some powerful sea-monster, of which it was necessary to rid the ocean at any price.”",
+ "contrast": "“Sir,” said I, “no doubt you are ignorant of the discussions which have taken place concerning you in America and Europe.",
+ "previous": 0.4915887117385864,
+ "link": 2319,
+ "similarity": 0.7751,
+ "note": "邻段对照，线索「But」。跨章 2319，共词 caused, doubt, understand, monster。",
+ "ask": "结合「discussions」，动机来自自述还是旁观推断？",
+ "interpretation": "“但你必须明白，在太平洋上追捕你的‘亚伯拉罕·林肯号’，曾坚信自己是在猎杀某种强大海怪，不惜一切代价清除它。”此句明示军舰误判目标为神秘生物，暗示“你”即该生物。联系前文“碰撞事故”与“无人能解之谜”，说明军舰因缺乏认知而误判。未解决的问题：为何“林肯号”未识别出“你”是人类？是否因技术或心理因素导致？",
+ "anchor": "But you must understand that, in pursuing you over the high seas of th",
+ "offset": 400,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 235,
+  "total_tokens": 348,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "但你必须明白，在太平洋上追捕你的‘亚伯拉罕·林肯号",
+  "碰撞事故",
+  "无人能解之谜",
+  "林肯号"
+ ]
+}

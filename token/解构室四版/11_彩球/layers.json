@@ -1,0 +1,70 @@
+{
+  "mode": "balls",
+  "note": "单张彩球图。按饱和度与连通域拆出可见色块，遮挡部分用邻域补绘。相连的球可能同组，地面阴影仍在底板。",
+  "width": 960,
+  "height": 640,
+  "changed": 4834,
+  "source": "d9bac588c6d1d156de40ebff0c100dd0f8c381c72486177e60f33d21f51e2671",
+  "layers": [
+    {
+      "name": "估算底板",
+      "file": "layer_0.png",
+      "pixels": 614400,
+      "sha": "b538b2fe2181b59103fc59801f887744bece1354f5fcb01f25582ace74e94ede"
+    },
+    {
+      "name": "色块组 01",
+      "file": "layer_1.png",
+      "pixels": 9166,
+      "sha": "a85ae3b9a56f822ee2898630cae1502d283d222a6a9a8c204c8ac0080e31618a"
+    },
+    {
+      "name": "色块组 02",
+      "file": "layer_2.png",
+      "pixels": 17551,
+      "sha": "88ebe0a3587ea0ad137d1aad32e352c66cfe29651d2d7a986f39fd946e66ebd5"
+    },
+    {
+      "name": "色块组 03",
+      "file": "layer_3.png",
+      "pixels": 3094,
+      "sha": "f88a61473273165099a48bb43b0425de54c4b6f2ca9a5cd3311d18419f0f36a4"
+    },
+    {
+      "name": "色块组 04",
+      "file": "layer_4.png",
+      "pixels": 3283,
+      "sha": "98b4792b218160c761b56c1ebcd508e8b16874a4ac8411abe116a7d8537d137f"
+    },
+    {
+      "name": "色块组 05",
+      "file": "layer_5.png",
+      "pixels": 2417,
+      "sha": "da1eb317973e9627fd9b8085ae1b485489ccdda65da3c70c7f0de705249688be"
+    },
+    {
+      "name": "色块组 06",
+      "file": "layer_6.png",
+      "pixels": 29045,
+      "sha": "55df9f01b9011fd279d6485081ac599881d203f5a884ca142d96ad1308b521ad"
+    },
+    {
+      "name": "色块组 07",
+      "file": "layer_7.png",
+      "pixels": 2851,
+      "sha": "3eb6dbea94d0d585288ff1f8fe1c934f9b1a2c6d47d3888239459ac0b56b2e0c"
+    },
+    {
+      "name": "色块组 08",
+      "file": "layer_8.png",
+      "pixels": 3865,
+      "sha": "216d7843cef31b89bf2d6cd3d4b32fe6617e14f9dd3fd3257e9169b0b8b604ab"
+    },
+    {
+      "name": "色块组 09",
+      "file": "layer_9.png",
+      "pixels": 5584,
+      "sha": "c584c8cf4e14a5aa39b95dbc07f800ccffa3a38021ae18096869453e7871e51e"
+    }
+  ]
+}

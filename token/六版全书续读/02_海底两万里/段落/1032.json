@@ -1,0 +1,68 @@
+{
+ "id": 1032,
+ "text": "I therefore called Conseil, who brought me a little light drag, very like those for the oyster fishery. Now to work! For two hours we fished unceasingly, but without bringing up any rarities. The drag was filled with midasears, harps, melames, and particularly the most beautiful hammers I have ever seen. We also brought up some holothurias, pearl oysters, and a dozen little turtles, that were reserved for the pantry on board.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "34",
+   429
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "drag",
+  "brought",
+  "unceasingly",
+  "hammers"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ],
+  [
+   103,
+   116
+  ],
+  [
+   116,
+   191
+  ],
+  [
+   191,
+   305
+  ],
+  [
+   305,
+   429
+  ]
+ ],
+ "center": [
+  0,
+  103
+ ],
+ "quote": "I therefore called Conseil, who brought me a little light drag, very like those for the oyster fishery.",
+ "contrast": " We also brought up some holothurias, pearl oysters, and a dozen little turtles, that were reserved for the pantry on board.",
+ "previous": 0.6696076989173889,
+ "link": 873,
+ "similarity": 0.7516,
+ "note": "延续上段，线索「therefore」。跨章 873，共词 brought, hammers, beautiful, light。",
+ "ask": "结合「drag」，转变之前的必要条件是什么？",
+ "interpretation": "作者因先前未提及的捕捞需求，立即召唤助手Conseil，后者递来一个轻便拖网，其设计类似牡蛎渔业所用工具，暗示该设备适于浅海或特定水域作业。此拖网虽轻巧，却在两小时内捕获大量普通鱼类与无脊椎动物，如海参、海胆、海龟等，说明其效率高但非针对珍稀物种。未解决的问题：为何作者未提前准备更专业的捕捞工具，而选择此简易设备？",
+ "anchor": "I therefore called Conseil, who brought me a little light drag, very l",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 219,
+  "total_tokens": 333,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

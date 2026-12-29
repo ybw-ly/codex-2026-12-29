@@ -1,0 +1,54 @@
+{
+ "id": 998,
+ "text": "Just then a stone fell at our feet, and cut short the harpooner’s proposition.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "81",
+   78
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "proposition",
+  "stone",
+  "short",
+  "harpooner"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "Just then a stone fell at our feet, and cut short the harpooner’s proposition.",
+ "contrast": "",
+ "previous": 0.3811333477497101,
+ "link": 1149,
+ "similarity": 0.7512,
+ "note": "邻段对照。跨章 1149，共词 short, harpooner。",
+ "ask": "结合「proposition」，转变之前的必要条件是什么？",
+ "interpretation": "此时一块石头恰好落在脚边，意外打断了捕鲸手的提议。这一事件具有突发性，与前文未提及的自然环境或人物动作直接关联，构成情节转折。石头的“恰好”暗示巧合而非人为，但为何它会在此刻落下未作解释。原文未说明石头来源或是否预兆，留下因果关系未解之谜。",
+ "anchor": "Just then a stone fell at our feet, and cut short the harpooner’s prop",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 137,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "恰好"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": 65,
+ "text": "Conseil appeared.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "13",
+   17
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "appeared",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "Conseil appeared.",
+ "contrast": "",
+ "previous": 0.692359209060669,
+ "link": 1143,
+ "similarity": 0.7778,
+ "note": "延续上段。跨章 1143，共词 conseil。",
+ "ask": "结合「appeared」，转变之前的必要条件是什么？",
+ "interpretation": "“Conseil appeared.” 明示康塞尔突然现身，暗示此前他可能隐匿或未被注意。此句为场景转换节点，通过“appeared”强调其进入画面的动态性，与前文环境或人物状态形成对比。未说明为何他出现、为何此刻现身，亦未交代其动作或表情，故其动机与时机仍属未解之谜。",
+ "anchor": "Conseil appeared.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 110,
+  "total_tokens": 195,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

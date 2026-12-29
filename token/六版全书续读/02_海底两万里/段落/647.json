@@ -1,0 +1,70 @@
+{
+ "id": 647,
+ "text": "Suddenly there was daylight in the saloon, the iron panels closed again, and the enchanting vision disappeared. But for a long time I dreamed on till my eyes fell on the instruments hanging on the partition. The compass still showed the course to be E.N.E., the manometer indicated a pressure of five atmospheres, equivalent to a depth of twenty-five fathoms, and the electric log gave a speed of fifteen miles an hour. I expected Captain Nemo, but he did not appear. The clock marked the hour of five.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "39",
+   502
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "five",
+  "equivalent",
+  "enchanting",
+  "dreamed"
+ ],
+ "spans": [
+  [
+   0,
+   111
+  ],
+  [
+   111,
+   207
+  ],
+  [
+   207,
+   419
+  ],
+  [
+   419,
+   467
+  ],
+  [
+   467,
+   502
+  ]
+ ],
+ "center": [
+  0,
+  111
+ ],
+ "quote": "Suddenly there was daylight in the saloon, the iron panels closed again, and the enchanting vision disappeared.",
+ "contrast": " But for a long time I dreamed on till my eyes fell on the instruments hanging on the partition.",
+ "previous": 0.6119526624679565,
+ "link": 2355,
+ "similarity": 0.8489,
+ "note": "邻段对照，线索「But」。跨章 2355，共词 five, hour, vision, expected。",
+ "ask": "结合「five」，动机来自自述还是旁观推断？",
+ "interpretation": "铁板突然开启让日光涌入沙龙，随即又闭合，这表明舱室曾短暂暴露于外部环境，暗示外部世界或某种机制触发了这一变化。铁板闭合后景象消失，说明视觉体验是短暂且受控的。此动作与后文仪器读数（如罗盘、气压计）形成对比，暗示舱内状态未变，但视觉被切断。未解释为何铁板会突然开启又闭合，以及“日光”是否真实或幻象。",
+ "anchor": "Suddenly there was daylight in the saloon, the iron panels closed agai",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 224,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "日光"
+ ]
+}

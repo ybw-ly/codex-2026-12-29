@@ -1,0 +1,70 @@
+{
+ "id": 424,
+ "text": "“ ‘No, they are French. But let us change the subject. I am an unfortunate and deserted creature; I look around, and I have no relation or friend upon earth. These amiable people to whom I go have never seen me, and know little of me. I am full of fears; for if I fail there, I am an outcast in the world for ever.’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "25",
+   315
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "outcast",
+  "deserted",
+  "relation",
+  "french"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   54
+  ],
+  [
+   54,
+   157
+  ],
+  [
+   157,
+   234
+  ],
+  [
+   234,
+   315
+  ]
+ ],
+ "center": [
+  54,
+  157
+ ],
+ "quote": " I am an unfortunate and deserted creature; I look around, and I have no relation or friend upon earth.",
+ "contrast": " But let us change the subject.",
+ "previous": 0.535198450088501,
+ "link": 748,
+ "similarity": 0.7406,
+ "note": "邻段对照，线索「But」。跨章 748，共词 look, ever。",
+ "ask": "结合「outcast」，观察者看不到什么？",
+ "interpretation": "该句明示说话者自认是被遗弃的不幸之人，环顾四周无亲无友，强调其社会孤立状态。短语“I am an unfortunate and deserted creature”与后文“look around, and I have no relation or friend upon earth”形成因果递进：前者是身份认同，后者是现实佐证。未解决的问题是：为何说话者如此强调“被遗弃”，却未说明其被遗弃的具体原因或时间点。",
+ "anchor": "I am an unfortunate and deserted creature; I look around, and I have n",
+ "offset": 55,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 196,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被遗弃"
+ ]
+}

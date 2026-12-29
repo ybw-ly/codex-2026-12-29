@@ -1,0 +1,62 @@
+{
+ "id": 757,
+ "text": "Under these numerous shrubs (as large as trees of the temperate zone), and under their damp shadow, were massed together real bushes of living flowers, hedges of zoöphytes, on which blossomed some zebra-meandrines, with crooked grooves; some yellow caryophylliae; and to complete the illusion, the fish-flies flew from branch to branch like a swarm of humming-birds, while yellow lepisacomthi, with bristling jaws, dactylopteri, and monocentrides rose at our feet like a flight of snipes.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "9",
+   488
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "branch",
+  "yellow",
+  "temperate",
+  "zebra"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   488
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Under these numerous shrubs (as large as trees of the temperate zone), and under their damp shadow, were massed together real bushes of living flowers, hedges of zoöphytes, on which blossomed some zebra-meandrines, with crooked grooves; some yel",
+ "contrast": "low caryophylliae; and to complete the illusion, the fish-flies flew from branch to branch like a swarm of humming-birds, while yellow lepisacomthi, with bristling jaws, dactylopteri, and monocentrides rose at our feet like a flight of snipes.",
+ "previous": 0.42732709646224976,
+ "link": 1200,
+ "similarity": 0.6915,
+ "note": "邻段对照。跨章 1200，共词 flowers, living, birds, fish。",
+ "ask": "结合「branch」，观察者看不到什么？",
+ "interpretation": "该短语描述了场景中植被的规模与密度，强调这些灌木状植物高大如温带树木，暗示其遮蔽性与生态复杂性。它为后文“潮湿阴影”“活花丛”“水生生物”等意象提供空间基础，形成视觉与生态层次。但原文未说明为何这些灌木如此密集，也未解释其与“鱼蝇”“水生昆虫”等生物的共生机制，这一生态关系尚无明确说明。",
+ "anchor": "Under these numerous shrubs (as large as trees of the temperate zone),",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 241,
+  "total_tokens": 348,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "潮湿阴影",
+  "活花丛",
+  "水生生物",
+  "鱼蝇",
+  "水生昆虫"
+ ]
+}

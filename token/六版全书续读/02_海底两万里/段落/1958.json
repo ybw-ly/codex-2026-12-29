@@ -1,0 +1,56 @@
+{
+ "id": 1958,
+ "text": "“Certainly,” said I, carried away by the captain’s reasoning; “if the surface of the sea is solidified by the ice, the lower depths are free by the providential law which has placed the maximum of density of the waters of the ocean one degree higher than freezing-point; and, if I am not mistaken, the portion of this iceberg which is above the water is as one to four to that which is below.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "23",
+   393
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "solidified",
+  "reasoning",
+  "density",
+  "maximum"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   393
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“Certainly,” said I, carried away by the captain’s reasoning; “if the surface of the sea is solidified by the ice, the lower depths are free by the providential law which has placed the maximum of density of the waters of the ocean one degree hi",
+ "contrast": "gher than freezing-point; and, if I am not mistaken, the portion of this iceberg which is above the water is as one to four to that which is below.”",
+ "previous": 0.5371369123458862,
+ "link": 2056,
+ "similarity": 0.6723,
+ "note": "邻段对照，线索「if」。跨章 2056，共词 water。",
+ "ask": "结合「solidified」，观察者看不到什么？",
+ "interpretation": "我因船长的推理而信服，认同冰层表面冻结后，海水因密度最大点高于冰点而使深层保持液态。此句明示我接受其逻辑前提，但未说明我是否验证过密度数据或冰山比例的准确性。原文未解决：我如何确信冰山露出与淹没部分比例为一比四？该比例是否基于实测或推断？",
+ "anchor": "“Certainly,” said I, carried away by the captain’s reasoning; “if the ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 205,
+  "total_tokens": 294,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

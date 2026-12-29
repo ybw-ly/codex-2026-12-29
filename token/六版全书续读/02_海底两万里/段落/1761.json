@@ -1,0 +1,61 @@
+{
+ "id": 1761,
+ "text": "For myself, I was not particularly sorry. I felt lightened of the load which had oppressed me, and was able to return with some degree of calmness to my accustomed work.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "19",
+   169
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "lightened",
+  "load",
+  "calmness",
+  "oppressed"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   169
+  ]
+ ],
+ "center": [
+  41,
+  169
+ ],
+ "quote": " I felt lightened of the load which had oppressed me, and was able to return with some degree of calmness to my accustomed work.",
+ "contrast": "For myself, I was not particularly sorry.",
+ "previous": 0.3309580385684967,
+ "link": 1701,
+ "similarity": 0.6286,
+ "note": "与上段关联较弱。跨章 1701，向量相近，未命中共词。",
+ "ask": "结合「lightened」，转变之前的必要条件是什么？",
+ "interpretation": "作者因卸下心理重负而感到轻松，这种“轻快感”直接源于此前长期承受的精神压力。他能“平静回归日常事务”，说明情绪状态已从压抑转向稳定。但原文未说明“卸下重负”的具体原因，也未解释“平静回归”是否真正持久，这构成一个未解决的疑问：他是否仅暂时缓解，还是彻底摆脱了困扰？",
+ "anchor": "I felt lightened of the load which had oppressed me, and was able to r",
+ "offset": 42,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 154,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "轻快感",
+  "平静回归日常事务",
+  "卸下重负",
+  "平静回归"
+ ]
+}

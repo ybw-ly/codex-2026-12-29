@@ -1,0 +1,84 @@
+{
+ "id": 132,
+ "text": "FROM THIS DAY NATURAL philosophy, and particularly chemistry, in the most comprehensive sense of the term, became nearly my sole occupation. I read with ardour those works, so full of genius and discrimination, which modern inquirers have written on these subjects. I attended the lectures, and cultivated the acquaintance, of the men of science of the university; and I found even in M. Krempe a great deal of sound sense and real information, combined, it is true, with a repulsive physiognomy and manners, but not on that account the less valuable. In M. Waldman I found a true friend. His gentleness was never tinged by dogmatism; and his instructions were given with an air of frankness and good nature that banished every idea of pedantry. In a thousand ways he smoothed for me the path of knowledge, and made the most abstruse inquiries clear and facile to my apprehension. My application was at first fluctuating and uncertain; it gained strength as I proceeded, and soon became so ardent and eager that the stars often disappeared in the light of morning whilst I was yet engaged in my laboratory.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "2",
+   1106
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "sense",
+  "true",
+  "comprehensive",
+  "inquirers"
+ ],
+ "spans": [
+  [
+   0,
+   140
+  ],
+  [
+   140,
+   265
+  ],
+  [
+   265,
+   387
+  ],
+  [
+   387,
+   551
+  ],
+  [
+   551,
+   557
+  ],
+  [
+   557,
+   588
+  ],
+  [
+   588,
+   745
+  ],
+  [
+   745,
+   880
+  ],
+  [
+   880,
+   1106
+  ]
+ ],
+ "center": [
+  0,
+  140
+ ],
+ "quote": "FROM THIS DAY NATURAL philosophy, and particularly chemistry, in the most comprehensive sense of the term, became nearly my sole occupation.",
+ "contrast": " Krempe a great deal of sound sense and real information, combined, it is true, with a repulsive physiognomy and manners, but not on that account the less valuable.",
+ "previous": 0.46731677651405334,
+ "link": 128,
+ "similarity": 0.83,
+ "note": "邻段对照，线索「but」。跨章 128，共词 genius, modern, krempe, waldman。",
+ "ask": "结合「sense」，观察者看不到什么？",
+ "interpretation": "从这一天起，自然哲学——尤其是化学——成为我几乎唯一的专注领域。这一转变标志着作者将个人兴趣与学术追求高度集中于科学，尤其化学。他主动阅读前沿著作、参与讲座、结识学者，显示其主动构建知识体系。M. Krempe虽性格令人不适，但仍有实质价值；M. Waldman则以温和、非教条的方式极大助力其理解。问题在于：作者为何如此迅速放弃其他兴趣，仅聚焦于化学？这一选择是否受外部影响或内在动机驱动？",
+ "anchor": "FROM THIS DAY NATURAL philosophy, and particularly chemistry, in the m",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 350,
+  "total_tokens": 465,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

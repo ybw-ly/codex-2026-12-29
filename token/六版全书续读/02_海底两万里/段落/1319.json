@@ -1,0 +1,50 @@
+{
+ "id": 1319,
+ "text": "“They have been told, and are waiting.”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "9",
+   39
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "waiting",
+  "told"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ]
+ ],
+ "center": [
+  0,
+  39
+ ],
+ "quote": "“They have been told, and are waiting.”",
+ "contrast": "",
+ "previous": 0.35802629590034485,
+ "link": 2358,
+ "similarity": 0.6078,
+ "note": "与上段关联较弱。跨章 2358，向量相近，未命中共词。",
+ "ask": "结合「waiting」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示某群体已被告知某事，且正处于等待状态，暗示信息传递已完成但行动尚未开始。短语“have been told”表明被动接受通知，“are waiting”则强调当前状态的持续性。两者构成因果链条：告知是前提，等待是结果。未解决的问题是：等待的具体原因或对象未说明，亦未交代等待是否出于自愿或被动。",
+ "anchor": "“They have been told, and are waiting.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 118,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

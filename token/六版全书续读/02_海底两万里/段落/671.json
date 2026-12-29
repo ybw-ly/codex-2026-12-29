@@ -1,0 +1,56 @@
+{
+ "id": 671,
+ "text": "Captain Nemo invites Professor Aronnax to a hunting-party, which will take place to-morrow morning in the forests of the island of Crespo. He hopes that nothing will prevent the professor from being present, and he will with pleasure see him joined by his companions.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "24",
+   267
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "hopes",
+  "party",
+  "professor",
+  "hunting"
+ ],
+ "spans": [
+  [
+   0,
+   138
+  ],
+  [
+   138,
+   267
+  ]
+ ],
+ "center": [
+  0,
+  138
+ ],
+ "quote": "Captain Nemo invites Professor Aronnax to a hunting-party, which will take place to-morrow morning in the forests of the island of Crespo.",
+ "contrast": " He hopes that nothing will prevent the professor from being present, and he will with pleasure see him joined by his companions.",
+ "previous": 0.6453076601028442,
+ "link": 1329,
+ "similarity": 0.6781,
+ "note": "邻段对照。跨章 1329，共词 will, aronnax, nemo。",
+ "ask": "结合「hopes」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长邀请阿龙纳斯教授参加明日清晨在克雷斯波岛森林举行的狩猎活动，此安排体现他对教授的重视与期待。他明确希望教授能出席，并乐见同伴同行，暗示活动具有社交或展示性质。但原文未说明狩猎目的、是否为公开活动，亦未交代尼莫船长为何特别选择此地与时间，这些细节尚待补充。",
+ "anchor": "Captain Nemo invites Professor Aronnax to a hunting-party, which will ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 171,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": 1316,
+ "text": "“I am ready.”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "6",
+   13
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "ready"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ]
+ ],
+ "center": [
+  0,
+  13
+ ],
+ "quote": "“I am ready.”",
+ "contrast": "",
+ "previous": 0.6154799461364746,
+ "link": 1172,
+ "similarity": 0.8297,
+ "note": "邻段对照。跨章 1172，共词 ready。",
+ "ask": "结合「ready」，行动改变了谁的处境？",
+ "interpretation": "“我准备好了”是说话者明确表达自身状态的陈述，表明其已做好行动或应对的准备。该短语常用于过渡性语境，如任务启动前或关键时刻，暗示后续动作即将发生。其简洁性强化了决断力，但未说明“准备”具体内容或对象，也未交代为何此刻“准备”完成。原文未解释“准备”是心理、物质还是程序性层面，亦未说明听者或环境反应。",
+ "anchor": "“I am ready.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 108,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我准备好了",
+  "准备",
+  "准备",
+  "准备"
+ ]
+}

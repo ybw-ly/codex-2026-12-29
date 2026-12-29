@@ -1,0 +1,49 @@
+{
+ "id": 455,
+ "text": "附：倭鉛",
+ "chapter": "銅",
+ "source": [
+  [
+   "OEBPS/6272271799654352539_25273-0-2.txt.html",
+   "id00455",
+   4
+  ]
+ ],
+ "heading": false,
+ "role": "史料事例",
+ "alternative": "限制条件",
+ "terms": [
+  "倭鉛"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ]
+ ],
+ "center": [
+  0,
+  4
+ ],
+ "quote": "附：倭鉛",
+ "contrast": "",
+ "previous": 0.5422399044036865,
+ "link": 169,
+ "similarity": 0.7211,
+ "note": "邻段对照。跨章 169，向量相近，未命中共词。",
+ "ask": "结合「倭鉛」，记载来自亲历还是转述？",
+ "interpretation": "“附：倭鉛”为原文附注标题，表明下文将补充说明“倭鉛”这一术语。该词指日本产铅，常用于古代中国对日本金属制品的称谓。其后内容应解释其来源、用途或历史背景。但原文未展开，仅设标题，故无法判断是否涉及贸易、工艺或文化差异。未解决的问题是：倭鉛在当时中国文献中具体指代何种铅制品？其是否含特定合金？",
+ "anchor": "附：倭鉛",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 111,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

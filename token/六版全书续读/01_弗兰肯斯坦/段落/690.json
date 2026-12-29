@@ -1,0 +1,64 @@
+{
+ "id": 690,
+ "text": "I attempted to accompany them, and proceeded a short distance from the house; but my head whirled round, my steps were like those of a drunken man, I fell at last in a state of utter exhaustion; a film covered my eyes, and my skin was parched with the heat of fever. In this state I was carried back and placed on a bed, hardly conscious of what had happened; my eyes wandered round the room as if to seek something that I had lost.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "13",
+   432
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "round",
+  "state",
+  "film",
+  "skin"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   266
+  ],
+  [
+   266,
+   432
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I attempted to accompany them, and proceeded a short distance from the house; but my head whirled round, my steps were like those of a drunken man, I fell at last in a state of utter exhaustion; a film covered my eyes, and my skin was parched wi",
+ "contrast": " In this state I was carried back and placed on a bed, hardly conscious of what had happened; my eyes wandered round the room as if to seek something that I had lost.",
+ "previous": 0.6505438685417175,
+ "link": 317,
+ "similarity": 0.7382,
+ "note": "邻段对照，线索「but」。跨章 317，共词 state, heat, eyes, hardly。",
+ "ask": "结合「round」，行动改变了谁的处境？",
+ "interpretation": "作者试图跟随他人，仅走出房屋一小段距离，即出现身体失控症状，暗示其健康状况已严重恶化。此短语为后续描述眩晕、步态不稳、昏厥等状态设下行动起点，形成“行动—衰竭”因果链。但未说明为何仅“短距离”即致病，亦未交代“他们”是谁或为何作者要跟随，这些细节原文未解。",
+ "anchor": "I attempted to accompany them, and proceeded a short distance from the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 211,
+  "total_tokens": 303,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "行动—衰竭",
+  "短距离",
+  "他们"
+ ]
+}

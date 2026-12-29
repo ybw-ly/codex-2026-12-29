@@ -1,0 +1,61 @@
+{
+ "id": 495,
+ "text": "Saying this, he suddenly quitted me, fearful, perhaps, of any change in my sentiments. I saw him descend the mountain with greater speed than the flight of an eagle, and quickly lost among the undulations of the sea of ice.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "19",
+   223
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "eagle",
+  "saying",
+  "flight",
+  "sentiments"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   223
+  ]
+ ],
+ "center": [
+  86,
+  223
+ ],
+ "quote": " I saw him descend the mountain with greater speed than the flight of an eagle, and quickly lost among the undulations of the sea of ice.",
+ "contrast": "Saying this, he suddenly quitted me, fearful, perhaps, of any change in my sentiments.",
+ "previous": 0.4934140741825104,
+ "link": 304,
+ "similarity": 0.7414,
+ "note": "邻段对照。跨章 304，共词 speed, quickly, suddenly, among。",
+ "ask": "结合「eagle」，行动改变了谁的处境？",
+ "interpretation": "作者目击对方迅速下山，速度之快被比作鹰之飞翔，凸显其行动之急迫与决绝。此比喻强化了“恐惧改变我立场”的心理动机，暗示对方急于逃离现场。但原文未说明为何“鹰之飞行”被选作参照，亦未解释“下山速度”与“恐惧”的直接因果，读者仍需推测其象征意义或作者隐含的观察视角。",
+ "anchor": "I saw him descend the mountain with greater speed than the flight of a",
+ "offset": 87,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 164,
+  "total_tokens": 257,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "恐惧改变我立场",
+  "鹰之飞行",
+  "下山速度",
+  "恐惧"
+ ]
+}

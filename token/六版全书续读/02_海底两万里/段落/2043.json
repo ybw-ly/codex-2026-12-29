@@ -1,0 +1,92 @@
+{
+ "id": 2043,
+ "text": "We left the saloon. There was no one in the library. At the center staircase, by the berths of the ship’s crew, there was no one. I thought that Captain Nemo must be in the pilot’s cage. It was best to wait. We all returned to the saloon. For twenty minutes we remained thus, trying to hear the slightest noise which might be made on board the Nautilus, when Captain Nemo entered. He seemed not to see us; his face, generally so impassive, showed signs of uneasiness. He watched the compass silently, then the manometer; and going to the planisphere, placed his finger on the spot representing the southern seas. I would not interrupt him; but, some minutes later, when he turned toward me, I said, using one of his own expressions in the Torres Straits:",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "13",
+   754
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "representing",
+  "using",
+  "expressions",
+  "minutes"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   52
+  ],
+  [
+   52,
+   129
+  ],
+  [
+   129,
+   186
+  ],
+  [
+   186,
+   207
+  ],
+  [
+   207,
+   238
+  ],
+  [
+   238,
+   380
+  ],
+  [
+   380,
+   467
+  ],
+  [
+   467,
+   612
+  ],
+  [
+   612,
+   754
+  ]
+ ],
+ "center": [
+  238,
+  380
+ ],
+ "quote": " For twenty minutes we remained thus, trying to hear the slightest noise which might be made on board the Nautilus, when Captain Nemo entered.",
+ "contrast": " I would not interrupt him; but, some minutes later, when he turned toward me, I said, using one of his own expressions in the Torres Straits:",
+ "previous": 0.4371434152126312,
+ "link": 2217,
+ "similarity": 0.8645,
+ "note": "邻段对照，线索「but」。跨章 2217，共词 entered, toward, nemo, nautilus。",
+ "ask": "结合「representing」，行动改变了谁的处境？",
+ "interpretation": "我们静候二十分钟，试图捕捉潜艇上任何细微声响，这是对船长可能藏身位置的被动确认。此段强调“等待”与“监听”的并置，暗示众人对船长动向的焦虑与无能为力。船长随后出现且神情异常，强化了“等待”期间的紧张氛围。但原文未解释为何众人如此执着监听，也未说明船长为何选择此时现身。",
+ "anchor": "For twenty minutes we remained thus, trying to hear the slightest nois",
+ "offset": 239,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 289,
+  "total_tokens": 382,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "等待",
+  "监听",
+  "等待"
+ ]
+}

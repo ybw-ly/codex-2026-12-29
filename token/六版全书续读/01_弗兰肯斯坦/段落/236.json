@@ -1,0 +1,66 @@
+{
+ "id": 236,
+ "text": "He related that, the morning on which the murder of poor William had been discovered, Justine had been taken ill, and confined to her bed for several days. During this interval, one of the servants, happening to examine the apparel she had worn on the night of the murder, had discovered in her pocket the picture of my mother, which had been judged to be the temptation of the murderer. The servant instantly showed it to one of the others, who, without saying a word to any of the family, went to a magistrate; and, upon their deposition, Justine was apprehended. On being charged with the fact, the poor girl confirmed the suspicion in a great measure by her extreme confusion of manner.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "42",
+   690
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "murder",
+  "apparel",
+  "discovered",
+  "examine"
+ ],
+ "spans": [
+  [
+   0,
+   155
+  ],
+  [
+   155,
+   387
+  ],
+  [
+   387,
+   565
+  ],
+  [
+   565,
+   690
+  ]
+ ],
+ "center": [
+  0,
+  155
+ ],
+ "quote": "He related that, the morning on which the murder of poor William had been discovered, Justine had been taken ill, and confined to her bed for several days.",
+ "contrast": " On being charged with the fact, the poor girl confirmed the suspicion in a great measure by her extreme confusion of manner.",
+ "previous": 0.664703905582428,
+ "link": 253,
+ "similarity": 0.7847,
+ "note": "延续上段。跨章 253，共词 murder, poor, picture, related。",
+ "ask": "结合「murder」，行动改变了谁的处境？",
+ "interpretation": "他叙述道，威廉遇害的次日清晨，朱婷因病卧床数日。期间一名仆人偶然检查她案发当晚所穿衣物，于口袋发现一幅母亲画像——被认定为凶手的诱因。仆人未通报家人，直接向官吏告发，最终朱婷被捕。此短语点明事件起始时间与核心人物状态，为后续证据链与误判埋下伏笔。但画像如何成为“诱因”、为何无人质疑其真实性，原文未解。",
+ "anchor": "He related that, the morning on which the murder of poor William had b",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 259,
+  "total_tokens": 373,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "诱因"
+ ]
+}

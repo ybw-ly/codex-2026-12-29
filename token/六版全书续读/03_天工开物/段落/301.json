@@ -1,0 +1,49 @@
+{
+ "id": 301,
+ "text": "附：鐵錢",
+ "chapter": "錢",
+ "source": [
+  [
+   "OEBPS/6272271799654352539_25273-0-1.txt.html",
+   "id00301",
+   4
+  ]
+ ],
+ "heading": false,
+ "role": "史料事例",
+ "alternative": "材料结构",
+ "terms": [
+  "鐵錢"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ]
+ ],
+ "center": [
+  0,
+  4
+ ],
+ "quote": "附：鐵錢",
+ "contrast": "",
+ "previous": 0.6356770992279053,
+ "link": 455,
+ "similarity": 0.6566,
+ "note": "邻段对照。跨章 455，向量相近，未命中共词。",
+ "ask": "结合「鐵錢」，记载来自亲历还是转述？",
+ "interpretation": "该短语“附：鐵錢”为文档附录标题，表明下文将补充说明铁钱相关细节。铁钱是宋代及以后流通的金属货币，常因铜钱短缺而被采用，其材质、重量、铸造机构等常需附录说明。此标题暗示正文未详述铁钱，需通过附录补充。但原文未说明附录内容具体为何，亦未交代铁钱在文中的作用或与正文的关联，此为未解决之问题。",
+ "anchor": "附：鐵錢",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 109,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

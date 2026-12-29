@@ -1,0 +1,88 @@
+{
+ "id": 651,
+ "text": "“You have travelled; you have spent several years of your life at Ingolstadt; and I confess to you, my friend, that when I saw you last autumn so unhappy, flying to solitude, from the society of every creature, I could not help supposing that you might regret our connection, and believe yourself bound in honour to fulfil the wishes of your parents although they opposed themselves to your inclinations. But this is false reasoning. I confess to you, my friend, that I love you, and that in my airy dreams of futurity you have been my constant friend and companion. But it is your happiness I desire as well as my own when I declare to you that our marriage would render me eternally miserable unless it were the dictate of your own free choice. Even now I weep to think that, borne down as you are by the cruellest misfortunes, you may stifle, by the word honour, all hope of that love and happiness which would alone restore you to yourself. I, who have so disinterested an affection for you, may increase your miseries tenfold by being an obstacle to your wishes. Ah! Victor, be assured that your cousin and playmate has too sincere a love for you not to be made miserable by this supposition. Be happy, my friend; and if you obey me in this one request, remain satisfied that nothing on earth will have the power to interrupt my tranquillity.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "16",
+   1347
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "wishes",
+  "confess",
+  "honour",
+  "friend"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   404
+  ],
+  [
+   404,
+   433
+  ],
+  [
+   433,
+   566
+  ],
+  [
+   566,
+   746
+  ],
+  [
+   746,
+   944
+  ],
+  [
+   944,
+   1067
+  ],
+  [
+   1067,
+   1071
+  ],
+  [
+   1071,
+   1197
+  ],
+  [
+   1197,
+   1347
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“You have travelled; you have spent several years of your life at Ingolstadt; and I confess to you, my friend, that when I saw you last autumn so unhappy, flying to solitude, from the society of every creature, I could not help supposing that yo",
+ "contrast": "u might regret our connection, and believe yourself bound in honour to fulfil the wishes of your parents although they opposed themselves to your inclinations.",
+ "previous": 0.6899620890617371,
+ "link": 506,
+ "similarity": 0.7975,
+ "note": "延续上段，线索「although」。跨章 506，共词 honour, dictate, happiness, tranquillity。",
+ "ask": "结合「wishes」，答复改变了先前哪项要求？",
+ "interpretation": "这段文字中，“You have travelled; you have spent several years of your life at Ingolstadt”是叙述者对弗兰肯斯坦的回顾，强调其经历的广度与时间长度，暗示其成熟与独立。此句为后续情感诉求铺垫——因长期分离与成长，叙述者对弗兰肯斯坦的依恋更显深刻。但未明确说明旅行或居住是否影响了弗兰肯斯坦对婚姻的态度，也未解释为何“Ingolstadt”这一地点具有特殊情感意义，这仍是原文未解答的细节。",
+ "anchor": "“You have travelled; you have spent several years of your life at Ingo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 408,
+  "total_tokens": 528,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

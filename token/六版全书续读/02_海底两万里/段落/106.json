@@ -1,0 +1,71 @@
+{
+ "id": 106,
+ "text": "I have said that Captain Farragut had carefully provided his ship with every apparatus for catching the gigantic cetacean. No whaler had ever been better armed. We possessed every known engine, from the harpoon thrown by the hand to the barbed arrows of the blunderbuss, and the explosive balls of the duck-gun. On the forecastle lay the perfection of a breech-loading gun, very thick at the breech, and very narrow in the bore, the model of which had been in the Exhibition of 1867. This precious weapon of American origin could throw with ease a conical projectile of nine pounds to a mean distance of ten miles.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "8",
+   614
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "breech",
+  "explosive",
+  "model",
+  "projectile"
+ ],
+ "spans": [
+  [
+   0,
+   122
+  ],
+  [
+   122,
+   160
+  ],
+  [
+   160,
+   311
+  ],
+  [
+   311,
+   483
+  ],
+  [
+   483,
+   614
+  ]
+ ],
+ "center": [
+  0,
+  122
+ ],
+ "quote": "I have said that Captain Farragut had carefully provided his ship with every apparatus for catching the gigantic cetacean.",
+ "contrast": " This precious weapon of American origin could throw with ease a conical projectile of nine pounds to a mean distance of ten miles.",
+ "previous": 0.5127522945404053,
+ "link": 143,
+ "similarity": 0.6818,
+ "note": "邻段对照。跨章 143，共词 catching, farragut, american。",
+ "ask": "结合「breech」，观察者看不到什么？",
+ "interpretation": "该句引出后文对“法拉格特船长为捕鲸船配备齐全装备”的具体描述，强调其装备之完备超越以往捕鲸船。后文列举从手工投掷鱼叉到爆炸弹丸等各类武器，尤其突出1867年世博会展出的美制后膛枪，其射程达十英里。此句为后文提供逻辑前提，即“装备齐全”是事实基础。未解决的问题：为何法拉格特船长如此重视装备？是否因目标鲸鱼体型特殊？",
+ "anchor": "I have said that Captain Farragut had carefully provided his ship with",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 251,
+  "total_tokens": 371,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "法拉格特船长为捕鲸船配备齐全装备",
+  "装备齐全"
+ ]
+}

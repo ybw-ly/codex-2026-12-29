@@ -1,0 +1,52 @@
+{
+ "id": 863,
+ "text": "They were the instructions of the naval minister to Commander La Perouse, annotated in the margin in Louis XVI’s handwriting.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "56",
+   125
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "naval",
+  "louis",
+  "instructions",
+  "minister"
+ ],
+ "spans": [
+  [
+   0,
+   125
+  ]
+ ],
+ "center": [
+  0,
+  125
+ ],
+ "quote": "They were the instructions of the naval minister to Commander La Perouse, annotated in the margin in Louis XVI’s handwriting.",
+ "contrast": "",
+ "previous": 0.4338018596172333,
+ "link": 1142,
+ "similarity": 0.5649,
+ "note": "邻段对照。跨章 1142，向量相近，未命中共词。",
+ "ask": "结合「naval」，答复改变了先前哪项要求？",
+ "interpretation": "这些指令是海军大臣发给拉佩鲁兹指挥官的，由路易十六亲笔批注于边栏。该短语明确指出文件的发件人与收件人，强调其官方性与皇权介入。批注位置暗示路易十六对航行任务有直接关注。但未说明批注内容是否影响指令执行，也未交代拉佩鲁兹是否遵从，此为原文未解决之关键问题。",
+ "anchor": "They were the instructions of the naval minister to Commander La Perou",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 137,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

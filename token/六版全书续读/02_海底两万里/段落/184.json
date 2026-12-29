@@ -1,0 +1,52 @@
+{
+ "id": 184,
+ "text": "The steam was shut off, and the Abraham Lincoln, beating to port, described a semicircle.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "9",
+   89
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "semicircle",
+  "described",
+  "beating",
+  "shut"
+ ],
+ "spans": [
+  [
+   0,
+   89
+  ]
+ ],
+ "center": [
+  0,
+  89
+ ],
+ "quote": "The steam was shut off, and the Abraham Lincoln, beating to port, described a semicircle.",
+ "contrast": "",
+ "previous": 0.5477091073989868,
+ "link": 87,
+ "similarity": 0.6993,
+ "note": "邻段对照。跨章 87，共词 abraham, lincoln。",
+ "ask": "结合「semicircle」，转变之前的必要条件是什么？",
+ "interpretation": "蒸汽被切断后，亚伯拉罕·林肯号舰船转向港口，划出半圆轨迹。此处“beating to port”指舰船在逆风条件下通过交替调整航向靠近港口，与“steam was shut off”形成因果：动力中断后，仅靠风力调整航向。未说明为何此时切断蒸汽，亦未交代风向是否有利，此为原文未解之谜。",
+ "anchor": "The steam was shut off, and the Abraham Lincoln, beating to port, desc",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 137,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

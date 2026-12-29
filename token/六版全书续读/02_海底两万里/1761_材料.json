@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1761",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 32 章 · 1761 I felt lightened",
+     "e": "For myself, I was not particularly sorry. I felt lightened of the load which had oppressed me, and was able to return with some degree of calmness to my accustomed work.",
+     "loc": "第 32 章 · 1761 · 先定位原文再独立生成",
+     "n": "作者因卸下心理重负而感到轻松，这种“轻快感”直接源于此前长期承受的精神压力。他能“平静回归日常事务”，说明情绪状态已从压抑转向稳定。但原文未说明“卸下重负”的具体原因，也未解释“平静回归”是否真正持久，这构成一个未解决的疑问：他是否仅暂时缓解，还是彻底摆脱了困扰？",
+     "role": "原文",
+     "match": "I felt lightened of the load which had oppressed me, and was able to r",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　轻快感 / 平静回归日常事务 / 卸下重负 / 平静回归"
+    },
+    {
+     "t": "第 32 章 · 1762 That night, abou",
+     "e": "That night, about eleven o’clock, I received a most unexpected visit from Captain Nemo. He asked me very graciously if I felt fatigued from my watch of the preceding night. I answered in the negative.",
+     "loc": "第 32 章 · 1762 · 先定位原文再独立生成",
+     "n": "当晚十一点左右，我意外收到尼莫船长的来访，这一时间点暗示事件突发且非计划内。船长主动关心我前夜值班是否疲惫，体现其礼貌与掌控欲。此细节与后文“graciously”形成对比——表面礼节下藏有压迫感。未解问题：为何尼莫选择深夜造访？是否与潜艇行动或内部矛盾有关？",
+     "role": "原文",
+     "match": "That night, about eleven o’clock, I received a most unexpected visit f",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1763 Aronnax, I propo",
+     "e": "“Then, M. Aronnax, I propose a curious excursion.”",
+     "loc": "第 32 章 · 1763 · 先定位原文再独立生成",
+     "n": "尼摩船长提议一次奇特的探险，暗示即将展开的行动非同寻常。此语由尼摩船长说出，表明他主导并策划此行，而“curious”一词强调事件的未知性与冒险性。Aronnax作为被动接受者，其反应未详，但此提议已预示后续情节的转折。未解决的问题：为何此行被称“curious”，其具体目标或风险未明。",
+     "role": "原文",
+     "match": "Aronnax, I propose a curious excursion.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1764 “Propose, captai",
+     "e": "“Propose, captain.”",
+     "loc": "第 32 章 · 1764 · 先定位原文再独立生成",
+     "n": "“Propose, captain.”是命令式短语，直译为“提议，船长”，暗示说话者要求船长提出方案或决策。该短语在语境中可能用于紧急或权威场合，体现下属对上级的直接指令。其“propose”一词强调行动导向，而“captain”则赋予权威性。未说明提议内容或情境，故无法判断是否为战术、策略或日常指令。原文未解释“提议”具体指什么，也未说明为何此时需船长提出。",
+     "role": "原文",
+     "match": "“Propose, captain.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　提议，船长 / propose / 提议"
+    },
+    {
+     "t": "第 32 章 · 1765 “You have hither",
+     "e": "“You have hitherto only visited the submarine depths by daylight, under the brightness of the sun. Would it suit you to see them in the darkness of the night?”",
+     "loc": "第 32 章 · 1765 · 先定位原文再独立生成",
+     "n": "该句明示读者此前仅在日光下潜入深海，暗示其经验受限于视觉条件。短语“by daylight”与“under the brightness of the sun”形成重复强调，凸显当前认知的局限性。此设定为后文“夜间潜游”的对比铺垫，暗示未知环境将挑战既有认知。但原文未说明为何夜间潜行对读者而言是“新体验”，也未解释其潜在风险或技术可行性。",
+     "role": "原文",
+     "match": "“You have hitherto only visited the submarine depths by daylight, unde",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　夜间潜游 / 新体验"
+    },
+    {
+     "t": "第 32 章 · 1766 “Most willingly.",
+     "e": "“Most willingly.”",
+     "loc": "第 32 章 · 1766 · 先定位原文再独立生成",
+     "n": "“Most willingly.” 表示最大程度的自愿与积极态度，常用于回应请求或承诺，暗示说话者毫无勉强地接受或执行某事。此处语境中，它强化了说话者对某项行动的主动参与，可能与前文的请求或提议形成呼应。但原文未说明该语句具体回应何事，亦未交代其背后动机或语境压力，因此无法判断其“最”是否具夸张或真实程度。",
+     "role": "原文",
+     "match": "“Most willingly.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1767 “I warn you, the",
+     "e": "“I warn you, the way will be tiring. We shall have far to walk, and must climb a mountain. The roads are not well kept.”",
+     "loc": "第 32 章 · 1767 · 先定位原文再独立生成",
+     "n": "作者明确警告听众旅途将耗体力，强调路程遥远且需登山，暗示道路状况差。此短语为后续具体描述（远路、爬山、道路不修）的总起，具有预告与警示功能。未解决的问题：为何作者选择在此处发出警告？是否因听众未充分准备？或另有隐情？",
+     "role": "原文",
+     "match": "“I warn you, the way will be tiring.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1768 “What you say, c",
+     "e": "“What you say, captain, only heightens my curiosity; I am ready to follow you.”",
+     "loc": "第 32 章 · 1768 · 先定位原文再独立生成",
+     "n": "此句表明说话者对“船长”的言论产生更强兴趣，非否定而是强化动机。\"only heightens my curiosity\" 明示其认知状态未变，但态度更积极；\"I am ready to follow you\" 则明示行动意愿。两者构成因果链：言论激发好奇，好奇促成追随。未解决的问题是：为何仅此言就足以激发如此强烈反应？是否隐含先前对话或情境未被提及？",
+     "role": "原文",
+     "match": "“What you say, captain, only heightens my curiosity; I am ready to fol",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船长"
+    },
+    {
+     "t": "第 32 章 · 1769 “Come, then, sir",
+     "e": "“Come, then, sir, we will put on our diving-dresses:”",
+     "loc": "第 32 章 · 1769 · 先定位原文再独立生成",
+     "n": "这句话是角色发出的行动指令，明确要求对方穿戴潜水服，暗示即将进行水下活动。语气带点命令感，但“sir”一词又保留礼貌，体现角色间关系的微妙。短语中的“come, then”推动情节进入下一阶段，与后文潜水准备形成因果。未解决的问题：为何此时突然决定潜水？是否有外部触发事件？",
+     "role": "原文",
+     "match": "“Come, then, sir, we will put on our diving-dresses:”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　come, then"
+    },
+    {
+     "t": "第 32 章 · 1770 Captain Nemo had",
+     "e": "Arrived at the robing-room, I saw that neither of my companions nor any of the ship’s crew were to follow us on this excursion. Captain Nemo had not even proposed my taking with me either Ned or Conseil.",
+     "loc": "第 32 章 · 1770 · 先定位原文再独立生成",
+     "n": "此句表明尼莫船长在此次探险中未主动提议带上助手尼德或康塞尔，暗示他刻意排除外人参与，强化其行动的私密性与自主性。该短语与前文“同伴与船员均不随行”形成递进，凸显尼莫的独断。但原文未说明尼莫为何如此安排，也未解释他是否预料到同伴会跟随，此为未解之点。",
+     "role": "原文",
+     "match": "Captain Nemo had not even proposed my taking with me either Ned or Con",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　同伴与船员均不随行"
+    },
+    {
+     "t": "第 32 章 · 1771 In a few moments",
+     "e": "In a few moments we had put on our diving-dresses; they placed on our backs the reservoirs, abundantly filled with air, but no electric lamps were prepared. I called the captain’s attention to the fact.",
+     "loc": "第 32 章 · 1771 · 先定位原文再独立生成",
+     "n": "我们迅速穿好潜水服，工作人员随即在背上固定装满空气的气瓶，但未准备电灯。此句明示动作顺序与装备配置，暗示潜水前未做照明准备，可能影响水下作业。未解决的问题是：为何未备电灯？是否因任务性质或设备限制？",
+     "role": "原文",
+     "match": "In a few moments we had put on our diving-dresses; they placed on our ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1772 “They will be us",
+     "e": "“They will be useless,” he replied.",
+     "loc": "第 32 章 · 1772 · 先定位原文再独立生成",
+     "n": "该句为直接引语，表明说话者对某事物持否定评价，认为其无用。从语境看，此回应可能针对前文提及的计划、工具或人，暗示其无法达成预期目标。短语“they will be useless”与“he replied”构成完整陈述，强调说话者的判断力与态度。但原文未说明“they”具体指代何物，亦未交代其为何被判定无用，此为未解决之具体问题。",
+     "role": "原文",
+     "match": "“They will be useless,” he replied.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　they will be useless / they"
+    },
+    {
+     "t": "第 32 章 · 1773 I thought I had ",
+     "e": "I thought I had not heard aright, but I could not repeat my observation, for the captain’s head had already disappeared in its metal case. I finished harnessing myself, I felt them put an iron-pointed stick into my hand, and some minutes later, after going through the usual form, we set foot on the bottom of the Atlantic, at a depth of 150 fathoms. Midnight was near. The waters were profoundly dark, but Captain Nemo pointed out in the distance a reddish spot, a sort of large light shining brilliantly, about two miles from the Nautilus. What this fire might be, what could feed it, why and how it lit up the liquid mass, I could not say. In any case, it did light our way, vaguely, it is true, but I soon accustomed myself to the peculiar darkness, and I understood, under such circumstances, the uselessness of the Ruhmkorff apparatus.",
+     "loc": "第 32 章 · 1773 · 先定位原文再独立生成",
+     "n": "作者起初怀疑自己听错了，但无法复述所见，暗示其观察异常且令人难以置信。这与后文“船长头已隐入金属箱”形成因果——作者因震惊而失语，无法准确描述。该短语强调观察的突兀性，与“150英寻深海”“午夜”“红光”等细节共同构建神秘氛围。未解问题：为何作者“无法重复观察”，是因心理冲击，还是设备或环境干扰？",
+     "role": "原文",
+     "match": "I thought I had not heard aright, but I could not repeat my observatio",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船长头已隐入金属箱 / 150英寻深海 / 午夜 / 红光 / 无法重复观察"
+    },
+    {
+     "t": "第 32 章 · 1774 As we advanced, ",
+     "e": "As we advanced, I heard a kind of pattering above my head. The noise redoubling, sometimes producing a continual shower, I soon understood the cause. It was rain falling violently, and crisping the surface of the waves. Instinctively the thought flashed across my mind that I should be wet through! By the water! In the midst of the water! I could not help laughing at the odd idea. But indeed, in the thick diving-dress, the liquid element is no longer felt, and one only seems to be in an atmosphere somewhat denser than the terrestrial atmosphere. Nothing more.",
+     "loc": "第 32 章 · 1774 · 先定位原文再独立生成",
+     "n": "随着前行，头顶传来类似细碎敲击声，此声随距离拉近而增强，最终化为持续雨点。作者由此推断是暴雨击打水面，激起波纹。该短语为段落起始，以听觉现象引出后续认知，暗示环境异常（水下却闻雨声），为后文“不觉湿身”埋下反差伏笔。未解问题：为何雨声在水下仍可清晰听见？是否因水体密度或声波传播特性所致？",
+     "role": "原文",
+     "match": "As we advanced, I heard a kind of pattering above my head.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不觉湿身"
+    },
+    {
+     "t": "第 32 章 · 1775 I caught a glimp",
+     "e": "After half an hour’s walk the soil became stony. Medusæ, microscopic crustacea, and pennatules lit it slightly with their phosphorescent gleam. I caught a glimpse of pieces of stone covered with millions of zoöphytes and masses of seaweed. My feet often slipped upon this viscous carpet of seaweed, and without my iron-tipped stick I should have fallen more than once. In turning round I could still see the whitish lantern of the Nautilus beginning to pale in the distance.",
+     "loc": "第 32 章 · 1775 · 先定位原文再独立生成",
+     "n": "我瞥见石块上覆盖着数以百万计的软体生物，这揭示了海底环境的生物丰度与生态复杂性。这些生物附着在岩石表面，与前文提到的磷光生物、海藻共同构成黏滑的海底地毯，暗示该区域生物群落密集且具附着性。但原文未说明这些软体生物是否对航行构成威胁，亦未解释其为何密集分布于石块而非其他基质上，这一生态分布模式尚无解释。",
+     "role": "原文",
+     "match": "I caught a glimpse of pieces of stone covered with millions of zoöphyt",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1776 The presence of ",
+     "e": "But the rosy light which guided us increased and lit up the horizon. The presence of this fire under water puzzled me in the highest degree. Was it some electric effulgence? Was I going toward a natural phenomenon as yet unknown to the savants of the earth? Or even (for this thought crossed my brain) had the hand of man aught to do with this conflagration? Had he fanned this flame? Was I to meet in these depths companions and friends of Captain Nemo whom he was going to visit, and who, like him, led this strange existence? Should I find down there a whole colony of exiles, who, weary of the miseries of this earth, had sought and found independence in the deep ocean? All these foolish and unreasonable ideas pursued me. And in this condition of mind, overexcited by the succession of wonders continually passing before my eyes, I should not have been surprised to meet at the bottom of the sea one of those submarine towns of which Captain Nemo dreamed.",
+     "loc": "第 32 章 · 1776 · 先定位原文再独立生成",
+     "n": "水下火光令我极度困惑，因它违背常识，引发我对其成因的多重猜想：电光、未知自然现象，或人类所为。这些推测与后文对海底文明的想象形成递进，暗示作者正从现象推导可能性。但原文未明确火光是否真实存在，亦未解释其物理机制，仅停留在主观困惑层面，未解决“为何水下能有火”的科学矛盾。",
+     "role": "原文",
+     "match": "The presence of this fire under water puzzled me in the highest degree",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何水下能有火"
+    },
+    {
+     "t": "第 32 章 · 1777 The white glimme",
+     "e": "Our road grew lighter and lighter. The white glimmer came in rays from the summit of a mountain of about 800 feet high. But what I saw was simply a reflection, developed by the clearness of the waters. The source of this inexplicable light was a fire on the opposite side of the mountain.",
+     "loc": "第 32 章 · 1777 · 先定位原文再独立生成",
+     "n": "白光以射线状从约八百英尺高的山峰顶端射出，实为水面反射所致，光源实则位于山另一侧的火堆。此描述强调视觉错觉：山巅无光源，光源自火堆经水面反射形成。未解问题：为何反射光在山巅呈现“射线状”，而非均匀扩散？",
+     "role": "原文",
+     "match": "The white glimmer came in rays from the summit of a mountain of about ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　射线状"
+    },
+    {
+     "t": "第 32 章 · 1778 In the midst of ",
+     "e": "In the midst of this stony maze, furrowing the bottom of the Atlantic, Captain Nemo advanced without hesitation. He knew this dreary road. Doubtless he had often traveled over it, and could not lose himself. I followed him with unshaken confidence. He seemed to me like a genie of the sea; and, as he walked before me, I could not help admiring his stature, which was outlined in black on the luminous horizon.",
+     "loc": "第 32 章 · 1778 · 先定位原文再独立生成",
+     "n": "“在这一片布满岩石的迷宫中，犁开大西洋底部”描绘了尼摩船长在海底地形复杂区域前行的场景。短语“stony maze”强调地形险峻、路径曲折，“furrowing”暗示船长操控潜艇如犁地般稳定穿行，体现其对环境的掌控力。此句与后文“他熟悉此路”形成因果：地形虽险，因熟悉而无惧。未解问题：为何“犁开”一词被用于描述潜艇移动？是否隐喻其动作的持续性或破坏性？",
+     "role": "原文",
+     "match": "In the midst of this stony maze, furrowing the bottom of the Atlantic,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在这一片布满岩石的迷宫中，犁开大西洋底部 / 他熟悉此路 / 犁开"
+    },
+    {
+     "t": "第 32 章 · 1779 It was one in th",
+     "e": "It was one in the morning when we arrived at the first slopes of the mountain; but to gain access to them we must venture through the difficult paths of a vast copse.",
+     "loc": "第 32 章 · 1779 · 先定位原文再独立生成",
+     "n": "凌晨一点我们抵达山脚斜坡，但为进入此处，必须穿越一片广袤林区的艰险小径。时间点与地点形成对比：虽已至山腰，却仍需跋涉林间，暗示路径复杂且耗时。林区的“vast”与“difficult paths”强化了挑战性。未说明为何选择此时出发，也未交代林中具体危险，是原文未解之谜。",
+     "role": "原文",
+     "match": "It was one in the morning when we arrived at the first slopes of the m",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1780 Yes; a copse of ",
+     "e": "Yes; a copse of dead trees, without leaves, without sap, trees petrified by the action of the water, and here and there overtopped by gigantic pines. It was like a coal pit, still standing, holding by the roots to the broken soil, and whose branches, like fine black paper cuttings, showed distinctly on the watery ceiling. Picture to yourself a forest in the Hartz, hanging on to the sides of the mountain, but a forest swallowed up. The paths were encumbered with seaweed and fucus, between which groveled a whole world of crustacea. I went along, climbing the rocks, striding over extended trunks, breaking the sea bind-weed which hung from one tree to the other, and frightening the fishes, which flew from branch to branch. Pressing onward, I felt no fatigue. I followed my guide, who was never tired. What a spectacle! How can I express it? How paint the aspect of those woods and rocks in this medium—their under parts dark and wild, the upper colored with red tints, by that light which the reflecting powers of the waters doubled? We climbed rocks, which fell directly after with gigantic bounds, and the low growling of an avalanche. To right and left ran long, dark galleries, where sight was lost. Here opened vast glades which the hand of man seemed to have worked; and I sometimes asked myself if some inhabitant of these submarine regions would not suddenly appear to me.",
+     "loc": "第 32 章 · 1780 · 先定位原文再独立生成",
+     "n": "这段文字以“yes”开头，确认前文所述景象的真实性，随即描绘一片被水作用“石化”的枯树群，无叶无汁，如被水封存的遗骸。这些树被巨杉遮蔽，悬于水下岩壁，枝干如黑纸剪影映于水面。作者通过“石化”一词强调树木因水体长期作用而失去生命特征，与“无叶无汁”形成因果关联，暗示自然侵蚀或地质变迁。但未解释“石化”具体机制，亦未说明为何仅部分树木受影响，此为原文未解之谜。",
+     "role": "原文",
+     "match": "Yes; a copse of dead trees, without leaves, without sap, trees petrifi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes / 石化 / 石化 / 无叶无汁 / 石化"
+    },
+    {
+     "t": "第 32 章 · 1781 A false step wou",
+     "e": "But Captain Nemo was still mounting. I could not stay behind. I followed boldly. My stick gave me good help. A false step would have been dangerous on the narrow passes sloping down to the sides of the gulfs; but I walked with firm step, without feeling any giddiness. Now I jumped a crevice the depth of which would have made me hesitate had it been among the glaciers on the land; now I ventured on the unsteady trunk of a tree, thrown across from one abyss to the other, without looking under my feet, having only eyes to admire the wild sights of this region.",
+     "loc": "第 32 章 · 1781 · 先定位原文再独立生成",
+     "n": "该短语强调地形险峻：狭窄陡坡处稍有不慎即危及安全。作者用“false step”暗示动作需精准，而“dangerous”点明后果严重。后文“without feeling any giddiness”与之形成对比，凸显其心理镇定。但原文未解释为何作者在如此危险处仍“boldly followed”，也未说明“my stick gave me good help”如何具体支撑其行动，这构成未解细节。",
+     "role": "原文",
+     "match": "A false step would have been dangerous on the narrow passes sloping do",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　boldly followed / my stick gave me good help"
+    },
+    {
+     "t": "第 32 章 · 1782 There, monumenta",
+     "e": "There, monumental rocks, leaning on their regularly cut bases, seemed to defy all laws of equilibrium. From between their stony knees, trees sprang, like a jet under heavy pressure, and upheld others which upheld them. Natural towers, large scarps, cut perpendicularly, like a “curtain,” inclined at an angle which the laws of gravitation could never have tolerated in terrestrial regions.",
+     "loc": "第 32 章 · 1782 · 先定位原文再独立生成",
+     "n": "该短语描述巨石以规整切割的基座倾斜支撑，视觉上违背重力平衡。其“leaning”暗示结构非自然稳定，而“regularly cut bases”表明人为加工痕迹，暗示工程干预。与后文“defy all laws of equilibrium”呼应，强化人工改造的违和感。未解问题：为何这些基座切割如此规整？是否为特定文化或技术产物？",
+     "role": "原文",
+     "match": "There, monumental rocks, leaning on their regularly cut bases, seemed ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1783 Two hours after ",
+     "e": "Two hours after quitting the Nautilus, we had crossed the line of trees, and a hundred feet above our heads rose the top of the mountain, which cast a shadow on the brilliant irradiation of the opposite slope. Some petrified shrubs ran fantastically here and there. Fishes got up under our feet like birds in the long grass. The massive rocks were rent with impenetrable fractures, deep grottoes, and unfathomable holes, at the bottom of which formidable creatures might be heard moving. My blood curdled when I saw enormous antennae blocking my road, or some frightful claw closing with a noise in the shadow of some cavity. Millions of luminous spots shone brightly in the midst of the darkness. They were the eyes of giant crustacea crouched in their holes; giant lobsters setting them selves up like halberdiers, and moving their claws with the clicking sound of pinchers; titanic crabs, pointed like a gun on its carriage; and frightful-looking poulps, interweaving their tentacles like a living nest of serpents.",
+     "loc": "第 32 章 · 1783 · 先定位原文再独立生成",
+     "n": "离开鹦鹉螺号两小时后，我们已越过树林边缘，此时山峰高耸于头顶，投下阴影覆盖对岸的明亮斜坡。此句确立了时间与空间坐标：两小时的行进已脱离森林，进入山地环境，为后文“巨蟹、章鱼”等生物的出现提供地理铺垫。明示时间与地形转换，暗示环境剧变。未解决的问题：为何两小时后才“越过树林”，是否暗示行进速度缓慢或路径曲折？",
+     "role": "原文",
+     "match": "Two hours after quitting the Nautilus, we had crossed the line of tree",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　巨蟹、章鱼 / 越过树林"
+    },
+    {
+     "t": "第 32 章 · 1784 We had now arriv",
+     "e": "We had now arrived on the first platform, where other surprises awaited me. Before us lay some picturesque ruins which betrayed the hand of man and not that of the Creator. There were vast heaps of stone, among which might be traced the vague and shadowy forms of castles and temples clothed with a world of blossoming zoöphytes, and over which, instead of ivy, seaweed and fucus threw a thick vegetable mantle. But what was this portion of the globe which had been swallowed by cataclysms? Who had placed those rocks and stones like cromlechs of prehistoric times? Where was I? Whither had Captain Nemo’s fancy hurried me?",
+     "loc": "第 32 章 · 1784 · 先定位原文再独立生成",
+     "n": "我们抵达第一平台，此处有新奇景象。前有被人造痕迹破坏的遗迹，巨石堆中隐约可见城堡与庙宇轮廓，被藻类覆盖，非自然生长。此地曾遭灾难吞噬，巨石排列如史前巨石阵，引发对位置与目的的疑问。短语“arrived on the first platform”是转折点，引出后续探索与困惑。未解问题：为何此处设平台？平台与“被吞噬之地”有何关联？",
+     "role": "原文",
+     "match": "We had now arrived on the first platform, where other surprises awaite",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被吞噬之地"
+    },
+    {
+     "t": "第 32 章 · 1785 I would fain hav",
+     "e": "I would fain have asked him; not being able to, I stopped him—I seized his arm. But shaking his head, and pointing to the highest point of the mountain, he seemed to say:",
+     "loc": "第 32 章 · 1785 · 先定位原文再独立生成",
+     "n": "作者原欲询问对方，却因无法开口而主动拦截并抓住其手臂，动作带有急切与强迫意味。此行为与对方随后指向山顶的沉默回应形成张力，暗示作者意图未被理解或被拒绝。此处“seized”显示作者情绪的失控或决断，但未说明为何如此行动，也未解释对方为何拒绝交流，是明示动作，但动机与后果未解。",
+     "role": "原文",
+     "match": "I would fain have asked him; not being able to, I stopped him—I seized",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1786 “Come, come alon",
+     "e": "“Come, come along; come higher!”",
+     "loc": "第 32 章 · 1786 · 先定位原文再独立生成",
+     "n": "该短语为重复呼喊，通过“come”一词的递进式叠加，强化催促与引导的语气，暗示向上移动或提升状态。其中“come along”具日常劝导意味，“come higher”则明确指向空间或程度上的上升。三者并列构成递进式指令，体现动作的层级性。但原文未说明呼喊对象是谁，也未交代为何需“更高”，其动机与语境仍存疑。",
+     "role": "原文",
+     "match": "“Come, come along; come higher!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　更高"
+    },
+    {
+     "t": "第 32 章 · 1787 I followed, and ",
+     "e": "I followed, and in a few minutes I had climbed to the top, which for a circle of ten yards commanded the whole mass of rock.",
+     "loc": "第 32 章 · 1787 · 先定位原文再独立生成",
+     "n": "“我跟随，几分钟内便攀至顶端，此处十码范围可俯瞰整片岩体”——“which for a”引导的非限定性定语从句，说明“顶端”具备俯瞰视野的地理优势，强调其位置带来的视觉掌控力。该短语与“十码范围”“整片岩体”构成空间关系，暗示地形高度与视野范围的关联。未解决的问题：为何作者强调“十码”而非更精确距离？是否暗示其观察目的或测量工具？",
+     "role": "原文",
+     "match": "I followed, and in a few minutes I had climbed to the top, which for a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我跟随，几分钟内便攀至顶端，此处十码范围可俯瞰整片岩体 / 顶端 / 十码范围 / 整片岩体 / 十码"
+    },
+    {
+     "t": "第 32 章 · 1788 The mountain did",
+     "e": "I looked down the side we had just climbed. The mountain did not rise more than seven or eight hundred feet above the level of the plain; but on the opposite side it commanded from twice that height the depths of this part of the Atlantic. My eyes ranged far over a large space lit by a violent fulguration. In fact, the mountain was a volcano.",
+     "loc": "第 32 章 · 1788 · 先定位原文再独立生成",
+     "n": "该句明示山体相对平原高度仅七到八百英尺，暗示其外观平缓，与后文“对面侧却俯瞰两倍高度的海渊”形成对比，凸显火山地貌的不对称性。此高度数据为判断火山规模提供基准，但未解释为何仅此一侧陡峭，亦未说明火山活动如何导致地形差异，属原文未解之谜。",
+     "role": "原文",
+     "match": "The mountain did not rise more than seven or eight hundred feet above ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　对面侧却俯瞰两倍高度的海渊"
+    },
+    {
+     "t": "第 32 章 · 1789 At fifty feet ab",
+     "e": "At fifty feet above the peak, in the midst of a rain of stones and scoriæ, a large crater was vomiting forth torrents of lava which fell in a cascade of fire into the bosom of the liquid mass. Thus situated, this volcano lit the lower plain like an immense torch, even to the extreme limits of the horizon. I said that the submarine crater threw up lava, but no flames. Flames require the oxygen of the air to feed upon, and cannot be developed underwater; but streams of lava, having in themselves the principles of their incandescence, can attain a white heat, fight vigorously against the liquid element, and turn it to vapor by contact.",
+     "loc": "第 32 章 · 1789 · 先定位原文再独立生成",
+     "n": "该段落描述火山口位于峰顶五十英尺高处，正被石块与火山渣雨包围，同时喷发熔岩瀑布落入液态熔岩池。此位置使火山如巨大火炬照亮平原至地平线尽头。短语“at fifty feet above the peak”明确标示高度，与“rain of stones and scoriae”形成空间对比——喷发物从高处倾泻，而熔岩则自高处坠入下方液态熔岩，构成视觉与物理上的双重冲击。未解问题：为何“雨”状喷发物未被提及是否受风或重力影响？",
+     "role": "原文",
+     "match": "At fifty feet above the peak, in the midst of a rain of stones and sco",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　at fifty feet above the peak / rain of stones and scoriae"
+    },
+    {
+     "t": "第 32 章 · 1790 Rapid currents b",
+     "e": "Rapid currents bearing all these gases in diffusion, and torrents of lava, slid to the bottom of the mountain like an eruption of Vesuvius on another Terra del Greco.",
+     "loc": "第 32 章 · 1790 · 先定位原文再独立生成",
+     "n": "该短语描述火山喷发时气体与熔岩流的动态：气流携带着扩散的气体，熔岩如洪流般滑落山底，类比维苏威火山在“另一个希腊土地”上的爆发。其中“rapid currents”与“torrents of lava”并列，强调运动速度与规模，而“in diffusion”暗示气体非集中喷发，而是弥散状态。未解问题：为何作者用“Terra del Greco”这一特定地理隐喻，而非更通用的“意大利”或“地中海”？",
+     "role": "原文",
+     "match": "Rapid currents bearing all these gases in diffusion, and torrents of l",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　另一个希腊土地 / rapid currents / 意大利 / 地中海"
+    },
+    {
+     "t": "第 32 章 · 1791 Further on again",
+     "e": "There indeed, under my eyes, ruined, destroyed, lay a town—its roofs open to the sky, its temples fallen, its arches dislocated, its columns lying on the ground, from which one could still recognize the massive character of Tuscan architecture. Further on, some remains of a gigantic aqueduct; here the high base of an Acropolis, with the floating outline of a Parthenon; there traces of a quay, as if an ancient port had formerly abutted on the borders of the ocean, and disappeared with its merchant vessels and its war galleys. Further on again, long lines of sunken walls and broad deserted streets—a perfect Pompeii escaped beneath the waters. Such was the sight that Captain Nemo brought before my eyes.",
+     "loc": "第 32 章 · 1791 · 先定位原文再独立生成",
+     "n": "该短语描述在前文遗迹之后，更远处可见沉没的墙体与宽阔空旷的街道，暗示城市被水淹没后仍保留完整结构，如庞贝般静止。此句与前文“aqueduct”“Acropolis”并列，强化遗址规模与历史纵深。但原文未解释为何这些街道“空旷”——是否因无人居住，抑或因水压导致结构坍塌？此点未明示，属推测性问题。",
+     "role": "原文",
+     "match": "Further on again, long lines of sunken walls and broad deserted street",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　空旷"
+    },
+    {
+     "t": "第 32 章 · 1792 Where was I?",
+     "e": "Where was I? Where was I? I must know at any cost. I tried to speak, but Captain Nemo stopped me by a gesture, and picking up a piece of chalk stone advanced to a rock of black basalt, and traced the one word,",
+     "loc": "第 32 章 · 1792 · 先定位原文再独立生成",
+     "n": "“Where was I?” 是角色在意识中断后试图找回自身位置的内心追问，体现其对空间与记忆的焦虑。该短语与后文他被尼莫船长阻止说话、被迫在玄武岩上书写“Where was I?”形成动作与心理的呼应，暗示他正试图通过书写确认坐标或身份。但原文未说明“Where was I?”具体指代何地，也未解释为何书写能解决此问题，留下空间与意图的悬而未决。",
+     "role": "原文",
+     "match": "Where was I?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 32 章 · 1793 ATLANTIS",
+     "e": "ATLANTIS",
+     "loc": "第 32 章 · 1793 · 先定位原文再独立生成",
+     "n": "ATLANTIS在文中作为专有名词出现，指代传说中的失落文明，常与神秘学或考古假设相关。该词未被解释为真实存在的地理实体，而是作为象征性概念使用，暗示未知或未被证实的历史。其出现与上下文中的“未解之谜”“考古争议”等词形成语义关联。但原文未说明该词是否用于学术讨论或文学隐喻，亦未澄清其来源或当前研究状态。",
+     "role": "原文",
+     "match": "ATLANTIS",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未解之谜 / 考古争议"
+    },
+    {
+     "t": "第 32 章 · 1794 Atlantis, the an",
+     "e": "What a light shot through my mind! Atlantis, the ancient Meropis of Theopompus, the Atlantis of Plato, that continent denied by Origen, Jamblichus, D‘Anville, Malte-Brun, and Humboldt, who placed its disappearance among the legendary tales admitted by Posidonius, Pliny, Ammianus Marcellinus, Tertullian, Engel, Buffon, and D’Avezac. I had it there now before my eyes, bearing upon it the unexceptionable testimony of its catastrophe. The region thus ingulfed was beyond Europe, Asia, and Lybia, beyond the columns of Hercules, where those powerful people, the Atlantides, lived, against whom the first wars of ancient Greece were waged.",
+     "loc": "第 32 章 · 1794 · 先定位原文再独立生成",
+     "n": "该段落明确指出“Atlantis”这一名称在不同古文献中被多次提及，如Theopompus所称的“Meropis”与Plato笔下的“Atlantis”，暗示其历史渊源可追溯至多个古代作者。作者将这些名称视为同一地理实体的不同表述，强调其被多位学者（如Origen、Humboldt等）否定或边缘化，但作者却主张其存在并具灾难性沉没的实证。未解决的问题是：为何这些作者虽提及该地，却普遍将其视为传说，而作者却能从“无可争议的证词”中重建其存在？",
+     "role": "原文",
+     "match": "Atlantis, the ancient Meropis of Theopompus, the Atlantis of Plato, th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无可争议的证词"
+    },
+    {
+     "t": "第 32 章 · 1795 Thus, led by the",
+     "e": "Thus, led by the strangest destiny, I was treading underfoot the mountains of this continent, touching with my hand those ruins a thousand generations old, and contemporary with the geological epochs. I was walking on the very spot where the contemporaries of the first man had walked.",
+     "loc": "第 32 章 · 1795 · 先定位原文再独立生成",
+     "n": "作者以“Thus, led by the strangest destiny”开篇，强调自身行动的非理性与宿命感，暗示其穿越山峦并非出于计划，而是被某种神秘力量牵引。此短语与“treading underfoot the mountains”形成因果关系：命运引导下，他实际踏足大地，与地质年代并存。明示其行为具有时空穿越感，但未解释“最奇怪的命运”具体指什么，亦未说明为何“命运”会如此安排。",
+     "role": "原文",
+     "match": "Thus, led by the strangest destiny, I was treading underfoot the mount",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最奇怪的命运 / 命运"
+    },
+    {
+     "t": "第 32 章 · 1796 While I was tryi",
+     "e": "While I was trying to fix in my mind every detail of this grand landscape Captain Nemo remained motionless, as if petrified in mute ecstasy, leaning on a mossy stone. Was he dreaming of those generations long since disappeared? Was he asking them the secret of human destiny? Was it here this strange man came to steep himself in historical recollections and live again this ancient life—he who wanted no modern one? What would I not have given to know his thoughts, to share them, to understand them! We remained for an hour at this place, contemplating the vast plain under the brightness of the lava, which was sometimes wonderfully intense. Rapid tremblings ran along the mountain caused by internal bubblings, deep noises distinctly transmitted through the liquid medium were echoed with majestic grandeur. At this moment the moon appeared through the mass of waters and threw her pale rays on the buried continent. It was but a gleam, but what an indescribable effect! The captain rose, cast one last look on the immense plain, and then bade me follow him.",
+     "loc": "第 32 章 · 1796 · 先定位原文再独立生成",
+     "n": "作者正专注凝视眼前壮丽的景观，试图将每一处细节刻入脑海，此时尼莫船长却静止不动，仿佛被震撼得石化。这一描写强调作者的主观沉浸与船长的沉默对比，暗示船长正被场景触发深层情感或回忆。船长的“凝固”与作者的“记录”形成张力，暗示他可能正经历超越视觉的体验。但作者未说明船长为何如此反应，也未解释他是否真的“梦见”过去，这仍是未解之谜。",
+     "role": "原文",
+     "match": "While I was trying to fix in my mind every detail of this grand landsc",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　凝固 / 记录 / 梦见"
+    },
+    {
+     "t": "第 32 章 · 1797 We descended the",
+     "e": "We descended the mountain rapidly, and the mineral forest once passed, I saw the lantern of the Nautilus shining like a star. The captain walked straight to it, and we got on board as the first rays of light whitened the surface of the ocean.",
+     "loc": "第 32 章 · 1797 · 先定位原文再独立生成",
+     "n": "我们迅速下山，刚经过那片矿物森林，便看见鹦鹉螺号的灯光如星辰般闪耀。此句明示“下山”与“经过森林”为连续动作，暗示场景转换之快，为后文登船埋下视觉伏笔。但未说明为何“矿物森林”会突然消失或被忽略，也未解释灯光为何在下山途中突然出现，这构成原文未解的空间逻辑断层。",
+     "role": "原文",
+     "match": "We descended the mountain rapidly, and the mineral forest once passed,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　下山 / 经过森林 / 矿物森林"
+    },
+    {
+     "t": "第 33 章 · 1800 The instruments ",
+     "e": "THE NEXT DAY, THE 20th of February, I awoke very late; the fatigues of the previous night had prolonged my sleep until eleven o’clock. I dressed quickly and hastened to find the course the Nautilus was taking. The instruments showed it to be still toward the south, with a speed of twenty miles an hour and a depth of fifty fathoms.",
+     "loc": "第 33 章 · 1800 · 先定位原文再独立生成",
+     "n": "该句明示“仪器显示潜艇仍向南航行，航速二十节，水深五十英寻”，说明作者通过观测设备确认了航行方向与速度，体现科学记录的严谨性。此数据与前文“睡至十一点”形成时间与状态的对比，暗示航行持续且稳定。未解决的问题：为何作者未提及水深变化或方向调整，是否因设备无异常？",
+     "role": "原文",
+     "match": "The instruments showed it to be still toward the south, with a speed o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　仪器显示潜艇仍向南航行，航速二十节，水深五十英寻 / 睡至十一点"
+    },
+    {
+     "t": "第 33 章 · 1801 rency rendered i",
+     "e": "The species of fishes here did not differ much from those already noticed. There were rays of giant size, five yards long and endowed with great muscular strength, which enabled them to shoot above the waves; sharks of many kinds, among others a glaucus fifteen feet long, with triangular sharp teeth, and whose transparency rendered it almost invisible in the water; brown sagræ; humantins, prism-shaped and clad with a tuberculous hide; sturgeons, resembling their congeners of the Mediterranean; trumpet syngnathes a foot and a half long, furnished with grayish bladders, without teeth or tongue, and as supple as snakes.",
+     "loc": "第 33 章 · 1801 · 先定位原文再独立生成",
+     "n": "该段描述了多种鱼类，其中“transparency rendered it almost invisible in the water”指蓝鲨因透明性在水中几乎隐形，与前文“glaucus fifteen feet long”形成对比，强调其视觉隐蔽性。后文“brown sagræ”和“humantins”为并列物种，前者为褐色鱼，后者具棱形体与粗糙皮质，与前文鲨鱼的形态差异形成对比。原文未解释为何这些鱼种在该海域集中出现，亦未说明其生态功能或与人类活动的关系。",
+     "role": "原文",
+     "match": "rency rendered it almost invisible in the water; brown sagræ; humantin",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1802 Among bony fish ",
+     "e": "Among bony fish Conseil noticed some blackish makairas about three yards long, armed at the upper jaw with a piercing sword; other bright-colored creatures, known in the time of Aristotle by the name of the sea-dragon, which are dangerous to capture on account of the spikes on their back; also some coryphænes with brown backs marked with little blue stripes and surrounded with a gold border; some beautiful dorades, and swordfish four-and-twenty feet long, swimming in troops, fierce animals, but rather herbivorous than carnivorous.",
+     "loc": "第 33 章 · 1802 · 先定位原文再独立生成",
+     "n": "Conseil在观察骨鱼类时，注意到一些黑色的“makaira”，长约三码，上颌带有穿刺状剑形结构。此短语明确指出观察对象的种类、颜色、尺寸与关键形态特征，为后续描述其他鱼类提供对比参照。未说明这些makaira是否具攻击性或生态习性，也未解释为何“bony fish”下仅列举此物种，是原文未解决的细节问题。",
+     "role": "原文",
+     "match": "Among bony fish Conseil noticed some blackish makairas about three yar",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1803 I thought that a",
+     "e": "About four o’clock the soil, generally composed of a thick mud mixed with petrified wood, changed by degrees, and it became more stony and seemed strewn with conglomerate and pieces of basalt, with a sprinkling of lava and sulphurous obsidian. I thought that a mountainous region was succeeding the long plains, and accordingly, after a few evolutions of the Nautilus, I saw the southerly horizon blocked by a high wall which seemed to close all exit. Its summit evidently passed the level of the ocean. It must be a continent, or at least an island—one of the Canaries, or of the Cape Verde Islands. The bearings not being yet taken, perhaps designedly, I was ignorant of our exact position. In any case, such a wall seemed to me to mark the limits of that Atlantis of which we had in reality passed over only the smallest part.",
+     "loc": "第 33 章 · 1803 · 先定位原文再独立生成",
+     "n": "我推断前方地形由平原过渡为山地，这一判断基于土壤成分渐变——从含石化木的黏土转为砾岩、玄武岩及硫磺黑曜石，暗示地势抬升。此认知引导我调整航向，最终发现南侧地平线被高墙阻隔，推测为大陆或岛屿。该短语是后续地理判断的直接前提，但未说明为何仅凭土壤变化即可断定地形转折，亦未解释为何高墙即代表“亚特兰蒂斯”的边界，其地理关联性仍存疑。",
+     "role": "原文",
+     "match": "I thought that a mountainous region was succeeding the long plains, an",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　亚特兰蒂斯"
+    },
+    {
+     "t": "第 33 章 · 1804 It told me that ",
+     "e": "Much longer should I have remained at the window, admiring the beauties of sea and sky, but the panels closed. At this moment the Nautilus arrived at the side of this high perpendicular wall. What it would do I could not guess. I returned to my room; it no longer moved. I laid myself down with the full intention of waking after a few hours’ sleep, but it was eight o’clock the next day when I entered the saloon. I looked at the manometer. It told me that the Nautilus was floating on the surface of the ocean. Besides, I heard steps on the platform. I went to the panel. It was open; but instead of broad daylight, as I expected, I was surrounded by profound darkness. Where were we? Was I mistaken? Was it still night? No; not a star was shining, and night has not that utter darkness.",
+     "loc": "第 33 章 · 1804 · 先定位原文再独立生成",
+     "n": "该句明示“压强计显示鹦鹉螺号正浮于海面”，是作者通过仪器读数确认位置的客观依据。此前他因舱门关闭、环境突变而困惑，此句提供关键数据支撑其判断。但原文未解释为何压强计读数与视觉所见（黑暗）矛盾，也未说明鹦鹉螺号如何从深海突然升至海面，这构成未解的技术逻辑问题。",
+     "role": "原文",
+     "match": "It told me that the Nautilus was floating on the surface of the ocean.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　压强计显示鹦鹉螺号正浮于海面"
+    },
+    {
+     "t": "第 33 章 · 1805 I knew not what ",
+     "e": "I knew not what to think, when a voice near me said:",
+     "loc": "第 33 章 · 1805 · 先定位原文再独立生成",
+     "n": "这句话表明说话者正处在一个认知混乱或震惊的状态，因突然听到附近传来的声音而不知如何反应。短语“knew not what to think”强调其心理上的不确定与被动，暗示该声音具有冲击力或意外性。此句为场景铺垫，未说明声音内容或来源，故无法判断其意图或后果。未解决的问题：该声音为何出现？是否预示后续情节？",
+     "role": "原文",
+     "match": "I knew not what to think, when a voice near me said:",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1806 “Is that you, pr",
+     "e": "“Is that you, professor?”",
+     "loc": "第 33 章 · 1806 · 先定位原文再独立生成",
+     "n": "这句话是直接引语，用于确认对方身份，带有试探或惊讶语气。说话者通过称呼“教授”来暗示对方是熟人，但用“Is that you”结构表达不确定，可能因距离、声音或情境导致身份存疑。该短语与上下文中的身份认知和社交情境相关，但原文未说明说话者为何不确定，也未交代教授是否回应或后续互动，因此身份确认的动机与结果仍存疑。",
+     "role": "原文",
+     "match": "“Is that you, professor?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　教授"
+    },
+    {
+     "t": "第 33 章 · 1807 Captain,” I answ",
+     "e": "“Ah! Captain,” I answered, “where are we?”",
+     "loc": "第 33 章 · 1807 · 先定位原文再独立生成",
+     "n": "说话者以“Captain”称呼对方，表明对方身份具有权威性，而“where are we?”则显示其对当前处境的困惑或寻求定位。此句结构简洁，通过直接提问建立互动，暗示说话者可能刚经历某种突变或转移。未说明为何突然问及位置，也未解释“Captain”为何在此语境中被如此称呼，这引发一个未解答的问题：说话者与对方的关系及当前情境的性质是什么？",
+     "role": "原文",
+     "match": "Captain,” I answered, “where are we?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1808 “Underground, si",
+     "e": "“Underground, sir.”",
+     "loc": "第 33 章 · 1808 · 先定位原文再独立生成",
+     "n": "“Underground, sir.” 是一名工作人员对上级的明确指令或报告，表明某人或某物位于地下空间，可能涉及地铁、隧道或地下设施。该短语结构简洁，语气恭敬，暗示场景中存在等级关系与紧急性。其“sir”表明对话对象为男性上级，而“underground”则限定空间位置。未说明具体情境，如是否为紧急疏散、调度指令或日常通报，尚需结合上下文判断。",
+     "role": "原文",
+     "match": "“Underground, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　underground"
+    },
+    {
+     "t": "第 33 章 · 1809 “And the Nautilu",
+     "e": "“Underground!” I exclaimed. “And the Nautilus floating still?”",
+     "loc": "第 33 章 · 1809 · 先定位原文再独立生成",
+     "n": "这句话是说话者在确认潜艇“鹦鹉螺号”是否仍在水下漂浮，暗示其状态异常或令人惊讶。短语“floating still”强调“仍”在漂浮，与前文“Underground!”形成对比，暗示潜艇本应沉没或静止，却仍在移动。此句未解释为何说话者如此惊讶，也未说明“鹦鹉螺号”是否真的在水下，仅呈现观察者的反应。",
+     "role": "原文",
+     "match": "“And the Nautilus floating still?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 鹦鹉螺号"
+    },
+    {
+     "t": "第 33 章 · 1810 “It always float",
+     "e": "“It always floats.”",
+     "loc": "第 33 章 · 1810 · 先定位原文再独立生成",
+     "n": "“它总是浮着”是观察者对某物持续漂浮状态的陈述，暗示该物在液体中稳定不沉，可能因密度或结构设计所致。此短语强调“总是”，表明无例外，暗示物理或行为规律。但未说明“它”为何物、在何种液体、是否受外力影响，也未解释浮力机制。原文未解决“为何总是浮”的根本原因。",
+     "role": "原文",
+     "match": "“It always floats.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　它总是浮着 / 总是 / 为何总是浮"
+    },
+    {
+     "t": "第 33 章 · 1811 “But I do not un",
+     "e": "“But I do not understand.”",
+     "loc": "第 33 章 · 1811 · 先定位原文再独立生成",
+     "n": "该短语为角色直接表达认知障碍，表明其对当前情境或对话内容缺乏理解。它常作为转折或质疑的起点，暗示前文信息未被接收或解释不清。其后常接解释性内容，但原文未提供后续，故无法判断该短语是否引发后续行动或澄清。未明示该角色是否主动寻求理解，亦未说明其理解障碍的具体原因。",
+     "role": "原文",
+     "match": "“But I do not understand.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1812 “Wait a few minu",
+     "e": "“Wait a few minutes, our lantern will be lit, and if you like light places, you will be satisfied.”",
+     "loc": "第 33 章 · 1812 · 先定位原文再独立生成",
+     "n": "该句明示等待几分钟后灯笼将点亮，暗示环境将变亮，适合喜欢明亮场所者。短语“light places”与“lantern will be lit”直接关联，预设灯笼是光源，其点亮将改变空间照明。但原文未说明灯笼何时实际点亮、是否确有“light places”之偏好者，亦未解释为何“等几分钟”是必要条件，这些细节未被证实或解释。",
+     "role": "原文",
+     "match": "“Wait a few minutes, our lantern will be lit, and if you like light pl",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　等几分钟"
+    },
+    {
+     "t": "第 33 章 · 1813 The darkness was",
+     "e": "I stood on the platform and waited. The darkness was so complete that I could not even see Captain Nemo; but looking to the zenith, exactly above my head, I seemed to catch an undecided gleam, a kind of twilight filling a circular hole. At this instant the lantern was lit, and its vividness dispelled the faint light. I closed my dazzled eyes for an instant, and then looked again. The Nautilus was stationary, floating near a mountain which formed a sort of quay. The lake then supporting it was a lake imprisoned by a circle of walls, measuring two miles in diameter and six in circumference. Its level (the manometer showed) could only be the same as the outside level, for there must necessarily be a communication between the lake and the sea. The high partitions, leaning forward on their base, grew into a vaulted roof bearing the shape of an immense funnel turned upside down, the height being about five or six hundred yards. At the summit was a circular orifice, by which I had caught the slight gleam of light, evidently daylight.",
+     "loc": "第 33 章 · 1813 · 先定位原文再独立生成",
+     "n": "黑暗程度极高，连船长尼摩都看不见，说明环境极度幽闭，视觉受限。此句与后文“我抬头看见微光”形成对比，暗示光源来自上方的圆形开口，而非人工照明。该细节为后续揭示“鹦鹉螺号”悬浮于封闭湖面、与外界海水连通埋下伏笔。但原文未解释为何黑暗中仍能“看见微光”，未说明该光是否为自然光或反射光。",
+     "role": "原文",
+     "match": "The darkness was so complete that I could not even see Captain Nemo; b",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我抬头看见微光 / 鹦鹉螺号 / 看见微光"
+    },
+    {
+     "t": "第 33 章 · 1814 “Where are we?”",
+     "e": "“Where are we?” I asked.",
+     "loc": "第 33 章 · 1814 · 先定位原文再独立生成",
+     "n": "“Where are we?” 是一个直接的定位性提问，表明说话者对当前所处空间或情境缺乏明确认知，可能处于陌生或突发情境中。该短语触发了对话的起点，暗示后续将围绕位置、环境或身份展开。其简洁性强化了紧迫感，但未说明提问者为何感到困惑，也未交代环境特征，因此无法判断是物理位置、心理状态还是叙事转折的起点。",
+     "role": "原文",
+     "match": "“Where are we?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1815 “In the very hea",
+     "e": "“In the very heart of an extinct volcano, the interior of which has been invaded by the sea, after some great convulsion of the earth. While you were sleeping, professor, the Nautilus penetrated to this lagoon by a natural canal, which opens about ten yards beneath the surface of the ocean. This is its harbor of refuge, a sure, commodious, and mysterious one, sheltered from all gales. Show me, if you can, on the coasts of any of your continents or islands, a road which can give such perfect refuge from all storms.”",
+     "loc": "第 33 章 · 1815 · 先定位原文再独立生成",
+     "n": "该短语描述“已灭火山的内部”，强调其地理特殊性：火山已停止活动，其空腔被海水入侵，形成独特水下避风港。此结构与后文“自然运河”“十码深”“无风避难所”直接关联，凸显其天然防护优势。原文未解决的问题是：为何该火山未被现代地质活动重新激活，或其内部结构如何长期保持稳定以容纳潜艇通行。",
+     "role": "原文",
+     "match": "“In the very heart of an extinct volcano, the interior of which has be",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　已灭火山的内部 / 自然运河 / 十码深 / 无风避难所"
+    },
+    {
+     "t": "第 33 章 · 1816 “Certainly,” I r",
+     "e": "“Certainly,” I replied, “you are in safety here, Captain Nemo. Who could reach you in the heart of a volcano? But did I not see an opening at its summit?”",
+     "loc": "第 33 章 · 1816 · 先定位原文再独立生成",
+     "n": "我明确回应了尼摩船长，确认他身处安全之地，此语是基于我观察到的火山内部环境。我强调“安全”，暗示火山内部无外敌可及，但随即转折质疑火山口是否真无威胁。该句明示我对当前处境的判断，却未解释为何火山口可能构成风险，也未说明我如何评估“安全”的标准。原文未解决：我如何确信火山内部无外敌？",
+     "role": "原文",
+     "match": "“Certainly,” I replied, “you are in safety here, Captain Nemo.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　安全 / 安全"
+    },
+    {
+     "t": "第 33 章 · 1817 “Yes; its crater",
+     "e": "“Yes; its crater, formerly filled with lava, vapor, and flames, and which now gives entrance to the life-giving air we breathe.”",
+     "loc": "第 33 章 · 1817 · 先定位原文再独立生成",
+     "n": "该短语描述火山口曾被熔岩、蒸汽与火焰填满，如今却成为生命之气的入口。此对比强调自然力量的转化：毁灭性物质被转化为维持生命的要素。\"formerly\"与\"now\"构成时间对照，凸显地质变迁。但原文未解释“生命之气”如何从火山口进入，亦未说明其化学机制或是否持续。",
+     "role": "原文",
+     "match": "“Yes; its crater, formerly filled with lava, vapor, and flames, and wh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　生命之气"
+    },
+    {
+     "t": "第 33 章 · 1818 “But what is thi",
+     "e": "“But what is this volcanic mountain?”",
+     "loc": "第 33 章 · 1818 · 先定位原文再独立生成",
+     "n": "该句以设问形式引出对一座火山山体的识别与讨论，暗示观察者或叙述者正面对一个具体地理实体，意图引发后续解释或描述。短语“volcanic mountain”明确指代地质特征，而“But what is this”则表明当前语境中该山体尚未被充分定义或认知，需后续补充说明。未解决的问题是：为何此山体被特别强调？是否因异常形态或历史事件？",
+     "role": "原文",
+     "match": "“But what is this volcanic mountain?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1819 “It belongs to o",
+     "e": "“It belongs to one of the numerous islands with which this sea is strewn—to vessels a simple sand-bank-to us an immense cavern. Chance led me to discover it, and chance led me well.”",
+     "loc": "第 33 章 · 1819 · 先定位原文再独立生成",
+     "n": "该短语表明此地属于海中众多岛屿之一，但作者强调其实际形态与“岛屿”概念不符——对船只而言是沙洲，对作者而言却是巨大洞穴。此表述通过对比“岛屿”与“沙洲”的认知差异，凸显自然地貌的欺骗性。作者未解释为何“众多岛屿”中唯独此地被如此描述，也未说明“沙洲”如何转化为“洞穴”视觉效果，这一矛盾尚未解决。",
+     "role": "原文",
+     "match": "“It belongs to one of the numerous islands with which this sea is stre",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　岛屿 / 岛屿 / 沙洲 / 众多岛屿 / 沙洲 / 洞穴"
+    },
+    {
+     "t": "第 33 章 · 1820 “But of what use",
+     "e": "“But of what use is this refuge, captain? The Nautilus wants no port.”",
+     "loc": "第 33 章 · 1820 · 先定位原文再独立生成",
+     "n": "这句话是乘客对船长的质问，意在质疑“避难所”对潜艇“鹦鹉螺号”而言是否必要。其语境暗示该处所本为人类船只的停泊点，但潜艇无需港口，凸显其自主性与非传统航行特性。短语“refuge”与“Nautilus wants no port”形成对比，强调潜艇的独立性。未解决的问题：为何乘客仍坚持此地为“避难所”，是否隐含对人类文明的某种依赖？",
+     "role": "原文",
+     "match": "“But of what use is this refuge, captain?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　避难所 / 鹦鹉螺号 / 避难所"
+    },
+    {
+     "t": "第 33 章 · 1821 “No, sir; but it",
+     "e": "“No, sir; but it wants electricity to make it move, and the where-withal to make the electricity—sodium to feed the elements, coal from which to get the sodium, and a coal mine to supply the coal. And exactly on this spot the sea covers entire forests imbedded during the geological periods, now mineralized, and transformed into coal; for me they are an inexhaustible mine.”",
+     "loc": "第 33 章 · 1821 · 先定位原文再独立生成",
+     "n": "“where-withal”指制造电力所需的具体资源，如钠、煤及煤矿。作者强调，仅靠电力无法驱动机器，必须有完整供应链支撑。他指出，此处海底埋藏的古森林经地质作用已转化为煤，构成“取之不尽的矿藏”。明示其资源自给自足，但未说明如何从海底煤层高效开采，也未解释为何“地质时期”森林能直接转化为可用煤。",
+     "role": "原文",
+     "match": "“No, sir; but it wants electricity to make it move, and the where-with",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　取之不尽的矿藏 / 地质时期"
+    },
+    {
+     "t": "第 33 章 · 1822 “Your men follow",
+     "e": "“Your men follow the trade of miners here, then, captain?”",
+     "loc": "第 33 章 · 1822 · 先定位原文再独立生成",
+     "n": "这句话是提问者对对方手下职业的确认，暗示对方部下在此地从事采矿工作。通过“then”一词，提问者预设了前文已有相关暗示，如对方曾提及矿工或采矿活动。此句结构礼貌且带试探，可能用于核实或引出后续讨论。未明确说明提问者是否已知对方部下身份或采矿规模，亦未交代对方是否承认或反驳。",
+     "role": "原文",
+     "match": "“Your men follow the trade of miners here, then, captain?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1823 These mines exte",
+     "e": "“Exactly so. These mines extend under the waves like the mines of Newcastle. Here, in their diving-dresses, pickaxe and shovel in hand, my men extract the coal, which I do not even ask from the mines of the earth. When I burn this combustible for the manufacture of sodium, the smoke, escaping from the crater of the mountain, gives it the appearance of a still active volcano.”",
+     "loc": "第 33 章 · 1823 · 先定位原文再独立生成",
+     "n": "该短语明示煤矿位于水下，其结构与纽卡斯尔煤矿相似，暗示开采方式与陆地煤矿一致。作者通过类比强调水下煤层的可采性，同时暗示其规模与传统煤矿相当。但原文未说明为何选择纽卡斯尔作为参照，也未解释水下开采技术是否与陆地相同，这构成一个未解决的技术细节问题。",
+     "role": "原文",
+     "match": "These mines extend under the waves like the mines of Newcastle.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1824 “And we shall se",
+     "e": "“And we shall see your companions at work?”",
+     "loc": "第 33 章 · 1824 · 先定位原文再独立生成",
+     "n": "这句话是提问者对对方“同伴正在工作”的状态表示关注，带有观察或监督意味。其结构为疑问句，暗示说话者期待看到对方团队的实际运作，可能隐含对效率或合规性的审视。短语中的“companions”指代工作伙伴或下属，而“at work”强调当前状态。未明确说明提问者身份或目的，但可推测其与被问者存在某种监督或协作关系。原文未解释为何特别关注“同伴”而非“自己”，也未说明“工作”是否指特定任务。",
+     "role": "原文",
+     "match": "“And we shall see your companions at work?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　同伴正在工作 / 同伴 / 自己 / 工作"
+    },
+    {
+     "t": "第 33 章 · 1825 “No; not this ti",
+     "e": "“No; not this time at least; for I am in a hurry to continue our submarine tour of the earth. So I shall content myself with drawing from the reserve of sodium I already possess. The time for loading is one day only, and we continue our voyage. So if you wish to go over the cavern, and make the round of the lagoon, you must take advantage of to-day, M. Aronnax.”",
+     "loc": "第 33 章 · 1825 · 先定位原文再独立生成",
+     "n": "“不，这次至少不会。”这句话表明说话者（尼摩船长）拒绝当前请求，原因是他急于继续海底航行。他提到“储备的钠”和“仅有一天的装载时间”，说明时间紧迫，行动受限。此语暗示他已做好准备，但拒绝延宕。未解决的问题：为何他如此急切？是否与外部威胁或内部计划有关？",
+     "role": "原文",
+     "match": "“No; not this time at least; for I am in a hurry to continue our subma",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不，这次至少不会。 / 储备的钠 / 仅有一天的装载时间"
+    },
+    {
+     "t": "第 33 章 · 1826 I thanked the ca",
+     "e": "I thanked the captain, and went to look for my companions, who had not yet left their cabin. I invited them to follow me without saying where we were. They mounted the platform. Conseil, who was astonished at nothing, seemed to look upon it as quite natural that he should wake under a mountain, after having fallen asleep under the waves. But Ned Land thought of nothing but finding whether the cavern had any exit. After breakfast, about ten o’clock, we went down on to the mountain.",
+     "loc": "第 33 章 · 1826 · 先定位原文再独立生成",
+     "n": "作者感谢船长后，立即去寻找尚未离开舱房的同伴，暗示他已脱离船长控制，主动主导下一步行动。此句明示他与同伴关系紧密，且行动具有目的性。同伴未离舱房，说明他们尚处被动状态，未被统一调动。此细节与后文“未说明去向”形成张力，暗示作者有意隐藏目的地。未解决的问题是：为何作者选择此时感谢船长，而非在行动前？是否隐含对船长的某种妥协或感激？",
+     "role": "原文",
+     "match": "I thanked the captain, and went to look for my companions, who had not",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未说明去向"
+    },
+    {
+     "t": "第 33 章 · 1827 “Here we are, on",
+     "e": "“Here we are, once more on land,” said Conseil.",
+     "loc": "第 33 章 · 1827 · 先定位原文再独立生成",
+     "n": "Conseil的这句话表明他们刚刚结束一段水下旅程，重新踏上陆地，语气中带点重复的感慨，暗示此前曾多次经历类似场景。此语是场景转换的标志，连接前文的水下状态与后文的陆地活动。它未解释为何“再次”上岸，也未说明Conseil情绪的深层原因，仅明示位置变化，但未交代动机或后续行动。",
+     "role": "原文",
+     "match": "“Here we are, once more on land,” said Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　再次"
+    },
+    {
+     "t": "第 33 章 · 1828 “I do not call t",
+     "e": "“I do not call this land,” said the Canadian. “And besides, we are not on it, but beneath it.”",
+     "loc": "第 33 章 · 1828 · 先定位原文再独立生成",
+     "n": "加拿大人这句话明示他拒绝承认这片土地的归属权，暗示其立场与主流认知相悖。他强调“我们不在其上，而在其下”，将“在下”与“在上”形成空间对立，暗示主权或存在方式的差异。此短语与后文的“beneath it”构成语义闭环，但未解释“在下”具体指代什么——是地质层、法律地位，还是文化归属？原文未解决“在下”如何转化为主权主张。",
+     "role": "原文",
+     "match": "“I do not call this land,” said the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们不在其上，而在其下 / 在下 / 在上 / 在下 / 在下"
+    },
+    {
+     "t": "第 33 章 · 1829 Between the wall",
+     "e": "Between the walls of the mountain and the waters of the lake lay a sandy shore, which, at its greatest breadth, measured five hundred feet. On this soil one might easily make the tour of the lake. But the base of the high partitions was stony ground, with volcanic blocks and enormous pumice-stones lying in picturesque heaps. All these detached masses, covered with enamel, polished by the action of the subterraneous fires, shone resplendent by the light of our electric lantern. The mica-dust from the shore, rising under our feet, flew like a cloud of sparks. The bottom now rose sensibly, and we soon arrived at long circuitous slopes, or inclined planes, which took us higher by degrees; but we were obliged to walk carefully among these conglomerates, bound by no cement, the feet slipping on the glassy trachyte, composed of crystal, felspar, and quartz.",
+     "loc": "第 33 章 · 1829 · 先定位原文再独立生成",
+     "n": "这段文字描述了山壁与湖水之间夹着一片沙岸，宽度达五百英尺，足以让人步行环湖。该短语“Between the walls of the mountain and the waters of the lake”明示了地理空间关系，强调地形的夹层结构。它与后文“sandy shore”形成空间限定，暗示此岸为过渡地带。但未说明为何此处沙岸存在，亦未解释其地质成因或与火山地貌的关联，这是原文尚未解决的具体问题。",
+     "role": "原文",
+     "match": "Between the walls of the mountain and the waters of the lake lay a san",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1830 The volcanic nat",
+     "e": "The volcanic nature of this enormous excavation was confirmed on all sides, and I pointed it out to my companions.",
+     "loc": "第 33 章 · 1830 · 先定位原文再独立生成",
+     "n": "该短语表明，此巨大挖掘现场的“火山性质”在各方向均已得到证实，暗示其地貌特征与火山活动相关，如熔岩流或喷发痕迹。作者强调“on all sides”以强化证据的全面性，暗示无死角的地质验证。但原文未说明“火山性质”如何被确认——是通过样本、地形还是仪器？这一关键方法未被解释。",
+     "role": "原文",
+     "match": "The volcanic nature of this enormous excavation was confirmed on all s",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　火山性质 / 火山性质"
+    },
+    {
+     "t": "第 33 章 · 1831 “Picture to your",
+     "e": "“Picture to yourselves,” said I, “what this crater must have been when filled with boiling lava, and when the level of the incandescent liquid rose to the orifice of the mountain, as though melted on the top of a hot plate.”",
+     "loc": "第 33 章 · 1831 · 先定位原文再独立生成",
+     "n": "“Picture to yourselves”是作者引导读者想象的指令，旨在唤起视觉与感官体验。其后“what this crater must have been when”强调对过去状态的推测，结合“filled with boiling lava”和“level rose to the orifice”，构建出火山喷发时熔岩充盈、逼近出口的动态场景。该短语与后续细节形成因果关系：因熔岩上升至口部，故推断其曾具爆炸性。未解决的问题：作者如何确保读者能准确还原这一视觉？是否依赖共同经验？",
+     "role": "原文",
+     "match": "“Picture to yourselves,” said I, “what this crater must have been when",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　level rose to the orifice"
+    },
+    {
+     "t": "第 33 章 · 1832 “But, sir, will ",
+     "e": "“I can picture it perfectly,” said Conseil. “But, sir, will you tell me why the Great Architect has suspended operations, and how it is that the furnace is replaced by the quiet waters of the lake?”",
+     "loc": "第 33 章 · 1832 · 先定位原文再独立生成",
+     "n": "Conseil在观察到建筑停工、炉火被湖水取代后，直接向“先生”提出疑问，用“Great Architect”这一拟人化称谓，暗示他将自然或地质过程视为有意识的创造者。此句明示他对现象的困惑，但未说明“先生”是否回应或解释。问题在于：Conseil为何用“Great Architect”而非“自然”或“地质力量”？这是否暗示他已有某种预设认知？原文未解答其称谓背后的隐含立场。",
+     "role": "原文",
+     "match": "“But, sir, will you tell me why the Great Architect has suspended oper",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　先生 / 先生 / 自然 / 地质力量"
+    },
+    {
+     "t": "第 33 章 · 1833 “Most probably, ",
+     "e": "“Most probably, Conseil, because some convulsion beneath the ocean produced that very opening which has served as a passage for the Nautilus. Then the waters of the Atlantic rushed into the interior of the mountain. There must have been a terrible struggle between the two elements, a struggle which ended in the victory of Neptune. But many ages have run out since then, and the submerged volcano is now a peaceable grotto.”",
+     "loc": "第 33 章 · 1833 · 先定位原文再独立生成",
+     "n": "“Most probably, Conseil, because some convulsion beneath the ocean produced that very opening” 表示作者推测海底地震或火山活动导致了通道形成，这是对当前地质现象的因果解释。该短语与后文“Atlantic waters rushed in”直接关联，说明通道是水体涌入的直接原因。但原文未说明“convulsion”的具体类型或时间尺度，也未解释为何“most probably”而非“certainly”，这是未解决的细节问题。",
+     "role": "原文",
+     "match": "“Most probably, Conseil, because some convulsion beneath the ocean pro",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Atlantic waters rushed in / most probably / certainly"
+    },
+    {
+     "t": "第 33 章 · 1834 “Very well,” rep",
+     "e": "“Very well,” replied Ned Land; “I accept the explanation, sir; but, in our own interests, I regret that the opening of which you speak was not made above the level of the sea.”",
+     "loc": "第 33 章 · 1834 · 先定位原文再独立生成",
+     "n": "尼德·兰虽口头接受解释，但其真实态度隐含保留，他强调“为自身利益”而表达遗憾，暗示他对当前方案的不满。此句承接前文解释，构成转折，凸显其务实立场。然而，原文未说明他“自身利益”具体指什么，也未解释为何“海面以上开口”对他更重要，这使动机与逻辑链条尚不完整。",
+     "role": "原文",
+     "match": "“Very well,” replied Ned Land; “I accept the explanation, sir; but, in",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为自身利益 / 自身利益 / 海面以上开口"
+    },
+    {
+     "t": "第 33 章 · 1835 “But, friend Ned",
+     "e": "“But, friend Ned,” said Conseil, “if the passage had not been under the sea, the Nautilus could not have gone through it.”",
+     "loc": "第 33 章 · 1835 · 先定位原文再独立生成",
+     "n": "Conseil强调通道必须在海底，否则鹦鹉螺号无法通行，凸显其航行依赖水下路径。此句为假设性陈述，暗示通道的地理属性是航行前提。明示通道位置与船体结构适配性，但未解释为何海底路径唯一可行，亦未说明若通道在陆地是否可改造船体应对。",
+     "role": "原文",
+     "match": "“But, friend Ned,” said Conseil, “if the passage had not been under th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1836 But between the ",
+     "e": "We continued ascending. The steps became more and more perpendicular and narrow. Deep excavations, which we were obliged to cross, cut them here and there; sloping masses had to be turned. We slid upon our knees and crawled along. But Conseil’s dexterity and the Canadian’s strength surmounted all obstacles. At a height of about thirty-one feet, the nature of the ground changed without becoming more practicable. To the conglomerate and trachyte succeeded black basalt, the first dispread in layers full of bubbles, the latter forming regular prisms, placed like a colonnade supporting the spring of the immense vault, an admirable specimen of natural architecture. Between the blocks of basalt wound long streams of lava, long since grown cold, encrusted with bituminous rays; and in some places there were spread large carpets of sulphur. A more powerful light shone through the upper crater, shedding a vague glimmer over these volcanic depressions forever buried in the bosom of this extinguished mountain. But our upward march was soon stopped at a height of about two hundred and fifty feet by impassable obstacles. There was a complete vaulted arch overhanging us, and our ascent was changed to a circular walk. At the last change vegetable life began to struggle with the mineral. Some shrubs, and even some trees, grew from the fractures of the walls. I recognized some euphorbias, with the caustic sugar coming from them; heliotropes, quite incapable of justifying their name, sadly drooped their clusters of flowers, both their color and perfume half gone. Here and there some chrysanthemums grew timidly at the foot of an aloe with long sickly looking leaves. But between the streams of lava, I saw some little violets still slightly perfumed, and I admit that I smelt them with delight. Perfume is the soul of the flower, and sea-flowers, those splendid hydrophytes, have no soul.",
+     "loc": "第 33 章 · 1836 · 先定位原文再独立生成",
+     "n": "在熔岩流之间，作者发现几株仍带香气的小紫罗兰，这与前文描述的火山地貌形成鲜明对比：坚硬的黑色玄武岩、凝固的熔岩流与硫磺地毯构成荒芜环境，而紫罗兰的出现暗示生命在极端条件下仍顽强存在。作者强调“香气”是花之灵魂，暗示其珍贵性，但未解释为何紫罗兰能在此处存活——是否因微小裂缝提供养分？原文未解答这一生态适应机制。",
+     "role": "原文",
+     "match": "But between the streams of lava, I saw some little violets still sligh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　香气"
+    },
+    {
+     "t": "第 33 章 · 1837 We had arrived a",
+     "e": "We had arrived at the foot of some sturdy dragon trees, which had pushed aside the rocks with their strong roots, when Ned Land exclaimed:",
+     "loc": "第 33 章 · 1837 · 先定位原文再独立生成",
+     "n": "我们抵达了龙树根部，这些树根强劲到能推开岩石。此句明示环境险峻，龙树根系强大，暗示自然力量之盛。短语“push aside the rocks”与“sturdy”形成因果：根系坚固→推移巨石。未解问题：为何龙树根系如此发达？是否与地质或气候有关？原文未提。",
+     "role": "原文",
+     "match": "We had arrived at the foot of some sturdy dragon trees, which had push",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　push aside the rocks"
+    },
+    {
+     "t": "第 33 章 · 1838 sir, a hive!",
+     "e": "“Ah! sir, a hive! A hive!”",
+     "loc": "第 33 章 · 1838 · 先定位原文再独立生成",
+     "n": "“sir, a hive!”是仆人惊呼的明示性表达，表明他发现了一个蜂巢，且用“sir”尊称暗示对象是位绅士。此短语在上下文中具有即时性与戏剧性，强调发现的意外与重要性。“hive”作为核心词，直接关联蜂巢的物理存在，而“sir”则暗示社会层级或人物身份，但原文未说明该绅士是否与蜂巢有直接关联，也未解释为何仆人如此激动——这是未解决的具体问题。",
+     "role": "原文",
+     "match": "sir, a hive!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 33 章 · 1839 I replied with a",
+     "e": "“A hive!” I replied with a gesture of incredulity.",
+     "loc": "第 33 章 · 1839 · 先定位原文再独立生成",
+     "n": "“我 replied with a gesture of incredulity”表明说话者以表示难以置信的手势回应“a hive”这一说法，暗示其对当前情境或对方言论感到荒谬或震惊。该短语与“a hive”形成语义对比：前者是情绪反应，后者是具象化比喻，可能指蜂巢或喧闹场所。未解决的问题：说话者为何如此反应？是否因“hive”在语境中隐含负面含义？",
+     "role": "原文",
+     "match": "I replied with a gesture of incredulity.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我 replied with a gesture of incredulity / a hive / a hive"
+    },
+    {
+     "t": "第 33 章 · 1840 “Yes, a hive,” r",
+     "e": "“Yes, a hive,” repeated the Canadian, “and bees humming round it.”",
+     "loc": "第 33 章 · 1840 · 先定位原文再独立生成",
+     "n": "该句为加拿大人重复确认所见之物，明示其观察到蜂巢及周围嗡嗡作响的蜜蜂，强调视觉与听觉双重感知。重复结构暗示其确证意图，与前文对话形成呼应。但原文未说明此场景如何引发后续行动或情感反应，亦未解释“蜂巢”是否具象征意义，或为何“嗡嗡”声被特别强调。",
+     "role": "原文",
+     "match": "“Yes, a hive,” repeated the Canadian, “and bees humming round it.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　蜂巢 / 嗡嗡"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

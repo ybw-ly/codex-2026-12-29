@@ -1,0 +1,54 @@
+{
+ "id": 782,
+ "text": "The fishing ended, the provision of air renewed, I thought that the Nautilus was about to continue its submarine excursion, and was preparing to return to my room, when, without further preamble, the captain turned to me, saying:",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "7",
+   229
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "preamble",
+  "provision",
+  "renewed",
+  "continue"
+ ],
+ "spans": [
+  [
+   0,
+   229
+  ]
+ ],
+ "center": [
+  0,
+  229
+ ],
+ "quote": "The fishing ended, the provision of air renewed, I thought that the Nautilus was about to continue its submarine excursion, and was preparing to return to my room, when, without further preamble, the captain turned to me, saying:",
+ "contrast": "",
+ "previous": 0.5627665519714355,
+ "link": 1994,
+ "similarity": 0.7642,
+ "note": "邻段对照。跨章 1994，共词 nautilus。",
+ "ask": "结合「preamble」，转变之前的必要条件是什么？",
+ "interpretation": "捕鱼结束，空气补给完成，我原以为鹦鹉螺号将继续潜航，正准备回房，却见船长突然转向我。此处“the fishing ended, the provision of air renewed”是明示状态转折，暗示任务阶段性完成，为后续行动铺垫。但未说明船长为何此刻主动召见，其动机与当前状态的关联尚不明确。",
+ "anchor": "The fishing ended, the provision of air renewed, I thought that the Na",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 162,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the fishing ended, the provision of air renewed"
+ ]
+}

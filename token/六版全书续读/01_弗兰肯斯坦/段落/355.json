@@ -1,0 +1,74 @@
+{
+ "id": 355,
+ "text": "“The pleasant showers and genial warmth of spring greatly altered the aspect of the earth. Men, who before this change seemed to have been hid in caves, dispersed themselves, and were employed in various arts of cultivation. The birds sang in more cheerful notes, and the leaves began to bud forth on the trees. Happy, happy earth! fit habitation for gods, which, so short a time before, was bleak, damp, and unwholesome. My spirits were elevated by the enchanting appearance of nature; the past was blotted from my memory, the present was tranquil, and the future gilded by bright rays of hope and anticipations of joy.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "20",
+   621
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "genial",
+  "arts",
+  "unwholesome",
+  "earth"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   224
+  ],
+  [
+   224,
+   311
+  ],
+  [
+   311,
+   331
+  ],
+  [
+   331,
+   421
+  ],
+  [
+   421,
+   621
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "“The pleasant showers and genial warmth of spring greatly altered the aspect of the earth.",
+ "contrast": " My spirits were elevated by the enchanting appearance of nature; the past was blotted from my memory, the present was tranquil, and the future gilded by bright rays of hope and anticipations of joy.”",
+ "previous": 0.49427923560142517,
+ "link": 358,
+ "similarity": 0.7737,
+ "note": "邻段对照。跨章 358，共词 spring。",
+ "ask": "结合「genial」，观察者看不到什么？",
+ "interpretation": "春日的甘霖与和煦暖意显著改变了大地风貌，使蛰伏的人类重新活跃于田畴，从事耕作；鸟鸣更欢，树木萌芽，自然景象焕然一新。此短语为全段核心触发点，引出后续对自然复苏的赞美与心境转变。明示因果：气候改变→人类活动复苏→自然生机勃发。未解问题：为何作者将此变化与“神明宜居之地”直接关联？是否隐含宗教或神话隐喻？",
+ "anchor": "“The pleasant showers and genial warmth of spring greatly altered the ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 247,
+  "total_tokens": 360,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "神明宜居之地"
+ ]
+}

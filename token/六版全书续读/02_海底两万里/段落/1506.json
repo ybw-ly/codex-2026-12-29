@@ -1,0 +1,60 @@
+{
+ "id": 1506,
+ "text": "The pinnace could not avoid the shock, and half upset, shipped at least two tons of water, which had to be emptied; but thanks to the coxswain, we caught it sideways, not full front, so we were not quite overturned. While Ned Land, clinging to the bows, belabored the gigantic animal with blows from his harpoon, the creature’s teeth were buried in the gunwale, and it lifted the whole thing out of the water, as a lion does a roebuck. We were upset over one another, and I know not how the adventure would have ended, if the Canadian, still enraged with the beast, had not struck it to the heart.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "44",
+   597
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "upset",
+  "sideways",
+  "enraged",
+  "shipped"
+ ],
+ "spans": [
+  [
+   0,
+   215
+  ],
+  [
+   215,
+   435
+  ],
+  [
+   435,
+   597
+  ]
+ ],
+ "center": [
+  0,
+  215
+ ],
+ "quote": "The pinnace could not avoid the shock, and half upset, shipped at least two tons of water, which had to be emptied; but thanks to the coxswain, we caught it sideways, not full front, so we were not quite overturned.",
+ "contrast": " We were upset over one another, and I know not how the adventure would have ended, if the Canadian, still enraged with the beast, had not struck it to the heart.",
+ "previous": 0.6144617199897766,
+ "link": 188,
+ "similarity": 0.7426,
+ "note": "邻段对照，线索「but」。跨章 188，共词 water, animal。",
+ "ask": "结合「upset」，转变之前的必要条件是什么？",
+ "interpretation": "小艇无法避开撞击，半翻状态中灌入至少两吨海水，需紧急排水；但因艇长操控得当，使艇侧向受力，避免完全倾覆。此时尼德·兰紧抓船头，用鱼叉猛击巨兽，而巨兽牙齿咬住船沿，如狮捕鹿般将艇高高掀起，众人在艇内翻滚。若非尼德仍怒火中烧，刺穿巨兽心脏，后果难料。原文未说明巨兽为何未立即死亡，亦未交代艇内人员是否全部脱险。",
+ "anchor": "The pinnace could not avoid the shock, and half upset, shipped at leas",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 128,
+  "prompt_tokens": 261,
+  "total_tokens": 389,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

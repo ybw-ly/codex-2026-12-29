@@ -1,0 +1,56 @@
+{
+ "id": 1883,
+ "text": "“Six hundred and twenty-five!” repeated Ned.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "21",
+   44
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "repeated",
+  "hundred",
+  "twenty",
+  "five"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   44
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“Six hundred and twenty-five!”",
+ "contrast": " repeated Ned.",
+ "previous": 0.4256637692451477,
+ "link": 1289,
+ "similarity": 0.7294,
+ "note": "邻段对照。跨章 1289，共词 hundred。",
+ "ask": "结合「repeated」，答复改变了先前哪项要求？",
+ "interpretation": "“Six hundred and twenty-five!”是Ned重复说出的数字，暗示他刚确认或强调某个具体数值，可能与前文提及的计数、分配或结果相关。该数字的重复表明其重要性，或用于确认无误。但原文未说明此数字的来源或用途，也未解释为何Ned要重复它，这使读者无法判断其在情节中的功能或后续影响。",
+ "anchor": "“Six hundred and twenty-five!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 117,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

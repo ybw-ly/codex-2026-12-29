@@ -1,0 +1,52 @@
+{
+ "id": 1448,
+ "text": "“Indeed?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "71",
+   9
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "indeed"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ]
+ ],
+ "center": [
+  0,
+  9
+ ],
+ "quote": "“Indeed?”",
+ "contrast": "",
+ "previous": 0.3147464692592621,
+ "link": 172,
+ "similarity": 0.8225,
+ "note": "与上段关联较弱。跨章 172，共词 indeed。",
+ "ask": "结合「indeed」，答复改变了先前哪项要求？",
+ "interpretation": "“Indeed?” 是一个反问语气的短语，用于质疑或强调对方的陈述，暗示说话人对前文内容持保留或惊讶态度。它常出现在对话中，作为回应，表达“真的吗？”或“你确定？”的意味。该短语本身不提供新信息，而是通过语气强化对前文的审视。其未解决的问题是：说话人是否真正怀疑，还是在礼貌地引导对方进一步说明？",
+ "anchor": "“Indeed?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 107,
+  "total_tokens": 203,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "真的吗？",
+  "你确定？"
+ ]
+}

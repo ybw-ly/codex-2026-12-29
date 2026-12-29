@@ -1,0 +1,57 @@
+{
+ "id": 430,
+ "text": "“It might be the right of a savage,” I answered, “but not that of a civilized man.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "20",
+   83
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "savage",
+  "civilized",
+  "answered",
+  "right"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "“It might be the right of a savage,” I answered, “but not that of a civilized man.”",
+ "contrast": "",
+ "previous": 0.5408249497413635,
+ "link": 1019,
+ "similarity": 0.6089,
+ "note": "邻段对照，线索「but」。跨章 1019，向量相近，未命中共词。",
+ "ask": "结合「savage」，答复改变了先前哪项要求？",
+ "interpretation": "该句通过对比“野蛮人”与“文明人”的权利，暗示文明社会对行为规范有更高要求。前半句承认某种行为在原始社会可能被接受，后半句则否定其在文明社会的正当性，体现作者对道德进步的立场。但原文未说明“文明人”具体指谁，也未定义“野蛮人”的行为标准，因此无法判断此判断是否具有普适性或历史依据。",
+ "anchor": "“It might be the right of a savage,” I answered, “but not that of a ci",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 140,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "野蛮人",
+  "文明人",
+  "文明人",
+  "野蛮人"
+ ]
+}

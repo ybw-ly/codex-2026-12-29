@@ -1,0 +1,55 @@
+{
+ "id": 696,
+ "text": "“Just so; but under these conditions the man is not at liberty; he is attached to the pump which sends him air through an India-rubber tube, and if we were obliged to be thus held to the Nautilus, we could not go far.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "49",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "pump",
+  "attached",
+  "rubber",
+  "tube"
+ ],
+ "spans": [
+  [
+   0,
+   218
+  ]
+ ],
+ "center": [
+  0,
+  218
+ ],
+ "quote": "“Just so; but under these conditions the man is not at liberty; he is attached to the pump which sends him air through an India-rubber tube, and if we were obliged to be thus held to the Nautilus, we could not go far.”",
+ "contrast": "",
+ "previous": 0.4292563199996948,
+ "link": 2058,
+ "similarity": 0.6595,
+ "note": "邻段对照，线索「but」。跨章 2058，共词 pump, nautilus。",
+ "ask": "结合「pump」，动机来自自述还是旁观推断？",
+ "interpretation": "“Just so”确认前文观点，但转折强调当前情境下人无自由——因被固定于送气泵与橡皮管，生理上受限。此“不自由”源于物理绑定，非主观选择，与后文“不能远行”直接关联。原文未解释为何绑定机制不可解除，亦未说明是否可临时脱离，此为未解之问。",
+ "anchor": "“Just so; but under these conditions the man is not at liberty; he is ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 170,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不自由",
+  "不能远行"
+ ]
+}

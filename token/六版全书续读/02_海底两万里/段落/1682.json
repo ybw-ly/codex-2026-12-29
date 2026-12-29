@@ -1,0 +1,62 @@
+{
+ "id": 1682,
+ "text": "I returned to my room, Conseil to his cabin; but the Canadian, with a preoccupied air, followed me. Our rapid passage across the Mediterranean had not allowed him to put his project into execution, and he could not help showing his disappointment. When the door of my room was shut, he sat down and looked at me silently.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "6",
+   321
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "disappointment",
+  "preoccupied",
+  "project",
+  "silently"
+ ],
+ "spans": [
+  [
+   0,
+   99
+  ],
+  [
+   99,
+   247
+  ],
+  [
+   247,
+   321
+  ]
+ ],
+ "center": [
+  0,
+  99
+ ],
+ "quote": "I returned to my room, Conseil to his cabin; but the Canadian, with a preoccupied air, followed me.",
+ "contrast": " Our rapid passage across the Mediterranean had not allowed him to put his project into execution, and he could not help showing his disappointment.",
+ "previous": 0.5870459079742432,
+ "link": 2368,
+ "similarity": 0.7507,
+ "note": "邻段对照，线索「but」。跨章 2368，共词 room, returned, canadian, conseil。",
+ "ask": "结合「disappointment」，转变之前的必要条件是什么？",
+ "interpretation": "我回到房间，康塞尔去他的舱房，但加拿大人神情专注地尾随我。这表明他未在途中执行原计划，因航程匆忙而感到失望。他的跟随与沉默暗示其意图未决，但未说明他为何执意跟随，也未解释其“预occupied air”是否与后续行动直接相关。原文未交代他是否已放弃计划或另有所图。",
+ "anchor": "I returned to my room, Conseil to his cabin; but the Canadian, with a ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 188,
+  "total_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 96
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "预occupied air"
+ ]
+}

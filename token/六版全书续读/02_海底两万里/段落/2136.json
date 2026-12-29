@@ -1,0 +1,96 @@
+{
+ "id": 2136,
+ "text": "The next day, March 27, six yards of ice had been cleared, four yards only remaining to be cleared away. There was yet forty-eight hours’ work, The air could not be renewed in the interior of the Nautilus. And this day would make it worse. An intolerable weight oppressed me. Toward three o’clock in the evening, this feeling rose to a violent degree. Yawns dislocated my jaws. My lungs panted as they inhaled this burning fluid, which became rarefied more and more. A moral torpor took hold of me. I was powerless, almost unconscious. My brave Conseil, though exhibiting the same symptoms and suffering in the same manner, never left me. He took my hand and encouraged me, and I heard him murmur, “Oh, if I could only not breathe, so as to leave more air for my master!”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "41",
+   771
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "cleared",
+  "remaining",
+  "dislocated",
+  "moral"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ],
+  [
+   104,
+   205
+  ],
+  [
+   205,
+   239
+  ],
+  [
+   239,
+   275
+  ],
+  [
+   275,
+   351
+  ],
+  [
+   351,
+   377
+  ],
+  [
+   377,
+   466
+  ],
+  [
+   466,
+   498
+  ],
+  [
+   498,
+   535
+  ],
+  [
+   535,
+   638
+  ],
+  [
+   638,
+   771
+  ]
+ ],
+ "center": [
+  0,
+  104
+ ],
+ "quote": "The next day, March 27, six yards of ice had been cleared, four yards only remaining to be cleared away.",
+ "contrast": " There was yet forty-eight hours’ work, The air could not be renewed in the interior of the Nautilus.",
+ "previous": 0.6143273711204529,
+ "link": 283,
+ "similarity": 0.7986,
+ "note": "邻段对照，线索「yet」。跨章 283，共词 violent, became, clock, heard。",
+ "ask": "结合「cleared」，动机来自自述还是旁观推断？",
+ "interpretation": "三月二十七日，冰层已清除六码，尚余四码未清。此为具体进度，暗示救援或破冰任务仍在进行，且时间紧迫。剩余冰层与“四十小时工作”形成因果，凸显环境压力。空气无法更新与“冰层未清”直接关联，因破冰是维持舱内空气流通的前提。但原文未说明为何清除冰层会改善空气状况，亦未解释“空气无法更新”的机制，此为未解之点。",
+ "anchor": "The next day, March 27, six yards of ice had been cleared, four yards ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 303,
+  "total_tokens": 412,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "四十小时工作",
+  "冰层未清",
+  "空气无法更新"
+ ]
+}

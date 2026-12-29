@@ -1,0 +1,68 @@
+{
+ "id": 44,
+ "text": "So when the frigate had been armed for a long campaign, and provided with formidable fishing apparatus, no one could tell what course to pursue. Impatience grew apace, when, on the 2d of June, they learned that a steamer of the line of San Francisco, from California to Shanghai, had seen the animal three weeks before in the North Pacific Ocean. The excitement caused by this news was extreme. The ship was revictualed and well stocked with coal.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "20",
+   447
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "campaign",
+  "impatience",
+  "weeks",
+  "excitement"
+ ],
+ "spans": [
+  [
+   0,
+   144
+  ],
+  [
+   144,
+   346
+  ],
+  [
+   346,
+   394
+  ],
+  [
+   394,
+   447
+  ]
+ ],
+ "center": [
+  0,
+  144
+ ],
+ "quote": "So when the frigate had been armed for a long campaign, and provided with formidable fishing apparatus, no one could tell what course to pursue.",
+ "contrast": " Impatience grew apace, when, on the 2d of June, they learned that a steamer of the line of San Francisco, from California to Shanghai, had seen the animal three weeks before in the North Pacific Ocean.",
+ "previous": 0.7116725444793701,
+ "link": 154,
+ "similarity": 0.7322,
+ "note": "延续上段。跨章 154，共词 excitement, pacific, frigate, ship。",
+ "ask": "结合「campaign」，转变之前的必要条件是什么？",
+ "interpretation": "该段落明示：护卫舰为长期作战配备武器并装设捕鲸装置，导致其行动方向不明。此状态与后文“六月二日得知蒸汽船曾目击鲸鱼”形成对比——前者是被动等待，后者是主动触发行动。船员因消息激动，遂补给煤炭，暗示行动即将展开。未解决的问题：为何“武装长期作战”与“捕鲸装置”并存？是否暗示任务性质已转变？",
+ "anchor": "So when the frigate had been armed for a long campaign, and provided w",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 215,
+  "total_tokens": 317,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "六月二日得知蒸汽船曾目击鲸鱼",
+  "武装长期作战",
+  "捕鲸装置"
+ ]
+}

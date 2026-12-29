@@ -1,0 +1,59 @@
+{
+ "id": 787,
+ "text": "Captain Nemo finished his sentence with a violent gesture. Then, addressing me as if to chase away some sorrowful thought:",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "12",
+   122
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "sorrowful",
+  "sentence",
+  "addressing",
+  "chase"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   122
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "Captain Nemo finished his sentence with a violent gesture.",
+ "contrast": " Then, addressing me as if to chase away some sorrowful thought:",
+ "previous": 0.4681627154350281,
+ "link": 2322,
+ "similarity": 0.8033,
+ "note": "邻段对照，线索「if」。跨章 2322，共词 nemo。",
+ "ask": "结合「sorrowful」，动机来自自述还是旁观推断？",
+ "interpretation": "尼摩船长以激烈的手势结束话语，暗示其情绪强烈或意图鲜明。此动作与后文“转向我，仿佛驱散某种忧郁思绪”形成张力：暴力手势可能象征压抑或决绝，而“驱散忧郁”则指向情感安抚，二者矛盾暗示他内心冲突。未解问题：为何他用激烈动作后却转向我表达抚慰？是否动作本身是伪装？",
+ "anchor": "Captain Nemo finished his sentence with a violent gesture.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 136,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "转向我，仿佛驱散某种忧郁思绪",
+  "驱散忧郁"
+ ]
+}

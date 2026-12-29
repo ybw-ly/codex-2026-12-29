@@ -1,0 +1,54 @@
+{
+ "id": 2074,
+ "text": "“Faith, I should never have believed it,” said Conseil.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "44",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "faith",
+  "believed",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "“Faith, I should never have believed it,” said Conseil.",
+ "contrast": "",
+ "previous": 0.39960524439811707,
+ "link": 1658,
+ "similarity": 0.8008,
+ "note": "邻段对照。跨章 1658，共词 conseil。",
+ "ask": "结合「faith」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil的这句话表达了他对某事的强烈惊讶与自我否定，暗示他此前对相关情况持怀疑态度，但现已被事实推翻。此语是直接引语，明示其情绪反应，与上下文中的事件形成因果关联。但原文未说明他所指的具体事件，也未交代为何他“从不信”到“震惊”，这一认知转变的触发点尚不明确。",
+ "anchor": "“Faith, I should never have believed it,” said Conseil.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 130,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "从不信",
+  "震惊"
+ ]
+}

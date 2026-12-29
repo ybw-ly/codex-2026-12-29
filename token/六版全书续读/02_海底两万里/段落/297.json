@@ -1,0 +1,59 @@
+{
+ "id": 297,
+ "text": "At this moment a hard body struck me. I clung to it, then I felt that I was being drawn up, that I was brought to the surface of the water, that my chest collapsed: I fainted.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "45",
+   175
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "fainted",
+  "clung",
+  "collapsed",
+  "chest"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   175
+  ]
+ ],
+ "center": [
+  37,
+  175
+ ],
+ "quote": " I clung to it, then I felt that I was being drawn up, that I was brought to the surface of the water, that my chest collapsed: I fainted.",
+ "contrast": "At this moment a hard body struck me.",
+ "previous": 0.7317184209823608,
+ "link": 2145,
+ "similarity": 0.7636,
+ "note": "延续上段。跨章 2145，共词 felt, moment, surface, water。",
+ "ask": "结合「fainted」，动机来自自述还是旁观推断？",
+ "interpretation": "“我紧抓着它，接着感觉被向上拉，被带到水面”描述了主角在水中被外力拖拽上升的物理过程。紧抓表明其意识尚存且本能求生，被拉上水面暗示有救援或机械作用力。但原文未说明“它”为何物，也未解释为何主角胸腔塌陷后昏厥，这与“被拉至水面”是否直接相关尚存疑问。",
+ "anchor": "I clung to it, then I felt that I was being drawn up, that I was broug",
+ "offset": 38,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 167,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我紧抓着它，接着感觉被向上拉，被带到水面",
+  "被拉至水面"
+ ]
+}

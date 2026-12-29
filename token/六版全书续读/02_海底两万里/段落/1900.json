@@ -1,0 +1,58 @@
+{
+ "id": 1900,
+ "text": "Ned stamped his feet. His hand trembled as he grasped an imaginary harpoon.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "38",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "stamped",
+  "imaginary",
+  "trembled",
+  "grasped"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   75
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "Ned stamped his feet.",
+ "contrast": " His hand trembled as he grasped an imaginary harpoon.",
+ "previous": 0.4467434287071228,
+ "link": 1474,
+ "similarity": 0.7146,
+ "note": "邻段对照。跨章 1474，共词 harpoon, hand。",
+ "ask": "结合「stamped」，行动改变了谁的处境？",
+ "interpretation": "Ned跺脚的动作是身体语言，表达情绪激动或愤怒，暗示他正面临压力或冲突。此动作与后文“手握想象中的鱼叉”形成肢体张力，强化其心理状态的紧迫感。明示的是情绪外显，猜测其动机是否因恐惧或愤怒。原文未说明他为何跺脚，也未交代具体情境触发此反应。",
+ "anchor": "Ned stamped his feet.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 125,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "手握想象中的鱼叉"
+ ]
+}

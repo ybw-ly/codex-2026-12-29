@@ -1,0 +1,61 @@
+{
+ "id": 490,
+ "text": "“You swear,” I said, “to be harmless; but have you not already shown a degree of malice that should reasonably make me distrust you? May not even this be a feint that will increase your triumph by affording a wider scope for your revenge.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "14",
+   239
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "reasonably",
+  "affording",
+  "shown",
+  "scope"
+ ],
+ "spans": [
+  [
+   0,
+   132
+  ],
+  [
+   132,
+   239
+  ]
+ ],
+ "center": [
+  0,
+  132
+ ],
+ "quote": "“You swear,” I said, “to be harmless; but have you not already shown a degree of malice that should reasonably make me distrust you?",
+ "contrast": " May not even this be a feint that will increase your triumph by affording a wider scope for your revenge.”",
+ "previous": 0.48349377512931824,
+ "link": 562,
+ "similarity": 0.6798,
+ "note": "邻段对照，线索「but」。跨章 562，共词 revenge, will。",
+ "ask": "结合「reasonably」，转变之前的必要条件是什么？",
+ "interpretation": "“你发誓”我道，“自己无害；但你是否已表现出足以令我生疑的恶意？甚至此刻的伪装，也可能为你复仇提供更大空间。”此处“你是否已表现出”承接前文“发誓无害”，构成对誓言的质疑，暗示对方行为与承诺矛盾。明示的是对过往恶意的指控，猜测的是其当前伪装是否为复仇铺路。尚未解决的问题：为何“我”仅凭过往行为就断定对方有复仇动机？",
+ "anchor": "“You swear,” I said, “to be harmless; but have you not already shown a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 171,
+  "total_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你发誓",
+  "自己无害；但你是否已表现出足以令我生疑的恶意？甚至此刻的伪装，也可能为你复仇提供更大空间。",
+  "你是否已表现出",
+  "发誓无害"
+ ]
+}

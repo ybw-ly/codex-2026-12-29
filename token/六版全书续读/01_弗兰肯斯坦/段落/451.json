@@ -1,0 +1,76 @@
+{
+ "id": 451,
+ "text": "“I continued for the remainder of the day in my hovel in a state of utter and stupid despair. My protectors had departed, and had broken the only link that held me to the world. For the first time the feelings of revenge and hatred filled my bosom, and I did not strive to control them; but, allowing myself to be borne away by the stream, I bent my mind towards injury and death. When I thought of my friends, of the mild voice of De Lacey, the gentle eyes of Agatha, and the exquisite beauty of the Arabian, these thoughts vanished, and a gush of tears somewhat soothed me. But again, when I reflected that they had spurned and deserted me, anger returned, a rage of anger; and, unable to injure anything human, I turned my fury towards inanimate objects. As night advanced, I placed a variety of combustibles around the cottage; and, after having destroyed every vestige of cultivation in the garden, I waited with forced impatience until the moon had sunk to commence my operations.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "13",
+   986
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "anger",
+  "link",
+  "injure",
+  "control"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   177
+  ],
+  [
+   177,
+   380
+  ],
+  [
+   380,
+   575
+  ],
+  [
+   575,
+   757
+  ],
+  [
+   757,
+   986
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "“I continued for the remainder of the day in my hovel in a state of utter and stupid despair.",
+ "contrast": " For the first time the feelings of revenge and hatred filled my bosom, and I did not strive to control them; but, allowing myself to be borne away by the stream, I bent my mind towards injury and death.",
+ "previous": 0.5705372095108032,
+ "link": 226,
+ "similarity": 0.8186,
+ "note": "邻段对照，线索「but」。跨章 226，共词 remainder, forced, despair, night。",
+ "ask": "结合「anger」，动机来自自述还是旁观推断？",
+ "interpretation": "该段落描述主角在被保护者抛弃后，陷入彻底绝望的状态。他不再压抑复仇与仇恨，转而将情绪投向破坏行为。他回忆朋友时短暂被感动，但随即因被拒而愤怒，最终将怒火转向无生命的物体。短语“我继续在茅屋中处于彻底的愚蠢绝望状态”标志着情绪崩溃的起点，为后续的破坏行为提供心理动机。未解决的问题：为何他选择“愚蠢”而非“清醒”来描述绝望？这是否暗示他自我认知的扭曲？",
+ "anchor": "“I continued for the remainder of the day in my hovel in a state of ut",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 337,
+  "total_tokens": 454,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我继续在茅屋中处于彻底的愚蠢绝望状态",
+  "愚蠢",
+  "清醒"
+ ]
+}

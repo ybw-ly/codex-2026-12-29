@@ -1,0 +1,78 @@
+{
+ "id": 498,
+ "text": "Morning dawned before I arrived at the village of Chamounix; I took no rest, but returned immediately to Geneva. Even in my own heart I could give no expression to my sensations—they weighed on me with a mountain’s weight, and their excess destroyed my agony beneath them. Thus I returned home, and entering the house, presented myself to the family. My haggard and wild appearance awoke intense alarm; but I answered no question, scarcely did I speak. I felt as if I were placed under a ban—as if I had no right to claim their sympathies—as if never more might I enjoy companionship with them. Yet even thus I loved them to adoration; and to save them, I resolved to dedicate myself to my most abhorred task. The prospect of such an occupation made every other circumstance of existence pass before me like a dream; and that thought only had to me the reality of life.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "22",
+   869
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "companionship",
+  "returned",
+  "dawned",
+  "alarm"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ],
+  [
+   112,
+   272
+  ],
+  [
+   272,
+   350
+  ],
+  [
+   350,
+   452
+  ],
+  [
+   452,
+   594
+  ],
+  [
+   594,
+   709
+  ],
+  [
+   709,
+   869
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "Morning dawned before I arrived at the village of Chamounix; I took no rest, but returned immediately to Geneva.",
+ "contrast": " The prospect of such an occupation made every other circumstance of existence pass before me like a dream; and that thought only had to me the reality of life.",
+ "previous": 0.5626329779624939,
+ "link": 500,
+ "similarity": 0.8207,
+ "note": "邻段对照，线索「but」。跨章 500，共词 task, geneva, took, thought。",
+ "ask": "结合「companionship」，观察者看不到什么？",
+ "interpretation": "黎明在作者抵达夏蒙尼村前就已到来，他未作停留便直返日内瓦。这一行动暗示他内心极度不安，急于逃离现场，而非休憩。此句为后续心理描写铺垫：他“未得喘息”便返程，表明其情绪已失控，行动受内在压迫驱动。未明示动机，但可推断其逃离是为避免面对某种无法承受之物。问题：为何他选择日内瓦而非其他地方？是否因家人所在地？原文未交代。",
+ "anchor": "Morning dawned before I arrived at the village of Chamounix; I took no",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 305,
+  "total_tokens": 418,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未得喘息"
+ ]
+}

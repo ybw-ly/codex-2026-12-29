@@ -1,0 +1,63 @@
+{
+ "id": 578,
+ "text": "As I was occupied in fixing the boat and arranging the sails, several people crowded towards the spot. They seemed much surprised at my appearance; but, instead of offering me any assistance, whispered together with gestures that at any other time might have produced in me a slight sensation of alarm. As it was, I merely remarked that they spoke English; and I therefore addressed them in that language: “My good friends,” said I, “will you be so kind as to tell me the name of this town, and inform me where I am?”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "30",
+   517
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "sails",
+  "offering",
+  "remarked",
+  "fixing"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   302
+  ],
+  [
+   302,
+   517
+  ]
+ ],
+ "center": [
+  302,
+  517
+ ],
+ "quote": " As it was, I merely remarked that they spoke English; and I therefore addressed them in that language: “My good friends,” said I, “will you be so kind as to tell me the name of this town, and inform me where I am?”",
+ "contrast": " They seemed much surprised at my appearance; but, instead of offering me any assistance, whispered together with gestures that at any other time might have produced in me a slight sensation of alarm.",
+ "previous": 0.6970763206481934,
+ "link": 50,
+ "similarity": 0.723,
+ "note": "延续上段，线索「but」。跨章 50，共词 inform, english, addressed, will。",
+ "ask": "结合「sails」，答复改变了先前哪项要求？",
+ "interpretation": "“as it was”表明作者在对比预期与现实，他原本可能因陌生环境而警觉，但实际并未受威胁。他“merely remarked”说明态度冷静，仅作事实陈述，未深究对方意图。“they spoke English”是关键观察，促使他选择用英语沟通，体现语言作为破冰工具的实用功能。此句未解释为何对方沉默不助，也未说明“whispering with gestures”是否构成潜在威胁，仍存疑。",
+ "anchor": "As it was, I merely remarked that they spoke English; and I therefore ",
+ "offset": 303,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 226,
+  "total_tokens": 331,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "as it was",
+  "whispering with gestures"
+ ]
+}

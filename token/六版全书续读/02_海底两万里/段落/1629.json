@@ -1,0 +1,51 @@
+{
+ "id": 1629,
+ "text": "“Look.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "98",
+   7
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "look"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ]
+ ],
+ "center": [
+  0,
+  7
+ ],
+ "quote": "“Look.”",
+ "contrast": "",
+ "previous": 0.5174179673194885,
+ "link": 1503,
+ "similarity": 0.7407,
+ "note": "邻段对照。跨章 1503，共词 look。",
+ "ask": "结合「look」，观察者看不到什么？",
+ "interpretation": "“Look.” 是一个简短的视觉指令，用于引导注意力聚焦于特定对象或场景。它常出现在视觉叙事或演示中，暗示观察者需暂停当前认知，转向新信息。该短语无修饰，强调即时性与直接性，常与图像、动作或转折点并置。其功能是建立观察者与画面的互动关系，但未说明为何此刻需“看”，也未解释后续视觉内容如何关联当前情境，留下“为何此刻强调观看”的未解问题。",
+ "anchor": "“Look.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 106,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何此刻强调观看"
+ ]
+}

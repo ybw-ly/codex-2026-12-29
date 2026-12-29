@@ -1,0 +1,6 @@
+import sys
+def transform(text):
+    lines=text.splitlines()
+    return text.expandtabs(4)
+if __name__=="__main__":
+    sys.stdout.buffer.write(transform(sys.stdin.buffer.read().decode("ascii")).encode("ascii"))

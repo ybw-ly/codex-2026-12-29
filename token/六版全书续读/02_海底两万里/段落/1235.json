@@ -1,0 +1,84 @@
+{
+ "id": 1235,
+ "text": "On the 25th of January, the ocean was entirely deserted; the Nautilus passed the day on the surface, beating the waves with its powerful screw, and making them rebound to a great height. Who under such circumstances would not have taken it for a gigantic cetacean? Three parts of this day I spent on the platform. I watched the sea. Nothing on the horizon, till about four o’clock a steamer running west on our counter. Her masts were visible for an instant, but she could not see the Nautilus, being too low in the water. I fancied this steamboat belonged to the P. O. Company, which runs from Ceylon to Sydney, touching at King George’s Point and Melbourne.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "18",
+   659
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "rebound",
+  "steamboat",
+  "runs",
+  "george"
+ ],
+ "spans": [
+  [
+   0,
+   186
+  ],
+  [
+   186,
+   264
+  ],
+  [
+   264,
+   313
+  ],
+  [
+   313,
+   332
+  ],
+  [
+   332,
+   419
+  ],
+  [
+   419,
+   522
+  ],
+  [
+   522,
+   566
+  ],
+  [
+   566,
+   569
+  ],
+  [
+   569,
+   659
+  ]
+ ],
+ "center": [
+  0,
+  186
+ ],
+ "quote": "On the 25th of January, the ocean was entirely deserted; the Nautilus passed the day on the surface, beating the waves with its powerful screw, and making them rebound to a great height.",
+ "contrast": " Her masts were visible for an instant, but she could not see the Nautilus, being too low in the water.",
+ "previous": 0.5938621759414673,
+ "link": 1852,
+ "similarity": 0.8342,
+ "note": "邻段对照，线索「but」。跨章 1852，共词 beating, deserted, making, west。",
+ "ask": "结合「rebound」，行动改变了谁的处境？",
+ "interpretation": "一月二十五日，海洋空无一物，鹦鹉螺号浮于水面，螺旋桨强力搅动波浪，浪花高高弹起，宛如巨型鲸鱼。作者在甲板上观察海面，直至四点才瞥见一艘西行的蒸汽船，因船体低矮未被发现。该船可能属横跨锡兰至悉尼的邮船公司，但其航线与航向未被证实。原文未说明为何该船未察觉鹦鹉螺号，也未解释为何作者能判断其所属公司。",
+ "anchor": "On the 25th of January, the ocean was entirely deserted; the Nautilus ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 271,
+  "total_tokens": 391,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

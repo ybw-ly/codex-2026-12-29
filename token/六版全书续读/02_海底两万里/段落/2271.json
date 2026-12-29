@@ -1,0 +1,59 @@
+{
+ "id": 2271,
+ "text": "“Who denies you this right? Have I ever tried to chain you with an oath?”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "36",
+   73
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "oath",
+  "chain",
+  "denies",
+  "tried"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ],
+  [
+   27,
+   73
+  ]
+ ],
+ "center": [
+  27,
+  73
+ ],
+ "quote": " Have I ever tried to chain you with an oath?”",
+ "contrast": "“Who denies you this right?",
+ "previous": 0.37556156516075134,
+ "link": 1486,
+ "similarity": 0.6419,
+ "note": "与上段关联较弱。跨章 1486，向量相近，未命中共词。",
+ "ask": "结合「oath」，答复改变了先前哪项要求？",
+ "interpretation": "该句是反问式质询，意在强调说话者从未试图用誓言束缚对方，暗示对方无正当理由拒绝权利。短语“chain you with an oath”具象化“誓言束缚”，与前文“deny you this right”形成逻辑对立：若无誓言约束，对方无权拒绝。但原文未说明“this right”具体为何，亦未解释为何誓言能成为限制依据，此为未解之点。",
+ "anchor": "Have I ever tried to chain you with an oath?”",
+ "offset": 28,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 130,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "誓言束缚",
+  "deny you this right"
+ ]
+}

@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1441",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 27 章 · 1441 “Well, captain, ",
+     "e": "“Well, captain, what the ancients dared not undertake, this junction between the two seas, which will shorten the road from Cadiz to India, M. Lesseps has succeeded in doing; and before long he will have changed Africa into an immense island.”",
+     "loc": "第 27 章 · 1441 · 先定位原文再独立生成",
+     "n": "该句以“well, captain”开启，用“what the ancients dared not undertake”强调此工程之壮举超越古人的能力，突出其历史突破性。“this junction between the two seas”明确指苏伊士运河，其“shorten the road from Cadiz to India”说明实际地理与贸易价值。后半句“change Africa into an immense island”属夸张修辞，暗示运河使非洲大陆在交通上被“绕过”。未解决的问题：为何作者用“ancients”而非“moderns”来对比？是否隐含对前人技术的轻视？",
+     "role": "原文",
+     "match": "“Well, captain, what the ancients dared not undertake, this junction b",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well, captain / change Africa into an immense island / 绕过 / moderns"
+    },
+    {
+     "t": "第 27 章 · 1442 Such a man bring",
+     "e": "“Yes, M. Aronnax, you have the right to be proud of your countryman. Such a man brings more honor to a nation than great captains. He began, like so many others, with disgust and rebuffs; but he has triumphed, for he has the genius of will. And it is sad to think that a work like that, which ought to have been an international work, and which would have sufficed to make a reign illustrious, should have succeeded by the energy of one man. All honor to M. Lesseps!”",
+     "loc": "第 27 章 · 1442 · 先定位原文再独立生成",
+     "n": "该句强调此人对国家的贡献超越了传统军事统帅。前文提到他从被轻视起步，却凭意志力成功，暗示其成就非靠武力或传统权威，而是个人精神力量。与“国际工程本应集体完成”形成对比，凸显其个人价值。但原文未解释为何“伟大统帅”在当时社会仍被默认为国家荣誉象征，也未说明为何“个人意志”能抵消集体协作的正当性。",
+     "role": "原文",
+     "match": "Such a man brings more honor to a nation than great captains.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　国际工程本应集体完成 / 伟大统帅 / 个人意志"
+    },
+    {
+     "t": "第 27 章 · 1443 I replied, surpr",
+     "e": "“Yes, honor to the great citizen!” I replied, surprised by the manner in which Captain Nemo had just spoken.",
+     "loc": "第 27 章 · 1443 · 先定位原文再独立生成",
+     "n": "我回应时感到惊讶，因尼莫船长方才的措辞方式。此句明示“我”的情绪反应，且“manner in which”强调尼莫话语的语气或风格异常，暗示其言辞与预期不符。该惊讶源于尼莫的正式或庄重措辞，与前文情境形成反差。但原文未说明“我”为何预期尼莫会如此说话，亦未解释尼莫为何突然如此表达。",
+     "role": "原文",
+     "match": "I replied, surprised by the manner in which Captain Nemo had just spok",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1444 “Unfortunately,”",
+     "e": "“Unfortunately,” he continued, “I cannot take you through the Suez Canal; but you will be able to see the long jetty of Port Said after tomorrow, when we shall be in the Mediterranean.”",
+     "loc": "第 27 章 · 1444 · 先定位原文再独立生成",
+     "n": "该句明示说话人无法带乘客经苏伊士运河，暗示行程将绕行。短语“Unfortunately”表明此为不利转折，与后文“you will be able to see the long jetty of Port Said after tomorrow”形成对比：虽不能走运河，但可观赏新地标。未解决的问题是：为何不能走运河？是否因船只类型或天气？原文未说明原因。",
+     "role": "原文",
+     "match": "“Unfortunately,” he continued, “I cannot take you through the Suez Can",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1445 “The Mediterrane",
+     "e": "“The Mediterranean!” I exclaimed.",
+     "loc": "第 27 章 · 1445 · 先定位原文再独立生成",
+     "n": "“the Mediterranean!” 是一句感叹词，表达说话者对地中海这一地理实体的突然关注或强烈情绪反应。它可能暗示说话者正从某项讨论或观察中聚焦到地中海，或因该区域的特殊性而感到惊讶或兴奋。此短语未说明具体情境，仅表明情绪转折点。未解决的问题：说话者为何在此刻突然提及地中海？是否与前文内容存在因果关联？",
+     "role": "原文",
+     "match": "“The Mediterranean!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the Mediterranean!"
+    },
+    {
+     "t": "第 27 章 · 1446 “Yes, sir; does ",
+     "e": "“Yes, sir; does that astonish you?”",
+     "loc": "第 27 章 · 1446 · 先定位原文再独立生成",
+     "n": "这句话是人物对某事的直接回应，语气中带有一丝挑衅或反问，暗示对方的反应可能超出预期。其结构“yes, sir”表明说话者承认某种事实，而“does that astonish you?”则将焦点转向对方情绪，试图引发其惊讶或质疑。该短语未说明具体事件，但暗示对话前有令人震惊的陈述。未解决的问题：说话者为何承认并反问，其真实意图是否为挑衅或试探？",
+     "role": "原文",
+     "match": "“Yes, sir; does that astonish you?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes, sir"
+    },
+    {
+     "t": "第 27 章 · 1447 “What astonishes",
+     "e": "“What astonishes me is to think that we shall be there the day after tomorrow.”",
+     "loc": "第 27 章 · 1447 · 先定位原文再独立生成",
+     "n": "说话者因“我们将在后天抵达”这一设想感到惊讶，暗示该行程极不寻常或出乎意料。此短语强调主观感受，与“后天抵达”形成认知反差，可能因时间紧迫或地点特殊。未说明为何“令人惊讶”，也未交代“我们”身份或目的地性质，故“惊讶”的具体原因尚待厘清。",
+     "role": "原文",
+     "match": "“What astonishes me is to think that we shall be there the day after t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们将在后天抵达 / 后天抵达 / 令人惊讶 / 我们 / 惊讶"
+    },
+    {
+     "t": "第 27 章 · 1448 “Indeed?”",
+     "e": "“Indeed?”",
+     "loc": "第 27 章 · 1448 · 先定位原文再独立生成",
+     "n": "“Indeed?” 是一个反问语气的短语，用于质疑或强调对方的陈述，暗示说话人对前文内容持保留或惊讶态度。它常出现在对话中，作为回应，表达“真的吗？”或“你确定？”的意味。该短语本身不提供新信息，而是通过语气强化对前文的审视。其未解决的问题是：说话人是否真正怀疑，还是在礼貌地引导对方进一步说明？",
+     "role": "原文",
+     "match": "“Indeed?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　真的吗？ / 你确定？"
+    },
+    {
+     "t": "第 27 章 · 1449 “Yes, captain, a",
+     "e": "“Yes, captain, although by this time I ought to have accustomed myself to be surprised at nothing since I have been on board your boat.”",
+     "loc": "第 27 章 · 1449 · 先定位原文再独立生成",
+     "n": "说话者承认自己本应习惯于对船上发生的事不再惊讶，暗示其经历已足够久，理应麻木。但“ought to have”表明这种“习惯”尚未真正形成，形成反差——他仍常被意外触动。此句暗含对过往事件的回顾，但未说明具体哪件事令他惊讶，也未解释为何“本应习惯”却未实现。",
+     "role": "原文",
+     "match": "“Yes, captain, although by this time I ought to have accustomed myself",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　习惯 / 本应习惯"
+    },
+    {
+     "t": "第 27 章 · 1450 “But the cause o",
+     "e": "“But the cause of this surprise?”",
+     "loc": "第 27 章 · 1450 · 先定位原文再独立生成",
+     "n": "该短语以转折语气引出对前文“惊讶”现象的追问，暗示作者已观察到某种反常反应，但尚未解释其根源。它与前文的“惊讶”形成因果关联，同时为下文提供解释空间。明示的是对原因的期待，但未说明“惊讶”具体指什么，也未交代触发该惊讶的事件或语境，因此读者仍需等待后续内容以填补这一认知缺口。",
+     "role": "原文",
+     "match": "“But the cause of this surprise?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　惊讶 / 惊讶 / 惊讶"
+    },
+    {
+     "t": "第 27 章 · 1451 it is the fearfu",
+     "e": "“Well! it is the fearful speed you will have to put on the Nautilus, if the day after to-morrow she is to be in the Mediterranean, having made the round of Africa, and doubled the Cape of Good Hope!”",
+     "loc": "第 27 章 · 1451 · 先定位原文再独立生成",
+     "n": "该句强调若“鹦鹉螺号”要在后天抵达地中海，需以惊人速度绕行非洲并绕过好望角，凸显航行距离之远与时间之紧迫。短语“it is the fearful speed”直指速度要求之极端，与“round of Africa”“doubled the Cape of Good Hope”形成因果关联，暗示地理挑战与时间压力的叠加。未解决的问题：为何不提前调整航程或选择更短路径？原文未说明是否因外部因素被迫如此安排。",
+     "role": "原文",
+     "match": "it is the fearful speed you will have to put on the Nautilus, if the d",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号"
+    },
+    {
+     "t": "第 27 章 · 1452 “Who told you th",
+     "e": "“Who told you that she would make the round of Africa, and double the Cape of Good Hope, sir?”",
+     "loc": "第 27 章 · 1452 · 先定位原文再独立生成",
+     "n": "该短语指某人声称船只将绕行非洲并绕过好望角，实为对航海计划的质疑。说话者用“who told you”暗示此说法未经证实，带有讽刺或怀疑语气。与“sir”搭配，显示对话者身份尊贵或权威，但其质疑态度削弱了对方立场。未解决的问题：为何说话者如此笃定该计划不可行？是否有具体情报或历史依据支撑其判断？",
+     "role": "原文",
+     "match": "“Who told you that she would make the round of Africa, and double the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　who told you"
+    },
+    {
+     "t": "第 27 章 · 1453 “Well, unless th",
+     "e": "“Well, unless the Nautilus sails on dry land, and passes above the isthmus——”",
+     "loc": "第 27 章 · 1453 · 先定位原文再独立生成",
+     "n": "该短语为假设性转折，暗示“鹦鹉螺号”若非航行于陆地之上、未穿越地峡，则某事不会发生。此句明示一种地理条件限制，即“航行于陆地”与“穿越地峡”为必要前提。但未说明“某事”具体为何，亦未解释为何此条件如此关键。原文未解决“穿越地峡”是否可行或是否被作者设定为不可能。",
+     "role": "原文",
+     "match": "“Well, unless the Nautilus sails on dry land, and passes above the ist",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 航行于陆地 / 穿越地峡 / 某事 / 穿越地峡"
+    },
+    {
+     "t": "第 27 章 · 1454 “Or beneath it, ",
+     "e": "“Or beneath it, M. Aronnax.”",
+     "loc": "第 27 章 · 1454 · 先定位原文再独立生成",
+     "n": "“Or beneath it, M.” 是对前文所指物体或现象的补充说明，暗示可能存在的另一层结构或隐藏部分。该短语与“M.”（即阿龙纳斯先生）的称呼结合，表明观察者正从其视角出发，提示潜在的未知区域。此句未明确说明“它”指何物，也未解释为何“下方”有重要性，因此仍需确认上下文中的“它”具体所指，以及为何“下方”具有特殊意义。",
+     "role": "原文",
+     "match": "“Or beneath it, M.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　下方 / 下方"
+    },
+    {
+     "t": "第 27 章 · 1455 “Beneath it!”",
+     "e": "“Beneath it!”",
+     "loc": "第 27 章 · 1455 · 先定位原文再独立生成",
+     "n": "“Beneath it!” 是一个简短的指令性呼喊，直指某物下方隐藏的区域或结构。它暗示存在一个未被察觉的层面，可能涉及物理空间或隐喻意义。该短语与上下文中的视觉或动作线索紧密关联，如某人突然低头或工具指向地面。但原文未说明“它”具体指代何物，也未解释为何此呼喊具有紧迫性或权威性，其发出者身份与动机仍属未解之谜。",
+     "role": "原文",
+     "match": "“Beneath it!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1456 “A long time ago",
+     "e": "“Certainly,” replied Captain Nemo quietly. “A long time ago nature made under this tongue of land what man has this day made on its surface.”",
+     "loc": "第 27 章 · 1456 · 先定位原文再独立生成",
+     "n": "该短语强调自然在远古时期于陆地之下形成的结构，与人类今日在地表建造的成果形成对比。自然的“地下造物”暗示地质或生物遗迹，而“人所造”则指向现代工程，二者在时间与方式上形成张力。但原文未说明“自然造物”具体为何物，也未解释“人所造”是否指建筑或科技，这一对比的深层意义尚不明确。",
+     "role": "原文",
+     "match": "“A long time ago nature made under this tongue of land what man has th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　地下造物 / 人所造 / 自然造物 / 人所造"
+    },
+    {
+     "t": "第 27 章 · 1457 Such a passage e",
+     "e": "“What! Such a passage exists?”",
+     "loc": "第 27 章 · 1457 · 先定位原文再独立生成",
+     "n": "该短语表达说话者对某条通道或路径存在的惊讶，暗示此前未被知晓或被认为不可能存在。其语气带有质疑与震惊，常用于回应意外发现。短语中的“such”强调该通道的特殊性或不可预期性，而“exists”则确认其客观存在。未解决的问题是：说话者为何此前未察觉该通道？是否因信息缺失或认知偏差？",
+     "role": "原文",
+     "match": "Such a passage exists?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　such"
+    },
+    {
+     "t": "第 27 章 · 1458 “Yes; a subterra",
+     "e": "“Yes; a subterranean passage, which I have named the Arabian Tunnel. It takes us beneath Suez, and opens into the Gulf of Pelusium.”",
+     "loc": "第 27 章 · 1458 · 先定位原文再独立生成",
+     "n": "该句明示说话者确认存在一条地下通道，命名为“阿拉伯隧道”，并指出其穿越苏伊士、通向佩鲁西姆湾。此命名暗示其地理或历史关联性，但未说明命名依据。隧道功能与路径明确，但未解释为何选择“阿拉伯”之名，亦未交代其建造者或目的。原文未解决“为何命名‘阿拉伯’”这一具体问题。",
+     "role": "原文",
+     "match": "“Yes; a subterranean passage, which I have named the Arabian Tunnel.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　阿拉伯隧道 / 阿拉伯 / 为何命名‘阿拉伯"
+    },
+    {
+     "t": "第 27 章 · 1459 “But this isthmu",
+     "e": "“But this isthmus is composed of nothing but quicksands.”",
+     "loc": "第 27 章 · 1459 · 先定位原文再独立生成",
+     "n": "该句明示该地峡由流沙构成，强调其危险性与不可通行性。短语“nothing but”强化了排他性，暗示无其他物质存在，凸显环境的单一危险性。此描述与前文可能提及的地理或军事背景形成对比，暗示此处为绝境。未解决的问题：为何作者未说明流沙的成因或是否可被克服？",
+     "role": "原文",
+     "match": "“But this isthmus is composed of nothing but quicksands.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1460 But at fifty-fiv",
+     "e": "“To a certain depth. But at fifty-five yards only, there is a solid layer of rock.”",
+     "loc": "第 27 章 · 1460 · 先定位原文再独立生成",
+     "n": "该句表明在五十英尺深时，岩层突然变为实心岩石，暗示此前为松散沉积物。此转折强调地质结构的突变，为后续挖掘或钻探提供关键限制。明示的是深度与岩性关系，但未说明为何此处岩层突然变硬，亦未解释其对工程操作的实际影响。",
+     "role": "原文",
+     "match": "But at fifty-five yards only, there is a solid layer of rock.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1461 “Did you discove",
+     "e": "“Did you discover this passage by chance?” I asked, more and more surprised.",
+     "loc": "第 27 章 · 1461 · 先定位原文再独立生成",
+     "n": "这句话是说话者对对方发现通道方式的直接询问，带有惊讶语气，暗示通道并非显而易见或常规路径。其“by chance”表明说话者默认对方是偶然发现，而非刻意或系统性探索，这与通道的隐蔽性或重要性形成潜在矛盾。未说明通道是否被设计为可被偶然发现，也未解释为何说话者如此惊讶。",
+     "role": "原文",
+     "match": "“Did you discover this passage by chance?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1462 I then sought fo",
+     "e": "“Chance and reasoning, sir; and by reasoning even more than by chance. Not only does this passage exist, but I have profited by it several times. Without that I should not have ventured this day into the impassable Red Sea. I noticed that in the Red Sea and in the Mediterranean there existed a certain number of fishes of a kind perfectly identical—ophidia, fiatoles, girelles, and exocœti. Certain of that fact, I asked myself, was it possible that there was no communication between the two seas? If there was, the subterranean current must necessarily run from the Red Sea to the Mediterranean, from the sole cause of difference of level. I caught a large number of fishes in the neighborhood of Suez. I passed a copper ring through their tails, and threw them back into the sea. Some months later, on the coast of Syria, I caught some of my fish ornamented with the ring. Thus the communication between the two was proved. I then sought for it with my Nautilus; I discovered it, ventured into it, and before long, sir, you too will have passed through my Arabian Tunnel!”",
+     "loc": "第 27 章 · 1462 · 先定位原文再独立生成",
+     "n": "作者在确认红海与地中海间存在水下通道后，使用“Nautilus”主动探测并进入该通道。此句明示其已成功定位并穿越通道，强调工具与行动的直接关联。Nautilus作为关键设备，象征其科技能力，而“ventured into”暗示冒险性与未知性。但原文未说明通道的具体位置、深度或是否可通行于人类，亦未解释为何“你也会通过我的阿拉伯隧道”，此语含未解悬念。",
+     "role": "原文",
+     "match": "I then sought for it with my Nautilus; I discovered it, ventured into ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你也会通过我的阿拉伯隧道"
+    },
+    {
+     "t": "第 28 章 · 1465 Soon Djeddah was",
+     "e": "THAT SAME EVENING, IN 21° 30’ north latitude, the Nautilus floated on the surface of the sea, approaching the Arabian coast. I saw Djeddah, the most important counting-house of Egypt, Syria, Turkey, and India. I distinguished clearly enough its buildings, the vessels anchored at the quays, and those whose draught of water obliged them to anchor in the roads. The sun, rather low on the horizon, struck full on the houses of the town, bringing out their whiteness. Outside, some wooden cabins, and some made of reeds, showed the quarter inhabited by the Bedouins. Soon Djeddah was shut out from view by the shadows of night, and the Nautilus found herself under water slightly phosphorescent.",
+     "loc": "第 28 章 · 1465 · 先定位原文再独立生成",
+     "n": "当夜幕降临，夜色遮蔽了达赫拉港的景象，鹦鹉螺号随之潜入海面下，海水因生物发光而泛着微光。这一过渡既标志着视觉观察的终止，也象征着从陆地文明到海洋未知的转换。夜色遮蔽城市与船只，暗示人类活动的暂时隐退，而“磷光海水”则预示潜行状态的开始。但原文未说明为何此时选择下潜，是否因安全、任务或自然现象？",
+     "role": "原文",
+     "match": "Soon Djeddah was shut out from view by the shadows of night, and the N",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　磷光海水"
+    },
+    {
+     "t": "第 28 章 · 1466 The Nautilus ret",
+     "e": "The next day, the 10th of February, we sighted several ships running to windward. The Nautilus returned to its submarine navigation; but at noon, when her bearings were taken, the sea being deserted, she rose again to her waterline.",
+     "loc": "第 28 章 · 1466 · 先定位原文再独立生成",
+     "n": "“the Nautilus returned to its submarine navigation”表明潜艇重新潜入水下，执行隐蔽航行；“but at noon, when her bearings were taken”显示在正午进行定位观测，暗示此时需浮出水面。海面空无一船，说明环境安全，故“she rose again to her waterline”是为获取准确航向数据。未解决的问题：为何仅在正午观测？是否与日光或仪器精度有关？",
+     "role": "原文",
+     "match": "The Nautilus returned to its submarine navigation; but at noon, when h",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the Nautilus returned to its submarine navigation"
+    },
+    {
+     "t": "第 28 章 · 1467 Accompanied by N",
+     "e": "Accompanied by Ned and Conseil, I seated myself on the platform. The coast on the eastern side looked like a mass faintly printed upon a damp fog.",
+     "loc": "第 28 章 · 1467 · 先定位原文再独立生成",
+     "n": "我与内德和孔塞伊一同坐在平台上，这一动作标志着观察视角的正式确立。短语“accompanied by”表明两人作为随行者，共同参与此场景，暗示其功能性角色——可能提供协助或见证。平台位置与东岸雾景形成空间对照，但未说明为何选择此处或为何三人同坐。原文未解释“我”为何在此刻决定就座，也未交代平台与后续观察行为的直接关联。",
+     "role": "原文",
+     "match": "Accompanied by Ned and Conseil, I seated myself on the platform.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　accompanied by"
+    },
+    {
+     "t": "第 28 章 · 1468 We were leaning ",
+     "e": "We were leaning on the sides of the pinnace, talking of one thing and another, when Ned Land, stretching out his hand toward a spot on the sea, said:",
+     "loc": "第 28 章 · 1468 · 先定位原文再独立生成",
+     "n": "众人倚靠小艇边沿闲聊时，环境尚属放松状态，暗示尚未进入紧张情节。此句为场景铺垫，通过“leaning”与“talking”展现人物间非正式互动，为后文Ned Land突然指向海面制造反差。该短语与后文动作形成对比：闲聊中突现专注凝视，暗示即将发生重要事件。但未说明为何众人此时聚集于此，亦未交代对话内容与后续动作的关联性。",
+     "role": "原文",
+     "match": "We were leaning on the sides of the pinnace, talking of one thing and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1469 “Do you see anyt",
+     "e": "“Do you see anything there, sir?”",
+     "loc": "第 28 章 · 1469 · 先定位原文再独立生成",
+     "n": "这句话是直接询问对方是否在某个特定位置或情境中察觉到什么，带有礼貌的敬语“sir”，暗示说话者对听者地位或权威的尊重。其核心功能是引导对方注意某个视觉或感知上的细节，可能用于确认观察结果或引发进一步对话。但原文未说明“那里”具体指什么，也未交代说话者为何如此提问，因此无法判断其真实意图或上下文动机。",
+     "role": "原文",
+     "match": "“Do you see anything there, sir?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　那里"
+    },
+    {
+     "t": "第 28 章 · 1470 “No, Ned,” I rep",
+     "e": "“No, Ned,” I replied; “but I have not your eyes, you know.”",
+     "loc": "第 28 章 · 1470 · 先定位原文再独立生成",
+     "n": "这句话是说话者对Ned的回应，明确否定Ned的某种假设或期待。说话者承认自己“没有你的眼睛”，暗示自己在观察力或判断力上不如Ned，但“you know”一词带出一种自知之明的语气，可能暗含谦逊或无奈。此句未解释“眼睛”具体指视觉能力还是象征性认知力，也未说明Ned此前说了什么，因此无法判断对话的完整语境。",
+     "role": "原文",
+     "match": "“No, Ned,” I replied; “but I have not your eyes, you know.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　没有你的眼睛 / 眼睛"
+    },
+    {
+     "t": "第 28 章 · 1471 “Look well,” sai",
+     "e": "“Look well,” said Ned, “there, on the starboard beam, about the height of the lantern! Do you not see a mass which seems to move?”",
+     "loc": "第 28 章 · 1471 · 先定位原文再独立生成",
+     "n": "“Look well,” said Ned，强调需专注观察特定位置：星板方向、灯高处。此短语引导注意力至视觉焦点，暗示该处有异常动态，与后文“seems to move”形成因果关联。明示观察指令与空间坐标，但未说明为何此位置关键，亦未解释为何“移动”值得警觉。原文未解决“为何此处异常”这一未明示动机。",
+     "role": "原文",
+     "match": "“Look well,” said Ned, “there, on the starboard beam, about the height",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　移动 / 为何此处异常"
+    },
+    {
+     "t": "第 28 章 · 1472 “Certainly,” sai",
+     "e": "“Certainly,” said I, after close attention; “I see something like a long black body on the top of the water.”",
+     "loc": "第 28 章 · 1472 · 先定位原文再独立生成",
+     "n": "我经过仔细观察后确认所见之物，描述为“类似一个长而黑的物体浮在水面”。此语表明观察者已主动聚焦细节，且用“类似”暗示不确定，体现谨慎态度。该描述与前文“close attention”直接呼应，强调观察过程的严谨性。但未说明该物体是否移动或是否为真实存在，原文未解决其本质属性问题。",
+     "role": "原文",
+     "match": "“Certainly,” said I, after close attention; “I see something like a lo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　类似一个长而黑的物体浮在水面 / 类似"
+    },
+    {
+     "t": "第 28 章 · 1473 It was a giganti",
+     "e": "And certainly before long the black object was not more than a mile from us. It looked like a great sand-bank deposited in the open sea. It was a gigantic dugong!",
+     "loc": "第 28 章 · 1473 · 先定位原文再独立生成",
+     "n": "该句明示观察者确认眼前黑色物体为巨型海牛，此前描述其如沙丘，暗示视觉错觉或距离感导致误判。短语“gigantic”强调体型之巨，与前文“not more than a mile”形成空间对比，凸显其异常。但原文未解释为何海牛会出现在开阔海域，亦未说明其为何呈现黑色或为何被误认为沙丘，这些细节仍存疑。",
+     "role": "原文",
+     "match": "It was a gigantic dugong!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1474 Ned Land looked ",
+     "e": "Ned Land looked eagerly. His eyes shone with covetousness at the sight of the animal. His hand seemed ready to harpoon it. One would have thought he was waiting the moment to throw himself into the sea, and attack it in its element.",
+     "loc": "第 28 章 · 1474 · 先定位原文再独立生成",
+     "n": "Ned Land的“eagerly”表明他极度渴望行动，目光聚焦于眼前动物，暗示其狩猎本能被激发。此短语与后文“eyes shone with covetousness”“hand ready to harpoon”形成递进，强化其攻击欲。但原文未说明他为何如此急切——是因饥饿、职业本能，还是对动物的特殊兴趣？此动机未被解释。",
+     "role": "原文",
+     "match": "Ned Land looked eagerly.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　hand ready to harpoon"
+    },
+    {
+     "t": "第 28 章 · 1475 At this instant ",
+     "e": "At this instant Captain Nemo appeared on the platform. He saw the dugong, understood the Canadian’s attitude, and addressing him, said:",
+     "loc": "第 28 章 · 1475 · 先定位原文再独立生成",
+     "n": "此时尼摩船长出现在平台上，这一动作标志着他主动介入当前情境。短语“At this instant”强调事件发生的即时性，暗示此前无此动作，而“appeared on the platform”表明他从隐蔽或静止状态突然现身，具有戏剧性转折意味。此句明示尼摩船长的出现是关键节点，但未说明他为何选择此刻现身，也未解释平台位置与事件关联，这一动机仍属未解。",
+     "role": "原文",
+     "match": "At this instant Captain Nemo appeared on the platform.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1476 “If you held a h",
+     "e": "“If you held a harpoon just now, Master Land, would it not burn your hand?”",
+     "loc": "第 28 章 · 1476 · 先定位原文再独立生成",
+     "n": "该句以假设语气质问“陆先生”是否刚握过捕鲸叉，暗示其灼热，实则暗指陆先生曾参与捕鲸或接触危险工具。短语“just now”强调时间临近，强化紧迫感；“would it not burn”通过反问制造悬念，暗示前文或上下文存在灼伤事件。未明示陆先生是否真握过叉，亦未说明灼伤是否真实发生，仅通过设问引导读者联想。原文未解决：陆先生是否真曾接触捕鲸叉？灼伤是否为虚构或隐喻？",
+     "role": "原文",
+     "match": "“If you held a harpoon just now, Master Land, would it not burn your h",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　陆先生"
+    },
+    {
+     "t": "第 28 章 · 1477 “Just so, sir.”",
+     "e": "“Just so, sir.”",
+     "loc": "第 28 章 · 1477 · 先定位原文再独立生成",
+     "n": "“Just so, sir.” 是一种简洁的确认性回应，表明说话者认同对方所述内容，带有礼貌与尊重。它常用于正式或权威语境中，暗示听者已理解并接受对方观点。该短语与上下文中的权力关系或对话节奏相关，可能强化说话者对话语的掌控。但原文未说明该回应是否带有隐含的质疑或情感色彩，也未解释其在更大语境中的功能。",
+     "role": "原文",
+     "match": "“Just so, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1478 “And you would n",
+     "e": "“And you would not be sorry to go back, for one day, to your trade of a fisherman, and to add this cetacean to the list of those you have already killed?”",
+     "loc": "第 28 章 · 1478 · 先定位原文再独立生成",
+     "n": "该短语通过假设性提问，将对话对象拉回其过往职业——渔民，暗示其曾依赖捕鲸为生。此句以“你不会后悔”为前提，暗含对当前行为的道德拷问，同时“for one day”强调可能性而非必然性，使语气更具试探性。它与后文“add this cetacean”形成因果链条：若回归旧业，是否仍愿继续杀戮？原文未解决的问题是：此假设是否基于对方真实经历？是否隐含作者对“渔民”身份的预设？",
+     "role": "原文",
+     "match": "“And you would not be sorry to go back, for one day, to your trade of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你不会后悔 / 渔民"
+    },
+    {
+     "t": "第 28 章 · 1479 “I should not, s",
+     "e": "“I should not, sir.”",
+     "loc": "第 28 章 · 1479 · 先定位原文再独立生成",
+     "n": "该短语为直接引语，角色以“我”自称，表达拒绝或否定某种要求，语气中带敬意（“sir”）与克制。其结构“should not”表明说话者认为对方的请求不合宜或不应当，暗示存在道德、规则或情境约束。此语未说明拒绝的具体内容，也未交代对方身份或场景，故无法判断其是否为正式回应或情绪性表达。未解决的问题：为何角色如此坚决拒绝？是否有隐含的权力或立场冲突？",
+     "role": "原文",
+     "match": "“I should not, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1480 “Well, you can t",
+     "e": "“Well, you can try.”",
+     "loc": "第 28 章 · 1480 · 先定位原文再独立生成",
+     "n": "“well”在此处为缓和语气的过渡词，暗示说话人对提议持保留态度；“you can try”表面开放，实则隐含“失败可能性高”的潜台词。该短语既非完全拒绝，也非积极鼓励，体现一种委婉的劝阻。其与上下文的联系在于，它常用于回应对方的坚持或请求，暗示“你若执意，后果自负”。未解决的问题：说话人是否真正相信对方能成功？“try”是否包含对失败的默许？",
+     "role": "原文",
+     "match": "“Well, you can try.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well / 失败可能性高 / 你若执意，后果自负"
+    },
+    {
+     "t": "第 28 章 · 1481 “Thank you, sir,",
+     "e": "“Thank you, sir,” said Ned Land, his eyes flaming.",
+     "loc": "第 28 章 · 1481 · 先定位原文再独立生成",
+     "n": "这句话是尼德·兰对某人表达感谢，但“eyes flaming”暗示他情绪激烈，感谢中夹杂着愤怒或不满。此描写通过外貌细节强化人物性格，暗示其表面礼貌下隐藏强烈情绪。原文未解释他为何感谢，也未说明“sir”指谁，导致动机不明。此句明示动作与神态，但未明示原因或对象，留下情绪与语境的悬而未决。",
+     "role": "原文",
+     "match": "“Thank you, sir,” said Ned Land, his eyes flaming.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1482 “Only,” continue",
+     "e": "“Only,” continued the captain, “I advise you for your own sake not to miss the creature.”",
+     "loc": "第 28 章 · 1482 · 先定位原文再独立生成",
+     "n": "“Only”在此处强调转折，暗示前文可能有相反建议或预期，而“我建议你为自身利益不要错过它”则明确表达劝告意图。该句承接前文语境，通过“for your own sake”强化劝告的利害关系，暗示该“creature”具有不可忽视的价值或危险性。但原文未说明“creature”具体为何物，也未解释为何“only”在此处转折，其语用动机尚不明确。",
+     "role": "原文",
+     "match": "“Only,” continued the captain, “I advise you for your own sake not to ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我建议你为自身利益不要错过它 / only"
+    },
+    {
+     "t": "第 28 章 · 1483 “Is the dugong d",
+     "e": "“Is the dugong dangerous to attack?” I asked, in spite of the Canadian’s shrug of the shoulders.",
+     "loc": "第 28 章 · 1483 · 先定位原文再独立生成",
+     "n": "这句话是提问者直接向对方提出的一个具体疑问，意在确认儒艮是否具有攻击性。提问时“in spite of the Canadian’s shrug of the shoulders”暗示对方态度轻蔑或不以为然，但提问者仍坚持追问，说明其对儒艮的潜在危险性存有疑虑。该短语与后文可能的回应形成张力，但原文未交代对方如何回应，也未说明提问者为何如此执着，这构成一个未解决的互动悬念。",
+     "role": "原文",
+     "match": "“Is the dugong dangerous to attack?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1484 “Yes,” replied t",
+     "e": "“Yes,” replied the captain; “sometimes the animal turns upon its assailants and overturns their boat. But for Master Land, this danger is not to be feared. His eye is prompt, his arm sure.”",
+     "loc": "第 28 章 · 1484 · 先定位原文再独立生成",
+     "n": "船长确认了动物可能反扑翻船的危险性，但强调对“陆先生”而言无须担忧，因其反应敏捷、出手精准。此处“sometimes the animal turns upon its assailants”是船长对前文危险情境的补充说明，与后文“not to be feared”形成对比，凸显陆先生的特殊性。未解决的问题：为何陆先生能避免危险？其能力是否依赖于特定条件？",
+     "role": "原文",
+     "match": "“Yes,” replied the captain; “sometimes the animal turns upon its assai",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　陆先生"
+    },
+    {
+     "t": "第 28 章 · 1485 Six oarsmen took",
+     "e": "At this moment seven men of the crew, mute and immovable as ever, mounted the platform. One carried a harpoon and a line similar to those employed in catching whales. The pinnace was lifted from the bridge, pulled from its socket, and let down into the sea. Six oarsmen took their seats, and the coxswain went to the tiller. Ned, Conseil, and I went to the back of the boat.",
+     "loc": "第 28 章 · 1485 · 先定位原文再独立生成",
+     "n": "六名划桨手入座，舵手前往舵柄处，表明小艇已准备就绪，进入操控阶段。此动作与前文“七名船员登台”“小艇下水”形成操作序列，体现分工明确。舵手位置暗示小艇将由其操控方向，而划桨手负责推进。但原文未说明舵手如何指挥或协调划桨手，也未交代小艇下水后是否立即启航，存在操作流程未展开的问题。",
+     "role": "原文",
+     "match": "Six oarsmen took their seats, and the coxswain went to the tiller.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　七名船员登台 / 小艇下水"
+    },
+    {
+     "t": "第 28 章 · 1486 “You are not com",
+     "e": "“You are not coming, captain?” I asked.",
+     "loc": "第 28 章 · 1486 · 先定位原文再独立生成",
+     "n": "这句话是说话者对船长的直接提问，语气中带有一丝惊讶或确认的意味。它表明说话者原本预期船长会同行，但现发现对方并未参与。短语中的“captain”是尊称，暗示说话者与船长关系非平等，可能为下属或乘客。此句未说明为何船长不前往，也未解释说话者的动机，仅呈现一个未完成的互动场景。未解决的问题：说话者为何如此关切船长是否同行？",
+     "role": "原文",
+     "match": "“You are not coming, captain?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1487 “No, sir, but I ",
+     "e": "“No, sir, but I wish you good sport.”",
+     "loc": "第 28 章 · 1487 · 先定位原文再独立生成",
+     "n": "这句话是礼貌的拒绝后附加的祝福语，明示说话者虽不参与或不支持对方的行动，但仍愿对方玩得愉快。其结构由否定回应与祝愿构成，体现社会礼仪中的克制与善意。未解决的问题是：为何说话者如此克制，是否暗示其立场或情绪？",
+     "role": "原文",
+     "match": "“No, sir, but I wish you good sport.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1488 The boat put off",
+     "e": "The boat put off, and lifted by the six rowers, drew rapidly toward the dugong, which floated about two miles from the Nautilus.",
+     "loc": "第 28 章 · 1488 · 先定位原文再独立生成",
+     "n": "小艇离岸后，由六名划手奋力划动，迅速向约两英里外的海牛靠近。短语“lifted by the six rowers”强调划手提供动力，使小艇脱离静止状态，与“drew rapidly”形成因果关系，体现速度与力量的协同。未说明划手是否同步或小艇是否稳定，此细节尚存疑问。",
+     "role": "原文",
+     "match": "The boat put off, and lifted by the six rowers, drew rapidly toward th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1489 But here the cor",
+     "e": "Arrived some cables’ length from the cetacean, the speed slackened, and the oars dipped noiselessly into the quiet waters. Ned Land, harpoon in hand, stood in the fore part of the boat. The harpoon used for striking the whale is generally attached to a very long cord, which runs out rapidly as the wounded creature draws it after him. But here the cord was not more than ten fathoms long, and the extremity was attached to a small barrel, which, by floating, was to show the course the dugong took under the water.",
+     "loc": "第 28 章 · 1489 · 先定位原文再独立生成",
+     "n": "此处绳索仅十英寻长，末端连着浮桶，用于标记海牛水下行踪。此设计不同于常规捕鲸绳，后者需长绳拖曳伤兽。浮桶机制暗示目标非鲸类，而是潜行的海牛，且需水面追踪。但为何仅十英寻？若海牛潜深或逃逸，此绳长是否足够？原文未说明浮桶如何确保绳索不缠绕或断裂，亦未解释为何不采用更长绳索。",
+     "role": "原文",
+     "match": "But here the cord was not more than ten fathoms long, and the extremit",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1490 This dugong, whi",
+     "e": "I stood, and carefully watched the Canadian’s adversary. This dugong, which also bears the name of the halicore, closely resembles the manatee; its oblong body terminated in a lengthened tail, and its lateral fins in perfect fingers. Its difference from the manatee consisted in its upper jaw, which was armed with two long and pointed teeth, which formed on each side diverging tusks.",
+     "loc": "第 28 章 · 1490 · 先定位原文再独立生成",
+     "n": "该段落明确指出，这种海牛（dugong）也被称为海牛（halicore），外形与海牛相似，强调其身体呈长椭圆形、尾部延长、侧鳍如手指状。此描述通过对比“海牛”与“海牛”（实际为同一物种的不同名称）建立认知锚点，帮助读者理解其形态特征。但原文未解释为何同一物种会拥有两个名称，也未说明“halicore”是否为误译或方言用法。",
+     "role": "原文",
+     "match": "This dugong, which also bears the name of the halicore, closely resemb",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　海牛 / 海牛"
+    },
+    {
+     "t": "第 28 章 · 1491 This dugong, whi",
+     "e": "This dugong, which Ned Land was preparing to attack, was of colossal dimensions; it was more than seven yards long. It did not move, and seemed to be sleeping on the waves, which circumstance made it easier to capture.",
+     "loc": "第 28 章 · 1491 · 先定位原文再独立生成",
+     "n": "该句明确指出，尼德·兰正准备攻击的海牛体型巨大，超过七码长。此描述强调攻击对象的规模，暗示其危险性或价值，同时“准备攻击”表明行动尚未发生，为后续情节埋下伏笔。但原文未说明尼德为何选择攻击，也未解释海牛为何静止不动，这构成一个未解答的具体问题：攻击动机与海牛状态之间的因果关系尚不明确。",
+     "role": "原文",
+     "match": "This dugong, which Ned Land was preparing to attack, was of colossal d",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　准备攻击"
+    },
+    {
+     "t": "第 28 章 · 1492 The boat approac",
+     "e": "The boat approached within six yards of the animal. The oars rested on the rowlocks. I half rose. Ned Land, his body thrown a little back, brandished the harpoon in his experienced hand.",
+     "loc": "第 28 章 · 1492 · 先定位原文再独立生成",
+     "n": "小艇在距动物六码内时，划桨停驻于桨架，暗示距离已近至可实施攻击。此距离为关键临界点，既非过远无法出手，亦非过近易遭反制。作者以“六码”量化危险阈值，强化紧张感。但未说明动物是否察觉逼近，亦未交代艇上人员是否已同步准备应对，此细节悬而未决。",
+     "role": "原文",
+     "match": "The boat approached within six yards of the animal.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　六码"
+    },
+    {
+     "t": "第 28 章 · 1493 Suddenly a hissi",
+     "e": "Suddenly a hissing noise was heard, and the dugong disappeared. The harpoon, although thrown with great force, had apparently only struck the water.",
+     "loc": "第 28 章 · 1493 · 先定位原文再独立生成",
+     "n": "该句描述了突然出现的嘶嘶声与海牛瞬间消失的同步现象，暗示攻击未命中目标。嘶嘶声可能来自水下气泡或武器入水，而海牛消失表明其迅速逃离或沉没。两者并列强调事件的突发性与不可控性。未解决的问题：为何海牛未被击中却立即消失？是否因水下声波干扰或其本能反应？",
+     "role": "原文",
+     "match": "Suddenly a hissing noise was heard, and the dugong disappeared.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1494 exclaimed the Ca",
+     "e": "“Curse it!” exclaimed the Canadian furiously; “I have missed it!”",
+     "loc": "第 28 章 · 1494 · 先定位原文再独立生成",
+     "n": "该短语表明加拿大人情绪激动地喊出“该死”，并承认自己错过目标。其“furiously”强调情绪强度，与“missed it”形成因果——因失误引发愤怒。此句为直接引语，明示人物反应与事件结果。未解决的问题：为何他如此执着于“它”？是否涉及前文未交代的赌注或任务？",
+     "role": "原文",
+     "match": "exclaimed the Canadian furiously; “I have missed it!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　该死"
+    },
+    {
+     "t": "第 28 章 · 1495 “No,” said I; “t",
+     "e": "“No,” said I; “the creature is wounded—look at the blood; but your weapon has not stuck in his body.”",
+     "loc": "第 28 章 · 1495 · 先定位原文再独立生成",
+     "n": "说话者否定对方的某种假设，指出“生物”确实受伤（有血迹），但对方的武器未嵌入其体内，暗示攻击未成功或武器无效。此句通过对比“受伤”与“未刺入”形成矛盾，强化对武器失效的质疑。未解决的问题：为何血迹存在却无武器残留？是否另有伤口？",
+     "role": "原文",
+     "match": "“No,” said I; “the creature is wounded—look at the blood; but your wea",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　生物 / 受伤 / 未刺入"
+    },
+    {
+     "t": "第 28 章 · 1496 My harpoon!”",
+     "e": "“My harpoon! My harpoon!” cried Ned Land.",
+     "loc": "第 28 章 · 1496 · 先定位原文再独立生成",
+     "n": "“我的鱼叉！”是尼德·兰在发现鱼叉丢失或被夺时的惊呼，直接体现他对工具的依赖与情绪的急迫。此呼喊与前文“我的鱼叉”形成重复强调，强化其重要性。但原文未说明鱼叉为何丢失、是否被他人夺走，或他是否已确认物品状态，这些细节未被解答。",
+     "role": "原文",
+     "match": "My harpoon!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我的鱼叉！ / 我的鱼叉"
+    },
+    {
+     "t": "第 28 章 · 1497 The sailors rowe",
+     "e": "The sailors rowed on, and the coxswain made for the floating barrel. The harpoon regained, we followed in pursuit of the animal.",
+     "loc": "第 28 章 · 1497 · 先定位原文再独立生成",
+     "n": "船员们继续划桨，舵手则朝漂浮的木桶驶去，表明他们正从追捕鲸鱼的行动中暂时转移目标，可能为回收失落的捕鲸工具。此句明示了舵手的主动选择与船员的持续动作，暗示团队协作中的分工。但未说明为何木桶如此重要，也未解释为何此时选择回收而非继续追捕，这一决策动机尚不明确。",
+     "role": "原文",
+     "match": "The sailors rowed on, and the coxswain made for the floating barrel.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1498 Its wound had no",
+     "e": "The latter came now and then to the surface to breathe. Its wound had not weakened it, for it shot onward with great rapidity.",
+     "loc": "第 28 章 · 1498 · 先定位原文再独立生成",
+     "n": "该句说明生物虽有伤口，却未影响其行动能力，反而以极快速度前进。伤口与行动力之间形成反差，暗示其生命力顽强或伤势非致命。\"shot onward with great rapidity\" 作为结果补足了前半句，构成因果关系。但原文未解释伤口具体位置或为何未致其衰弱，亦未说明其运动方式是否受环境影响。",
+     "role": "原文",
+     "match": "Its wound had not weakened it, for it shot onward with great rapidity.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1499 Several times it",
+     "e": "The boat, rowed by strong arms, flew on its track. Several times it approached within some few yards, and the Canadian was ready to strike, but the dugong made off with a sudden plunge, and it was impossible to reach it.",
+     "loc": "第 28 章 · 1499 · 先定位原文再独立生成",
+     "n": "该句描述加拿大人多次将船靠近 dugong 仅数码之遥，但每次对方都突然潜入水中逃脱。此动作体现 dugong 的敏捷与加拿大人的追击策略。短语“within some few yards”强调距离极近，暗示加拿大人已尽力逼近，但“the Canadian was ready to strike”表明其准备攻击却未成功。未解决的问题：为何 dugong 总在关键时刻潜逃？是否因水下环境或其本能？",
+     "role": "原文",
+     "match": "Several times it approached within some few yards, and the Canadian wa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1500 Imagine the pass",
+     "e": "Imagine the passion which excited impatient Ned Land! He hurled at the unfortunate creature the most energetic expletives in the English tongue. For my part I was only vexed to see the dugong escape all our attacks.",
+     "loc": "第 28 章 · 1500 · 先定位原文再独立生成",
+     "n": "该句明示尼德·兰因急躁而情绪激昂，其行为表现为对猎物的激烈斥骂，凸显其冲动性格。短语“Imagine the passion”引导读者想象其情绪强度，与后文“hurled expletives”形成因果呼应，强化其愤怒的外显行为。但原文未解释为何他如此愤怒——是否因未捕获猎物？或另有隐情？此问题未被解答。",
+     "role": "原文",
+     "match": "Imagine the passion which excited impatient Ned Land!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　hurled expletives"
+    },
+    {
+     "t": "第 28 章 · 1501 We pursued it wi",
+     "e": "We pursued it without relaxation for an hour, and I began to think it would prove difficult to capture, when the animal, possessed with the perverse idea of vengeance, of which he had cause to repent, turned upon the pinnace and assailed us in its turn.",
+     "loc": "第 28 章 · 1501 · 先定位原文再独立生成",
+     "n": "我们持续追击一小时，我开始觉得捕获它会很困难。此句明示追捕过程漫长且无间断，暗示猎物异常难缠。后文提及动物“转而攻击”，说明其行为突变，与“追捕困难”形成因果关联。但原文未解释为何“一小时”后才出现反击，也未说明动物为何“有复仇之念”，这些动机与时机的衔接尚无解释。",
+     "role": "原文",
+     "match": "We pursued it without relaxation for an hour, and I began to think it ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　转而攻击 / 追捕困难 / 一小时 / 有复仇之念"
+    },
+    {
+     "t": "第 28 章 · 1502 This maneuver di",
+     "e": "This maneuver did not escape the Canadian.",
+     "loc": "第 28 章 · 1502 · 先定位原文再独立生成",
+     "n": "该句明示加拿大人察觉了某项行动，暗示其具备警觉性或情报能力。短语“did not escape”强调行动未被隐藏，加拿大人主动发现，说明对方可能未采取隐蔽手段。但未说明加拿大人如何发现，也未交代行动性质或时间点，故无法判断其是否主动或被动察觉，以及该行动是否具有战略意义。",
+     "role": "原文",
+     "match": "This maneuver did not escape the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1503 “Look out!”",
+     "e": "“Look out!” he cried.",
+     "loc": "第 28 章 · 1503 · 先定位原文再独立生成",
+     "n": "“Look out!” 是一个警示性呼喊，用于提醒他人注意潜在危险。该短语常用于紧急或突发情境，语气急促，具有即时性。它与“he cried”结合，表明说话者情绪紧张，可能正面临突发状况。但原文未说明危险性质或听者反应，也未交代为何此时发出警告，这些细节尚待补充。",
+     "role": "原文",
+     "match": "“Look out!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1504 The coxswain sai",
+     "e": "The coxswain said some words in his outlandish tongue, doubtless warning the men to keep on their guard.",
+     "loc": "第 28 章 · 1504 · 先定位原文再独立生成",
+     "n": "船长用一种古怪的语言说了几句话，显然在提醒众人保持警惕。此处“outlandish tongue”表明语言陌生且非主流，暗示沟通障碍或文化差异；“doubtless warning”是作者推断，非直接陈述，体现对意图的合理推测。未解决的问题：为何船长选择这种语言？是否因对方不识此语而故意为之？",
+     "role": "原文",
+     "match": "The coxswain said some words in his outlandish tongue, doubtless warni",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1505 The dugong came ",
+     "e": "The dugong came within twenty feet of the boat, stopped, sniffed the air briskly with its large nostrils (not pierced at the extremity, but in the upper part of its muzzle). Then taking a spring he threw himself upon us.",
+     "loc": "第 28 章 · 1505 · 先定位原文再独立生成",
+     "n": "海牛逼近小船二十英尺处停下，用大鼻孔快速嗅探空气，鼻孔位于吻部上端而非末端。这一行为显示其警觉性与环境感知能力，为后续扑向船体做准备。动作顺序体现其主动评估后攻击的策略。未说明其为何选择此时扑击，是否因嗅觉发现异常或受干扰，尚无明确解释。",
+     "role": "原文",
+     "match": "The dugong came within twenty feet of the boat, stopped, sniffed the a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1506 The pinnace coul",
+     "e": "The pinnace could not avoid the shock, and half upset, shipped at least two tons of water, which had to be emptied; but thanks to the coxswain, we caught it sideways, not full front, so we were not quite overturned. While Ned Land, clinging to the bows, belabored the gigantic animal with blows from his harpoon, the creature’s teeth were buried in the gunwale, and it lifted the whole thing out of the water, as a lion does a roebuck. We were upset over one another, and I know not how the adventure would have ended, if the Canadian, still enraged with the beast, had not struck it to the heart.",
+     "loc": "第 28 章 · 1506 · 先定位原文再独立生成",
+     "n": "小艇无法避开撞击，半翻状态中灌入至少两吨海水，需紧急排水；但因艇长操控得当，使艇侧向受力，避免完全倾覆。此时尼德·兰紧抓船头，用鱼叉猛击巨兽，而巨兽牙齿咬住船沿，如狮捕鹿般将艇高高掀起，众人在艇内翻滚。若非尼德仍怒火中烧，刺穿巨兽心脏，后果难料。原文未说明巨兽为何未立即死亡，亦未交代艇内人员是否全部脱险。",
+     "role": "原文",
+     "match": "The pinnace could not avoid the shock, and half upset, shipped at leas",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1507 I heard its teet",
+     "e": "I heard its teeth grind on the iron plate, and the dugong disappeared, carrying the harpoon with him. But the barrel soon returned to the surface, and shortly after the body of the animal, turned on its back. The boat came up with it, took it in tow, and made straight for the Nautilus.",
+     "loc": "第 28 章 · 1507 · 先定位原文再独立生成",
+     "n": "听到海牛牙齿摩擦铁板的声音，表明它正被铁板刺穿或夹住，随即消失，暗示其被猎杀并拖入水中。这一声响是猎杀过程的直接证据，与后文“携带鱼叉消失”形成因果链。但未说明铁板为何能刺穿海牛，也未解释为何海牛会主动吞下鱼叉，这些细节未在原文中解答。",
+     "role": "原文",
+     "match": "I heard its teeth grind on the iron plate, and the dugong disappeared,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　携带鱼叉消失"
+    },
+    {
+     "t": "第 28 章 · 1508 It required tack",
+     "e": "It required tackle of enormous strength to hoist the dugong on to the platform. It weighed 10,000 lbs.",
+     "loc": "第 28 章 · 1508 · 先定位原文再独立生成",
+     "n": "该句说明将海牛抬上平台需用极强的起重设备，因其重达一万磅。短语“required tackle of enormous strength”强调操作难度，暗示设备必须具备超常承重能力。此描述与海牛重量直接关联，凸显物理挑战。未解决的问题：为何不使用更现代或更安全的设备？原文未提设备类型或安全措施。",
+     "role": "原文",
+     "match": "It required tackle of enormous strength to hoist the dugong on to the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1509 The next day, Fe",
+     "e": "The next day, February 11th, the larder of the Nautilus was enriched by some more delicate game. A flight of sea-swallows rested on the Nautilus. It was a species of the Sterna nilotica, peculiar to Egypt; its beak is black, head gray and pointed, the eye surrounded by white spots, the back, wings, and tail of a grayish color, the belly and throat white, and claws red. They also took some dozen of Nile ducks, a wild bird of high flavor, its throat and upper part of the head white with black spots.",
+     "loc": "第 28 章 · 1509 · 先定位原文再独立生成",
+     "n": "次日二月十一日，鹦鹉螺号的储藏室因新增猎物而充实。文中明确指出当日捕获了海燕与尼罗鸭，前者为埃及特有物种，后者肉质鲜美。短语“enriched by some more delicate game”表明储藏室因猎物品质优良而增补，与后文对鸟类外貌与风味的描述形成呼应。未解决的问题：为何选择此日狩猎？是否与航行计划或季节性迁徙有关？",
+     "role": "原文",
+     "match": "The next day, February 11th, the larder of the Nautilus was enriched b",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1510 About five o’clo",
+     "e": "About five o’clock in the evening we sighted to the north the Cape of Ras-Mohammed. This cape forms the extremity of Arabia Petræa, comprised between the Gulf of Suez and the Gulf of Acabah.",
+     "loc": "第 28 章 · 1510 · 先定位原文再独立生成",
+     "n": "傍晚五点左右，船员在北方目视到拉姆穆罕默德角，这是阿拉伯佩特拉地区最南端的岬角，位于苏伊士湾与亚喀巴湾之间。此句明示了观测时间与方位，暗示航行方向与地理坐标。但未说明为何选择该时间观测，亦未解释该岬角在航线中的具体作用，如是否为重要地标或避风港。",
+     "role": "原文",
+     "match": "About five o’clock in the evening we sighted to the north the Cape of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1511 It was Mount Hor",
+     "e": "The Nautilus penetrated into the Strait of Jubal, which leads to the Gulf of Suez. I distinctly saw a high mountain, towering between the two gulfs of Ras-Mohammed. It was Mount Horeb, that Sinai at the top of which Moses saw God face to face.",
+     "loc": "第 28 章 · 1511 · 先定位原文再独立生成",
+     "n": "该句明确指出，眼前所见之山即“Mount Horeb”，并强调其传统名称“Sinai”，因摩西曾在此“面对面见神”。此表述将地理实体与宗教典故直接绑定，强化了该山的神圣性。但原文未说明为何此处出现此宗教关联，亦未解释“面对面见神”是否为作者引用或虚构。未解决的问题：作者如何确认此山即摩西所见之山？是否基于历史文献或个人信念？",
+     "role": "原文",
+     "match": "It was Mount Horeb, that Sinai at the top of which Moses saw God face ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　面对面见神 / 面对面见神"
+    },
+    {
+     "t": "第 28 章 · 1512 At six o’clock t",
+     "e": "At six o’clock the Nautilus, sometimes floating, sometimes immersed, passed some distance from Tor, situated at the end of the bay, the waters of which seemed tinted with red, an observation already made by Captain Nemo. Then night fell in the midst of a heavy silence, sometimes broken by the cries of the pelican and other night-birds, and the noise of the waves breaking upon the shore, chafing against the rocks, or the panting of some far-off steamer beating the waters of the gulf with its noisy paddles.",
+     "loc": "第 28 章 · 1512 · 先定位原文再独立生成",
+     "n": "六点时，鹦鹉螺号时而浮起，时而潜入水中，靠近托尔湾尽头。这一描写强调其机动性与隐蔽性，暗示其非自然航行状态，与前文“已由尼莫船长观察到的红水”形成空间与时间上的衔接。浮沉交替暗示其在浅水区或礁石附近活动，但未说明为何选择此时段靠近该地，亦未解释其潜行目的。",
+     "role": "原文",
+     "match": "At six o’clock the Nautilus, sometimes floating, sometimes immersed, p",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　已由尼莫船长观察到的红水"
+    },
+    {
+     "t": "第 28 章 · 1513 From eight to ni",
+     "e": "From eight to nine o’clock the Nautilus remained some fathoms under the water. According to my calculation we must have been very near Suez. Through the panel of the saloon I saw the bottom of the rocks brilliantly lit up by our electric lamp. We seemed to be leaving the straits behind us more and more.",
+     "loc": "第 28 章 · 1513 · 先定位原文再独立生成",
+     "n": "八点至九点间，鹦鹉螺号保持在数英寻水下，此为航行状态的明示。结合“靠近苏伊士”的推算，说明其正穿越狭窄水道，而“岩石底部被电灯照亮”暗示水深适中、地形清晰。但原文未说明为何选择此深度，亦未解释“数英寻”是否为战术或技术必要，此为未解细节。",
+     "role": "原文",
+     "match": "From eight to nine o’clock the Nautilus remained some fathoms under th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　靠近苏伊士 / 岩石底部被电灯照亮 / 数英寻"
+    },
+    {
+     "t": "第 28 章 · 1514 Most impatient t",
+     "e": "At a quarter past nine, the vessel having returned to the surface, I mounted the platform. Most impatient to pass through Captain Nemo’s tunnel, I could not stay in one place, so came to breathe the fresh night-air.",
+     "loc": "第 28 章 · 1514 · 先定位原文再独立生成",
+     "n": "该句明示“我极度渴望穿过尼莫船长的隧道”，此渴望驱动我无法静止，遂前往呼吸新鲜空气。此行为与“返回水面后登平台”构成因果：因急于穿越隧道，故主动离开平台。未解决的问题是：为何“最急切”要穿越隧道？原文未说明动机或隧道的特殊性。",
+     "role": "原文",
+     "match": "Most impatient to pass through Captain Nemo’s tunnel, I could not stay",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我极度渴望穿过尼莫船长的隧道 / 返回水面后登平台 / 最急切"
+    },
+    {
+     "t": "第 28 章 · 1515 Soon in the shad",
+     "e": "Soon in the shadow I saw a pale light, half discolored by the fog, shining about a mile from us.",
+     "loc": "第 28 章 · 1515 · 先定位原文再独立生成",
+     "n": "该句描述观察者在阴影中突然瞥见一盏微弱光源，其色泽因雾气而部分失真，距离约一英里。短语“Soon in the shadow”暗示视觉突现与环境暗部的对比，“half discolored by the fog”强调雾气对光色的物理干扰，而“shining about a mile from us”则提供空间参照。未解决的问题：为何雾气仅部分改变光色，而非完全遮蔽？是否因光源强度或雾的密度分布所致？",
+     "role": "原文",
+     "match": "Soon in the shadow I saw a pale light, half discolored by the fog, shi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1516 “A floating ligh",
+     "e": "“A floating lighthouse!” said someone near me.",
+     "loc": "第 28 章 · 1516 · 先定位原文再独立生成",
+     "n": "该短语是某人对眼前景象的即时反应，表明其目睹了类似灯塔的漂浮物，可能为船只、装置或自然现象。此呼喊暗示观察者对“漂浮”与“灯塔”双重特征的惊讶，或对安全警示的联想。但原文未说明该物体是否真实存在、是否危险，亦未交代其来源或目的，故其性质与意图仍存疑。",
+     "role": "原文",
+     "match": "“A floating lighthouse!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　漂浮 / 灯塔"
+    },
+    {
+     "t": "第 28 章 · 1517 I turned, and sa",
+     "e": "I turned, and saw the captain.",
+     "loc": "第 28 章 · 1517 · 先定位原文再独立生成",
+     "n": "该句描述叙述者突然转身并看见船长，动作连贯，暗示此前可能处于背对或未察觉状态。短语“turned”与“saw”构成视觉转折，强调认知上的突变。此句未说明为何转身或船长出现的时机，也未交代叙述者情绪或船长反应，因此无法判断是否预设冲突或意图。具体问题：叙述者为何在此刻转身？船长是否主动出现？",
+     "role": "原文",
+     "match": "I turned, and saw the captain.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 28 章 · 1518 “It is the float",
+     "e": "“It is the floating light of Suez,” he continued. “It will not be long before we gain the entrance of the tunnel.”",
+     "loc": "第 28 章 · 1518 · 先定位原文再独立生成",
+     "n": "该句为叙述者转述他人话语，强调“苏伊士运河的浮光”这一视觉意象，暗示当前正接近运河入口，与后文“即将进入隧道”形成空间过渡。浮光象征水面反射的光线，具象化航行状态，强化场景真实感。但原文未说明“浮光”如何被观察者感知，亦未解释其与隧道入口的直接关联，此视觉线索与地理坐标间逻辑尚不明确。",
+     "role": "原文",
+     "match": "“It is the floating light of Suez,” he continued.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　苏伊士运河的浮光 / 即将进入隧道 / 浮光"
+    },
+    {
+     "t": "第 28 章 · 1519 “The entrance ca",
+     "e": "“The entrance cannot be easy?”",
+     "loc": "第 28 章 · 1519 · 先定位原文再独立生成",
+     "n": "该句为疑问句，明示对“入口不可能简单”的质疑，暗示作者认为入口应具备一定难度或复杂性。短语中“cannot be easy”构成否定判断，与后文可能的“实际设计”或“安全考量”形成逻辑关联。但原文未说明“为何不能简单”，也未解释“入口”具体指代何种设施或情境，此问题尚待补充。",
+     "role": "原文",
+     "match": "“The entrance cannot be easy?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　入口不可能简单 / 实际设计 / 安全考量 / 为何不能简单 / 入口"
+    },
+    {
+     "t": "第 28 章 · 1520 Aronnax, the Nau",
+     "e": "“No, sir; and for that reason I am accustomed to go into the steersman s cage, and myself direct our course. And now if you will go down, M. Aronnax, the Nautilus is going under the waves, and will not return to the surface until we have passed through the Arabian Tunnel.”",
+     "loc": "第 28 章 · 1520 · 先定位原文再独立生成",
+     "n": "Aronnax被要求下舱，因Nautilus号即将潜入水下，且在穿越阿拉伯隧道期间不会浮出水面。此语暗示潜艇正执行一项需隐蔽或持续潜航的任务，与前文“我亲自掌舵”形成行动延续性。潜行时间未明，隧道长度亦未说明，故无法判断其是否为预设路线或突发决定。原文未解释为何必须穿越该隧道，亦未说明潜行时长与安全机制。",
+     "role": "原文",
+     "match": "Aronnax, the Nautilus is going under the waves, and will not return to",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我亲自掌舵"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 207,
+ "text": "“Come, Victor; not brooding thoughts of vengeance against the assassin, but with feelings of peace and gentleness, that will heal, instead of festering, the wounds of our minds. Enter the house of mourning, my friend, but with kindness and affection for those who love you, and not with hatred for your enemies.—Your affectionate and afflicted father,",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "12",
+   351
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "assassin",
+  "afflicted",
+  "wounds",
+  "mourning"
+ ],
+ "spans": [
+  [
+   0,
+   177
+  ],
+  [
+   177,
+   351
+  ]
+ ],
+ "center": [
+  0,
+  177
+ ],
+ "quote": "“Come, Victor; not brooding thoughts of vengeance against the assassin, but with feelings of peace and gentleness, that will heal, instead of festering, the wounds of our minds.",
+ "contrast": " Enter the house of mourning, my friend, but with kindness and affection for those who love you, and not with hatred for your enemies.—Your affectionate and afflicted father,",
+ "previous": 0.6444769501686096,
+ "link": 664,
+ "similarity": 0.702,
+ "note": "邻段对照，线索「but」。跨章 664，共词 victor, affection, love, will。",
+ "ask": "结合「assassin」，动机来自自述还是旁观推断？",
+ "interpretation": "该句劝诫维克多放下对刺客的复仇念头，转而以平和心态面对伤痛。短语“not brooding thoughts of vengeance”强调应避免沉溺于仇恨，与后文“feelings of peace and gentleness”形成对比，突出疗愈而非加剧创伤的意图。原文未说明为何父亲如此强调复仇的负面影响，也未解释“刺客”与维克多关系的具体性质，仅明示情绪应转向宽恕，但未解释其动机或后果。",
+ "anchor": "“Come, Victor; not brooding thoughts of vengeance against the assassin",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 188,
+  "total_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "刺客"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": 743,
+ "text": "It was then ten in the morning; the rays of the sun struck the surface of the waves at rather an oblique angle, and at the touch of their light, decomposed by refraction as through a prism, flowers, rocks, plants, shells, and polypi were shaded at the edges by the seven solar colors. It was marvelous, a feast for the eyes, this complication of colored tints, a perfect kaleidoscope of green, yellow, orange, violet, indigo, and blue; in one word, the whole palette of an enthusiastic colorist! Why could I not communicate to Conseil the lively sensations which were mounting to my brain, and rival him in expressions of admiration? For aught I knew, Captain Nemo and his companion might be able to exchange thoughts by means of signs previously agreed upon. So for want of better, I talked to myself; I declaimed in the copper box which covered my head, thereby expending more air in vain words than was, perhaps, expedient.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "27",
+   926
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "prism",
+  "complication",
+  "indigo",
+  "sensations"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   284
+  ],
+  [
+   284,
+   495
+  ],
+  [
+   495,
+   633
+  ],
+  [
+   633,
+   759
+  ],
+  [
+   759,
+   926
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "It was then ten in the morning; the rays of the sun struck the surface of the waves at rather an oblique angle, and at the touch of their light, decomposed by refraction as through a prism, flowers, rocks, plants, shells, and polypi were shaded ",
+ "contrast": " Why could I not communicate to Conseil the lively sensations which were mounting to my brain, and rival him in expressions of admiration?",
+ "previous": 0.5759415030479431,
+ "link": 2145,
+ "similarity": 0.7597,
+ "note": "邻段对照，线索「Why」。跨章 2145，共词 oblique, blue, means, morning。",
+ "ask": "结合「prism」，观察者看不到什么？",
+ "interpretation": "十点时分，阳光以倾斜角度照射水面，经折射如棱镜般分解，使水下物体边缘呈现七色光谱。这一现象是物理光学作用，与时间、角度、介质相关，为后文视觉盛宴铺垫。作者强调“十点”暗示观察时机，但未说明为何此时刻最宜观景。未解释“倾斜角度”是否刻意选择，亦未说明为何“折射”在此刻最显著。",
+ "anchor": "It was then ten in the morning; the rays of the sun struck the surface",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 324,
+  "total_tokens": 422,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "十点",
+  "倾斜角度",
+  "折射"
+ ]
+}

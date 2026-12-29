@@ -1,0 +1,66 @@
+{
+ "id": 311,
+ "text": "“Begone! I will not hear you. There can be no community between you and me; we are enemies. Begone, or let us try our strength in a fight, in which one must fall.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "15",
+   163
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "begone",
+  "community",
+  "fight",
+  "enemies"
+ ],
+ "spans": [
+  [
+   0,
+   8
+  ],
+  [
+   8,
+   29
+  ],
+  [
+   29,
+   91
+  ],
+  [
+   91,
+   163
+  ]
+ ],
+ "center": [
+  29,
+  91
+ ],
+ "quote": " There can be no community between you and me; we are enemies.",
+ "contrast": "“Begone!",
+ "previous": 0.6796272993087769,
+ "link": 559,
+ "similarity": 0.7498,
+ "note": "延续上段。跨章 559，共词 begone, will。",
+ "ask": "结合「begone」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示说话者拒绝与对方建立任何共同关系，强调敌对立场。前文“Begone!”与后文“or let us fight”形成威胁性递进，使“we are enemies”成为行动前提。短语“community”与“enemies”构成语义对立，凸显关系断裂的绝对性。但未说明为何敌对，也未解释“community”在语境中是否指政治、宗教或个人层面，此矛盾尚待澄清。",
+ "anchor": "There can be no community between you and me; we are enemies.",
+ "offset": 30,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 158,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "or let us fight"
+ ]
+}

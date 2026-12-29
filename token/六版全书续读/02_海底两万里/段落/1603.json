@@ -1,0 +1,70 @@
+{
+ "id": 1603,
+ "text": "I did not say one word. I looked. Captain Nemo took the ingots one by one, and arranged them methodically in the chest, which he filled entirely. I estimated the contents at more than 4,000 lbs. weight of gold, that is to say, nearly £200,000.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "72",
+   243
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "contents",
+  "ingots",
+  "methodically",
+  "arranged"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   33
+  ],
+  [
+   33,
+   145
+  ],
+  [
+   145,
+   194
+  ],
+  [
+   194,
+   243
+  ]
+ ],
+ "center": [
+  33,
+  145
+ ],
+ "quote": " Captain Nemo took the ingots one by one, and arranged them methodically in the chest, which he filled entirely.",
+ "contrast": " I estimated the contents at more than 4,000 lbs.",
+ "previous": 0.6412066221237183,
+ "link": 1345,
+ "similarity": 0.7404,
+ "note": "邻段对照。跨章 1345，共词 estimated, nemo。",
+ "ask": "结合「contents」，行动改变了谁的处境？",
+ "interpretation": "尼摩船长逐个取金条，有序排列于箱内，动作严谨，暗示其对财富的掌控与仪式感。此行为与前文“我未言一语，仅凝视”形成对照，凸显观察者被动而船长主动。金条总重逾四千磅，价值近二十万英镑，数字强化其财富规模。未解问题：为何如此系统化收纳？是否为防盗窃或便于运输？",
+ "anchor": "Captain Nemo took the ingots one by one, and arranged them methodicall",
+ "offset": 34,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 186,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我未言一语，仅凝视"
+ ]
+}

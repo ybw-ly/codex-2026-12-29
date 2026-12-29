@@ -1,0 +1,57 @@
+{
+ "id": 1694,
+ "text": "At that moment a rather loud hissing told me that the reservoirs were filling, and that the Nautilus was sinking under the waves of the Atlantic.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "18",
+   145
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "filling",
+  "loud",
+  "hissing",
+  "sinking"
+ ],
+ "spans": [
+  [
+   0,
+   145
+  ]
+ ],
+ "center": [
+  0,
+  145
+ ],
+ "quote": "At that moment a rather loud hissing told me that the reservoirs were filling, and that the Nautilus was sinking under the waves of the Atlantic.",
+ "contrast": "",
+ "previous": 0.5295872688293457,
+ "link": 2106,
+ "similarity": 0.8217,
+ "note": "邻段对照。跨章 2106，共词 hissing, reservoirs, nautilus。",
+ "ask": "结合「filling」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述一个具体感官触发点：作者听见“相当响亮的嘶嘶声”，由此推断“储水罐正在注水”，并进一步联想到“鹦鹉螺号正沉入大西洋波浪之下”。嘶嘶声是机械注水的直接听觉信号，与储水罐状态直接关联，而“沉入波浪”是推论结果，暗示船体下沉。未解决的问题：为何储水罐注水会导致船体下沉？是否与压载系统有关？",
+ "anchor": "At that moment a rather loud hissing told me that the reservoirs were ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 147,
+  "total_tokens": 257,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "相当响亮的嘶嘶声",
+  "储水罐正在注水",
+  "鹦鹉螺号正沉入大西洋波浪之下",
+  "沉入波浪"
+ ]
+}

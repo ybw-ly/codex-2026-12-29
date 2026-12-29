@@ -1,0 +1,56 @@
+{
+ "id": 1627,
+ "text": "“Certainly; we are floating in a current of boiling water.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "96",
+   59
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "boiling",
+  "current",
+  "floating",
+  "certainly"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ]
+ ],
+ "center": [
+  0,
+  59
+ ],
+ "quote": "“Certainly; we are floating in a current of boiling water.”",
+ "contrast": "",
+ "previous": 0.5354860424995422,
+ "link": 1774,
+ "similarity": 0.6666,
+ "note": "邻段对照。跨章 1774，共词 water。",
+ "ask": "结合「boiling」，观察者看不到什么？",
+ "interpretation": "这句话明示了说话者对当前处境的确认，将环境比作“沸腾的水流”，暗示极端危险或剧烈变化。该比喻与“current”和“boiling water”形成具象联系，强化紧迫感。但原文未说明“我们”为何身处此境，也未解释“沸腾水流”是否为物理现实或隐喻，其来源与目的尚不明确。",
+ "anchor": "“Certainly; we are floating in a current of boiling water.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 126,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "沸腾的水流",
+  "我们",
+  "沸腾水流"
+ ]
+}

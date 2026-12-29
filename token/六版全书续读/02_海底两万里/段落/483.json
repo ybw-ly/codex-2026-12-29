@@ -1,0 +1,60 @@
+{
+ "id": 483,
+ "text": "Captain Nemo rose. I followed him. A double door, contrived at the back of the dining-room, opened, and I entered a room equal in dimensions to that which I had just quitted.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "73",
+   174
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "dining",
+  "room",
+  "contrived",
+  "quitted"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   34
+  ],
+  [
+   34,
+   174
+  ]
+ ],
+ "center": [
+  34,
+  174
+ ],
+ "quote": " A double door, contrived at the back of the dining-room, opened, and I entered a room equal in dimensions to that which I had just quitted.",
+ "contrast": "Captain Nemo rose.",
+ "previous": 0.4819115996360779,
+ "link": 2377,
+ "similarity": 0.8175,
+ "note": "邻段对照。跨章 2377，共词 door, opened, nemo。",
+ "ask": "结合「dining」，行动改变了谁的处境？",
+ "interpretation": "双开门位于餐厅后方，被设计成可开启的结构，主角跟随尼莫船长进入一间尺寸相同的房间。此句明示空间转换与建筑布局，暗示该门是隐蔽通道，连接两个功能相似的空间。未解决的问题：为何设计如此对称的房间？是否为刻意营造心理暗示或功能重复？",
+ "anchor": "A double door, contrived at the back of the dining-room, opened, and I",
+ "offset": 35,
+ "usage": {
+  "completion_tokens": 73,
+  "prompt_tokens": 160,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

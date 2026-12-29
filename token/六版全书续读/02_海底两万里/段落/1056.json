@@ -1,0 +1,49 @@
+{
+ "id": 1056,
+ "text": "“Yes, sir.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "58",
+   11
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   11
+  ]
+ ],
+ "center": [
+  0,
+  11
+ ],
+ "quote": "“Yes, sir.”",
+ "contrast": "",
+ "previous": 0.5230550169944763,
+ "link": 532,
+ "similarity": 0.8806,
+ "note": "邻段对照。跨章 532，向量相近，未命中共词。",
+ "ask": "结合「“Yes, sir.”」，答复改变了先前哪项要求？",
+ "interpretation": "“yes, sir” 是一种正式回应，表明说话者服从或确认上级指令。它常用于军事、职场或权威场景，体现等级秩序与尊重。该短语简洁，无修饰，暗示对话中权力结构已确立。但原文未说明是谁在回应、为何回应，也未交代上下文中的具体指令或情绪。因此，无法判断该回应是被动服从还是主动认同，其背后动机仍存疑。",
+ "anchor": "“Yes, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 108,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes, sir"
+ ]
+}

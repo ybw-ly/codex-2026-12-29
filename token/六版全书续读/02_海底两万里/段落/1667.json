@@ -1,0 +1,60 @@
+{
+ "id": 1667,
+ "text": "“Well, my friend, this earth will one day be that cold corpse; it will become uninhabitable and uninhabited like the moon, which has long since lost all its vital heat.”",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "26",
+   169
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "corpse",
+  "uninhabited",
+  "vital",
+  "uninhabitable"
+ ],
+ "spans": [
+  [
+   0,
+   169
+  ]
+ ],
+ "center": [
+  0,
+  169
+ ],
+ "quote": "“Well, my friend, this earth will one day be that cold corpse; it will become uninhabitable and uninhabited like the moon, which has long since lost all its vital heat.”",
+ "contrast": "",
+ "previous": 0.3032270669937134,
+ "link": 480,
+ "similarity": 0.5993,
+ "note": "与上段关联较弱。跨章 480，共词 will。",
+ "ask": "结合「corpse」，观察者看不到什么？",
+ "interpretation": "该句以“well”开启，语气略带感慨，直指地球终将如“冷尸”般荒芜，类比月球失去生命热能的状态。短语“this earth will one day be that cold corpse”通过“that”指代前文隐含的“月球”，强调地球未来与月球的相似命运。此比喻强化了“无生命、无热量”的终极状态。但原文未说明“何时”或“如何”导致此结局，亦未解释“冷尸”是否仅指物理衰亡，还是包含文明崩溃。",
+ "anchor": "“Well, my friend, this earth will one day be that cold corpse; it will",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 156,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "well",
+  "冷尸",
+  "月球",
+  "无生命、无热量",
+  "何时",
+  "如何",
+  "冷尸"
+ ]
+}

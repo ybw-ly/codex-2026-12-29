@@ -1,0 +1,50 @@
+{
+ "id": 569,
+ "text": "“I do.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "8",
+   7
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   7
+  ]
+ ],
+ "center": [
+  0,
+  7
+ ],
+ "quote": "“I do.”",
+ "contrast": "",
+ "previous": 0.23609797656536102,
+ "link": 1316,
+ "similarity": 0.7392,
+ "note": "与上段关联较弱。跨章 1316，向量相近，未命中共词。",
+ "ask": "结合「“I do.”」，行动改变了谁的处境？",
+ "interpretation": "“我同意。”是婚礼上新人对婚姻誓言的正式回应，标志着法律与情感上的承诺生效。该短语简洁有力，承载仪式性与法律效力，常伴随戒指交换与证婚人见证。其重复性强调共识，但未说明是否含情感成分或文化差异影响其使用方式。原文未解释不同文化中“我同意”是否具同等仪式意义。",
+ "anchor": "“I do.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 106,
+  "total_tokens": 190,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我同意。",
+  "我同意"
+ ]
+}

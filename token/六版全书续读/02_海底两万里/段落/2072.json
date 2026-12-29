@@ -1,0 +1,53 @@
+{
+ "id": 2072,
+ "text": "“I am dazzled, blinded.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "42",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "blinded",
+  "dazzled"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“I am dazzled, blinded.”",
+ "contrast": "",
+ "previous": 0.3338125944137573,
+ "link": 804,
+ "similarity": 0.5889,
+ "note": "与上段关联较弱。跨章 804，向量相近，未命中共词。",
+ "ask": "结合「blinded」，观察者看不到什么？",
+ "interpretation": "“我被 dazzled，blinded”描述一种感官或心理上的强烈冲击，暗示说话者因某种强烈刺激（如光、情绪或认知颠覆）而丧失清晰判断。dazzled 强调眩目、迷惑，blinded 则指向视觉或认知的完全遮蔽。二者并列强化了冲击的不可逆性。原文未说明刺激来源，也未解释为何“被 dazzled”后必然“blinded”，这构成一个未解的因果关系。",
+ "anchor": "“I am dazzled, blinded.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 114,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我被 dazzled，blinded",
+  "被 dazzled"
+ ]
+}

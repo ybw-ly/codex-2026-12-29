@@ -1,0 +1,51 @@
+{
+ "id": 1666,
+ "text": "“Not that I know of.”",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "25",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "know"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“Not that I know of.”",
+ "contrast": "",
+ "previous": 0.3670278787612915,
+ "link": 855,
+ "similarity": 0.6926,
+ "note": "与上段关联较弱。跨章 855，向量相近，未命中共词。",
+ "ask": "结合「know」，观察者看不到什么？",
+ "interpretation": "该短语为否定回应，表示说话人目前无相关知识或证据，常用于婉拒或澄清。其结构“Not that I know of”隐含“若我有所知，会告知你”的潜台词，强调主观认知的局限。与上下文联系时，常用于否定某事存在或某人知情，但不构成绝对断言。未解决的问题：说话人是否可能事后得知？该短语是否暗示对他人认知的默认信任？",
+ "anchor": "“Not that I know of.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 114,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若我有所知，会告知你"
+ ]
+}

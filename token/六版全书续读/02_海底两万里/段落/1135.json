@@ -1,0 +1,63 @@
+{
+ "id": 1135,
+ "text": "There was no resisting this imperious command; it would have been useless. I went down to the cabin occupied by Ned Land and Conseil, and told them the captain’s determination. You may judge how this communication was received by the Canadian.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "30",
+   243
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "imperious",
+  "determination",
+  "resisting",
+  "command"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   176
+  ],
+  [
+   176,
+   243
+  ]
+ ],
+ "center": [
+  74,
+  176
+ ],
+ "quote": " I went down to the cabin occupied by Ned Land and Conseil, and told them the captain’s determination.",
+ "contrast": "There was no resisting this imperious command; it would have been useless.",
+ "previous": 0.37093812227249146,
+ "link": 1197,
+ "similarity": 0.7868,
+ "note": "与上段关联较弱。跨章 1197，共词 told, canadian, land, conseil。",
+ "ask": "结合「imperious」，答复改变了先前哪项要求？",
+ "interpretation": "我前往尼德·兰和康塞尔所在的舱室，告知他们船长的决定。这一行动直接承接前文“无法抗拒的命令”，体现主角执行指令的主动性。与后文“加拿大人如何反应”形成因果链，暗示其态度将影响后续情节。但原文未说明我为何选择此时此地通报，也未交代康塞尔的反应，这些细节尚待补充。",
+ "anchor": "I went down to the cabin occupied by Ned Land and Conseil, and told th",
+ "offset": 75,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 166,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法抗拒的命令",
+  "加拿大人如何反应"
+ ]
+}

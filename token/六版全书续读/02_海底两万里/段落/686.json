@@ -1,0 +1,63 @@
+{
+ "id": 686,
+ "text": "Captain Nemo was there, waiting for me. He rose, bowed, and asked me if it was convenient for me to accompany him. As he made no allusion to his absence during the last eight days, I did not mention it, and simply answered that my companions and myself were ready to follow him.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "39",
+   278
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "accompany",
+  "allusion",
+  "convenient",
+  "mention"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   114
+  ],
+  [
+   114,
+   278
+  ]
+ ],
+ "center": [
+  0,
+  39
+ ],
+ "quote": "Captain Nemo was there, waiting for me.",
+ "contrast": " He rose, bowed, and asked me if it was convenient for me to accompany him.",
+ "previous": 0.5713150501251221,
+ "link": 1314,
+ "similarity": 0.8102,
+ "note": "邻段对照，线索「if」。跨章 1314，共词 nemo。",
+ "ask": "结合「accompany」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示尼莫船长已现身并主动等候主角，暗示其行动具有预谋性。此短语与后文“他起身致意”形成动作衔接，表明等待非偶然，而是有目的的迎接。未明示的是：他为何选择此刻现身，是否与前文“八日缺席”存在隐性关联，原文未解释其缺席期间的动机或行动，留下悬念。",
+ "anchor": "Captain Nemo was there, waiting for me.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 173,
+  "total_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他起身致意",
+  "八日缺席"
+ ]
+}

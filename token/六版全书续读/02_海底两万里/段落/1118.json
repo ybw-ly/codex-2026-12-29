@@ -1,0 +1,60 @@
+{
+ "id": 1118,
+ "text": "In reality, it was an infinite agglomeration of colored infusoria, of veritable globules of diaphanous jelly, provided with a thread-like tentacle, and of which as many as twenty-five thousand have been counted in less than two cubic half-inches of water; and their light was increased by the glimmering peculiar to the medusæ, starfish, aurelia, and other phosphorescent zoöphytes, impregnated by the grease of the organic matter decomposed by the sea, and, perhaps, the mucus secreted by the fish.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "13",
+   499
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "agglomeration",
+  "starfish",
+  "grease",
+  "infusoria"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   490
+  ],
+  [
+   490,
+   499
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "In reality, it was an infinite agglomeration of colored infusoria, of veritable globules of diaphanous jelly, provided with a thread-like tentacle, and of which as many as twenty-five thousand have been counted in less than two cubic half-inches",
+ "contrast": " of water; and their light was increased by the glimmering peculiar to the medusæ, starfish, aurelia, and other phosphorescent zoöphytes, impregnated by the grease of the organic matter decomposed by the sea, and, perhaps, the mucus secreted by ",
+ "previous": 0.7192354202270508,
+ "link": 744,
+ "similarity": 0.7833,
+ "note": "延续上段。跨章 744，共词 veritable, medus, phosphorescent, light。",
+ "ask": "结合「agglomeration」，观察者看不到什么？",
+ "interpretation": "该短语揭示了视觉上看似某种发光现象的实质：它并非单一光源，而是由无数微小生物——有色原生动物（infusoria）——密集聚集构成。这些生物体呈半透明胶状，具纤细触手，密度极高，每半立方英寸水体中可达二万五千个。其发光效果叠加了其他发光生物（如水母、海星）的微光，源于有机物分解产生的油脂与鱼类分泌的黏液。未解问题：为何这些原生动物自身发光机制未被直接说明？其发光是否与周围环境物质有关？",
+ "anchor": "In reality, it was an infinite agglomeration of colored infusoria, of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 131,
+  "prompt_tokens": 241,
+  "total_tokens": 372,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

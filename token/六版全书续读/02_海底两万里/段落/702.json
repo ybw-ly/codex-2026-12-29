@@ -1,0 +1,76 @@
+{
+ "id": 702,
+ "text": "“With the Ruhmkorff apparatus, M. Aronnax, one is carried on the back, the other is fastened to the waist. It is composed of a Bunsen pile, which I do not work with bichromate of potash, but with sodium. A wire is introduced which collects the electricity produced, and directs it toward a particularly made lantern. In this lantern is a spiral glass which contains a small quantity of carbonic gas. When the apparatus is at work, this gas becomes luminous, giving out a white and continuous light. Thus provided, I can breathe and I can see.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "55",
+   543
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "lantern",
+  "apparatus",
+  "bunsen",
+  "introduced"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ],
+  [
+   33,
+   106
+  ],
+  [
+   106,
+   203
+  ],
+  [
+   203,
+   316
+  ],
+  [
+   316,
+   399
+  ],
+  [
+   399,
+   498
+  ],
+  [
+   498,
+   543
+  ]
+ ],
+ "center": [
+  399,
+  498
+ ],
+ "quote": " When the apparatus is at work, this gas becomes luminous, giving out a white and continuous light.",
+ "contrast": " It is composed of a Bunsen pile, which I do not work with bichromate of potash, but with sodium.",
+ "previous": 0.3865886926651001,
+ "link": 1773,
+ "similarity": 0.6588,
+ "note": "邻段对照，线索「but」。跨章 1773，共词 apparatus, ruhmkorff, light。",
+ "ask": "结合「lantern」，观察者看不到什么？",
+ "interpretation": "当装置运作时，该气体被激发发光，持续发出白光。此现象依赖于碳气在电能作用下产生辉光，与前文所述钠电堆供电、导线引电至特制灯罩结构直接相关。明示为气体发光机制，但未解释为何碳气在特定电压下会持续发光，亦未说明其与呼吸功能的关联性。",
+ "anchor": "When the apparatus is at work, this gas becomes luminous, giving out a",
+ "offset": 400,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 244,
+  "total_tokens": 330,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

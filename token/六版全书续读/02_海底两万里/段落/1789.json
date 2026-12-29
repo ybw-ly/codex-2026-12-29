@@ -1,0 +1,71 @@
+{
+ "id": 1789,
+ "text": "At fifty feet above the peak, in the midst of a rain of stones and scoriæ, a large crater was vomiting forth torrents of lava which fell in a cascade of fire into the bosom of the liquid mass. Thus situated, this volcano lit the lower plain like an immense torch, even to the extreme limits of the horizon. I said that the submarine crater threw up lava, but no flames. Flames require the oxygen of the air to feed upon, and cannot be developed underwater; but streams of lava, having in themselves the principles of their incandescence, can attain a white heat, fight vigorously against the liquid element, and turn it to vapor by contact.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "47",
+   640
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "lava",
+  "flames",
+  "crater",
+  "liquid"
+ ],
+ "spans": [
+  [
+   0,
+   192
+  ],
+  [
+   192,
+   306
+  ],
+  [
+   306,
+   369
+  ],
+  [
+   369,
+   614
+  ],
+  [
+   614,
+   640
+  ]
+ ],
+ "center": [
+  0,
+  192
+ ],
+ "quote": "At fifty feet above the peak, in the midst of a rain of stones and scoriæ, a large crater was vomiting forth torrents of lava which fell in a cascade of fire into the bosom of the liquid mass.",
+ "contrast": " I said that the submarine crater threw up lava, but no flames.",
+ "previous": 0.689094066619873,
+ "link": 1831,
+ "similarity": 0.7187,
+ "note": "延续上段，线索「but」。跨章 1831，共词 lava, crater, liquid。",
+ "ask": "结合「lava」，观察者看不到什么？",
+ "interpretation": "该段落描述火山口位于峰顶五十英尺高处，正被石块与火山渣雨包围，同时喷发熔岩瀑布落入液态熔岩池。此位置使火山如巨大火炬照亮平原至地平线尽头。短语“at fifty feet above the peak”明确标示高度，与“rain of stones and scoriae”形成空间对比——喷发物从高处倾泻，而熔岩则自高处坠入下方液态熔岩，构成视觉与物理上的双重冲击。未解问题：为何“雨”状喷发物未被提及是否受风或重力影响？",
+ "anchor": "At fifty feet above the peak, in the midst of a rain of stones and sco",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 138,
+  "prompt_tokens": 254,
+  "total_tokens": 392,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "at fifty feet above the peak",
+  "rain of stones and scoriae"
+ ]
+}

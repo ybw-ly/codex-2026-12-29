@@ -1,0 +1,52 @@
+{
+ "id": 389,
+ "text": "“Felix conducted the fugitives through France to Lyons, and across Mont Cenis to Leghorn, where the merchant had decided to wait a favourable opportunity of passing into some part of the Turkish dominions.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "11",
+   205
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "turkish",
+  "decided",
+  "wait",
+  "france"
+ ],
+ "spans": [
+  [
+   0,
+   205
+  ]
+ ],
+ "center": [
+  0,
+  205
+ ],
+ "quote": "“Felix conducted the fugitives through France to Lyons, and across Mont Cenis to Leghorn, where the merchant had decided to wait a favourable opportunity of passing into some part of the Turkish dominions.",
+ "contrast": "",
+ "previous": 0.633343517780304,
+ "link": 718,
+ "similarity": 0.578,
+ "note": "邻段对照。跨章 718，向量相近，未命中共词。",
+ "ask": "结合「turkish」，行动改变了谁的处境？",
+ "interpretation": "Felix带领逃亡者穿越法国抵达里昂，再经蒙岑尼山口抵达热那亚，此段路线体现其为逃亡者规划的陆路转移路径。蒙岑尼山口是阿尔卑斯山重要通道，暗示路线需穿越险峻地形，凸显行动之艰难。热那亚作为港口城市，为后续渡海进入奥斯曼领土做准备。未说明Felix如何获得通行许可或当地是否安全，亦未提及逃亡者具体身份与动机。",
+ "anchor": "“Felix conducted the fugitives through France to Lyons, and across Mon",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 157,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

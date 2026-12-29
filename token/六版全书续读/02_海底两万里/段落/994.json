@@ -1,0 +1,71 @@
+{
+ "id": 994,
+ "text": "At six o’clock in the evening we had regained the shore; our boat was moored to the usual place. The Nautilus, like a long rock, emerged from the waves two miles from the beach. Ned Land, without waiting, occupied himself about the important dinner business. He understood all about cooking well. The “bari-outang,” grilled on the coals, soon scented the air with a delicious odor.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "77",
+   381
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "moored",
+  "coals",
+  "beach",
+  "business"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ],
+  [
+   96,
+   177
+  ],
+  [
+   177,
+   258
+  ],
+  [
+   258,
+   296
+  ],
+  [
+   296,
+   381
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "At six o’clock in the evening we had regained the shore; our boat was moored to the usual place.",
+ "contrast": " The “bari-outang,” grilled on the coals, soon scented the air with a delicious odor.",
+ "previous": 0.6120567321777344,
+ "link": 1845,
+ "similarity": 0.7772,
+ "note": "邻段对照。跨章 1845，共词 regained, shore, rock, place。",
+ "ask": "结合「moored」，观察者看不到什么？",
+ "interpretation": "傍晚六点我们重返岸边，小船停泊在惯常位置。此句明示时间与地点，暗示此前曾离岸航行，且船停靠处固定，体现行程的规律性。与后文“鹦鹉螺号”现身、内德准备晚餐形成时间与空间上的衔接。未解问题：为何此时“鹦鹉螺号”才从海中浮现？是否因潮汐或船速？原文未说明其出现时机与人类活动的关联。",
+ "anchor": "At six o’clock in the evening we had regained the shore; our boat was ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 205,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "鹦鹉螺号"
+ ]
+}

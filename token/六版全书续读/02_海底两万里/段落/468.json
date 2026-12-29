@@ -1,0 +1,56 @@
+{
+ "id": 468,
+ "text": "I then entered a dining-room, decorated and furnished in severe taste. High oaken sideboards, inlaid with ebony, stood at the two extremities of the room, and upon their shelves glittered china, porcelain, and glass of inestimable value.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "58",
+   237
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "inlaid",
+  "ebony",
+  "decorated",
+  "extremities"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   237
+  ]
+ ],
+ "center": [
+  70,
+  237
+ ],
+ "quote": " High oaken sideboards, inlaid with ebony, stood at the two extremities of the room, and upon their shelves glittered china, porcelain, and glass of inestimable value.",
+ "contrast": "I then entered a dining-room, decorated and furnished in severe taste.",
+ "previous": 0.3920045495033264,
+ "link": 373,
+ "similarity": 0.6137,
+ "note": "邻段对照。跨章 373，共词 dining, room, taste。",
+ "ask": "结合「inlaid」，观察者看不到什么？",
+ "interpretation": "这段文字描述了餐厅内对称布置的高大橡木边柜，其表面镶嵌黑檀木，矗立于房间两端。这种陈设强调空间的庄重与秩序，通过材质对比（橡木与黑檀）和位置对称（两端）强化视觉严肃性。柜体高度与“extremities”暗示空间纵深，暗示主人追求古典克制的审美。但未说明为何选择两端而非居中，也未解释“severe taste”如何具体影响使用功能。",
+ "anchor": "High oaken sideboards, inlaid with ebony, stood at the two extremities",
+ "offset": 71,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 173,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,64 @@
+{
+ "id": 414,
+ "text": "At these words, Ned Land rose suddenly. The steward, nearly strangled, tottered out on a sign from his master; but such was the power of the commander on board, that not a gesture betrayed the resentment which this man must have felt toward the Canadian. Conseil interested in spite of himself, I stupefied, awaited in silence the result of this scene.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "4",
+   352
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "stupefied",
+  "awaited",
+  "betrayed",
+  "interested"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   254
+  ],
+  [
+   254,
+   352
+  ]
+ ],
+ "center": [
+  39,
+  254
+ ],
+ "quote": " The steward, nearly strangled, tottered out on a sign from his master; but such was the power of the commander on board, that not a gesture betrayed the resentment which this man must have felt toward the Canadian.",
+ "contrast": "At these words, Ned Land rose suddenly.",
+ "previous": 0.5431545972824097,
+ "link": 1135,
+ "similarity": 0.7576,
+ "note": "邻段对照，线索「but」。跨章 1135，共词 canadian, land, conseil。",
+ "ask": "结合「stupefied」，转变之前的必要条件是什么？",
+ "interpretation": "侍者因被勒得几乎窒息，踉跄着依从主人的示意离开，凸显指挥官在船上的绝对权威。此句明示侍者受制于主子，其“几乎窒息”暗示冲突激烈，而“踉跄”与“依从”形成张力，暗示侍者虽受压迫却无反抗之力。未解问题是：侍者为何被勒？是否与加拿大人有关？原文未明示动机或责任归属。",
+ "anchor": "The steward, nearly strangled, tottered out on a sign from his master;",
+ "offset": 40,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 194,
+  "total_tokens": 294,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几乎窒息",
+  "踉跄",
+  "依从"
+ ]
+}

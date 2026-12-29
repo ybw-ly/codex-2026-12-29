@@ -1,0 +1,54 @@
+{
+ "id": 715,
+ "text": "I had begun my abjuration with solemnity and an awe which almost assured me that the shades of my murdered friends heard and approved my devotion; but the furies possessed me as I concluded, and rage choked my utterance.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "7",
+   220
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "begun",
+  "shades",
+  "devotion",
+  "utterance"
+ ],
+ "spans": [
+  [
+   0,
+   220
+  ]
+ ],
+ "center": [
+  0,
+  220
+ ],
+ "quote": "I had begun my abjuration with solemnity and an awe which almost assured me that the shades of my murdered friends heard and approved my devotion; but the furies possessed me as I concluded, and rage choked my utterance.",
+ "contrast": "",
+ "previous": 0.6420588493347168,
+ "link": 567,
+ "similarity": 0.6681,
+ "note": "邻段对照，线索「but」。跨章 567，共词 rage。",
+ "ask": "结合「begun」，动机来自自述还是旁观推断？",
+ "interpretation": "作者起初以庄重与敬畏开始宣誓，暗示他深信亡友的幽灵会感知并认可他的虔诚。这种情绪与后文“furies possessed me”形成鲜明对比，表明其心理状态由虔诚转向狂怒。此处“solemnity and an awe”是明示的外在表现，与“heard and approved”构成因果逻辑。但原文未解释为何他“几乎确信”亡灵会回应，这种信念的来源未被说明。",
+ "anchor": "I had begun my abjuration with solemnity and an awe which almost assur",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 164,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几乎确信"
+ ]
+}

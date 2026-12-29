@@ -1,0 +1,72 @@
+{
+ "id": 222,
+ "text": "It was completely dark when I arrived in the environs of Geneva; the gates of the town were already shut; and I was obliged to pass the night at Secheron, a village at the distance of half a league from the city. The sky was serene; and, as I was unable to rest, I resolved to visit the spot where my poor William had been murdered. As I could not pass through the town, I was obliged to cross the lake in a boat to arrive at Plainpalais. During this short voyage I saw the lightnings playing on the summit of Mont Blanc in the most beautiful figures. The storm appeared to approach rapidly; and, on landing, I ascended a low hill, that I might observe its progress. It advanced; the heavens were clouded, and I soon felt the rain coming slowly in large drops, but its violence quickly increased.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "28",
+   796
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "obliged",
+  "pass",
+  "town",
+  "completely"
+ ],
+ "spans": [
+  [
+   0,
+   212
+  ],
+  [
+   212,
+   332
+  ],
+  [
+   332,
+   438
+  ],
+  [
+   438,
+   551
+  ],
+  [
+   551,
+   666
+  ],
+  [
+   666,
+   796
+  ]
+ ],
+ "center": [
+  0,
+  212
+ ],
+ "quote": "It was completely dark when I arrived in the environs of Geneva; the gates of the town were already shut; and I was obliged to pass the night at Secheron, a village at the distance of half a league from the city.",
+ "contrast": " It advanced; the heavens were clouded, and I soon felt the rain coming slowly in large drops, but its violence quickly increased.",
+ "previous": 0.7026746273040771,
+ "link": 326,
+ "similarity": 0.7785,
+ "note": "延续上段，线索「but」。跨章 326，共词 village, rain, arrived。",
+ "ask": "结合「obliged」，行动改变了谁的处境？",
+ "interpretation": "抵达日内瓦近郊时天已全黑，城门已闭，作者被迫在半英里外的塞赫龙村过夜。此句明示环境已至深夜且城市封闭，暗示其行动受限。黑暗与城门关闭构成物理障碍，迫使他选择绕行，为后文乘船渡湖埋下伏笔。未解决的问题：为何作者明知城门关闭仍执意前往？是否另有隐情？",
+ "anchor": "It was completely dark when I arrived in the environs of Geneva; the g",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 296,
+  "total_tokens": 391,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

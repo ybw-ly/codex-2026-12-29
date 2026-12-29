@@ -1,0 +1,83 @@
+{
+ "id": 279,
+ "text": "From the tortures of my own heart, I turned to contemplate the deep and voiceless grief of my Elizabeth. This also was my doing! And my father’s woe, and the desolation of that late so smiling home—all was the work of my thrice-accursed hands! Ye weep, unhappy ones; but these are not your last tears! Again shall you raise the funeral wail, and the sound of your lamentations shall again and again be heard! Frankenstein, your son, your kinsman, your early, much-loved friend; he who would spend each vital drop of blood for your sakes—who has no thought nor sense of joy, except as it is mirrored also in your dear countenances—who would fill the air with blessings, and spend his life in serving you—he bids you weep—to shed countless tears; happy beyond his hopes, if thus inexorable fate be satisfied, and if the destruction pause before the peace of the grave have succeeded to your sad torments!",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "33",
+   902
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "spend",
+  "weep",
+  "drop",
+  "blessings"
+ ],
+ "spans": [
+  [
+   0,
+   104
+  ],
+  [
+   104,
+   128
+  ],
+  [
+   128,
+   243
+  ],
+  [
+   243,
+   301
+  ],
+  [
+   301,
+   408
+  ],
+  [
+   408,
+   653
+  ],
+  [
+   653,
+   898
+  ],
+  [
+   898,
+   902
+  ]
+ ],
+ "center": [
+  0,
+  104
+ ],
+ "quote": "From the tortures of my own heart, I turned to contemplate the deep and voiceless grief of my Elizabeth.",
+ "contrast": " Ye weep, unhappy ones; but these are not your last tears!",
+ "previous": 0.6668340563774109,
+ "link": 290,
+ "similarity": 0.8364,
+ "note": "延续上段，线索「but」。跨章 290，共词 hopes, each, peace, happy。",
+ "ask": "结合「spend」，转变之前的必要条件是什么？",
+ "interpretation": "作者从自身内心煎熬转向审视伊丽莎白深沉无声的悲痛，明确指出这悲痛亦源于自己之手。此句揭示其自我谴责的核心逻辑：痛苦并非外因，而是其行为的直接后果。他将情感投射至他人，强化了罪责的普遍性。但未解释为何“深沉无声”之痛比自身更令他震撼，亦未说明“转向”是否出于理性反思或情绪崩溃，此为原文未解之点。",
+ "anchor": "From the tortures of my own heart, I turned to contemplate the deep an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 323,
+  "total_tokens": 431,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "深沉无声",
+  "转向"
+ ]
+}

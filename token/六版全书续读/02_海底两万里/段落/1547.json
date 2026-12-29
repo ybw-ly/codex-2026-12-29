@@ -1,0 +1,55 @@
+{
+ "id": 1547,
+ "text": "I wished in no way to shackle the liberty of my companions, but I certainly felt no desire to leave Captain Nemo.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "15",
+   113
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "desire",
+  "shackle",
+  "liberty",
+  "wished"
+ ],
+ "spans": [
+  [
+   0,
+   113
+  ]
+ ],
+ "center": [
+  0,
+  113
+ ],
+ "quote": "I wished in no way to shackle the liberty of my companions, but I certainly felt no desire to leave Captain Nemo.",
+ "contrast": "",
+ "previous": 0.5800862312316895,
+ "link": 1770,
+ "similarity": 0.7387,
+ "note": "邻段对照，线索「but」。跨章 1770，共词 companions, nemo。",
+ "ask": "结合「desire」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示说话者不愿限制同伴自由，但同时承认对尼莫船长有情感依附。前后形成对比：前者强调尊重他人自主权，后者隐含个人情感羁绊。这种矛盾暗示角色内心挣扎，但未说明为何“不希望束缚”却“不愿离开”，未解释情感与理性如何权衡，也未交代尼莫船长是否知晓或回应这种矛盾。",
+ "anchor": "I wished in no way to shackle the liberty of my companions, but I cert",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 143,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不希望束缚",
+  "不愿离开"
+ ]
+}

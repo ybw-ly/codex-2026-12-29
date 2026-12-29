@@ -1,0 +1,62 @@
+{
+ "id": 395,
+ "text": "“Such were the events that preyed on the heart of Felix, and rendered him, when I first saw him, the most miserable of his family. He could have endured poverty; and while this distress had been the meed of his virtue, he gloried in it: but the ingratitude of the Turk, and the loss of his beloved Safie, were misfortunes more bitter and irreparable. The arrival of the Arabian now infused new life into his soul.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "17",
+   413
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "distress",
+  "irreparable",
+  "preyed",
+  "ingratitude"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   350
+  ],
+  [
+   350,
+   413
+  ]
+ ],
+ "center": [
+  0,
+  130
+ ],
+ "quote": "“Such were the events that preyed on the heart of Felix, and rendered him, when I first saw him, the most miserable of his family.",
+ "contrast": " He could have endured poverty; and while this distress had been the meed of his virtue, he gloried in it: but the ingratitude of the Turk, and the loss of his beloved Safie, were misfortunes more bitter and irreparable.",
+ "previous": 0.7113266587257385,
+ "link": 410,
+ "similarity": 0.6877,
+ "note": "延续上段，线索「but」。跨章 410，共词 safie, felix。",
+ "ask": "结合「distress」，动机来自自述还是旁观推断？",
+ "interpretation": "这些事件折磨着费利克斯的心，使他在我初次见到他时成为家中最悲惨的人。此处“rendered”表明前述苦难直接导致他当前的惨状，强调因果关系。前文提到贫困他尚能忍受，但土耳其人的忘恩与萨菲的失去则彻底击垮他。此短语连接了情感冲击与外在表现，但未说明“我”为何在特定时刻观察到他，也未解释“最悲惨”是否仅因情感或社会地位。",
+ "anchor": "“Such were the events that preyed on the heart of Felix, and rendered ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 213,
+  "total_tokens": 324,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最悲惨"
+ ]
+}

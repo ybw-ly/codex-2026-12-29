@@ -1,0 +1,95 @@
+{
+ "id": 296,
+ "text": "What had he seen? Then, I know not why, the thought of the monster came into my head for the first time! But that voice? The time is past for Jonahs to take refuge in whales’ bellies! However, Conseil was towing me again. He raised his head sometimes, looked before us, and uttered a cry of recognition, which was responded to by a voice that came nearer and nearer. I scarcely heard it. My strength was exhausted; my fingers stiffened; my hand afforded me support no longer; my mouth, convulsively opening, filled with salt water. Cold crept over me. I raised my head for the last time, then I sank.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "44",
+   600
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "nearer",
+  "voice",
+  "raised",
+  "head"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   104
+  ],
+  [
+   104,
+   120
+  ],
+  [
+   120,
+   183
+  ],
+  [
+   183,
+   221
+  ],
+  [
+   221,
+   366
+  ],
+  [
+   366,
+   387
+  ],
+  [
+   387,
+   531
+  ],
+  [
+   531,
+   551
+  ],
+  [
+   551,
+   600
+  ]
+ ],
+ "center": [
+  551,
+  600
+ ],
+ "quote": " I raised my head for the last time, then I sank.",
+ "contrast": " Then, I know not why, the thought of the monster came into my head for the first time!",
+ "previous": 0.5029529333114624,
+ "link": 2145,
+ "similarity": 0.8218,
+ "note": "邻段对照，线索「why」。跨章 2145，共词 time, came, looked, heard。",
+ "ask": "结合「nearer」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话标志着叙述者意识的终结与身体的沉没，是其生命过程的物理收束。此前他因体力耗尽、手指僵硬、口部痉挛吞水、寒意侵体而濒临崩溃，此刻“最后一次抬首”象征意识尚存但已无力维持，随即“沉没”即为肉体坠入深渊。此句与前文“我几乎听不见”“手已无法支撑”形成因果闭环，凸显其生理极限。未解问题：为何“抬首”是“最后一次”，是否暗示意识在沉没前短暂清醒？",
+ "anchor": "I raised my head for the last time, then I sank.",
+ "offset": 552,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 253,
+  "total_tokens": 378,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "最后一次抬首",
+  "沉没",
+  "我几乎听不见",
+  "手已无法支撑",
+  "抬首",
+  "最后一次"
+ ]
+}

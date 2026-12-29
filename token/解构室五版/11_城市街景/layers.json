@@ -1,0 +1,64 @@
+{
+  "mode": "polygon",
+  "note": "路牌调暖，右店灯带染蓝。手工多边形近似选区，背面用邻域补绘。",
+  "width": 512,
+  "height": 512,
+  "changed": 8022,
+  "source": "bf7c7fdb54349fe42815b9ca8f5c55a0cfea4596d048fd4c07b24e6165c3655f",
+  "layers": [
+    {
+      "name": "邻域补绘底板",
+      "file": "layer_0.png",
+      "pixels": 262144,
+      "sha": "2a445c83c0fa19d992e6f9271e0d7cd443c4a8405767ea2f39ffb06ce2bfd17d"
+    },
+    {
+      "name": "路牌",
+      "file": "layer_1.png",
+      "pixels": 6532,
+      "sha": "7a4a800aca13e141acf7d78739fa1fe59676fff6fda5e7cb5cf30a83e2f556a9"
+    },
+    {
+      "name": "灯带",
+      "file": "layer_2.png",
+      "pixels": 1491,
+      "sha": "87deb2ecc2bdf348ec93143beb23cbeda1ce5f1f111cc40b3840bfcd1f0e8e51"
+    },
+    {
+      "name": "路灯杆",
+      "file": "layer_3.png",
+      "pixels": 3411,
+      "sha": "95bad282a8522af579464f7440350d32159092ff44af397c0f8a03c78a15a95f"
+    },
+    {
+      "name": "左防撞柱",
+      "file": "layer_4.png",
+      "pixels": 397,
+      "sha": "64391716676ea89c8d1dfa3c7f27a8d211804569ff541abd8eb5103a6f8dadab"
+    },
+    {
+      "name": "右防撞柱",
+      "file": "layer_5.png",
+      "pixels": 405,
+      "sha": "4054e69477c5f33b11e65f5efd8bb0a1fa39b8dad3f9633809a76ab1064d6f56"
+    },
+    {
+      "name": "信箱",
+      "file": "layer_6.png",
+      "pixels": 2315,
+      "sha": "3f6a634270eb7c1ce94b0dd0e8cd8857e8e16c7b240123fc61594ea1ea60475d"
+    },
+    {
+      "name": "窗组",
+      "file": "layer_7.png",
+      "pixels": 2518,
+      "sha": "9a6c252428f6df407c2c27daa23100c0b383b0990711437663c1b47b3e3e253c"
+    },
+    {
+      "name": "黄砖",
+      "file": "layer_8.png",
+      "pixels": 2149,
+      "sha": "abb61c6636b5379a877c21e791cc329b785f44236afbccf6514edba8e00f784e"
+    }
+  ]
+}

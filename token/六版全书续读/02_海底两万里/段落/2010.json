@@ -1,0 +1,60 @@
+{
+ "id": 2010,
+ "text": "Arrived at the upper ridge of the promontory, I saw a vast white plain covered with morses. They were playing among themselves, and what we heard were bellowings of pleasure, not of anger.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "33",
+   188
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "ridge",
+  "bellowings",
+  "promontory",
+  "morses"
+ ],
+ "spans": [
+  [
+   0,
+   91
+  ],
+  [
+   91,
+   188
+  ]
+ ],
+ "center": [
+  0,
+  91
+ ],
+ "quote": "Arrived at the upper ridge of the promontory, I saw a vast white plain covered with morses.",
+ "contrast": " They were playing among themselves, and what we heard were bellowings of pleasure, not of anger.",
+ "previous": 0.3213794231414795,
+ "link": 970,
+ "similarity": 0.6508,
+ "note": "与上段关联较弱。跨章 970，共词 plain。",
+ "ask": "结合「ridge」，观察者看不到什么？",
+ "interpretation": "作者抵达岬角顶端时，眼前豁然展开一片广阔白色平原，此景为后续“满布马群”及“欢愉低鸣”之描写奠定视觉基础。白色平原与“morses”（马群）形成色彩与形态对照，暗示环境纯净或神圣。但原文未说明平原为何“白色”，亦未解释其地理或气候成因，此为未解之谜。",
+ "anchor": "Arrived at the upper ridge of the promontory, I saw a vast white plain",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 162,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "满布马群",
+  "欢愉低鸣",
+  "白色"
+ ]
+}

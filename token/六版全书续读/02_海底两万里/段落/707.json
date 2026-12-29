@@ -1,0 +1,52 @@
+{
+ "id": 707,
+ "text": "“Besides,” I added, “to fire under water in a medium eight hundred and fifty-five times denser than the air, we must conquer very considerable resistance.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "60",
+   155
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "conquer",
+  "denser",
+  "resistance",
+  "medium"
+ ],
+ "spans": [
+  [
+   0,
+   155
+  ]
+ ],
+ "center": [
+  0,
+  155
+ ],
+ "quote": "“Besides,” I added, “to fire under water in a medium eight hundred and fifty-five times denser than the air, we must conquer very considerable resistance.”",
+ "contrast": "",
+ "previous": 0.455137699842453,
+ "link": 125,
+ "similarity": 0.6449,
+ "note": "邻段对照。跨章 125，共词 times, water。",
+ "ask": "结合「conquer」，动机来自自述还是旁观推断？",
+ "interpretation": "“Besides,” I added，表明说话者补充一个额外挑战。后接“to fire under water in a medium eight hundred and fifty-five times denser than the air”说明在密度远超空气的水中点火，需克服巨大阻力。该短语与“conquer very considerable resistance”直接关联，强调环境极端性。未解决的问题：为何该密度值被精确设定为八百五十五倍？是否基于实验数据或理论推演？",
+ "anchor": "“Besides,” I added, “to fire under water in a medium eight hundred and",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 150,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

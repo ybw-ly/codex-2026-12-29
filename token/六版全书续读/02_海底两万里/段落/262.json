@@ -1,0 +1,64 @@
+{
+ "id": 262,
+ "text": "This was my last cry. My mouth filled with water; I struggled against being drawn down the abyss. Suddenly my clothes were seized by a strong hand, and I felt myself quickly drawn up to the surface of the sea; and I heard, yes, I heard these words pronounced in my ear:",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "9",
+   269
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "drawn",
+  "heard",
+  "struggled",
+  "abyss"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   97
+  ],
+  [
+   97,
+   269
+  ]
+ ],
+ "center": [
+  21,
+  97
+ ],
+ "quote": " My mouth filled with water; I struggled against being drawn down the abyss.",
+ "contrast": " Suddenly my clothes were seized by a strong hand, and I felt myself quickly drawn up to the surface of the sea; and I heard, yes, I heard these words pronounced in my ear:",
+ "previous": 0.48911553621292114,
+ "link": 2145,
+ "similarity": 0.7879,
+ "note": "邻段对照。跨章 2145，共词 heard, against, suddenly, felt。",
+ "ask": "结合「drawn」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述主角在下沉过程中口腔灌水、奋力挣扎的濒死状态，强调其身体被深渊拉扯的物理感受。“被拉下深渊”与后文“被强手拽上水面”形成强烈对比，暗示救援者介入。此描写强化了生死瞬间的紧迫感。未解决的问题：为何主角在“被拉下深渊”时未呼救或失去意识？是否因水压或恐惧导致？",
+ "anchor": "My mouth filled with water; I struggled against being drawn down the a",
+ "offset": 22,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 174,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被拉下深渊",
+  "被强手拽上水面",
+  "被拉下深渊"
+ ]
+}

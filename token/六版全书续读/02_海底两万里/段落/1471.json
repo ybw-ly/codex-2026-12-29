@@ -1,0 +1,59 @@
+{
+ "id": 1471,
+ "text": "“Look well,” said Ned, “there, on the starboard beam, about the height of the lantern! Do you not see a mass which seems to move?”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "9",
+   130
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "beam",
+  "starboard",
+  "seems",
+  "move"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   130
+  ]
+ ],
+ "center": [
+  0,
+  86
+ ],
+ "quote": "“Look well,” said Ned, “there, on the starboard beam, about the height of the lantern!",
+ "contrast": " Do you not see a mass which seems to move?”",
+ "previous": 0.5544497966766357,
+ "link": 1890,
+ "similarity": 0.7155,
+ "note": "邻段对照。跨章 1890，向量相近，未命中共词。",
+ "ask": "结合「beam」，行动改变了谁的处境？",
+ "interpretation": "“Look well,” said Ned，强调需专注观察特定位置：星板方向、灯高处。此短语引导注意力至视觉焦点，暗示该处有异常动态，与后文“seems to move”形成因果关联。明示观察指令与空间坐标，但未说明为何此位置关键，亦未解释为何“移动”值得警觉。原文未解决“为何此处异常”这一未明示动机。",
+ "anchor": "“Look well,” said Ned, “there, on the starboard beam, about the height",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 154,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "移动",
+  "为何此处异常"
+ ]
+}

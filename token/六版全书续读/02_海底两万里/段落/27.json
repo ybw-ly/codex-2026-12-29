@@ -1,0 +1,68 @@
+{
+ "id": 27,
+ "text": "AT THE PERIOD WHEN these events took place, I had just returned from a scientific research in the disagreeable territory of Nebraska, in the United States. In virtue of my office as Assistant Professor in the Museum of Natural History in Paris, the French government had attached me to that expedition. After six months in Nebraska, I arrived in New York toward the end of March, laden with a precious collection. My departure for France was fixed for the first days in May. Meanwhile, I was occupying myself in classifying my mineralogical, botanical, and zoological riches, when the accident happened to the Scotia.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "3",
+   617
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "nebraska",
+  "territory",
+  "office",
+  "disagreeable"
+ ],
+ "spans": [
+  [
+   0,
+   155
+  ],
+  [
+   155,
+   302
+  ],
+  [
+   302,
+   413
+  ],
+  [
+   413,
+   474
+  ],
+  [
+   474,
+   617
+  ]
+ ],
+ "center": [
+  0,
+  155
+ ],
+ "quote": "AT THE PERIOD WHEN these events took place, I had just returned from a scientific research in the disagreeable territory of Nebraska, in the United States.",
+ "contrast": " Meanwhile, I was occupying myself in classifying my mineralogical, botanical, and zoological riches, when the accident happened to the Scotia.",
+ "previous": 0.29912540316581726,
+ "link": 2369,
+ "similarity": 0.6794,
+ "note": "与上段关联较弱。跨章 2369，共词 collection, riches, museum, returned。",
+ "ask": "结合「nebraska」，行动改变了谁的处境？",
+ "interpretation": "在事件发生时，作者刚从美国内布拉斯加州的科研任务返回。这段话明示了作者的近期行程和身份——作为巴黎自然历史博物馆助理教授，受法国政府派遣参与该次考察。此短语为后续叙述（如抵达纽约、准备返法、事故发生）设定了时间与背景框架。未解决的问题是：为何作者在返回后立即面临“Scotia”号事故？这是否与他的科研任务或行程安排有关？",
+ "anchor": "AT THE PERIOD WHEN these events took place, I had just returned from a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 239,
+  "total_tokens": 343,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

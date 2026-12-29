@@ -1,0 +1,74 @@
+{
+ "id": 1826,
+ "text": "I thanked the captain, and went to look for my companions, who had not yet left their cabin. I invited them to follow me without saying where we were. They mounted the platform. Conseil, who was astonished at nothing, seemed to look upon it as quite natural that he should wake under a mountain, after having fallen asleep under the waves. But Ned Land thought of nothing but finding whether the cavern had any exit. After breakfast, about ten o’clock, we went down on to the mountain.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "29",
+   485
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "mountain",
+  "look",
+  "thanked",
+  "cavern"
+ ],
+ "spans": [
+  [
+   0,
+   92
+  ],
+  [
+   92,
+   150
+  ],
+  [
+   150,
+   177
+  ],
+  [
+   177,
+   339
+  ],
+  [
+   339,
+   416
+  ],
+  [
+   416,
+   485
+  ]
+ ],
+ "center": [
+  0,
+  92
+ ],
+ "quote": "I thanked the captain, and went to look for my companions, who had not yet left their cabin.",
+ "contrast": " After breakfast, about ten o’clock, we went down on to the mountain.",
+ "previous": 0.6248828172683716,
+ "link": 2368,
+ "similarity": 0.7899,
+ "note": "邻段对照，线索「yet」。跨章 2368，共词 saying, left, platform, waves。",
+ "ask": "结合「mountain」，行动改变了谁的处境？",
+ "interpretation": "作者感谢船长后，立即去寻找尚未离开舱房的同伴，暗示他已脱离船长控制，主动主导下一步行动。此句明示他与同伴关系紧密，且行动具有目的性。同伴未离舱房，说明他们尚处被动状态，未被统一调动。此细节与后文“未说明去向”形成张力，暗示作者有意隐藏目的地。未解决的问题是：为何作者选择此时感谢船长，而非在行动前？是否隐含对船长的某种妥协或感激？",
+ "anchor": "I thanked the captain, and went to look for my companions, who had not",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 219,
+  "total_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未说明去向"
+ ]
+}

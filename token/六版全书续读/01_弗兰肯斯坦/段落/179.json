@@ -1,0 +1,75 @@
+{
+ "id": 179,
+ "text": "“Justine, you may remember, was a great favourite of yours; and I recollect you once remarked, that if you were in an ill-humour, one glance from Justine could dissipate it, for the same reason that Ariosto gives concerning the beauty of Angelica—she looked so frank-hearted and happy. My aunt conceived a great attachment for her, by which she was induced to give her an education superior to that which she had at first intended. This benefit was fully repaid; Justine was the most grateful little creature in the world: I do not mean that she made any professions; I never heard one pass her lips; but you could see by her eyes that she almost adored her protectress. Although her disposition was gay, and in many respects inconsiderate, yet she paid the greatest attention to every gesture of my aunt. She thought her the model of all excellence, and endeavoured to imitate her phraseology and manners, so that even now she often reminds me of her.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "7",
+   952
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "aunt",
+  "justine",
+  "remarked",
+  "humour"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   285
+  ],
+  [
+   285,
+   431
+  ],
+  [
+   431,
+   670
+  ],
+  [
+   670,
+   805
+  ],
+  [
+   805,
+   952
+  ]
+ ],
+ "center": [
+  805,
+  952
+ ],
+ "quote": " She thought her the model of all excellence, and endeavoured to imitate her phraseology and manners, so that even now she often reminds me of her.",
+ "contrast": "“Justine, you may remember, was a great favourite of yours; and I recollect you once remarked, that if you were in an ill-humour, one glance from Justine could dissipate it, for the same reason that Ariosto gives concerning the beauty of Angelic",
+ "previous": 0.7009652853012085,
+ "link": 249,
+ "similarity": 0.7321,
+ "note": "延续上段，线索「if」。跨章 249，共词 justine, beauty, although, eyes。",
+ "ask": "结合「aunt」，观察者看不到什么？",
+ "interpretation": "Justine将姨妈视为完美典范，刻意模仿其言谈举止，甚至至今仍受其影响。此句明示她对姨妈的崇拜与模仿行为，与前文“感激”“追随其举止”形成递进，说明情感转化成行为实践。未解问题：为何Justine不直接表达敬意，却选择通过模仿来体现忠诚？此为行为动机的隐含矛盾，原文未作解释。",
+ "anchor": "She thought her the model of all excellence, and endeavoured to imitat",
+ "offset": 806,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 325,
+  "total_tokens": 420,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "感激",
+  "追随其举止"
+ ]
+}

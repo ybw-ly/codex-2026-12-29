@@ -1,0 +1,79 @@
+{
+ "id": 319,
+ "text": "“Soon a gentle light stole over the heavens, and gave me a sensation of pleasure. I started up, and beheld a radiant form rise from among the trees. I gazed with a kind of wonder. It moved slowly, but it enlightened my path; and I again went out in search of berries. I was still cold, when under one of the trees I found a huge cloak, with which I covered myself, and sat down upon the ground. No distinct ideas occupied my mind; all was confused. I felt light, and hunger, and thirst, and darkness; innumerable sounds rung in my ears, and on all sides various scents saluted me: the only object that I could distinguish was the bright moon, and I fixed my eyes on that with pleasure.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "4",
+   685
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "trees",
+  "huge",
+  "scents",
+  "saluted"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   148
+  ],
+  [
+   148,
+   179
+  ],
+  [
+   179,
+   267
+  ],
+  [
+   267,
+   394
+  ],
+  [
+   394,
+   448
+  ],
+  [
+   448,
+   685
+  ]
+ ],
+ "center": [
+  0,
+  81
+ ],
+ "quote": "“Soon a gentle light stole over the heavens, and gave me a sensation of pleasure.",
+ "contrast": " It moved slowly, but it enlightened my path; and I again went out in search of berries.",
+ "previous": 0.6340378522872925,
+ "link": 457,
+ "similarity": 0.8242,
+ "note": "邻段对照，线索「but」。跨章 457，共词 pleasure, path, felt, eyes。",
+ "ask": "结合「trees」，观察者看不到什么？",
+ "interpretation": "“Soon a gentle light stole over the heavens” 描述天色渐明的自然过渡，暗示主人公从沉睡或昏迷中苏醒，感官重新激活。此句与后文“我起身看见光辉身影”形成因果：光线唤醒视觉与情绪，引发探索欲。明示感官复苏与环境变化，但未解释为何“gentle light”能“give me a sensation of pleasure”，其心理机制未明。",
+ "anchor": "“Soon a gentle light stole over the heavens, and gave me a sensation o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 276,
+  "total_tokens": 369,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我起身看见光辉身影",
+  "give me a sensation of pleasure"
+ ]
+}

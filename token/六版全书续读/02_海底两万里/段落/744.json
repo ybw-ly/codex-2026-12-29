@@ -1,0 +1,72 @@
+{
+ "id": 744,
+ "text": "Various kinds of isis, clusters of pure tuft-coral, prickly fungi, and anemones, formed a brilliant garden of flowers, enameled with porphitæ, decked with their collarettes of blue tentacles, sea-stars studding the sandy bottom, together with asterophytons like fine lace embroidered by the hands of naiads, whose festoons were waved by the gentle undulations caused by our walk. It was a real grief to me to crush under my feet the brilliant specimens of mollusks which strewed the ground by thousands, of hammerheads, donaciae (veritable bounding shells), of staircases, and red helmet-shells, angel-wings, and many others produced by this inexhaustible ocean. But we were bound to walk, so we went on, while above our heads waved shoals of physalides leaving their tentacles to float in their train, medusæ whose umbrellas of opal or rose-pink, escalloped with a band of blue, sheltered us from the rays of the sun, and fiery pelagiæ, which in the darkness would have strewn our path with phosphorescent light.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "28",
+   1013
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "waved",
+  "tentacles",
+  "brilliant",
+  "blue"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   379
+  ],
+  [
+   379,
+   624
+  ],
+  [
+   624,
+   662
+  ],
+  [
+   662,
+   907
+  ],
+  [
+   907,
+   1013
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Various kinds of isis, clusters of pure tuft-coral, prickly fungi, and anemones, formed a brilliant garden of flowers, enameled with porphitæ, decked with their collarettes of blue tentacles, sea-stars studding the sandy bottom, together with as",
+ "contrast": " But we were bound to walk, so we went on, while above our heads waved shoals of physalides leaving their tentacles to float in their train, medusæ whose umbrellas of opal or rose-pink, escalloped with a band of blue, sheltered us from the rays ",
+ "previous": 0.6305654048919678,
+ "link": 1118,
+ "similarity": 0.7833,
+ "note": "邻段对照，线索「But」。跨章 1118，共词 veritable, medus, phosphorescent, light。",
+ "ask": "结合「waved」，观察者看不到什么？",
+ "interpretation": "这段文字描绘海底生物群落，其中“Various kinds of isis, clusters of pure tuft-coral, prickly fungi, and”是明示的视觉元素，指代多种形态各异的珊瑚与菌类，构成花园般的景观。它们与后文的海葵、海星、海螺等共同构成生态画面，强调色彩与质感的丰富性。但原文未解释“isis”具体指何种生物，也未说明“tuft-coral”是否为真实珊瑚或比喻性描述，这构成一个未解决的术语问题。",
+ "anchor": "Various kinds of isis, clusters of pure tuft-coral, prickly fungi, and",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 366,
+  "total_tokens": 486,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

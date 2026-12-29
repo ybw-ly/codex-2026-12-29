@@ -1,0 +1,86 @@
+{
+ "id": 2144,
+ "text": "I could not answer him. I seized his hand, and pressed it convulsively. All at once, carried away by its frightful overcharge, the Nautilus sank like a bullet under the waters, that is to say, it fell as if it was in a vacuum. Then all the electric force was put on the pumps, that soon began to let the water out of the reservoirs. After some minutes, our fall was stopped. Soon, too, the manometer indicated an ascending movement. The screw, going at full speed, made the iron hull tremble to its very bolts, and drew us toward the north. But if this floating under the iceberg is to last another day before we reach the open sea, I shall be dead first.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "49",
+   655
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "convulsively",
+  "bullet",
+  "vacuum",
+  "ascending"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   71
+  ],
+  [
+   71,
+   226
+  ],
+  [
+   226,
+   332
+  ],
+  [
+   332,
+   374
+  ],
+  [
+   374,
+   432
+  ],
+  [
+   432,
+   540
+  ],
+  [
+   540,
+   655
+  ]
+ ],
+ "center": [
+  71,
+  226
+ ],
+ "quote": " All at once, carried away by its frightful overcharge, the Nautilus sank like a bullet under the waters, that is to say, it fell as if it was in a vacuum.",
+ "contrast": " But if this floating under the iceberg is to last another day before we reach the open sea, I shall be dead first.",
+ "previous": 0.5673884749412537,
+ "link": 2355,
+ "similarity": 0.8284,
+ "note": "邻段对照，线索「if」。跨章 2355，共词 frightful, fell, stopped, north。",
+ "ask": "结合「convulsively」，动机来自自述还是旁观推断？",
+ "interpretation": "“所有突然间，被其可怕的过载所裹挟，鹦鹉螺号沉入水下”描述了潜艇因电力系统过载而失控下沉的瞬间。此句强调“过载”导致机械失控，与后文“水泵全力排水”形成因果：过载引发下沉，排水则试图恢复平衡。明示的是物理失控与应急措施，但未解释为何“过载”会直接导致“如真空般下坠”，此因果机制原文未明说。",
+ "anchor": "All at once, carried away by its frightful overcharge, the Nautilus sa",
+ "offset": 72,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 270,
+  "total_tokens": 376,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "所有突然间，被其可怕的过载所裹挟，鹦鹉螺号沉入水下",
+  "过载",
+  "水泵全力排水",
+  "过载",
+  "如真空般下坠"
+ ]
+}

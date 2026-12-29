@@ -1,0 +1,58 @@
+{
+ "id": 1375,
+ "text": "Two conclusions I must inevitably draw from it—one bearing upon the unparalleled courage of Captain Nemo, the other upon his devotion to a human being, a representative of that race from which he fled beneath the sea. Whatever he might say, this strange man had not yet succeeded in entirely crushing his heart.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "65",
+   311
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "representative",
+  "inevitably",
+  "devotion",
+  "courage"
+ ],
+ "spans": [
+  [
+   0,
+   217
+  ],
+  [
+   217,
+   311
+  ]
+ ],
+ "center": [
+  0,
+  217
+ ],
+ "quote": "Two conclusions I must inevitably draw from it—one bearing upon the unparalleled courage of Captain Nemo, the other upon his devotion to a human being, a representative of that race from which he fled beneath the sea.",
+ "contrast": " Whatever he might say, this strange man had not yet succeeded in entirely crushing his heart.",
+ "previous": 0.4925580322742462,
+ "link": 1742,
+ "similarity": 0.7896,
+ "note": "邻段对照，线索「yet」。跨章 1742，共词 whatever, heart, nemo。",
+ "ask": "结合「representative」，动机来自自述还是旁观推断？",
+ "interpretation": "从该段落可知，叙述者基于所见所感，必然得出两个结论：其一关乎尼摩船长非凡的勇气，其二关乎他对人类的忠诚，尽管他因逃避人类而潜入海底。短语“Two conclusions I must inevitably draw from it”表明叙述者逻辑推导的必然性，与后文“unparalleled courage”和“devotion”形成因果关联。未解决的问题是：叙述者如何确信尼摩船长“尚未完全摧毁其心”，这是否基于观察或推测？",
+ "anchor": "Two conclusions I must inevitably draw from it—one bearing upon the un",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 173,
+  "total_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "尚未完全摧毁其心"
+ ]
+}

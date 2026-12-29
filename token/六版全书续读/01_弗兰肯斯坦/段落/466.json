@@ -1,0 +1,64 @@
+{
+ "id": 466,
+ "text": "“He struggled violently. ‘Let me go,’ he cried; ‘monster! ugly wretch! you wish to eat me, and tear me to pieces—You are an ogre—Let me go, or I will tell my papa.’",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "28",
+   164
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "pieces",
+  "papa",
+  "ugly",
+  "struggled"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   57
+  ],
+  [
+   57,
+   70
+  ],
+  [
+   70,
+   164
+  ]
+ ],
+ "center": [
+  24,
+  57
+ ],
+ "quote": " ‘Let me go,’ he cried; ‘monster!",
+ "contrast": " you wish to eat me, and tear me to pieces—You are an ogre—Let me go, or I will tell my papa.’",
+ "previous": 0.6344277858734131,
+ "link": 305,
+ "similarity": 0.7207,
+ "note": "邻段对照。跨章 305，向量相近，未命中共词。",
+ "ask": "结合「pieces」，答复改变了先前哪项要求？",
+ "interpretation": "男孩在挣扎中高喊“Let me go”，并直呼对方为“monster”，表明他极度恐惧且试图以语言抵抗。此短语直接表达其求生本能与情绪崩溃，与后文“you wish to eat me”形成因果链，强化威胁感。但原文未说明“monster”是否为男孩主观称呼，抑或对方真实身份，此点尚无明确解答。",
+ "anchor": "‘Let me go,’ he cried; ‘monster!",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 161,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

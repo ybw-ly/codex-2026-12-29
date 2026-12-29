@@ -1,0 +1,70 @@
+{
+ "id": 557,
+ "text": "“You see,” said the captain, “I use Bunsen’s contrivances, not Ruhmkorff’s. Those would not have been powerful enough. Bunsen’s are fewer in number, but strong and large, which experience proves to be the best. The electricity produced passes forward, where it works, by electro-magnets of great size, on a system of levers and cog-wheels that transmit the movement to the axle of the screw. This one, the diameter of which is nineteen feet, and the thread twenty-three feet, performs about a hundred and twenty revolutions in a second.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "36",
+   537
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "bunsen",
+  "system",
+  "levers",
+  "thread"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ],
+  [
+   75,
+   118
+  ],
+  [
+   118,
+   210
+  ],
+  [
+   210,
+   391
+  ],
+  [
+   391,
+   537
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "“You see,” said the captain, “I use Bunsen’s contrivances, not Ruhmkorff’s.",
+ "contrast": " Bunsen’s are fewer in number, but strong and large, which experience proves to be the best.",
+ "previous": 0.5701462626457214,
+ "link": 581,
+ "similarity": 0.6657,
+ "note": "邻段对照，线索「but」。跨章 581，共词 electricity。",
+ "ask": "结合「bunsen」，转变之前的必要条件是什么？",
+ "interpretation": "船长强调他采用的是本生的装置而非鲁姆科夫的，因后者功率不足。本生装置虽数量少但强度大，经验证更优。电流经大型电磁铁驱动杠杆与齿轮系统，最终带动螺旋轴转动。该螺旋轴直径十九英尺，螺距二十三英尺，每秒转约一百二十圈。此处“you see”是引导性语句，旨在强调选择依据。未解决的问题：为何不采用鲁姆科夫装置的组合或改进版？",
+ "anchor": "“You see,” said the captain, “I use Bunsen’s contrivances, not Ruhmkor",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 248,
+  "total_tokens": 360,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "you see"
+ ]
+}

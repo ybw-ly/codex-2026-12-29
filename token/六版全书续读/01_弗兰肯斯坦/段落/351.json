@@ -1,0 +1,60 @@
+{
+ "id": 351,
+ "text": "“The old man, leaning on his son, walked each day at noon, when it did not rain, as I found it was called when the heavens poured forth its waters. This frequently took place; but a high wind quickly dried the earth, and the season became far more pleasant than it had been.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "16",
+   274
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "dried",
+  "noon",
+  "leaning",
+  "poured"
+ ],
+ "spans": [
+  [
+   0,
+   147
+  ],
+  [
+   147,
+   274
+  ]
+ ],
+ "center": [
+  0,
+  147
+ ],
+ "quote": "“The old man, leaning on his son, walked each day at noon, when it did not rain, as I found it was called when the heavens poured forth its waters.",
+ "contrast": " This frequently took place; but a high wind quickly dried the earth, and the season became far more pleasant than it had been.",
+ "previous": 0.5995875597000122,
+ "link": 680,
+ "similarity": 0.6338,
+ "note": "邻段对照，线索「but」。跨章 680，共词 rain, heavens, wind。",
+ "ask": "结合「dried」，行动改变了谁的处境？",
+ "interpretation": "老人每日正午倚靠儿子行走，前提是不下雨。此句明示其行为具有规律性与条件性，强调“正午”与“无雨”为固定前提，暗示其活动与天气密切相关。倚靠儿子说明行动受限，可能因年迈或健康问题。未说明为何选择正午，亦未解释“天降雨水”之语是否为当地俗语，此为原文未解决之具体问题。",
+ "anchor": "“The old man, leaning on his son, walked each day at noon, when it did",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 179,
+  "total_tokens": 274,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "正午",
+  "无雨",
+  "天降雨水"
+ ]
+}

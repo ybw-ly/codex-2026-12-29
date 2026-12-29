@@ -1,0 +1,83 @@
+{
+ "id": 383,
+ "text": "“Felix had accidentally been present at the trial; his horror and indignation were uncontrollable when he heard the decision of the court. He made, at that moment, a solemn vow to deliver him, and then looked around for the means. After many fruitless attempts to gain admittance to the prison, he found a strongly grated window in an unguarded part of the building which lighted the dungeon of the unfortunate Mahom etan; who, loaded with chains, waited in despair the execution of the barbarous sentence. Felix visited the grate at night, and made known to the prisoner his intentions in his favour. The Turk, amazed and delighted, endeavoured to kindle the zeal of his deliverer by promises of reward and wealth. Felix rejected his offers with contempt; yet when he saw the lovely Safie, who was allowed to visit her father, and who, by her gestures, expressed her lively gratitude, the youth could not help owning to his own mind that the captive possessed a treasure which would fully reward his toil and hazard.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "5",
+   1017
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "reward",
+  "felix",
+  "uncontrollable",
+  "decision"
+ ],
+ "spans": [
+  [
+   0,
+   138
+  ],
+  [
+   138,
+   230
+  ],
+  [
+   230,
+   475
+  ],
+  [
+   475,
+   506
+  ],
+  [
+   506,
+   601
+  ],
+  [
+   601,
+   715
+  ],
+  [
+   715,
+   960
+  ],
+  [
+   960,
+   1017
+  ]
+ ],
+ "center": [
+  0,
+  138
+ ],
+ "quote": "“Felix had accidentally been present at the trial; his horror and indignation were uncontrollable when he heard the decision of the court.",
+ "contrast": " Felix rejected his offers with contempt; yet when he saw the lovely Safie, who was allowed to visit her father, and who, by her gestures, expressed her lively gratitude, the youth could not help owning to his own mind that the captive possessed",
+ "previous": 0.6954227685928345,
+ "link": 27,
+ "similarity": 0.7109,
+ "note": "延续上段，线索「yet」。跨章 27，共词 turk, known, youth, heard。",
+ "ask": "结合「reward」，动机来自自述还是旁观推断？",
+ "interpretation": "Felix偶然在审判现场目睹判决，其震惊与愤怒无法抑制，直接触发他发誓要营救囚犯的动机。这一事件是后续行动的起点，其情绪反应与“偶然在场”形成因果链，使他从旁观者变为行动者。明示的是他情绪失控与誓言，暗示他可能因道德感或同情驱动。未解决的问题：为何他未在判决后立即行动，而是等待“许多徒劳尝试”后才找到机会？",
+ "anchor": "“Felix had accidentally been present at the trial; his horror and indi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 330,
+  "total_tokens": 436,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "偶然在场",
+  "许多徒劳尝试"
+ ]
+}

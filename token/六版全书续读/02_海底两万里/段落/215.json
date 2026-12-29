@@ -1,0 +1,54 @@
+{
+ "id": 215,
+ "text": "“Well, make up your fires and put on all steam.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "40",
+   48
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "fires",
+  "steam",
+  "make"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "“Well, make up your fires and put on all steam.”",
+ "contrast": "",
+ "previous": 0.40876302123069763,
+ "link": 2127,
+ "similarity": 0.6211,
+ "note": "邻段对照。跨章 2127，向量相近，未命中共词。",
+ "ask": "结合「fires」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是蒸汽机时代船长或工程师对船员下达的紧急指令，意为“赶紧生火、全功率运转”。其中“make up your fires”指重新点燃或加足锅炉火种，“put on all steam”强调将蒸汽压力推至最大。两者构成操作链，体现机械系统对动力需求的响应。未解决的问题：为何此时不直接说“全速前进”，而用技术术语？是否因听众熟悉蒸汽操作流程？",
+ "anchor": "“Well, make up your fires and put on all steam.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 124,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "赶紧生火、全功率运转",
+  "全速前进"
+ ]
+}

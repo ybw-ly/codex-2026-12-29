@@ -1,0 +1,59 @@
+{
+ "id": 2234,
+ "text": "“I owed myself this revenge!” said the captain to the Canadian.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "65",
+   63
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "owed",
+  "revenge",
+  "canadian"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ],
+  [
+   29,
+   63
+  ]
+ ],
+ "center": [
+  29,
+  63
+ ],
+ "quote": " said the captain to the Canadian.",
+ "contrast": "“I owed myself this revenge!”",
+ "previous": 0.5753786563873291,
+ "link": 1368,
+ "similarity": 0.747,
+ "note": "邻段对照。跨章 1368，共词 owed, revenge。",
+ "ask": "结合「owed」，转变之前的必要条件是什么？",
+ "interpretation": "这句话表明船长正直接向加拿大人表达情绪，说明对话对象是加拿大人，而非第三方。这种“对某人说”的结构强调了言说的针对性和情感投射，暗示船长的复仇动机与加拿大人有直接关联。但原文未说明船长为何对加拿大人怀恨在心，也未交代“复仇”具体指什么，因此“复仇”的性质与触发原因仍属未解之谜。",
+ "anchor": "said the captain to the Canadian.",
+ "offset": 30,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 120,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "对某人说",
+  "复仇",
+  "复仇"
+ ]
+}

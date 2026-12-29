@@ -1,0 +1,58 @@
+{
+ "id": 916,
+ "text": "“Never fear, M. Aronnax,” replied the Canadian, “I do not want twenty-five minutes to offer you a dish of my sort.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "52",
+   115
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "dish",
+  "offer",
+  "want",
+  "fear"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   115
+  ]
+ ],
+ "center": [
+  15,
+  115
+ ],
+ "quote": " Aronnax,” replied the Canadian, “I do not want twenty-five minutes to offer you a dish of my sort.”",
+ "contrast": "“Never fear, M.",
+ "previous": 0.5656411647796631,
+ "link": 1559,
+ "similarity": 0.7277,
+ "note": "邻段对照。跨章 1559，共词 aronnax, replied, canadian。",
+ "ask": "结合「dish」，动机来自自述还是旁观推断？",
+ "interpretation": "加拿大人回应阿龙纳斯时，明确表示自己无需二十分钟准备一道菜，暗示其烹饪效率高或自信于厨艺。此语与前文“Never fear”形成安抚语气，但实际转折为时间承诺的压缩，凸显其急切或轻视传统用餐节奏。未解问题：为何他强调“不需二十分钟”，是否暗含对阿龙纳斯的某种挑战或隐喻？",
+ "anchor": "Aronnax,” replied the Canadian, “I do not want twenty-five minutes to ",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 150,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不需二十分钟"
+ ]
+}

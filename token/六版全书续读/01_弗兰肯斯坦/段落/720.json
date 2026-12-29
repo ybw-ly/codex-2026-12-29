@@ -1,0 +1,64 @@
+{
+ "id": 720,
+ "text": "I followed, when I could, the courses of the rivers; but the daemon generally avoided these, as it was here that the population of the country chiefly collected. In other places human beings were seldom seen; and I generally subsisted on the wild animals that crossed my path. I had money with me, and gained the friendship of the villagers by distributing it; or I brought with me some food that I had killed, which, after taking a small part, I always presented to those who had provided me with fire and utensils for cooking.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "12",
+   528
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "generally",
+  "subsisted",
+  "distributing",
+  "utensils"
+ ],
+ "spans": [
+  [
+   0,
+   161
+  ],
+  [
+   161,
+   276
+  ],
+  [
+   276,
+   521
+  ],
+  [
+   521,
+   528
+  ]
+ ],
+ "center": [
+  0,
+  161
+ ],
+ "quote": "I followed, when I could, the courses of the rivers; but the daemon generally avoided these, as it was here that the population of the country chiefly collected.",
+ "contrast": " I had money with me, and gained the friendship of the villagers by distributing it; or I brought with me some food that I had killed, which, after taking a small part, I always presented to those who had provided me with fire and utensils for c",
+ "previous": 0.7417028546333313,
+ "link": 352,
+ "similarity": 0.698,
+ "note": "延续上段，线索「but」。跨章 352，共词 collected, seen, path, food。",
+ "ask": "结合「generally」，行动改变了谁的处境？",
+ "interpretation": "作者跟随河流前行，但“daemon”（此处指代某种神秘存在或自身）常避开河流，因人类聚居于此。此行为体现其规避人群的倾向，与作者依赖河流作为移动路径形成对比。作者通过分发金钱或猎物换取村民支持，暗示其生存策略依赖人际互动。未解问题：为何“daemon”回避人类聚居区？是否因恐惧或本能？",
+ "anchor": "I followed, when I could, the courses of the rivers; but the daemon ge",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 227,
+  "total_tokens": 316,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

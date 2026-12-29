@@ -1,0 +1,52 @@
+{
+ "id": 1594,
+ "text": "The captain did not answer me, but came and leaned against the panel.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "63",
+   69
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "leaned",
+  "panel",
+  "answer",
+  "against"
+ ],
+ "spans": [
+  [
+   0,
+   69
+  ]
+ ],
+ "center": [
+  0,
+  69
+ ],
+ "quote": "The captain did not answer me, but came and leaned against the panel.",
+ "contrast": "",
+ "previous": 0.4117240905761719,
+ "link": 2217,
+ "similarity": 0.7231,
+ "note": "邻段对照，线索「but」。跨章 2217，共词 panel。",
+ "ask": "结合「leaned」，答复改变了先前哪项要求？",
+ "interpretation": "该句描述船长未回应说话者，而是起身靠在控制面板上，动作暗示其情绪或态度的转变。未回答表明沟通中断，靠面板则可能象征其专注或回避。两者结合暗示船长正处理内部事务或情绪波动。原文未说明其为何沉默或靠面板，也未解释面板是否具特殊意义，此细节未被解答。",
+ "anchor": "The captain did not answer me, but came and leaned against the panel.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 130,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

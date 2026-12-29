@@ -1,0 +1,63 @@
+{
+ "id": 1970,
+ "text": "“Besides, captain,” I added enthusiastically, “why should we not find the sea open at the South Pole as well as at the North? The frozen poles and the poles of the earth do not coincide, either in the southern or in the northern regions; and, until it is proved to the contrary, we may suppose either a continent or an ocean free from ice at these two points of the globe.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "35",
+   373
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "poles",
+  "either",
+  "frozen",
+  "enthusiastically"
+ ],
+ "spans": [
+  [
+   0,
+   125
+  ],
+  [
+   125,
+   370
+  ],
+  [
+   370,
+   373
+  ]
+ ],
+ "center": [
+  0,
+  125
+ ],
+ "quote": "“Besides, captain,” I added enthusiastically, “why should we not find the sea open at the South Pole as well as at the North?",
+ "contrast": " The frozen poles and the poles of the earth do not coincide, either in the southern or in the northern regions; and, until it is proved to the contrary, we may suppose either a continent or an ocean free from ice at these two points of the glob",
+ "previous": 0.45116516947746277,
+ "link": 1985,
+ "similarity": 0.686,
+ "note": "邻段对照，线索「why」。跨章 1985，共词 continent, southern, pole, north。",
+ "ask": "结合「poles」，观察者看不到什么？",
+ "interpretation": "“Besides, captain,” I added enthusiastically, “why should we not find” 表达了说话者对南极可能存在开阔水域的推测性质疑，其核心是挑战“极地必冰封”的默认认知。该短语承接前文对北极冰封的观察，通过“why should we not find”提出反向假设，暗示南极可能同样存在无冰区域。此句与后文“frozen poles and earth’s poles do not coincide”形成逻辑支撑，即地理极与磁极不重合，故南极未必如北极般冰封。但原文未解决的问题是：为何未提供任何观测数据或科学依据来佐证这一推论？",
+ "anchor": "“Besides, captain,” I added enthusiastically, “why should we not find ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 145,
+  "prompt_tokens": 198,
+  "total_tokens": 343,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "极地必冰封",
+  "frozen poles and earth"
+ ]
+}

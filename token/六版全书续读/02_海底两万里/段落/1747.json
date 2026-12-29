@@ -1,0 +1,54 @@
+{
+ "id": 1747,
+ "text": "“Well, Ned, fortune was against us yesterday.”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "5",
+   46
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "yesterday",
+  "fortune",
+  "against"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ]
+ ],
+ "center": [
+  0,
+  46
+ ],
+ "quote": "“Well, Ned, fortune was against us yesterday.”",
+ "contrast": "",
+ "previous": 0.3847253918647766,
+ "link": 1147,
+ "similarity": 0.6426,
+ "note": "邻段对照。跨章 1147，向量相近，未命中共词。",
+ "ask": "结合「yesterday」，转变之前的必要条件是什么？",
+ "interpretation": "这句话是说话者对 Ned 的直接回应，承认昨日遭遇不顺，将责任归于“命运”而非个人能力。语气中带点无奈与自嘲，暗示事件非人为可控。短语“fortune was against us”是核心，强调外部不可抗力，与“yesterday”形成时间锚点，限定事件范围。未说明具体遭遇，也未解释为何命运如此安排，留下“命运如何影响结果”的未解问题。",
+ "anchor": "“Well, Ned, fortune was against us yesterday.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 120,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "命运",
+  "命运如何影响结果"
+ ]
+}

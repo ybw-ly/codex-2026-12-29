@@ -1,0 +1,10 @@
+Unity 6000.3.31f1
+NVIDIA GeForce RTX 5070 Ti
+Frames 292
+Steps 291
+Max swing degrees 17.99998
+Normal swing 10.13178
+Normal contacts 0
+LOD  270: 280: 290:
+Sphere projections 32
+Maximum remaining depth in m 2.392703E-05

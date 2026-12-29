@@ -1,0 +1,125 @@
+{
+  "sha": "e4d310b730492a01b80eebf1b84c7ce2ea91176f9c91431370b999db743fbc81",
+  "rig": [
+    {
+      "id": 17,
+      "name": "spine",
+      "parent": "Motion",
+      "vertices": 9437
+    },
+    {
+      "id": 10,
+      "name": "chest",
+      "parent": "spine",
+      "vertices": 8348
+    },
+    {
+      "id": 3,
+      "name": "clavicleL",
+      "parent": "chest",
+      "vertices": 1464
+    },
+    {
+      "id": 2,
+      "name": "upperArmL",
+      "parent": "clavicleL",
+      "vertices": 2511
+    },
+    {
+      "id": 1,
+      "name": "foreArmL",
+      "parent": "upperArmL",
+      "vertices": 1911
+    },
+    {
+      "id": 0,
+      "name": "handL",
+      "parent": "foreArmL",
+      "vertices": 832
+    },
+    {
+      "id": 7,
+      "name": "clavicleR",
+      "parent": "chest",
+      "vertices": 2751
+    },
+    {
+      "id": 6,
+      "name": "upperArmR",
+      "parent": "clavicleR",
+      "vertices": 3861
+    },
+    {
+      "id": 5,
+      "name": "foreArmR",
+      "parent": "upperArmR",
+      "vertices": 2122
+    },
+    {
+      "id": 4,
+      "name": "handR",
+      "parent": "foreArmR",
+      "vertices": 811
+    },
+    {
+      "id": 9,
+      "name": "neck",
+      "parent": "chest",
+      "vertices": 5028
+    },
+    {
+      "id": 8,
+      "name": "head",
+      "parent": "neck",
+      "vertices": 4063
+    },
+    {
+      "id": 13,
+      "name": "thighL",
+      "parent": "spine",
+      "vertices": 5628
+    },
+    {
+      "id": 12,
+      "name": "shinL",
+      "parent": "thighL",
+      "vertices": 3624
+    },
+    {
+      "id": 11,
+      "name": "footL",
+      "parent": "shinL",
+      "vertices": 1610
+    },
+    {
+      "id": 16,
+      "name": "thighR",
+      "parent": "spine",
+      "vertices": 6370
+    },
+    {
+      "id": 15,
+      "name": "shinR",
+      "parent": "thighR",
+      "vertices": 3387
+    },
+    {
+      "id": 14,
+      "name": "footR",
+      "parent": "shinR",
+      "vertices": 1426
+    }
+  ],
+  "vertices": 25000,
+  "weightError": 1.7881393432617188e-07,
+  "clips": [
+    {
+      "name": "Motion",
+      "index": 0,
+      "duration": 1.6,
+      "channels": 54,
+      "keys": 390
+    }
+  ],
+  "meshes": 1
+}

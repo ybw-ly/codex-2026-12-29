@@ -1,0 +1,59 @@
+{
+ "id": 2220,
+ "text": "I looked at him. I thought I had not heard aright.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "51",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "aright",
+  "looked",
+  "heard",
+  "thought"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   50
+  ]
+ ],
+ "center": [
+  16,
+  50
+ ],
+ "quote": " I thought I had not heard aright.",
+ "contrast": "I looked at him.",
+ "previous": 0.4197620153427124,
+ "link": 1013,
+ "similarity": 0.7238,
+ "note": "邻段对照。跨章 1013，向量相近，未命中共词。",
+ "ask": "结合「aright」，观察者看不到什么？",
+ "interpretation": "这句话表明说话者对刚刚听到的内容感到震惊或难以置信，怀疑自己是否听错了。其中“heard aright”是固定表达，意为“听清楚、听对了”，否定形式“not heard aright”则暗示认知上的不确定。该短语与前文“我看着他”形成因果：视觉触发了对听觉的质疑。未解决的问题是：说话者究竟听到了什么？为何如此震惊？",
+ "anchor": "I thought I had not heard aright.",
+ "offset": 17,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 123,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "听清楚、听对了",
+  "我看着他"
+ ]
+}

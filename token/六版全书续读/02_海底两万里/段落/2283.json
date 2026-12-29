@@ -1,0 +1,72 @@
+{
+ "id": 2283,
+ "text": "It was on the 17th of May, about 500 miles from Heart’s Content, at a depth of more than 1,400 fathoms, that I saw the electric cable lying on the bottom. Conseil, to whom I had not mentioned it, thought at first that it was a gigantic sea-serpent. But I undeceived the worthy fellow, and by way of consolation related several particulars in the laying of this cable. The first one was laid in the years 1857 and 1858; but after transmitting about 400 telegrams, would not act any longer. In 1863, the engineers constructed another one, measuring 2,000 miles in length, and weighing 4,500 tons, which was embarked on the Great Eastern. This attempt also failed.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "5",
+   661
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "cable",
+  "laying",
+  "measuring",
+  "embarked"
+ ],
+ "spans": [
+  [
+   0,
+   154
+  ],
+  [
+   154,
+   248
+  ],
+  [
+   248,
+   367
+  ],
+  [
+   367,
+   488
+  ],
+  [
+   488,
+   635
+  ],
+  [
+   635,
+   661
+  ]
+ ],
+ "center": [
+  0,
+  154
+ ],
+ "quote": "It was on the 17th of May, about 500 miles from Heart’s Content, at a depth of more than 1,400 fathoms, that I saw the electric cable lying on the bottom.",
+ "contrast": " But I undeceived the worthy fellow, and by way of consolation related several particulars in the laying of this cable.",
+ "previous": 0.5636609792709351,
+ "link": 2195,
+ "similarity": 0.7261,
+ "note": "邻段对照，线索「But」。跨章 2195，共词 several。",
+ "ask": "结合「cable」，转变之前的必要条件是什么？",
+ "interpretation": "五月十七日，距Heart’s Content约五百英里、水深逾一千四百英尺处，我亲眼目睹电报电缆卧于海底。此坐标明确标示事件发生位置，与后文提及的电缆铺设历史形成空间关联。前两次铺设失败（1857–58、1863）均未解决海底通信难题，暗示该处为关键失败点。但原文未说明为何此处电缆仍存，亦未解释其当前状态是否为废弃或新铺设，此为未解之谜。",
+ "anchor": "It was on the 17th of May, about 500 miles from Heart’s Content, at a ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 304,
+  "total_tokens": 422,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

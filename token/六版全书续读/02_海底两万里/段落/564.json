@@ -1,0 +1,63 @@
+{
+ "id": 564,
+ "text": "A MOMENT AFTER WE were seated on a divan in the saloon smoking. The captain showed me a sketch that gave the plan, section, and elevation of the Nautilus. Then he began his description in these words:",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "3",
+   200
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "divan",
+  "plan",
+  "smoking",
+  "description"
+ ],
+ "spans": [
+  [
+   0,
+   63
+  ],
+  [
+   63,
+   154
+  ],
+  [
+   154,
+   200
+  ]
+ ],
+ "center": [
+  63,
+  154
+ ],
+ "quote": " The captain showed me a sketch that gave the plan, section, and elevation of the Nautilus.",
+ "contrast": "A MOMENT AFTER WE were seated on a divan in the saloon smoking.",
+ "previous": 0.45358237624168396,
+ "link": 2091,
+ "similarity": 0.7196,
+ "note": "邻段对照。跨章 2091，共词 showed, words, saloon, moment。",
+ "ask": "结合「divan」，观察者看不到什么？",
+ "interpretation": "船长展示了一幅图纸，明确呈现“平面图、剖面图和立面图”三者，说明他正系统性地向我解释“鹦鹉螺号”的结构设计。这三视图构成工程表达的完整基础，暗示船长具备专业素养，且意图以视觉化方式辅助说明。但图纸是否包含动态功能或材料细节，原文未提，仍属未解之问。",
+ "anchor": "The captain showed me a sketch that gave the plan, section, and elevat",
+ "offset": 64,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 162,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "平面图、剖面图和立面图",
+  "鹦鹉螺号"
+ ]
+}

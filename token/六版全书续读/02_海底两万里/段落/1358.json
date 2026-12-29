@@ -1,0 +1,63 @@
+{
+ "id": 1358,
+ "text": "I saw the haggard eye; I saw the different phases of the fight. The captain fell to the earth, upset by the enormous mass which leaned upon him. The shark’s jaws opened wide, like a pair of factory shears, and it would have been all over with the captain, but, quick as thought, harpoon in hand, Ned Land rushed toward the shark and struck it with its sharp point.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "48",
+   364
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "shark",
+  "phases",
+  "pair",
+  "shears"
+ ],
+ "spans": [
+  [
+   0,
+   63
+  ],
+  [
+   63,
+   144
+  ],
+  [
+   144,
+   364
+  ]
+ ],
+ "center": [
+  144,
+  364
+ ],
+ "quote": " The shark’s jaws opened wide, like a pair of factory shears, and it would have been all over with the captain, but, quick as thought, harpoon in hand, Ned Land rushed toward the shark and struck it with its sharp point.",
+ "contrast": "I saw the haggard eye; I saw the different phases of the fight.",
+ "previous": 0.6551757454872131,
+ "link": 253,
+ "similarity": 0.8232,
+ "note": "邻段对照，线索「but」。跨章 253，共词 fell, harpoon, enormous, struck。",
+ "ask": "结合「shark」，行动改变了谁的处境？",
+ "interpretation": "鲨鱼张开巨口，如工厂剪刀般锋利，这一比喻凸显其攻击的迅猛与致命性，强化视觉冲击力。此描写紧接前文“船长倒地”与“鲨鱼逼近”的危急情境，通过具象化比喻加速读者对危险程度的认知。但原文未说明为何鲨鱼此时选择攻击船长，也未交代其是否受其他因素驱动，这一动机尚无解释。",
+ "anchor": "The shark’s jaws opened wide, like a pair of factory shears, and it wo",
+ "offset": 145,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 203,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长倒地",
+  "鲨鱼逼近"
+ ]
+}

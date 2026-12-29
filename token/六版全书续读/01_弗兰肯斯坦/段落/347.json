@@ -1,0 +1,75 @@
+{
+ "id": 347,
+ "text": "“I could mention innumerable instances, which, although slight, marked the dispositions of these amiable cottagers. In the midst of poverty and want, Felix carried with pleasure to his sister the first little white flower that peeped out from beneath the snowy ground. Early in the morning, before she had risen, he cleared away the snow that obstructed her path to the milkhouse, drew water from the well, and brought the wood from the out-house, where, to his perpetual astonishment, he found his store always replenished by an invisible hand. In the day, I believe, he worked sometimes for a neighbouring farmer, because he often went forth, and did not return until dinner, yet brought no wood with him. At other times he worked in the garden, but, as there was little to do in the frosty season, he read to the old man and Agatha.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c12_r1.html",
+   "12",
+   835
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "worked",
+  "wood",
+  "instances",
+  "obstructed"
+ ],
+ "spans": [
+  [
+   0,
+   115
+  ],
+  [
+   115,
+   268
+  ],
+  [
+   268,
+   513
+  ],
+  [
+   513,
+   545
+  ],
+  [
+   545,
+   707
+  ],
+  [
+   707,
+   835
+  ]
+ ],
+ "center": [
+  707,
+  835
+ ],
+ "quote": " At other times he worked in the garden, but, as there was little to do in the frosty season, he read to the old man and Agatha.",
+ "contrast": "“I could mention innumerable instances, which, although slight, marked the dispositions of these amiable cottagers.",
+ "previous": 0.7407709360122681,
+ "link": 330,
+ "similarity": 0.7216,
+ "note": "延续上段，线索「although」。跨章 330，共词 little, water, cottagers, hand。",
+ "ask": "结合「worked」，行动改变了谁的处境？",
+ "interpretation": "此句说明菲利克斯在非农忙时段会转至花园工作，但因寒冬季节园务稀少，他转而读书消遣。此“但”字转折强调季节限制导致劳动内容变更，与前文“他为邻人劳作”形成行为模式的补充说明。明示其生活节奏随季节调整，但未解释为何他选择读书而非其他活动，亦未说明“老者与阿加莎”是否常在园中，此为原文未解之细节。",
+ "anchor": "At other times he worked in the garden, but, as there was little to do",
+ "offset": 708,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 300,
+  "total_tokens": 411,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他为邻人劳作",
+  "老者与阿加莎"
+ ]
+}

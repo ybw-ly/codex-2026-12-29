@@ -1,0 +1,52 @@
+{
+ "id": 844,
+ "text": "The Récherché, after touching at several points in the Pacific, cast anchor before Vanikoro, July 7, 1827, in this same harbor of Vanou where the Nautilus was at this time.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "37",
+   172
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "harbor",
+  "vanou",
+  "cherch",
+  "touching"
+ ],
+ "spans": [
+  [
+   0,
+   172
+  ]
+ ],
+ "center": [
+  0,
+  172
+ ],
+ "quote": "The Récherché, after touching at several points in the Pacific, cast anchor before Vanikoro, July 7, 1827, in this same harbor of Vanou where the Nautilus was at this time.",
+ "contrast": "",
+ "previous": 0.5983073115348816,
+ "link": 867,
+ "similarity": 0.63,
+ "note": "邻段对照。跨章 867，共词 vanikoro, nautilus。",
+ "ask": "结合「harbor」，转变之前的必要条件是什么？",
+ "interpretation": "“cast anchor”表示船只停泊锚定，是航海中结束航行、准备停泊的动作。前半句“after touching at several points”说明该船此前已访问多个太平洋站点，此行为是其航行序列的延续。锚定地点“before Vanikoro”与后文“harbor of Vanou”形成地理关联，暗示两处可能为同一港口或相邻区域。未解决的问题：原文未明确“Vanikoro”与“Vanou”是否为同一地名，或是否存在翻译/拼写误差。",
+ "anchor": "The Récherché, after touching at several points in the Pacific, cast a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 163,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,59 @@
+{
+ "id": 1683,
+ "text": "“Friend Ned,” said I, “I understand you; but you cannot reproach yourself. To have attempted to leave the Nautilus under the circumstances would have been folly.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "7",
+   162
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "attempted",
+  "folly",
+  "reproach",
+  "yourself"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   162
+  ]
+ ],
+ "center": [
+  74,
+  162
+ ],
+ "quote": " To have attempted to leave the Nautilus under the circumstances would have been folly.”",
+ "contrast": "“Friend Ned,” said I, “I understand you; but you cannot reproach yourself.",
+ "previous": 0.5112736821174622,
+ "link": 1564,
+ "similarity": 0.7909,
+ "note": "邻段对照，线索「but」。跨章 1564，共词 friend, leave, nautilus。",
+ "ask": "结合「attempted」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语意为“在当时情况下试图离开鹦鹉螺号是愚蠢的”，强调行动的荒谬性。作者用虚拟语气表达对“Ned”行为的否定评价，暗示当时环境极端危险，任何逃离尝试都无异于自寻死路。此判断与前文“我理解你”形成张力，表明作者虽体谅对方动机，但认为其行为不合情理。未解决的问题：为何“我”不阻止Ned，反而先承认其理解？",
+ "anchor": "To have attempted to leave the Nautilus under the circumstances would ",
+ "offset": 75,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 148,
+  "total_tokens": 257,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在当时情况下试图离开鹦鹉螺号是愚蠢的",
+  "我理解你"
+ ]
+}

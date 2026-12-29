@@ -1,0 +1,21 @@
+{
+  "source": "timeline.json",
+  "source_sha": "8aeb6aa99946bc143a23cbac006e0f64a01ed66e3ba179fdde0b6410cb2cb74e",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 14_平面运动",
+    "id": "made:5842946067c40d5cbef851ad9e1c7990",
+    "version": "63a998d730726694"
+  },
+  "output": "forward.txt",
+  "sha": "43b175bf15975e600d7b5238fe0cbc64d68b1ebf86519efadd81b07bff539d4d"
+}

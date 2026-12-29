@@ -1,0 +1,64 @@
+{
+ "id": 3,
+ "text": "I have thus endeavoured to preserve the truth of the elementary principles of human nature, while I have not scrupled to innovate upon their combinations. The Iliad, the tragic poetry of Greece—Shakespeare, in the Tempest and Midsummer Night’s Dream—and most especially Milton, in Paradise Lost, conform to this rule; and the most humble novelist, who seeks to confer or receive amusement from his labours, may, without presumption, apply to prose fiction a licence, or rather a rule, from the adoption of which so many exquisite combinations of human feeling have resulted in the highest specimens of poetry.",
+ "chapter": "序与书信",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "3",
+   609
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "poetry",
+  "rule",
+  "combinations",
+  "elementary"
+ ],
+ "spans": [
+  [
+   0,
+   154
+  ],
+  [
+   154,
+   399
+  ],
+  [
+   399,
+   609
+  ]
+ ],
+ "center": [
+  0,
+  154
+ ],
+ "quote": "I have thus endeavoured to preserve the truth of the elementary principles of human nature, while I have not scrupled to innovate upon their combinations.",
+ "contrast": " The Iliad, the tragic poetry of Greece—Shakespeare, in the Tempest and Midsummer Night’s Dream—and most especially Milton, in Paradise Lost, conform to this rule; and the most humble novelist, who seeks to confer or receive amusement from his l",
+ "previous": 0.6005376577377319,
+ "link": 484,
+ "similarity": 0.6488,
+ "note": "邻段对照。跨章 484，共词 receive。",
+ "ask": "结合「poetry」，观察者看不到什么？",
+ "interpretation": "作者旨在保留人性基本原理的真实性，但不拘泥于其组合方式。此短语表明，他认可人性本质的客观性，但允许在结构与表现上自由创新。举例中，荷马、莎士比亚与弥尔顿的作品均遵循此原则，说明其在艺术形式上可突破传统。但未明确说明“基本原理”具体指哪些内容，亦未解释为何“组合”可被改变而不破坏“真理”。",
+ "anchor": "I have thus endeavoured to preserve the truth of the elementary princi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 240,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "基本原理",
+  "组合",
+  "真理"
+ ]
+}

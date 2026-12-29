@@ -1,0 +1,84 @@
+{
+ "id": 1119,
+ "text": "During several hours the Nautilus floated in these brilliant waves, and our admiration increased as we watched the marine monsters disporting themselves like salamanders. I saw there, in the midst of this fire that burns not, the swift and elegant porpoise (the indefatigable clown of the ocean), and some sword-fish ten feet long, those prophetic heralds of the hurricane, whose formidable sword would now and then strike the glass of the saloon. Then appeared the smaller fish, the variegated balista, the leaping mackerel, wolfthorntails, and a hundred others which striped the luminous atmosphere as they swam. This dazzling spectacle was enchanting! Perhaps some atmospheric condition increased the intensity of this phenomenon. Perhaps some storm agitated the surface of the waves. But, at this depth of some yards, the Nautilus was unmoved by its fury, and reposed peacefully in still water.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "14",
+   898
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "sword",
+  "increased",
+  "disporting",
+  "salamanders"
+ ],
+ "spans": [
+  [
+   0,
+   170
+  ],
+  [
+   170,
+   415
+  ],
+  [
+   415,
+   447
+  ],
+  [
+   447,
+   614
+  ],
+  [
+   614,
+   654
+  ],
+  [
+   654,
+   733
+  ],
+  [
+   733,
+   787
+  ],
+  [
+   787,
+   898
+  ]
+ ],
+ "center": [
+  0,
+  170
+ ],
+ "quote": "During several hours the Nautilus floated in these brilliant waves, and our admiration increased as we watched the marine monsters disporting themselves like salamanders.",
+ "contrast": " But, at this depth of some yards, the Nautilus was unmoved by its fury, and reposed peacefully in still water.",
+ "previous": 0.6588396430015564,
+ "link": 2278,
+ "similarity": 0.8457,
+ "note": "邻段对照，线索「But」。跨章 2278，共词 increased, hurricane, fish, fury。",
+ "ask": "结合「sword」，动机来自自述还是旁观推断？",
+ "interpretation": "“During several hours the Nautilus floated in these brilliant waves” 描述潜艇在波光粼粼的海面静止漂浮，与后文“海洋生物如火中游动”形成视觉对照，暗示环境异常明亮。此句明示时间与状态，暗含“波浪非寻常”——因下文提及风暴预兆却无动荡，引发疑问：为何风暴未扰动潜艇，而波光却异常强烈？此现象是否与深度或大气层折射有关？原文未解释“波光为何如此耀眼”。",
+ "anchor": "During several hours the Nautilus floated in these brilliant waves, an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 306,
+  "total_tokens": 423,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海洋生物如火中游动",
+  "波浪非寻常",
+  "波光为何如此耀眼"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": 438,
+ "text": "Then things took place on board which, to say the least, were singular, and which ought not to be seen by people who were not placed beyond the pale of social laws. Among the surprises which the future was preparing for me, this might not be the least.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "28",
+   252
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "least",
+  "surprises",
+  "laws",
+  "social"
+ ],
+ "spans": [
+  [
+   0,
+   164
+  ],
+  [
+   164,
+   252
+  ]
+ ],
+ "center": [
+  0,
+  164
+ ],
+ "quote": "Then things took place on board which, to say the least, were singular, and which ought not to be seen by people who were not placed beyond the pale of social laws.",
+ "contrast": " Among the surprises which the future was preparing for me, this might not be the least.",
+ "previous": 0.5749439001083374,
+ "link": 1155,
+ "similarity": 0.6712,
+ "note": "邻段对照。跨章 1155，共词 future。",
+ "ask": "结合「least」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明船上发生了异常事件，其性质非同寻常，甚至超出常规社会规范。作者用“singular”强调事件的独特性与不可预测性，暗示其可能违背常理或道德。此描述为后续“未来将带给我的惊喜”埋下伏笔，暗示事件具有转折性。但原文未说明事件具体为何，亦未解释为何“非社会规范者”不应目睹，此为未解之点。",
+ "anchor": "Then things took place on board which, to say the least, were singular",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 169,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未来将带给我的惊喜",
+  "非社会规范者"
+ ]
+}

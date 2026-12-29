@@ -1,0 +1,51 @@
+{
+ "id": 182,
+ "text": "A general cry arose from the frigate.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "7",
+   37
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "arose",
+  "general",
+  "frigate"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "A general cry arose from the frigate.",
+ "contrast": "",
+ "previous": 0.5095988512039185,
+ "link": 292,
+ "similarity": 0.6962,
+ "note": "邻段对照。跨章 292，共词 frigate。",
+ "ask": "结合「arose」，答复改变了先前哪项要求？",
+ "interpretation": "该句描述一艘护卫舰上突然响起的集体呼喊，暗示舰上人员因突发状况（如战斗、警报或紧急指令）而同步反应。此短语强调声音的广泛性与突发性，与“frigate”（护卫舰）的军事属性相呼应，暗示紧张或行动启动。但原文未说明呼喊内容、原因或后续行动，无法判断其具体目的或影响范围。",
+ "anchor": "A general cry arose from the frigate.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 118,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

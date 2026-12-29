@@ -1,0 +1,56 @@
+{
+ "id": 592,
+ "text": "A woman deposed that she lived near the beach, and was standing at the door of her cottage, waiting for the return of the fishermen, about an hour before she heard of the discovery of the body, when she saw a boat, with only one man in it, push off from that part of the shore where the corpse was afterwards found.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "6",
+   315
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "deposed",
+  "waiting",
+  "standing",
+  "fishermen"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   315
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "A woman deposed that she lived near the beach, and was standing at the door of her cottage, waiting for the return of the fishermen, about an hour before she heard of the discovery of the body, when she saw a boat, with only one man in it, push ",
+ "contrast": "off from that part of the shore where the corpse was afterwards found.",
+ "previous": 0.5531299710273743,
+ "link": 253,
+ "similarity": 0.6682,
+ "note": "邻段对照。跨章 253，共词 body, woman, cottage, near。",
+ "ask": "结合「deposed」，行动改变了谁的处境？",
+ "interpretation": "该女子作证称她住在海边，当时正站在小屋门口，等待渔民归来。此描述确立了她的位置与时间参照点——在得知尸体发现前约一小时，她目击一艘单人小船从尸体后被发现的岸边离岸。这为后续事件提供了目击者证词的时空锚点。但原文未说明她如何得知尸体被发现，也未确认她是否确为第一目击者。",
+ "anchor": "A woman deposed that she lived near the beach, and was standing at the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 186,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

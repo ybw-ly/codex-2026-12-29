@@ -1,0 +1,72 @@
+{
+ "id": 332,
+ "text": "“Soon after this the young man returned, bearing on his shoulders a load of wood. The girl met him at the door, helped to relieve him of his burden, and, taking some of the fuel into the cottage, placed it on the fire; then she and the youth went apart into a nook of the cottage and he showed her a large loaf and a piece of cheese. She seemed pleased, and went into the garden for some roots and plants, which she placed in water, and then upon the fire. She afterwards continued her work, whilst the young man went into the garden, and appeared busily employed in digging and pulling up roots. After he had been employed thus about an hour, the young woman joined him, and they entered the cottage together.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "17",
+   710
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "roots",
+  "went",
+  "garden",
+  "young"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   326
+  ],
+  [
+   326,
+   333
+  ],
+  [
+   333,
+   456
+  ],
+  [
+   456,
+   596
+  ],
+  [
+   596,
+   710
+  ]
+ ],
+ "center": [
+  596,
+  710
+ ],
+ "quote": " After he had been employed thus about an hour, the young woman joined him, and they entered the cottage together.",
+ "contrast": "“Soon after this the young man returned, bearing on his shoulders a load of wood.",
+ "previous": 0.6565495133399963,
+ "link": 344,
+ "similarity": 0.7721,
+ "note": "邻段对照。跨章 344，共词 garden, young, cottage, joined。",
+ "ask": "结合「roots」，行动改变了谁的处境？",
+ "interpretation": "该句表明青年男子在花园中劳作约一小时后，少女主动加入，二人一同返回屋内。此动作暗示少女对男子劳动的认同或参与意愿，也体现两人关系从分工协作走向共同生活。但原文未说明少女为何此时加入，是否因任务完成、时间推移或情感驱动，这一动机尚无明确交代。",
+ "anchor": "After he had been employed thus about an hour, the young woman joined ",
+ "offset": 597,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 270,
+  "total_tokens": 348,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,71 @@
+{
+ "id": 419,
+ "text": "“You have doubtless thought, sir, that I have delayed long in paying you this second visit. The reason is that, your identity recognized, I wished to weigh maturely what part to act toward you. I have hesitated much. Most annoying circumstances have brought you into the presence of a man who has broken all the ties of humanity. You have come to trouble my existence.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "9",
+   369
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "delayed",
+  "paying",
+  "ties",
+  "humanity"
+ ],
+ "spans": [
+  [
+   0,
+   91
+  ],
+  [
+   91,
+   193
+  ],
+  [
+   193,
+   216
+  ],
+  [
+   216,
+   329
+  ],
+  [
+   329,
+   369
+  ]
+ ],
+ "center": [
+  0,
+  91
+ ],
+ "quote": "“You have doubtless thought, sir, that I have delayed long in paying you this second visit.",
+ "contrast": " Most annoying circumstances have brought you into the presence of a man who has broken all the ties of humanity.",
+ "previous": 0.4141071140766144,
+ "link": 2275,
+ "similarity": 0.7262,
+ "note": "邻段对照。跨章 2275，共词 second, come。",
+ "ask": "结合「delayed」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明说话者预判对方会质疑其久未登门的动机，暗示其行为非偶然。此预判与后文“欲慎重权衡如何对待你”形成因果：延迟是为权衡，非疏忽。明示“你必然以为我拖延”，暗示对方已形成认知预期。未解决的问题是：为何说话者如此确信对方会如此想？是否因对方身份特殊或此前互动？",
+ "anchor": "“You have doubtless thought, sir, that I have delayed long in paying y",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 193,
+  "total_tokens": 287,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "欲慎重权衡如何对待你",
+  "你必然以为我拖延"
+ ]
+}

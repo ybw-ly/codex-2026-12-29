@@ -1,0 +1,56 @@
+{
+ "id": 1025,
+ "text": "The night slipped away without any mischance, the islanders frightened, no doubt, at the sight of a monster aground in the bay. The panels were open, and would have offered an easy access to the interior of the Nautilus.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "27",
+   220
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "frightened",
+  "access",
+  "slipped",
+  "mischance"
+ ],
+ "spans": [
+  [
+   0,
+   127
+  ],
+  [
+   127,
+   220
+  ]
+ ],
+ "center": [
+  0,
+  127
+ ],
+ "quote": "The night slipped away without any mischance, the islanders frightened, no doubt, at the sight of a monster aground in the bay.",
+ "contrast": " The panels were open, and would have offered an easy access to the interior of the Nautilus.",
+ "previous": 0.5954974293708801,
+ "link": 2355,
+ "similarity": 0.769,
+ "note": "邻段对照。跨章 2355，共词 panels, night, nautilus。",
+ "ask": "结合「frightened」，动机来自自述还是旁观推断？",
+ "interpretation": "夜间平静无事，未发生意外，岛上居民因看到搁浅的怪物而惊恐。此句明示夜间无事故，暗示居民恐惧源于视觉冲击，而非实际威胁。短语“frightened”与“monster aground”形成因果，但未说明怪物是否真实或是否被误认。原文未解释居民为何未采取行动，也未说明怪物是否被发现后仍保持静止。",
+ "anchor": "The night slipped away without any mischance, the islanders frightened",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 164,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

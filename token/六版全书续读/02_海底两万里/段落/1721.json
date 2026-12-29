@@ -1,0 +1,58 @@
+{
+ "id": 1721,
+ "text": "“Unfortunately, it formed an open road which could not be defended in any way. They must therefore hasten to unload the galleons before the arrival of the combined fleet; and time would not have failed them had not a miserable question of rivalry suddenly arisen.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "45",
+   263
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "hasten",
+  "miserable",
+  "defended",
+  "combined"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   263
+  ]
+ ],
+ "center": [
+  78,
+  263
+ ],
+ "quote": " They must therefore hasten to unload the galleons before the arrival of the combined fleet; and time would not have failed them had not a miserable question of rivalry suddenly arisen.",
+ "contrast": "“Unfortunately, it formed an open road which could not be defended in any way.",
+ "previous": 0.49719032645225525,
+ "link": 2242,
+ "similarity": 0.6618,
+ "note": "邻段对照，线索「therefore」。跨章 2242，向量相近，未命中共词。",
+ "ask": "结合「hasten」，转变之前的必要条件是什么？",
+ "interpretation": "该句指出，由于地形形成易攻难守的开阔道路，故必须尽快卸载加莱昂船队物资，以防联合舰队抵达。此“必须”是基于防御形势所迫的战术判断，与前文“open road”直接关联。但未说明“hasten”具体指何方行动，亦未交代“rivalry”如何干扰卸载进程，此为原文未解之关键。",
+ "anchor": "They must therefore hasten to unload the galleons before the arrival o",
+ "offset": 79,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 168,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "必须"
+ ]
+}

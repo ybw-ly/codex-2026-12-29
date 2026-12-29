@@ -1,0 +1,52 @@
+{
+ "id": 678,
+ "text": "Without seeking to reconcile what was contradictory between Captain Nemo’s manifest aversion to islands and continents, and his invitation to hunt in a forest, I contented myself with replying:",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "31",
+   193
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "manifest",
+  "replying",
+  "invitation",
+  "reconcile"
+ ],
+ "spans": [
+  [
+   0,
+   193
+  ]
+ ],
+ "center": [
+  0,
+  193
+ ],
+ "quote": "Without seeking to reconcile what was contradictory between Captain Nemo’s manifest aversion to islands and continents, and his invitation to hunt in a forest, I contented myself with replying:",
+ "contrast": "",
+ "previous": 0.4550288915634155,
+ "link": 1067,
+ "similarity": 0.7617,
+ "note": "邻段对照。跨章 1067，共词 nemo。",
+ "ask": "结合「manifest」，动机来自自述还是旁观推断？",
+ "interpretation": "作者未试图调和尼莫船长对岛屿与大陆的排斥与其邀请猎人进入森林之间的矛盾，表明其选择忽略逻辑冲突，聚焦于表面行为。此短语强调作者的策略性回避，不深究内在矛盾，仅回应表象。未解决的问题是：为何作者选择忽略这种矛盾，而非揭示其深层含义？",
+ "anchor": "Without seeking to reconcile what was contradictory between Captain Ne",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 76,
+  "prompt_tokens": 147,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

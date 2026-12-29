@@ -1,0 +1,51 @@
+{
+ "id": 467,
+ "text": "“ ‘Boy, you will never see your father again; you must come with me.’",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "29",
+   69
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "come",
+  "father",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   69
+  ]
+ ],
+ "center": [
+  0,
+  69
+ ],
+ "quote": "“ ‘Boy, you will never see your father again; you must come with me.’",
+ "contrast": "",
+ "previous": 0.48682329058647156,
+ "link": 177,
+ "similarity": 0.6078,
+ "note": "邻段对照。跨章 177，共词 father, will。",
+ "ask": "结合「come」，行动改变了谁的处境？",
+ "interpretation": "这句话是施害者对男孩的直接威胁，明确宣告男孩将永远失去父亲，同时强迫其跟随。语气强硬，带有心理操控色彩，暗示施害者掌握男孩父亲的生死或去向。此语与后续行动形成因果：男孩被迫服从，导致后续悲剧。未解决的问题：施害者为何如此笃定男孩无法再见父亲？是否涉及第三方势力或预谋？",
+ "anchor": "“ ‘Boy, you will never see your father again; you must come with me.’",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 137,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

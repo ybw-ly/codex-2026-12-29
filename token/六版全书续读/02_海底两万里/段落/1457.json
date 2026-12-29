@@ -1,0 +1,56 @@
+{
+ "id": 1457,
+ "text": "“What! Such a passage exists?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "80",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "exists",
+  "passage"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   30
+  ]
+ ],
+ "center": [
+  6,
+  30
+ ],
+ "quote": " Such a passage exists?”",
+ "contrast": "“What!",
+ "previous": 0.3995761275291443,
+ "link": 2196,
+ "similarity": 0.7393,
+ "note": "邻段对照。跨章 2196，向量相近，未命中共词。",
+ "ask": "结合「exists」，答复改变了先前哪项要求？",
+ "interpretation": "该短语表达说话者对某条通道或路径存在的惊讶，暗示此前未被知晓或被认为不可能存在。其语气带有质疑与震惊，常用于回应意外发现。短语中的“such”强调该通道的特殊性或不可预期性，而“exists”则确认其客观存在。未解决的问题是：说话者为何此前未察觉该通道？是否因信息缺失或认知偏差？",
+ "anchor": "Such a passage exists?”",
+ "offset": 7,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 113,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "such"
+ ]
+}

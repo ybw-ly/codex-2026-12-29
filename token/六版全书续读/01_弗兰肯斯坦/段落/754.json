@@ -1,0 +1,78 @@
+{
+ "id": 754,
+ "text": "I mentioned in my last letter the fears I entertained of a mutiny. This morning, as I sat watching the wan countenance of my friend-his eyes half closed, and his limbs hanging listlessly—I was roused by half a dozen of the sailors who demanded admission into the cabin. They entered, and their leader addressed me. He told me that he and his companions had been chosen by the other sailors to come in deputation to me, to make me a requisition which, in justice, I could not refuse. We were immured in ice and should probably never escape; but they feared that if, as was possible, the ice should dissipate, and a free passage be opened, I should be rash enough to continue my voyage and lead them into fresh dangers after they might happily have surmounted this. They insisted, therefore, that I should engage with a solemn promise that if the vessel should be freed I would instantly direct my course southward.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "49",
+   913
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "sailors",
+  "half",
+  "mutiny",
+  "dozen"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ],
+  [
+   66,
+   269
+  ],
+  [
+   269,
+   314
+  ],
+  [
+   314,
+   482
+  ],
+  [
+   482,
+   727
+  ],
+  [
+   727,
+   763
+  ],
+  [
+   763,
+   913
+  ]
+ ],
+ "center": [
+  763,
+  913
+ ],
+ "quote": " They insisted, therefore, that I should engage with a solemn promise that if the vessel should be freed I would instantly direct my course southward.",
+ "contrast": " We were immured in ice and should probably never escape; but they feared that if, as was possible, the ice should dissipate, and a free passage be opened, I should be rash enough to continue my voyage and lead them into fresh dangers after they",
+ "previous": 0.5992797613143921,
+ "link": 508,
+ "similarity": 0.7757,
+ "note": "邻段对照，线索「but」。跨章 508，共词 promise。",
+ "ask": "结合「sailors」，答复改变了先前哪项要求？",
+ "interpretation": "水手们因担忧冰层消融后船长仍执意北航，会将他们引向新危险，故坚持要求船长以庄严承诺保证：一旦脱困即刻转向南行。此“insisted”是明示的行动要求，与前文“fears of a mutiny”形成因果——他们以“deputation”形式施压，本质是用集体意志约束船长决策。未解决的问题：为何他们不直接投票或威胁，而选择“ solemn promise”这一形式？是否因船长权威尚存，或他们缺乏强制手段？",
+ "anchor": "They insisted, therefore, that I should engage with a solemn promise t",
+ "offset": 764,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 309,
+  "total_tokens": 435,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "fears of a mutiny"
+ ]
+}

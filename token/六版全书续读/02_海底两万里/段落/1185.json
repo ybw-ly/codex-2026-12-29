@@ -1,0 +1,52 @@
+{
+ "id": 1185,
+ "text": "“Can nothing save him?”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "33",
+   23
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "save"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "“Can nothing save him?”",
+ "contrast": "",
+ "previous": 0.38816747069358826,
+ "link": 1272,
+ "similarity": 0.5906,
+ "note": "邻段对照。跨章 1272，向量相近，未命中共词。",
+ "ask": "结合「save」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为反问句，表面质疑“是否没有任何力量能救他”，实则强调救他的可能性极小或已无希望。其语义强度来自“nothing”与“can”构成的否定可能性，暗示情境已至绝境。此句未说明“他”是谁、为何陷入绝境，亦未交代是否有潜在救赎者，故仍存未解之问：谁在问？为何如此断言？",
+ "anchor": "“Can nothing save him?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 113,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "是否没有任何力量能救他",
+  "can"
+ ]
+}

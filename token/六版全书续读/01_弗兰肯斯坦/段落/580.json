@@ -1,0 +1,60 @@
+{
+ "id": 580,
+ "text": "I was exceedingly surprised on receiving so rude an answer from a stranger; and I was also disconcerted on perceiving the frowning and angry countenances of his companions. “Why do you answer me so roughly?” I replied; “surely it is not the custom of Englishmen to receive strangers so inhospitably.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "32",
+   300
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "answer",
+  "exceedingly",
+  "angry",
+  "custom"
+ ],
+ "spans": [
+  [
+   0,
+   172
+  ],
+  [
+   172,
+   207
+  ],
+  [
+   207,
+   300
+  ]
+ ],
+ "center": [
+  0,
+  172
+ ],
+ "quote": "I was exceedingly surprised on receiving so rude an answer from a stranger; and I was also disconcerted on perceiving the frowning and angry countenances of his companions.",
+ "contrast": " “Why do you answer me so roughly?”",
+ "previous": 0.5338749885559082,
+ "link": 50,
+ "similarity": 0.7068,
+ "note": "邻段对照，线索「Why」。跨章 50，共词 perceiving, stranger。",
+ "ask": "结合「answer」，答复改变了先前哪项要求？",
+ "interpretation": "作者因收到陌生人粗鲁回应而极度惊讶，此反应凸显其对礼节的期待与现实的落差。惊讶源于文化认知——他预设英国人应友善待客，而对方行为违背此预期。此情绪与后文同伴的怒容形成情绪递进，强化场景的冲突感。但原文未解释为何陌生人会如此反应，也未说明作者是否曾表达过善意，这些动机仍属未解。",
+ "anchor": "I was exceedingly surprised on receiving so rude an answer from a stra",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 181,
+  "total_tokens": 277,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

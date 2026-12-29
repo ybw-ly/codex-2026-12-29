@@ -1,0 +1,65 @@
+{
+ "id": 753,
+ "text": "We are still surrounded by mountains of ice, still in imminent danger of being crushed in their conflict. The cold is excessive, and many of my unfortunate comrades have already found a grave amidst this scene of desolation. Frankenstein has daily declined in health: a feverish fire still glimmers in his eyes; but he is exhausted, and when suddenly roused to any exertion he speedily sinks again into apparent lifelessness.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "48",
+   425
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "imminent",
+  "comrades",
+  "sinks",
+  "conflict"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ],
+  [
+   105,
+   224
+  ],
+  [
+   224,
+   425
+  ]
+ ],
+ "center": [
+  105,
+  224
+ ],
+ "quote": " The cold is excessive, and many of my unfortunate comrades have already found a grave amidst this scene of desolation.",
+ "contrast": " Frankenstein has daily declined in health: a feverish fire still glimmers in his eyes; but he is exhausted, and when suddenly roused to any exertion he speedily sinks again into apparent lifelessness.",
+ "previous": 0.4084590971469879,
+ "link": 301,
+ "similarity": 0.6984,
+ "note": "邻段对照，线索「but」。跨章 301，共词 apparent, mountains, scene。",
+ "ask": "结合「imminent」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明环境极端寒冷，且已有同伴因严寒或相关危险死亡，凸显生存环境的残酷。与前文“被冰山包围”“面临挤压危险”形成环境压力的叠加，后文“弗兰肯斯坦健康恶化”则暗示寒冷加剧了生理衰竭。未解决的问题：为何同伴死亡未被具体描述，仅用“不幸的同伴”概括？是否暗示作者对死亡的冷漠或叙事的疏离？",
+ "anchor": "The cold is excessive, and many of my unfortunate comrades have alread",
+ "offset": 106,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 200,
+  "total_tokens": 299,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被冰山包围",
+  "面临挤压危险",
+  "弗兰肯斯坦健康恶化",
+  "不幸的同伴"
+ ]
+}

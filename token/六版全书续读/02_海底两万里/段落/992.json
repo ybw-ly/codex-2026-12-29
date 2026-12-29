@@ -1,0 +1,86 @@
+{
+ "id": 992,
+ "text": "“Ah, professor!” cried Ned Land, who was carried away by the delights of the chase. “What excellent game! and stewed too! What a supply for the Nautilus! two! three! five down! And to think that we shall eat that flesh, and that the idiots on board shall not have a crumb!”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "75",
+   273
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "delights",
+  "crumb",
+  "stewed",
+  "idiots"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   83
+  ],
+  [
+   83,
+   105
+  ],
+  [
+   105,
+   121
+  ],
+  [
+   121,
+   153
+  ],
+  [
+   153,
+   158
+  ],
+  [
+   158,
+   165
+  ],
+  [
+   165,
+   176
+  ],
+  [
+   176,
+   273
+  ]
+ ],
+ "center": [
+  153,
+  158
+ ],
+ "quote": " two!",
+ "contrast": " cried Ned Land, who was carried away by the delights of the chase.",
+ "previous": 0.524069607257843,
+ "link": 1911,
+ "similarity": 0.8045,
+ "note": "邻段对照。跨章 1911，共词 land。",
+ "ask": "结合「delights」，转变之前的必要条件是什么？",
+ "interpretation": "“two!”是尼德·兰在猎杀过程中兴奋喊出的计数，表明他已击倒两只目标生物，强调捕猎成果的即时性与丰盛。此词与“three! five down!”形成递进，凸显其狩猎效率。同时，“two!”与后文“我们吃肉而船上的人连渣都不剩”形成对比，暗示资源分配不公。但原文未说明“two!”是否为精确计数，还是情绪化表达，其准确性存疑。",
+ "anchor": "two!",
+ "offset": 154,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 171,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们吃肉而船上的人连渣都不剩"
+ ]
+}

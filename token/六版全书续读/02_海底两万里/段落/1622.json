@@ -1,0 +1,52 @@
+{
+ "id": 1622,
+ "text": "“I have noticed it, captain,” I replied; “and if it gets much hotter we cannot bear it.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "91",
+   88
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "hotter",
+  "gets",
+  "bear",
+  "noticed"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ]
+ ],
+ "center": [
+  0,
+  88
+ ],
+ "quote": "“I have noticed it, captain,” I replied; “and if it gets much hotter we cannot bear it.”",
+ "contrast": "",
+ "previous": 0.38283488154411316,
+ "link": 2245,
+ "similarity": 0.7028,
+ "note": "邻段对照，线索「if」。跨章 2245，向量相近，未命中共词。",
+ "ask": "结合「hotter」，观察者看不到什么？",
+ "interpretation": "说话者向船长报告已察觉某种状况，并明确指出若温度继续升高将无法忍受，暗示当前环境已超出耐受阈值。此句为直接陈述，无修饰或推测成分。未说明“它”具体指何物，亦未交代为何温度升高会引发不适，是原文未解决的核心问题。",
+ "anchor": "“I have noticed it, captain,” I replied; “and if it gets much hotter w",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 71,
+  "prompt_tokens": 140,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

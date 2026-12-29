@@ -1,0 +1,61 @@
+{
+ "id": 72,
+ "text": "“What! the archiotherium, the hyracotherium, the oreodons, the cheropotamus, and the other skins?”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "20",
+   98
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "skins",
+  "archiotherium",
+  "hyracotherium",
+  "oreodons"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   98
+  ]
+ ],
+ "center": [
+  6,
+  98
+ ],
+ "quote": " the archiotherium, the hyracotherium, the oreodons, the cheropotamus, and the other skins?”",
+ "contrast": "“What!",
+ "previous": 0.37686482071876526,
+ "link": 1457,
+ "similarity": 0.6293,
+ "note": "与上段关联较弱。跨章 1457，向量相近，未命中共词。",
+ "ask": "结合「skins」，答复改变了先前哪项要求？",
+ "interpretation": "这些是古生物学术语，指代已灭绝的史前哺乳动物，如“拱齿兽”“河马兽”“奥氏兽”“象鼩兽”，在文中被并列列举，暗示它们的皮毛或遗骸曾被人类利用或发现。它们的并列结构表明作者在强调物种多样性，但未说明为何这些动物被特别提及，也未解释其与当前语境（如狩猎、贸易或考古）的直接关联。原文未解决这些动物为何在此处被并列，以及它们是否具有象征意义。",
+ "anchor": "the archiotherium, the hyracotherium, the oreodons, the cheropotamus, ",
+ "offset": 7,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 153,
+  "total_tokens": 277,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "拱齿兽",
+  "河马兽",
+  "奥氏兽",
+  "象鼩兽"
+ ]
+}

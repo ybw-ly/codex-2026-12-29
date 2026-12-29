@@ -1,0 +1,64 @@
+{
+ "id": 1753,
+ "text": "“However,” said he, “all is not ended. It is only a blow of the harpoon lost. Another time we must succeed, and to-night, if necessary—”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "11",
+   136
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "succeed",
+  "ended",
+  "blow",
+  "necessary"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   77
+  ],
+  [
+   77,
+   136
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "“However,” said he, “all is not ended.",
+ "contrast": " It is only a blow of the harpoon lost.",
+ "previous": 0.5282809138298035,
+ "link": 1953,
+ "similarity": 0.6853,
+ "note": "邻段对照，线索「However」。跨章 1953，向量相近，未命中共词。",
+ "ask": "结合「succeed」，转变之前的必要条件是什么？",
+ "interpretation": "“However,” said he, “all is not ended”表明说话者虽承认当前失败，但强调事态未终结，暗示后续仍有机会。此句承接前文的挫败，转折中保留希望，与后文“another time we must succeed”形成因果逻辑。明示失败可逆，但未说明为何“今夜”仍具关键性，亦未解释“失之 harpoon”如何影响后续行动，此为原文未解之关键矛盾。",
+ "anchor": "“However,” said he, “all is not ended.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 149,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "another time we must succeed",
+  "今夜",
+  "失之 harpoon"
+ ]
+}

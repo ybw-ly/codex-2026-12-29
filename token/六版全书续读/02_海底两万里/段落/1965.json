@@ -1,0 +1,60 @@
+{
+ "id": 1965,
+ "text": "“Well thought of, M. Aronnax,” replied the captain, smiling. “But not wishing you to accuse me of rashness, I will first give you all my objections.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "30",
+   149
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "accuse",
+  "rashness",
+  "smiling",
+  "objections"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   60
+  ],
+  [
+   60,
+   149
+  ]
+ ],
+ "center": [
+  20,
+  60
+ ],
+ "quote": " Aronnax,” replied the captain, smiling.",
+ "contrast": " “But not wishing you to accuse me of rashness, I will first give you all my objections.”",
+ "previous": 0.46692073345184326,
+ "link": 1053,
+ "similarity": 0.8141,
+ "note": "邻段对照，线索「But」。跨章 1053，共词 wishing, aronnax, replied。",
+ "ask": "结合「accuse」，答复改变了先前哪项要求？",
+ "interpretation": "船长以微笑回应阿龙纳斯，表明其态度既礼貌又带克制，暗示他虽认可对方评价，但即将提出异议，以避免被误解为轻率。微笑与“not wishing you to accuse me of rashness”形成语义呼应，显示其策略性沟通。但未明确说明船长为何选择微笑而非严肃回应，此动机属猜测。",
+ "anchor": "Aronnax,” replied the captain, smiling.",
+ "offset": 21,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 148,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

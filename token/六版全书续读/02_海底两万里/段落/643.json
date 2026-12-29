@@ -1,0 +1,60 @@
+{
+ "id": 643,
+ "text": "“Curious! curious!” muttered the Canadian, who, forgetting his ill-temper, seemed to submit to some irresistible attraction; “and one would come further than this to admire such a sight!”",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "35",
+   187
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "curious",
+  "submit",
+  "muttered",
+  "forgetting"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   19
+  ],
+  [
+   19,
+   187
+  ]
+ ],
+ "center": [
+  19,
+  187
+ ],
+ "quote": " muttered the Canadian, who, forgetting his ill-temper, seemed to submit to some irresistible attraction; “and one would come further than this to admire such a sight!”",
+ "contrast": "“Curious!",
+ "previous": 0.3928614854812622,
+ "link": 1494,
+ "similarity": 0.7491,
+ "note": "邻段对照。跨章 1494，共词 canadian。",
+ "ask": "结合「curious」，动机来自自述还是旁观推断？",
+ "interpretation": "加拿大人低声嘟囔，暂时忘却了脾气，被某种不可抗拒的事物吸引。此句明示他情绪转变，从“ill-temper”到“submit”，暗示外部刺激强于内在情绪。但未说明是什么“irresistible attraction”让他改变，也未解释为何“muttered”与“submit”并存——是惊讶还是无奈？原文未解答吸引物本质及其对情绪的压制机制。",
+ "anchor": "muttered the Canadian, who, forgetting his ill-temper, seemed to submi",
+ "offset": 20,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 161,
+  "total_tokens": 257,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

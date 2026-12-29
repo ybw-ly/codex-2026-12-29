@@ -1,0 +1,51 @@
+{
+ "id": 304,
+ "text": "“Were you thrown into the sea by the shock of the frigate?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "52",
+   59
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "thrown",
+  "shock",
+  "frigate"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ]
+ ],
+ "center": [
+  0,
+  59
+ ],
+ "quote": "“Were you thrown into the sea by the shock of the frigate?”",
+ "contrast": "",
+ "previous": 0.44049346446990967,
+ "link": 182,
+ "similarity": 0.6816,
+ "note": "邻段对照。跨章 182，共词 frigate。",
+ "ask": "结合「thrown」，转变之前的必要条件是什么？",
+ "interpretation": "该句为直接疑问，询问对方是否因军舰撞击而被抛入海中，暗示事件发生在海上冲突中。短语“shock of the frigate”明确指军舰撞击造成的冲击力，与“thrown into the sea”构成因果关系。但原文未说明“shock”是否真实发生，也未交代说话者与事件的关联，因此无法确认该疑问是陈述事实、质疑对方，还是设局试探。",
+ "anchor": "“Were you thrown into the sea by the shock of the frigate?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 131,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

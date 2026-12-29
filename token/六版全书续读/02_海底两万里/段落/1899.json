@@ -1,0 +1,66 @@
+{
+ "id": 1899,
+ "text": "“Look! Look!” exclaimed the Canadian. “They approach; they aggravate me; they know that I cannot get at them!”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "37",
+   110
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "look",
+  "aggravate",
+  "approach",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   13,
+   37
+  ],
+  [
+   37,
+   110
+  ]
+ ],
+ "center": [
+  0,
+  6
+ ],
+ "quote": "“Look!",
+ "contrast": " exclaimed the Canadian.",
+ "previous": 0.3796006441116333,
+ "link": 2315,
+ "similarity": 0.776,
+ "note": "与上段关联较弱。跨章 2315，共词 exclaimed。",
+ "ask": "结合「look」，答复改变了先前哪项要求？",
+ "interpretation": "“Look!”是加拿大人突然高呼的指令性呼喊，意在引起他人注意当前危险情境。他紧接着描述敌方逼近并激怒自己，暗示“Look!”不仅是提醒，更是情绪爆发的导火索。该短语与“they approach”“they aggravate me”形成因果链：视觉警报触发心理反应。但原文未解释为何他选择呼喊而非行动，也未说明“Look!”是否被他人听见或回应。",
+ "anchor": "“Look!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 131,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "they approach"
+ ]
+}

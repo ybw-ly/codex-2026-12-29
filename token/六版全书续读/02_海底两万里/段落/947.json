@@ -1,0 +1,70 @@
+{
+ "id": 947,
+ "text": "“You will see, master, how good this bread is. More so when one has been deprived of it so long. It is not even bread,” added he, “but a delicate pastry. You have eaten none, master?”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "30",
+   183
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "bread",
+  "pastry",
+  "deprived",
+  "master"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   96
+  ],
+  [
+   96,
+   153
+  ],
+  [
+   153,
+   183
+  ]
+ ],
+ "center": [
+  0,
+  46
+ ],
+ "quote": "“You will see, master, how good this bread is.",
+ "contrast": " It is not even bread,” added he, “but a delicate pastry.",
+ "previous": 0.4713028073310852,
+ "link": 1145,
+ "similarity": 0.6729,
+ "note": "邻段对照，线索「but」。跨章 1145，共词 master。",
+ "ask": "结合「bread」，转变之前的必要条件是什么？",
+ "interpretation": "这句话是仆人对主人的直接陈述，旨在通过强调“面包”的美味来引发主人的感官体验，尤其在主人长期缺乏食物的背景下，其效果被放大。仆人用“you will see”制造期待，暗示即将发生的感官冲击，而“how good”则强化主观评价。此语与后文“not even bread, but a delicate pastry”形成对比，暗示其本质被重新定义。未解决的问题：为何仆人特意强调“you will see”，而非直接说“它很好”？",
+ "anchor": "“You will see, master, how good this bread is.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 159,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "面包",
+  "you will see",
+  "not even bread, but a delicate pastry",
+  "you will see",
+  "它很好"
+ ]
+}

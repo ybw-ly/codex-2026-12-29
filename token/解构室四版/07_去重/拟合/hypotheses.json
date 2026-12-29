@@ -1,0 +1,7 @@
+[
+  {
+    "name": "相邻去重",
+    "expr": "\"\" .join(v+\"\\n\" for i,v in enumerate(lines) if not i or v!=lines[i-1])",
+    "errors": []
+  }
+]

@@ -1,0 +1,56 @@
+{
+ "id": 642,
+ "text": "Upon this occasion my father said, with an expression of unbounded wonder, “My dearest Victor, what infatuation is this? My dear son, I entreat you never to make such an assertion again.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "6",
+   187
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "assertion",
+  "unbounded",
+  "infatuation",
+  "entreat"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   187
+  ]
+ ],
+ "center": [
+  0,
+  120
+ ],
+ "quote": "Upon this occasion my father said, with an expression of unbounded wonder, “My dearest Victor, what infatuation is this?",
+ "contrast": " My dear son, I entreat you never to make such an assertion again.”",
+ "previous": 0.5923945903778076,
+ "link": 238,
+ "similarity": 0.6999,
+ "note": "邻段对照。跨章 238，共词 victor, father。",
+ "ask": "结合「assertion」，答复改变了先前哪项要求？",
+ "interpretation": "父亲在这一时刻说出这句话，表情充满难以置信的惊讶，直接否定儿子的主张，语气带有恳求。此句明示父亲情绪强烈且态度严肃，暗示儿子的言论令他震惊。但原文未说明儿子具体说了什么，也未交代父亲为何如此反应，这使读者无法判断事件的深层动机或背景。",
+ "anchor": "Upon this occasion my father said, with an expression of unbounded won",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 158,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

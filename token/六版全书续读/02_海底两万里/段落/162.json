@@ -1,0 +1,67 @@
+{
+ "id": 162,
+ "text": "At that moment I was leaning forward on the starboard netting. Conseil, standing near me, was looking straight before him. The crew, perched in the ratlines, examined the horizon, which contracted and darkened by degrees. Officers with their night-glasses scoured the growing darkness; sometimes the ocean sparkled under the rays of the moon, which darted between two clouds, then all trace of light was lost in the darkness.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "23",
+   425
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "darkness",
+  "growing",
+  "netting",
+  "darkened"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   122
+  ],
+  [
+   122,
+   221
+  ],
+  [
+   221,
+   425
+  ]
+ ],
+ "center": [
+  122,
+  221
+ ],
+ "quote": " The crew, perched in the ratlines, examined the horizon, which contracted and darkened by degrees.",
+ "contrast": "At that moment I was leaning forward on the starboard netting.",
+ "previous": 0.6902541518211365,
+ "link": 2343,
+ "similarity": 0.7815,
+ "note": "延续上段。跨章 2343，共词 standing, moon, near, night。",
+ "ask": "结合「darkness」，观察者看不到什么？",
+ "interpretation": "船员们栖身于横桁之上，俯视地平线，其轮廓渐次收缩、沉入黑暗。此句明示船员位置与观察动作，横桁为高处结构，暗示其视野开阔。地平线“收缩”是视觉现象，与“渐次变暗”形成动态对照，体现夜幕降临。未解问题：为何船员选择此时观察？是否因预感异常？原文未提供动机或后续反应。",
+ "anchor": "The crew, perched in the ratlines, examined the horizon, which contrac",
+ "offset": 123,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 208,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "收缩",
+  "渐次变暗"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": 303,
+ "text": "It was nearly noon when I arrived at the top of the ascent. For some time I sat upon the rock that overlooks the sea of ice. A mist covered both that and the surrounding mountains. Presently a breeze dissipated the cloud, and I descended upon the glacier. The surface is very uneven, rising like the waves of a troubled sea, descending low, and interspersed by rifts that sink deep. The field of ice is almost a league in width, but I spent nearly two hours in crossing it. The opposite mountain is a bare perpendicular rock. From the side where I now stood Montanvert was exactly opposite, at the distance of a league; and above it rose Mont Blanc, in awful majesty. I remained in a recess of the rock, gazing on this wonderful and stupendous scene. The sea, or rather the vast river of ice, wound among its dependent mountains, whose aerial summits hung over its recesses. Their icy and glittering peaks shone in the sunlight over the clouds. My heart, which was before sorrowful, now swelled with something like joy; I exclaimed—“Wandering spirits, if indeed ye wander, and do not rest in your narrow beds, allow me this faint happiness, or take me, as your companion away from the joys of life.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "7",
+   1199
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "rock",
+  "league",
+  "opposite",
+  "surrounding"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   124
+  ],
+  [
+   124,
+   180
+  ],
+  [
+   180,
+   255
+  ],
+  [
+   255,
+   382
+  ],
+  [
+   382,
+   473
+  ],
+  [
+   473,
+   525
+  ],
+  [
+   525,
+   667
+  ],
+  [
+   667,
+   750
+  ],
+  [
+   750,
+   874
+  ],
+  [
+   874,
+   944
+  ],
+  [
+   944,
+   1189
+  ],
+  [
+   1189,
+   1199
+  ]
+ ],
+ "center": [
+  59,
+  124
+ ],
+ "quote": " For some time I sat upon the rock that overlooks the sea of ice.",
+ "contrast": " The field of ice is almost a league in width, but I spent nearly two hours in crossing it.",
+ "previous": 0.5475314855575562,
+ "link": 517,
+ "similarity": 0.8167,
+ "note": "邻段对照，线索「but」。跨章 517，共词 peaks, mountains, recess, glacier。",
+ "ask": "结合「rock」，观察者看不到什么？",
+ "interpretation": "作者在接近正午时抵达山顶，先坐于俯瞰冰海的岩石上，此动作暗示他欲静观自然奇景。该短语与后文“雾散后下山”形成时间与空间过渡，也与“冰面崎岖”“山峰巍峨”等视觉描写构成观察序列。明示其静坐之久，暗示沉浸于景致；但未说明为何选择此岩，亦未解释“冰海”是否为比喻，此为原文未解之细节。",
+ "anchor": "For some time I sat upon the rock that overlooks the sea of ice.",
+ "offset": 60,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 385,
+  "total_tokens": 498,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "雾散后下山",
+  "冰面崎岖",
+  "山峰巍峨",
+  "冰海"
+ ]
+}

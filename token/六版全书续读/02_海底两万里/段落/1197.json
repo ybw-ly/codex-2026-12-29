@@ -1,0 +1,62 @@
+{
+ "id": 1197,
+ "text": "It was not a question of dead or dying. I rejoined Ned Land and Conseil, and told them of Captain Nemo’s proposition. Conseil hastened to accept it, and this time the Canadian seemed quite willing to follow our example.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "45",
+   219
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "willing",
+  "proposition",
+  "dying",
+  "rejoined"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   117
+  ],
+  [
+   117,
+   219
+  ]
+ ],
+ "center": [
+  39,
+  117
+ ],
+ "quote": " I rejoined Ned Land and Conseil, and told them of Captain Nemo’s proposition.",
+ "contrast": " Conseil hastened to accept it, and this time the Canadian seemed quite willing to follow our example.",
+ "previous": 0.3374123275279999,
+ "link": 1135,
+ "similarity": 0.7868,
+ "note": "与上段关联较弱。跨章 1135，共词 told, conseil, canadian, land。",
+ "ask": "结合「willing」，答复改变了先前哪项要求？",
+ "interpretation": "我重新加入尼德·兰和康塞尔，向他们转述尼摩船长的提议。这一动作表明我已从先前的行动中抽身，主动回归同伴，承担沟通角色。此句连接了尼摩船长的提议与同伴的反应，暗示提议具有说服力或紧迫性。但原文未说明我为何“重新加入”，也未解释尼摩船长提议的具体内容，使读者无法判断该提议是否已获得实质支持。",
+ "anchor": "I rejoined Ned Land and Conseil, and told them of Captain Nemo’s propo",
+ "offset": 40,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 169,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "重新加入"
+ ]
+}

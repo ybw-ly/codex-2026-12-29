@@ -1,0 +1,80 @@
+{
+ "id": 286,
+ "text": "Just then the moon appeared through the fringes of a thick cloud that the wind was driving to the east. The surface of the sea glittered with its rays. This kindly light reanimated us. My head got better again. I looked at all the points of the horizon. I saw the frigate! She was five miles from us, and looked like a dark mass, hardly discernible. But no boats!",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "34",
+   363
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "discernible",
+  "driving",
+  "glittered",
+  "kindly"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ],
+  [
+   103,
+   151
+  ],
+  [
+   151,
+   184
+  ],
+  [
+   184,
+   210
+  ],
+  [
+   210,
+   253
+  ],
+  [
+   253,
+   272
+  ],
+  [
+   272,
+   349
+  ],
+  [
+   349,
+   363
+  ]
+ ],
+ "center": [
+  0,
+  103
+ ],
+ "quote": "Just then the moon appeared through the fringes of a thick cloud that the wind was driving to the east.",
+ "contrast": " But no boats!",
+ "previous": 0.5320465564727783,
+ "link": 1327,
+ "similarity": 0.8188,
+ "note": "邻段对照，线索「But」。跨章 1327，共词 east, rays, horizon, five。",
+ "ask": "结合「discernible」，观察者看不到什么？",
+ "interpretation": "此时月亮从厚重云层边缘透出，风正将云推向东方，月光洒在海面，使其闪烁如碎银。这一景象带来视觉与情绪上的转机，作者头部不适缓解，目光扫视地平线，终于发现远处的军舰。月光是视觉恢复的关键媒介，也暗示环境变化对感知的影响。但为何云层移动与月光出现恰好同步？原文未解释自然现象间的因果关联。",
+ "anchor": "Just then the moon appeared through the fringes of a thick cloud that ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 199,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

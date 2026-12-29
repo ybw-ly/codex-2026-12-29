@@ -1,0 +1,60 @@
+{
+ "id": 941,
+ "text": "Ned Land knew these fruits well. He had already eaten many during his numerous voyages, and he knew how to prepare the eatable substance. Moreover, the sight of them excited him, and he could contain himself no longer.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "24",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "voyages",
+  "knew",
+  "prepare",
+  "moreover"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   137
+  ],
+  [
+   137,
+   218
+  ]
+ ],
+ "center": [
+  0,
+  32
+ ],
+ "quote": "Ned Land knew these fruits well.",
+ "contrast": " He had already eaten many during his numerous voyages, and he knew how to prepare the eatable substance.",
+ "previous": 0.516543447971344,
+ "link": 1935,
+ "similarity": 0.6983,
+ "note": "邻段对照。跨章 1935，共词 sight, land。",
+ "ask": "结合「voyages」，动机来自自述还是旁观推断？",
+ "interpretation": "Ned Land对这些水果非常熟悉，源于他过往多次航行中已多次食用并掌握其处理方法。这一熟悉感不仅体现在技能层面，也激发了他的感官欲望，使他难以自控。该短语为后续行为提供动机基础，暗示其经验积累与即时冲动的关联。但原文未说明他为何在当前情境下突然渴望食用，也未解释这些水果是否仍可食用或是否已变质。",
+ "anchor": "Ned Land knew these fruits well.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 155,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

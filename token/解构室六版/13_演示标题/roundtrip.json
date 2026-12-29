@@ -1,0 +1,21 @@
+{
+  "domain": "13_演示标题",
+  "project": "p2dc4ae128d2c47b7",
+  "node": "ndd9e195ec3cb40d7",
+  "rev": 4,
+  "trial": "解构室 · 13_演示标题",
+  "card": "item:54b89db7399d3a0fc49d467fae46551c",
+  "asset": "made:e690ee72fbef2d6fa957ef1e842f04d8",
+  "sha": "98375c43af77e09c5694127d894554c8098d020c1a92da62da65cee9af15805c",
+  "ops": [
+    [
+      "resize",
+      {
+        "width": 960,
+        "height": 540,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

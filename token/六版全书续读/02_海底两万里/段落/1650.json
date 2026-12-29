@@ -1,0 +1,52 @@
+{
+ "id": 1650,
+ "text": "With regard to the species of fish common to the Atlantic and the Mediterranean, the giddy speed of the Nautilus prevented me from observing them with any degree of accuracy.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "9",
+   174
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "giddy",
+  "prevented",
+  "regard",
+  "observing"
+ ],
+ "spans": [
+  [
+   0,
+   174
+  ]
+ ],
+ "center": [
+  0,
+  174
+ ],
+ "quote": "With regard to the species of fish common to the Atlantic and the Mediterranean, the giddy speed of the Nautilus prevented me from observing them with any degree of accuracy.",
+ "contrast": "",
+ "previous": 0.6717020869255066,
+ "link": 2172,
+ "similarity": 0.7279,
+ "note": "延续上段。跨章 2172，共词 species, fish, nautilus。",
+ "ask": "结合「giddy」，观察者看不到什么？",
+ "interpretation": "作者提及大西洋与地中海共有的鱼类，指出因鹦鹉螺高速移动，无法准确观察。此短语引出观察限制，强调自然现象（速度）对研究的干扰。明示观察受阻，暗示数据缺失。未解决的问题：作者是否曾尝试其他方法弥补观察不足？",
+ "anchor": "With regard to the species of fish common to the Atlantic and the Medi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 66,
+  "prompt_tokens": 148,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

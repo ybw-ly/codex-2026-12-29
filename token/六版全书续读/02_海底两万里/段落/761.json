@@ -1,0 +1,58 @@
+{
+ "id": 761,
+ "text": "How long I remained buried in this drowsiness I cannot judge; but when I woke, the sun seemed sinking toward the horizon. Captain Nemo had already risen, and I was beginning to stretch my limbs, when an unexpected apparition brought me briskly to my feet.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "13",
+   255
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "drowsiness",
+  "briskly",
+  "woke",
+  "stretch"
+ ],
+ "spans": [
+  [
+   0,
+   121
+  ],
+  [
+   121,
+   255
+  ]
+ ],
+ "center": [
+  121,
+  255
+ ],
+ "quote": " Captain Nemo had already risen, and I was beginning to stretch my limbs, when an unexpected apparition brought me briskly to my feet.",
+ "contrast": "How long I remained buried in this drowsiness I cannot judge; but when I woke, the sun seemed sinking toward the horizon.",
+ "previous": 0.7761096954345703,
+ "link": 2345,
+ "similarity": 0.796,
+ "note": "延续上段，线索「but」。跨章 2345，共词 remained, long, nemo。",
+ "ask": "结合「drowsiness」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述主角刚从昏睡中苏醒，正准备伸展身体时，因突然出现的景象而立刻起身。此处“Captain Nemo had already risen”表明尼莫船长已先于主角清醒并行动，暗示其早有准备或警觉。主角的“stretching limbs”与“brought me briskly to my feet”形成对比，凸显突发事件打断了自然状态。未解问题：为何尼莫船长会“already risen”，而主角尚未完全清醒？是否暗示船长有特殊作息或预知？",
+ "anchor": "Captain Nemo had already risen, and I was beginning to stretch my limb",
+ "offset": 122,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 171,
+  "total_tokens": 291,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "stretching limbs"
+ ]
+}

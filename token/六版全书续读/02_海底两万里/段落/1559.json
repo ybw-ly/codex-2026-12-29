@@ -1,0 +1,71 @@
+{
+ "id": 1559,
+ "text": "“M. Aronnax,” replied the Canadian, “your arguments are rotten at the foundation. You speak in the future, ‘We shall be there! We shall be here!’ I speak in the present, ‘We are here, and we must profit by it.’ ”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "27",
+   212
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "speak",
+  "rotten",
+  "foundation",
+  "arguments"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   81
+  ],
+  [
+   81,
+   126
+  ],
+  [
+   126,
+   144
+  ],
+  [
+   144,
+   212
+  ]
+ ],
+ "center": [
+  81,
+  126
+ ],
+ "quote": " You speak in the future, ‘We shall be there!",
+ "contrast": " Aronnax,” replied the Canadian, “your arguments are rotten at the foundation.",
+ "previous": 0.48822057247161865,
+ "link": 460,
+ "similarity": 0.7398,
+ "note": "邻段对照。跨章 460，共词 aronnax。",
+ "ask": "结合「speak」，行动改变了谁的处境？",
+ "interpretation": "该短语体现加拿大人对阿龙纳斯的反驳态度，强调后者以未来可能性为依据的乐观预期，而前者则立足当下现实，主张即刻行动。短语中的“shall”暗示一种尚未发生的、主观设想的未来，与“we are here”形成时间与态度的对立。原文未解决的问题是：为何加拿大人如此坚决否定“未来”概念，是否隐含对当前处境的悲观或对行动效率的质疑？",
+ "anchor": "You speak in the future, ‘We shall be there!",
+ "offset": 82,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 169,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 98
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "we are here",
+  "未来"
+ ]
+}

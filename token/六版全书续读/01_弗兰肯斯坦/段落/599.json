@@ -1,0 +1,66 @@
+{
+ "id": 599,
+ "text": "Why did I not die? More miserable than man ever was before, why did I not sink into forgetfulness and rest? Death snatches away many blooming children, the only hopes of their doating parents: how many brides and youthful lovers have been one day in the bloom of health and hope, and the next a prey for worms and the decay of the tomb! Of what materials was I made, that I could thus resist so many shocks, which, like the turning of the wheel, continually renewed the torture?",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "13",
+   478
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "doating",
+  "lovers",
+  "worms",
+  "forgetfulness"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   107
+  ],
+  [
+   107,
+   336
+  ],
+  [
+   336,
+   478
+  ]
+ ],
+ "center": [
+  0,
+  18
+ ],
+ "quote": "Why did I not die?",
+ "contrast": " Of what materials was I made, that I could thus resist so many shocks, which, like the turning of the wheel, continually renewed the torture?",
+ "previous": 0.6451637148857117,
+ "link": 686,
+ "similarity": 0.7703,
+ "note": "邻段对照，线索「Why」。跨章 686，共词 hope。",
+ "ask": "结合「doating」，转变之前的必要条件是什么？",
+ "interpretation": "“Why did I not die?”是作者在极端痛苦中对自身生存的质问，与前文列举的夭折儿童、逝去恋人形成对比，凸显其幸存的荒谬与煎熬。此句明示作者对生命韧性之不解，暗含对命运不公的控诉。但原文未解释其生理或心理机制，亦未说明“抵抗”是否源于意志或偶然，此问题悬而未决。",
+ "anchor": "Why did I not die?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 211,
+  "total_tokens": 308,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "抵抗"
+ ]
+}

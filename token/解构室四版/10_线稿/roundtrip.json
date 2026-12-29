@@ -1,0 +1,21 @@
+{
+  "domain": "10_线稿",
+  "project": "p889d1f4eb51943cd",
+  "node": "n10043f90dc8c4346",
+  "rev": 4,
+  "trial": "解构室 · 10_线稿",
+  "card": "item:9e73bc7f8f3b9c77e38bc423a05c3dbd",
+  "asset": "made:bdf814fe0e337ce5abf6d30d37c4ec1e",
+  "sha": "6bb5f8bd6980415aedc591213356d35bdca3c5fceb4eff7b5b0312290dc5d32c",
+  "ops": [
+    [
+      "resize",
+      {
+        "width": 898,
+        "height": 1200,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

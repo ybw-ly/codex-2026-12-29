@@ -1,0 +1,56 @@
+{
+ "id": 222,
+ "text": "“Put on more steam if you can, sir. With your leave, I mean to post myself under the bowsprit, and if we get within harpooning distance, I shall throw my harpoon.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "47",
+   163
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "bowsprit",
+  "post",
+  "harpooning",
+  "throw"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   163
+  ]
+ ],
+ "center": [
+  35,
+  163
+ ],
+ "quote": " With your leave, I mean to post myself under the bowsprit, and if we get within harpooning distance, I shall throw my harpoon.”",
+ "contrast": "“Put on more steam if you can, sir.",
+ "previous": 0.40175023674964905,
+ "link": 2245,
+ "similarity": 0.7096,
+ "note": "邻段对照，线索「if」。跨章 2245，共词 throw。",
+ "ask": "结合「bowsprit」，答复改变了先前哪项要求？",
+ "interpretation": "该句中“With your leave”是礼貌性请求许可的表达，表明说话者即将采取行动需对方同意。后半句“mean to post myself under the bowsprit”说明其计划在船头前桅杆下方位置就位，这是为近距离投掷鱼叉而选择的战术位置。此动作与“if we get within harpooning distance”形成条件关系，即仅在接近目标时才执行。未解决的问题：为何选择“bowsprit”下方而非其他位置？是否因该处视野或投掷角度更优？",
+ "anchor": "With your leave, I mean to post myself under the bowsprit, and if we g",
+ "offset": 36,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 160,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

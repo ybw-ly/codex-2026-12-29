@@ -1,0 +1,99 @@
+{
+ "id": 1995,
+ "text": "The tempest of snow continued till the next day. It was impossible to remain on the platform. From the saloon, where I was taking notes of incidents happening during this excursion to the polar continent, I could hear the cries of petrels and albatrosses sporting in the midst of this violent storm. The Nautilus did not remain motionless, but skirted the coast, advancing ten miles more to the south in the half-light left by the sun as it skirted the edge of the horizon. The next day, the 20th of March, the snow had ceased. The cold was a little greater, the thermometer showing two degrees below zero. The fog was rising, and I hoped that that day our observations might be taken. Captain Nemo not having yet appeared, the boat took Conseil and myself to land. The soil was still of the same volcanic nature; everywhere were traces of lava, scoriae, and basalt, but the crater which had vomited them I could not see. Here, as lower down, this continent was alive with myriads of birds; but their rule was now divided with large troops of sea-mammals, looking at us with their soft eyes. There were several kinds of seals, some stretched on the earth, some on flakes of ice, many going in and out of the sea. They did not flee at our approach, never having had anything to do with man; and I reckoned that there were provisions there for hundreds of vessels.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "18",
+   1362
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "snow",
+  "skirted",
+  "remain",
+  "continent"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   93
+  ],
+  [
+   93,
+   299
+  ],
+  [
+   299,
+   473
+  ],
+  [
+   473,
+   527
+  ],
+  [
+   527,
+   606
+  ],
+  [
+   606,
+   685
+  ],
+  [
+   685,
+   765
+  ],
+  [
+   765,
+   921
+  ],
+  [
+   921,
+   1091
+  ],
+  [
+   1091,
+   1212
+  ],
+  [
+   1212,
+   1362
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "The tempest of snow continued till the next day.",
+ "contrast": " The Nautilus did not remain motionless, but skirted the coast, advancing ten miles more to the south in the half-light left by the sun as it skirted the edge of the horizon.",
+ "previous": 0.6622422933578491,
+ "link": 2033,
+ "similarity": 0.8675,
+ "note": "延续上段，线索「but」。跨章 2033，共词 remain, continent, next, flakes。",
+ "ask": "结合「snow」，观察者看不到什么？",
+ "interpretation": "暴风雪持续到次日，说明环境极端恶劣，迫使“鹦鹉螺号”无法停泊，只能在风暴中移动。此短语为段落起始句，确立了后续观察的背景：风暴中仍能听见海鸟鸣叫，船继续南行。它与“雪停后雾起”形成时间与状态对比，暗示自然条件的剧烈变化。未解决的问题：为何风暴持续期间船仍能航行？是否因船体特殊设计？原文未明示。",
+ "anchor": "The tempest of snow continued till the next day.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 417,
+  "total_tokens": 526,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "雪停后雾起"
+ ]
+}

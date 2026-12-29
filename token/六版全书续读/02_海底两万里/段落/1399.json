@@ -1,0 +1,62 @@
+{
+ "id": 1399,
+ "text": "I would not even seek to understand the caprice which had decided Captain Nemo upon entering the gulf. But I quite approved of the Nautilus entering it. Its speed was lessened: sometimes it kept on the surface, sometimes it dived to avoid a vessel, and thus I was able to observe the upper and lower parts of this curious sea.",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "22",
+   326
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "entering",
+  "sometimes",
+  "approved",
+  "lessened"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   152
+  ],
+  [
+   152,
+   326
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "I would not even seek to understand the caprice which had decided Captain Nemo upon entering the gulf.",
+ "contrast": " But I quite approved of the Nautilus entering it.",
+ "previous": 0.6896971464157104,
+ "link": 1852,
+ "similarity": 0.794,
+ "note": "延续上段，线索「But」。跨章 1852，共词 sometimes, speed, surface, nemo。",
+ "ask": "结合「entering」，动机来自自述还是旁观推断？",
+ "interpretation": "作者明确表示不试图理解尼莫船长进入海湾的任性决定，这表明他接受船长行为的不可预测性，且不追究动机。此态度与后文“我完全赞同鹦鹉螺号进入海湾”形成对比：前者是消极回避，后者是积极认同。未解决的问题是：为何作者对船长的任性行为不追究，却仍能接受并欣赏其行动？这暗示作者可能有未言明的立场或情感倾向。",
+ "anchor": "I would not even seek to understand the caprice which had decided Capt",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 186,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我完全赞同鹦鹉螺号进入海湾"
+ ]
+}

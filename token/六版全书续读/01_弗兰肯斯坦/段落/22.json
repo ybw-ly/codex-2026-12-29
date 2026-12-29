@@ -1,0 +1,52 @@
+{
+ "id": 22,
+ "text": "ARCHANGEL, MARCH 28TH, 17—.",
+ "chapter": "Letter II",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "25",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "march",
+  "archangel"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  27
+ ],
+ "quote": "ARCHANGEL, MARCH 28TH, 17—.",
+ "contrast": "",
+ "previous": 0.28579822182655334,
+ "link": 186,
+ "similarity": 0.5644,
+ "note": "与上段关联较弱。跨章 186，共词 march。",
+ "ask": "结合「march」，行动改变了谁的处境？",
+ "interpretation": "该短语为手写体日期标题，表明文档写作于17世纪末的三月二十八日，地点标注为“ARCHANGEL”——即俄罗斯北部的阿尔汉格尔斯克。此标题格式常见于早期航海日志或官方文书，暗示其具有正式记录性质。但“17—.”未完整，推测为“17XX”年份缺失，无法确定具体年份。未解决的问题：为何年份被省略？是否因损毁或故意模糊？",
+ "anchor": "ARCHANGEL, MARCH 28TH, 17—.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 132,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "17XX"
+ ]
+}

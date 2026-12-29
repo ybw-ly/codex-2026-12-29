@@ -1,0 +1,56 @@
+{
+ "id": 1150,
+ "text": "We sat down to table. The meal was eaten in silence.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "45",
+   52
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "eaten",
+  "meal",
+  "silence",
+  "table"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   52
+  ]
+ ],
+ "center": [
+  21,
+  52
+ ],
+ "quote": " The meal was eaten in silence.",
+ "contrast": "We sat down to table.",
+ "previous": 0.4167034924030304,
+ "link": 373,
+ "similarity": 0.6744,
+ "note": "邻段对照。跨章 373，共词 table。",
+ "ask": "结合「eaten」，行动改变了谁的处境？",
+ "interpretation": "该句明示用餐过程无言语交流，暗示氛围凝重或情绪压抑。\"eaten in silence\" 与前文“sat down to table”形成动作承接，强调行为的静默性。此短语未说明沉默原因，亦未交代人物心理或后续互动，故无法判断沉默是刻意为之、被迫接受，还是情感回避。沉默的动机与持续时间仍属原文未解之谜。",
+ "anchor": "The meal was eaten in silence.",
+ "offset": 22,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 120,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

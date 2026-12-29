@@ -1,0 +1,58 @@
+{
+ "id": 1417,
+ "text": "Captain Nemo did not reply. After some minutes’ silence he continued:",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "40",
+   69
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "reply",
+  "silence",
+  "continued",
+  "minutes"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ],
+  [
+   27,
+   69
+  ]
+ ],
+ "center": [
+  0,
+  27
+ ],
+ "quote": "Captain Nemo did not reply.",
+ "contrast": " After some minutes’ silence he continued:",
+ "previous": 0.43385857343673706,
+ "link": 2217,
+ "similarity": 0.7784,
+ "note": "邻段对照。跨章 2217，共词 nemo。",
+ "ask": "结合「reply」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示尼莫船长未作回应，暗示其沉默可能带有情绪或策略性意图。此沉默与后文“几分钟的静默”形成时间延续，强化其态度的凝重。未回应本身无解释，但与后续话语的转折形成对比，暗示其沉默非偶然。原文未说明沉默原因，亦未揭示其心理状态，此为未解决之具体问题。",
+ "anchor": "Captain Nemo did not reply.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 122,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几分钟的静默"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": 433,
+ "text": "“ ‘Heaven forbid! even if you were really criminal; for that can only drive you to desperation, and not instigate you to virtue. I also am unfortunate; I and my family have been condemned, although innocent: judge, therefore, if I do not feel for your misfortunes.’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "34",
+   265
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "forbid",
+  "drive",
+  "desperation",
+  "instigate"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   128
+  ],
+  [
+   128,
+   265
+  ]
+ ],
+ "center": [
+  128,
+  265
+ ],
+ "quote": " I also am unfortunate; I and my family have been condemned, although innocent: judge, therefore, if I do not feel for your misfortunes.’",
+ "contrast": " even if you were really criminal; for that can only drive you to desperation, and not instigate you to virtue.",
+ "previous": 0.5348749756813049,
+ "link": 312,
+ "similarity": 0.6988,
+ "note": "邻段对照，线索「if」。跨章 312，共词 judge, condemned, family。",
+ "ask": "结合「forbid」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示说话者自身及家人虽无罪却被判罚，以此类比对方处境，试图唤起法官共情。其逻辑是：若我无辜受罚尚感悲痛，你有罪更应被怜悯。但原文未解决的问题是：为何说话者强调“无辜”却仍接受“被谴责”的现实？这是否暗示其处境已超出道德评判范畴？",
+ "anchor": "I also am unfortunate; I and my family have been condemned, although i",
+ "offset": 129,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 177,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无辜",
+  "被谴责"
+ ]
+}

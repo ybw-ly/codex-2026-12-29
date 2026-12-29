@@ -1,0 +1,79 @@
+{
+ "id": 787,
+ "text": "“Farewell! I leave you, and in you the last of human kind whom these eyes will ever behold. Farewell, Frankenstein! If thou wert yet alive, and yet cherished a desire of revenge against me, it would be better satiated in my life than in my destruction. But it was not so; thou didst seek my extinction that I might not cause greater wretchedness; and if yet, in some mode unknown to me, thou hast not ceased to think and feel, thou wouldst not desire against me a vengeance greater than that which I feel. Blasted as thou wert, my agony was still superior to thine; for the bitter sting of remorse will not cease to rankle in my wounds until death shall close them for ever.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "83",
+   674
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "thou",
+  "wert",
+  "farewell",
+  "against"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   91
+  ],
+  [
+   91,
+   115
+  ],
+  [
+   115,
+   252
+  ],
+  [
+   252,
+   497
+  ],
+  [
+   497,
+   505
+  ],
+  [
+   505,
+   674
+  ]
+ ],
+ "center": [
+  91,
+  115
+ ],
+ "quote": " Farewell, Frankenstein!",
+ "contrast": " If thou wert yet alive, and yet cherished a desire of revenge against me, it would be better satiated in my life than in my destruction.",
+ "previous": 0.8209744691848755,
+ "link": 312,
+ "similarity": 0.8145,
+ "note": "延续上段，线索「If」。跨章 312，共词 wretchedness, destruction, frankenstein, cause。",
+ "ask": "结合「thou」，动机来自自述还是旁观推断？",
+ "interpretation": "“Farewell, Frankenstein!”是作者对创造物的告别，表面是道别，实则暗含终结与审判意味。此语承接前文“我将离开你”，表明作者已决意放弃对造物的任何责任。若弗兰肯斯坦尚存复仇之心，作者愿以自身生命承受其怒，但实际他选择毁灭自己以避免更大痛苦。此语与“我将永远不再见人类”形成情感闭环，却未解释为何作者最终选择自我毁灭而非等待复仇实现。",
+ "anchor": "Farewell, Frankenstein!",
+ "offset": 92,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 265,
+  "total_tokens": 379,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我将离开你",
+  "我将永远不再见人类"
+ ]
+}

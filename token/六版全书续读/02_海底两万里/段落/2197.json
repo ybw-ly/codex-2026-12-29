@@ -1,0 +1,58 @@
+{
+ "id": 2197,
+ "text": "“An indisputable fact, my good Ned. They proposed to name this poulp ‘Bouguer’s cuttle-fish.”’",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "28",
+   94
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "bouguer",
+  "proposed",
+  "indisputable",
+  "poulp"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   94
+  ]
+ ],
+ "center": [
+  35,
+  94
+ ],
+ "quote": " They proposed to name this poulp ‘Bouguer’s cuttle-fish.”’",
+ "contrast": "“An indisputable fact, my good Ned.",
+ "previous": 0.4697931110858917,
+ "link": 992,
+ "similarity": 0.6336,
+ "note": "邻段对照。跨章 992，向量相近，未命中共词。",
+ "ask": "结合「bouguer」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示“他们提议将这只乌贼命名为‘布格的乌贼’”，暗示命名行为由他人发起，且“Bouguer”为某人名，可能与科学发现或命名惯例相关。短语中的“proposed to name”表明命名尚未最终确定，存在未决状态。未解决的问题是：为何选择“Bouguer”？此人与该乌贼有何关联？命名是否基于科学贡献或历史背景？",
+ "anchor": "They proposed to name this poulp ‘Bouguer’s cuttle-fish.”’",
+ "offset": 36,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 152,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们提议将这只乌贼命名为‘布格的乌贼"
+ ]
+}

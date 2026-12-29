@@ -1,0 +1,62 @@
+{
+ "id": 385,
+ "text": "“During the ensuing days, while the preparations were going forward for the escape of the merchant, the zeal of Felix was warmed by several letters that he received from this lovely girl, who found means to express her thoughts in the language of her lover by the aid of an old man, a servant of her father, who understood French. She thanked him in the most ardent terms for his intended services towards her parent; and at the same time she gently deplored her own fate.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "7",
+   472
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "preparations",
+  "parent",
+  "gently",
+  "deplored"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   330
+  ],
+  [
+   330,
+   472
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“During the ensuing days, while the preparations were going forward for the escape of the merchant, the zeal of Felix was warmed by several letters that he received from this lovely girl, who found means to express her thoughts in the language o",
+ "contrast": " She thanked him in the most ardent terms for his intended services towards her parent; and at the same time she gently deplored her own fate.",
+ "previous": 0.682296872138977,
+ "link": 361,
+ "similarity": 0.7394,
+ "note": "延续上段。跨章 361，共词 lovely, felix, father。",
+ "ask": "结合「preparations」，答复改变了先前哪项要求？",
+ "interpretation": "此句明示“随后几天”内，商人逃亡的准备工作正推进中，同时菲利克斯因收到少女来信而热情被激发。短语“going forward”表明行动处于进行时，暗示准备尚未完成，且与菲利克斯情绪变化形成并列因果。未明示的是：这些准备是否受少女通信影响，或是否已影响逃亡时机。",
+ "anchor": "“During the ensuing days, while the preparations were going forward fo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 211,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "随后几天"
+ ]
+}

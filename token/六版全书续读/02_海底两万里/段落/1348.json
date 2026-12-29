@@ -1,0 +1,79 @@
+{
+ "id": 1348,
+ "text": "It was a man, a living man, an Indian, a fisherman, a poor devil, who, I suppose, had come to glean before the harvest. I could see the bottom of his canoe anchored some feet above his head. He dived and went up successively. A stone held between his feet, cut in the shape of a sugar-loaf, while a rope fastened him to his boat, helped him to descend more rapidly. This was all his apparatus. Reaching the bottom about five yards deep, he went on his knees and filled his bag with oysters picked up at random. Then he went up, emptied it, pulled up his stone, and began the operation once more, which lasted thirty seconds.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "38",
+   624
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "stone",
+  "rope",
+  "went",
+  "devil"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   190
+  ],
+  [
+   190,
+   225
+  ],
+  [
+   225,
+   365
+  ],
+  [
+   365,
+   393
+  ],
+  [
+   393,
+   510
+  ],
+  [
+   510,
+   624
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "It was a man, a living man, an Indian, a fisherman, a poor devil, who, I suppose, had come to glean before the harvest.",
+ "contrast": " Then he went up, emptied it, pulled up his stone, and began the operation once more, which lasted thirty seconds.",
+ "previous": 0.5669551491737366,
+ "link": 2112,
+ "similarity": 0.7216,
+ "note": "邻段对照。跨章 2112，共词 descend, thirty, between, five。",
+ "ask": "结合「stone」，行动改变了谁的处境？",
+ "interpretation": "该短语明示观察者对眼前人物的多重身份识别：他是个活人，非幽灵或幻象；是印第安人，暗示族群背景；是渔夫，点明职业；“穷鬼”则带贬义，反映其社会处境。这些身份叠加，构成对人物的立体刻画，为后文其简陋工具与艰辛劳作提供社会与文化语境。但原文未解释为何观察者如此详尽描述其身份，也未说明“穷鬼”一词是否源于观察者偏见或客观事实。",
+ "anchor": "It was a man, a living man, an Indian, a fisherman, a poor devil, who,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 270,
+  "total_tokens": 392,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "穷鬼",
+  "穷鬼"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "fitted.py",
+  "source_sha": "81274666c8db9d767ddd9d57ea7833821ffe5a262ecdf26f85f45eab10e28067",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 拟合",
+    "id": "made:9f8504fc56f388f5e24f6257e86f63d3",
+    "version": "76ef963115bee4b5"
+  },
+  "output": "forward.txt",
+  "sha": "0c274c0b13313ad9640dbdbcf81827440c6ac615f331c20aa528cdcc700d002d"
+}

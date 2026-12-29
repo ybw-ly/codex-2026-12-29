@@ -1,0 +1,71 @@
+{
+ "id": 449,
+ "text": "“ ‘It is utterly useless,’ replied Felix; ‘we can never again inhabit your cottage. The life of my father is in the greatest danger, owing to the dreadful circumstance that I have related. My wife and my sister will never recover their horror. I entreat you not to reason with me any more. Take possession of your tenement, and let me fly from this place.’",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "11",
+   356
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "recover",
+  "owing",
+  "tenement",
+  "entreat"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   188
+  ],
+  [
+   188,
+   243
+  ],
+  [
+   243,
+   289
+  ],
+  [
+   289,
+   356
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "“ ‘It is utterly useless,’ replied Felix; ‘we can never again inhabit your cottage.",
+ "contrast": " The life of my father is in the greatest danger, owing to the dreadful circumstance that I have related.",
+ "previous": 0.621175229549408,
+ "link": 748,
+ "similarity": 0.743,
+ "note": "邻段对照。跨章 748，共词 inhabit, sister。",
+ "ask": "结合「recover」，答复改变了先前哪项要求？",
+ "interpretation": "Felix断言“我们再也无法居住于此”，直接否定此前可能存在的共居可能性。此语与他父亲生命危急、妻子与妹妹心理崩溃的处境直接关联，构成因果链条：恐惧与责任迫使他决绝离开。明示其行动指令“请占住你的房屋”，暗示房屋归属已变。未解决的问题：为何他未提及房屋所有权转移或法律程序？",
+ "anchor": "“ ‘It is utterly useless,’ replied Felix; ‘we can never again inhabit ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 196,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们再也无法居住于此",
+  "请占住你的房屋"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 1209,
+ "text": "The grave was being dug slowly; the fish fled on all sides while their retreat was being thus disturbed; I heard the strokes of the pickaxe, which sparkled when it hit upon some flint lost at the bottom of the waters. The hole was soon large and deep enough to receive the body. Then the bearers approached; the body, enveloped in a tissue of white byssus, was lowered into the damp grave. Captain Nemo, with his arms crossed on his breast, and all the friends of he who had loved them, knelt in prayer.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "57",
+   503
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "grave",
+  "flint",
+  "receive",
+  "bearers"
+ ],
+ "spans": [
+  [
+   0,
+   217
+  ],
+  [
+   217,
+   278
+  ],
+  [
+   278,
+   389
+  ],
+  [
+   389,
+   503
+  ]
+ ],
+ "center": [
+  389,
+  503
+ ],
+ "quote": " Captain Nemo, with his arms crossed on his breast, and all the friends of he who had loved them, knelt in prayer.",
+ "contrast": "The grave was being dug slowly; the fish fled on all sides while their retreat was being thus disturbed; I heard the strokes of the pickaxe, which sparkled when it hit upon some flint lost at the bottom of the waters.",
+ "previous": 0.8266854882240295,
+ "link": 2235,
+ "similarity": 0.7731,
+ "note": "延续上段。跨章 2235，共词 nemo。",
+ "ask": "结合「grave」，动机来自自述还是旁观推断？",
+ "interpretation": "此段描述葬礼场景，Captain Nemo与逝者亲友跪地祈祷，动作庄重。短语“Captain Nemo, with his arms crossed on his breast, and all the friends”明示其与亲友共同参与仪式，暗示情感联结。但原文未说明“friends”具体指谁，亦未解释为何Nemo独以双臂交叉姿势跪拜，其象征意义未被揭示。此细节或为作者刻意留白，引发读者对人物关系与心理状态的猜测。",
+ "anchor": "Captain Nemo, with his arms crossed on his breast, and all the friends",
+ "offset": 390,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 232,
+  "total_tokens": 342,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

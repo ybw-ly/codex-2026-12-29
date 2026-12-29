@@ -1,0 +1,62 @@
+{
+ "id": 1028,
+ "text": "I could easily have knocked down this native, who was within a short length; but I thought that it was better to wait for real hostile demonstrations. Between Europeans and savages, it is proper for the Europeans to parry sharply, not to attack.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "30",
+   245
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "europeans",
+  "hostile",
+  "demonstrations",
+  "knocked"
+ ],
+ "spans": [
+  [
+   0,
+   150
+  ],
+  [
+   150,
+   245
+  ]
+ ],
+ "center": [
+  0,
+  150
+ ],
+ "quote": "I could easily have knocked down this native, who was within a short length; but I thought that it was better to wait for real hostile demonstrations.",
+ "contrast": " Between Europeans and savages, it is proper for the Europeans to parry sharply, not to attack.",
+ "previous": 0.5119138360023499,
+ "link": 2342,
+ "similarity": 0.6199,
+ "note": "邻段对照，线索「but」。跨章 2342，共词 wait, attack。",
+ "ask": "结合「europeans」，动机来自自述还是旁观推断？",
+ "interpretation": "作者描述自己本可轻易击倒一名近在咫尺的土著，但选择克制。此句明示作者具备物理能力与距离优势，却主动放弃攻击，体现其对“欧洲人应以防御为主”的立场。该行为与后文“等待敌意表现”形成因果逻辑，暗示作者将“克制”视为策略而非软弱。未解决的问题：作者为何将“防御”定义为“正当”，而未说明土著是否曾有敌意行为？",
+ "anchor": "I could easily have knocked down this native, who was within a short l",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 166,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "欧洲人应以防御为主",
+  "等待敌意表现",
+  "克制",
+  "防御",
+  "正当"
+ ]
+}

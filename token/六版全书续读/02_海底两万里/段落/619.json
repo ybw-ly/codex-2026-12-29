@@ -1,0 +1,66 @@
+{
+ "id": 619,
+ "text": "The platform was only three feet out of water. The front and back of the Nautilus was of that spindle-shape which caused it justly to be compared to a cigar. I noticed that its iron plates, slightly overlaying each other, resembled the shell which clothes the bodies of our large terrestrial reptiles. It explained to me how natural it was, in spite of all glasses, that this boat should have been taken for a marine animal.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "11",
+   424
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "resembled",
+  "compared",
+  "spindle",
+  "reptiles"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   157
+  ],
+  [
+   157,
+   301
+  ],
+  [
+   301,
+   424
+  ]
+ ],
+ "center": [
+  46,
+  157
+ ],
+ "quote": " The front and back of the Nautilus was of that spindle-shape which caused it justly to be compared to a cigar.",
+ "contrast": " It explained to me how natural it was, in spite of all glasses, that this boat should have been taken for a marine animal.",
+ "previous": 0.5906036496162415,
+ "link": 388,
+ "similarity": 0.7725,
+ "note": "邻段对照。跨章 388，共词 iron, boat。",
+ "ask": "结合「resembled」，观察者看不到什么？",
+ "interpretation": "该段落描述鹦鹉螺号前端与后端呈纺锤形，类似雪茄，这种外形使其在视觉上易被误认为海洋生物。作者通过观察其铁板层叠结构，类比陆地爬行动物的外壳，进一步佐证了“船如动物”的直观感受。此处“spindle-shape”与“marine animal”形成视觉联想，强化了自然拟态的说服力。但原文未解释为何仅凭外形就足以引发这种误认，未涉及观众心理或文化认知因素。",
+ "anchor": "The front and back of the Nautilus was of that spindle-shape which cau",
+ "offset": 47,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 207,
+  "total_tokens": 323,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船如动物"
+ ]
+}

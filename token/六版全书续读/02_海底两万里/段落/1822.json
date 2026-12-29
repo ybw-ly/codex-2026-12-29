@@ -1,0 +1,51 @@
+{
+ "id": 1822,
+ "text": "“Your men follow the trade of miners here, then, captain?”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "25",
+   58
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "miners",
+  "trade",
+  "follow"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "“Your men follow the trade of miners here, then, captain?”",
+ "contrast": "",
+ "previous": 0.36861759424209595,
+ "link": 582,
+ "similarity": 0.5947,
+ "note": "与上段关联较弱。跨章 582，向量相近，未命中共词。",
+ "ask": "结合「miners」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者对对方手下职业的确认，暗示对方部下在此地从事采矿工作。通过“then”一词，提问者预设了前文已有相关暗示，如对方曾提及矿工或采矿活动。此句结构礼貌且带试探，可能用于核实或引出后续讨论。未明确说明提问者是否已知对方部下身份或采矿规模，亦未交代对方是否承认或反驳。",
+ "anchor": "“Your men follow the trade of miners here, then, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 129,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

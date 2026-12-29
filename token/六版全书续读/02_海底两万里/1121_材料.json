@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1121",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 22 章 · 1121 Thus this life s",
+     "e": "Thus this life seemed easy and natural, and we thought no longer of the life we led on land; but something happened to recall us to the strangeness of our situation.",
+     "loc": "第 22 章 · 1121 · 先定位原文再独立生成",
+     "n": "这段文字描述了人物在水下生活时的适应状态，他们已将水生生活视为理所当然，不再怀念陆地上的生活。短语“Thus this life seemed easy and natural”表明这种转变是自然发生的，暗示先前的陆地生活已被彻底遗忘。但后半句“we thought no longer of the life we led on land”与前半句形成对比，暗示这种“自然”状态并非永恒。未解决的问题：是什么具体事件“recall us to the strangeness”，原文未明确说明触发因素。",
+     "role": "原文",
+     "match": "Thus this life seemed easy and natural, and we thought no longer of th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自然"
+    },
+    {
+     "t": "第 22 章 · 1122 On the 18th of J",
+     "e": "On the 18th of January, the Nautilus was in 105° longitude and 15° south latitude. The weather was threatening, the sea rough and rolling. There was a strong east wind. The barometer, which had been going down for some days, foreboded a coming storm. I went up on the platform just as the second lieutenant was taking the measure of the horary angles, and waited, according to habit, till the daily phrase was said. But, on this day, it was exchanged for another phrase not less incomprehensible. Almost directly, I saw Captain Nemo appear, with a glass, looking toward the horizon.",
+     "loc": "第 22 章 · 1122 · 先定位原文再独立生成",
+     "n": "18日，鹦鹉螺号位于东经105度、南纬15度，正值风暴前兆，海况恶劣，东风强劲，气压持续下降。此时主角登上平台，恰逢副舰长测量时角，本应等待日常用语，却意外听到另一句陌生话语。随后，尼摩船长持镜凝望地平线。该坐标暗示航行位置，与恶劣天气形成张力，暗示船长可能在观察风暴或寻找目标。未解问题是：为何此地坐标与异常天气同时出现？是否与船长的观测目的相关？",
+     "role": "原文",
+     "match": "On the 18th of January, the Nautilus was in 105° longitude and 15° sou",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1123 For some minutes",
+     "e": "For some minutes he was immovable, without taking his eye off the point of observation. Then he lowered his glass, and exchanged a few words with his lieutenant. The latter seemed to be a victim to some emotion that he tried in vain to repress. Captain Nemo, having more command over himself, was cool. He seemed, too, to be making some objections, to which the lieutenant replied by formal assurances; at least I concluded so by the difference of their tones and gestures. For myself, I had looked carefully in the direction indicated without seeing anything. The sky and water were lost in the clear line of the horizon.",
+     "loc": "第 22 章 · 1123 · 先定位原文再独立生成",
+     "n": "他保持静止不动，目光始终锁定观察点，显现出高度专注与警觉。此动作暗示他正等待关键信号或确认某事，与后文他放下望远镜并与副官交谈形成因果衔接。副官情绪失控，而他冷静应对，凸显其控制力。但原文未说明他为何如此专注，也未解释“观察点”具体指什么，仅明示其行为，未揭示动机或目标。",
+     "role": "原文",
+     "match": "For some minutes he was immovable, without taking his eye off the poin",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　观察点"
+    },
+    {
+     "t": "第 22 章 · 1124 However, Captain",
+     "e": "However, Captain Nemo walked from one end of the platform to the other, without looking at me, perhaps without seeing me. His step was firm, but less regular than usual. He stopped sometimes, crossed his arms, and observed the sea. What could he be looking for on that immense expanse?",
+     "loc": "第 22 章 · 1124 · 先定位原文再独立生成",
+     "n": "然而，尼莫船长从平台一端走到另一端，步态坚定但不规律，暗示他内心有未言明的焦灼或目标。此动作与他“未注视我”形成对比，凸显其专注与疏离。行走本身是机械行为，但“不规律”暗示心理波动。未解决的问题：他究竟在寻找什么？是物理目标，还是某种心理寄托？原文未明确动机。",
+     "role": "原文",
+     "match": "However, Captain Nemo walked from one end of the platform to the other",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未注视我 / 不规律"
+    },
+    {
+     "t": "第 22 章 · 1125 The Nautilus was",
+     "e": "The Nautilus was then some hundreds of miles from the nearest coast.",
+     "loc": "第 22 章 · 1125 · 先定位原文再独立生成",
+     "n": "该句明示“鹦鹉螺号”当时距离最近海岸线数百英里，暗示其处于远离陆地的海域，为后续可能发生的孤立事件或紧急情况埋下伏笔。此距离数据强化了环境的险远与行动的紧迫性，但未说明为何此时距岸如此之远，也未解释此距离是否影响其当前任务或生存状态，这一因果关系尚待补充。",
+     "role": "原文",
+     "match": "The Nautilus was then some hundreds of miles from the nearest coast.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号"
+    },
+    {
+     "t": "第 22 章 · 1126 The lieutenant h",
+     "e": "The lieutenant had taken up the glass and examined the horizon steadfastly, going and coming, stamping his foot and showing more nervous agitation than his superior officer. Besides, this mystery must necessarily be solved, and before long; for, upon an order from Captain Nemo, the engine, increasing its propelling power, made the screw turn more rapidly.",
+     "loc": "第 22 章 · 1126 · 先定位原文再独立生成",
+     "n": "副官拿起望远镜，专注地观察地平线，来回移动，跺脚，比上级军官更显焦躁。这一行为暗示他对未知状况的焦虑，与后文潜艇引擎加速形成因果关联——引擎提速是为解决“谜题”，而副官的观察正是为寻找线索。但原文未说明他为何如此紧张，也未交代“谜题”具体内容，其情绪动机仍属未解之谜。",
+     "role": "原文",
+     "match": "The lieutenant had taken up the glass and examined the horizon steadfa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　谜题 / 谜题"
+    },
+    {
+     "t": "第 22 章 · 1127 Then, leaning on",
+     "e": "Just then the lieutenant drew the captain’s attention again. The latter stopped walking and directed his glass toward the place indicated. He looked long. I felt very much puzzled, and descended to the drawing-room and took out an excellent telescope that I generally used. Then, leaning on the cage of the watch-light, that jutted out from the front of the platform, set myself to look over all the line of the sky and sea.",
+     "loc": "第 22 章 · 1127 · 先定位原文再独立生成",
+     "n": "作者描述自己为观察而倚靠守望灯架，该灯架从平台前突出，构成观察支点。此动作既体现其专注，也暗示地形限制——需借助外物稳定视线。灯架“jutted out”说明其结构突兀，可能影响视野或安全。原文未解释为何选择此物作支撑，亦未说明其是否影响观测精度，或是否为临时措施。",
+     "role": "原文",
+     "match": "Then, leaning on the cage of the watch-light, that jutted out from the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1128 But my eye was n",
+     "e": "But my eye was no sooner applied to the glass, than it was quickly snatched out of my hands.",
+     "loc": "第 22 章 · 1128 · 先定位原文再独立生成",
+     "n": "该句描述观察者刚将视线聚焦于玻璃（如镜子或望远镜），动作尚未完成，就被他人迅速夺走。短语“no sooner...than...”强调动作的瞬间性与不可控性，凸显事件的突发性。与“quickly snatched”呼应，强化动作的迅捷与强制性。未解决的问题：夺走者是谁？为何如此突然？原文未交代动机或身份。",
+     "role": "原文",
+     "match": "But my eye was no sooner applied to the glass, than it was quickly sna",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　no sooner...than..."
+    },
+    {
+     "t": "第 22 章 · 1129 His face was tra",
+     "e": "I turned round. Captain Nemo was before me, but I did not know him. His face was transfigured. His eyes flashed sullenly; his teeth were set; his stiff body, clinched fists, and head shrunk between his shoulders, betrayed the violent agitation that pervaded his whole frame. He did not move. My glass, fallen from his hands, had rolled at his feet.",
+     "loc": "第 22 章 · 1129 · 先定位原文再独立生成",
+     "n": "“His face was transfigured”表明尼莫船长的面容发生了剧烈变化，暗示其情绪或状态的突变。结合后文“眼睛闪烁着阴郁光芒、牙齿紧咬、身体僵硬”等细节，可知这是一种因强烈情绪引发的生理与心理外显。该短语与肢体动作共同构成对内心激荡的具象化描写。但原文未解释“transfigured”具体指面部肌肉扭曲、表情失控，还是精神状态异化，这一语义模糊点尚未解决。",
+     "role": "原文",
+     "match": "His face was transfigured.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　眼睛闪烁着阴郁光芒、牙齿紧咬、身体僵硬"
+    },
+    {
+     "t": "第 22 章 · 1130 Aronnax,” he sai",
+     "e": "Had I unwittingly provoked this fit of anger? Did this incomprehensible person imagine that I had discovered some forbidden secret? No; I was not the object of this hatred, for he was not looking at me, his eye was steadily fixed upon the impenetrable point of the horizon. At last Captain Nemo recovered himself. His agitation subsided. He addressed some words in a foreign language to his lieutenant, then turned to me. “M. Aronnax,” he said, in rather an imperious tone, “I require you to keep one of the conditions that bind you to me.”",
+     "loc": "第 22 章 · 1130 · 先定位原文再独立生成",
+     "n": "Aronnax被以略带命令的语气要求遵守某项约束，这表明Nemo虽已平复情绪，但仍维持权威姿态。此前他凝视远方、情绪激动，此刻转向Aronnax并下达指令，暗示该要求与先前冲突有关。但原文未说明“条件”具体内容，也未解释为何此时提出，是明示的命令还是隐含的威胁？",
+     "role": "原文",
+     "match": "Aronnax,” he said, in rather an imperious tone, “I require you to keep",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　条件"
+    },
+    {
+     "t": "第 22 章 · 1131 “What is it, cap",
+     "e": "“What is it, captain?”",
+     "loc": "第 22 章 · 1131 · 先定位原文再独立生成",
+     "n": "该短语是对话中一句直接询问，用于确认对方身份或意图，语气略带急切或警惕。它与“captain”形成身份指涉，暗示说话者已知对方是船长或指挥者，但需进一步确认其当前状态或所持物品。此句未说明具体情境，仅建立角色关系。未解决的问题：说话者为何如此急切？是否涉及潜在冲突或紧急状况？",
+     "role": "原文",
+     "match": "“What is it, captain?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1132 “You must be con",
+     "e": "“You must be confined, with your companions, until I think fit to release you.”",
+     "loc": "第 22 章 · 1132 · 先定位原文再独立生成",
+     "n": "该句明示说话者拥有绝对权威，可单方面决定囚禁期限，且“with your companions”表明群体受控，非个体行为。\"until I think fit\"强调主观判断权，无时间限定，凸显权力弹性。未解决的问题：何为“think fit”的具体标准？是否可申诉或监督？原文未提供任何约束机制或程序说明。",
+     "role": "原文",
+     "match": "“You must be confined, with your companions, until I think fit to rele",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1133 “You are the mas",
+     "e": "“You are the master,” I replied, looking steadily at him. “But may I ask you one question?”",
+     "loc": "第 22 章 · 1133 · 先定位原文再独立生成",
+     "n": "这句话是角色对“你才是主人”的直接回应，同时通过“凝视”这一动作强化了态度的坚定与不卑不亢。短语中的“looking steadily at him”暗示对话者虽承认对方地位，但并未完全屈从，保留了心理上的对等性。此句未解释“为何承认主人身份”，也未说明“凝视”是否带有挑衅或尊重的意图，是明示态度，但未揭示动机或后续行为逻辑。",
+     "role": "原文",
+     "match": "“You are the master,” I replied, looking steadily at him.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你才是主人 / 凝视 / 为何承认主人身份 / 凝视"
+    },
+    {
+     "t": "第 22 章 · 1134 “None, sir.”",
+     "e": "“None, sir.”",
+     "loc": "第 22 章 · 1134 · 先定位原文再独立生成",
+     "n": "“None, sir.” 是一个简短的回应，表明说话者没有其他可提供的信息或物品，语气恭敬但克制。它常用于上下文明确的对话中，如回应询问或请求时的默认否定。该短语与“sir”搭配，暗示对话对象是位尊者或权威者，而“none”则排除了任何可能性。未解决的问题是：为何此回应如此简短？是否暗示说话者有意回避进一步说明？",
+     "role": "原文",
+     "match": "“None, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　none"
+    },
+    {
+     "t": "第 22 章 · 1135 I went down to t",
+     "e": "There was no resisting this imperious command; it would have been useless. I went down to the cabin occupied by Ned Land and Conseil, and told them the captain’s determination. You may judge how this communication was received by the Canadian.",
+     "loc": "第 22 章 · 1135 · 先定位原文再独立生成",
+     "n": "我前往尼德·兰和康塞尔所在的舱室，告知他们船长的决定。这一行动直接承接前文“无法抗拒的命令”，体现主角执行指令的主动性。与后文“加拿大人如何反应”形成因果链，暗示其态度将影响后续情节。但原文未说明我为何选择此时此地通报，也未交代康塞尔的反应，这些细节尚待补充。",
+     "role": "原文",
+     "match": "I went down to the cabin occupied by Ned Land and Conseil, and told th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无法抗拒的命令 / 加拿大人如何反应"
+    },
+    {
+     "t": "第 22 章 · 1136 Four of the crew",
+     "e": "But there was no time for altercation. Four of the crew waited at the door, and conducted us to that cell where we had passed our first night on board the Nautilus.",
+     "loc": "第 22 章 · 1136 · 先定位原文再独立生成",
+     "n": "四名船员在门口等候，引导我们前往那间曾度过首夜的牢房。此句明示船员主动带路，暗示此前曾有拘禁经历，且“conducted”一词体现其程序性与控制感。该动作与“no time for altercation”形成因果：因无时间争执，故由船员直接引导。未解决的问题：为何仅四人执行此任务？是否暗示船员数量有限或有特殊分工？",
+     "role": "原文",
+     "match": "Four of the crew waited at the door, and conducted us to that cell whe",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1137 Ned Land would h",
+     "e": "Ned Land would have remonstrated, but the door was shut upon him.",
+     "loc": "第 22 章 · 1137 · 先定位原文再独立生成",
+     "n": "该句明示Ned Land欲抗议却被门阻隔，暗示其行动受挫。\"would have remonstrated\"表未实现意图，\"shut upon him\"强调物理与象征性隔绝。门的关闭与他的抗议形成因果关系，凸显被动处境。未解决的问题：为何门被关？是他人所为还是机制所致？原文未交代主动关闭者或动机。",
+     "role": "原文",
+     "match": "Ned Land would have remonstrated, but the door was shut upon him.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1138 “Will master tel",
+     "e": "“Will master tell me what this means?” asked Conseil.",
+     "loc": "第 22 章 · 1138 · 先定位原文再独立生成",
+     "n": "这句话是康塞尔向主人发出的直接询问，表明他正在试图理解某个未明示的事物或现象。其结构显示康塞尔对主人的权威性依赖，同时暗示当前情境存在认知断层。短语中的“Will master”表明主人尚未回应，而“what this means”则聚焦于具体对象的语义缺失。未解决的问题是：康塞尔所指的“this”究竟为何物？原文未明确其指代，仅暗示存在一个需解释的实体。",
+     "role": "原文",
+     "match": "“Will master tell me what this means?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1139 They were as muc",
+     "e": "I told my companions what had passed. They were as much astonished as I, and equally at a loss how to account for it.",
+     "loc": "第 22 章 · 1139 · 先定位原文再独立生成",
+     "n": "他们与我一样震惊，且同样无法解释所发生之事。此句强调双方情绪与认知状态的对称性：震惊程度相同，解释能力亦无差别。这种并列结构凸显事件的突兀性与共同困惑。但原文未说明他们是否曾目睹事件，或是否共享相同信息，这构成一个未解细节。",
+     "role": "原文",
+     "match": "They were as much astonished as I, and equally at a loss how to accoun",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1140 Meanwhile, I was",
+     "e": "Meanwhile, I was absorbed in my own reflections, and could think of nothing but the strange fear depicted in the captain’s countenance. I was utterly at a loss to account for it, when my cogitations were disturbed by these words from Ned Land:",
+     "loc": "第 22 章 · 1140 · 先定位原文再独立生成",
+     "n": "此时我正沉溺于自我思索，全神贯注于船长脸上那莫名的恐惧，竟无从解释。此句明示“我”被内心思绪占据，与后文“Ned Land打断”形成对比，凸显“我”思维的专注与孤立。但为何“我”对船长恐惧如此执着？是否暗示“我”自身亦有隐忧？原文未解释“我”为何如此聚焦于船长情绪，留下心理动机未解之谜。",
+     "role": "原文",
+     "match": "Meanwhile, I was absorbed in my own reflections, and could think of no",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Ned Land打断"
+    },
+    {
+     "t": "第 22 章 · 1141 Breakfast is rea",
+     "e": "“Hallo! Breakfast is ready!”",
+     "loc": "第 22 章 · 1141 · 先定位原文再独立生成",
+     "n": "“Breakfast is ready!” 是一句直接宣告早餐准备完毕的口语表达，用于通知他人用餐时间已到。它简洁明了，带有催促或提醒功能，常用于家庭或集体用餐场景。该短语与“Hallo!”并列，构成招呼与通知的组合，暗示对话者可能刚进入房间或准备用餐。未说明早餐是否已摆好或是否有人正在准备，也未提及用餐者是否已就位。",
+     "role": "原文",
+     "match": "Breakfast is ready!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1142 Evidently Captai",
+     "e": "And indeed the table was laid. Evidently Captain Nemo had given this order at the same time that he had hastened the speed of the Nautilus.",
+     "loc": "第 22 章 · 1142 · 先定位原文再独立生成",
+     "n": "明示：表明确实已摆好餐桌，且尼摩船长同时下达了加速指令。  \n联系：餐桌布置与加速行为在时间上同步，暗示船长在紧急或重要情境下兼顾生活与航行。  \n未解问题：为何加速与摆餐桌同步？是否为应对突发状况，或纯粹为心理安抚？原文未说明动机。",
+     "role": "原文",
+     "match": "Evidently Captain Nemo had given this order at the same time that he h",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1143 “Will master per",
+     "e": "“Will master permit me to make a recommendation?” asked Conseil.",
+     "loc": "第 22 章 · 1143 · 先定位原文再独立生成",
+     "n": "Conseil在请求允许他提出建议，语气谦恭，暗示他可能有重要事项需禀报。此句结构为礼貌性询问，体现等级关系中下属对上级的尊重。短语“Will master permit”表明Conseil预判对方可能拒绝，故用“permit”而非“allow”，强调对权威的谨慎。但原文未说明Conseil建议内容或主事者态度，无法判断是否获得许可。",
+     "role": "原文",
+     "match": "“Will master permit me to make a recommendation?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　allow"
+    },
+    {
+     "t": "第 22 章 · 1144 “Yes, my boy.”",
+     "e": "“Yes, my boy.”",
+     "loc": "第 22 章 · 1144 · 先定位原文再独立生成",
+     "n": "“yes, my boy” 是一句简短的肯定回应，带有亲昵或权威的语气，暗示说话者与听者存在某种亲密或上下级关系。它可能用于安抚、鼓励或确认指令，语境中常伴随情感色彩。该短语与前文未明确的对话对象形成互动，但未说明“boy”具体指谁，也未解释为何用“my”而非“your”或“his”。原文未解决“boy”身份及“my”所指范围，仅明示语气与关系，未揭示深层动机或语境背景。",
+     "role": "原文",
+     "match": "“Yes, my boy.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes, my boy / your / his"
+    },
+    {
+     "t": "第 22 章 · 1145 “Well, it is tha",
+     "e": "“Well, it is that master breakfast. It is prudent, for we do not know what may happen.”",
+     "loc": "第 22 章 · 1145 · 先定位原文再独立生成",
+     "n": "该短语为对话中一句带调侃或无奈语气的陈述，意指“这就是所谓的主餐”，暗示其重要性或仪式感。说话者用“prudent”（谨慎）与“we do not know what may happen”（未知会发生什么）形成因果关联，强调在不确定情境下仍选择主餐，暗含对常规或惯例的依赖。未解决的问题：为何“主餐”在此语境中被赋予如此特殊地位？是否隐含文化或社会象征？",
+     "role": "原文",
+     "match": "“Well, it is that master breakfast.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这就是所谓的主餐 / 主餐"
+    },
+    {
+     "t": "第 22 章 · 1146 “You are right, ",
+     "e": "“You are right, Conseil.”",
+     "loc": "第 22 章 · 1146 · 先定位原文再独立生成",
+     "n": "这句话是说话者对Conseil的判断或观点表示认同，属于直接肯定回应。它表明说话者承认Conseil的正确性，可能用于缓和紧张或强化共识。该短语与上下文中的对话关系紧密，暗示Conseil此前提出过关键意见。但原文未说明Conseil具体说了什么，也未交代为何说话者此刻才回应，这使我们无法判断其背后的情绪或决策动机。",
+     "role": "原文",
+     "match": "“You are right, Conseil.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1147 “Unfortunately,”",
+     "e": "“Unfortunately,” said Ned Land, “they have only given us the ship’s fare.”",
+     "loc": "第 22 章 · 1147 · 先定位原文再独立生成",
+     "n": "“Unfortunately”是Ned Land的主观评价，表明他对当前处境不满。他指出“they have only given us the ship’s fare”，说明船方仅支付了船票费用，未提供额外补偿。此句暗示乘客未获应有待遇，可能涉及经济或权益问题。但原文未说明“他们”是谁、为何仅给船费，也未解释Ned Land的不满是否合理或是否有其他隐情。",
+     "role": "原文",
+     "match": "“Unfortunately,” said Ned Land, “they have only given us the ship’s fa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们"
+    },
+    {
+     "t": "第 22 章 · 1148 “Friend Ned,” as",
+     "e": "“Friend Ned,” asked Conseil, “what would you have said if the breakfast had been entirely forgotten?”",
+     "loc": "第 22 章 · 1148 · 先定位原文再独立生成",
+     "n": "Conseil以“Friend Ned”称呼对方，表明其对Ned的熟悉或尊重，同时用假设性提问试探Ned对早餐被遗忘一事的反应。此句结构为直接引语，体现对话中角色间的互动张力。短语“if the breakfast had been entirely forgotten”暗示事件已发生但未被处理，凸显责任或记忆的缺失。未解决的问题：Conseil为何在此刻提出此假设？是否预设Ned会对此事有特定反应？",
+     "role": "原文",
+     "match": "“Friend Ned,” asked Conseil, “what would you have said if the breakfas",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1149 This argument cu",
+     "e": "This argument cut short the harpooner’s recriminations.",
+     "loc": "第 22 章 · 1149 · 先定位原文再独立生成",
+     "n": "该句表明，某个论点或反驳直接终止了捕鲸手的责备。其中“cut short”意为打断或终止，“recriminations”指相互指责或怨怼。此短语暗示说话者以有力回应压制了对方情绪，凸显对话中权力或逻辑的转折。但未说明是谁提出此论点，也未交代捕鲸手为何开始指责，这些细节原文未展开。",
+     "role": "原文",
+     "match": "This argument cut short the harpooner’s recriminations.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1150 The meal was eat",
+     "e": "We sat down to table. The meal was eaten in silence.",
+     "loc": "第 22 章 · 1150 · 先定位原文再独立生成",
+     "n": "该句明示用餐过程无言语交流，暗示氛围凝重或情绪压抑。\"eaten in silence\" 与前文“sat down to table”形成动作承接，强调行为的静默性。此短语未说明沉默原因，亦未交代人物心理或后续互动，故无法判断沉默是刻意为之、被迫接受，还是情感回避。沉默的动机与持续时间仍属原文未解之谜。",
+     "role": "原文",
+     "match": "The meal was eaten in silence.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1151 Ned Land was soo",
+     "e": "Just then, the luminous globe that lighted the cell went out, and left us in total darkness. Ned Land was soon asleep, and what astonished me was that Conseil went off into a heavy sleep. I was thinking what could have caused his irresistible drowsiness, when I felt my brain becoming stupefied. In spite of my efforts to keep my eyes open, they would close. A painful suspicion seized me. Evidently soporific substances had been mixed with the food we had just taken. Imprisonment was not enough to conceal Captain Nemo’s projects from us; sleep was more necessary.",
+     "loc": "第 22 章 · 1151 · 先定位原文再独立生成",
+     "n": "Ned Land迅速入睡，而康塞尔竟也沉沉睡去，令我惊讶。这表明两人皆非自愿或因环境因素入睡，暗示有外力作用。康塞尔作为理性冷静的助手，其突然昏睡更显异常，强化了“被药物影响”的推断。此现象与后文“我”也陷入昏沉形成递进，暗示药物已扩散。但原文未说明药物何时被下，是否由谁施加，亦未解释为何仅针对三人，未波及其他。",
+     "role": "原文",
+     "match": "Ned Land was soon asleep, and what astonished me was that Conseil went",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被药物影响"
+    },
+    {
+     "t": "第 22 章 · 1152 I could not rais",
+     "e": "I then heard the panels shut. The undulations of the sea, which caused a slight rolling motion, ceased. Had the Nautilus quitted the surface of the ocean? Had it gone back to the motionless bed of water? I tried to resist sleep. It was impossible. My breathing grew weak. I felt a mortal cold freeze my stiffened and half-paralyzed limbs. My eyelids, like leaden caps, fell over my eyes. I could not raise them; a morbid sleep, full of hallucinations, bereft me of my being. Then the visions disappeared, and left me in complete insensibility.",
+     "loc": "第 22 章 · 1152 · 先定位原文再独立生成",
+     "n": "“我无法抬起它们”指眼皮沉重无力，是身体瘫痪状态的直接表现；“病态睡眠”与“幻觉”共同构成意识丧失的机制，而“剥夺”一词暗示睡眠非自然，而是强制性剥夺清醒状态。此句明示身体与意识的双重崩溃，但未解释为何“病态睡眠”会伴随“剥夺”，也未说明幻觉是否源于生理或心理因素，原文未解答睡眠失控的根源。",
+     "role": "原文",
+     "match": "I could not raise them; a morbid sleep, full of hallucinations, bereft",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我无法抬起它们 / 病态睡眠 / 幻觉 / 剥夺 / 病态睡眠 / 剥夺"
+    },
+    {
+     "t": "第 23 章 · 1155 To my great surp",
+     "e": "THE NEXT DAY I WOKE with my head singularly clear. To my great surprise I was in my own room. My companions, no doubt, had been reinstated in their cabin, without having perceived it any more than I. Of what had passed during the night they were as ignorant as I was, and to penetrate this mystery I only reckoned upon the chances of the future.",
+     "loc": "第 23 章 · 1155 · 先定位原文再独立生成",
+     "n": "作者醒来后发现自己回到自己房间，这与前夜经历的异常状态形成鲜明对比，暗示同伴并未经历相同变化，强化了事件的孤立性。短语“to my great surprise”强调认知反差，暗示作者对自身处境的困惑。此句与后文“同伴不知情”形成因果关联，但未解释为何作者能独醒而同伴未觉，仍属未解之谜。",
+     "role": "原文",
+     "match": "To my great surprise I was in my own room.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　to my great surprise / 同伴不知情"
+    },
+    {
+     "t": "第 23 章 · 1156 I went on to the",
+     "e": "I then thought of quitting my room. Was I free again, or a prisoner? Quite free. I opened the door, went to the half-deck, went up the central stairs. The panels, shut the evening before, were open. I went on to the platform.",
+     "loc": "第 23 章 · 1156 · 先定位原文再独立生成",
+     "n": "“我继续走到甲板上”表明主角在完成一系列动作后抵达开放空间，体现其从封闭房间到自由区域的物理与心理过渡。此前“打开门”“走上中央楼梯”暗示空间限制解除，“面板敞开”强化自由象征。此句明示行动终点，但未说明平台具体用途或主角目的，亦未解释为何“完全自由”与“平台”存在关联，留下行为动机未解之问。",
+     "role": "原文",
+     "match": "I went on to the platform.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我继续走到甲板上 / 打开门 / 走上中央楼梯 / 面板敞开 / 完全自由 / 平台"
+    },
+    {
+     "t": "第 23 章 · 1157 Ned Land and Con",
+     "e": "Ned Land and Conseil waited there for me. I questioned them; they knew nothing. Lost in a heavy sleep in which they had been totally unconscious, they had been astonished at finding themselves in their cabin.",
+     "loc": "第 23 章 · 1157 · 先定位原文再独立生成",
+     "n": "Ned Land 和 Conseil 在那里等我，表明他们主动守候，暗示此前可能有任务或约定。此句明示两人位置与状态，与后文“他们一无所知”形成对比——他们虽在场却无记忆，凸显事件突兀性。未解问题：为何他们选择在此处等待？是否因预知我归来？或仅属巧合？",
+     "role": "原文",
+     "match": "Ned Land and Conseil waited there for me.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们一无所知"
+    },
+    {
+     "t": "第 23 章 · 1158 As for the Nauti",
+     "e": "As for the Nautilus, it seemed quiet and mysterious as ever. It floated on the surface of the waves at a moderate pace. Nothing seemed changed on board.",
+     "loc": "第 23 章 · 1158 · 先定位原文再独立生成",
+     "n": "该短语描述鹦鹉螺号依旧保持安静与神秘，暗示其本质未变。前文“浮于水面、匀速前行”与“船内无异”共同强化这种稳定状态，而“as ever”强调延续性，暗示作者观察到的仍是熟悉景象。未解决的问题：为何作者仍用“神秘”一词？是否因过往经历或未知因素，而当前并无新线索佐证其神秘性？",
+     "role": "原文",
+     "match": "As for the Nautilus, it seemed quiet and mysterious as ever.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　浮于水面、匀速前行 / 船内无异 / 神秘"
+    },
+    {
+     "t": "第 23 章 · 1159 The second lieut",
+     "e": "The second lieutenant then came on to the platform, and gave the usual order below.",
+     "loc": "第 23 章 · 1159 · 先定位原文再独立生成",
+     "n": "副官登上平台后下达了常规指令，表明此动作是例行程序，暗示该场景中指挥流程已标准化。\"usual\" 说明此前类似情境中已形成固定操作，与平台位置、身份等级及军事纪律相关。但原文未说明“常规指令”具体内容，也未解释为何此时必须由副官执行，其权限或上下文依据尚不明确。",
+     "role": "原文",
+     "match": "The second lieutenant then came on to the platform, and gave the usual",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　常规指令"
+    },
+    {
+     "t": "第 23 章 · 1160 As for Captain N",
+     "e": "As for Captain Nemo, he did not appear.",
+     "loc": "第 23 章 · 1160 · 先定位原文再独立生成",
+     "n": "该句明示尼莫船长未现身，与前文提及的他缺席形成呼应，暗示其隐匿或回避。此句无动作描写，仅陈述状态，与上下文“众人期待他登场”形成对比，强化神秘感。未解释为何缺席，也未说明后续是否会出现，是原文未解决的悬念。",
+     "role": "原文",
+     "match": "As for Captain Nemo, he did not appear.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　众人期待他登场"
+    },
+    {
+     "t": "第 23 章 · 1161 Of the people on",
+     "e": "Of the people on board I only saw the impassive steward, who served me with his usual dumb regularity.",
+     "loc": "第 23 章 · 1161 · 先定位原文再独立生成",
+     "n": "作者仅目睹船上一位冷漠的侍者，其服务行为机械而无波动，暗示作者对船上其他乘客的缺席或无视。此句通过“only saw”强调视觉局限，强化“impassive steward”的唯一性，凸显其作为场景中唯一可辨识人物的象征性。未解释为何作者未见他人，亦未说明“dumb regularity”是否反映整体服务态度。",
+     "role": "原文",
+     "match": "Of the people on board I only saw the impassive steward, who served me",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1162 About two o’cloc",
+     "e": "About two o’clock, I was in the drawing-room, busied in arranging my notes, when the captain opened the door and appeared. I bowed. He made a slight inclination in return, without speaking. I resumed my work, hoping that he would perhaps give me some explanation of the events of the preceding night. He made none. I looked at him. He seemed fatigued; his heavy eyes had not been refreshed by sleep; his face looked very sorrowful. He walked to and fro, sat down and got up again, took up a chance book, put it down, consulted his instruments without taking his habitual notes, and seemed restless and uneasy. At last he came up to me, and said:",
+     "loc": "第 23 章 · 1162 · 先定位原文再独立生成",
+     "n": "约两点时，我正身处客厅整理笔记，此时船长推门而入。我致意，他仅以轻微点头回应，未言一语。我继续工作，期待他解释前夜之事，但他始终沉默。他神情疲惫、眼圈发黑、面带哀愁，来回踱步、坐立不安，翻书、查看仪器却未记笔记，显出焦躁。此段明示我与船长的互动及他的异常状态，暗示其心理负担。但未说明他为何沉默，亦未解释前夜事件如何影响他此刻行为。",
+     "role": "原文",
+     "match": "About two o’clock, I was in the drawing-room, busied in arranging my n",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1163 “Are you a docto",
+     "e": "“Are you a doctor, M. Aronnax?”",
+     "loc": "第 23 章 · 1163 · 先定位原文再独立生成",
+     "n": "该短语为直接提问，用于确认对方身份，带有正式礼貌语气。称呼“M.”表明说话者尊重对方，符合19世纪欧洲社会礼仪。提问内容聚焦“doctor”，暗示对方可能具备医学背景或学术头衔。此句未揭示提问者动机，仅确认身份，未展开后续行动或深层意图。问题未解决：提问者为何如此关切对方是否为医生？是否与当前情境有直接关联？",
+     "role": "原文",
+     "match": "“Are you a doctor, M.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1164 I so little expe",
+     "e": "I so little expected such a question that I stared some time at him without answering.",
+     "loc": "第 23 章 · 1164 · 先定位原文再独立生成",
+     "n": "作者因未料到对方提出如此问题，一时无言，凝视对方良久。此句通过“so little expected”强调心理落差，“stared some time”体现沉默的肢体反应，二者构成因果链：惊讶→失语→凝视。未解问题：为何作者未即时回应，是语言障碍、情绪冲击，还是社交习惯所致？",
+     "role": "原文",
+     "match": "I so little expected such a question that I stared some time at him wi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1165 “Several of your",
+     "e": "“Are you a doctor?” he repeated. “Several of your colleagues have studied medicine.”",
+     "loc": "第 23 章 · 1165 · 先定位原文再独立生成",
+     "n": "该句明示说话人观察到对方有数位同事曾学医，暗示对方可能具备医学背景或与医疗行业有关联。此短语作为对前一句“Are you a doctor?”的补充，强化了提问的合理性，但未明确确认对方身份。其与“repeated”形成呼应，表明说话人试图通过同事背景佐证对方专业性。未解决的问题：对方是否实际行医？“studied medicine”是否包含临床实践？",
+     "role": "原文",
+     "match": "“Several of your colleagues have studied medicine.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1166 “Well,” said I, ",
+     "e": "“Well,” said I, “I am a doctor and resident surgeon to the hospital. I practiced several years before entering the museum.”",
+     "loc": "第 23 章 · 1166 · 先定位原文再独立生成",
+     "n": "该句为角色自我介绍，通过“well”开头缓和语气，表明其身份为医院的医生兼住院外科医师，强调其专业背景。后半句“practiced several years before entering the museum”暗示其职业路径转折，从临床转向博物馆工作，形成身份反差。未解释为何转行，也未说明“museum”具体职能，此为原文未解决之点。",
+     "role": "原文",
+     "match": "“Well,” said I, “I am a doctor and resident surgeon to the hospital.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well"
+    },
+    {
+     "t": "第 23 章 · 1167 “Very well, sir.",
+     "e": "“Very well, sir.”",
+     "loc": "第 23 章 · 1167 · 先定位原文再独立生成",
+     "n": "“Very well, sir.” 是一句简短的应答，表明说话者接受对方的指令或提议，语气恭敬但中性。它常用于正式或服从性语境，暗示对话者地位较低或处于服从关系中。该短语无情感色彩，仅确认行动将被执行。未说明是谁发出指令，也未交代后续动作，因此无法判断对话是否结束或是否隐含未言明的条件。",
+     "role": "原文",
+     "match": "“Very well, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1168 But not knowing ",
+     "e": "My answer had evidently satisfied the captain. But not knowing what he would say next, I waited for other questions, reserving my answers according to circumstances.",
+     "loc": "第 23 章 · 1168 · 先定位原文再独立生成",
+     "n": "作者因先前回答令船长满意，但因不确定对方后续反应，选择被动等待，暂不主动回应。此句体现作者策略性沉默，以观察为先，依情境调整应对。其“等待”行为暗示对权力动态的谨慎，但未说明作者是否曾预判船长意图，亦未解释为何“等待”而非直接回应。",
+     "role": "原文",
+     "match": "But not knowing what he would say next, I waited for other questions, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　等待 / 等待"
+    },
+    {
+     "t": "第 23 章 · 1169 Aronnax, will yo",
+     "e": "“M. Aronnax, will you consent to prescribe for one of my men?” he asked.",
+     "loc": "第 23 章 · 1169 · 先定位原文再独立生成",
+     "n": "这句话是尼摩船长对阿龙纳斯提出的请求，意在请他为船员治病。其中“consent”表明尼摩船长尊重阿龙纳斯的医学专业性，而非直接命令。此语暗示船长对阿龙纳斯能力的信任，也体现船上医疗资源的匮乏。但原文未说明该船员病情严重程度，亦未交代阿龙纳斯是否接受，故其最终决定与后续行动仍属未知。",
+     "role": "原文",
+     "match": "Aronnax, will you consent to prescribe for one of my men?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1170 “Is he ill?”",
+     "e": "“Is he ill?”",
+     "loc": "第 23 章 · 1170 · 先定位原文再独立生成",
+     "n": "“Is he ill?” 是一个直接询问对方健康状况的疑问句，结构为一般疑问句，主语“he”指代某人，谓语“is”为系动词，表语“ill”表示生病状态。该句语法简单，语义明确，常用于日常对话中关心他人健康。其核心功能是获取信息，但未说明提问者与被问者关系或语境，因此无法判断提问动机是否出于担忧或社交礼貌。原文未解释“ill”是否指身体或心理疾病，亦未说明“he”具体指谁。",
+     "role": "原文",
+     "match": "“Is he ill?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　is"
+    },
+    {
+     "t": "第 23 章 · 1171 “Yes.”",
+     "e": "“Yes.”",
+     "loc": "第 23 章 · 1171 · 先定位原文再独立生成",
+     "n": "“yes” 是一个简短肯定回应，表明说话者认同前文所述内容或接受对方提议。它无修饰语，语气直接，常用于对话中确认或结束争论。其简洁性暗示上下文已提供足够信息，无需补充。但未说明该“yes”是针对何事，也未交代说话者情绪或后续动作，故无法判断其背后动机或语境完整度。",
+     "role": "原文",
+     "match": "“Yes.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes / yes"
+    },
+    {
+     "t": "第 23 章 · 1172 “I am ready to f",
+     "e": "“I am ready to follow you.”",
+     "loc": "第 23 章 · 1172 · 先定位原文再独立生成",
+     "n": "该句明示说话者处于服从状态，表达对指令或领导者的即时响应意愿。其结构为简单陈述句，强调“准备”与“跟随”的动作关联，暗示上下文存在权威或引导者。未说明跟随的具体对象或情境，也未解释为何此刻选择跟随。此句未解决“跟随”的动机或潜在风险，仅陈述状态，缺乏心理或环境背景支撑。",
+     "role": "原文",
+     "match": "“I am ready to follow you.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　准备 / 跟随 / 跟随"
+    },
+    {
+     "t": "第 23 章 · 1173 “Come then.”",
+     "e": "“Come then.”",
+     "loc": "第 23 章 · 1173 · 先定位原文再独立生成",
+     "n": "“Come then.” 是一个简洁的指令性短语，明示说话者在召唤对方行动，语气带点急促或不容推辞。它与上下文中的角色互动相关，暗示对话者正被要求立即响应。该短语无修饰，无情感色彩，仅传达行动指令，与其他细节（如角色身份或情境）无直接因果联系。未解决的问题：为何说话者如此急切？是否隐含威胁或紧迫情境？",
+     "role": "原文",
+     "match": "“Come then.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1174 I saw a certain ",
+     "e": "I own my heart beat, I do not know why. I saw a certain connection between the illness of one of the crew and the events of the day before; and this mystery interested me at least as much as the sick man.",
+     "loc": "第 23 章 · 1174 · 先定位原文再独立生成",
+     "n": "作者观察到船员发病与前一日事件存在某种关联，这种联系引发其兴趣，甚至超过对病患本身的关注。该短语表明作者正进行因果推断，试图将异常健康状况与外部事件挂钩。但未说明具体关联内容，也未解释为何此关联值得重视，暗示作者尚未确认因果机制或事件真实性。",
+     "role": "原文",
+     "match": "I saw a certain connection between the illness of one of the crew and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1175 Captain Nemo con",
+     "e": "Captain Nemo conducted me to the poop of the Nautilus, and took me into a cabin situated near the sailors’ quarters.",
+     "loc": "第 23 章 · 1175 · 先定位原文再独立生成",
+     "n": "“Captain Nemo conducted me to the poop of the Nautilus”表明Nemo亲自引导主角前往潜艇尾部甲板，此动作体现其掌控力与对访客的安排。后接“took me into a cabin”说明他进一步带主角进入靠近水手区的舱室，暗示该处非核心区域，可能为过渡或观察空间。未说明为何选择此位置，也未解释“conducted”是否含礼节或强制意味，动机尚不明确。",
+     "role": "原文",
+     "match": "Captain Nemo conducted me to the poop of the Nautilus, and took me int",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1176 There, on a bed,",
+     "e": "There, on a bed, lay a man about forty years of age, with a resolute expression of countenance, a true type of an Anglo-Saxon.",
+     "loc": "第 23 章 · 1176 · 先定位原文再独立生成",
+     "n": "该句明示一个四十岁左右的男子躺在床铺上，面部表情坚毅，被作者描述为典型的盎格鲁-撒克逊人。短语“there, on a bed, lay a man”构成场景定位，强调其静态存在；“resolute expression”与“Anglo-Saxon type”形成外貌与文化身份的关联。但原文未说明该男子为何躺卧、是否已故或受伤，其“坚毅”表情在死亡或昏迷情境下是否合理，尚无解释。",
+     "role": "原文",
+     "match": "There, on a bed, lay a man about forty years of age, with a resolute e",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　there, on a bed, lay a man / Anglo-Saxon type / 坚毅"
+    },
+    {
+     "t": "第 23 章 · 1177 His head, swathe",
+     "e": "I leaned over him. He was not only ill, he was wounded. His head, swathed in bandages covered with blood, lay on a pillow. I undid the bandages, and the wounded man looked at me with his large eyes and gave no sign of pain as I did it. It was a horrible wound. The skull, shattered by some deadly weapon, left the brain exposed, which was much injured. Clots of blood had formed in the bruised and broken mass, in color like the dregs of wine.",
+     "loc": "第 23 章 · 1177 · 先定位原文再独立生成",
+     "n": "该句明示伤者头部被血迹斑斑的绷带包裹，枕于枕头上，暗示其伤势严重且已接受初步处理。此描写与后文“颅骨破碎、脑组织外露”形成因果关联，说明伤者已无法动弹，仅靠被动观察。但原文未解释为何伤者未因头部暴露而昏迷或失血过多，也未说明绷带为何未被及时更换，这构成未解细节。",
+     "role": "原文",
+     "match": "His head, swathed in bandages covered with blood, lay on a pillow.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　颅骨破碎、脑组织外露"
+    },
+    {
+     "t": "第 23 章 · 1178 His breathing wa",
+     "e": "There was both contusion and suffusion of the brain. His breathing was slow, and some spasmodic movements of the muscles agitated his face. I felt his pulse. It was intermittent. The extremities of the body were growing cold already, and I saw death must inevitably ensue. After dressing the unfortunate man’s wounds, I readjusted the bandages on his head, and turned to Captain Nemo.",
+     "loc": "第 23 章 · 1178 · 先定位原文再独立生成",
+     "n": "该句描述死者生命体征衰竭：呼吸缓慢，伴随肌肉不自主抽动，暗示中枢神经受损或濒死状态。与前文“脑部挫伤与充血”呼应，说明脑损伤导致呼吸与运动控制失常。后文“脉搏间歇”“四肢冰冷”进一步佐证死亡不可逆。未解问题：为何肌肉抽动未伴随意识活动？是否为脑干反射？原文未明确神经机制。",
+     "role": "原文",
+     "match": "His breathing was slow, and some spasmodic movements of the muscles ag",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　脑部挫伤与充血 / 脉搏间歇 / 四肢冰冷"
+    },
+    {
+     "t": "第 23 章 · 1179 “What caused thi",
+     "e": "“What caused this wound?” I asked.",
+     "loc": "第 23 章 · 1179 · 先定位原文再独立生成",
+     "n": "这句话是提问者直接针对一个伤口提出因果追问，意在探究其成因。它表明说话者已观察到伤口，并将注意力转向其来源，暗示此前已有视觉或情境铺垫。该短语与“wound”形成直接关联，强调事件的物理痕迹与背后动因之间的逻辑关系。但原文未说明伤口何时何地出现、是否为暴力所致，或是否有目击者，这些细节尚待补充。",
+     "role": "原文",
+     "match": "“What caused this wound?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1180 “A shock has bro",
+     "e": "“What does it signify?” he replied evasively. “A shock has broken one of the levers of the engine, which struck myself. But your opinion as to his state?”",
+     "loc": "第 23 章 · 1180 · 先定位原文再独立生成",
+     "n": "该句明示“引擎杠杆因冲击断裂并击中说话者”，暗示事故突发且具物理破坏性。短语“which struck myself”语法上应为“which struck me”，属笔误或口误，但语义指向“我被击中”。此细节与前文“evasively”形成张力：回避责任却描述事故，暗示其可能隐瞒真相。未解决的问题：为何仅提及“我”被击中，未说明他人是否受伤或引擎故障是否影响整体运行？",
+     "role": "原文",
+     "match": "“A shock has broken one of the levers of the engine, which struck myse",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　引擎杠杆因冲击断裂并击中说话者 / which struck me / 我被击中"
+    },
+    {
+     "t": "第 23 章 · 1181 I hesitated befo",
+     "e": "I hesitated before giving it.",
+     "loc": "第 23 章 · 1181 · 先定位原文再独立生成",
+     "n": "“我犹豫了一下才给它”表明说话者在交付某物前经历心理迟疑，暗示该行为非轻率之举。此短语中的“hesitated”是明示动作，“before giving it”点明时间顺序，强调犹豫发生在交付之前。但未说明犹豫原因，也未交代“it”具体指代何物，读者无法判断其情感倾向或情境背景。",
+     "role": "原文",
+     "match": "I hesitated before giving it.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我犹豫了一下才给它"
+    },
+    {
+     "t": "第 23 章 · 1182 “You may speak,”",
+     "e": "“You may speak,” said the captain. “This man does not understand French.”",
+     "loc": "第 23 章 · 1182 · 先定位原文再独立生成",
+     "n": "这句话是船长对某人说的，表明他允许对方发言，同时隐含对当前对话情境的掌控。船长的语气中带有权威性，且后文提到“此人大概不懂法语”，暗示他可能在用英语交流，或是在为后续沟通做铺垫。此处“you may speak”是直接指令，但未说明为何此刻允许发言，也未解释为何对方此前被禁止说话，这构成了原文尚未明确交代的语境缺口。",
+     "role": "原文",
+     "match": "“You may speak,” said the captain.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　此人大概不懂法语 / you may speak"
+    },
+    {
+     "t": "第 23 章 · 1183 I gave a last lo",
+     "e": "I gave a last look at the wounded man.",
+     "loc": "第 23 章 · 1183 · 先定位原文再独立生成",
+     "n": "这句话描述了叙述者对伤者做了一次最终的注视，暗示其可能即将离开或无法再行动。动作“gave a last look”带有终结意味，与“wounded man”形成对比——伤者是被动承受者，而“last”强调时间点的不可逆性。此句未说明注视的动机或后续发展，仅明示动作与对象，未解释为何是“最后”一次，也未交代伤者状态是否稳定。",
+     "role": "原文",
+     "match": "I gave a last look at the wounded man.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最后"
+    },
+    {
+     "t": "第 23 章 · 1184 “He will be dead",
+     "e": "“He will be dead in two hours.”",
+     "loc": "第 23 章 · 1184 · 先定位原文再独立生成",
+     "n": "该句明示一个确定的死亡时间点，即两小时后，语气带有预言性或宣告性，暗示说话者掌握关键信息或处于权威位置。其与“dead”构成的未来完成时态，强调事件必然性。但原文未说明为何此人会死、说话者身份、是否已采取行动，亦未交代环境或动机，这些均属未解决的具体问题。",
+     "role": "原文",
+     "match": "“He will be dead in two hours.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1185 “Can nothing sav",
+     "e": "“Can nothing save him?”",
+     "loc": "第 23 章 · 1185 · 先定位原文再独立生成",
+     "n": "该短语为反问句，表面质疑“是否没有任何力量能救他”，实则强调救他的可能性极小或已无希望。其语义强度来自“nothing”与“can”构成的否定可能性，暗示情境已至绝境。此句未说明“他”是谁、为何陷入绝境，亦未交代是否有潜在救赎者，故仍存未解之问：谁在问？为何如此断言？",
+     "role": "原文",
+     "match": "“Can nothing save him?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　是否没有任何力量能救他 / can"
+    },
+    {
+     "t": "第 23 章 · 1186 “Nothing.”",
+     "e": "“Nothing.”",
+     "loc": "第 23 章 · 1186 · 先定位原文再独立生成",
+     "n": "“Nothing.” 是一个简短的否定回应，常用于拒绝或表示无回应。它在语境中可能暗示沉默、回避或缺乏实质内容。该短语与其他细节无直接逻辑关联，仅作为表面反应存在。原文未说明其背后动机或语境意图，因此无法判断是故意冷漠、无意识回避，还是其他未明示原因。",
+     "role": "原文",
+     "match": "“Nothing.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1187 Captain Nemo’s h",
+     "e": "Captain Nemo’s hand contracted, and some tears glistened in his eyes, which I thought incapable of shedding any.",
+     "loc": "第 23 章 · 1187 · 先定位原文再独立生成",
+     "n": "尼摩船长的手指收紧，眼中竟泛起泪光——这与他此前被描述为“无法流泪”的形象形成强烈反差。这一动作暗示他正经历强烈情绪冲击，而“泪光闪烁”则具象化其内心波动。但原文未说明触发此反应的具体事件，也未解释为何他“无法流泪”这一设定在此刻失效，留下情绪动因与性格矛盾未解之谜。",
+     "role": "原文",
+     "match": "Captain Nemo’s hand contracted, and some tears glistened in his eyes, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无法流泪 / 泪光闪烁 / 无法流泪"
+    },
+    {
+     "t": "第 23 章 · 1188 For some moments",
+     "e": "For some moments I still watched the dying man, whose life ebbed slowly. His pallor increased under the electric light that was shed over his deathbed. I looked at his intelligent forehead, furrowed with premature wrinkles, produced probably by misfortune and sorrow. I tried to learn the secret of his life from the last words that escaped his lips.",
+     "loc": "第 23 章 · 1188 · 先定位原文再独立生成",
+     "n": "作者凝视垂死之人，生命正缓慢流逝，暗示其临终状态的脆弱与不可逆。此句强调“ebbed slowly”体现死亡过程的渐进性，与后文“pallor increased”“intelligent forehead”形成视觉与心理对照，强化观察者对生命终结的沉浸感。未解问题：为何作者“still watched”而非立即离开？是否因情感牵绊或求证其遗言？",
+     "role": "原文",
+     "match": "For some moments I still watched the dying man, whose life ebbed slowl",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1189 Aronnax,” said t",
+     "e": "“You can go now, M. Aronnax,” said the captain.",
+     "loc": "第 23 章 · 1189 · 先定位原文再独立生成",
+     "n": "“M. Aronnax,” said the captain”表明说话者正式称呼对方，暗示双方关系具有等级或任务性质。此句为命令式结尾，结合前文“you can go now”可知，这是对Aronnax的许可或送别指令。称呼中的“M.”是法语“monsieur”的缩写，体现当时社会礼仪。但原文未说明Aronnax是否已执行任务或是否需返回，其后续行动未交代。",
+     "role": "原文",
+     "match": "Aronnax,” said the captain.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　you can go now / monsieur"
+    },
+    {
+     "t": "第 23 章 · 1190 During the whole",
+     "e": "I left him in the dying man’s cabin, and returned to my room, much affected by this scene. During the whole day, I was haunted by uncomfortable suspicions, and at night I slept badly, and, between my broken dreams, I fancied I heard distant sighs like the notes of a funeral psalm. Were they the prayers of the dead, murmured in that language that I could not understand?",
+     "loc": "第 23 章 · 1190 · 先定位原文再独立生成",
+     "n": "整日中，我被不安的疑虑缠绕，这种情绪源于目睹濒死舱内场景后的心理冲击。疑虑具体指向未知的声响与死亡相关的暗示，如夜间幻听的哀叹，与“我听不懂的语言”形成认知断层。原文未明确说明这些疑虑是否指向特定人物或事件，仅暗示主观恐惧的持续性，未揭示其真实来源或是否具有现实依据。",
+     "role": "原文",
+     "match": "During the whole day, I was haunted by uncomfortable suspicions, and a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我听不懂的语言"
+    },
+    {
+     "t": "第 23 章 · 1191 Captain Nemo was",
+     "e": "The next morning I went on to the bridge. Captain Nemo was there before me. As soon as he perceived me he came to me.",
+     "loc": "第 23 章 · 1191 · 先定位原文再独立生成",
+     "n": "该句表明尼莫船长比叙述者更早抵达桥上，暗示其行动具有预判性或主动性。此细节强化了尼莫船长的神秘与掌控力，也暗示两人即将有直接互动。但原文未说明尼莫为何提前到达，也未解释他是否在等待叙述者，这一动机尚无明确交代。",
+     "role": "原文",
+     "match": "Captain Nemo was there before me.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1192 “Professor, will",
+     "e": "“Professor, will it be convenient to you to make a submarine excursion to-day?”",
+     "loc": "第 23 章 · 1192 · 先定位原文再独立生成",
+     "n": "该句为正式邀约，以“convenient to you”体现对对方时间安排的尊重，暗示提议非强制。\"submarine excursion\" 明确指水下观光活动，结合“to-day”可知是当日即时提议。明示为礼貌性询问，隐含对教授日程的预判。未解决的问题：为何选择今日？是否已有具体行程或紧急原因？",
+     "role": "原文",
+     "match": "“Professor, will it be convenient to you to make a submarine excursion",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1193 “With my compani",
+     "e": "“With my companions?” I asked.",
+     "loc": "第 23 章 · 1193 · 先定位原文再独立生成",
+     "n": "“With my companions?” 是角色在确认行动是否涉及同伴，体现其对团队协作或潜在风险的顾虑。该短语承接前文可能的提议或威胁，暗示对话中存在多方参与的情境。其语气带试探与谨慎，未明确是质疑还是邀请。原文未说明“同伴”具体指谁，也未交代是否所有同伴都知情或同意，此点尚待澄清。",
+     "role": "原文",
+     "match": "“With my companions?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　同伴"
+    },
+    {
+     "t": "第 23 章 · 1194 “If they like.”",
+     "e": "“If they like.”",
+     "loc": "第 23 章 · 1194 · 先定位原文再独立生成",
+     "n": "“if they like”是作者对某项提议或行为的保留性态度，暗示其并非强制或默认接受，而是取决于他人意愿。该短语与前文可能存在的建议或主张形成对比，表明作者不主张强加执行。它体现了一种温和的让步或尊重他人选择的立场。但原文未说明“他们”具体指谁，也未解释“他们”为何会“喜欢”，这使语义模糊，缺乏明确语境支撑。",
+     "role": "原文",
+     "match": "“If they like.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　if they like / 他们 / 他们 / 喜欢"
+    },
+    {
+     "t": "第 23 章 · 1195 “We obey your or",
+     "e": "“We obey your orders, captain.”",
+     "loc": "第 23 章 · 1195 · 先定位原文再独立生成",
+     "n": "这句话是下属对船长的直接回应，表明服从关系和权威层级。其结构简洁，语气恭敬，通过“we”体现集体服从，“captain”强化身份尊位。该句无修饰语，凸显命令的刚性与执行的无条件性。未说明为何服从、是否有异议或后续行动，故无法判断其背后动机或情境张力。",
+     "role": "原文",
+     "match": "“We obey your orders, captain.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　we"
+    },
+    {
+     "t": "第 23 章 · 1196 “Will you be so ",
+     "e": "“Will you be so good, then, as to put on your cork-jackets?”",
+     "loc": "第 23 章 · 1196 · 先定位原文再独立生成",
+     "n": "该句为请求式礼貌用语，通过“Will you be so good...”结构委婉要求对方穿上软木夹克，语气谦和但带点命令意味。“then”暗示前文已有相关指令或情境，“cork-jackets”是特定装备，可能用于防水或保暖。此句明示请求动作，但未说明为何此时需穿此物，也未解释“软木夹克”的功能或场景背景，故其必要性与上下文关联尚不明确。",
+     "role": "原文",
+     "match": "“Will you be so good, then, as to put on your cork-jackets?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Will you be so good... / 软木夹克"
+    },
+    {
+     "t": "第 23 章 · 1197 I rejoined Ned L",
+     "e": "It was not a question of dead or dying. I rejoined Ned Land and Conseil, and told them of Captain Nemo’s proposition. Conseil hastened to accept it, and this time the Canadian seemed quite willing to follow our example.",
+     "loc": "第 23 章 · 1197 · 先定位原文再独立生成",
+     "n": "我重新加入尼德·兰和康塞尔，向他们转述尼摩船长的提议。这一动作表明我已从先前的行动中抽身，主动回归同伴，承担沟通角色。此句连接了尼摩船长的提议与同伴的反应，暗示提议具有说服力或紧迫性。但原文未说明我为何“重新加入”，也未解释尼摩船长提议的具体内容，使读者无法判断该提议是否已获得实质支持。",
+     "role": "原文",
+     "match": "I rejoined Ned Land and Conseil, and told them of Captain Nemo’s propo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　重新加入"
+    },
+    {
+     "t": "第 23 章 · 1198 At half-past eig",
+     "e": "It was eight o’clock in the morning. At half-past eight we were equipped for this new excursion, and provided with two contrivances for light and breathing. The double door was open; and accompanied by Captain Nemo, who was followed by a dozen of the crew, we set foot, at a depth of about thirty feet, on the solid bottom on which the Nautilus rested.",
+     "loc": "第 23 章 · 1198 · 先定位原文再独立生成",
+     "n": "八点半时，众人已为此次新探险做好准备，配备了照明与呼吸装置。此句明示时间、状态与装备细节，强调行动前的系统性准备。装备“照明与呼吸装置”暗示水下环境的危险性，需依赖技术保障生存。但原文未说明为何选择此时出发，亦未解释这些装置如何具体运作或由谁负责维护，属于未解决的技术与时间逻辑问题。",
+     "role": "原文",
+     "match": "At half-past eight we were equipped for this new excursion, and provid",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　照明与呼吸装置"
+    },
+    {
+     "t": "第 23 章 · 1199 A slight declivi",
+     "e": "A slight declivity ended in an uneven bottom, at fifteen fathoms depth. This bottom differed entirely from the one I had visited on my first excursion under the waters of the Pacific Ocean. Here, there was no fine sand, no submarine prairies, no sea-forest. I immediately recognized that marvelous region in which, on that day, the captain did the honors to us. It was the coral kingdom. In the zoöphyte branch and in the alcyon class I noticed the gorgoneæ, the isidiæ, and the corollariæ.",
+     "loc": "第 23 章 · 1199 · 先定位原文再独立生成",
+     "n": "该短语描述地形过渡：轻微斜坡终止于十五海深度的不平整海底，为后文对比“此处与太平洋首次下潜地点截然不同”提供空间基准。此深度与“珊瑚王国”出现形成因果关联——暗示此处水深适于珊瑚生长。但原文未说明为何此深度“不平整”与珊瑚分布直接相关，也未解释“不平整”如何影响观察或航行安全，属未解细节。",
+     "role": "原文",
+     "match": "A slight declivity ended in an uneven bottom, at fifteen fathoms depth",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　此处与太平洋首次下潜地点截然不同 / 珊瑚王国 / 不平整 / 不平整"
+    },
+    {
+     "t": "第 23 章 · 1200 The white petals",
+     "e": "The light produced a thousand charming varieties, playing in the midst of the branches that were so vividly colored. I seemed to see the membranous and cylindrical tubes tremble beneath the undulation of the waters. I was tempted to gather their fresh petals, ornamented with delicate tentacles, some just blown, the others budding, while small fish, swimming swiftly, touched them slightly like flights of birds. But if my hand approached these living flowers, these animated sensitive plants, the whole colony took alarm. The white petals reentered their red cases, the flowers faded as I looked, and the bush changed into a block of stony knobs.",
+     "loc": "第 23 章 · 1200 · 先定位原文再独立生成",
+     "n": "该句描述生物反应：当观察者靠近时，白色花瓣缩回红色管状结构，花朵瞬间褪色，植物形态由柔美转为坚硬。此现象与前文“活体花朵”“敏感植物”形成呼应，暗示其具应激性。但原文未解释为何花瓣缩回机制存在，也未说明“石质块状”是否为永久状态，其生理机制与触发阈值仍属未解之谜。",
+     "role": "原文",
+     "match": "The white petals reentered their red cases, the flowers faded as I loo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　活体花朵 / 敏感植物 / 石质块状"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

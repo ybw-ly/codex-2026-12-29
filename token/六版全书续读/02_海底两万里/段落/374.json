@@ -1,0 +1,52 @@
+{
+ "id": 374,
+ "text": "MOBILIS IN MOBILI",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "52",
+   17
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "mobilis",
+  "mobili"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "MOBILIS IN MOBILI",
+ "contrast": "",
+ "previous": 0.3364972472190857,
+ "link": 51,
+ "similarity": 0.6798,
+ "note": "与上段关联较弱。跨章 51，向量相近，未命中共词。",
+ "ask": "结合「mobilis」，行动改变了谁的处境？",
+ "interpretation": "“MOBILIS IN MOBILI”直译为“在运动中运动”，强调动态中的动态，常用于描述系统内各部分相互作用的复杂性。原文未展开具体场景，仅提出该短语，暗示其作为核心概念。未说明其应用领域或实例，也未解释为何选择此术语。问题在于：该短语在上下文中究竟指代何种系统或过程？其与后续内容的关联尚不明确。",
+ "anchor": "MOBILIS IN MOBILI",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 117,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在运动中运动"
+ ]
+}

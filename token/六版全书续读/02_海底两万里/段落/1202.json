@@ -1,0 +1,80 @@
+{
+ "id": 1202,
+ "text": "But soon the bushes contract, and the arborizations increase. Real petrified thickets, long joists of fantastic architecture, were disclosed before us. Captain Nemo placed himself under a dark gallery, where by a slight declivity we reached a depth of 100 yards. The light from our lamps produced sometimes magical effects, following the rough outlines of the natural arches, and pendants disposed like lusters, that were tipped with points of fire. Between the coralline shrubs I noticed other polypi not less curious—melites, and irises with articulated ramifications; also some tufts of coral, some green, others red, like seaweed incrusted in their calcareous salts, that naturalists, after long discussion, have definitely classed in the vegetable kingdom. But following the remark of a thinking man, “there is perhaps the real point where life rises obscurely from the sleep of a stone, without detaching itself from the rough point of departure.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "50",
+   953
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "rough",
+  "real",
+  "following",
+  "thickets"
+ ],
+ "spans": [
+  [
+   0,
+   61
+  ],
+  [
+   61,
+   151
+  ],
+  [
+   151,
+   262
+  ],
+  [
+   262,
+   449
+  ],
+  [
+   449,
+   694
+  ],
+  [
+   694,
+   761
+  ],
+  [
+   761,
+   953
+  ]
+ ],
+ "center": [
+  61,
+  151
+ ],
+ "quote": " Real petrified thickets, long joists of fantastic architecture, were disclosed before us.",
+ "contrast": "But soon the bushes contract, and the arborizations increase.",
+ "previous": 0.5821474194526672,
+ "link": 1836,
+ "similarity": 0.7916,
+ "note": "邻段对照，线索「But」。跨章 1836，共词 architecture, shrubs, vegetable, long。",
+ "ask": "结合「rough」，观察者看不到什么？",
+ "interpretation": "这段文字描述了海底洞穴中突然出现的“真实石化灌木丛”，其形态如长梁般构成奇幻建筑结构。这些结构与后文提到的珊瑚、海葵等生物形成对比，暗示非生命与生命的模糊边界。作者通过“fantastic architecture”强调其视觉奇观，而“real petrified”则强调其物质性与石化状态。但未解释为何这些结构“石化”却仍保留植物形态，也未说明其形成机制是否与生物演化或地质作用相关。",
+ "anchor": "Real petrified thickets, long joists of fantastic architecture, were d",
+ "offset": 62,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 318,
+  "total_tokens": 431,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "真实石化灌木丛",
+  "real petrified",
+  "石化"
+ ]
+}

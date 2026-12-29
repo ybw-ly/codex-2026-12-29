@@ -1,0 +1,60 @@
+{
+ "id": 265,
+ "text": "We entered the gloomy prison-chamber, and beheld Justine sitting on some straw at the farther end; her hands were manacled, and her head rested on her knees. She rose on seeing us enter; and when we were left alone with her, she threw herself at the feet of Elizabeth, weeping bitterly. My cousin wept also.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "19",
+   307
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "knees",
+  "farther",
+  "weeping",
+  "sitting"
+ ],
+ "spans": [
+  [
+   0,
+   157
+  ],
+  [
+   157,
+   286
+  ],
+  [
+   286,
+   307
+  ]
+ ],
+ "center": [
+  0,
+  157
+ ],
+ "quote": "We entered the gloomy prison-chamber, and beheld Justine sitting on some straw at the farther end; her hands were manacled, and her head rested on her knees.",
+ "contrast": " My cousin wept also.",
+ "previous": 0.606656014919281,
+ "link": 289,
+ "similarity": 0.7268,
+ "note": "邻段对照。跨章 289，共词 cousin, justine。",
+ "ask": "结合「knees」，行动改变了谁的处境？",
+ "interpretation": "我们进入阴暗的监狱房间，看见Justine坐在远处的稻草上，双手被铐，头埋在膝盖间。此句明示场景与人物状态，强调环境压抑与Justine的无助。\"sitting on some straw\"暗示其被囚禁的卑微处境，与后文她扑向Elizabeth形成情绪对比。未解问题：为何她选择在我们进入后才起身，而非更早反应？",
+ "anchor": "We entered the gloomy prison-chamber, and beheld Justine sitting on so",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 190,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

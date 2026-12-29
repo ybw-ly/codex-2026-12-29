@@ -1,0 +1,80 @@
+{
+ "id": 121,
+ "text": "I replied in the affirmative. “Every minute,” continued M. Krempe with warmth, “every instant that you have wasted on those books is utterly and entirely lost. You have burdened your memory with exploded systems and useless names. Good God! in what desert land have you lived, where no one was kind enough to inform you that these fancies, which you have so greedily imbibed, are a thousand years old, and as musty as they are ancient? I little expected, in this enlightened and scientific age, to find a disciple of Albertus Magnus and Paracelsus. My dear sir, you must begin your studies entirely anew.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "12",
+   605
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "entirely",
+  "affirmative",
+  "systems",
+  "fancies"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ],
+  [
+   29,
+   58
+  ],
+  [
+   58,
+   159
+  ],
+  [
+   159,
+   230
+  ],
+  [
+   230,
+   240
+  ],
+  [
+   240,
+   435
+  ],
+  [
+   435,
+   548
+  ],
+  [
+   548,
+   605
+  ]
+ ],
+ "center": [
+  58,
+  159
+ ],
+ "quote": " Krempe with warmth, “every instant that you have wasted on those books is utterly and entirely lost.",
+ "contrast": " I little expected, in this enlightened and scientific age, to find a disciple of Albertus Magnus and Paracelsus.",
+ "previous": 0.7133140563964844,
+ "link": 189,
+ "similarity": 0.7343,
+ "note": "延续上段。跨章 189，共词 krempe, continued, years。",
+ "ask": "结合「entirely」，答复改变了先前哪项要求？",
+ "interpretation": "Krempe以热情语气强调，你每一分在旧书上耗费的时间都已彻底浪费，暗示这些过时知识毫无价值。他将“every instant”与“wasted”直接绑定，凸显其批判性，同时“on those books”明确指向你所沉迷的古籍。此句明示Krempe的否定立场，但未说明他为何如此断言——是否基于你实际阅读内容？原文未解释其判断依据。",
+ "anchor": "Krempe with warmth, “every instant that you have wasted on those books",
+ "offset": 59,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 251,
+  "total_tokens": 350,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

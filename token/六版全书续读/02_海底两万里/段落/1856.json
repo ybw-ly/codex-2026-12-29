@@ -1,0 +1,53 @@
+{
+ "id": 1856,
+ "text": "“What do you mean by those words?”",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "11",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "mean",
+  "words"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "“What do you mean by those words?”",
+ "contrast": "",
+ "previous": 0.44486749172210693,
+ "link": 2154,
+ "similarity": 0.7065,
+ "note": "邻段对照。跨章 2154，共词 mean。",
+ "ask": "结合「mean」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是直接提问，要求对方澄清其用词的含义，体现对话中的语义冲突或误解。它暗示说话者认为“那些词”有特殊或未被充分说明的语境，可能涉及歧义、冒犯或深层意图。此句未说明是谁在问、为何问，也未揭示对方如何回应，因此无法判断语义冲突的性质或后续发展。原文未解决“为何这些词引发质疑”的具体动机。",
+ "anchor": "“What do you mean by those words?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 117,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那些词",
+  "为何这些词引发质疑"
+ ]
+}

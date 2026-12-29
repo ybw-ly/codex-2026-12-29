@@ -1,0 +1,85 @@
+{
+ "id": 1700,
+ "text": "I had not seen the captain since our visit to the island of Santorin. Would chance bring me to his presence before our departure? I wished it, and I feared it at the same time. I listened if I could hear him walking in the room contiguous to mine. No sound reached my ear. I felt an unbearable uneasiness. This day of waiting seemed eternal. Hours struck too slowly to keep pace with my impatience.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "24",
+   398
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "contiguous",
+  "eternal",
+  "santorin",
+  "unbearable"
+ ],
+ "spans": [
+  [
+   0,
+   69
+  ],
+  [
+   69,
+   129
+  ],
+  [
+   129,
+   176
+  ],
+  [
+   176,
+   247
+  ],
+  [
+   247,
+   272
+  ],
+  [
+   272,
+   305
+  ],
+  [
+   305,
+   341
+  ],
+  [
+   341,
+   398
+  ]
+ ],
+ "center": [
+  272,
+  305
+ ],
+ "quote": " I felt an unbearable uneasiness.",
+ "contrast": " I listened if I could hear him walking in the room contiguous to mine.",
+ "previous": 0.6749019622802734,
+ "link": 2370,
+ "similarity": 0.8305,
+ "note": "延续上段，线索「if」。跨章 2370，共词 listened, wished, room。",
+ "ask": "结合「contiguous」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“我”因无法确定船长是否出现而产生强烈不安，这种情绪源于前文对“是否能重逢”的矛盾期待。前文“倾听脚步”与“无声音”的细节强化了这种焦虑，而“eternal”与“too slowly”则暗示时间感知扭曲，是心理状态的外化。未解决的问题：这种“无法忍受的不安”是否因具体事件（如船长缺席）或抽象恐惧（如命运不可控）引发？",
+ "anchor": "I felt an unbearable uneasiness.",
+ "offset": 273,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 198,
+  "total_tokens": 305,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "是否能重逢",
+  "倾听脚步",
+  "无声音",
+  "无法忍受的不安"
+ ]
+}

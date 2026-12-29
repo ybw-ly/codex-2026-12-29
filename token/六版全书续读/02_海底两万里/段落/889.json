@@ -1,0 +1,56 @@
+{
+ "id": 889,
+ "text": "Captain Nemo looked at me curiously, and made a negative gesture, as much as to say that nothing would force him to set foot on terra firma again. Then he said:",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "25",
+   160
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "firma",
+  "negative",
+  "terra",
+  "curiously"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   160
+  ]
+ ],
+ "center": [
+  0,
+  146
+ ],
+ "quote": "Captain Nemo looked at me curiously, and made a negative gesture, as much as to say that nothing would force him to set foot on terra firma again.",
+ "contrast": " Then he said:",
+ "previous": 0.4059891998767853,
+ "link": 787,
+ "similarity": 0.7904,
+ "note": "邻段对照。跨章 787，共词 gesture, nemo。",
+ "ask": "结合「firma」，行动改变了谁的处境？",
+ "interpretation": "尼莫船长以好奇目光注视说话者，并做出否定手势，明确表达他拒绝踏上陆地的决绝态度。此动作与“nothing would force him to set foot on terra firma again”形成具象化呼应，强化其心理边界。但原文未说明该手势是否为文化惯用语，亦未解释“curiously”是否暗示他内心矛盾，此两点尚待确认。",
+ "anchor": "Captain Nemo looked at me curiously, and made a negative gesture, as m",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 154,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

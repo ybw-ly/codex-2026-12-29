@@ -1,0 +1,66 @@
+{
+ "id": 460,
+ "text": "“For some weeks I led a miserable life in the woods, endeavouring to cure the wound which I had received. The ball had entered my shoulder, and I knew not whether it had remained there or passed through; at any rate I had no means of extracting it. My sufferings were augmented also by the oppressive sense of the injustice and ingratitude of their infliction. My daily vows rose for revenge—a deep and deadly revenge, such as would alone compensate for the outrages and anguish I had endured.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "22",
+   493
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "revenge",
+  "shoulder",
+  "oppressive",
+  "augmented"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ],
+  [
+   105,
+   248
+  ],
+  [
+   248,
+   360
+  ],
+  [
+   360,
+   493
+  ]
+ ],
+ "center": [
+  0,
+  105
+ ],
+ "quote": "“For some weeks I led a miserable life in the woods, endeavouring to cure the wound which I had received.",
+ "contrast": " My daily vows rose for revenge—a deep and deadly revenge, such as would alone compensate for the outrages and anguish I had endured.",
+ "previous": 0.7893847823143005,
+ "link": 728,
+ "similarity": 0.7533,
+ "note": "延续上段。跨章 728，共词 revenge。",
+ "ask": "结合「revenge」，转变之前的必要条件是什么？",
+ "interpretation": "作者在树林中度过数周，试图自行处理肩部枪伤，因不知弹头是否残留而无法取出，痛苦加剧。此句明示其生存状态恶劣、自救无果，与后文“复仇誓言”形成因果：肉体之痛叠加精神之辱，催生极端报复欲。未解问题：为何作者未寻求外界帮助？是否因恐惧或孤立？",
+ "anchor": "“For some weeks I led a miserable life in the woods, endeavouring to c",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 218,
+  "total_tokens": 301,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "复仇誓言"
+ ]
+}

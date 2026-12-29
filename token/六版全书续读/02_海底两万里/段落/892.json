@@ -1,0 +1,64 @@
+{
+ "id": 892,
+ "text": "“The tides are not strong in the Pacific: you are right there, professor; but in Torres Straits, one finds still a difference of a yard and a half between the level of high and low seas. To-day is January 4, and in five days the moon will be full. Now, I shall be very much astonished if that complaisant satellite does not raise these masses of water sufficiently, and render me a service that I should be indebted to her for.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "28",
+   428
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "render",
+  "sufficiently",
+  "tides",
+  "difference"
+ ],
+ "spans": [
+  [
+   0,
+   186
+  ],
+  [
+   186,
+   247
+  ],
+  [
+   247,
+   428
+  ]
+ ],
+ "center": [
+  0,
+  186
+ ],
+ "quote": "“The tides are not strong in the Pacific: you are right there, professor; but in Torres Straits, one finds still a difference of a yard and a half between the level of high and low seas.",
+ "contrast": " Now, I shall be very much astonished if that complaisant satellite does not raise these masses of water sufficiently, and render me a service that I should be indebted to her for.”",
+ "previous": 0.639715850353241,
+ "link": 1976,
+ "similarity": 0.6632,
+ "note": "邻段对照，线索「but」。跨章 1976，共词 between, five, water。",
+ "ask": "结合「render」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示作者承认太平洋潮汐较弱，但随即转折指出托雷斯海峡仍有显著潮差，暗示地理差异影响潮汐强度。作者以“教授”称呼对方，表明对话场景，其后用“月满五日”预告潮汐峰值，预设月球引力将增强潮差。此逻辑依赖月球引力与潮汐高度的正相关性，但未解释为何托雷斯海峡潮差仍存在而太平洋无，亦未说明“月满”是否必然导致该地潮水升高。",
+ "anchor": "“The tides are not strong in the Pacific: you are right there, profess",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 213,
+  "total_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "教授",
+  "月满五日",
+  "月满"
+ ]
+}

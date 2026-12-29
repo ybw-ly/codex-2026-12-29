@@ -1,0 +1,58 @@
+{
+ "id": 46,
+ "text": "To M. ARONNAX, PROFESSOR IN THE MUSEUM OF PARIS,",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "23",
+   48
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "paris",
+  "museum",
+  "professor",
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   5
+  ],
+  [
+   5,
+   48
+  ]
+ ],
+ "center": [
+  5,
+  48
+ ],
+ "quote": " ARONNAX, PROFESSOR IN THE MUSEUM OF PARIS,",
+ "contrast": "To M.",
+ "previous": 0.3200070261955261,
+ "link": 670,
+ "similarity": 0.6635,
+ "note": "与上段关联较弱。跨章 670，共词 professor, aronnax。",
+ "ask": "结合「paris」，行动改变了谁的处境？",
+ "interpretation": "ARONNAX 是巴黎博物馆的教授，这一头衔表明他具备学术权威与官方身份，暗示其在科学或自然历史领域受认可。该短语作为信件抬头，强调收件人地位，强化后续内容的严肃性。但未说明他为何收到此信，也未解释“教授”头衔与当前事件的直接关联，其具体职责或参与角色仍不明确。",
+ "anchor": "ARONNAX, PROFESSOR IN THE MUSEUM OF PARIS,",
+ "offset": 6,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 137,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "教授"
+ ]
+}

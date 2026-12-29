@@ -1,0 +1,83 @@
+{
+ "id": 29,
+ "text": "I cannot describe to you my sensations on the near prospect of my undertaking. It is impossible to communicate to you a conception of the trembling sensation, half pleasurable and half fearful, with which I am preparing to depart. I am going to unexplored regions, to “the land of mist and snow;” but I shall kill no albatross, therefore do not be alarmed for my safety, or if I should come back to you as worn and woeful as the “Ancient Mariner?” You will smile at my allusion; but I will disclose a secret. I have often attributed my attachment to, my passionate enthusiasm for, the dangerous mysteries of ocean, to that production of the most imaginative of modern poets. There is something at work in my soul which I do not understand. I am practically industrious—painstaking;—a workman to execute with perseverance and labour: —but besides this, there is a love for the marvellous, a belief in the marvellous, intertwined in all my projects, which hurries me out of the common pathways of men, even to the wild sea and unvisited regions I am about to explore.",
+ "chapter": "Letter II",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "32",
+   1065
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "marvellous",
+  "regions",
+  "half",
+  "communicate"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   230
+  ],
+  [
+   230,
+   447
+  ],
+  [
+   447,
+   508
+  ],
+  [
+   508,
+   674
+  ],
+  [
+   674,
+   739
+  ],
+  [
+   739,
+   984
+  ],
+  [
+   984,
+   1065
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "I cannot describe to you my sensations on the near prospect of my undertaking.",
+ "contrast": " I am going to unexplored regions, to “the land of mist and snow;” but I shall kill no albatross, therefore do not be alarmed for my safety, or if I should come back to you as worn and woeful as the “Ancient Mariner?”",
+ "previous": 0.745159924030304,
+ "link": 12,
+ "similarity": 0.7998,
+ "note": "延续上段，线索「but」。跨章 12，共词 regions, secret, undertaking, snow。",
+ "ask": "结合「marvellous」，观察者看不到什么？",
+ "interpretation": "作者无法向他人传达即将启程时内心的复杂感受，这种感受既紧张又愉悦，源于对未知海域的向往。他强调这种情绪无法言喻，暗示主观体验超越语言表达。此句为段落起点，统领后文对“神秘海洋”的痴迷与行动动机的解释。未解决的问题：为何这种无法言说的“预感”会如此强烈？是否与他人的影响或内在心理机制有关？",
+ "anchor": "I cannot describe to you my sensations on the near prospect of my unde",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 351,
+  "total_tokens": 445,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "神秘海洋",
+  "预感"
+ ]
+}

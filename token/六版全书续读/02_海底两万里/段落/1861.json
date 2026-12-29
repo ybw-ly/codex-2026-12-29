@@ -1,0 +1,52 @@
+{
+ "id": 1861,
+ "text": "“Hold well on.”",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "16",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "hold"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“Hold well on.”",
+ "contrast": "",
+ "previous": 0.5442555546760559,
+ "link": 170,
+ "similarity": 0.6567,
+ "note": "邻段对照。跨章 170，向量相近，未命中共词。",
+ "ask": "结合「hold」，行动改变了谁的处境？",
+ "interpretation": "“Hold well on.” 是一句指令性短语，意为“抓紧、稳住”，常用于提醒对方在移动或危险情境中保持稳定。它强调动作的持续性和力度，暗示后续可能有剧烈变化或需要应对的突发状况。该短语与上下文中的物理动作或紧急情境直接关联，但原文未说明为何需要“抓紧”，也未交代发出者身份或接收者状态，因此无法判断其紧迫性或具体背景。",
+ "anchor": "“Hold well on.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 110,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "抓紧、稳住",
+  "抓紧"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2180,
+ "text": "“With your own eyes?”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "11",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "eyes"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“With your own eyes?”",
+ "contrast": "",
+ "previous": 0.44898849725723267,
+ "link": 294,
+ "similarity": 0.6301,
+ "note": "邻段对照。跨章 294，向量相近，未命中共词。",
+ "ask": "结合「eyes」，动机来自自述还是旁观推断？",
+ "interpretation": "“With your own eyes?” 是一句质疑性反问，暗示对方应亲自验证而非依赖他人转述。它常用于强调亲眼所见的权威性，或挑战对方对信息来源的可靠性。该短语与上下文中的视觉证据或证词形成对照，暗示存在主观性或误导性。但原文未说明“亲眼所见”的标准或如何判断其真实性，也未解释为何对方不能或不愿亲自确认。",
+ "anchor": "“With your own eyes?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 113,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亲眼所见"
+ ]
+}

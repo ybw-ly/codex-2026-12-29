@@ -1,0 +1,90 @@
+{
+ "id": 300,
+ "text": "Where had they fled when the next morning I awoke? All of soul inspiriting fled with sleep, and dark melancholy clouded every thought. The rain was pouring in torrents, and thick mists hid the summits of the mountains, so that I even saw not the faces of those mighty friends. Still I would penetrate their misty veil, and seek them in their cloudy retreats. What were rain and storm to me? My mule was brought to the door, and I resolved to ascend to the summit of Montanvert. I remembered the effect that the view of the tremendous and ever-moving glacier had produced upon my mind when I first saw it. It had then filled me with a sublime ecstasy that gave wings to the soul, and allowed it to soar from the obscure world to light and joy. The sight of the awful and majestic in nature had indeed always the effect of solemnising my mind, and causing me to forget the passing cares of life. I determined to go without a guide, for I was well acquainted with the path, and the presence of another would destroy the solitary grandeur of the scene.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "3",
+   1048
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "effect",
+  "fled",
+  "rain",
+  "torrents"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ],
+  [
+   50,
+   134
+  ],
+  [
+   134,
+   276
+  ],
+  [
+   276,
+   358
+  ],
+  [
+   358,
+   390
+  ],
+  [
+   390,
+   477
+  ],
+  [
+   477,
+   604
+  ],
+  [
+   604,
+   742
+  ],
+  [
+   742,
+   893
+  ],
+  [
+   893,
+   1048
+  ]
+ ],
+ "center": [
+  742,
+  893
+ ],
+ "quote": " The sight of the awful and majestic in nature had indeed always the effect of solemnising my mind, and causing me to forget the passing cares of life.",
+ "contrast": "Where had they fled when the next morning I awoke?",
+ "previous": 0.8086361289024353,
+ "link": 719,
+ "similarity": 0.8148,
+ "note": "延续上段。跨章 719，共词 guide, path, nature, indeed。",
+ "ask": "结合「effect」，观察者看不到什么？",
+ "interpretation": "该短语表明自然中令人敬畏的壮丽景象对作者心理具有持续的升华作用，使其忘却尘世烦忧。前文提到作者因睡眠而精神消沉，但此景仍能唤醒其灵魂，呼应其“寻求朋友”却不得的孤独感。作者选择独自攀登，正是为保有这种纯粹的自然体验。未解问题：为何作者明知山势险峻仍执意独行？是否因他确信自然之景能彻底治愈其情绪？",
+ "anchor": "The sight of the awful and majestic in nature had indeed always the ef",
+ "offset": 743,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 342,
+  "total_tokens": 449,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "寻求朋友"
+ ]
+}

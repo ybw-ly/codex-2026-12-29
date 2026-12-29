@@ -1,0 +1,58 @@
+{
+ "id": 1713,
+ "text": "“Well,” continued Captain Nemo, “you heard my question? Do you know the history of Spain?”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "37",
+   90
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "spain",
+  "history",
+  "continued",
+  "question"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   90
+  ]
+ ],
+ "center": [
+  0,
+  55
+ ],
+ "quote": "“Well,” continued Captain Nemo, “you heard my question?",
+ "contrast": " Do you know the history of Spain?”",
+ "previous": 0.4059595465660095,
+ "link": 2248,
+ "similarity": 0.7163,
+ "note": "邻段对照。跨章 2248，共词 nemo。",
+ "ask": "结合「spain」，答复改变了先前哪项要求？",
+ "interpretation": "“well” 表示话锋转折，暗示前文有铺垫或质疑，此处承接前文，使提问更具压迫感。Captain Nemo 用“continued”强调对话延续性，表明他未被回应打断，语气中带权威。问句“you heard my question?” 是双重确认，既检验对方是否注意，也隐含对沉默的不满。此句未明确说明历史问题的背景，但暗示对话主题已转向西班牙历史，尚无解释为何突然提问。",
+ "anchor": "“Well,” continued Captain Nemo, “you heard my question?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 135,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "well"
+ ]
+}

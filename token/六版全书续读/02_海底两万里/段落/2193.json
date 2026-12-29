@@ -1,0 +1,63 @@
+{
+ "id": 2193,
+ "text": "“If they do not fish for them, sailors see them at least. One of my friends, Captain Paul Bos of Havre, has often affirmed that he met one of these monsters, of colossal dimensions, in the Indian seas. But the most astonishing fact, and which does not permit of the denial of the existence of these gigantic animals, happened some years ago, in 1861.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "24",
+   351
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "havre",
+  "paul",
+  "affirmed",
+  "colossal"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   201
+  ],
+  [
+   201,
+   351
+  ]
+ ],
+ "center": [
+  57,
+  201
+ ],
+ "quote": " One of my friends, Captain Paul Bos of Havre, has often affirmed that he met one of these monsters, of colossal dimensions, in the Indian seas.",
+ "contrast": "“If they do not fish for them, sailors see them at least.",
+ "previous": 0.4804801642894745,
+ "link": 11,
+ "similarity": 0.7143,
+ "note": "邻段对照，线索「If」。跨章 11，共词 paul, affirmed, monsters, gigantic。",
+ "ask": "结合「havre」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示作者引用一位朋友——来自勒阿弗尔的船长保罗·博斯——多次声称曾在印度洋目击巨型生物。此陈述作为佐证，强化前文“若无人捕捞，海员至少会见到它们”的论点，暗示目击者非偶然。但未说明博斯是否提供具体细节或证据，亦未确认其可信度，属明示事实但未解决“目击是否真实”这一核心问题。",
+ "anchor": "One of my friends, Captain Paul Bos of Havre, has often affirmed that ",
+ "offset": 58,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 197,
+  "total_tokens": 298,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若无人捕捞，海员至少会见到它们",
+  "目击是否真实"
+ ]
+}

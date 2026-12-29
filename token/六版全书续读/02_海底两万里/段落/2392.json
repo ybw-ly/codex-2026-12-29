@@ -1,0 +1,59 @@
+{
+ "id": 2392,
+ "text": "It was describing a spiral, the circumference of which was lessening by degrees, and the boat, which was still fastened to its side, was carried along with giddy speed. I felt that sickly giddiness which arises from long-continued whirling round.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "40",
+   246
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "sickly",
+  "giddiness",
+  "giddy",
+  "describing"
+ ],
+ "spans": [
+  [
+   0,
+   168
+  ],
+  [
+   168,
+   246
+  ]
+ ],
+ "center": [
+  0,
+  168
+ ],
+ "quote": "It was describing a spiral, the circumference of which was lessening by degrees, and the boat, which was still fastened to its side, was carried along with giddy speed.",
+ "contrast": " I felt that sickly giddiness which arises from long-continued whirling round.",
+ "previous": 0.5200868844985962,
+ "link": 2139,
+ "similarity": 0.6721,
+ "note": "邻段对照。跨章 2139，向量相近，未命中共词。",
+ "ask": "结合「sickly」，转变之前的必要条件是什么？",
+ "interpretation": "螺旋轨迹的半径持续缩小，导致船体被裹挟着高速旋转，引发眩晕感。此句通过“circumference was lessening”明确说明螺旋路径在收窄，与“boat carried along with giddy speed”形成因果——半径减小使线速度加快，从而加剧眩晕。但原文未解释为何螺旋半径会持续缩小，是自然现象还是人为操控？",
+ "anchor": "It was describing a spiral, the circumference of which was lessening b",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 169,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "circumference was lessening",
+  "boat carried along with giddy speed"
+ ]
+}

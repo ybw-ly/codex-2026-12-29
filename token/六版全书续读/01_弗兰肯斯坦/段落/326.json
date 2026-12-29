@@ -1,0 +1,94 @@
+{
+ "id": 326,
+ "text": "“It was noon when I awoke; and, allured by the warmth of the sun, which shone brightly on the white ground, I determined to recommence my travels; and, depositing the remains of the peasant’s breakfast in a wallet I found, I proceeded across the fields for several hours, until at sunset I arrived at a village. How miraculous did this appear! the huts, the neater cottages, and stately houses, engaged my admiration by turns. The vegetables in the gardens, the milk and cheese that I saw placed at the windows of some of the cottages, allured my appetite. One of the best of these I entered; but I had hardly placed my foot within the door, before the children shrieked, and one of the women fainted. The whole village was roused; some fled, some attacked me, until, grievously bruised by stones and many other kinds of missile weapons, I escaped to the open country, and fearfully took refuge in a low hovel, quite bare, and making a wretched appearance after the palaces I had beheld in the village. This hovel, however, joined a cottage of a neat and pleasant appearance; but, after my late dearly bought experience, I dared not enter it. My place of refuge was constructed of wood, but so low that I could with difficulty sit upright in it. No wood, however, was placed on the earth, which formed the floor, but it was dry; and although the wind entered it by innumerable chinks, I found it an agreeable asylum from the snow and rain.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "11",
+   1439
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "village",
+  "cottages",
+  "allured",
+  "refuge"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   311
+  ],
+  [
+   311,
+   343
+  ],
+  [
+   343,
+   426
+  ],
+  [
+   426,
+   556
+  ],
+  [
+   556,
+   701
+  ],
+  [
+   701,
+   946
+  ],
+  [
+   946,
+   1002
+  ],
+  [
+   1002,
+   1142
+  ],
+  [
+   1142,
+   1245
+  ],
+  [
+   1245,
+   1439
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“It was noon when I awoke; and, allured by the warmth of the sun, which shone brightly on the white ground, I determined to recommence my travels; and, depositing the remains of the peasant’s breakfast in a wallet I found, I proceeded across the",
+ "contrast": " fields for several hours, until at sunset I arrived at a village.",
+ "previous": 0.8643263578414917,
+ "link": 367,
+ "similarity": 0.8096,
+ "note": "延续上段，线索「until」。跨章 367，共词 village, entered, innumerable, late。",
+ "ask": "结合「village」，观察者看不到什么？",
+ "interpretation": "作者在正午醒来，被阳光温暖吸引，决定继续旅程。此句明示其生理状态（刚醒）与心理动机（被阳光吸引），暗示其对自然的依赖与行动的主动性。阳光“shone brightly on the white ground”与后文“huts...stately houses”形成视觉对比，暗示环境从荒凉到文明的过渡。但未解释为何“allured”会促使他立即行动，也未说明“white ground”是否暗示雪地或荒原，此为原文未解决之细节。",
+ "anchor": "“It was noon when I awoke; and, allured by the warmth of the sun, whic",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 452,
+  "total_tokens": 570,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "huts...stately houses"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 262,
+ "text": "“My cousin,” replied I, “it is decided as you may have expected; all judges had rather that ten innocent should suffer, than that one guilty should escape. But she has confessed.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "16",
+   179
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "decided",
+  "confessed",
+  "judges",
+  "escape"
+ ],
+ "spans": [
+  [
+   0,
+   155
+  ],
+  [
+   155,
+   179
+  ]
+ ],
+ "center": [
+  0,
+  155
+ ],
+ "quote": "“My cousin,” replied I, “it is decided as you may have expected; all judges had rather that ten innocent should suffer, than that one guilty should escape.",
+ "contrast": " But she has confessed.”",
+ "previous": 0.4829553961753845,
+ "link": 289,
+ "similarity": 0.7043,
+ "note": "邻段对照，线索「But」。跨章 289，共词 suffer, guilty, innocent, cousin。",
+ "ask": "结合「decided」，转变之前的必要条件是什么？",
+ "interpretation": "说话者以“我的表亲”开头，回应对方，表明判决已定，且结果符合对方预期。他强调所有法官宁愿十人无辜受罚也不愿一人罪犯逃脱，暗示司法体系的严苛倾向。但随后转折指出“她已认罪”，暗示判决可能因认罪而减轻或改变。此处未明确说明认罪是否影响最终判决，也未说明“你可能预期”的具体结果，是明示的判决逻辑，但未解决认罪与司法原则的冲突。",
+ "anchor": "“My cousin,” replied I, “it is decided as you may have expected; all j",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 156,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的表亲",
+  "她已认罪",
+  "你可能预期"
+ ]
+}

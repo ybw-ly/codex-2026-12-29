@@ -1,0 +1,56 @@
+{
+ "id": 1176,
+ "text": "There, on a bed, lay a man about forty years of age, with a resolute expression of countenance, a true type of an Anglo-Saxon.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "24",
+   126
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "anglo",
+  "saxon",
+  "resolute",
+  "type"
+ ],
+ "spans": [
+  [
+   0,
+   126
+  ]
+ ],
+ "center": [
+  0,
+  126
+ ],
+ "quote": "There, on a bed, lay a man about forty years of age, with a resolute expression of countenance, a true type of an Anglo-Saxon.",
+ "contrast": "",
+ "previous": 0.2807883620262146,
+ "link": 343,
+ "similarity": 0.5909,
+ "note": "与上段关联较弱。跨章 343，共词 years。",
+ "ask": "结合「anglo」，观察者看不到什么？",
+ "interpretation": "该句明示一个四十岁左右的男子躺在床铺上，面部表情坚毅，被作者描述为典型的盎格鲁-撒克逊人。短语“there, on a bed, lay a man”构成场景定位，强调其静态存在；“resolute expression”与“Anglo-Saxon type”形成外貌与文化身份的关联。但原文未说明该男子为何躺卧、是否已故或受伤，其“坚毅”表情在死亡或昏迷情境下是否合理，尚无解释。",
+ "anchor": "There, on a bed, lay a man about forty years of age, with a resolute e",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 153,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "there, on a bed, lay a man",
+  "Anglo-Saxon type",
+  "坚毅"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": 713,
+ "text": "When I quitted Geneva my first labour was to gain some clue by which I might trace the steps of my fiendish enemy. But my plan was unsettled; and I wandered many hours round the confines of the town, uncertain what path I should pursue. As night approached, I found myself at the entrance of the cemetery where William, Elizabeth, and my father reposed. I entered it and approached the tomb which marked their graves. Everything was silent, except the leaves of the trees, which were gently agitated by the wind; the night was nearly dark; and the scene would have been solemn and affecting even to an uninterested observer. The spirits of the departed seemed to flit around and to cast a shadow, which was felt but not seen, around the head of the mourner.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "5",
+   757
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "approached",
+  "confines",
+  "reposed",
+  "graves"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   236
+  ],
+  [
+   236,
+   353
+  ],
+  [
+   353,
+   417
+  ],
+  [
+   417,
+   624
+  ],
+  [
+   624,
+   757
+  ]
+ ],
+ "center": [
+  0,
+  114
+ ],
+ "quote": "When I quitted Geneva my first labour was to gain some clue by which I might trace the steps of my fiendish enemy.",
+ "contrast": " But my plan was unsettled; and I wandered many hours round the confines of the town, uncertain what path I should pursue.",
+ "previous": 0.6534979939460754,
+ "link": 691,
+ "similarity": 0.813,
+ "note": "邻段对照，线索「But」。跨章 691，共词 around, william, geneva, father。",
+ "ask": "结合「approached」，行动改变了谁的处境？",
+ "interpretation": "作者离开日内瓦后首要任务是寻找线索以追踪敌人的行踪，这表明他已明确意识到敌人存在且需被追查。此短语确立了后续行动的动机与目标，与后文“我徘徊不定”形成张力——目标明确但路径未定。夜幕降临后他直奔墓园，暗示他选择从死者相关线索入手，但未说明为何选此地。原文未解释他如何判断敌人与死者有关，亦未交代线索来源。",
+ "anchor": "When I quitted Geneva my first labour was to gain some clue by which I",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 278,
+  "total_tokens": 385,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我徘徊不定"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 2188,
+ "text": "“Good!” said Ned Land, bursting out laughing.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "19",
+   45
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "bursting",
+  "laughing",
+  "good",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   45
+  ]
+ ],
+ "center": [
+  7,
+  45
+ ],
+ "quote": " said Ned Land, bursting out laughing.",
+ "contrast": "“Good!”",
+ "previous": 0.614608883857727,
+ "link": 923,
+ "similarity": 0.8717,
+ "note": "邻段对照。跨章 923，共词 land。",
+ "ask": "结合「bursting」，行动改变了谁的处境？",
+ "interpretation": "该句描述尼德·兰在听到某事后的即时反应，其“bursting out laughing”表明笑声突然爆发，情绪强烈且未加掩饰，暗示他被逗乐或感到荒谬。此动作与“said”并列，说明笑声是伴随言语的自然反应，非独立行为。但原文未交代他为何笑，也未说明“good”是否为他人所言或其语境，故其情绪触发机制尚不明确。",
+ "anchor": "said Ned Land, bursting out laughing.",
+ "offset": 8,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 119,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "good"
+ ]
+}

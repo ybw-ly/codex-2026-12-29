@@ -1,0 +1,62 @@
+{
+ "id": 663,
+ "text": "“None on earth. I love Elizabeth, and look forward to our union with delight. Let the day therefore be fixed; and on it I will consecrate myself, in life or death, to the happiness of my cousin.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "29",
+   195
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "consecrate",
+  "union",
+  "forward",
+  "none"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   77
+  ],
+  [
+   77,
+   195
+  ]
+ ],
+ "center": [
+  15,
+  77
+ ],
+ "quote": " I love Elizabeth, and look forward to our union with delight.",
+ "contrast": " Let the day therefore be fixed; and on it I will consecrate myself, in life or death, to the happiness of my cousin.”",
+ "previous": 0.41322430968284607,
+ "link": 505,
+ "similarity": 0.8037,
+ "note": "邻段对照，线索「therefore」。跨章 505，共词 union, cousin, love, elizabeth。",
+ "ask": "结合「consecrate」，行动改变了谁的处境？",
+ "interpretation": "该句明示说话者对伊丽莎白的爱与对两人结合的热切期待，情感真挚且具仪式感。“with delight”强调主观愉悦，非被动接受。此情感与后文“consecrate myself...to the happiness of my cousin”形成逻辑递进：爱是动机，结合是承诺，牺牲是保障。未解决的问题：为何称伊丽莎白为“cousin”？此称谓是否暗示社会关系或情感亲密度？原文未解释。",
+ "anchor": "I love Elizabeth, and look forward to our union with delight.",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 159,
+  "total_tokens": 269,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "consecrate myself...to the happiness of my cousin"
+ ]
+}

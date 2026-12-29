@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "2675ec69ea60cf8b8219f80dc97e889b599881607dd6826ec813180514e13f28",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 960,
+        "height": 540,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 11_界面排版",
+    "id": "made:72307094e5bb2550104bc350b73cd538",
+    "version": "14648be5ddc1e440"
+  },
+  "output": "forward.png",
+  "sha": "40d31c4c0ff4a87d89992a1dd468c8d495bfb3c1b47c864b7f61820b7f9b9ef3"
+}

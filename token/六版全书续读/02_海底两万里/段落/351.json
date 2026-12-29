@@ -1,0 +1,66 @@
+{
+ "id": 351,
+ "text": "There remained one resource, to speak English. Perhaps they would know this almost universal language. I knew it, as well as the German language—well enough to read it fluently, but not to speak it correctly. But anyhow, we must make ourselves understood.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "28",
+   255
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "language",
+  "speak",
+  "universal",
+  "correctly"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   102
+  ],
+  [
+   102,
+   208
+  ],
+  [
+   208,
+   255
+  ]
+ ],
+ "center": [
+  0,
+  46
+ ],
+ "quote": "There remained one resource, to speak English.",
+ "contrast": " I knew it, as well as the German language—well enough to read it fluently, but not to speak it correctly.",
+ "previous": 0.5116117596626282,
+ "link": 445,
+ "similarity": 0.6697,
+ "note": "邻段对照，线索「but」。跨章 445，向量相近，未命中共词。",
+ "ask": "结合「language」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明在其他沟通手段失效后，作者将英语视为唯一可选方案。英语被视作“几乎通用的语言”，暗示其跨文化实用性。作者虽能流利阅读英语，但口语能力不足，却仍决定冒险使用。此决策凸显情境紧迫性，也隐含对语言能力局限的坦承。未解决的问题是：为何不优先使用作者更熟悉的德语？是否因对方群体更可能懂英语？",
+ "anchor": "There remained one resource, to speak English.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 162,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几乎通用的语言"
+ ]
+}

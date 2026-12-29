@@ -1,0 +1,63 @@
+{
+ "id": 513,
+ "text": "“You are examining my shells, professor? Unquestionably they must be interesting to a naturalist; but for me they have a far greater charm, for I have collected them all with my own hand, and there is not a sea on the face of the globe which has escaped my researches.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "103",
+   269
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "charm",
+  "collected",
+  "examining",
+  "naturalist"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ],
+  [
+   40,
+   269
+  ]
+ ],
+ "center": [
+  40,
+  269
+ ],
+ "quote": " Unquestionably they must be interesting to a naturalist; but for me they have a far greater charm, for I have collected them all with my own hand, and there is not a sea on the face of the globe which has escaped my researches.”",
+ "contrast": "“You are examining my shells, professor?",
+ "previous": 0.5559333562850952,
+ "link": 873,
+ "similarity": 0.6916,
+ "note": "邻段对照，线索「but」。跨章 873，向量相近，未命中共词。",
+ "ask": "结合「charm」，观察者看不到什么？",
+ "interpretation": "该句明示“自然学家必然会对这些贝壳感兴趣”，但作者强调“对我而言更有魅力”，暗示个人情感价值超越学术价值。后半句“我亲手收集”与“全球无海未及”形成因果：收集行为赋予物品独特意义。未解决的问题是：为何“亲手收集”比“学术价值”更能激发情感？是否隐含对科学客观性的某种批判？",
+ "anchor": "Unquestionably they must be interesting to a naturalist; but for me th",
+ "offset": 41,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 176,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自然学家必然会对这些贝壳感兴趣",
+  "对我而言更有魅力",
+  "我亲手收集",
+  "全球无海未及",
+  "亲手收集",
+  "学术价值"
+ ]
+}

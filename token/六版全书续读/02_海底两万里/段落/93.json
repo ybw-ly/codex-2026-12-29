@@ -1,0 +1,58 @@
+{
+ "id": 93,
+ "text": "But Commander Farragut would not lose a day nor an hour in scouring the seas in which the animal had been sighted. He sent for the engineer.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "41",
+   140
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "sent",
+  "scouring",
+  "lose",
+  "sighted"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   140
+  ]
+ ],
+ "center": [
+  0,
+  114
+ ],
+ "quote": "But Commander Farragut would not lose a day nor an hour in scouring the seas in which the animal had been sighted.",
+ "contrast": " He sent for the engineer.",
+ "previous": 0.6715275645256042,
+ "link": 212,
+ "similarity": 0.7319,
+ "note": "延续上段，线索「But」。跨章 212，共词 engineer, animal。",
+ "ask": "结合「sent」，行动改变了谁的处境？",
+ "interpretation": "指挥官法拉格特绝不拖延，立即下令搜寻海域中目击的动物。他迅速召见工程师，表明行动紧迫性。此处“scouring the seas”指高强度搜索，与“not lose a day nor an hour”形成时间紧迫的强化语义。但未说明“动物”具体为何物，亦未交代为何需工程师介入，此为原文未解之点。",
+ "anchor": "But Commander Farragut would not lose a day nor an hour in scouring th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 150,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "动物"
+ ]
+}

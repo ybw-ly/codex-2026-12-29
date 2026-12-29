@@ -1,0 +1,84 @@
+{
+ "id": 1233,
+ "text": "From the 21st to the 23d of January, the Nautilus went at the rate of two hundred and fifty leagues in twenty-four hours, being five hundred and forty miles, or twenty-two miles an hour. If we recognized so many different varieties of fish, it was because, attracted by the electric light, they tried to follow us, the greater part, however, were soon distanced by our speed, though some kept their place in the waters of the Nautilus for a time. The morning of the 24th, in 12° 5’ south latitude, and 94° 33’ longitude, we observed Keeling Island, a madrepore formation, planted with magnificent cocoas, and which had been visited by Mr. Darwin and Captain Fitzroy. The Nautilus skirted the shores of this desert island for a little distance. Its nets brought up numerous specimens of polypi, and curious shells of molluska. Some precious productions of the species of delphinulae enriched the treasures of Captain Nemo, to which I added an astræ punctifera, a kind of parasite polypus often found fixed to a shell. Soon Keeling Island disappeared from the horizon, and our course was directed to the northwest in the direction of the Indian Peninsula.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "16",
+   1153
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "keeling",
+  "island",
+  "darwin",
+  "astr"
+ ],
+ "spans": [
+  [
+   0,
+   186
+  ],
+  [
+   186,
+   431
+  ],
+  [
+   431,
+   446
+  ],
+  [
+   446,
+   638
+  ],
+  [
+   638,
+   666
+  ],
+  [
+   666,
+   743
+  ],
+  [
+   743,
+   825
+  ],
+  [
+   825,
+   1016
+  ],
+  [
+   1016,
+   1153
+  ]
+ ],
+ "center": [
+  0,
+  186
+ ],
+ "quote": "From the 21st to the 23d of January, the Nautilus went at the rate of two hundred and fifty leagues in twenty-four hours, being five hundred and forty miles, or twenty-two miles an hour.",
+ "contrast": " If we recognized so many different varieties of fish, it was because, attracted by the electric light, they tried to follow us, the greater part, however, were soon distanced by our speed, though some kept their place in the waters of the Nauti",
+ "previous": 0.4857771098613739,
+ "link": 797,
+ "similarity": 0.8816,
+ "note": "邻段对照，线索「If」。跨章 797，共词 miles, polypi, nets, direction。",
+ "ask": "结合「keeling」，行动改变了谁的处境？",
+ "interpretation": "从1月21日至23日，鹦鹉螺号以每小时22英里的速度航行，相当于24小时内行进540英里。这一速度使大量鱼类因被电光吸引而靠近，但多数被其高速甩开。该数据凸显潜艇性能之强，也解释为何能捕获大量海洋生物。然而，原文未说明此速度是否为持续状态，亦未提及燃料或动力系统如何支撑如此高速。",
+ "anchor": "From the 21st to the 23d of January, the Nautilus went at the rate of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 393,
+  "total_tokens": 493,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

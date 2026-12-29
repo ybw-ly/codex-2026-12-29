@@ -1,0 +1,55 @@
+{
+ "id": 2224,
+ "text": "“Rise to the surface, and slaughter this vermin.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "55",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "slaughter",
+  "vermin",
+  "rise",
+  "surface"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ]
+ ],
+ "center": [
+  0,
+  49
+ ],
+ "quote": "“Rise to the surface, and slaughter this vermin.”",
+ "contrast": "",
+ "previous": 0.3103042244911194,
+ "link": 2331,
+ "similarity": 0.5927,
+ "note": "与上段关联较弱。跨章 2331，向量相近，未命中共词。",
+ "ask": "结合「slaughter」，行动改变了谁的处境？",
+ "interpretation": "该短语为命令式宣言，直指行动目标：使敌对势力浮出水面并彻底清除。其中“rise to the surface”暗示隐藏或潜伏状态，需被揭露；“slaughter this vermin”则以极端暴力隐喻敌方为害虫，需根除。两者构成“揭露—歼灭”逻辑链。未解问题：为何仅用“vermin”而未指明具体对象？是否隐含群体性或象征性敌意？",
+ "anchor": "“Rise to the surface, and slaughter this vermin.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 126,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "rise to the surface",
+  "揭露—歼灭"
+ ]
+}

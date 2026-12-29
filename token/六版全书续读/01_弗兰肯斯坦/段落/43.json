@@ -1,0 +1,54 @@
+{
+ "id": 43,
+ "text": "To MRS. SAVILLE, ENGLAND",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "48",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "saville",
+  "england"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   24
+  ]
+ ],
+ "center": [
+  7,
+  24
+ ],
+ "quote": " SAVILLE, ENGLAND",
+ "contrast": "To MRS.",
+ "previous": 0.3873559832572937,
+ "link": 40,
+ "similarity": 0.7356,
+ "note": "邻段对照。跨章 40，向量相近，未命中共词。",
+ "ask": "结合「saville」，行动改变了谁的处境？",
+ "interpretation": "SAVILLE, ENGLAND 是收信人地址，表明信件寄往英国萨维尔女士处，暗示收件人身份与地理位置。该短语为明示信息，无歧义。但未说明萨维尔女士与发信人关系，亦未交代信件主题或背景，故无法判断此信是否正式或私人，以及为何选择此地址而非其他。",
+ "anchor": "SAVILLE, ENGLAND",
+ "offset": 8,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 118,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 117
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

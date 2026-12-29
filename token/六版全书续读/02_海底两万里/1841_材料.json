@@ -1,0 +1,777 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1841",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 33 章 · 1841 The humming ceas",
+     "e": "I approached, and was bound to believe my own eyes. There, at a hole bored in one of the dragon trees, were some thousands of these ingenious insects, so common in all the Canaries, and whose produce is so much esteemed. Naturally enough, the Canadian wished to gather the honey, and I could not well oppose his wish. A quantity of dry leaves, mixed with sulphur, he lit with a spark from his flint, and he began to smoke out the bees. The humming ceased by degrees, and the hive eventually yielded several pounds of the sweetest honey, with which Ned Land filled his haversack.",
+     "loc": "第 33 章 · 1841 · 先定位原文再独立生成",
+     "n": "蜂群在烟熏后逐渐安静，最终蜂巢产出数磅蜂蜜，说明烟熏有效驱散蜜蜂并促使蜂蜜流出。此过程依赖烟雾的渐进作用，而非暴力驱赶，体现自然控制方式。但原文未说明为何烟熏后蜂蜜能“最终”流出，未解释蜂巢结构或蜜蜂行为如何配合此过程，亦未提及蜂蜜为何“最甜”，存在未解机制。",
+     "role": "原文",
+     "match": "The humming ceased by degrees, and the hive eventually yielded several",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最终 / 最甜"
+    },
+    {
+     "t": "第 33 章 · 1842 “When I have mix",
+     "e": "“When I have mixed this honey with the paste of the artocarpus,” said he, “I shall be able to offer you a succulent cake.”",
+     "loc": "第 33 章 · 1842 · 先定位原文再独立生成",
+     "n": "该句为直接引语，明示说话者正描述即将进行的混合动作，暗示其目的为制作某种食物。短语“when I have mixed...”表明动作尚未完成，属于未来完成时态，体现计划性。与“succulent cake”形成因果关系，说明混合是制作蛋糕的前提。未解决的问题：说话者未说明为何选择这种特定组合，亦未解释artocarpus paste的来源或特性。",
+     "role": "原文",
+     "match": "“When I have mixed this honey with the paste of the artocarpus,” said ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　when I have mixed..."
+    },
+    {
+     "t": "第 33 章 · 1843 “Upon my word,” ",
+     "e": "“Upon my word,” said Conseil, “it will be gingerbread.”",
+     "loc": "第 33 章 · 1843 · 先定位原文再独立生成",
+     "n": "Conseil用“Upon my word”表达郑重承诺，后接“it will be gingerbread”表明他确信即将发生的事物会像姜饼般甜腻或可口，暗示某种期待或预判。此语在上下文中可能用于形容即将遭遇的事件（如食物或情境）具有令人愉悦的特质。但原文未说明“姜饼”具体指代何物，亦未解释为何用此比喻，其象征意义或语境关联尚不明确。",
+     "role": "原文",
+     "match": "“Upon my word,” said Conseil, “it will be gingerbread.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　姜饼"
+    },
+    {
+     "t": "第 33 章 · 1844 “Never mind the ",
+     "e": "“Never mind the gingerbread,” said I; “let us continue our interesting walk.”",
+     "loc": "第 33 章 · 1844 · 先定位原文再独立生成",
+     "n": "说话者主动打断对“姜饼”的关注，强调继续前行的趣味性，暗示“姜饼”非重点，而“有趣散步”才是当前核心。此语体现行动优先于琐碎事物，但未说明为何“姜饼”被轻视，也未解释“有趣”具体指什么，仅明示态度转换，未解决“有趣”与“姜饼”间潜在矛盾。",
+     "role": "原文",
+     "match": "“Never mind the gingerbread,” said I; “let us continue our interesting",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　姜饼 / 姜饼 / 有趣散步 / 姜饼 / 有趣 / 有趣 / 姜饼"
+    },
+    {
+     "t": "第 33 章 · 1845 Whatever it migh",
+     "e": "At every turn of the path we were following, the lake appeared in all its length and breadth. The lantern lit up the whole of its peaceable surface which knew neither ripple nor wave. The Nautilus remained perfectly immovable. On the platform, and on the mountain, the ship’s crew were working like black shadows clearly carved against the luminous atmosphere. We were now going round the highest crest of the first layers of rock which upheld the roof. I then saw that bees were not the only representatives of the animal kingdom in the interior of this volcano. Birds of prey hovered here and there in the shadows, or fled from their nests on the top of the rocks. There were sparrow-hawks with white breasts, and kestrels, and down the slopes scampered, with their long legs, several fine fat bustards. I leave anyone to imagine the covetousness of the Canadian at the sight of this savory game, and whether he did not regret having no gun. But he did his best to replace the lead by stones, and after several fruitless attempts, he succeeded in wounding a magnificent bird. To say that he risked his life twenty times before reaching it, is but the truth; but he managed so well that the creature joined the honey cakes in his bag. We were now obliged to descend toward the shore, the crest becoming impracticable. Above us the crater seemed to gape like the mouth of a well. From this place the sky could be clearly seen, and clouds, dissipated by the west wind, leaving behind them, even on the summit of the mountain, their misty remnants—certain proof that they were only moderately high, for the volcano did not rise more than eight hundred feet above the level of the ocean. Half an hour after the Canadian’s last exploit we had regained the inner shore. Here the flora was represented by large carpets of marine crystal, a little umbelliferous plant very good to pickle, which also bears the name of pierce-stone and sea-fennel. Conseil gathered some bundles of it. As to the fauna, it might be counted by thousands of crustacea of all sorts, lobsters, crabs, palæmons, spider crabs, chameleon shrimps, and a large number of shells, rockfish, and limpets. Three-quarters of an hour later, we had finished our circuitous walk, and were on board. The crew had just finished loading the sodium, and the Nautilus could have left that instant. But Captain Nemo gave no order. Did he wish to wait until night, and leave the submarine passage secretly? Perhaps so. Whatever it might be, the next day, the Nautilus, having left its port, steered clear of all land at a few yards beneath the waves of the Atlantic.",
+     "loc": "第 33 章 · 1845 · 先定位原文再独立生成",
+     "n": "“Whatever it might be”表明作者对前文未明示的动机保持开放态度，未确认船长是否为夜间秘密离港。该短语承接前文“Captain Nemo gave no order”，暗示延迟行动的意图不明。后文“the next day... steered clear of all land”证实行动最终发生，但未解释为何延迟。原文未解决的问题是：船长为何选择在次日而非当时启程？是否与夜间行动有关？此为明示事实，但动机未明。",
+     "role": "原文",
+     "match": "Whatever it might be, the next day, the Nautilus, having left its port",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the next day... steered clear of all land"
+    },
+    {
+     "t": "第 34 章 · 1848 In the phenomeno",
+     "e": "THAT DAY THE NAUTILUS crossed a singular part of the Atlantic Ocean. No one can be ignorant of the existence of a current of warm water, known by the name of the Gulf Stream. After leaving the Gulf of Mexico, about the twenty-fifth degree of north latitude, this current divides into two arms, the principal one going toward the coast of Ireland and Norway, while the second bends to the south about the height of the Azores; then, touching the African shore, and describing a lengthened oval, returns to the Antilles. This second arm—it is rather a collar than an arm—surrounds with its circles of warm water that portion of the cold, quiet, immovable ocean called the Sargasso Sea, a perfect lake in the open Atlantic: it takes no less than three years for the great current to pass round it. Such was the region the Nautilus was now visiting, a perfect meadow, a close carpet of seaweed, fucus, and tropical berries, so thick and so compact that the stem of a vessel could hardly tear its way through it. And Captain Nemo, not wishing to entangle his screw in this herbaceous mass, kept some yards beneath the surface of the waves. The name Sargasso comes from the Spanish word sargazzo which signifies kelp. This kelp or varech, or berry-plant, is the principal formation of this immense bank. And this is the reason, according to the learned Maury, the author of The Physical Geography of the Globe, why these hydrophytes unite in the peaceful basin of the Atlantic. The only explanation which can be given, he says, seems to me to result from the experience known to all the world. Place in a vase some fragments of cork or other floating body, and give to the water in the vase a circular movement the scattered fragments will unite in a group in the center of the liquid surface, that is to say, in the part least agitated. In the phenomenon we are considering, the Atlantic is the vase, the Gulf Stream the circular current, and the Sargasso Sea the central point at which the floating bodies unite.",
+     "loc": "第 34 章 · 1848 · 先定位原文再独立生成",
+     "n": "该段落通过类比解释Sargasso海的形成机制：将大西洋比作盛水的容器，墨西哥湾暖流比作旋转水流，Sargasso海则为水流中心最平静处。浮游植物因水流作用聚集于此，如同容器中轻质物在旋转水面中心聚拢。此比喻源自Maury的观察，强调水流动力学原理。但原文未解释为何暖流旋转能稳定形成“中心静区”，也未说明为何植物仅在此处密集而不随洋流扩散。",
+     "role": "原文",
+     "match": "In the phenomenon we are considering, the Atlantic is the vase, the Gu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　中心静区"
+    },
+    {
+     "t": "第 34 章 · 1849 And time will on",
+     "e": "I share Maury’s opinion, and I was able to study the phenomenon in the very midst, where vessels rarely penetrate. Above us floated products of all kinds, heaped up among these brownish plants; trunks of trees torn from the Andes or the Rocky Mountains, and floated by the Amazon or the Mississippi; numerous wrecks, remains of keels, or ships’ bottoms, side planks stove in, and so weighted with shells and barnacles that they could not again rise to the surface. And time will one day justify Maury’s other opinion, that these substances thus accumulated for ages will become petrified by the action of the water, and will then form inexhaustible coal mines—a precious reserve prepared by far-seeing nature for the moment when men shall have exhausted the mines of continents.",
+     "loc": "第 34 章 · 1849 · 先定位原文再独立生成",
+     "n": "该句指出，时间终将验证马里亚·马尔（Maury）的另一观点：长期沉积的有机物质将在水的作用下石化，最终形成可开采的煤层。此观点与前文所述的“漂浮物堆积”直接关联，强调这些物质的地质转化潜力。原文明示“时间将验证”，但未说明转化机制或所需时间尺度，亦未解释为何“远见的自然”会如此安排，这是未解决的具体问题。",
+     "role": "原文",
+     "match": "And time will one day justify Maury’s other opinion, that these substa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　漂浮物堆积 / 时间将验证 / 远见的自然"
+    },
+    {
+     "t": "第 34 章 · 1850 In the midst of ",
+     "e": "In the midst of this inextricable mass of plants and seaweed, I noticed some charming pink halcyons and actiniae, with their long tentacles trailing after them; medusæ, green, red, and blue, and the great rhyostoms of Cuvier, the large umbrella of which was bordered and festooned with violet.",
+     "loc": "第 34 章 · 1850 · 先定位原文再独立生成",
+     "n": "作者身处植物与海藻交织的复杂环境中，此句点明观察场景的混沌与密集，为后文色彩斑斓的海洋生物（如粉红海葵、水母）提供视觉与空间背景。\"inextricable mass\"强调自然环境的无序，与后文生物的有序美形成对比。未解决的问题：作者为何选择在此处观察，是否因环境特殊或偶然发现？",
+     "role": "原文",
+     "match": "In the midst of this inextricable mass of plants and seaweed, I notice",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 34 章 · 1851 All the day of t",
+     "e": "All the day of the 22d of February we passed in the Sargasso Sea, where such fish as are partial to marine plants and fuci find abundant nourishment. The next, the ocean had returned to its accustomed aspect. From this time for nineteen days, from the 23d of February to the 12th of March, the Nautilus kept in the middle of the Atlantic, carrying us at a constant speed of a hundred leagues in twenty-four hours. Captain Nemo evidently intended accomplishing his submarine programme, and I imagined that he intended, after doubling Cape Horn, to return to the Australian seas of the Pacific. Ned Land had cause for fear. In these large seas, void of islands, we could not attempt to leave the boat. Nor had we any means of opposing Captain Nemo’s will. Our only course was to submit; but what we could neither gain by force nor cunning, I liked to think might be obtained by persuasion. This voyage ended, would he not consent to restore our liberty, under an oath never to reveal his existence—an oath of honor which we should have religiously kept? But we must consider that delicate question with the captain. But was I free to claim this liberty? Had he not himself said from the beginning, in the firmest manner, that the secret of his life exacted from him our lasting imprisonment on board the Nautilus? And would not my four months’ silence appear to him a tacit acceptance of our situation? And would not a return to the subject result in raising suspicions which might be hurtful to our projects if at some future time a favorable opportunity offered to return to them?",
+     "loc": "第 34 章 · 1851 · 先定位原文再独立生成",
+     "n": "二月二十二日全天航行于萨拉戈萨海，此处海藻丰茂，适合依赖海生植物与海带的鱼类栖息。此段明示航行状态与生态背景，暗示环境对后续行动无碍。但未说明为何停留此地，亦未解释此停留与船长计划的关联性，更未交代是否为刻意观察或被迫停泊。此细节虽具地理意义，却未解答船长为何在此处停留，是否为战略部署之开端。",
+     "role": "原文",
+     "match": "All the day of the 22d of February we passed in the Sargasso Sea, wher",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 34 章 · 1852 Under this power",
+     "e": "During the nineteen days mentioned above, no incident of any note happened to signalize our voyage. I saw little of the captain; he was at work. In the library I often found his books left open, especially those on natural history. My work on submarine depths, conned over by him, was covered with marginal notes, often contradicting my theories and systems; but the captain contented himself with thus purging my work; it was very rare for him to discuss it with me. Sometimes I heard the melancholy tones of his organ; but only at night, in the midst of the deepest obscurity, when the Nautilus slept upon the deserted ocean. During this part of our voyage we sailed whole days on the surface of the waves. The sea seemed abandoned. A few sailing-vessels, on the road to India, were making for the Cape of Good Hope. One day we were followed by the boats of a whaler, who, no doubt, took us for some enormous whale of great price; but Captain Nemo did not wish the worthy fellows to lose their time and trouble, so ended the chase by plunging under the water. Our navigation continued until the 13th of March; that day the Nautilus was employed in taking soundings, which greatly interested me. We had then made about 13,000 leagues since our departure from the high seas of the Pacific. The bearings gave us 45° 37’ south latitude, and 37° 53’ west longitude. It was the same water in which Captain Denham, of the Herald, sounded 7,000 fathoms without finding the bottom. There, too, Lieutenant Parker, of the American frigate Congress, could not touch the bottom with 15,140 yards. Captain Nemo intended seeking the bottom of the ocean by a diagonal sufficiently lengthened by means of lateral planes, placed at an angle of forty-five degrees with the water-line of the Nautilus. Then the screw set to work at its maximum speed, its four blades beating the waves with indescribable force. Under this powerful pressure the hull of the Nautilus quivered like a sonorous chord, and sank regularly under the water.",
+     "loc": "第 34 章 · 1852 · 先定位原文再独立生成",
+     "n": "在强大压力下，鹦鹉螺号船体如共鸣的弦般震颤，是其下潜时螺旋桨以最大功率推进、四叶桨猛烈击水所致。此描写强调机械力量对船体的物理影响，与前文“斜向平面”“四十度角”等技术设定形成呼应，凸显其下潜方式的极端性。但原文未解释为何船体震颤会“像共鸣的弦”，未说明此比喻是否源于声学或结构共振，亦未提及震颤是否影响航行稳定性。",
+     "role": "原文",
+     "match": "Under this powerful pressure the hull of the Nautilus quivered like a ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　斜向平面 / 四十度角 / 像共鸣的弦"
+    },
+    {
+     "t": "第 34 章 · 1853 The Nautilus des",
+     "e": "At 7,000 fathoms I saw some blackish tops rising from the midst of the waters; but these summits might belong to high mountains like the Himalayas or Mont Blanc, even higher; and the depth of the abyss remained incalculable. The Nautilus descended still lower, in spite of the great pressure. I felt the steel plates tremble at the fastenings of the bolts; its bars bent, its partitions groaned; the windows of the saloon seemed to curve under the pressure of the waters. And this firm structure would doubtless have yielded, if, as its captain had said, it had not been capable of resistance like a solid block. In skirting the declivity of these rocks, lost under the water, I still saw some shells, some serpulæ and spinorbes, still living, and some specimens of asteriads. But soon this last representative of animal life disappeared; and at the depth of more than three leagues, the Nautilus had passed the limits of submarine existence, even as a balloon does when it rises above the respirable atmosphere. We had attained a depth of 16,000 yards (four leagues), and the sides of the Nautilus then bore a pressure of 1,600 atmospheres, that is to say, 3,200 pounds to each square two-fifths of an inch of its surface.",
+     "loc": "第 34 章 · 1853 · 先定位原文再独立生成",
+     "n": "“Nautilus仍继续下潜，尽管面临巨大压力”，表明潜艇结构在极端水压下仍保持稳定，凸显其非凡的抗压能力。前文描述船体颤抖、窗框变形，但“仍继续下潜”显示其设计超越常规耐压极限。此句与后文“1600个大气压”的数据形成因果支撑，但未解释为何船体未破裂——原文未说明材料或结构原理，仅陈述现象，留下“如何抵抗如此压力”的未解问题。",
+     "role": "原文",
+     "match": "The Nautilus descended still lower, in spite of the great pressure.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Nautilus仍继续下潜，尽管面临巨大压力 / 仍继续下潜 / 1600个大气压 / 如何抵抗如此压力"
+    },
+    {
+     "t": "第 34 章 · 1854 Look, captain, l",
+     "e": "“What a situation to be in!” I exclaimed. “To overrun these deep regions where man has never trod! Look, captain, look at these magnificent rocks, these uninhabited grottoes, these lowest receptacles of the globe, where life is no longer possible! What unknown sights are here! Why should we be unable to preserve a remembrance of them?”",
+     "loc": "第 34 章 · 1854 · 先定位原文再独立生成",
+     "n": "作者通过“Look, captain, look at these magnificent rocks, these uninhabited grottoes”这一呼告，强调眼前地貌的壮丽与荒寂，意在唤起同伴对自然奇观的直观震撼。此句与前文“从未有人踏足之地”形成空间上的纵深感，强化探索的孤绝性。但作者未解释为何这些景观值得铭记，也未说明“保存记忆”的具体方式，这一动机仍悬而未决。",
+     "role": "原文",
+     "match": "Look, captain, look at these magnificent rocks, these uninhabited grot",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　从未有人踏足之地 / 保存记忆"
+    },
+    {
+     "t": "第 34 章 · 1855 “Would you like ",
+     "e": "“Would you like to carry away more than the remembrance?” said Captain Nemo.",
+     "loc": "第 34 章 · 1855 · 先定位原文再独立生成",
+     "n": "这句话是尼莫船长对某人提出的直接询问，暗示他希望对方带走的不仅是记忆，可能还有物质或精神上的遗产。此语在上下文中常出现在告别或沉船场景，与“remembrance”形成对比，强调物质与精神的双重价值。但原文未明确说明“more than the remembrance”具体指什么，也未交代对方是否接受或回应，这一悬而未决的细节使语义留有开放空间。",
+     "role": "原文",
+     "match": "“Would you like to carry away more than the remembrance?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 34 章 · 1856 “What do you mea",
+     "e": "“What do you mean by those words?”",
+     "loc": "第 34 章 · 1856 · 先定位原文再独立生成",
+     "n": "该短语是直接提问，要求对方澄清其用词的含义，体现对话中的语义冲突或误解。它暗示说话者认为“那些词”有特殊或未被充分说明的语境，可能涉及歧义、冒犯或深层意图。此句未说明是谁在问、为何问，也未揭示对方如何回应，因此无法判断语义冲突的性质或后续发展。原文未解决“为何这些词引发质疑”的具体动机。",
+     "role": "原文",
+     "match": "“What do you mean by those words?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　那些词 / 为何这些词引发质疑"
+    },
+    {
+     "t": "第 34 章 · 1857 “I mean to say t",
+     "e": "“I mean to say that nothing is easier than to take a photographic view of this submarine region.”",
+     "loc": "第 34 章 · 1857 · 先定位原文再独立生成",
+     "n": "作者用“我意思是说”软化语气，强调“拍摄这个海底区域”在技术上毫无难度，暗示该区域已具备可被摄影记录的条件。短语“nothing is easier than”突出其操作的简易性，与后文“photographic view”形成具象化对比，暗示视觉记录已非难题。但原文未说明为何作者强调“容易”，也未解释为何“拍摄”本身成为重点，而非其他观测手段。",
+     "role": "原文",
+     "match": "“I mean to say that nothing is easier than to take a photographic view",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我意思是说 / 拍摄这个海底区域 / 容易 / 拍摄"
+    },
+    {
+     "t": "第 34 章 · 1858 I cannot describ",
+     "e": "I had not time to express my surprise at this new proposition, when, at Captain Nemo’s call, an objective was brought into the saloon. Through the widely opened panel, the liquid mass was bright with electricity, which was distributed with such uniformity that not a shadow, not a gradation, was to be seen in our manufactured light. The Nautilus remained motionless, the force of its screw subdued by the inclination of its planes: the instrument was propped on the bottom of the oceanic site, and in a few seconds we had obtained a perfect negative. I here give the positive, from which may be seen those primitive rocks, which have never looked upon the light of heaven; that lowest granite which forms the foundation of the globe; those deep grottoes, woven in the stony mass whose outlines were of such sharpness, and the border lines of which are marked in black, as if done by the brush of some Flemish artist. Beyond that again a horizon of mountains, an admirable undulating line, forming the prospective of the landscape. I cannot describe the effect of these smooth, black, polished rocks, without moss, without a spot, and of strange forms, standing solidly on the sandy carpet, which sparkled under the jets of our electric light.",
+     "loc": "第 34 章 · 1858 · 先定位原文再独立生成",
+     "n": "作者无法用语言传达眼前景象的震撼，因这些岩石表面光滑、漆黑、高度抛光，无苔藓无斑点，形态奇异，矗立于沙质海底，被电光映照得格外清晰锐利。此句强调视觉冲击力，与前文“无阴影、无渐变”的均匀电光及“如佛兰德画家笔触”的轮廓形成呼应，凸显环境的纯净与艺术性。未解决的问题：为何这些岩石“无苔藓无斑点”却仍“奇异”，是否暗示其地质年龄或人为加工？",
+     "role": "原文",
+     "match": "I cannot describe the effect of these smooth, black, polished rocks, w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无阴影、无渐变 / 如佛兰德画家笔触 / 无苔藓无斑点 / 奇异"
+    },
+    {
+     "t": "第 34 章 · 1859 But the operatio",
+     "e": "But the operation being over, Captain Nemo said: “Let us go up; we must not abuse our position, nor expose the Nautilus too long to such great pressure.”",
+     "loc": "第 34 章 · 1859 · 先定位原文再独立生成",
+     "n": "操作结束后，尼莫船长提议上升，强调不可滥用优势或让鹦鹉螺号长期承受高压。此语体现他对潜艇安全的谨慎态度，将“上升”与“避免压力暴露”直接关联。未说明为何“操作”后必须立即上升，也未解释“高压”对潜艇的具体威胁程度。",
+     "role": "原文",
+     "match": "But the operation being over, Captain Nemo said: “Let us go up; we mus",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　上升 / 避免压力暴露 / 操作 / 高压"
+    },
+    {
+     "t": "第 34 章 · 1860 “Go up again!”",
+     "e": "“Go up again!” I exclaimed.",
+     "loc": "第 34 章 · 1860 · 先定位原文再独立生成",
+     "n": "“Go up again!” 是说话者在特定情境下的强烈呼喊，表明其意图是让某物或某人再次上升或继续行动。该短语与前文可能存在的下降或暂停状态形成对比，暗示转折或重启。其情绪色彩强烈，可能带有催促或激动。但原文未说明“再次上升”的具体对象、原因或后果，也未交代说话者为何如此急切，这是当前段落未解决的核心疑问。",
+     "role": "原文",
+     "match": "“Go up again!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　再次上升"
+    },
+    {
+     "t": "第 34 章 · 1861 “Hold well on.”",
+     "e": "“Hold well on.”",
+     "loc": "第 34 章 · 1861 · 先定位原文再独立生成",
+     "n": "“Hold well on.” 是一句指令性短语，意为“抓紧、稳住”，常用于提醒对方在移动或危险情境中保持稳定。它强调动作的持续性和力度，暗示后续可能有剧烈变化或需要应对的突发状况。该短语与上下文中的物理动作或紧急情境直接关联，但原文未说明为何需要“抓紧”，也未交代发出者身份或接收者状态，因此无法判断其紧迫性或具体背景。",
+     "role": "原文",
+     "match": "“Hold well on.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　抓紧、稳住 / 抓紧"
+    },
+    {
+     "t": "第 34 章 · 1862 At a signal from",
+     "e": "I had not time to understand why the captain cautioned me thus, when I was thrown forward on to the carpet. At a signal from the captain, its screw was shipped, and its blades raised vertically; the Nautilus shot into the air like a balloon, rising with stunning rapidity, and cutting the mass of waters with a sonorous agitation. Nothing was visible; and in four minutes it had shot through the four leagues which separated it from the ocean, and, after emerging like a flying-fish, fell, making the waves rebound to an enormous height.",
+     "loc": "第 34 章 · 1862 · 先定位原文再独立生成",
+     "n": "船长一声令下，潜艇螺旋桨被装上，桨叶竖起，潜艇如气球般腾空，迅猛上升，搅动水面发出轰鸣。此句明示操作指令与机械动作的即时性，桨叶竖起是升空必要条件，暗示潜艇设计可垂直起降。未解问题：为何桨叶需“竖起”而非水平？是否因水下推进器结构限制？",
+     "role": "原文",
+     "match": "At a signal from the captain, its screw was shipped, and its blades ra",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　竖起"
+    },
+    {
+     "t": "第 35 章 · 1865 DURING THE NIGHT",
+     "e": "DURING THE NIGHTS OF the 13th and 14th of March, the Nautilus returned to its southerly course. I fancied that, when on a level with Cape Horn, he would turn the helm westward, in order to beat the Pacific seas, and so complete the tour of the world. He did nothing of the kind, but continued on his way to the southern regions. Where was he going to? To the pole? It was madness! I began to think that the captain’s temerity justified Ned Land’s fears. For some time past the Canadian had not spoken to me of his projects of flight; he was less communicative, almost silent. I could see that this lengthened imprisonment was weighing upon him, and I felt that rage was burning within him. When he met the captain, his eyes lit up with suppressed anger; and I feared that his natural violence would lead him into some extreme. That day, the 14th of March, Conseil and he came to me in my room. I inquired the cause of their visit.",
+     "loc": "第 35 章 · 1865 · 先定位原文再独立生成",
+     "n": "三月十三至十四日夜间，鹦鹉螺号重新转向南方航线，这与此前绕行好望角、穿越太平洋的预期路线形成对比。作者推测船长可能意图直抵极地，但实际未改变航向，暗示其目标未知。此段明示时间与航向转折，暗含对船长决策的质疑。未解决的问题是：船长为何刻意避开太平洋航线？是否另有隐情？",
+     "role": "原文",
+     "match": "DURING THE NIGHTS OF the 13th and 14th of March, the Nautilus returned",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1866 “A simple questi",
+     "e": "“A simple question to ask you, sir,” replied the Canadian.",
+     "loc": "第 35 章 · 1866 · 先定位原文再独立生成",
+     "n": "该句是加拿大人对某人提出的直接回应，明示其语气礼貌但内容简短，暗示对话中可能存在权力或地位的不对等。短语“a simple question”表明问题无复杂性，但“to ask you, sir”中的“sir”暗示对方身份尊贵或被尊称，形成语义张力。未解决的问题：为何加拿大人特意强调“simple”，是否暗含讽刺或试探？",
+     "role": "原文",
+     "match": "“A simple question to ask you, sir,” replied the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　a simple question"
+    },
+    {
+     "t": "第 35 章 · 1867 “Speak, Ned.”",
+     "e": "“Speak, Ned.”",
+     "loc": "第 35 章 · 1867 · 先定位原文再独立生成",
+     "n": "“Speak, Ned.” 是一句直接命令，要求名为Ned的人物开口说话，语气简洁而强制，暗示说话者掌握主导权。该短语未说明为何要求Ned说话，也未交代Ned是否愿意或有能力回应，仅呈现一个行动指令。其背后动机未明，可能涉及权力关系或紧急情境，但原文未提供足够信息判断Ned的立场或后续反应。",
+     "role": "原文",
+     "match": "“Speak, Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1868 “How many men ar",
+     "e": "“How many men are there on board the Nautilus, do you think?”",
+     "loc": "第 35 章 · 1868 · 先定位原文再独立生成",
+     "n": "这句话是提问者对潜艇“鹦鹉螺号”上船员人数的推测性询问，带有试探或好奇语气。“do you think”表明提问者并不确定答案，暗示其对船上人数缺乏直接认知。此句与后文可能的回应形成互动，但原文未提供具体人数或确认信息，因此无法判断实际人数或提问者的动机。未解决的问题：提问者为何聚焦于人数？是否与潜艇的隐蔽性或任务相关？",
+     "role": "原文",
+     "match": "“How many men are there on board the Nautilus, do you think?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号"
+    },
+    {
+     "t": "第 35 章 · 1869 “I cannot tell, ",
+     "e": "“I cannot tell, my friend.”",
+     "loc": "第 35 章 · 1869 · 先定位原文再独立生成",
+     "n": "这句话是说话者对提问者的一种直接回应，表明其无法提供所需信息，同时以“my friend”缓和语气，暗示关系亲近或语境非正式。该短语本身无论证或工艺成分，仅表达认知局限或信息缺失。未说明为何无法告知，也未解释“朋友”在此语境中的具体角色，这构成原文未解决的具体问题：说话者为何无法告知？是否因信息保密、认知障碍或故意回避？",
+     "role": "原文",
+     "match": "“I cannot tell, my friend.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　朋友"
+    },
+    {
+     "t": "第 35 章 · 1870 “I should say th",
+     "e": "“I should say that its working does not require a large crew.”",
+     "loc": "第 35 章 · 1870 · 先定位原文再独立生成",
+     "n": "该句明示作者对某设备或系统的操作无需大量人力，暗示其设计或流程具备自动化或简化操作的特点。短语“its working”指代前文提及的系统或机器，而“large crew”则与人力成本或复杂性形成对比。未解决的问题是：作者未说明“其工作方式”具体如何实现低人力需求，也未解释该系统是否在特定条件下才适用。",
+     "role": "原文",
+     "match": "“I should say that its working does not require a large crew.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　其工作方式"
+    },
+    {
+     "t": "第 35 章 · 1871 “Certainly, unde",
+     "e": "“Certainly, under existing conditions, ten men, at the most, ought to be enough.”",
+     "loc": "第 35 章 · 1871 · 先定位原文再独立生成",
+     "n": "该句明示在当前条件下，十人最多足以应对。此判断基于对现状的评估，隐含前提为资源与任务匹配。短语“under existing conditions”限定判断范围，强调现实约束；“at the most”设上限，暗示实际可能更少。未解决的问题：何为“足够”？是否考虑突发状况或效率波动？",
+     "role": "原文",
+     "match": "“Certainly, under existing conditions, ten men, at the most, ought to ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　足够"
+    },
+    {
+     "t": "第 35 章 · 1872 “Well, why shoul",
+     "e": "“Well, why should there be any more?”",
+     "loc": "第 35 章 · 1872 · 先定位原文再独立生成",
+     "n": "该短语为反问式回应，暗示说话人认为“没有更多”的合理性已无需论证，暗含对前文假设的质疑或对数量扩张的否定。其“well”语气带轻描淡写，表明说话人对“更多”缺乏必要性或逻辑支撑。此句未明确说明“更多”指何，亦未解释为何“不应有更多”，仅通过语气与结构表达立场。未解决的问题：说话人所指“更多”具体为何物？其判断依据是否已明示？",
+     "role": "原文",
+     "match": "“Well, why should there be any more?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　没有更多 / well / 更多 / 更多 / 不应有更多 / 更多"
+    },
+    {
+     "t": "第 35 章 · 1873 “Because,” I add",
+     "e": "“Why?” I replied, looking fixedly at Ned Land, whose meaning was easy to guess. “Because,” I added, “if my surmises are correct, and if I have well understood the captain’s existence, the Nautilus is not only a vessel, it is also a place of refuge for those who, like its commander, have broken every tie upon earth.”",
+     "loc": "第 35 章 · 1873 · 先定位原文再独立生成",
+     "n": "“Because”引出的假设性推理，建立在“我”的推测与对船长身份的理解之上，将“鹦鹉螺号”从一艘船升格为避难所，暗示其容纳了与船长同质的叛离者。该短语与前文“Why?”形成因果回应，后接“if”引导的双重条件句，强化不确定性。未解决的问题：为何“我”能如此精准推断船长身份？其依据是否仅来自表面观察？",
+     "role": "原文",
+     "match": "“Because,” I added, “if my surmises are correct, and if I have well un",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号"
+    },
+    {
+     "t": "第 35 章 · 1874 “Perhaps so,” sa",
+     "e": "“Perhaps so,” said Conseil, “but, in any case, the Nautilus can only contain a certain number of men. Could not you, sir, estimate their maximum?”",
+     "loc": "第 35 章 · 1874 · 先定位原文再独立生成",
+     "n": "Conseil承认前文推测可能成立，但强调“鹦鹉螺号”有容纳上限。他直接将问题转向船长，要求估算最大人数，凸显他对船体容量的现实关切。此句承接前文假设，转为具象限制，暗示船员数量与空间资源的矛盾。未解决的问题：船长是否已知确切容量？为何未直接回应？",
+     "role": "原文",
+     "match": "“Perhaps so,” said Conseil, “but, in any case, the Nautilus can only c",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号"
+    },
+    {
+     "t": "第 35 章 · 1875 “How, Conseil?”",
+     "e": "“How, Conseil?”",
+     "loc": "第 35 章 · 1875 · 先定位原文再独立生成",
+     "n": "这句话是说话者对Conseil的直接提问，语气略带惊讶或质问，暗示Conseil刚刚做了某事或说了某话，引发说话者反应。短语“How”表明说话者对当前情境感到意外或需要确认，而“Conseil”是称呼，说明对话者身份明确。未说明具体事件，但可推断Conseil的行为或回应触发了此问。原文未解释Conseil为何被如此质问，也未交代上下文动机。",
+     "role": "原文",
+     "match": "“How, Conseil?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1876 “By calculation;",
+     "e": "“By calculation; given the size of the vessel, which you know, sir, and consequently the quantity of air it contains, knowing also how much each man expends at a breath, and comparing these results with the fact that the Nautilus is obliged to go to the surface every twenty-four hours.”",
+     "loc": "第 35 章 · 1876 · 先定位原文再独立生成",
+     "n": "该段落通过计算说明潜艇需定期浮出水面的原因：已知船体体积即空气总量，每人每呼吸消耗空气量，结合每24小时必须浮出水面的现实，推导出空气供给的极限。短语“By calculation; given the vessel’s size...”是推理起点，将物理参数与实际限制关联。未解决的问题：为何不通过循环系统或增氧设备延长潜航时间？",
+     "role": "原文",
+     "match": "“By calculation; given the size of the vessel, which you know, sir, an",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　By calculation; given the vessel"
+    },
+    {
+     "t": "第 35 章 · 1877 Conseil had not ",
+     "e": "Conseil had not finished the sentence before I saw what he was driving at.",
+     "loc": "第 35 章 · 1877 · 先定位原文再独立生成",
+     "n": "Conseil尚未说完话，我已领会其意图。此句强调说话者思维敏捷，能瞬间捕捉对方未言明的指向。\"had not finished\"暗示话语未完整，而\"what he was driving\"则表明说话者意图隐含在未尽之言中。此结构凸显即时理解力，但未说明Conseil为何未说完，亦未交代听者如何如此迅速领悟。",
+     "role": "原文",
+     "match": "Conseil had not finished the sentence before I saw what he was driving",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1878 “I understand,” ",
+     "e": "“I understand,” said I; “but that calculation, though simple enough, can give but a very uncertain result.”",
+     "loc": "第 35 章 · 1878 · 先定位原文再独立生成",
+     "n": "说话者承认对方理解了自己的立场，但随即指出该计算虽形式简单，结果却极不可靠。此句强调“简单”与“不确定”的矛盾，暗示计算虽无复杂步骤，却因变量或前提不稳导致结果失准。未解决的问题：为何简单计算会如此不确定？是否因数据来源或假设偏差？",
+     "role": "原文",
+     "match": "“I understand,” said I; “but that calculation, though simple enough, c",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　简单 / 不确定"
+    },
+    {
+     "t": "第 35 章 · 1879 “Never mind,” sa",
+     "e": "“Never mind,” said Ned Land urgently.",
+     "loc": "第 35 章 · 1879 · 先定位原文再独立生成",
+     "n": "“Never mind”是Ned Land在紧急情境下说出的简短回应，语气急促（urgently），暗示他试图打断或压制某种讨论，可能涉及危险或紧迫行动。此语句明示其情绪紧张，但未说明他针对何人何事，也未揭示其真实意图是否为安抚、拒绝或警告。原文未交代“Never mind”是否被他人接受或后续行动如何展开，留下语义与情境的未解缺口。",
+     "role": "原文",
+     "match": "“Never mind,” said Ned Land urgently.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1880 “In one hour eac",
+     "e": "“Here it is, then,” said I. “In one hour each man consumes the oxygen contained in twenty gallons of air; and in twenty-four, that contained in 480 gallons. We must, therefore, find how many times 480 gallons of air the Nautilus contains.”",
+     "loc": "第 35 章 · 1880 · 先定位原文再独立生成",
+     "n": "该句明示人类每小时消耗相当于二十加仑空气中的氧气量，为后续计算潜艇内空气总量提供基础数据。此数值与“二十四小时四百八十加仑”形成比例关系，暗示氧气消耗速率恒定。但原文未说明“二十加仑”是否为标准值或实测值，亦未解释为何以此为基准，此为未解决之具体问题。",
+     "role": "原文",
+     "match": "“In one hour each man consumes the oxygen contained in twenty gallons ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　二十四小时四百八十加仑 / 二十加仑"
+    },
+    {
+     "t": "第 35 章 · 1881 “Just so,” said ",
+     "e": "“Just so,” said Conseil.",
+     "loc": "第 35 章 · 1881 · 先定位原文再独立生成",
+     "n": "“Just so,” said Conseil 是 Conseil 对前文所述内容的确认性回应，表明他认同或总结了刚刚陈述的事实。该短语在语境中具有承接与确认功能，暗示前文所述事件或推理成立。其简洁性强化了叙述节奏，也体现角色对信息的接受态度。但原文未说明 Conseil 为何在此刻确认，也未交代他确认后是否引发后续行动，这一因果链条尚不完整。",
+     "role": "原文",
+     "match": "“Just so,” said Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1882 “Or,” I continue",
+     "e": "“Or,” I continued, “the size of the Nautilus being 1,500 tons, and one ton holding 200 gallons, it contains 300,000 gallons of air, which, divided by 480, gives a quotient of 625. Which means to say, strictly speaking, that the air contained in the Nautilus would suffice for 625 men for twenty-four hours.”",
+     "loc": "第 35 章 · 1882 · 先定位原文再独立生成",
+     "n": "“Or,” I continued，表明作者在提供另一种计算方式或补充说明。短语“the size of the Nautilus being 1,500 tons”明示了潜艇的重量数据，作为后续空气容量计算的起点。此数据与“one ton holding 200 gallons”构成换算基础，最终推导出空气总量与人均耗氧量的关系。但原文未说明“480”代表什么单位或标准，是猜测其为人均每日耗氧量，但未明确解释。",
+     "role": "原文",
+     "match": "“Or,” I continued, “the size of the Nautilus being 1,500 tons, and one",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1883 “Six hundred and",
+     "e": "“Six hundred and twenty-five!” repeated Ned.",
+     "loc": "第 35 章 · 1883 · 先定位原文再独立生成",
+     "n": "“Six hundred and twenty-five!”是Ned重复说出的数字，暗示他刚确认或强调某个具体数值，可能与前文提及的计数、分配或结果相关。该数字的重复表明其重要性，或用于确认无误。但原文未说明此数字的来源或用途，也未解释为何Ned要重复它，这使读者无法判断其在情节中的功能或后续影响。",
+     "role": "原文",
+     "match": "“Six hundred and twenty-five!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1884 “But remember, t",
+     "e": "“But remember, that all of us, passengers, sailors, and officers included, would not form a tenth part of that number.”",
+     "loc": "第 35 章 · 1884 · 先定位原文再独立生成",
+     "n": "该句强调船上所有人员——乘客、水手与军官——加起来尚不足总人数的十分之一，凸显遇难者数量之庞大。此短语通过“包括”一词将群体明确限定，与前文“all of us”形成对比，强化人数悬殊。但原文未说明“那群人”具体指谁，亦未解释为何仅统计“我们”而排除其他群体，此为未解之点。",
+     "role": "原文",
+     "match": "“But remember, that all of us, passengers, sailors, and officers inclu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　包括 / 那群人 / 我们"
+    },
+    {
+     "t": "第 35 章 · 1885 “Still too many ",
+     "e": "“Still too many for three men,” murmured Conseil.",
+     "loc": "第 35 章 · 1885 · 先定位原文再独立生成",
+     "n": "康塞尔低声说“还是太多，三个人应付不了”，表明当前数量超出三人承受能力，暗示任务艰巨或资源不足。此语为明示判断，反映他即时评估的现实困境。未说明“太多”具体指人数、物资或时间，也未交代三人如何应对，故原文未解决“三个人究竟如何分配或应对超额负担”的具体方案。",
+     "role": "原文",
+     "match": "“Still too many for three men,” murmured Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　还是太多，三个人应付不了 / 太多 / 三个人究竟如何分配或应对超额负担"
+    },
+    {
+     "t": "第 35 章 · 1886 The Canadian sho",
+     "e": "The Canadian shook his head, passed his hand across his forehead, and left the room without answering.",
+     "loc": "第 35 章 · 1886 · 先定位原文再独立生成",
+     "n": "加拿大人摇头并用手抹过额头，是典型的肢体语言，暗示他拒绝或不认同当前对话内容。这一动作与他随后未作回应、直接离开房间形成连贯性，强化其决绝态度。动作顺序显示情绪从否定到回避的递进。但原文未说明他为何拒绝，也未交代“抹额头”是否因疲惫或愤怒，此细节动机尚不明。",
+     "role": "原文",
+     "match": "The Canadian shook his head, passed his hand across his forehead, and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　抹额头"
+    },
+    {
+     "t": "第 35 章 · 1887 “Poor Ned is lon",
+     "e": "“Will you allow me to make one observation, sir?” said Conseil. “Poor Ned is longing for everything that he cannot have. His past life is always present to him; everything that we are forbidden he regrets. His head is full of old recollections. And we must understand him. What has he to do here? Nothing; he is not learned like you, sir; and has not the same taste for the beauties of the sea that we have. He would risk everything to be able to go once more into a tavern in his own country.”",
+     "loc": "第 35 章 · 1887 · 先定位原文再独立生成",
+     "n": "“Poor Ned is longing for everything that he cannot have”表明Ned对失去的物质与情感满足极度渴望，这种渴望源于他无法再接触的日常与自由。Conseil将此归因于他过往生活仍深深影响其当下，暗示其心理状态受限于记忆与现实的落差。该句与后文“他渴望回到家乡酒馆”形成因果，但未解释为何他无法获得这些，也未说明这种渴望是否影响其行为或团队动态。原文未解决：Ned的渴望是否构成实际威胁或情感负担？",
+     "role": "原文",
+     "match": "“Poor Ned is longing for everything that he cannot have.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他渴望回到家乡酒馆"
+    },
+    {
+     "t": "第 35 章 · 1888 Certainly the mo",
+     "e": "Certainly the monotony on board must seem intolerable to the Canadian, accustomed as he was to a life of liberty and activity. Events were rare which could rouse him to any show of spirit; but that day an event did happen which recalled the bright days of the harpooner. About eleven in the morning, being on the surface of the ocean, the Nautilus fell in with a troop of whales—an encounter which did not astonish me, knowing that these creatures, hunted to the death, had taken refuge in high latitudes.",
+     "loc": "第 35 章 · 1888 · 先定位原文再独立生成",
+     "n": "该句明示加拿大人因惯于自由活跃的生活，对船上单调生活感到难以忍受。此描述与后文“事件罕见能激发他精神”形成对比，凸显当日鲸群遭遇的特殊性。短语强调环境与人物心理的冲突，为下文“唤醒其昔日活力”埋下伏笔。但原文未解释为何加拿大人“惯于自由活跃”，亦未说明其是否因文化或职业背景导致此感受。",
+     "role": "原文",
+     "match": "Certainly the monotony on board must seem intolerable to the Canadian,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　事件罕见能激发他精神 / 唤醒其昔日活力 / 惯于自由活跃"
+    },
+    {
+     "t": "第 35 章 · 1889 We were seated o",
+     "e": "We were seated on the platform, with a quiet sea. The month of October in those latitudes gave us some lovely autumnal days. It was the Canadian—he could not be mistaken—who signaled a whale on the eastern horizon. Looking attentively one might see its black back rise and fall with the waves five miles from the Nautilus.",
+     "loc": "第 35 章 · 1889 · 先定位原文再独立生成",
+     "n": "我们坐在平台上，面对平静的海面，这一场景为后续观察鲸鱼提供了视觉基础。平静的海面有助于清晰辨识远处鲸鱼的黑色背脊起伏，与后文“五英里外”的视觉距离形成空间关联。但原文未说明为何选择此时此地观察，也未解释平台是否为潜艇特设，这使平台功能与观察时机的因果关系尚不明确。",
+     "role": "原文",
+     "match": "We were seated on the platform, with a quiet sea.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　五英里外"
+    },
+    {
+     "t": "第 35 章 · 1890 exclaimed Ned La",
+     "e": "“Ah!” exclaimed Ned Land, “if I was on board a whaler now, such a meeting would give me pleasure. It is one of large size. See with what strength its blow-holes throw up columns of air and steam! Confound it, why am I bound to these steel plates?”",
+     "loc": "第 35 章 · 1890 · 先定位原文再独立生成",
+     "n": "尼德·兰感叹若此刻身处捕鲸船，目睹这庞然巨物喷出的水柱与蒸汽，会令他愉悦。此语明示他渴望参与捕鲸活动，暗含对自由行动的渴望。他将眼前巨兽与捕鲸船的遭遇联想，凸显其航海经验与猎鲸本能。但原文未解释为何他“被束缚于钢铁甲板”，此矛盾尚未解决。",
+     "role": "原文",
+     "match": "exclaimed Ned Land, “if I was on board a whaler now, such a meeting wo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被束缚于钢铁甲板"
+    },
+    {
+     "t": "第 35 章 · 1891 “What, Ned,” sai",
+     "e": "“What, Ned,” said I, “you have not forgotten your old ideas of fishing!”",
+     "loc": "第 35 章 · 1891 · 先定位原文再独立生成",
+     "n": "这句话以反问语气提醒内德未忘旧日钓鱼之念，暗示其行为或态度与过去一致。说话者用“you have not forgotten”强调对方记忆的延续性，暗含对内德固执或重复行为的观察。此句明示对话者与内德的熟悉关系，但未说明内德当前具体行为或说话者为何突然提及此事，其动机或内德的反应仍属未解之点。",
+     "role": "原文",
+     "match": "“What, Ned,” said I, “you have not forgotten your old ideas of fishing",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1892 “Can a whale-fis",
+     "e": "“Can a whale-fisher ever forget his old trade, sir? Can he ever tire of the emotions caused by such a chase?”",
+     "loc": "第 35 章 · 1892 · 先定位原文再独立生成",
+     "n": "该短语以反问句式强调捕鲸人对旧职业的深刻依恋，暗示其记忆与情感难以割舍。通过“ever forget”与“sir”的礼貌转折，强化了提问的严肃性与对职业身份的尊重。此句与后文“tire of the emotions”形成递进，共同构建捕鲸人心理状态的矛盾性。未解决的问题：为何“旧贸易”能引发如此持久的情感？是否因经济依赖或文化认同？",
+     "role": "原文",
+     "match": "“Can a whale-fisher ever forget his old trade, sir?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　旧贸易"
+    },
+    {
+     "t": "第 35 章 · 1893 “You have never ",
+     "e": "“You have never fished in these seas, Ned?”",
+     "loc": "第 35 章 · 1893 · 先定位原文再独立生成",
+     "n": "这句话是提问者对 Ned 的直接质问，意在确认他是否从未在这些海域捕鱼。语气中隐含质疑或讽刺，可能暗示 Ned 对此地不熟悉或缺乏经验。短语“these seas”强调特定地理范围，与前文提及的海域相关；“Ned”为具体人物，使问题具针对性。未解决的问题：提问者为何如此强调 Ned 的捕鱼经历？是否与后续情节有隐秘关联？",
+     "role": "原文",
+     "match": "“You have never fished in these seas, Ned?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1894 “Never, sir; in ",
+     "e": "“Never, sir; in the northern only, and as much in Behring as in Davis Straits.”",
+     "loc": "第 35 章 · 1894 · 先定位原文再独立生成",
+     "n": "该短语明确否定“在北方以外”的可能性，限定范围仅在北方，并强调“白令海与戴维斯海峡的规模相当”。这暗示地理分布的对称性或数据的可比性，但未说明为何选择这两个海峡作为参照，也未解释“仅在北方”的具体边界或数据来源。原文未解决“为何排除南方”或“是否存在其他未提及的区域”。",
+     "role": "原文",
+     "match": "“Never, sir; in the northern only, and as much in Behring as in Davis ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在北方以外 / 白令海与戴维斯海峡的规模相当 / 仅在北方 / 为何排除南方 / 是否存在其他未提及的区域"
+    },
+    {
+     "t": "第 35 章 · 1895 It is the Greenl",
+     "e": "“Then the southern whale is still unknown to you. It is the Greenland whale you have hunted up to this time, and that would not risk passing through the warm waters of the equator. Whales are localized according to their kinds, in certain seas which they never leave. And if one of these creatures went from Behring to Davis Straits, it must be simply because there is a passage from one sea to the other, either on the American or the Asiatic side.”",
+     "loc": "第 35 章 · 1895 · 先定位原文再独立生成",
+     "n": "该句明确指出，此前猎捕的鲸鱼实为格陵兰鲸，而非南方鲸。作者通过对比指出，格陵兰鲸因习性不适应赤道暖水，故不会穿越至南方海域。此句与后文“鲸类栖息于特定海域”形成因果支撑，强调地理隔离决定分布。未解决的问题：为何格陵兰鲸在北冰洋与北美洲海域间活动，而南方鲸却未被发现？此为明示事实，但未解释其生态机制。",
+     "role": "原文",
+     "match": "It is the Greenland whale you have hunted up to this time, and that wo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鲸类栖息于特定海域"
+    },
+    {
+     "t": "第 35 章 · 1896 “In that case, a",
+     "e": "“In that case, as I have never fished in these seas, I do not know the kind of whale frequenting them.”",
+     "loc": "第 35 章 · 1896 · 先定位原文再独立生成",
+     "n": "该句表明说话人因缺乏实际经验而无法判断当地海域常见的鲸种。其逻辑前提是“若无捕鱼经历，则无认知基础”，将个人经验与物种认知直接挂钩。此推论依赖于“捕鱼经验”与“鲸类识别”之间的因果关联，但未说明为何仅捕鱼即可推知鲸种——这构成原文未解决的逻辑缺口：是否所有鲸类皆可通过渔业活动识别？",
+     "role": "原文",
+     "match": "“In that case, as I have never fished in these seas, I do not know the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　若无捕鱼经历，则无认知基础 / 捕鱼经验 / 鲸类识别"
+    },
+    {
+     "t": "第 35 章 · 1897 “I have told you",
+     "e": "“I have told you, Ned.”",
+     "loc": "第 35 章 · 1897 · 先定位原文再独立生成",
+     "n": "这句话是说话者对奈德（Ned）的直接回应，表明此前已向他传达过某项信息或警告，语气带有强调或不耐烦。它暗示双方存在过沟通，且说话者认为奈德应已知晓或理解。此语未说明具体事件，但暗示了说话者对奈德的某种期待或失望。未解决的问题：奈德是否真的理解了？说话者为何在此刻再次强调？",
+     "role": "原文",
+     "match": "“I have told you, Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1898 “A greater reaso",
+     "e": "“A greater reason for making their acquaintance,” said Conseil.",
+     "loc": "第 35 章 · 1898 · 先定位原文再独立生成",
+     "n": "Conseil在此句中强调认识某人的更深层动机，暗示该认识并非出于表面目的，而是有更重大的利益或必要性。此语承接前文对某人或某物的描述，表明其重要性已超越常规接触。但原文未说明“更重大”的具体指向，也未解释为何此认识具有优先性，因此读者仍需推断其背后未言明的背景或目标。",
+     "role": "原文",
+     "match": "“A greater reason for making their acquaintance,” said Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　更重大"
+    },
+    {
+     "t": "第 35 章 · 1899 “Look!",
+     "e": "“Look! Look!” exclaimed the Canadian. “They approach; they aggravate me; they know that I cannot get at them!”",
+     "loc": "第 35 章 · 1899 · 先定位原文再独立生成",
+     "n": "“Look!”是加拿大人突然高呼的指令性呼喊，意在引起他人注意当前危险情境。他紧接着描述敌方逼近并激怒自己，暗示“Look!”不仅是提醒，更是情绪爆发的导火索。该短语与“they approach”“they aggravate me”形成因果链：视觉警报触发心理反应。但原文未解释为何他选择呼喊而非行动，也未说明“Look!”是否被他人听见或回应。",
+     "role": "原文",
+     "match": "“Look!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　they approach"
+    },
+    {
+     "t": "第 35 章 · 1900 Ned stamped his ",
+     "e": "Ned stamped his feet. His hand trembled as he grasped an imaginary harpoon.",
+     "loc": "第 35 章 · 1900 · 先定位原文再独立生成",
+     "n": "Ned跺脚的动作是身体语言，表达情绪激动或愤怒，暗示他正面临压力或冲突。此动作与后文“手握想象中的鱼叉”形成肢体张力，强化其心理状态的紧迫感。明示的是情绪外显，猜测其动机是否因恐惧或愤怒。原文未说明他为何跺脚，也未交代具体情境触发此反应。",
+     "role": "原文",
+     "match": "Ned stamped his feet.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　手握想象中的鱼叉"
+    },
+    {
+     "t": "第 35 章 · 1901 “Are these cetac",
+     "e": "“Are these cetacea as large as those of the northern seas?” asked he.",
+     "loc": "第 35 章 · 1901 · 先定位原文再独立生成",
+     "n": "该句为直接引语，提问者在比较当前观察到的鲸类体型与北海水域鲸类的体型。短语“cetacea”指鲸目动物，“northern seas”暗示地理参照点，构成对比结构。提问者未说明观察对象或数据来源，仅设问，未提供判断依据。未解决的问题是：提问者如何得知北海水域鲸类体型？是否基于经验、文献或他人报告？",
+     "role": "原文",
+     "match": "“Are these cetacea as large as those of the northern seas?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1902 “Very nearly, Ne",
+     "e": "“Very nearly, Ned.”",
+     "loc": "第 35 章 · 1902 · 先定位原文再独立生成",
+     "n": "“Very nearly, Ned.” 是对前文某项判断或行动的修正性回应，暗示实际结果与预期接近但未完全吻合。说话者承认接近目标，但保留余地，可能隐含对Ned的提醒或对细节的修正。该短语与上下文中的具体数值或行动形成对比，凸显精确性要求。未解决的问题：说话者为何强调“very nearly”而非“exactly”，是否暗示存在未被察觉的偏差？",
+     "role": "原文",
+     "match": "“Very nearly, Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　very nearly / exactly"
+    },
+    {
+     "t": "第 35 章 · 1903 “Because I have ",
+     "e": "“Because I have seen large whales, sir, whales measuring a hundred feet. I have been even told that those of Hullamoch and Umgallick, of the Aleutian Islands, are sometimes a hundred and fifty feet long.”",
+     "loc": "第 35 章 · 1903 · 先定位原文再独立生成",
+     "n": "说话者以亲身经历为依据，强调自己见过体长百英尺的大型鲸鱼，以此建立可信度。此句为陈述事实，非推测，与后文提及的“Hullamoch和Umgallick地区鲸鱼可达一百五十英尺”形成地域与尺寸上的补充。但原文未说明这些鲸鱼是否为同一物种，亦未解释为何不同地区鲸鱼尺寸差异显著，此点尚无解答。",
+     "role": "原文",
+     "match": "“Because I have seen large whales, sir, whales measuring a hundred fee",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Hullamoch和Umgallick地区鲸鱼可达一百五十英尺"
+    },
+    {
+     "t": "第 35 章 · 1904 These creatures ",
+     "e": "“That seems to me exaggeration. These creatures are only balænopterons, provided with dorsal fins; and, like the cachalots, are generally much smaller than the Greenland whale.”",
+     "loc": "第 35 章 · 1904 · 先定位原文再独立生成",
+     "n": "该句明确指出“这些生物仅是具背鳍的须鲸类”，强调其分类归属与形态特征。其中“balænopterons”为须鲸科的古称，与后文“cachalots”（抹香鲸）形成对比，暗示体型差异。此短语与“much smaller than the Greenland whale”构成因果关系：因属须鲸，故体型较小。未解决的问题：为何作者仅以“具背鳍”作为分类依据，而未提及其他关键解剖特征？",
+     "role": "原文",
+     "match": "These creatures are only balænopterons, provided with dorsal fins; and",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这些生物仅是具背鳍的须鲸类 / 具背鳍"
+    },
+    {
+     "t": "第 35 章 · 1905 exclaimed the Ca",
+     "e": "“Ah!” exclaimed the Canadian, whose eyes had never left the ocean. “They are coming nearer; they are in the same water as the Nautilus!”",
+     "loc": "第 35 章 · 1905 · 先定位原文再独立生成",
+     "n": "加拿大人突然惊呼，目光始终未离海洋，表明他持续观察并捕捉到关键变化——远处船只正逼近并进入鹦鹉螺号所在水域。此短语强调其专注与即时反应，凸显其作为目击者的角色。未说明他为何如此激动，也未解释船只是否构成威胁或机遇，这一情绪反应的动机仍属原文未解之谜。",
+     "role": "原文",
+     "match": "exclaimed the Canadian, whose eyes had never left the ocean.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1906 Then returning t",
+     "e": "Then returning to the conversation, he said:",
+     "loc": "第 35 章 · 1906 · 先定位原文再独立生成",
+     "n": "该短语表明说话人此前曾中断对话，现重新参与其中，暗示有短暂离场或插话。其结构“Then returning to...”强调回归动作，暗示时间顺序与语境衔接。与后文“he said”结合，说明回归后立即发言，可能带有承接或补充性质。未说明他为何中断、中断时长或发言内容，故无法判断其回归是否主动或是否引发新话题。",
+     "role": "原文",
+     "match": "Then returning to the conversation, he said:",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Then returning to..."
+    },
+    {
+     "t": "第 35 章 · 1907 “You spoke of th",
+     "e": "“You spoke of the cachalot as a small creature. I have heard of gigantic ones. They are intelligent cetacea. It is said of some that they cover themselves with seaweed and fucus, and then are taken for islands. People encamp upon them, and settle there; light a fire—”",
+     "loc": "第 35 章 · 1907 · 先定位原文再独立生成",
+     "n": "该句为反驳性陈述，直接回应前文对“ cachalot ”（抹香鲸）体型的轻描淡写。说话者强调其实际可巨大，暗示前文认知有误。此短语作为转折点，引出后文对抹香鲸智慧与伪装行为的描述，形成认知升级。但原文未说明“小”这一说法的来源，亦未解释为何说话者坚持“巨大”之说，其依据是否来自目击或传说，尚无明示。",
+     "role": "原文",
+     "match": "“You spoke of the cachalot as a small creature.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　巨大"
+    },
+    {
+     "t": "第 35 章 · 1908 “And build house",
+     "e": "“And build houses,” said Conseil.",
+     "loc": "第 35 章 · 1908 · 先定位原文再独立生成",
+     "n": "这句话是 Conseil 的直接引语，明示他提议建造房屋，暗示行动目标或计划。其语法结构为陈述句，语气平实，无情绪修饰，表明该提议是理性或功能性建议。短语与上下文关联性需结合前文，如是否在讨论殖民、定居或生存需求。原文未说明为何提议建房、谁将执行、或是否有资源支持，这些细节未被解决。",
+     "role": "原文",
+     "match": "“And build houses,” said Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1909 “Yes, joker,” sa",
+     "e": "“Yes, joker,” said Ned Land. “And one fine day the creature plunges, carrying with it all the inhabitants to the bottom of the sea:”",
+     "loc": "第 35 章 · 1909 · 先定位原文再独立生成",
+     "n": "Ned Land以“joker”回应，表明他视对方为戏谑对象，语气中带嘲讽或不耐烦。此语暗示对话者此前言论荒谬或夸张，而Land正以轻蔑态度确认其观点。该短语与后文“怪物将所有人拖入海底”的灾难性描述形成反差——Land的调侃实则预示灾难的不可控性。未解问题：为何Land明知危险仍用戏谑语？是否暗示其性格缺陷？",
+     "role": "原文",
+     "match": "“Yes, joker,” said Ned Land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怪物将所有人拖入海底"
+    },
+    {
+     "t": "第 35 章 · 1910 “Something like ",
+     "e": "“Something like the travels of Sindbad the Sailor,” I replied, laughing.",
+     "loc": "第 35 章 · 1910 · 先定位原文再独立生成",
+     "n": "我以“像辛巴达航海记”回应，暗示经历奇幻或冒险旅程，用笑声淡化严肃性。此比喻将现实事件类比虚构传说，强调其离奇性。笑声表明我试图以轻松态度化解情境，但未说明为何选择辛巴达——该角色象征海上冒险，与当前事件关联尚不明确。原文未解释为何此比喻恰如其分，亦未说明听众反应。",
+     "role": "原文",
+     "match": "“Something like the travels of Sindbad the Sailor,” I replied, laughin",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　像辛巴达航海记"
+    },
+    {
+     "t": "第 35 章 · 1911 suddenly exclaim",
+     "e": "“Ah!” suddenly exclaimed Ned Land. “It is not one whale; there are ten—there are twenty—it is a whole troop! And I not able to do anything! Hands and feet tied!”",
+     "loc": "第 35 章 · 1911 · 先定位原文再独立生成",
+     "n": "Ned Land突然惊呼，表明他目睹了超出预期的突发状况——一群鲸鱼而非单个目标。这一反应凸显他作为捕鲸手的震惊与无力感，与后文“无法行动”形成因果。短语“suddenly”强调事件突兀性，暗示观察者未及准备，强化了场景的紧迫感。但原文未说明他为何“突然”如此反应，是否因视觉冲击或预感危险，尚无明确依据。",
+     "role": "原文",
+     "match": "suddenly exclaimed Ned Land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无法行动 / 突然"
+    },
+    {
+     "t": "第 35 章 · 1912 “But, friend Ned",
+     "e": "“But, friend Ned;” said Conseil, “why do you not ask Captain Nemo’s permission to chase them? ”",
+     "loc": "第 35 章 · 1912 · 先定位原文再独立生成",
+     "n": "Conseil提醒Ned，追捕目标需征得船长许可，凸显船上权力结构。此句为劝谏，暗示Ned擅自行动可能违规。短语“why do you not ask Captain Nemo’s pe”未完整，但可推断其意在强调“船长的许可”是必要前提。原文未说明Ned为何未请示，也未交代船长对此类行动的态度，留下决策动机与权限边界未解之谜。",
+     "role": "原文",
+     "match": "“But, friend Ned;” said Conseil, “why do you not ask Captain Nemo’s pe",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船长的许可"
+    },
+    {
+     "t": "第 35 章 · 1913 Conseil had not ",
+     "e": "Conseil had not finished his sentence when Ned Land had lowered himself through the panel to seek the captain. A few minutes afterward the two appeared together on the platform.",
+     "loc": "第 35 章 · 1913 · 先定位原文再独立生成",
+     "n": "Conseil 话未说完，Ned Land 已经从面板滑下，去寻找船长。此句强调动作的突然性与紧迫感，暗示 Ned Land 不耐烦或急于行动，而 Conseil 的话语尚未完成，说明其意图未被完全传达。动作“lowered himself”表明他借助工具或结构快速下降，与“seek the captain”形成目的性关联。未解决的问题：为何 Ned Land 选择此时行动？是否因 Conseil 的话内容紧急？",
+     "role": "原文",
+     "match": "Conseil had not finished his sentence when Ned Land had lowered himsel",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1914 Captain Nemo wat",
+     "e": "Captain Nemo watched the troop of cetacea playing on the waters about a mile from the Nautilus.",
+     "loc": "第 35 章 · 1914 · 先定位原文再独立生成",
+     "n": "尼莫船长注视着约一英里外海面上一群鲸类嬉戏。此句明示他正观察远处海洋生物活动，\"about a mile\" 界定距离，暗示他未介入，保持距离。\"watched\" 表被动观察，非干预。未说明他为何注视，是否出于兴趣或隐含目的，原文未解。",
+     "role": "原文",
+     "match": "Captain Nemo watched the troop of cetacea playing on the waters about ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1915 “They are southe",
+     "e": "“They are southern whales,” said he; “there goes the fortune of a whole fleet of whalers.”",
+     "loc": "第 35 章 · 1915 · 先定位原文再独立生成",
+     "n": "他指出那群鲸鱼是南半球的座头鲸，随即断言整支捕鲸船队的财富就此化为乌有。此语暗示鲸群的迁徙或数量变化直接威胁捕鲸业经济命脉，凸显自然力量对人类商业的支配。但原文未说明“整支船队”是否确指实际在场的舰队，亦未解释为何仅凭目击即断言“财富尽失”，此因果链条尚存模糊。",
+     "role": "原文",
+     "match": "“They are southern whales,” said he; “there goes the fortune of a whol",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　整支船队 / 财富尽失"
+    },
+    {
+     "t": "第 35 章 · 1916 “Well, sir,” ask",
+     "e": "“Well, sir,” asked the Canadian, “can I not chase them, if only to remind me of my old trade of harpooner?”",
+     "loc": "第 35 章 · 1916 · 先定位原文再独立生成",
+     "n": "该加拿大人以“well, sir”开头，语气略带试探与自嘲，提出能否追捕鲸鱼以重拾旧日捕鲸身份。此句明示其身份与过往职业，暗示他渴望通过行动唤起记忆或获得某种心理满足。但原文未说明他是否真有追捕能力，亦未交代“remind me of my old trade”是否具实际意义或情感价值，其动机是否纯粹怀旧或另有隐情，尚无解答。",
+     "role": "原文",
+     "match": "“Well, sir,” asked the Canadian, “can I not chase them, if only to rem",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well, sir"
+    },
+    {
+     "t": "第 35 章 · 1917 replied Captain ",
+     "e": "“And to what purpose?” replied Captain Nemo. “Only to destroy! We have nothing to do with whale-oil on board.”",
+     "loc": "第 35 章 · 1917 · 先定位原文再独立生成",
+     "n": "Captain Nemo 的回应直接反驳了对方关于船只为捕鲸获利的假设，他强调船队唯一目的就是毁灭，且船上无鲸油相关物资。此回应凸显其反叛立场与行动动机的纯粹破坏性。明示其否定经济利益，但未解释“毁灭”具体指向何方，亦未说明为何拒绝鲸油交易。该问题原文未解答。",
+     "role": "原文",
+     "match": "replied Captain Nemo.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　毁灭"
+    },
+    {
+     "t": "第 35 章 · 1918 “But, sir,” cont",
+     "e": "“But, sir,” continued the Canadian, “in the Red Sea you allowed us to follow the dugong.”",
+     "loc": "第 35 章 · 1918 · 先定位原文再独立生成",
+     "n": "该短语为对话中加拿大人对先前事件的回溯性指认，明确指出在红海时对方曾允许其跟随海牛（dugong）。此句承接前文，暗示此前有类似行为，现以此为依据提出新诉求或质疑。短语中的“in the Red Sea”限定时空，与“allowed us to follow”构成具体行为描述，但未说明当前语境中该行为是否被认可或是否构成对比。原文未解释为何此行为被提及，亦未说明其是否具有转折或反驳功能。",
+     "role": "原文",
+     "match": "“But, sir,” continued the Canadian, “in the Red Sea you allowed us to ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 35 章 · 1919 Leave the unfort",
+     "e": "“Then it was to procure fresh meat for my crew. Here it would be killing for killing’s sake. I know that is a privilege reserved for man, but I do not approve of such murderous pastime. In destroying the southern whale (like the Greenland whale, an inoffensive creature), your traders do a culpable action, Master Land. They have already depopulated the whole of Baffin’s Bay, and are annihilating a class of useful animals. Leave the unfortunate cetacea alone. They have plenty of natural enemies—cachalots, swordfish, and sawfish—without your troubling them.”",
+     "loc": "第 35 章 · 1919 · 先定位原文再独立生成",
+     "n": "该句直指作者对捕鲸行为的道德谴责，强调鲸类（cetacea）无罪，不应被人类主动猎杀。前文已指出捕鲸者滥杀无害物种，且破坏生态平衡，此句为总结性呼吁，与“killing for killing’s sake”形成因果呼应。作者将鲸类与自然天敌（如抹香鲸、剑鱼）并列，暗示其生存本有天敌制约，人类介入属多余。未解决的问题：作者未说明“自然天敌”是否足以维持鲸类种群稳定，亦未回应人类捕鲸是否真如其言“无害”。",
+     "role": "原文",
+     "match": "Leave the unfortunate cetacea alone.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自然天敌 / 无害"
+    },
+    {
+     "t": "第 35 章 · 1920 But Captain Nemo",
+     "e": "The captain was right. The barbarous and inconsiderate greed of these fishermen will one day cause the disappearance of the last whale in the ocean. Ned Land whistled “Yankee Doodle” between his teeth, thrust his hands into his pockets, and turned his back upon us. But Captain Nemo watched the troop of cetacea, and addressing me said:",
+     "loc": "第 35 章 · 1920 · 先定位原文再独立生成",
+     "n": "此句明示尼莫船长正专注观察鲸群，同时转向说话者，表明他意图沟通或传达观察所得。其动作与前文“Ned Land 转身离去”形成对比，暗示船长未被人类的冷漠所动摇。短语“watched the troop of cetacea”与后文“addressing me said”构成因果：观察引发对话。但原文未说明船长具体说了什么，也未解释他为何选择此时此刻对说话者开口，此为未解决之点。",
+     "role": "原文",
+     "match": "But Captain Nemo watched the troop of cetacea, and addressing me said:",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Ned Land 转身离去"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

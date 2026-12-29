@@ -1,0 +1,80 @@
+{
+ "id": 432,
+ "text": "This was said plainly. A flash of anger and disdain kindled in the eyes of the Unknown, and I had a glimpse of a terrible past in the life of this man. Not only had he put himself beyond the pale of human laws, but he had made himself independent of them, free in the strictest acceptation of the word, quite beyond their reach! Who then would dare to pursue him at the bottom of the sea, when, on its surface, he defied all attempts made against him? What vessel could resist the shock of his submarine monitor? What cuirass, however thick, could withstand the blows of his spur? No man could demand from him an account of his actions; God, if he believed in one—his conscience, if he had one—were the sole judges to whom he was answerable.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "22",
+   741
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "beyond",
+  "plainly",
+  "flash",
+  "independent"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ],
+  [
+   22,
+   151
+  ],
+  [
+   151,
+   328
+  ],
+  [
+   328,
+   451
+  ],
+  [
+   451,
+   512
+  ],
+  [
+   512,
+   580
+  ],
+  [
+   580,
+   741
+  ]
+ ],
+ "center": [
+  22,
+  151
+ ],
+ "quote": " A flash of anger and disdain kindled in the eyes of the Unknown, and I had a glimpse of a terrible past in the life of this man.",
+ "contrast": " Not only had he put himself beyond the pale of human laws, but he had made himself independent of them, free in the strictest acceptation of the word, quite beyond their reach!",
+ "previous": 0.5886582732200623,
+ "link": 2300,
+ "similarity": 0.7515,
+ "note": "邻段对照，线索「but」。跨章 2300，共词 eyes, surface。",
+ "ask": "结合「beyond」，动机来自自述还是旁观推断？",
+ "interpretation": "“a flash of anger and disdain kindled in the eyes of the Unknown” 描述了“未知者”在听到某人直言不讳后瞬间流露的情绪反应，暗示其性格刚烈且对冒犯极为敏感。此句与后文“他已超越人类法律”形成因果：情绪反应源于被挑战权威，而其行为逻辑正是拒绝服从任何法律。明示的是情绪与行为的关联，猜测的是他是否因被激怒而更易暴露弱点。原文未解决：为何他如此轻易被激怒？是否因过往创伤？",
+ "anchor": "A flash of anger and disdain kindled in the eyes of the Unknown, and I",
+ "offset": 23,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 286,
+  "total_tokens": 408,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "a flash of anger and disdain kindled in the eyes of the Unknown",
+  "未知者",
+  "他已超越人类法律"
+ ]
+}

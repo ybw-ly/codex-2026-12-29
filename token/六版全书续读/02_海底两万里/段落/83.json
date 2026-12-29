@@ -1,0 +1,57 @@
+{
+ "id": 83,
+ "text": "“Monsieur Pierre Aronnax?” said he.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "31",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "pierre",
+  "monsieur",
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“Monsieur Pierre Aronnax?”",
+ "contrast": " said he.",
+ "previous": 0.422363817691803,
+ "link": 1169,
+ "similarity": 0.7921,
+ "note": "邻段对照。跨章 1169，共词 aronnax。",
+ "ask": "结合「pierre」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是人物直接称呼对方，表明说话者已知晓对方身份，且带有确认或试探语气。此称呼在上下文中可能用于确认对方是否为“皮埃尔·阿龙纳斯先生”，暗示此前已有相关线索或对话铺垫。但原文未说明称呼者身份或为何此刻提出此称呼，亦未交代对方反应，故无法判断该行为是礼貌性确认、质疑或策略性引导。",
+ "anchor": "“Monsieur Pierre Aronnax?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 121,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "皮埃尔·阿龙纳斯先生"
+ ]
+}

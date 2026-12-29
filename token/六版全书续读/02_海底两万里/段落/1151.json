@@ -1,0 +1,78 @@
+{
+ "id": 1151,
+ "text": "Just then, the luminous globe that lighted the cell went out, and left us in total darkness. Ned Land was soon asleep, and what astonished me was that Conseil went off into a heavy sleep. I was thinking what could have caused his irresistible drowsiness, when I felt my brain becoming stupefied. In spite of my efforts to keep my eyes open, they would close. A painful suspicion seized me. Evidently soporific substances had been mixed with the food we had just taken. Imprisonment was not enough to conceal Captain Nemo’s projects from us; sleep was more necessary.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "46",
+   566
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "sleep",
+  "drowsiness",
+  "suspicion",
+  "stupefied"
+ ],
+ "spans": [
+  [
+   0,
+   92
+  ],
+  [
+   92,
+   187
+  ],
+  [
+   187,
+   295
+  ],
+  [
+   295,
+   358
+  ],
+  [
+   358,
+   389
+  ],
+  [
+   389,
+   468
+  ],
+  [
+   468,
+   566
+  ]
+ ],
+ "center": [
+  92,
+  187
+ ],
+ "quote": " Ned Land was soon asleep, and what astonished me was that Conseil went off into a heavy sleep.",
+ "contrast": " Imprisonment was not enough to conceal Captain Nemo’s projects from us; sleep was more necessary.",
+ "previous": 0.5342689752578735,
+ "link": 2355,
+ "similarity": 0.8306,
+ "note": "邻段对照。跨章 2355，共词 sleep, went, painful, heavy。",
+ "ask": "结合「sleep」，动机来自自述还是旁观推断？",
+ "interpretation": "Ned Land迅速入睡，而康塞尔竟也沉沉睡去，令我惊讶。这表明两人皆非自愿或因环境因素入睡，暗示有外力作用。康塞尔作为理性冷静的助手，其突然昏睡更显异常，强化了“被药物影响”的推断。此现象与后文“我”也陷入昏沉形成递进，暗示药物已扩散。但原文未说明药物何时被下，是否由谁施加，亦未解释为何仅针对三人，未波及其他。",
+ "anchor": "Ned Land was soon asleep, and what astonished me was that Conseil went",
+ "offset": 93,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 244,
+  "total_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被药物影响"
+ ]
+}

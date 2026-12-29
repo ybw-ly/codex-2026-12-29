@@ -1,0 +1,62 @@
+{
+ "id": 204,
+ "text": "“Hum!” thought I. “A whale with the strength of a cavalry regiment would be a pretty whale!”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "29",
+   92
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "whale",
+  "cavalry",
+  "regiment",
+  "pretty"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   17
+  ],
+  [
+   17,
+   92
+  ]
+ ],
+ "center": [
+  17,
+  92
+ ],
+ "quote": " “A whale with the strength of a cavalry regiment would be a pretty whale!”",
+ "contrast": " thought I.",
+ "previous": 0.5559222102165222,
+ "link": 804,
+ "similarity": 0.74,
+ "note": "邻段对照。跨章 804，共词 thought。",
+ "ask": "结合「whale」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语是作者对鲸鱼力量的夸张想象，将鲸鱼比作拥有整支骑兵旅力量的生物，凸显其超凡体能。此比喻与前文“Hum!”的内心独白形成呼应，强化了作者对自然奇观的惊叹。但原文未说明“骑兵旅”具体指多少人，也未解释“pretty whale”是否含褒义或讽刺，读者无法判断作者对鲸鱼力量是敬畏还是调侃。",
+ "anchor": "“A whale with the strength of a cavalry regiment would be a pretty wha",
+ "offset": 18,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 138,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "骑兵旅"
+ ]
+}

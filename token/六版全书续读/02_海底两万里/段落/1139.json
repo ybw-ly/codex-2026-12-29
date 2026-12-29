@@ -1,0 +1,56 @@
+{
+ "id": 1139,
+ "text": "I told my companions what had passed. They were as much astonished as I, and equally at a loss how to account for it.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "34",
+   117
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "equally",
+  "loss",
+  "account",
+  "astonished"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   117
+  ]
+ ],
+ "center": [
+  37,
+  117
+ ],
+ "quote": " They were as much astonished as I, and equally at a loss how to account for it.",
+ "contrast": "I told my companions what had passed.",
+ "previous": 0.40309974551200867,
+ "link": 1615,
+ "similarity": 0.7355,
+ "note": "邻段对照。跨章 1615，共词 companions。",
+ "ask": "结合「equally」，转变之前的必要条件是什么？",
+ "interpretation": "他们与我一样震惊，且同样无法解释所发生之事。此句强调双方情绪与认知状态的对称性：震惊程度相同，解释能力亦无差别。这种并列结构凸显事件的突兀性与共同困惑。但原文未说明他们是否曾目睹事件，或是否共享相同信息，这构成一个未解细节。",
+ "anchor": "They were as much astonished as I, and equally at a loss how to accoun",
+ "offset": 38,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 144,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

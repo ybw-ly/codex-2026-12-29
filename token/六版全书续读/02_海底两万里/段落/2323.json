@@ -1,0 +1,60 @@
+{
+ "id": 2323,
+ "text": "And on the forepart of the platform Captain Nemo unfurled a black flag, similar to the one he had placed at the South Pole. At that moment a shot struck the shell of the Nautilus obliquely, without piercing it; and, rebounding near the captain, was lost in the sea. He shrugged his shoulders; and addressing me, said shortly, “Go down, you and your companions, go down!”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "26",
+   370
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "unfurled",
+  "forepart",
+  "obliquely",
+  "shrugged"
+ ],
+ "spans": [
+  [
+   0,
+   123
+  ],
+  [
+   123,
+   265
+  ],
+  [
+   265,
+   370
+  ]
+ ],
+ "center": [
+  0,
+  123
+ ],
+ "quote": "And on the forepart of the platform Captain Nemo unfurled a black flag, similar to the one he had placed at the South Pole.",
+ "contrast": " At that moment a shot struck the shell of the Nautilus obliquely, without piercing it; and, rebounding near the captain, was lost in the sea.",
+ "previous": 0.7368763089179993,
+ "link": 856,
+ "similarity": 0.7956,
+ "note": "延续上段。跨章 856，共词 nemo, nautilus。",
+ "ask": "结合「unfurled」，答复改变了先前哪项要求？",
+ "interpretation": "船长尼摩在平台前部升起一面黑旗，与他在南极插下的旗帜相同，这一举动具有象征性，暗示其对过往事件的纪念或对某种立场的宣告。黑旗未被击落，且伴随炮击未伤船体，显示其象征意义大于实际军事意图。尼摩随后命令众人下潜，暗示此旗升起后即触发某种行动或危机。但原文未说明该旗帜为何在此刻升起，亦未解释其与炮击之间的因果关系。",
+ "anchor": "And on the forepart of the platform Captain Nemo unfurled a black flag",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 206,
+  "total_tokens": 315,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

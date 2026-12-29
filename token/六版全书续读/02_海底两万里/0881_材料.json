@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 0881",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 19 章 · 881 I wondered if Ca",
+     "e": "I wondered if Captain Nemo, foolishly imprudent, would steer his vessel into that pass where Dumont d’Urville’s two corvettes touched; when, swerving again, and cutting straight through to the west, he steered for the island of Gilboa.",
+     "loc": "第 19 章 · 881 · 先定位原文再独立生成",
+     "n": "作者推测尼莫船长若“愚蠢鲁莽”，可能驶入杜蒙·杜尔维尔两艘护卫舰曾经过的海峡；但实际他转向西行，直奔吉尔boa岛。此句以“我怀疑”引出假设性判断，将“愚蠢鲁莽”作为对船长行为的道德评价，与后文实际航向形成对比。未解决的问题：作者为何用“愚蠢鲁莽”形容船长？是否基于前文暗示的危险？",
+     "role": "原文",
+     "match": "I wondered if Captain Nemo, foolishly imprudent, would steer his vesse",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　愚蠢鲁莽 / 我怀疑 / 愚蠢鲁莽 / 愚蠢鲁莽"
+    },
+    {
+     "t": "第 19 章 · 882 The Nautilus jus",
+     "e": "It was then three in the afternoon. The tide began to recede, being quite full. The Nautilus approached the island, that I still saw, with its remarkable border of screw-pines. He stood off it at about two miles distant. Suddenly a shock overthrew me. The Nautilus just touched a rock, and stayed immovable, laying lightly to port side.",
+     "loc": "第 19 章 · 882 · 先定位原文再独立生成",
+     "n": "“the Nautilus just touched a rock, and stayed immovable, laying lightly”描述潜艇在接近岛屿时意外触礁，但未沉没或剧烈受损，仅轻微搁浅于船体左侧。此句强调动作的突然性与后果的轻微性，暗示潜艇具备良好操控性或结构强度。未说明为何触礁后未继续前行，也未解释“laying lightly”的具体技术含义，是原文未解答的细节。",
+     "role": "原文",
+     "match": "The Nautilus just touched a rock, and stayed immovable, laying lightly",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the Nautilus just touched a rock, and stayed immovable, laying lightly"
+    },
+    {
+     "t": "第 19 章 · 883 When I rose, I p",
+     "e": "When I rose, I perceived Captain Nemo and his lieutenant on the platform. They were examining the situation of the vessel, and exchanging words in their incomprehensible dialect.",
+     "loc": "第 19 章 · 883 · 先定位原文再独立生成",
+     "n": "我起身时，便看见尼莫船长与他的副手站在平台上，正审视船只状况并用听不懂的语言交谈。此句明示“我”起身的动作触发了视觉感知，暗示观察者视角的转换。平台位置与“审视”行为关联，暗示他们正评估船况。未解决的问题：为何“我”刚起身就恰好看到他们？是否暗示某种预设或巧合？",
+     "role": "原文",
+     "match": "When I rose, I perceived Captain Nemo and his lieutenant on the platfo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　审视"
+    },
+    {
+     "t": "第 19 章 · 884 But if she could",
+     "e": "She was situated thus: two miles, on the starboard side, appeared Gilboa, stretching from north to west like an immense arm; toward the south and east some coral showed itself, left by the ebb. We had run aground, and in one of those seas where the tides are middling—a sorry matter for the floating of the Nautilus. However, the vessel had not suffered, for her keel was solidly joined. But if she could neither glide off nor move, she ran the risk of being forever fastened to these rocks, and then Captain Nemo’s submarine vessel would be done for.",
+     "loc": "第 19 章 · 884 · 先定位原文再独立生成",
+     "n": "该句描述潜艇被困于礁石的危险处境：若无法滑行或移动，船体将永久卡在岩石间，导致“鹦鹉螺号”彻底报废。此风险与前文“搁浅”“潮汐平缓”直接关联，潮汐无力推动船只，而船体坚固却无法自救。明示风险后果，但未说明船员是否尝试脱困或是否有外部救援可能，这是原文未解决的具体问题。",
+     "role": "原文",
+     "match": "But if she could neither glide off nor move, she ran the risk of being",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 搁浅 / 潮汐平缓"
+    },
+    {
+     "t": "第 19 章 · 885 I was reflecting",
+     "e": "I was reflecting thus, when the captain, cool and calm, always master of himself, approached me.",
+     "loc": "第 19 章 · 885 · 先定位原文再独立生成",
+     "n": "“我正如此沉思时，船长却冷静从容地走近我”，此句表明叙述者正沉浸于内心思考，而船长的出现打断了这种状态。短语“cool and calm, always master of himself”强调船长情绪稳定、掌控力强，暗示其性格与叙述者当前的沉思形成对比。但原文未说明船长为何在此时出现，也未解释“thus”所指的具体沉思内容，这一因果关系尚待澄清。",
+     "role": "原文",
+     "match": "I was reflecting thus, when the captain, cool and calm, always master ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我正如此沉思时，船长却冷静从容地走近我"
+    },
+    {
+     "t": "第 19 章 · 886 “An accident?”",
+     "e": "“An accident?” I asked.",
+     "loc": "第 19 章 · 886 · 先定位原文再独立生成",
+     "n": "“An accident?” 是一个疑问句，用于质疑某事件是否为意外。说话者通过此句表达对当前情境的疑虑，暗示其认为该事件可能并非偶然，而是另有原因。此短语与上下文中的“我”形成互动，表明“我”正在对他人陈述或观察到的现象提出质疑。但原文未说明“我”质疑的对象或事件的具体性质，因此无法判断“我”是基于何种证据或情绪提出此疑问。",
+     "role": "原文",
+     "match": "“An accident?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 887 “No; an incident",
+     "e": "“No; an incident.”",
+     "loc": "第 19 章 · 887 · 先定位原文再独立生成",
+     "n": "“不；只是一个事件。”此短语为否定回应，强调所指并非重大或异常情况，仅属普通事件。其“no”否定前文可能隐含的严重性或特殊性，“an incident”则限定范围为一般性事件，暗示无实质影响。该表达常用于回避责任或淡化后果，但原文未说明具体事件性质或语境，故无法判断其真实意图或后续影响。",
+     "role": "原文",
+     "match": "“No; an incident.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不；只是一个事件。 / no"
+    },
+    {
+     "t": "第 19 章 · 888 “But an incident",
+     "e": "“But an incident that will oblige you perhaps to become an inhabitant of this land from which you flee?”",
+     "loc": "第 19 章 · 888 · 先定位原文再独立生成",
+     "n": "该短语意指某事件可能迫使对方不得不在此地定居，暗示其逃离的动机将被现实逆转。其中“oblige”表明强制性，“perhaps”暗示不确定性，而“inhabitant”强调身份转变。此句与前文“you flee”形成逻辑对立，凸显矛盾处境。未解决的问题：为何该事件必然导致定居？是否另有隐情或权力结构在操控？",
+     "role": "原文",
+     "match": "“But an incident that will oblige you perhaps to become an inhabitant ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 889 Captain Nemo loo",
+     "e": "Captain Nemo looked at me curiously, and made a negative gesture, as much as to say that nothing would force him to set foot on terra firma again. Then he said:",
+     "loc": "第 19 章 · 889 · 先定位原文再独立生成",
+     "n": "尼莫船长以好奇目光注视说话者，并做出否定手势，明确表达他拒绝踏上陆地的决绝态度。此动作与“nothing would force him to set foot on terra firma again”形成具象化呼应，强化其心理边界。但原文未说明该手势是否为文化惯用语，亦未解释“curiously”是否暗示他内心矛盾，此两点尚待确认。",
+     "role": "原文",
+     "match": "Captain Nemo looked at me curiously, and made a negative gesture, as m",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 890 Aronnax, the Nau",
+     "e": "“Besides, M. Aronnax, the Nautilus is not lost; it will carry you yet into the midst of the marvels of the ocean. Our voyage is only begun, and I do not wish to be deprived so soon of the honor of your company.”",
+     "loc": "第 19 章 · 890 · 先定位原文再独立生成",
+     "n": "阿龙纳斯被安抚，潜艇未沉没，仍能带他深入海洋奇观。此语强调旅程才刚启程，不容中断。作者以“not lost”与“will carry you”形成因果，暗示技术保障与未来探索的确定性。但未说明为何此前遭遇危险，亦未解释“midst of the marvels”具体指哪些奇观，此为原文未解之谜。",
+     "role": "原文",
+     "match": "Aronnax, the Nautilus is not lost; it will carry you yet into the mids",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 891 “However, Captai",
+     "e": "“However, Captain Nemo,” I replied, without noticing the ironical turn of his phrase, “the Nautilus ran aground in open sea. Now the tides are not strong in the Pacific; and if you cannot lighten the Nautilus, I do not see how it will be reinflated.”",
+     "loc": "第 19 章 · 891 · 先定位原文再独立生成",
+     "n": "我回应时未察觉尼莫船长话语中的讽刺意味，表明我虽在反驳，却未意识到对方言辞的潜台词。此句承接前文对潜艇搁浅的讨论，我以客观事实（潮汐弱、无法排水）反驳其可能的轻率判断。但讽刺未被我察觉，暗示我可能过于自信或疏于观察对方情绪，也未解决“为何尼莫仍坚持不放气”的核心矛盾。",
+     "role": "原文",
+     "match": "“However, Captain Nemo,” I replied, without noticing the ironical turn",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何尼莫仍坚持不放气"
+    },
+    {
+     "t": "第 19 章 · 892 “The tides are n",
+     "e": "“The tides are not strong in the Pacific: you are right there, professor; but in Torres Straits, one finds still a difference of a yard and a half between the level of high and low seas. To-day is January 4, and in five days the moon will be full. Now, I shall be very much astonished if that complaisant satellite does not raise these masses of water sufficiently, and render me a service that I should be indebted to her for.”",
+     "loc": "第 19 章 · 892 · 先定位原文再独立生成",
+     "n": "该句明示作者承认太平洋潮汐较弱，但随即转折指出托雷斯海峡仍有显著潮差，暗示地理差异影响潮汐强度。作者以“教授”称呼对方，表明对话场景，其后用“月满五日”预告潮汐峰值，预设月球引力将增强潮差。此逻辑依赖月球引力与潮汐高度的正相关性，但未解释为何托雷斯海峡潮差仍存在而太平洋无，亦未说明“月满”是否必然导致该地潮水升高。",
+     "role": "原文",
+     "match": "“The tides are not strong in the Pacific: you are right there, profess",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　教授 / 月满五日 / 月满"
+    },
+    {
+     "t": "第 19 章 · 893 Having said this",
+     "e": "Having said this Captain Nemo, followed by his lieutenant, re-descended to the interior of the Nautilus. As to the vessel, it moved not, and was immovable, as if the coralline polypi had already walled it up with their indestructible cement.",
+     "loc": "第 19 章 · 893 · 先定位原文再独立生成",
+     "n": "这句话描述了尼莫船长在说完话后，与副手一同重新下潜至鹦鹉螺号内部的动作。该短语强调“说完即行动”的即时性，暗示其话语具有终结性或决断性。与后文“船体静止如被珊瑚封堵”形成对照，暗示其行为与船体状态的关联。未说明尼莫为何“重新下潜”，也未解释其话语内容，是原文未解决的行动动机问题。",
+     "role": "原文",
+     "match": "Having said this Captain Nemo, followed by his lieutenant, re-descende",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　说完即行动 / 船体静止如被珊瑚封堵 / 重新下潜"
+    },
+    {
+     "t": "第 19 章 · 894 said Ned Land, w",
+     "e": "“Well, sir?” said Ned Land, who came up to me after the departure of the captain.",
+     "loc": "第 19 章 · 894 · 先定位原文再独立生成",
+     "n": "该句描述尼德·兰在船长离开后走近说话者，其动作与身份通过从句“who came up to me after the departure of the captain”明确界定。此从句说明时间点（船长离开后）与空间动作（走近说话者），强化了尼德·兰的主动介入。但原文未说明他为何此时开口，也未交代其情绪或意图，这构成一个未解决的具体问题：他为何在此刻发问？",
+     "role": "原文",
+     "match": "said Ned Land, who came up to me after the departure of the captain.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 895 “Well, friend Ne",
+     "e": "“Well, friend Ned, we will wait patiently for the tide on the 9th instant; for it appears that the moon will have the goodness to put it off again.”",
+     "loc": "第 19 章 · 895 · 先定位原文再独立生成",
+     "n": "这句话表明说话者对潮汐推迟持宽容态度，将等待责任推给自然（月亮），并以“耐心等待”暗示对计划延误的接受。短语“on the 9th inst”是“第九日”的缩写，显示事件有明确时间节点。说话者未说明为何月亮“有恩典”推迟潮汐，也未解释为何选择此日期，这暗示原文未解答潮汐预测依据或延误原因。",
+     "role": "原文",
+     "match": "“Well, friend Ned, we will wait patiently for the tide on the 9th inst",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　耐心等待 / 第九日 / 有恩典"
+    },
+    {
+     "t": "第 19 章 · 896 “Really?”",
+     "e": "“Really?”",
+     "loc": "第 19 章 · 896 · 先定位原文再独立生成",
+     "n": "“Really?” 是一个语气词，用于表达惊讶、质疑或不信任，常出现在对话中作为对前文陈述的反应。它暗示说话者对所听内容持保留态度，可能隐含“你确定吗？”或“这可信吗？”的潜台词。该短语本身无实质信息，但通过语境可推断说话者情绪或立场。未解决的问题是：说话者为何在此刻提出质疑？是否有隐藏动机或未明示的背景信息？",
+     "role": "原文",
+     "match": "“Really?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你确定吗？ / 这可信吗？"
+    },
+    {
+     "t": "第 19 章 · 897 “Really.”",
+     "e": "“Really.”",
+     "loc": "第 19 章 · 897 · 先定位原文再独立生成",
+     "n": "“Really.” 是一个简短的口语回应，常用于确认或质疑对方陈述的真实性。它在对话中起到转折或强调作用，暗示说话人对前文内容持保留态度或需要进一步验证。该短语本身无实质信息，但通过语气和语境可传达惊讶、怀疑或反讽。原文未说明其具体语境，因此无法判断其真实意图，也未解释其与前后对话的关系。",
+     "role": "原文",
+     "match": "“Really.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 898 “And this captai",
+     "e": "“And this captain is not going to cast anchor at all, since the tide will suffice?” said Conseil simply.",
+     "loc": "第 19 章 · 898 · 先定位原文再独立生成",
+     "n": "该句明示船长不打算抛锚，理由是潮汐足够。Conseil以简洁语气质疑此决策，暗示他对潮汐是否真能替代锚泊存疑。此处“cast anchor”与“tide will suffice”构成因果关系，但未说明潮汐具体如何保障船只稳定。原文未解决：潮汐在何种条件下可完全替代锚泊？是否涉及船型或海域特性？",
+     "role": "原文",
+     "match": "“And this captain is not going to cast anchor at all, since the tide w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 899 The Canadian loo",
+     "e": "The Canadian looked at Conseil, then shrugged his shoulders.",
+     "loc": "第 19 章 · 899 · 先定位原文再独立生成",
+     "n": "加拿大人瞥了康塞尔一眼，随即耸肩，这一动作暗示他对当前情境无能为力或持保留态度。耸肩常表无奈或拒绝表态，结合他先注视康塞尔，可能意在传递某种未言明的判断或情绪。但原文未说明他为何注视康塞尔，也未解释耸肩的具体动机，读者无法确认其行为是被动反应还是主动表达。",
+     "role": "原文",
+     "match": "The Canadian looked at Conseil, then shrugged his shoulders.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 900 “Sir, you may be",
+     "e": "“Sir, you may believe me when I tell you that this piece of iron will navigate neither on nor under the sea again; it is only fit to be sold for its weight. I think, therefore, that the time has come to part company with Captain Nemo.”",
+     "loc": "第 19 章 · 900 · 先定位原文再独立生成",
+     "n": "该句明示说话者对铁块失去航行能力的断言，强调其已无实用价值，仅具金属重量。此判断直接关联前文铁块受损事件，构成与船长尼莫决裂的依据。但原文未说明铁块为何损毁、是否可修复，亦未交代“分道扬镳”是否为唯一选项，这些细节仍悬而未决。",
+     "role": "原文",
+     "match": "“Sir, you may believe me when I tell you that this piece of iron will ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　分道扬镳"
+    },
+    {
+     "t": "第 19 章 · 901 “Friend Ned, I d",
+     "e": "“Friend Ned, I do not despair of this stout Nautilus, as you do; and in four days we shall know what to hold to on the Pacific tides. Besides, flight might be possible if we were in sight of the English or Provençal coasts; but on the Papuan shores, it is another thing; and it will be time enough to come to that extremity if the Nautilus does not recover itself again, which I look upon as a grave event.”",
+     "loc": "第 19 章 · 901 · 先定位原文再独立生成",
+     "n": "说话者明确表示不与Ned一样对鹦鹉螺号失去信心，强调四天后将知晓其能否在太平洋潮汐中恢复航行。他指出，若靠近英法海岸，逃亡或可行，但帕皮阿门托海岸情况不同，逃亡需视情况而定。此语暗示他对船况仍抱乐观，但承认风险。未解决的问题：为何他如此笃定四天内能判断船况？是否有具体依据？",
+     "role": "原文",
+     "match": "“Friend Ned, I do not despair of this stout Nautilus, as you do; and i",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 902 There is an isla",
+     "e": "“But do they know, at least, how to act circumspectly? There is an island; on that island there are trees; under those trees, terrestrial animals, bearers of cutlets and roast-beef, to which I would willingly give a trial.”",
+     "loc": "第 19 章 · 902 · 先定位原文再独立生成",
+     "n": "该短语通过层层递进的空间结构，构建出一个具象化的场景：先设“岛”为宏观背景，再以“树”为中层意象，最终落点于“树下”这一具体位置。这种空间堆叠强化了“树下”作为行为发生地的特殊性，暗示此处是作者欲“试吃”的场所。但原文未解释为何选择此地，亦未说明“树下”与“熊”或“烤肉”之间是否存在功能性关联，其空间设定是否服务于隐喻或讽刺，尚无明确依据。",
+     "role": "原文",
+     "match": "There is an island; on that island there are trees; under those trees,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　树下 / 树下 / 试吃 / 树下 / 烤肉"
+    },
+    {
+     "t": "第 19 章 · 903 Could not master",
+     "e": "“In this, friend Ned is right,” said Conseil, “and I agree with him. Could not master obtain permission from his friend Captain Nemo to put us on land, if only so as not to lose the habit of treading on the solid parts of our planet?”",
+     "loc": "第 19 章 · 903 · 先定位原文再独立生成",
+     "n": "该短语表达“主教无法从朋友尼莫船长处获得许可让我们登陆”，暗示主教（master）虽有请求，但被尼莫拒绝。此句隐含对尼莫权威的服从，也点出“登陆”是主教渴望的生理或心理需求。尼莫的拒绝可能出于安全或政治考量，但原文未说明其真实原因，也未解释为何“习惯踏实地”成为关键诉求，这构成一个未解的矛盾：为何尼莫如此抗拒人类接触陆地？",
+     "role": "原文",
+     "match": "Could not master obtain permission from his friend Captain Nemo to put",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　主教无法从朋友尼莫船长处获得许可让我们登陆 / 登陆 / 习惯踏实地"
+    },
+    {
+     "t": "第 19 章 · 904 “I can ask him, ",
+     "e": "“I can ask him, but he will refuse.”",
+     "loc": "第 19 章 · 904 · 先定位原文再独立生成",
+     "n": "这句话明示说话者有能力请求某人，但预判对方会拒绝。其中“can ask”体现行动可能性，“will refuse”则表达确定性结果，二者构成矛盾预期：能力存在但结果不可控。该短语暗示说话者已预设对方性格或情境限制，但未说明为何对方必然拒绝，也未解释说话者是否真会采取行动。此矛盾未被解决，留下行为动机与结果的悬而未决。",
+     "role": "原文",
+     "match": "“I can ask him, but he will refuse.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 905 “Will master ris",
+     "e": "“Will master risk it?” asked Conseil. “And we shall know how to rely upon the captain’s amiability.”",
+     "loc": "第 19 章 · 905 · 先定位原文再独立生成",
+     "n": "“Will master risk it?”是 Conseil 对船长是否愿意承担风险的直接询问，体现他对船长决策的谨慎态度。此句与后文“我们才能依赖船长的友善”形成因果关联，暗示风险决策与信任度挂钩。明示的是对船长行为的质疑，但未明示“风险”具体指什么，也未说明船长是否已表态，这是原文未解决的具体问题。",
+     "role": "原文",
+     "match": "“Will master risk it?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们才能依赖船长的友善 / 风险"
+    },
+    {
+     "t": "第 19 章 · 906 To my great surp",
+     "e": "To my great surprise Captain Nemo gave me the permission I asked for, and he gave it very agreeably, without even exacting from me a promise to return to the vessel; but flight across New Guinea might be very perilous, and I should not have counseled Ned Land to attempt it. Better to be a prisoner on board the Nautilus than to fall into the hands of the natives.",
+     "loc": "第 19 章 · 906 · 先定位原文再独立生成",
+     "n": "作者惊讶于尼莫船长竟毫无保留地准许他请求的行动，这表明船长对作者的信任或情绪上有所松动。该短语强调作者预期被拒绝，但实际获得许可，凸显船长行为的出人意料。此许可未附带任何条件，暗示船长可能有意放任作者自由行动。但未说明船长为何如此宽容，也未解释其背后动机，这仍是原文未解之谜。",
+     "role": "原文",
+     "match": "To my great surprise Captain Nemo gave me the permission I asked for, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 907 Conseil and I ro",
+     "e": "At eight o’clock, armed with guns and hatchets, we got off the Nautilus. The sea was pretty calm; a slight breeze blew on land. Conseil and I rowing, we sped along quickly, and Ned steered in the straight passage that the breakers left between them. The boat was well handled, and moved rapidly.",
+     "loc": "第 19 章 · 907 · 先定位原文再独立生成",
+     "n": "Conseil和我划桨，我们快速前进，而Ned负责操控方向，避开浪花形成的狭窄通道。此句明示三人分工明确：划桨者提供动力，舵手保障路径安全，体现团队协作。但原文未说明为何选择此特定航道，亦未解释Ned如何精准判断浪间空隙，这些细节尚待补充。",
+     "role": "原文",
+     "match": "Conseil and I rowing, we sped along quickly, and Ned steered in the st",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 908 Ned Land could n",
+     "e": "Ned Land could not restrain his joy. He was like a prisoner that had escaped from prison, and knew not that it was necessary to reenter it.",
+     "loc": "第 19 章 · 908 · 先定位原文再独立生成",
+     "n": "Ned Land 的喜悦无法抑制，表明他因某种解脱或胜利而情绪高涨。此句明示其情绪状态，与后文“像逃出监狱的囚犯”形成比喻，暗示他误以为自由是永久的。该短语与“必须重新进入监狱”构成对比，凸显其认知偏差。原文未解释他为何如此乐观，也未说明“监狱”象征何物，仅暗示其行为可能带来更大危险。",
+     "role": "原文",
+     "match": "Ned Land could not restrain his joy.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　像逃出监狱的囚犯 / 必须重新进入监狱 / 监狱"
+    },
+    {
+     "t": "第 19 章 · 909 We are going to ",
+     "e": "“Meat! We are going to eat some meat; and what meat!” he replied. “Real game! No, bread, indeed. I do not say that fish is not good; we must not abuse it; but a piece of fresh venison grilled on live coals will agreeably vary our ordinary course.”",
+     "loc": "第 19 章 · 909 · 先定位原文再独立生成",
+     "n": "该句是人物对即将进食的期待性表达，强调“吃肉”这一行为，并紧接着追问“吃什么肉”，凸显其对食物种类的重视。后文“real game”“venison”等词回应了“what meat”，说明他偏好野味而非家禽或鱼类，暗示饮食选择具有仪式感或地域特色。但原文未解释为何此时突然强调“肉”，也未说明“肉”在当时情境中的象征意义或社会背景。",
+     "role": "原文",
+     "match": "We are going to eat some meat; and what meat!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　吃肉 / 吃什么肉 / real game"
+    },
+    {
+     "t": "第 19 章 · 910 “Gourmand!”",
+     "e": "“Gourmand!” said Conseil. “He makes my mouth water.”",
+     "loc": "第 19 章 · 910 · 先定位原文再独立生成",
+     "n": "“Gourmand!”是 Conseil 对眼前食物或人物的直接反应，意指贪吃或食欲旺盛，此处用于表达他因某物而垂涎欲滴。该词凸显了感官刺激与生理欲望的即时性，也暗示场景中存在诱人的食物或美食相关元素。但原文未说明“Gourmand”具体指代何人或何物，也未解释为何 Conseil 会如此反应，这使读者无法判断该词是形容物、人，还是情绪状态。",
+     "role": "原文",
+     "match": "“Gourmand!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 911 “It remains to b",
+     "e": "“It remains to be seen,” I said, “if these forests are full of game, and if the game is not such as will hunt the hunter himself.”",
+     "loc": "第 19 章 · 911 · 先定位原文再独立生成",
+     "n": "“它尚未可知”表明说话者对森林是否富猎物存疑，且隐含猎物可能具有反制猎人的特性。此短语承接前文对环境的评估，暗示风险未知。后半句“game is not such as will hunt the hunter himself”强化不确定性，暗示潜在危险。未解决的问题：为何说话者如此谨慎？是否有具体经验支撑此担忧？",
+     "role": "原文",
+     "match": "“It remains to be seen,” I said, “if these forests are full of game, a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　它尚未可知"
+    },
+    {
+     "t": "第 19 章 · 912 Aronnax,” replie",
+     "e": "“Well said, M. Aronnax,” replied the Canadian, whose teeth seemed sharpened like the edge of a hatchet; “but I will eat tiger—loin of tiger—if there is no other quadruped on this island.”",
+     "loc": "第 19 章 · 912 · 先定位原文再独立生成",
+     "n": "该句描写加拿大人回应阿龙纳斯时的外貌特征，用“牙齿如斧刃”强化其粗犷、野性形象，暗示其饮食偏好与原始生存本能。此比喻与后文“吃老虎肉”的宣言形成视觉与行为上的呼应，凸显角色的强悍。但原文未解释为何“牙齿如斧刃”与“吃老虎”之间存在必然联系，也未说明此比喻是否具象征意义。",
+     "role": "原文",
+     "match": "Aronnax,” replied the Canadian, whose teeth seemed sharpened like the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　牙齿如斧刃 / 吃老虎肉 / 牙齿如斧刃 / 吃老虎"
+    },
+    {
+     "t": "第 19 章 · 913 “Friend Ned is u",
+     "e": "“Friend Ned is uneasy about it,” said Conseil.",
+     "loc": "第 19 章 · 913 · 先定位原文再独立生成",
+     "n": "Conseil转述了Ned对某事的不安，表明Ned对该事持负面情绪或担忧。此句为直接引语，说明Ned的态度被Conseil如实转达，暗示Conseil可能知情或重视Ned的反应。但原文未说明Ned为何不安，也未交代Conseil为何选择此时提及，其背后动机或事件背景尚不明确。",
+     "role": "原文",
+     "match": "“Friend Ned is uneasy about it,” said Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 19 章 · 914 “Whatever it may",
+     "e": "“Whatever it may be,” continued Ned Land, “every animal with four paws without feathers, or with two paws with feathers, will be saluted by my first shot.”",
+     "loc": "第 19 章 · 914 · 先定位原文再独立生成",
+     "n": "“Whatever it may be”表明尼德·兰态度决绝，不区分目标物种，只要符合“四足无羽”或“两足有羽”的生物，他都会开第一枪。此短语强化其狩猎本能与生存优先的逻辑，与后文“四足无羽”形成明确条件判断。但原文未说明他如何判断“四足无羽”是否包含人类或机械伪装体，亦未解释“两足有羽”是否指鸟类或虚构生物，存在分类模糊性。",
+     "role": "原文",
+     "match": "“Whatever it may be,” continued Ned Land, “every animal with four paws",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　四足无羽 / 两足有羽 / 四足无羽 / 四足无羽 / 两足有羽"
+    },
+    {
+     "t": "第 19 章 · 915 Master Land’s im",
+     "e": "“Very well! Master Land’s imprudences are beginning.”",
+     "loc": "第 19 章 · 915 · 先定位原文再独立生成",
+     "n": "该短语表明兰德先生的轻率行为已初现端倪，暗示其先前的鲁莽或失误即将引发更大后果。此判断基于观察者对兰德行为模式的评估，属于明示性推断。短语中的“beginning”强调事件尚处萌芽阶段，但未说明具体行为或后果，因此无法判断其严重性或后续发展。原文未解释“轻率”具体指何，亦未说明观察者立场。",
+     "role": "原文",
+     "match": "Master Land’s imprudences are beginning.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　轻率"
+    },
+    {
+     "t": "第 19 章 · 916 Aronnax,” replie",
+     "e": "“Never fear, M. Aronnax,” replied the Canadian, “I do not want twenty-five minutes to offer you a dish of my sort.”",
+     "loc": "第 19 章 · 916 · 先定位原文再独立生成",
+     "n": "加拿大人回应阿龙纳斯时，明确表示自己无需二十分钟准备一道菜，暗示其烹饪效率高或自信于厨艺。此语与前文“Never fear”形成安抚语气，但实际转折为时间承诺的压缩，凸显其急切或轻视传统用餐节奏。未解问题：为何他强调“不需二十分钟”，是否暗含对阿龙纳斯的某种挑战或隐喻？",
+     "role": "原文",
+     "match": "Aronnax,” replied the Canadian, “I do not want twenty-five minutes to ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不需二十分钟"
+    },
+    {
+     "t": "第 19 章 · 917 At half-past eig",
+     "e": "At half-past eight the Nautilus’ boat ran softly aground, on a heavy sand, after having happily passed the coral reef that surrounds the island of Gilboa.",
+     "loc": "第 19 章 · 917 · 先定位原文再独立生成",
+     "n": "八点半时，鹦鹉螺号的小艇轻柔搁浅于一片厚沙之上，此前它已顺利绕过吉尔boa岛外的珊瑚礁。此处“ran softly aground”表明搁浅过程无剧烈冲击，暗示沙质松软或艇速可控。与“heavy sand”形成对比，说明沙层虽厚却非坚硬，减轻了搁浅风险。未说明为何选择此时搁浅，亦未交代小艇是否为计划性停靠，此点原文未解。",
+     "role": "原文",
+     "match": "At half-past eight the Nautilus’ boat ran softly aground, on a heavy s",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 920 I WAS MUCH IMPRE",
+     "e": "I WAS MUCH IMPRESSED on touching land. Ned Land tried the soil with his feet, as if to take possession of it. However, it was only two months before that we had become, according to Captain Nemo, “passengers on board the Nautilus,” but, in reality, prisoners of its commander.",
+     "loc": "第 20 章 · 920 · 先定位原文再独立生成",
+     "n": "作者用“我被深深打动”强调登陆时的强烈心理冲击，暗示对自由的渴望与现实的落差。此句与后文“尼德·兰试探土地”形成动作呼应，体现角色对陆地的本能占有欲。但“被打动”是否源于解脱，还是对过往囚禁的反思，原文未明示。该短语与“囚徒”身份的矛盾未被解释，读者无法判断情感来源。",
+     "role": "原文",
+     "match": "I WAS MUCH IMPRESSED on touching land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我被深深打动 / 尼德·兰试探土地 / 被打动 / 囚徒"
+    },
+    {
+     "t": "第 20 章 · 921 They were mimosa",
+     "e": "In a few minutes we were within musket-shot of the coast. The soil was almost entirely madreporical, but certain beds of dried-up torrents strewn with debris of granite showed that this island was of the primary formation. The whole horizon was hidden behind a beautiful curtain of forests. Enormous trees, the trunks of which attained a height of 200 feet, were tied to each other by garlands of bindweed, real natural hammocks, which a light breeze rocked. They were mimosas, ficuses, casuarinæ, teks, hibisci, and palm trees, mingled together in profusion; and under the shelter of their verdant vault grew orchids, leguminous plants, and ferns.",
+     "loc": "第 20 章 · 921 · 先定位原文再独立生成",
+     "n": "该句列举了岛上森林中主要树种，明确指出其多样性与混生状态。这些树种名称均为植物学名，暗示作者对植被分类有知识基础，且“mingled together in profusion”强调自然混生而非人工栽种。但原文未解释为何这些特定树种能在同一生态位共存，也未说明其分布是否受土壤或气候限制，这构成一个未解答的生态学问题。",
+     "role": "原文",
+     "match": "They were mimosas, ficuses, casuarinæ, teks, hibisci, and palm trees, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 922 But without noti",
+     "e": "But without noticing all these beautiful specimens of Papuan flora, the Canadian abandoned the agreeable for the useful. He discovered a cocoa-tree, beat down some of the fruit, broke them, and we drank the milk and ate the nut with a satisfaction that protested against the ordinary food on the Nautilus.",
+     "loc": "第 20 章 · 922 · 先定位原文再独立生成",
+     "n": "该句明示加拿大人未留意巴布亚地区丰富的植物景观，却转而追求实用价值，如发现可可树并采集果实。此行为凸显其功利取向，与“美丽植物”形成对比，暗示自然观赏价值被忽略。未解决的问题：为何他如此轻视自然之美？是否因生存压力或任务驱动？",
+     "role": "原文",
+     "match": "But without noticing all these beautiful specimens of Papuan flora, th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　美丽植物"
+    },
+    {
+     "t": "第 20 章 · 923 said Ned Land.",
+     "e": "“Excellent!” said Ned Land.",
+     "loc": "第 20 章 · 923 · 先定位原文再独立生成",
+     "n": "“said Ned Land.” 明确指出说话者为 Ned Land，表明他刚刚发出评价“Excellent!”，此句结构简洁，仅标注说话人，未提供语境或情绪。该短语与前文的感叹词形成直接因果：Ned Land 的评价是对当前情境的即时反应。但原文未说明他为何称赞，也未交代“Excellent!”的具体对象，因此无法判断其评价的动机或范围。",
+     "role": "原文",
+     "match": "said Ned Land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 924 replied Conseil.",
+     "e": "“Exquisite!” replied Conseil.",
+     "loc": "第 20 章 · 924 · 先定位原文再独立生成",
+     "n": "Conseil 回应了“Exquisite!”，表明他认同或附和前文的评价，动作简洁但语义明确。此短语作为对话结尾，强化了角色间互动的即时性，暗示他可能在回应某人对物品或场景的赞美。未说明他是否主动发言或被动回应，也未揭示对方是谁或评价对象为何物，因此无法判断其情感倾向或语境深度。",
+     "role": "原文",
+     "match": "replied Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 925 “And I do not th",
+     "e": "“And I do not think,” said the Canadian, “that he would object to our introducing a cargo of cocoanuts on board.”",
+     "loc": "第 20 章 · 925 · 先定位原文再独立生成",
+     "n": "加拿大人表示，他不认为对方会反对他们把椰子装上船。此句为直接引语，明确传达说话者对他人态度的判断。短语“that he would object to our”表明说话者预设对方可能有异议，但认为该异议不会发生。此判断依赖于对“他”的认知，但原文未说明“他”是谁或为何如此判断，构成未解决的语义缺口。",
+     "role": "原文",
+     "match": "“And I do not think,” said the Canadian, “that he would object to our ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 926 “I do not think ",
+     "e": "“I do not think he would, but he would not taste them.”",
+     "loc": "第 20 章 · 926 · 先定位原文再独立生成",
+     "n": "该句明示两个否定判断：前者表达主观推测“我认为他不会”，后者为客观陈述“他不会品尝它们”。两者并列，暗示说话人对“他”的行为有双重否定认知，但未说明“他”是否真有品尝意图或能力。猜测：为何“不认为他会”与“不会品尝”并列？是否涉及语用上的语义重叠或语境矛盾？原文未解释“他”为何在主观推测与客观事实间存在张力。",
+     "role": "原文",
+     "match": "“I do not think he would, but he would not taste them.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我认为他不会 / 他不会品尝它们 / 不认为他会 / 不会品尝"
+    },
+    {
+     "t": "第 20 章 · 927 “So much the wor",
+     "e": "“So much the worse for him,” said Conseil.",
+     "loc": "第 20 章 · 927 · 先定位原文再独立生成",
+     "n": "这句话是 Conseil 的直接引语，表达他对某人处境恶化的判断，暗示该人因先前行为或状况将承受更不利后果。短语“So much the worse”是英语习语，意为“情况更糟”，此处用于强化因果关系。Conseil 的语气中性，但语境暗示他认同某种惩罚或不利结果。原文未说明“他”具体指谁，也未解释为何“更糟”，这是未解决的细节。",
+     "role": "原文",
+     "match": "“So much the worse for him,” said Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　情况更糟 / 更糟"
+    },
+    {
+     "t": "第 20 章 · 928 “And so much the",
+     "e": "“And so much the better for us,” replied Ned Land. “There will be more for us.”",
+     "loc": "第 20 章 · 928 · 先定位原文再独立生成",
+     "n": "Ned Land回应时强调“对我们而言更佳”，表明他视当前状况为有利，暗示资源或机会增加。此语句承接前文可能的牺牲或风险，将负面转化为积极，体现其务实态度。他未说明“更好”具体指何，仅以“更多”作补充，暗示物质收益。原文未解释“更好”如何实现，亦未说明其是否真正受益。",
+     "role": "原文",
+     "match": "“And so much the better for us,” replied Ned Land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　对我们而言更佳 / 更好 / 更多 / 更好"
+    },
+    {
+     "t": "第 20 章 · 929 “Cocoanuts are g",
+     "e": "“One word only, Master Land,” I said to the harpooner, who was beginning to ravage another cocoanut-tree. “Cocoanuts are good things, but before filling the canoe with them, it would be wise to reconnoiter and see if the island does not produce some substance not less useful. Fresh vegetables would be welcome on board the Nautilus.”",
+     "loc": "第 20 章 · 929 · 先定位原文再独立生成",
+     "n": "说话者提醒捕鲸手，椰子虽好，但不应只顾收集，应先侦察岛屿是否有更实用之物。此语暗示资源利用需优先级判断，非单纯采集。与后文“新鲜蔬菜”形成对比，凸显实用价值的多元性。未解决的问题：为何说话者未提及当前已知资源，是否隐含对现有物资的不满？",
+     "role": "原文",
+     "match": "“Cocoanuts are good things, but before filling the canoe with them, it",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　新鲜蔬菜"
+    },
+    {
+     "t": "第 20 章 · 930 “Master is right",
+     "e": "“Master is right,” replied Conseil; “and I propose to reserve three places in our vessel: one for fruits, the other for vegetables, and the third for the venison, of which I have not yet seen the smallest specimen.”",
+     "loc": "第 20 章 · 930 · 先定位原文再独立生成",
+     "n": "Conseil认同主事者判断，并主动规划船舱用途，明确划分三处空间分别存放水果、蔬菜与鹿肉，体现其务实与前瞻性。此提议与前文主事者之判断直接呼应，显示团队协作。但原文未说明为何鹿肉需单独预留，亦未交代鹿肉来源或是否确有其物，此点尚待澄清。",
+     "role": "原文",
+     "match": "“Master is right,” replied Conseil; “and I propose to reserve three pl",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 931 “Conseil, we mus",
+     "e": "“Conseil, we must not despair,” said the Canadian.",
+     "loc": "第 20 章 · 931 · 先定位原文再独立生成",
+     "n": "该句是加拿大人对Conseil的直接对话，明示其在劝慰对方不要失去希望，语气坚定但带劝诫意味。短语“we must not despair”构成核心主张，与“said the Canadian”共同表明说话者身份及立场。此句未解释为何劝慰、面对何种困境，也未说明Conseil的反应，故原文未解决“为何此时劝慰”这一具体情境问题。",
+     "role": "原文",
+     "match": "“Conseil, we must not despair,” said the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何此时劝慰"
+    },
+    {
+     "t": "第 20 章 · 932 Although the isl",
+     "e": "“Let us continue,” I returned, “and lie in wait. Although the island seems uninhabited, it might still contain some individuals that would be less hard than we on the nature of game.”",
+     "loc": "第 20 章 · 932 · 先定位原文再独立生成",
+     "n": "尽管岛上看似无人居住，仍可能藏有比我们更不执着于狩猎的人。此句为转折结构，强调表面无居民不代表无潜在目标，暗示存在更易接近或合作的对象。该判断基于对“游戏”（狩猎）态度的对比，但未说明如何识别或接触这些人，也未解释为何“更不执着”即构成优势，此为原文未解决之具体问题。",
+     "role": "原文",
+     "match": "Although the island seems uninhabited, it might still contain some ind",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　游戏 / 更不执着"
+    },
+    {
+     "t": "第 20 章 · 933 “Ho!",
+     "e": "“Ho! ho!” said Ned Land, moving his jaws significantly.",
+     "loc": "第 20 章 · 933 · 先定位原文再独立生成",
+     "n": "“Ho!”是尼德·兰发出的拟声词，模拟咳嗽或清嗓，结合“moving his jaws significantly”暗示他正刻意模仿或强调某种声音。该短语在上下文中可能用于表达不耐烦、嘲讽或掩饰情绪，与人物性格或当前情境相关。但原文未说明他为何发出此声，也未解释其对情节发展的具体作用，因此其动机与语境关联仍存疑。",
+     "role": "原文",
+     "match": "“Ho!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 934 “Well, Ned!”",
+     "e": "“Well, Ned!” cried Conseil.",
+     "loc": "第 20 章 · 934 · 先定位原文再独立生成",
+     "n": "“well, ned!”是康塞尔在对话中突然喊出的回应，语气带点惊讶或急切，暗示他正对某事作出即时反应。此短语作为对话的开端，表明说话者情绪上有所触动，可能与前文情节或人物状态有关。但原文未说明他为何如此反应，也未交代“Ned”当前处境，因此无法判断其情绪来源或后续发展。",
+     "role": "原文",
+     "match": "“Well, Ned!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well, ned!"
+    },
+    {
+     "t": "第 20 章 · 935 returned the Can",
+     "e": "“My word!” returned the Canadian, “I begin to understand the charms of anthropophagy.”",
+     "loc": "第 20 章 · 935 · 先定位原文再独立生成",
+     "n": "加拿大人回应道，他开始理解食人行为的魅力。此句表明他从先前的震惊或排斥，转向对食人习俗的某种欣赏或认同，暗示文化冲击后的认知转变。其“charms”一词暗示审美或仪式层面的吸引力，而非单纯生理或道德层面。但原文未说明他为何产生此转变，也未解释“anthropophagy”在此语境中的具体文化象征，其动机仍属未解之谜。",
+     "role": "原文",
+     "match": "returned the Canadian, “I begin to understand the charms of anthropoph",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 936 You, a man-eater",
+     "e": "“Ned! Ned! What are you saying? You, a man-eater? I should not feel safe with you, especially as I share your cabin. I might perhaps wake one day to find myself half-devoured.”",
+     "loc": "第 20 章 · 936 · 先定位原文再独立生成",
+     "n": "“你，一个吃人的家伙？”这一句是说话者对Ned的强烈质疑，通过反问语气表达震惊与不信任。短语“a man-eater”直接指控Ned有食人倾向，与后文“我可能某天醒来发现自己被半吃掉”形成因果关联，暗示恐惧源于此指控。明示的是指控与共处风险，但未解决的问题是：为何说话者仅凭此指控就认定Ned有食人行为？是否另有证据？",
+     "role": "原文",
+     "match": "You, a man-eater?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你，一个吃人的家伙？ / 我可能某天醒来发现自己被半吃掉"
+    },
+    {
+     "t": "第 20 章 · 937 “Friend Conseil,",
+     "e": "“Friend Conseil, I like you much, but not enough to eat you unnecessarily.”",
+     "loc": "第 20 章 · 937 · 先定位原文再独立生成",
+     "n": "该句明示说话者对Conseil有好感，但程度不足以采取极端行为（如“吃掉”）。此表达通过“not enough to...”结构，强调情感边界，暗示理性克制。短语“eat you unnecessarily”属夸张修辞，非字面威胁，而是强化语气。未解决的问题：为何“吃掉”被选作极端行为？是否隐喻某种社会或心理机制？",
+     "role": "原文",
+     "match": "“Friend Conseil, I like you much, but not enough to eat you unnecessar",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　吃掉 / not enough to... / 吃掉"
+    },
+    {
+     "t": "第 20 章 · 938 “I would not tru",
+     "e": "“I would not trust you,” replied Conseil. “But enough. We must absolutely bring down some game to satisfy this cannibal, or else, one of these fine mornings, master will find only pieces of his servant to serve him.”",
+     "loc": "第 20 章 · 938 · 先定位原文再独立生成",
+     "n": "Conseil明确表达对某人的不信任，这是他对当前情境的直接反应。该句作为对话的起始，与后文“我们必须捕获猎物”的紧迫性形成张力，暗示信任缺失可能影响团队协作。明示的是Conseil的立场，猜测的是他为何不信任对方——是否因过往经历或当前行为？原文未解释其不信任的具体原因。",
+     "role": "原文",
+     "match": "“I would not trust you,” replied Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们必须捕获猎物"
+    },
+    {
+     "t": "第 20 章 · 939 While we were ta",
+     "e": "While we were talking thus, we were penetrating the somber arches of the forest, and for two hours we surveyed it in all directions.",
+     "loc": "第 20 章 · 939 · 先定位原文再独立生成",
+     "n": "此句明示“边交谈边穿行于森林阴暗的拱形树冠下”，“penetrating”暗示主动推进，“somber arches”强调林间光影与氛围。短语“while we were talking thus”表明交谈与行进同步，暗示行动与对话交织。未解决的问题：为何“thus”修饰谈话方式？是否暗示谈话内容与行进方向相关？",
+     "role": "原文",
+     "match": "While we were talking thus, we were penetrating the somber arches of t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　边交谈边穿行于森林阴暗的拱形树冠下 / while we were talking thus"
+    },
+    {
+     "t": "第 20 章 · 940 I would speak of",
+     "e": "Chance rewarded our search for eatable vegetables, and one of the most useful products of the tropical zones furnished us with precious food that we missed on board. I would speak of the bread-fruit tree, very abundant in the island of Gilboa; and I remarked chiefly the variety destitute of seeds, which bears in Malaya the name of “rima.”",
+     "loc": "第 20 章 · 940 · 先定位原文再独立生成",
+     "n": "作者提及面包树在吉尔伯岛极为丰富，作为热带地区可食用植物的重要资源，其无籽品种在马来地区称“rima”，凸显该树在食物供给上的实用价值。此句承接前文“运气奖励了我们对可食蔬菜的搜寻”，强调面包树是意外收获的关键物种。但原文未说明作者为何选择吉尔伯岛作为例证，也未解释“无籽品种”在食用上的具体优势。",
+     "role": "原文",
+     "match": "I would speak of the bread-fruit tree, very abundant in the island of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　运气奖励了我们对可食蔬菜的搜寻 / 无籽品种"
+    },
+    {
+     "t": "第 20 章 · 941 Ned Land knew th",
+     "e": "Ned Land knew these fruits well. He had already eaten many during his numerous voyages, and he knew how to prepare the eatable substance. Moreover, the sight of them excited him, and he could contain himself no longer.",
+     "loc": "第 20 章 · 941 · 先定位原文再独立生成",
+     "n": "Ned Land对这些水果非常熟悉，源于他过往多次航行中已多次食用并掌握其处理方法。这一熟悉感不仅体现在技能层面，也激发了他的感官欲望，使他难以自控。该短语为后续行为提供动机基础，暗示其经验积累与即时冲动的关联。但原文未说明他为何在当前情境下突然渴望食用，也未解释这些水果是否仍可食用或是否已变质。",
+     "role": "原文",
+     "match": "Ned Land knew these fruits well.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 942 “Master,” he sai",
+     "e": "“Master,” he said, “I shall die if I do not taste a little of this bread-fruit pie.”",
+     "loc": "第 20 章 · 942 · 先定位原文再独立生成",
+     "n": "该句明示角色以极端语气表达对某种食物的渴望，将“死亡”与“未品尝”直接挂钩，凸显其主观迫切性。此表述与“bread-fruit pie”形成具象关联，暗示该食物在情境中具有特殊意义。但原文未解释为何此食物如此重要，亦未说明“Master”身份或角色动机，故其行为背后的原因仍属未解之谜。",
+     "role": "原文",
+     "match": "“Master,” he said, “I shall die if I do not taste a little of this bre",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　死亡 / 未品尝"
+    },
+    {
+     "t": "第 20 章 · 943 “Taste it, frien",
+     "e": "“Taste it, friend Ned, taste it as you want. We are here to make experiments—make them.”",
+     "loc": "第 20 章 · 943 · 先定位原文再独立生成",
+     "n": "这句话是实验者对Ned的直接指令，强调自由选择权，同时暗示实验性质。语气中带命令与包容，表明实验者不干涉Ned的体验方式，但目的明确——“我们在此做实验”。此语境下，“taste it as you want”是实验设计的一部分，允许变量控制。未解决的问题：为何实验者如此强调“你愿意怎么尝”，是否暗示味道本身非关键，而体验过程才是实验目标？",
+     "role": "原文",
+     "match": "“Taste it, friend Ned, taste it as you want.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们在此做实验 / 你愿意怎么尝"
+    },
+    {
+     "t": "第 20 章 · 944 “It won’t take l",
+     "e": "“It won’t take long,” said the Canadian.",
+     "loc": "第 20 章 · 944 · 先定位原文再独立生成",
+     "n": "这句话是加拿大人对某事所需时间的判断，明示其认为过程短暂。该短语与“said the Canadian”构成完整陈述，表明说话者身份及态度。其与上下文的联系需依赖后续内容，如对方是否质疑或行动是否果真迅速。原文未解决的问题是：加拿大人所指的“不会太久”具体指什么事件？缺乏上下文，无法判断其语境中的紧迫性或预期结果。",
+     "role": "原文",
+     "match": "“It won’t take long,” said the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不会太久"
+    },
+    {
+     "t": "第 20 章 · 945 During this time",
+     "e": "And provided with a lentil, he lighted a fire of dead wood, that crackled joyously. During this time, Conseil and I chose the best fruits of the artocarpus. Some had not then attained a sufficient degree of maturity, and their thick skin covered a white but rather fibrous pulp. Others, the greater number yellow and gelatinous, waited only to be picked.",
+     "loc": "第 20 章 · 945 · 先定位原文再独立生成",
+     "n": "在点燃干木火堆期间，康塞尔与我挑选了最优质的波罗蜜果实。此时火堆噼啪作响，环境适宜采摘，我们借此机会筛选成熟度最佳的果实。部分果实尚未成熟，果皮厚而果肉纤维质；多数已呈黄色、胶质状，仅待采摘。此段明示采摘行为与火堆点燃同步，暗示环境与时机的关联，但未说明为何火堆点燃与采摘存在此关联，亦未解释“最佳”果实的评判标准。",
+     "role": "原文",
+     "match": "During this time, Conseil and I chose the best fruits of the artocarpu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最佳"
+    },
+    {
+     "t": "第 20 章 · 946 Conseil brought ",
+     "e": "These fruits inclose no kernel. Conseil brought a dozen to Ned Land, who placed them on a coal fire, after having cut them in thick slices, and while doing this repeating:",
+     "loc": "第 20 章 · 946 · 先定位原文再独立生成",
+     "n": "Conseil 带了十二个果实给 Ned Land，后者将其切片后置于煤火上加热，此行为暗示果实可能需通过热处理才能食用或提取其内容物。短语“who placed them on a coal fire”明确描述了操作动作，与“cut them in thick slices”形成工艺连贯性，表明处理步骤有顺序。但原文未说明加热目的或果实是否真的可食用，这一功能性问题尚未解答。",
+     "role": "原文",
+     "match": "Conseil brought a dozen to Ned Land, who placed them on a coal fire, a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 947 “You will see, m",
+     "e": "“You will see, master, how good this bread is. More so when one has been deprived of it so long. It is not even bread,” added he, “but a delicate pastry. You have eaten none, master?”",
+     "loc": "第 20 章 · 947 · 先定位原文再独立生成",
+     "n": "这句话是仆人对主人的直接陈述，旨在通过强调“面包”的美味来引发主人的感官体验，尤其在主人长期缺乏食物的背景下，其效果被放大。仆人用“you will see”制造期待，暗示即将发生的感官冲击，而“how good”则强化主观评价。此语与后文“not even bread, but a delicate pastry”形成对比，暗示其本质被重新定义。未解决的问题：为何仆人特意强调“you will see”，而非直接说“它很好”？",
+     "role": "原文",
+     "match": "“You will see, master, how good this bread is.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　面包 / you will see / not even bread, but a delicate pastry / you will see / 它很好"
+    },
+    {
+     "t": "第 20 章 · 948 “No, Ned.”",
+     "e": "“No, Ned.”",
+     "loc": "第 20 章 · 948 · 先定位原文再独立生成",
+     "n": "“不，内德。”是直接的否定回应，表明说话者拒绝内德的提议或请求，语气简洁而坚定。该短语未提供上下文，无法判断拒绝的具体原因或内德的意图。它与其他细节无明确联系，因无后续内容支撑。未解决的问题是：说话者为何拒绝？内德此前说了什么？该短语是否包含情绪或潜台词？",
+     "role": "原文",
+     "match": "“No, Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不，内德。"
+    },
+    {
+     "t": "第 20 章 · 949 If you do not co",
+     "e": "“Very well, prepare yourself for a juicy thing. If you do not come for more, I am no longer the king of harpooners.”",
+     "loc": "第 20 章 · 949 · 先定位原文再独立生成",
+     "n": "这句话是说话者对听者的警告或挑战，暗示若对方不继续追求更多利益或冒险，说话者将失去其“捕鲸者之王”的地位。此语境中，“king of harpooners”象征权威与主导权，与“come for more”形成条件关系——不行动即丧失地位。明示的是权力转移的条件，但未说明“更多”具体指什么，也未解释为何失去地位即等于失去权力。",
+     "role": "原文",
+     "match": "If you do not come for more, I am no longer the king of harpooners.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　捕鲸者之王 / 更多"
+    },
+    {
+     "t": "第 20 章 · 950 After some minut",
+     "e": "After some minutes, the part of the fruits that was exposed to the fire was completely roasted. The interior looked like a white pastry, a sort of soft crumb, the flavor of which was like that of an artichoke.",
+     "loc": "第 20 章 · 950 · 先定位原文再独立生成",
+     "n": "几分钟后，果实受火部分已完全烤熟，内部呈白色松软质地，风味类似洋蓟。此短语点明时间与受热区域，暗示火候控制精准，使外焦内嫩。但未说明为何仅“部分”受热，亦未解释为何“白色松软”与“洋蓟味”并存，其风味来源尚不明确。",
+     "role": "原文",
+     "match": "After some minutes, the part of the fruits that was exposed to the fir",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　部分 / 白色松软 / 洋蓟味"
+    },
+    {
+     "t": "第 20 章 · 951 It must be confe",
+     "e": "It must be confessed this bread was excellent, and I ate of it with great relish.",
+     "loc": "第 20 章 · 951 · 先定位原文再独立生成",
+     "n": "作者承认面包极佳，自己吃得津津有味，此句为直接陈述，无修饰或隐喻。短语“must be confessed”表明作者虽可能不情愿，但不得不承认事实，暗示主观评价与客观现实的冲突。后半句“ate of it with great relish”强化感官享受，与前半句形成因果呼应。未解决的问题：作者为何“必须承认”？是否因他人评价或情境压力？",
+     "role": "原文",
+     "match": "It must be confessed this bread was excellent, and I ate of it with gr",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　必须承认"
+    },
+    {
+     "t": "第 20 章 · 952 asked the Canadi",
+     "e": "“What time is it now?” asked the Canadian.",
+     "loc": "第 20 章 · 952 · 先定位原文再独立生成",
+     "n": "“asked the Canadian”表明说话者是加拿大人，且他正在发问，动作具有主动性。此短语与前文“what time is it now?”构成完整疑问句，显示提问者身份和行为。明示的是提问者的国籍与动作，未明示的是他为何在此时提问，是否与上下文事件相关，或是否有隐藏动机。该短语未解释提问的背景或目的，仅陈述事实。",
+     "role": "原文",
+     "match": "asked the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what time is it now?"
+    },
+    {
+     "t": "第 20 章 · 953 “Two o’clock at ",
+     "e": "“Two o’clock at least,” replied Conseil.",
+     "loc": "第 20 章 · 953 · 先定位原文再独立生成",
+     "n": "Conseil明确回应“至少两点钟”，表明他判断事件发生时间不早于两点，可能基于观察或计算。此回应与前文时间线索形成关联，暗示行动或现象在该时段后才出现。但原文未说明他为何如此断定，也未交代“至少”是否包含不确定性，这使时间判断的依据存疑。",
+     "role": "原文",
+     "match": "“Two o’clock at least,” replied Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　至少两点钟 / 至少"
+    },
+    {
+     "t": "第 20 章 · 954 sighed Ned Land.",
+     "e": "“How time flies on firm ground!” sighed Ned Land.",
+     "loc": "第 20 章 · 954 · 先定位原文再独立生成",
+     "n": "Ned Land发出叹息，表明他对当前处境的无奈或厌倦。这一动作与前文“时间在坚实地面上飞逝”形成对比，暗示他虽身处稳定环境，内心却感到时光虚度、无趣或被困。叹息是情绪的外显，强化了他对现状的消极态度。但原文未说明他为何叹气，也未交代“坚实地面”是否指物理环境或隐喻状态，这一矛盾尚待解释。",
+     "role": "原文",
+     "match": "sighed Ned Land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　时间在坚实地面上飞逝 / 坚实地面"
+    },
+    {
+     "t": "第 20 章 · 955 “Let us be off,”",
+     "e": "“Let us be off,” replied Conseil.",
+     "loc": "第 20 章 · 955 · 先定位原文再独立生成",
+     "n": "Conseil主动提议启程，表明他已准备好行动，可能预示即将展开新任务。此句为直接引语，显示其果断态度，与前文可能存在的犹豫或拖延形成对比。其回应对象未明示，但语境暗示是针对某人发出的指令或提议。未说明他为何如此迅速决定，也未交代当前环境是否安全或适宜出发，这使读者无法判断其动机是否充分。",
+     "role": "原文",
+     "match": "“Let us be off,” replied Conseil.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 20 章 · 956 We returned thro",
+     "e": "We returned through the forest, and completed our collection by a raid upon the cabbage-palms, that we gathered from the tops of the trees, little beans that I recognized as the “abrou” of the Malays, and yams of a superior quality.",
+     "loc": "第 20 章 · 956 · 先定位原文再独立生成",
+     "n": "“我们返回森林，并通过一次突袭完成采集”表明采集行为具有临时性和主动性，暗示团队在返回途中主动出击，而非被动搜寻。此短语中的“raid”强调行动的突然性和目标明确性，与后文“从树顶采集卷心菜棕榈”形成因果关系，说明采集方式具有战术性。未解决的问题：为何选择“突袭”而非常规采集？是否因资源稀缺或时间紧迫？",
+     "role": "原文",
+     "match": "We returned through the forest, and completed our collection by a raid",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们返回森林，并通过一次突袭完成采集 / 从树顶采集卷心菜棕榈 / 突袭"
+    },
+    {
+     "t": "第 20 章 · 957 We were loaded w",
+     "e": "We were loaded when we reached the boat. But Ned Land did not find his provision sufficient. Fate, however, favored us. Just as we were pushing off, he perceived several trees, from twenty-five to thirty feet high, a species of palm tree. These trees, as valuable as the artocarpus, justly are reckoned among the most useful products of Malaya.",
+     "loc": "第 20 章 · 957 · 先定位原文再独立生成",
+     "n": "抵达小船时我们已满载物资，暗示此前已收集大量补给。此句为明示状态，与后文“Ned Land未觉足够”形成对比，凸显资源分配不均。同时，此句为后续“命运眷顾”埋下伏笔——若无前文满载，后文发现棕榈树便无转折意义。未解决的问题：为何“满载”却仍有人抱怨不足？是否因分配机制或物资类型差异导致？",
+     "role": "原文",
+     "match": "We were loaded when we reached the boat.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Ned Land未觉足够 / 命运眷顾 / 满载"
+    },
+    {
+     "t": "第 20 章 · 958 At last, at five",
+     "e": "At last, at five o’clock in the evening, loaded with our riches, we quitted the shore, and half an hour after we hailed the Nautilus. No one appeared on our arrival. The enormous iron-plated cylinder seemed deserted. The provisions embarked, I descended to my chamber, and after supper slept soundly.",
+     "loc": "第 20 章 · 958 · 先定位原文再独立生成",
+     "n": "“at last, at five o’clock in the evening, loaded with our riches”表明众人终于在黄昏五点完成物资装载，且收获颇丰。此短语强调时间点与成果，暗示此前经历波折或等待。与“we quitted the shore”呼应，显示行动终结与启程。但未说明“riches”具体为何物，亦未解释为何“at last”——原文未明示前因，仅暗示此前有拖延或未遂之尝试。",
+     "role": "原文",
+     "match": "At last, at five o’clock in the evening, loaded with our riches, we qu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　at last, at five o / at last"
+    },
+    {
+     "t": "第 20 章 · 959 The next day, Ja",
+     "e": "The next day, January 6, nothing new on board. Not a sound inside, not a sign of life. The boat rested along the edge, in the same place in which we had left it. We resolved to return to the island. Ned Land hoped to be more fortunate than on the day before with regard to the hunt, and wished to visit another part of the forest.",
+     "loc": "第 20 章 · 959 · 先定位原文再独立生成",
+     "n": "次日一月六日，船上无新变化，内外寂静无声，船体静止于原位。此句明示时间与状态，强调环境停滞，暗示团队未获进展。与后文“决定返岛”形成因果：因无新动向，故转向行动。未解问题：为何船体“静止”却未被风浪或自然力移动？是否暗示某种超自然或机械异常？",
+     "role": "原文",
+     "match": "The next day, January 6, nothing new on board.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　决定返岛 / 静止"
+    },
+    {
+     "t": "第 20 章 · 960 The boat, carrie",
+     "e": "At dawn we set off. The boat, carried on by the waves that flowed to shore, reached the island in a few minutes.",
+     "loc": "第 20 章 · 960 · 先定位原文再独立生成",
+     "n": "船被涌向岸边的波浪推动，几分钟内抵达岛屿。此句明示波浪是推动船只的动力，且行进迅速，暗示水流强劲或航程短。但未说明波浪方向是否与船行方向一致，也未解释为何“涌向岸边”却能将船推至岛屿——若岛屿在岸外，逻辑上需逆流或借力。原文未解决波浪如何同时推动船体并使其抵达岛屿的物理矛盾。",
+     "role": "原文",
+     "match": "The boat, carried on by the waves that flowed to shore, reached the is",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　涌向岸边"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

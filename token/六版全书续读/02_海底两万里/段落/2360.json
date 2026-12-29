@@ -1,0 +1,60 @@
+{
+ "id": 2360,
+ "text": "“In sight of land. I took the reckoning this morning in the fog—twenty miles to the east.”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "8",
+   90
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "reckoning",
+  "east",
+  "sight",
+  "morning"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   90
+  ]
+ ],
+ "center": [
+  18,
+  90
+ ],
+ "quote": " I took the reckoning this morning in the fog—twenty miles to the east.”",
+ "contrast": "“In sight of land.",
+ "previous": 0.4388558268547058,
+ "link": 1327,
+ "similarity": 0.7475,
+ "note": "邻段对照。跨章 1327，共词 east, miles, land。",
+ "ask": "结合「reckoning」，观察者看不到什么？",
+ "interpretation": "“我今天早上在雾中估算过航程——东边二十英里。”此句表明说话者在能见度低的条件下，通过目测或仪器推算出目标陆地方位。雾中估算暗示精度受限，但“二十英里”是明确数据，与“in sight of land”形成空间对照：虽雾中难辨，仍能锁定距离。未解决的问题：为何雾中仍能精确估算？是否依赖仪器？",
+ "anchor": "I took the reckoning this morning in the fog—twenty miles to the east.",
+ "offset": 19,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 139,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我今天早上在雾中估算过航程——东边二十英里。",
+  "二十英里",
+  "in sight of land"
+ ]
+}

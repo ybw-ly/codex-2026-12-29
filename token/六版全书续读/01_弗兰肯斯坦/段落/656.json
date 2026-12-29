@@ -1,0 +1,82 @@
+{
+ "id": 656,
+ "text": "Sweet and beloved Elizabeth! I read and re-read her letter and some softened feelings stole into my heart and dared to whisper paradisiacal dreams of love and joy; but the apple was already eaten, and the angel’s arm bared to drive me from all hope. Yet I would die to make her happy. If the monster executed his threat, death was inevitable; yet, again, I considered whether my marriage would hasten my fate. My destruction might indeed arrive a few months sooner; but if my torturer should suspect that I postponed it influenced by his menaces he would surely find other, and perhaps more dreadful, means of revenge. He had vowed to be with me on my wedding-night, yet he did not consider that threat as binding him to peace in the meantime; for, as if to show me that he was not yet satiated with blood, he had murdered Clerval immediately after the enunciation of his threats. I resolved, therefore, that if my immediate union with my cousin would conduce either to hers or my father’s happiness, my adversary’s designs against my life should not retard it a single hour.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "22",
+   1075
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "threat",
+  "read",
+  "whisper",
+  "eaten"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   249
+  ],
+  [
+   249,
+   284
+  ],
+  [
+   284,
+   409
+  ],
+  [
+   409,
+   618
+  ],
+  [
+   618,
+   863
+  ],
+  [
+   863,
+   880
+  ],
+  [
+   880,
+   1075
+  ]
+ ],
+ "center": [
+  880,
+  1075
+ ],
+ "quote": " I resolved, therefore, that if my immediate union with my cousin would conduce either to hers or my father’s happiness, my adversary’s designs against my life should not retard it a single hour.",
+ "contrast": " I read and re-read her letter and some softened feelings stole into my heart and dared to whisper paradisiacal dreams of love and joy; but the apple was already eaten, and the angel’s arm bared to drive me from all hope.",
+ "previous": 0.8371767997741699,
+ "link": 290,
+ "similarity": 0.8112,
+ "note": "延续上段，线索「but」。跨章 290，共词 read, revenge, peace, happy。",
+ "ask": "结合「threat」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在此处明确表达其决断：若与表亲的婚姻能增进她或父亲的幸福，他愿不因仇敌威胁而推迟婚期。此句承接前文对死亡威胁的权衡，体现其理性权衡利弊的思维。他将婚姻视为可牺牲的工具，以换取他人之乐，同时规避仇敌因延迟而采取更残酷报复的可能。但原文未说明“增进幸福”具体指什么，亦未交代他如何确信仇敌不会因婚姻而改变报复策略。",
+ "anchor": "I resolved, therefore, that if my immediate union with my cousin would",
+ "offset": 881,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 344,
+  "total_tokens": 460,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "增进幸福"
+ ]
+}

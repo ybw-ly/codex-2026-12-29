@@ -1,0 +1,57 @@
+{
+ "id": 1648,
+ "text": "I saw no more of the interior of this Mediterranean than a traveler by express train perceives of the landscape which flies before his eyes; that is to say, the distant horizon, and not the nearer objects which pass like a flash of lightning.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "7",
+   242
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "flash",
+  "traveler",
+  "flies",
+  "landscape"
+ ],
+ "spans": [
+  [
+   0,
+   242
+  ]
+ ],
+ "center": [
+  0,
+  242
+ ],
+ "quote": "I saw no more of the interior of this Mediterranean than a traveler by express train perceives of the landscape which flies before his eyes; that is to say, the distant horizon, and not the nearer objects which pass like a flash of lightning.",
+ "contrast": "",
+ "previous": 0.4452149569988251,
+ "link": 621,
+ "similarity": 0.6326,
+ "note": "邻段对照。跨章 621，共词 horizon。",
+ "ask": "结合「flash」，观察者看不到什么？",
+ "interpretation": "该短语通过类比强调观察者对地中海内部的感知极为有限，如同火车乘客只能瞥见远处地平线，而无法细察近处景物。这种“视觉跳跃”暗示作者仅获得宏观印象，缺乏深入体验。类比强化了“所见之浅”，但未解释为何作者选择此比喻，也未说明“地中海内部”具体指哪些区域或为何“近景”被忽略。",
+ "anchor": "I saw no more of the interior of this Mediterranean than a traveler by",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 163,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "视觉跳跃",
+  "所见之浅",
+  "地中海内部",
+  "近景"
+ ]
+}

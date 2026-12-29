@@ -1,0 +1,119 @@
+{
+ "id": 1998,
+ "text": "It was now eight in the morning. Four hours remained to us before the sun could be observed with advantage. I directed our step toward a vast bay cut in the steep granite shore. There, I can aver that earth and ice were lost to sight by the numbers of sea-mammals covering them, and I involuntarily sought for old Proteus, the mythological shepherd who watched these immense flocks of Neptune. There were more seals than anything else, forming distinct groups, male and female, the father watching over his family, the mother suckling her little ones, some already strong enough to go a few steps. When they wished to change their place, they took little jumps, made by the contraction of their bodies, and helped awkwardly enough by their imperfect fin, which, as with the lamantin, their congener, forms a perfect forearm. I should say that in the water, which is their element—the spine of these creatures is flexible—with smooth and close skin and webbed feet, they swim admirably. In resting on the earth they take the most graceful attitudes. Thus the ancients, observing their soft and expressive looks, which cannot be surpassed by the most beautiful look a woman can give, their clear voluptuous eyes, their charming positions, and the poetry of their manners, metamorphosed them, the male into a triton and the female into a mermaid. I made Conseil notice the considerable development of the lobes of the brain in these interesting cetaceans. No mammal, except man, has such a quantity of cerebral matter; they are also capable of receiving a certain amount of education, are easily domesticated, and I think, with other naturalists, that, if properly taught, they would be of great service as fishing-dogs. The greater part of them slept on the rocks or on the sand. Among these seals, properly so called, which have no external ears (in which they differ from the otter, whose ears are prominent), I noticed several varieties of stenorhynchi about three yards long, with a white coat, bulldog heads, armed with teeth in both jaws, four incisors at the top and four at the bottom, and two large canine teeth in the shape of a “fleur de lis.” Among them glided sea-elephants, a kind of seal, with short flexible trunks. The giants of this species measured twenty feet round, and ten yards and a half in length; but they did not move as we approached.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "21",
+   2360
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "flexible",
+  "properly",
+  "ears",
+  "male"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   107
+  ],
+  [
+   107,
+   177
+  ],
+  [
+   177,
+   393
+  ],
+  [
+   393,
+   597
+  ],
+  [
+   597,
+   824
+  ],
+  [
+   824,
+   985
+  ],
+  [
+   985,
+   1048
+  ],
+  [
+   1048,
+   1293
+  ],
+  [
+   1293,
+   1343
+  ],
+  [
+   1343,
+   1452
+  ],
+  [
+   1452,
+   1697
+  ],
+  [
+   1697,
+   1717
+  ],
+  [
+   1717,
+   1777
+  ],
+  [
+   1777,
+   2022
+  ],
+  [
+   2022,
+   2229
+  ],
+  [
+   2229,
+   2360
+  ]
+ ],
+ "center": [
+  2229,
+  2360
+ ],
+ "quote": " The giants of this species measured twenty feet round, and ten yards and a half in length; but they did not move as we approached.",
+ "contrast": " No mammal, except man, has such a quantity of cerebral matter; they are also capable of receiving a certain amount of education, are easily domesticated, and I think, with other naturalists, that, if properly taught, they would be of great serv",
+ "previous": 0.6018757820129395,
+ "link": 1929,
+ "similarity": 0.8154,
+ "note": "邻段对照，线索「except」。跨章 1929，共词 teeth, dogs, feet, bodies。",
+ "ask": "结合「flexible」，观察者看不到什么？",
+ "interpretation": "该句明示海象体型巨大，周长二十英尺、长十又半码，属客观测量数据。前文提及“海象”为“seal”类，但此句强调其“giants”，暗示其异于普通海豹。作者未解释为何此物种不移动，仅陈述观察事实，属未解细节。同时，未说明“二十英尺周长”是否指体围或身长，存在歧义。",
+ "anchor": "The giants of this species measured twenty feet round, and ten yards a",
+ "offset": 2230,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 626,
+  "total_tokens": 726,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海象",
+  "二十英尺周长"
+ ]
+}

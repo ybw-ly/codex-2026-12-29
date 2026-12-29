@@ -1,0 +1,47 @@
+{
+ "id": 828,
+ "text": "“When shall we be there?”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "21",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“When shall we be there?”",
+ "contrast": "",
+ "previous": 0.3889574408531189,
+ "link": 2357,
+ "similarity": 0.8021,
+ "note": "邻段对照。跨章 2357，向量相近，未命中共词。",
+ "ask": "结合「“When shall we be th」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接引语，表达说话者对抵达某地时间的询问，具有明确的时态（shall）和地点指向（there），暗示对话中存在尚未确定的行程安排。其“shall”体现未来计划的商议语气，而“there”则需结合上下文确认具体位置。原文未说明对话背景或听者回应，故无法判断是否已达成共识或存在拖延。",
+ "anchor": "“When shall we be there?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 113,
+  "total_tokens": 203,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

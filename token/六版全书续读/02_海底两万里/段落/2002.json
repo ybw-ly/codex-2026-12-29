@@ -1,0 +1,51 @@
+{
+ "id": 2002,
+ "text": "“I do not say they are not.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "25",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“I do not say they are not.”",
+ "contrast": "",
+ "previous": 0.4414979815483093,
+ "link": 420,
+ "similarity": 0.6254,
+ "note": "邻段对照。跨章 420，向量相近，未命中共词。",
+ "ask": "结合「“I do not say they a」，观察者看不到什么？",
+ "interpretation": "该短语为否定式委婉表达，表面否认“他们不是”，实则承认“他们可能是”，但未明确肯定。其结构通过双重否定（do not say + are not）制造语义模糊，暗示作者保留立场，避免绝对判断。此句未解决的核心问题：作者究竟是否承认“他们”存在？其态度是中立、保留，还是隐含否定？语义上未明确，需结合上下文判断。",
+ "anchor": "“I do not say they are not.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 116,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们不是",
+  "他们可能是",
+  "他们"
+ ]
+}

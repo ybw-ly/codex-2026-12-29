@@ -1,0 +1,59 @@
+{
+ "id": 1636,
+ "text": "“Here it is,” replied Captain Nemo, showing me a map of the archipelago. “You see I have marked the new islands.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "105",
+   113
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "archipelago",
+  "showing",
+  "marked",
+  "islands"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   113
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "“Here it is,” replied Captain Nemo, showing me a map of the archipelago.",
+ "contrast": " “You see I have marked the new islands.”",
+ "previous": 0.3979548215866089,
+ "link": 1254,
+ "similarity": 0.7414,
+ "note": "邻段对照。跨章 1254，共词 nemo。",
+ "ask": "结合「archipelago」，观察者看不到什么？",
+ "interpretation": "“Here it is”是船长尼摩向观察者展示地图时的直接回应，表明他已完成某项展示或说明。此句明示他正呈现“新岛屿”的位置图，与“archipelago”（群岛）地理概念直接关联。其动作“showing me”暗示信息传递的主动性。未解决的问题：为何他特意强调“新岛屿”，是否隐含战略或科学目的？",
+ "anchor": "“Here it is,” replied Captain Nemo, showing me a map of the archipelag",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 149,
+  "total_tokens": 240,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "新岛屿",
+  "新岛屿"
+ ]
+}

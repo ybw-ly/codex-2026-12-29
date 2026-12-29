@@ -1,0 +1,21 @@
+{
+  "domain": "茶经 · 证据导读",
+  "project": "p18ea7748993b4ed5",
+  "node": "ndd21a35c8882451a",
+  "rev": 4,
+  "trial": "解构室 · 茶经 · 证据导读",
+  "card": "item:d04856e5ad12cfdef43ffe7c05ae82ef",
+  "asset": "made:7912693f8b24e5bd6218bbbd2a28d195",
+  "sha": "ffadfe4f515fe3745be79b49c6a1db46fb06345e5096020e9cff064725c1458d",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

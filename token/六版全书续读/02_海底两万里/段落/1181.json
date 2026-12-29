@@ -1,0 +1,52 @@
+{
+ "id": 1181,
+ "text": "I hesitated before giving it.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "29",
+   29
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "hesitated",
+  "giving"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ]
+ ],
+ "center": [
+  0,
+  29
+ ],
+ "quote": "I hesitated before giving it.",
+ "contrast": "",
+ "previous": 0.5107781291007996,
+ "link": 2334,
+ "similarity": 0.6404,
+ "note": "邻段对照。跨章 2334，共词 hesitated。",
+ "ask": "结合「hesitated」，动机来自自述还是旁观推断？",
+ "interpretation": "“我犹豫了一下才给它”表明说话者在交付某物前经历心理迟疑，暗示该行为非轻率之举。此短语中的“hesitated”是明示动作，“before giving it”点明时间顺序，强调犹豫发生在交付之前。但未说明犹豫原因，也未交代“it”具体指代何物，读者无法判断其情感倾向或情境背景。",
+ "anchor": "I hesitated before giving it.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 114,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我犹豫了一下才给它"
+ ]
+}

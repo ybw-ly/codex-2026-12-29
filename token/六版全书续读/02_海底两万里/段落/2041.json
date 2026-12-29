@@ -1,0 +1,54 @@
+{
+ "id": 2041,
+ "text": "“But where shall we find him?” said Ned Land.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "11",
+   45
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "find",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   45
+  ]
+ ],
+ "center": [
+  30,
+  45
+ ],
+ "quote": " said Ned Land.",
+ "contrast": "“But where shall we find him?”",
+ "previous": 0.44224509596824646,
+ "link": 1616,
+ "similarity": 0.8302,
+ "note": "邻段对照，线索「But」。跨章 1616，共词 land。",
+ "ask": "结合「find」，行动改变了谁的处境？",
+ "interpretation": "said Ned Land 是对角色发言的直接引述标记，表明此句为尼德·兰的台词，体现其在对话中的角色定位。该短语与前文“where shall we find him?”构成完整语句，显示其对当前情境的质疑或困惑。明示其为人物发言，但未说明其情绪或动机，亦未解释“him”所指对象，此为原文未解决的具体问题。",
+ "anchor": "said Ned Land.",
+ "offset": 31,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 115,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

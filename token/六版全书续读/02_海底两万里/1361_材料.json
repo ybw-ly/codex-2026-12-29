@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1361",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 26 章 · 1361 We all three fol",
+     "e": "We all three followed in a few seconds, saved by a miracle, and reached the fisherman’s boat.",
+     "loc": "第 26 章 · 1361 · 先定位原文再独立生成",
+     "n": "三人迅速跟进，靠奇迹脱险，抵达渔夫的船。此句强调“奇迹”是脱险的关键，暗示此前有险情，而“in a few seconds”凸显行动之快。动词“reached”与“saved by a miracle”构成因果：奇迹使他们得以及时抵达。未解问题：奇迹如何发生？是否有人预警或环境突变？",
+     "role": "原文",
+     "match": "We all three followed in a few seconds, saved by a miracle, and reache",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　奇迹"
+    },
+    {
+     "t": "第 26 章 · 1362 Captain Nemo’s f",
+     "e": "Captain Nemo’s first care was to recall the unfortunate man to life again. I did not think he could succeed. I hoped so, for the poor creature’s immersion was not long; but the blow from the shark’s tail might have been his death-blow.",
+     "loc": "第 26 章 · 1362 · 先定位原文再独立生成",
+     "n": "尼莫船长首要任务是救回溺水者，他虽未被期待成功，但因溺水时间短，船长仍抱希望。鲨鱼尾击可能致死，但尼莫优先处理此事，凸显其救人本能。此行为与船长冷酷形象形成对比，暗示其人性未泯。但原文未说明尼莫如何实施救援，亦未交代结果，故其具体手段与成效仍存疑。",
+     "role": "原文",
+     "match": "Captain Nemo’s first care was to recall the unfortunate man to life ag",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 26 章 · 1363 Happily, with th",
+     "e": "Happily, with the captain’s and Conseil’s sharp friction, I saw consciousness return by degrees. He opened his eyes. What was his surprise, his terror even, at seeing four great copper heads leaning over him! And, above all, what must he have thought when Captain Nemo, drawing from the pocket of his dress a bag of pearls, placed it in his hand! This munificent charity from the man of the waters to the poor Cingalese was accepted with a trembling hand. His wondering eyes showed that he knew not to what superhuman beings he owed both fortune and life.",
+     "loc": "第 26 章 · 1363 · 先定位原文再独立生成",
+     "n": "“Happily, with the captain’s and Conseil’s sharp friction”表明作者观察到两人之间紧张互动，但“Happily”暗示这种摩擦并未导致负面后果，反而促成了主角意识恢复。摩擦可能指他们对伤者态度不同，但作者以“Happily”强调其积极结果。未解问题：为何“sharp friction”会“happily”促成恢复？是否摩擦本身有治疗作用？或仅为作者主观评价？",
+     "role": "原文",
+     "match": "Happily, with the captain’s and Conseil’s sharp friction, I saw consci",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　happily"
+    },
+    {
+     "t": "第 26 章 · 1364 At a sign from t",
+     "e": "At a sign from the captain we regained the bank, and following the road already traversed, came in about half an hour to the anchor which held the canoe of the Nautilus to the earth.",
+     "loc": "第 26 章 · 1364 · 先定位原文再独立生成",
+     "n": "我们遵从船长示意返回河岸，沿先前路径行进约半小时，抵达停泊着“鹦鹉螺号”独木舟的锚点。此句明示行动由船长指挥，路径重复利用，暗示熟悉地形。但未说明为何返回河岸，亦未解释独木舟为何锚定于地，其用途或状态仍存疑。",
+     "role": "原文",
+     "match": "At a sign from the captain we regained the bank, and following the roa",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号"
+    },
+    {
+     "t": "第 26 章 · 1365 Once on board, w",
+     "e": "Once on board, we each, with the help of the sailors, got rid of the heavy copper helmets.",
+     "loc": "第 26 章 · 1365 · 先定位原文再独立生成",
+     "n": "登船后，众人在水手协助下卸下沉重的铜盔。此句强调“登船”为动作起点，“在水手协助下”说明卸盔非个人独立完成，“卸下铜盔”是核心行为，暗示装备沉重或需集体协作。未说明为何卸盔、铜盔用途或是否全部卸下，属原文未解细节。",
+     "role": "原文",
+     "match": "Once on board, we each, with the help of the sailors, got rid of the h",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　登船 / 在水手协助下 / 卸下铜盔"
+    },
+    {
+     "t": "第 26 章 · 1366 Captain Nemo’s f",
+     "e": "Captain Nemo’s first word was to the Canadian.",
+     "loc": "第 26 章 · 1366 · 先定位原文再独立生成",
+     "n": "该句明示尼莫船长开口时首先对加拿大人说话，暗示其优先关注或针对性沟通对象。此细节可能关联后续情节中加拿大人角色的重要性，或反映尼莫船长的特定情绪或立场。但原文未说明为何选择此人、是否具象征意义，亦未解释“first word”是否具仪式性或策略性，这些动机尚待补充。",
+     "role": "原文",
+     "match": "Captain Nemo’s first word was to the Canadian.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 26 章 · 1367 “Thank you, Mast",
+     "e": "“Thank you, Master Land,” said he.",
+     "loc": "第 26 章 · 1367 · 先定位原文再独立生成",
+     "n": "该句为角色对“Master Land”表达感谢，属直接引语，明示其对对方的敬意或感激。短语“Thank you”表明感谢行为，“Master Land”为被感谢对象，暗示其身份地位较高。句末“said he”表明说话者为前文提及的“他”，属叙述者转述。未说明感谢原因或“Master Land”具体所为何事，此为原文未解决之问题。",
+     "role": "原文",
+     "match": "“Thank you, Master Land,” said he.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 26 章 · 1368 “It was in reven",
+     "e": "“It was in revenge, captain,” replied Ned Land. “I owed you that.”",
+     "loc": "第 26 章 · 1368 · 先定位原文再独立生成",
+     "n": "这句话是内德·兰德对船长的直接回应，明确表达他行动的动机是“复仇”。他将自身行为归因于对船长的亏欠，暗示此前曾有冲突或恩怨。此语句结构简洁，语气坚定，凸显角色立场。但原文未说明“亏欠”的具体性质或复仇的起因，也未交代船长是否知情或是否接受此解释，留下动机与关系的未解疑问。",
+     "role": "原文",
+     "match": "“It was in revenge, captain,” replied Ned Land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　复仇 / 亏欠"
+    },
+    {
+     "t": "第 26 章 · 1369 A ghastly smile ",
+     "e": "A ghastly smile passed across the captain’s lips, and that was all.",
+     "loc": "第 26 章 · 1369 · 先定位原文再独立生成",
+     "n": "该句描述船长瞬间浮现出一个令人毛骨悚然的微笑，随即消失，暗示其情绪或意图的突变。短语“passed across”强调表情的短暂与非自愿性，“ghastly”暗示恐怖或不祥，“and that was all”强化了动作的终结感，暗示后续无言或沉默。未说明微笑触发原因或其后果，读者无法判断其是否预示危险或心理崩溃。",
+     "role": "原文",
+     "match": "A ghastly smile passed across the captain’s lips, and that was all.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 26 章 · 1370 “To the Nautilus",
+     "e": "“To the Nautilus,” said he.",
+     "loc": "第 26 章 · 1370 · 先定位原文再独立生成",
+     "n": "该句为直接引语，表明说话者正将话题或目标指向“Nautilus”，暗示其具有特殊意义或即将采取相关行动。此短语作为对话的收束，强化了“Nautilus”在当前语境中的核心地位。但原文未说明“他”为何如此称呼，也未解释“Nautilus”是实体、代号或隐喻，其具体所指仍存疑。",
+     "role": "原文",
+     "match": "“To the Nautilus,” said he.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 26 章 · 1371 By the black mar",
+     "e": "The boat flew over the waves. Some minutes after we met the shark’s dead body floating. By the black marking of the extremity of its fins, I recognized the terrible melanopteron of the Indian seas, of the species of shark properly so called. It was more than twenty-five feet long; its enormous mouth occupied one-third of its body. It was an adult, as was known by its six rows of teeth placed in an isosceles triangle in the upper jaw.",
+     "loc": "第 26 章 · 1371 · 先定位原文再独立生成",
+     "n": "作者通过鲨鱼鳍尖端的黑色标记，辨识出其物种，这是基于对特定海洋鲨鱼形态特征的熟悉。该标记是区分“印度海域的黑鳍鲨”的关键视觉线索，与后文描述的体型、口部比例及牙齿排列形成佐证。但原文未说明为何仅凭鳍尖黑斑即可确认物种，也未解释该标记在同类鲨鱼中是否唯一或是否受环境影响。",
+     "role": "原文",
+     "match": "By the black marking of the extremity of its fins, I recognized the te",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　印度海域的黑鳍鲨"
+    },
+    {
+     "t": "第 26 章 · 1372 Conseil looked a",
+     "e": "Conseil looked at it with scientific interest, and I am sure that he placed it, and not without reason, in the cartilaginous class, of the chondropterygian order, with fixed gills, of the selacian family, in the genus of the sharks.",
+     "loc": "第 26 章 · 1372 · 先定位原文再独立生成",
+     "n": "Conseil以科学态度观察该生物，明确将其归类于软骨鱼类中的鲨鱼科属，依据是其固定鳃结构。此归类体现其专业判断，但未说明他如何确认鳃的固定性或是否排除其他软骨鱼。原文未解释他为何如此笃定分类，也未提及该生物是否具鲨鱼典型特征如牙齿或体形。",
+     "role": "原文",
+     "match": "Conseil looked at it with scientific interest, and I am sure that he p",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 26 章 · 1373 While I was cont",
+     "e": "While I was contemplating this inert mass, a dozen of these voracious beasts appeared round the boat, and, without noticing us, threw themselves upon the dead body and fought with one another for the pieces.",
+     "loc": "第 26 章 · 1373 · 先定位原文再独立生成",
+     "n": "作者凝视一具无生命躯体时，十余头贪婪生物突然围拢船只，无视人类存在，争抢尸体残骸。短语“While I was contemplating this inert mass”确立观察者视角与静态场景，与“voracious beasts”形成对比——前者静止无动，后者动态暴食。此句明示作者目睹事件，但未说明生物为何无视人类，亦未解释其“voracious”属性是否与环境或物种特性相关，该问题原文未解答。",
+     "role": "原文",
+     "match": "While I was contemplating this inert mass, a dozen of these voracious ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 26 章 · 1374 At half-past eig",
+     "e": "At half-past eight we were again on board the Nautilus. There I reflected on the incidents which had taken place in our excursion to the Manaar Bank.",
+     "loc": "第 26 章 · 1374 · 先定位原文再独立生成",
+     "n": "八点半我们再次登上鹦鹉螺号，这一句标志着此前前往马纳尔暗沙的探险结束，回归船上生活。时间点“half-past eight”暗示行程紧凑，暗示前段旅程已结束。此句为后续反思事件提供场景基础，连接“on board”与“reflected on incidents”，构成行动与思考的过渡。未解决的问题：为何选择八点半返船？是否与潜航周期或安全规程有关？",
+     "role": "原文",
+     "match": "At half-past eight we were again on board the Nautilus.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　reflected on incidents"
+    },
+    {
+     "t": "第 26 章 · 1375 Two conclusions ",
+     "e": "Two conclusions I must inevitably draw from it—one bearing upon the unparalleled courage of Captain Nemo, the other upon his devotion to a human being, a representative of that race from which he fled beneath the sea. Whatever he might say, this strange man had not yet succeeded in entirely crushing his heart.",
+     "loc": "第 26 章 · 1375 · 先定位原文再独立生成",
+     "n": "从该段落可知，叙述者基于所见所感，必然得出两个结论：其一关乎尼摩船长非凡的勇气，其二关乎他对人类的忠诚，尽管他因逃避人类而潜入海底。短语“Two conclusions I must inevitably draw from it”表明叙述者逻辑推导的必然性，与后文“unparalleled courage”和“devotion”形成因果关联。未解决的问题是：叙述者如何确信尼摩船长“尚未完全摧毁其心”，这是否基于观察或推测？",
+     "role": "原文",
+     "match": "Two conclusions I must inevitably draw from it—one bearing upon the un",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　尚未完全摧毁其心"
+    },
+    {
+     "t": "第 26 章 · 1376 When I made this",
+     "e": "When I made this observation to him, he answered in a slightly moved tone:",
+     "loc": "第 26 章 · 1376 · 先定位原文再独立生成",
+     "n": "作者陈述自己向对方提出观察时，对方以略带感动的语气回应，暗示该观察触动了对方情绪。此短语表明观察行为与情绪反应之间存在因果关联，且“slightly moved”强调情绪强度较轻，非激烈反应。未说明观察内容为何引发感动，亦未解释对方为何如此反应，此为原文未解决之具体问题。",
+     "role": "原文",
+     "match": "When I made this observation to him, he answered in a slightly moved t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 26 章 · 1377 “That Indian, si",
+     "e": "“That Indian, sir, is an inhabitant of an oppressed country; and I am still, and shall be, to my last breath, one of them!”",
+     "loc": "第 26 章 · 1377 · 先定位原文再独立生成",
+     "n": "该句明示说话者将自己与“那个印第安人”并列，强调双方同属“被压迫国家”的居民，构成身份认同的共构。短语“and I am”承接前半句，通过“我亦是”强化立场一致性，暗示政治或道德立场的同步性。但原文未说明“被压迫国家”具体指代何地，亦未解释“我”为何如此认定，此为未解决之具体问题。",
+     "role": "原文",
+     "match": "“That Indian, sir, is an inhabitant of an oppressed country; and I am ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　那个印第安人 / 被压迫国家 / 我亦是 / 被压迫国家"
+    },
+    {
+     "t": "第 27 章 · 1380 IN THE COURSE OF",
+     "e": "IN THE COURSE OF the day of the 29th of January, the island of Ceylon disappeared under the horizon, and the Nautilus, at a speed of twenty miles an hour, slid into the labyrinth of canals which separate the Maldives from the Laccadives. It coasted even the island of Kiltan, a land originally madreporic, discovered by Vasco da Gama in 1499, and one of the nineteen principal islands of the Laccadive Archipelago, situated between 10° and 14° 30’ north latitude, and 69° 50’ 72” east longitude.",
+     "loc": "第 27 章 · 1380 · 先定位原文再独立生成",
+     "n": "该短语表明故事发生在一月二十九日当天，此时锡兰岛（今斯里兰卡）已从地平线消失，暗示潜艇“鹦鹉螺号”正从锡兰以西海域向东南方向航行。此时间点为航行的起始背景，与后文进入马尔代夫与拉克沙群岛之间的运河系统形成空间过渡。未说明为何锡兰岛此时“消失”，仅属地理视角的自然现象，但未解释其对航行路线的决策影响。",
+     "role": "原文",
+     "match": "IN THE COURSE OF the day of the 29th of January, the island of Ceylon ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 消失"
+    },
+    {
+     "t": "第 27 章 · 1381 We had made 16,2",
+     "e": "We had made 16,220 miles, or 7,500 (French) leagues, from our starting-point in the Japanese seas.",
+     "loc": "第 27 章 · 1381 · 先定位原文再独立生成",
+     "n": "该句明示航行距离为16,220英里，等同于7,500法里，起点位于日本海域。法里是历史长度单位，此处用于强调航行的浩大与时代背景。数字对比暗示测量体系差异，但未说明为何用法里而非英里。原文未解释“法里”与现代单位的换算关系，也未说明为何选择此单位记录航程。",
+     "role": "原文",
+     "match": "We had made 16,220 miles, or 7,500 (French) leagues, from our starting",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　法里"
+    },
+    {
+     "t": "第 27 章 · 1382 The next day (30",
+     "e": "The next day (30th of January), when the Nautilus went to the surface of the ocean, there was no land in sight. Its course was N.N.E., in the direction of the Sea of Oman, between Arabia and the Indian Peninsula, which serves as an outlet to the Persian Gulf. It was evidently a block without any possible egress. Where was Captain Nemo taking us to? I could not say. This, however, did not satisfy the Canadian, who that day came to me asking where we were going.",
+     "loc": "第 27 章 · 1382 · 先定位原文再独立生成",
+     "n": "次日一月三十日，鹦鹉螺号浮出海面，此时无陆地在望，航向为东北偏北，正驶向阿曼海，位于阿拉伯半岛与印度半岛之间，此地是波斯湾的出口。该区域无出口，形成地理死胡同。作者明确指出鹦鹉螺号此时处于无路可退的境地，但未说明其目的。加拿大人对此提出质疑，暗示作者对航向的困惑。未解决的问题：为何选择此无出口区域？是否为故意设局？",
+     "role": "原文",
+     "match": "The next day (30th of January), when the Nautilus went to the surface ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1383 “We are going wh",
+     "e": "“We are going where our captain’s fancy takes us, Master Ned.”",
+     "loc": "第 27 章 · 1383 · 先定位原文再独立生成",
+     "n": "这句话表明船长的决定具有随意性，航行方向由其个人喜好主导，而非理性规划。对“Master Ned”使用尊称暗示其身份特殊，可能为贵族或受尊敬者，但被排除在决策之外。此语暗含权力结构：船长拥有最终决策权，而“fancy”一词强调主观性，削弱了责任与秩序感。未解决的问题是：为何船长如此任性？是否有外部压力或内部矛盾未被提及？",
+     "role": "原文",
+     "match": "“We are going where our captain’s fancy takes us, Master Ned.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1384 “The Persian Gul",
+     "e": "“His fancy cannot take us far, then,” said the Canadian. “The Persian Gulf has no outlet; and if we do go in, it will not be long before we are out again.”",
+     "loc": "第 27 章 · 1384 · 先定位原文再独立生成",
+     "n": "该句明示地理事实：波斯湾无出海口，若强行进入，将迅速被逼退。此论断以地理限制支撑战略判断，暗示军事行动易陷入被动。但原文未说明“出”与“入”的具体含义，亦未解释为何“无出海口”必然导致“很快退出”，此因果链条尚存未解之疑。",
+     "role": "原文",
+     "match": "“The Persian Gulf has no outlet; and if we do go in, it will not be lo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无出海口 / 很快退出"
+    },
+    {
+     "t": "第 27 章 · 1385 “Very well, then",
+     "e": "“Very well, then, we will come out again, Master Land; and if after the Persian Gulf the Nautilus would like to visit the Red Sea, the Straits of Bab-el-mandeb are there to give us entrance.”",
+     "loc": "第 27 章 · 1385 · 先定位原文再独立生成",
+     "n": "“Very well, then, we will come out again, Master Land”表明尼摩船长已接受陆地主人的提议，决定重新浮出水面。后半句“if after the Persian Gulf the Nautilus would like to visit the Red Sea”说明航行路线的后续安排，强调红海是潜在目的地。Bab-el-mandeb海峡作为地理通道，被明确指出可通向红海，体现航行的可行性。未解决的问题：为何选择红海而非其他海域？是否有战略或象征意义？",
+     "role": "原文",
+     "match": "“Very well, then, we will come out again, Master Land; and if after th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1386 “I need not tell",
+     "e": "“I need not tell you, sir,” said Ned Land, “that the Red Sea is as much closed as the gulf, as the Isthmus of Suez is not yet cut; and if it was, a boat as mysterious as ours would not risk itself in a canal cut with sluices. And again the Red Sea is not the road to take us back to Europe.”",
+     "loc": "第 27 章 · 1386 · 先定位原文再独立生成",
+     "n": "尼德·兰明确指出红海与苏伊士地峡一样封闭，暗示其无法作为返程通道。他强调即便地峡开通，船只也因水闸风险不敢通行，此为明示的地理判断。该短语承接前文对航线的排除，强化其逻辑链条。未解决的问题是：为何他断言“神秘船只”不会冒险？是否基于对水闸机制的误解？",
+     "role": "原文",
+     "match": "“I need not tell you, sir,” said Ned Land, “that the Red Sea is as muc",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　神秘船只"
+    },
+    {
+     "t": "第 27 章 · 1387 “But I never sai",
+     "e": "“But I never said we were going back to Europe.”",
+     "loc": "第 27 章 · 1387 · 先定位原文再独立生成",
+     "n": "这句话是直接反驳先前可能存在的误解，明确否定“返回欧洲”的说法。说话者强调自己从未提出此计划，暗示此前讨论中可能存在误传或他人曲解。短语中的“never said”具有否定性断言，与“were going back to Europe”构成具体否定对象。未解决的问题是：为何对方会误以为说话者支持或提议返回欧洲？",
+     "role": "原文",
+     "match": "“But I never said we were going back to Europe.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　返回欧洲"
+    },
+    {
+     "t": "第 27 章 · 1388 “What do you sup",
+     "e": "“What do you suppose, then?”",
+     "loc": "第 27 章 · 1388 · 先定位原文再独立生成",
+     "n": "该短语是说话者在提出一个假设性问题，意在引导对方思考或回应某个未明言的情境。它带有轻微的转折意味，“then”暗示前文有铺垫，但未展开。此句未明确说明具体事件，仅设问，需结合上下文推断其指向。未解决的问题是：说话者所指的“then”究竟承接了什么前文？该句是否隐含对听者认知的挑战？",
+     "role": "原文",
+     "match": "“What do you suppose, then?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1389 “I suppose that ",
+     "e": "“I suppose that after visiting the curious coasts of Arabia and Egypt, the Nautilus will go down the Indian Ocean again, perhaps cross the Channel of Mozambique, perhaps off the Mascarenhas, so as to gain the Cape of Good Hope.”",
+     "loc": "第 27 章 · 1389 · 先定位原文再独立生成",
+     "n": "作者推测“鹦鹉螺号”在游览阿拉伯与埃及奇特海岸后，将再次下潜印度洋。此短语为作者主观推断，非确凿事实，其后“或许穿越莫桑比克海峡”等描述皆属推测性路线规划。该句与后文“好望角”目标形成地理逻辑链，暗示航行目的性。未解决的问题：作者为何仅推测“阿拉伯与埃及”，未提及其他已知海岸？",
+     "role": "原文",
+     "match": "“I suppose that after visiting the curious coasts of Arabia and Egypt,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 或许穿越莫桑比克海峡 / 好望角 / 阿拉伯与埃及"
+    },
+    {
+     "t": "第 27 章 · 1390 “And once at the",
+     "e": "“And once at the Cape of Good Hope?” asked the Canadian, with peculiar emphasis.",
+     "loc": "第 27 章 · 1390 · 先定位原文再独立生成",
+     "n": "该短语是加拿大人提出的一个具体疑问，带有特别强调语气，暗示其对“好望角”这一地理节点的特殊关注。此问句承接前文可能涉及的航行或历史事件，意在确认某人是否曾抵达该地。其强调语气表明该地点在对话中具有关键意义，但原文未说明为何如此重要，也未解释该地点与当前讨论主题的直接关联，因此读者无法判断其背后动机或上下文逻辑。",
+     "role": "原文",
+     "match": "“And once at the Cape of Good Hope?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　好望角"
+    },
+    {
+     "t": "第 27 章 · 1391 friend Ned, you ",
+     "e": "“Well, we shall penetrate into that Atlantic which we do not yet know. Ah! friend Ned, you are getting tired of this journey under the sea: you are surfeited with the incessantly varying spectacle of submarine wonders. For my part, I shall be sorry to see the end of a voyage which it is given to so few men to make.”",
+     "loc": "第 27 章 · 1391 · 先定位原文再独立生成",
+     "n": "该句明示Ned对深海旅程已感厌倦，因“incessantly varying spectacle”持续刺激而“surfeited”。作者以“friend Ned”称呼，暗示亲密关系，同时用“for my part”转折，强调自身不舍。此对比凸显作者对未知海洋的执着，与Ned的疲惫形成张力。未解决的问题：为何Ned未表达抗议？作者是否预设读者认同其视角？",
+     "role": "原文",
+     "match": "friend Ned, you are getting tired of this journey under the sea: you a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　for my part"
+    },
+    {
+     "t": "第 27 章 · 1392 For four days, t",
+     "e": "For four days, till the 3d of February, the Nautilus scoured the Sea of Oman, at various speeds and at various depths. It seemed to go at random, as if hesitating as to which road it should follow, but we never passed the Tropic of Cancer.",
+     "loc": "第 27 章 · 1392 · 先定位原文再独立生成",
+     "n": "“for four days, till the 3d of February” 明确指出时间跨度与截止日期，表明“鹦鹉螺号”在二月三日前持续搜寻，期间未突破北纬23.5度的赤道纬度线，暗示其活动范围受某种限制。此短语与“scoured the Sea of Oman”构成动作与地点的结合，说明搜寻行为具有持续性与地理针对性。未解决的问题：为何在特定海域反复搜寻，却始终未越界？是否因导航或任务设定所致？",
+     "role": "原文",
+     "match": "For four days, till the 3d of February, the Nautilus scoured the Sea o",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　for four days, till the 3d of February / 鹦鹉螺号"
+    },
+    {
+     "t": "第 27 章 · 1393 In quitting this",
+     "e": "In quitting this sea we sighted Muscat for an instant, one of the most important towns of the country of Oman. I admired its strange aspect, surrounded by black rocks upon which its white houses and forts stood in relief. I saw the rounded domes of its mosques, the elegant points of its minarets, its fresh and verdant terraces. But it was only a vision! The Nautilus soon sank under the waves of that part of the sea.",
+     "loc": "第 27 章 · 1393 · 先定位原文再独立生成",
+     "n": "离开这片海域时，我们短暂瞥见了阿曼最重要的城镇之一——马斯喀特。作者强调其“短暂”出现，暗示其仅是掠过视野的幻影，与后文“Nautilus很快沉入海下”形成空间与时间上的断裂。此短语点明地理坐标，同时为下文的“幻觉”铺垫，暗示观察者与场景的疏离。未解决的问题：为何作者特意强调“最”重要，而未说明其为何在航行中被“瞥见”而非被详细记录？",
+     "role": "原文",
+     "match": "In quitting this sea we sighted Muscat for an instant, one of the most",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　短暂 / Nautilus很快沉入海下 / 幻觉 / 瞥见"
+    },
+    {
+     "t": "第 27 章 · 1394 We passed along ",
+     "e": "We passed along the Arabian coast of Mahrah and Hadramaut, for a distance of six miles, its undulating line of mountains being occasionally relieved by some ancient ruin. The 5th of February we at last entered the Gulf of Aden, a perfect funnel introduced into the neck of Bab-el-mandeb, through which the Indian waters entered the Red Sea.",
+     "loc": "第 27 章 · 1394 · 先定位原文再独立生成",
+     "n": "作者描述了沿马赫拉与哈德拉毛阿拉伯海岸行进六英里，地形起伏，偶见古迹。此短语明确指出地理路径与距离，暗示行进的连续性与地貌特征。古迹的出现与“undulating line of mountains”形成视觉对照，强化地域历史感。但未说明为何选择此段海岸行进，亦未解释古迹是否具功能性或象征性，其历史价值与当前状态仍存疑。",
+     "role": "原文",
+     "match": "We passed along the Arabian coast of Mahrah and Hadramaut, for a dista",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1395 The 6th of Febru",
+     "e": "The 6th of February, the Nautilus floated in sight of Aden, perched upon a promontory which a narrow isthmus joins to the mainland, a kind of inaccessible Gibraltar, the fortifications of which were rebuilt by the English after taking possession in 1839. I caught a glimpse of the octagon minarets of this town, which was at one time, according to the historian Edrisi, the richest commercial magazine on the coast.",
+     "loc": "第 27 章 · 1395 · 先定位原文再独立生成",
+     "n": "二月六日，鹦鹉螺号浮于阿丁港外，该港踞于狭窄陆桥连接的岬角，形如易守难攻的直布罗陀。此句明示时间、船名与地理位置，强调阿丁“高踞”之态，暗示其战略险要。后文提及英军1839年占领后重建防御，与“perched up”形成地理与历史呼应。未解问题：为何作者特选“perched up”而非“situated”等词？是否隐含对殖民统治的隐喻？",
+     "role": "原文",
+     "match": "The 6th of February, the Nautilus floated in sight of Aden, perched up",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　高踞 / situated"
+    },
+    {
+     "t": "第 27 章 · 1396 I certainly thou",
+     "e": "I certainly thought that Captain Nemo, arrived at this point, would back out again; but I was mistaken, for he did no such thing, much to my surprise.",
+     "loc": "第 27 章 · 1396 · 先定位原文再独立生成",
+     "n": "作者明确表达自己原先确信尼莫船长在当前情境下会退缩，但实际并未如此，令作者惊讶。该短语强调作者主观预期与现实的冲突，凸显尼莫船长行为的不可预测性。未解决的问题是：作者为何如此笃定尼莫会退缩？是否基于此前行为模式或环境压力？",
+     "role": "原文",
+     "match": "I certainly thought that Captain Nemo, arrived at this point, would ba",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1397 The next day, th",
+     "e": "The next day, the 7th of February, we entered the Straits of Bab-el-mandeb, the name of which, in the Arab tongue, means “The gate of tears.”",
+     "loc": "第 27 章 · 1397 · 先定位原文再独立生成",
+     "n": "次日二月七日，我们驶入了曼德海峡，此地阿拉伯语名意为“泪之门”。该短语明确标示事件发生的具体日期与地点，暗示航行进入战略要道。名称“泪之门”可能隐喻其历史冲突或地理险要，但原文未解释其命名缘由或当前政治状态。未解决的问题：为何称“泪之门”，是否与过往战争或贸易相关？",
+     "role": "原文",
+     "match": "The next day, the 7th of February, we entered the Straits of Bab-el-ma",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　泪之门 / 泪之门 / 泪之门"
+    },
+    {
+     "t": "第 27 章 · 1398 And for the Naut",
+     "e": "To twenty miles in breadth, it is only thirty-two in length. And for the Nautilus, starting at full speed, the crossing was scarcely the work of an hour. But I saw nothing, not even the island of Perim, with which the British government has fortified the position of Aden. There were too many English or French steamers of the line of Suez to Bombay, Calcutta to Melbourne, and from Bourbon to the Mauritius, furrowing this narrow passage, for the Nautilus to venture to show itself. So it remained prudently below. At last, about noon, we were in the waters of the Red Sea.",
+     "loc": "第 27 章 · 1398 · 先定位原文再独立生成",
+     "n": "“the crossing was scarcely the work of an hour”表明鹦鹉螺号以全速航行，仅用不到一小时穿越约二十英里宽、三十二英里长的海峡。此短语强调其速度之快，与后文“未见任何岛屿”形成对比——因船速快，却因航道繁忙（英法商船密集）被迫隐匿。明示：速度与规避行为；猜测：为何未见岛屿？原文未解释是否因雾、船速或人为遮蔽。",
+     "role": "原文",
+     "match": "And for the Nautilus, starting at full speed, the crossing was scarcel",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未见任何岛屿"
+    },
+    {
+     "t": "第 27 章 · 1399 I would not even",
+     "e": "I would not even seek to understand the caprice which had decided Captain Nemo upon entering the gulf. But I quite approved of the Nautilus entering it. Its speed was lessened: sometimes it kept on the surface, sometimes it dived to avoid a vessel, and thus I was able to observe the upper and lower parts of this curious sea.",
+     "loc": "第 27 章 · 1399 · 先定位原文再独立生成",
+     "n": "作者明确表示不试图理解尼莫船长进入海湾的任性决定，这表明他接受船长行为的不可预测性，且不追究动机。此态度与后文“我完全赞同鹦鹉螺号进入海湾”形成对比：前者是消极回避，后者是积极认同。未解决的问题是：为何作者对船长的任性行为不追究，却仍能接受并欣赏其行动？这暗示作者可能有未言明的立场或情感倾向。",
+     "role": "原文",
+     "match": "I would not even seek to understand the caprice which had decided Capt",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我完全赞同鹦鹉螺号进入海湾"
+    },
+    {
+     "t": "第 27 章 · 1400 The 8th of Febru",
+     "e": "The 8th of February, from the first dawn of day, Mocha came in sight, now a ruined town, whose walls would fall at a gunshot, yet which shelters here and there some verdant date-trees; once an important city, containing six public markets and twenty-six mosques, and whose walls, defended by fourteen forts, formed a girdle of two miles in circumference.",
+     "loc": "第 27 章 · 1400 · 先定位原文再独立生成",
+     "n": "二月八日清晨，摩卡城首次出现在视野中，这一时间点标志着作者航行的特定阶段，暗示其抵达过程的精确性。此句以“首次出现”强调视觉上的新发现，与后文“已成废墟”形成对比，暗示历史变迁。未说明作者为何选择此日记录，也未解释为何“从第一缕曙光”开始观察，这可能与航海惯例或天气条件有关，但原文未明确。",
+     "role": "原文",
+     "match": "The 8th of February, from the first dawn of day, Mocha came in sight, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　首次出现 / 已成废墟 / 从第一缕曙光"
+    },
+    {
+     "t": "第 27 章 · 1401 The Nautilus the",
+     "e": "The Nautilus then approached the African shore, where the depth of the sea was greater. There, between two waters clear as crystal, through the open panels we were allowed to contemplate the beautiful bushes of brilliant coral, and large blocks of rock clothed with a splendid fur of green algæ and fuci. What an indescribable spectacle, and what variety of sites and landscapes along these sand-banks and volcanic islands which bound the Lybian coast! But where these shrubs appeared in all their beauty was on the eastern coast, which the Nautilus soon gained. It was on the coast of Tehama, for there not only did this display of zoöphytes flourish beneath the level of the sea, but they also formed picturesque interlacings which unfolded themselves about sixty feet above the surface, more capricious but less highly colored than those whose freshness was kept up by the vital power of the waters.",
+     "loc": "第 27 章 · 1401 · 先定位原文再独立生成",
+     "n": "“the Nautilus then approached the African shore, where the depth of the sea was greater”表明潜艇正驶向非洲沿岸，且该区域水深较其他地方更显著。这一地理特征为后文珊瑚与藻类的繁茂提供了必要条件，因深水区更利于海洋生物生长。作者明示潜艇转向非洲海岸，暗示其探索目的。但未解释为何选择此处，亦未说明深度变化如何直接影响生物分布，此为原文未解决之具体问题。",
+     "role": "原文",
+     "match": "The Nautilus then approached the African shore, where the depth of the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1402 What new specime",
+     "e": "What charming hours I passed thus at the window of the saloon! What new specimens of submarine flora and fauna did I admire under the brightness of our electric lantern!",
+     "loc": "第 27 章 · 1402 · 先定位原文再独立生成",
+     "n": "作者在窗边观察水下景象，惊叹于新发现的海洋动植物。短语“what new specimens of submarine flora and fauna”强调视觉发现的丰富性与新鲜感，与“under the brightness of our electric lantern”形成因果：灯光照亮水下世界，使观察成为可能。但原文未说明这些生物是否真实存在，或灯光是否足以还原自然状态，这一技术细节尚存疑问。",
+     "role": "原文",
+     "match": "What new specimens of submarine flora and fauna did I admire under the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what new specimens of submarine flora and fauna"
+    },
+    {
+     "t": "第 27 章 · 1403 They certainly j",
+     "e": "There grew sponges of all shapes, pediculated, foliated, globular, and digital. They certainly justified the names of baskets, cups, distaffs, elk‘s-horns, lion’s-feet, peacock‘s-tails, and Neptune’s-gloves, which have been given to them by the fishermen, greater poets than the savants.",
+     "loc": "第 27 章 · 1403 · 先定位原文再独立生成",
+     "n": "这些海绵形态各异，如篮子、杯子、纺锤、鹿角、狮足等，其外形确实与渔民所赋予的俗名相符，这些名称虽非科学术语，却生动贴切。渔民的命名源于直观观察，而非学术分类，凸显了民间认知对自然形态的敏锐捕捉。但原文未解释为何这些名称在科学语境中未被采纳，也未说明命名者是否曾系统记录过这些形态。",
+     "role": "原文",
+     "match": "They certainly justified the names of baskets, cups, distaffs, elk‘s-h",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1404 Other zoöphytes ",
+     "e": "Other zoöphytes which multiply near the sponges consist principally of medusæ of a most elegant kind. The mollusks were represented by varieties of the calmar (which, according to Orbigny, are peculiar to the Red Sea); and reptiles by the virgata turtle, of the genus of cheloniæ, which furnished a wholesome and delicate food for our table.",
+     "loc": "第 27 章 · 1404 · 先定位原文再独立生成",
+     "n": "该短语指出，靠近海绵繁殖的其他腔肠动物主要由一种优雅的水母构成。这表明作者在观察生物分布时，特别强调水母在海绵附近集中出现的现象，暗示二者可能存在生态关联。但原文未解释为何水母偏爱此地，也未说明是否为共生或竞争关系，这一生态机制仍属未解之谜。",
+     "role": "原文",
+     "match": "Other zoöphytes which multiply near the sponges consist principally of",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1405 The following ar",
+     "e": "As to the fish, they were abundant and often remarkable. The following are those which the nets of the Nautilus brought more frequently on board:",
+     "loc": "第 27 章 · 1405 · 先定位原文再独立生成",
+     "n": "该短语明确指出下文将列举“鹦鹉螺号”渔网常捕获的鱼类。此句为过渡句，承接前文“鱼类丰富且常具特色”的总述，引出具体实例。其“more frequently”暗示捕获频率排序，但未说明是否按数量或种类划分。原文未解释为何仅列“常捕获者”，未排除其他稀有鱼种，亦未说明捕捞方法是否影响种类分布。",
+     "role": "原文",
+     "match": "The following are those which the nets of the Nautilus brought more fr",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 鱼类丰富且常具特色 / 常捕获者"
+    },
+    {
+     "t": "第 27 章 · 1406 Rays of a red-br",
+     "e": "Rays of a red-brick color, with bodies marked with blue spots, and easily recognizable by their double spikes; some superb caranxes, marked with seven transverse bands of jet-black, blue and yellow fins, and gold and silver scales; mullets with yellow heads; gobies, and a thousand other species, common to the ocean which we had just traversed.",
+     "loc": "第 27 章 · 1406 · 先定位原文再独立生成",
+     "n": "该段落明示描述了某种鳐鱼的外观特征：体色为红砖色，身体布满蓝色斑点，且具双刺，便于识别。此短语与其他细节（如七条横纹、金银鳞片等）共同构成对海洋生物多样性的视觉列举，突出其辨识度与色彩对比。未解决的问题：为何仅描述“双刺”而未说明其功能或生态意义？",
+     "role": "原文",
+     "match": "Rays of a red-brick color, with bodies marked with blue spots, and eas",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　双刺"
+    },
+    {
+     "t": "第 27 章 · 1407 The 9th of Febru",
+     "e": "The 9th of February, the Nautilus floated in the broadest part of the Red Sea, which is comprised between Souakin, on the west coast, and Koomfidah, on the east coast, with a diameter of ninety miles.",
+     "loc": "第 27 章 · 1407 · 先定位原文再独立生成",
+     "n": "二月九日，鹦鹉螺号航行于红海最宽处，该区域西起苏阿金，东至库姆菲达，直径约九十里。此句明示时间、船名与地理范围，强调“最宽部分”以突出航行环境的开阔性。未说明为何选择此处，亦未交代该区域的航行目的或潜在风险，属原文未解之点。",
+     "role": "原文",
+     "match": "The 9th of February, the Nautilus floated in the broadest part of the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最宽部分"
+    },
+    {
+     "t": "第 27 章 · 1408 That day at noon",
+     "e": "That day at noon, after the bearings were taken, Captain Nemo mounted the platform, where I happened to be, and I was determined not to let him go down again without at least pressing him regarding his ulterior projects. As soon as he saw me he approached, and graciously offered me a cigar.",
+     "loc": "第 27 章 · 1408 · 先定位原文再独立生成",
+     "n": "当天中午，方位测定完成后，尼莫船长登上平台，此时“我”恰好在场，并决心不让他再次下潜而不追问其隐秘计划。此句明示了时间、事件顺序与人物动作：方位测量是前序动作，登平台是后续行为，暗示船长即将执行某项重要操作。但原文未说明“我”为何在平台，也未解释“登平台”与“下潜”之间的直接关联，这一因果链条尚待澄清。",
+     "role": "原文",
+     "match": "That day at noon, after the bearings were taken, Captain Nemo mounted ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　登平台 / 下潜"
+    },
+    {
+     "t": "第 27 章 · 1409 Have you suffici",
+     "e": "“Well, sir, does this Red Sea please you? Have you sufficiently observed the wonders it covers, its fishes, its zoöphytes, its parterres of sponges, and its forests of coral? Did you catch a glimpse of the towns on its borders?”",
+     "loc": "第 27 章 · 1409 · 先定位原文再独立生成",
+     "n": "该句通过“Have you sufficiently observed”引导读者反思对红海自然奇观的观察是否充分，列举“wonders it covers, its fishes, its”等并列成分，强调视觉与认知层面的缺失。其中“wonders”统摄后文具体物象，构成认知框架，而“fishes”作为生物类目，暗示生态多样性。未解决的问题：作者为何仅列举自然物，未提及人类活动或文化景观？此为明示内容，无猜测成分。",
+     "role": "原文",
+     "match": "Have you sufficiently observed the wonders it covers, its fishes, its ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1410 “Yes, Captain Ne",
+     "e": "“Yes, Captain Nemo,” I replied; “and the Nautilus is wonderfully fitted for such a study. Ah! it is an intelligent boat!”",
+     "loc": "第 27 章 · 1410 · 先定位原文再独立生成",
+     "n": "我回应了尼摩船长，称赞鹦鹉螺号非常适合科学研究，暗示其设计精良、功能完备。此句明示我对船的赞赏，也暗含对尼摩船长能力的认可。但原文未说明“适合研究”的具体配置，如实验室、设备或航行能力，也未解释为何“智能”与“适合研究”直接关联。",
+     "role": "原文",
+     "match": "“Yes, Captain Nemo,” I replied; “and the Nautilus is wonderfully fitte",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　适合研究 / 智能 / 适合研究"
+    },
+    {
+     "t": "第 27 章 · 1411 It fears neither",
+     "e": "“Yes, sir, intelligent and invulnerable. It fears neither the terrible tempests of the Red Sea, nor its currents, nor its sand-banks.”",
+     "loc": "第 27 章 · 1411 · 先定位原文再独立生成",
+     "n": "该句强调“它”对红海的极端自然威胁毫无畏惧，明确列举风暴与洋流作为其无惧对象。短语“neither...nor...”结构强化并列否定，凸显其绝对抗性。但原文未说明“它”为何能免疫这些灾害，也未解释“它”指代何物，仅明示其无惧特性，未揭示其本质或机制。",
+     "role": "原文",
+     "match": "It fears neither the terrible tempests of the Red Sea, nor its current",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　neither...nor..."
+    },
+    {
+     "t": "第 27 章 · 1412 “Certainly,” sai",
+     "e": "“Certainly,” said I, “this sea is quoted as one of the worst, and in the time of the ancients, if I am not mistaken, its reputation was detestable.”",
+     "loc": "第 27 章 · 1412 · 先定位原文再独立生成",
+     "n": "说话者确认该海域被公认恶劣，且古时声誉极差。此句为陈述性回应，强调“被引用”与“古时声誉”两个事实，暗示其危险性有历史依据。但未说明“最差”如何界定，亦未解释为何“古时声誉”与当前认知相关，尚存“评价标准”与“历史延续性”的未解问题。",
+     "role": "原文",
+     "match": "“Certainly,” said I, “this sea is quoted as one of the worst, and in t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被引用 / 古时声誉 / 最差 / 古时声誉 / 评价标准 / 历史延续性"
+    },
+    {
+     "t": "第 27 章 · 1413 The Greek and La",
+     "e": "“Detestable, M. Aronnax. The Greek and Latin historians do not speak favorably of it, and Strabo says it is very dangerous during the Etesian winds, and in the rainy season. The Arabian Edrisi portrays it under the name of the Gulf of Colzoum, and relates that vessels perished there in great numbers on the sand-banks, and that no one would risk sailing in the night. It is, he pretends, a sea subject to fearful hurricanes, strewn with inhospitable islands, and ‘which offers nothing good either on its surface or in its depths.’ Such, too, is the opinion of Arrian, Agatharcides, and Artemidorus.”",
+     "loc": "第 27 章 · 1413 · 先定位原文再独立生成",
+     "n": "希腊与拉丁史学家对这片海域评价负面，斯特拉波明确指出其在季风与雨季时极为危险。此描述与其他史料如伊德里西和阿利安的记载形成互证，皆强调其风暴频发、暗礁密布、航行风险高。但原文未说明为何这些史家未实地考察，亦未解释为何不同文明对同一海域的危险性描述高度一致，这背后是否存在共同的航海经验或文化认知？",
+     "role": "原文",
+     "match": "The Greek and Latin historians do not speak favorably of it, and Strab",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1414 “One may see,” I",
+     "e": "“One may see,” I replied, “that these historians never sailed on board the Nautilus.”",
+     "loc": "第 27 章 · 1414 · 先定位原文再独立生成",
+     "n": "这句话是说话者对历史学家的批评，通过“one may see”这一委婉表达，暗示其结论显而易见。说话者以“never sailed on board the Nautilus”为证据，指出历史学家缺乏亲身体验，从而质疑其叙述的可靠性。该短语连接了观察（可见性）与事实依据（未登船），但未说明“可见性”如何被证实，也未解释为何未登船就足以否定其历史价值——这是原文未解决的逻辑缺口。",
+     "role": "原文",
+     "match": "“One may see,” I replied, “that these historians never sailed on board",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　one may see / 可见性"
+    },
+    {
+     "t": "第 27 章 · 1415 “Just so,” repli",
+     "e": "“Just so,” replied the captain, smiling; “and in that respect moderns are not more advanced than the ancients. It required many ages to find out the mechanical power of steam. Who knows if, in another hundred years, we may not see a second Nautilus? Progress is slow, M. Aronnax.”",
+     "loc": "第 27 章 · 1415 · 先定位原文再独立生成",
+     "n": "“Just so”是船长对阿龙纳斯肯定其观点的回应，他强调“在这一点上”，现代人并不比古人更先进。他以蒸汽机的发明为例，说明科技进步需漫长岁月，暗示未来可能再出现类似“鹦鹉螺号”的奇迹。此短语连接了对历史技术演进的反思与对未来的开放性推测。未解决的问题：船长为何特别强调“在这一点上”，是否隐含对现代科技局限性的批判？",
+     "role": "原文",
+     "match": "“Just so,” replied the captain, smiling; “and in that respect moderns ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　在这一点上 / 鹦鹉螺号 / 在这一点上"
+    },
+    {
+     "t": "第 27 章 · 1416 “It is true,” I ",
+     "e": "“It is true,” I answered; “your boat is at least a century before its time, perhaps an era. What a misfortune that the secret of such an invention should die with its inventor!”",
+     "loc": "第 27 章 · 1416 · 先定位原文再独立生成",
+     "n": "我回应承认对方船只的年代远超其时代，称其至少领先一个世纪，甚至一个时代。此语暗示发明的先进性与历史错位，强调其技术突破性。但未说明为何“领先一个世纪”是客观事实，也未解释“时代”在此处的精确含义。原文未解答该技术为何在当时无法被理解或复制。",
+     "role": "原文",
+     "match": "“It is true,” I answered; “your boat is at least a century before its ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　领先一个世纪 / 时代"
+    },
+    {
+     "t": "第 27 章 · 1417 Captain Nemo did",
+     "e": "Captain Nemo did not reply. After some minutes’ silence he continued:",
+     "loc": "第 27 章 · 1417 · 先定位原文再独立生成",
+     "n": "该句明示尼莫船长未作回应，暗示其沉默可能带有情绪或策略性意图。此沉默与后文“几分钟的静默”形成时间延续，强化其态度的凝重。未回应本身无解释，但与后续话语的转折形成对比，暗示其沉默非偶然。原文未说明沉默原因，亦未揭示其心理状态，此为未解决之具体问题。",
+     "role": "原文",
+     "match": "Captain Nemo did not reply.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　几分钟的静默"
+    },
+    {
+     "t": "第 27 章 · 1418 “You were speaki",
+     "e": "“You were speaking of the opinions of ancient historians upon the dangerous navigation of the Red Sea.”",
+     "loc": "第 27 章 · 1418 · 先定位原文再独立生成",
+     "n": "该句承接前文，明确将话题聚焦于古代史学家对红海航行危险性的看法。短语“you were speaking of”表明对话中对方刚提及此议题，此处为回应或延续讨论。\"opinions of ancient historians\"限定信息来源为历史文献记载，\"upon the dangerous navigation\"点明讨论核心是航行风险。但原文未说明这些意见是否被证实、是否具代表性，亦未指出其对现代航海的影响。",
+     "role": "原文",
+     "match": "“You were speaking of the opinions of ancient historians upon the dang",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　you were speaking of"
+    },
+    {
+     "t": "第 27 章 · 1419 “It is true,” sa",
+     "e": "“It is true,” said I; “but were not their fears exaggerated?”",
+     "loc": "第 27 章 · 1419 · 先定位原文再独立生成",
+     "n": "这句话是叙述者对前文所述恐惧的回应，承认部分事实成立，但质疑其程度是否被放大。其中“It is true”表明他认同某种前提，而“were not their fears exaggerated?”则暗示他怀疑情绪反应过度。两者构成转折，体现其理性反思态度。但原文未说明“恐惧”具体指什么，也未解释为何他如此判断，因此读者无法确认其评价是否客观。",
+     "role": "原文",
+     "match": "“It is true,” said I; “but were not their fears exaggerated?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　恐惧"
+    },
+    {
+     "t": "第 27 章 · 1420 Aronnax,” replie",
+     "e": "“Yes and no, M. Aronnax,” replied Captain Nemo, who seemed to know the Red Sea by heart. “That which is no longer dangerous for a modern vessel, well rigged, strongly built, and master of its own course, thanks to obedient steam, offered all sorts of perils to the ships of the ancients. Picture to yourself those first navigators venturing in ships made of planks sewn with the cords of the palm trees, saturated with the grease of the seadog, and covered with powdered resin! They had not even instruments wherewith to take their bearings, and they went by guess among currents of which they scarcely knew anything. Under such conditions shipwrecks were, and must have been, numerous. But in our time, steamers running between Suez and the South Seas have nothing more to fear from the fury of this gulf, in spite of contrary trade winds. The captain and passengers do not prepare for their departure by offering propitiatory sacrifices; and, on their return, they no longer go ornamented with wreaths and gilt fillets to thank the gods in the neighboring temple.”",
+     "loc": "第 27 章 · 1420 · 先定位原文再独立生成",
+     "n": "尼莫船长以“似乎对红海了如指掌”回应阿龙纳斯，暗示他对这片海域的历史与自然风险有深刻认知。他对比古代航海者所用简陋船只与现代蒸汽船的优越性，强调技术进步消除了昔日的致命威胁。此短语为后文论证提供前提：他对红海的熟悉并非泛泛之谈，而是基于对古代航海困境与现代航海安全的对比。未解问题：尼莫船长为何如此熟悉红海？是否曾亲身经历或研究过其历史？",
+     "role": "原文",
+     "match": "Aronnax,” replied Captain Nemo, who seemed to know the Red Sea by hear",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　似乎对红海了如指掌"
+    },
+    {
+     "t": "第 27 章 · 1421 “I agree with yo",
+     "e": "“I agree with you,” said I; “and steam seems to have killed all gratitude in the hearts of sailors. But, captain, since you seem to have especially studied this sea, can you tell me the origin of its name?”",
+     "loc": "第 27 章 · 1421 · 先定位原文再独立生成",
+     "n": "说话者先认同对方观点，随即转折指出蒸汽动力削弱了水手们的感恩之心，暗示技术进步改变了人与自然的关系。此句承接前文对航海变迁的讨论，将“蒸汽”与“感恩”并置，形成隐喻性批判。但未解释“蒸汽如何杀死感恩”，也未说明“感恩”具体指什么，其因果机制原文未展开。",
+     "role": "原文",
+     "match": "“I agree with you,” said I; “and steam seems to have killed all gratit",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　蒸汽 / 感恩 / 蒸汽如何杀死感恩 / 感恩"
+    },
+    {
+     "t": "第 27 章 · 1422 Would you like t",
+     "e": "“There exist several explanations on the subject, M. Aronnax. Would you like to know the opinion of a chronicler of the fourteenth century?”",
+     "loc": "第 27 章 · 1422 · 先定位原文再独立生成",
+     "n": "该短语是叙述者向阿龙纳斯提出的邀请式提问，暗示存在多个解释，而“十四世纪编年史家”的意见是其中之一，可能用于对比或增添历史维度。此短语与前文“存在若干解释”形成衔接，暗示后续将引入非现代视角。但原文未说明为何选择十四世纪编年史家，也未交代其观点内容，故其选择依据与实际观点仍属未解之谜。",
+     "role": "原文",
+     "match": "Would you like to know the opinion of a chronicler of the fourteenth c",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　十四世纪编年史家 / 存在若干解释"
+    },
+    {
+     "t": "第 27 章 · 1423 “Willingly.”",
+     "e": "“Willingly.”",
+     "loc": "第 27 章 · 1423 · 先定位原文再独立生成",
+     "n": "“Willingly.” 是一个副词，表明行为出自自愿，非被迫。它常用于强调主体主动选择某事，常与责任、牺牲或承诺相关。在上下文中，它可能暗示说话者明知后果仍选择行动，强化其道德或情感立场。但原文未说明该词所修饰的具体行为，也未交代其语境中的动机或后果，因此无法判断其是否带有隐含的代价或矛盾。",
+     "role": "原文",
+     "match": "“Willingly.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1424 “This fanciful w",
+     "e": "“This fanciful writer pretends that its name was given to it after the passage of the Israelites, when Pharaoh perished in the waves which closed at the voice of Moses.”",
+     "loc": "第 27 章 · 1424 · 先定位原文再独立生成",
+     "n": "该句指出某位“幻想性的作者”声称，某物之名是在以色列人渡海、法老被海浪吞没之后才被赋予的。此短语否定该说法的真实性，暗示其为虚构或牵强附会。作者通过“pretends that”明确表达质疑，而“after the passage...”则提供一个具体历史节点。未解决的问题是：为何作者认为该命名时间点不可信？是否有史料支持或反驳？",
+     "role": "原文",
+     "match": "“This fanciful writer pretends that its name was given to it after the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　幻想性的作者 / after the passage..."
+    },
+    {
+     "t": "第 27 章 · 1425 “A poet’s explan",
+     "e": "“A poet’s explanation, Captain Nemo,” I replied; “but I cannot content myself with that. I ask you for your personal opinion.”",
+     "loc": "第 27 章 · 1425 · 先定位原文再独立生成",
+     "n": "我以“诗人般的解释”回应尼莫船长，但明确拒绝接受这种说法，强调要的是他个人的真实看法。此处“cannot content myself with”表明我拒绝满足于表面或文学化的解释，要求更直接、实质性的回应。未解决的问题：我为何认为尼莫船长的解释“诗人化”？是否暗示他情感或动机的模糊性？",
+     "role": "原文",
+     "match": "“A poet’s explanation, Captain Nemo,” I replied; “but I cannot content",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　诗人般的解释 / 诗人化"
+    },
+    {
+     "t": "第 27 章 · 1426 According to my ",
+     "e": "“Here it is, M. Aronnax. According to my idea, we must see in this appellation of the Red Sea a translation of the Hebrew word ‘Edom’; and if the ancients gave it that name, it was on account of the particular color of its waters.”",
+     "loc": "第 27 章 · 1426 · 先定位原文再独立生成",
+     "n": "该句表明说话者提出一种解释：将“红海”这一名称视为对希伯来语“Edom”的翻译。此解释依赖于古代命名者观察到海水的特殊颜色，从而赋予其名称。该短语是作者提出的推论核心，将地名与自然特征直接关联。但原文未说明“Edom”是否确指颜色，亦未提供语言学或历史证据支持此翻译假说，因此其合理性尚存疑问。",
+     "role": "原文",
+     "match": "According to my idea, we must see in this appellation of the Red Sea a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　红海"
+    },
+    {
+     "t": "第 27 章 · 1427 “But up to this ",
+     "e": "“But up to this time I have seen nothing but transparent waves and without any particular color.”",
+     "loc": "第 27 章 · 1427 · 先定位原文再独立生成",
+     "n": "该句明示说话者此前仅观察到无色透明的波浪，未见任何特定色彩。短语“without any particular color”强调视觉体验的单调性，与“transparent waves”共同构成对自然现象的客观描述。但未说明为何“无色”或“透明”是异常现象，亦未解释观察者是否预期出现色彩，此矛盾尚未解决。",
+     "role": "原文",
+     "match": "“But up to this time I have seen nothing but transparent waves and wit",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无色 / 透明"
+    },
+    {
+     "t": "第 27 章 · 1428 I remember seein",
+     "e": "“Very likely; but as we advance to the bottom of the gulf, you will see this singular appearance. I remember seeing the Bay of Tor entirely red, like a sea of blood.”",
+     "loc": "第 27 章 · 1428 · 先定位原文再独立生成",
+     "n": "该句明示作者曾目睹Tor湾全呈红色，如血海，暗示该现象具有视觉冲击力且罕见。此描述与前文“接近海湾底部时将见奇异景象”形成因果呼应，强化了场景的戏剧性。但原文未说明红色成因——是自然现象、人为染色，抑或象征性比喻？此问题尚未解答。",
+     "role": "原文",
+     "match": "I remember seeing the Bay of Tor entirely red, like a sea of blood.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　接近海湾底部时将见奇异景象"
+    },
+    {
+     "t": "第 27 章 · 1429 “And you attribu",
+     "e": "“And you attribute this color to the presence of a microscopic seaweed?”",
+     "loc": "第 27 章 · 1429 · 先定位原文再独立生成",
+     "n": "该句为质询式提问，意在质疑对方将颜色成因归于“微观海藻”的合理性。提问者通过“attribute...to...”结构，强调对方的归因逻辑，暗示该解释可能过于简单或未经验证。短语中的“microscopic seaweed”是具体假设对象，与“color”形成因果关系，但未说明如何检测或验证此关联。原文未解决的问题是：是否有实证支持该归因，或是否排除了其他色素或化学因素？",
+     "role": "原文",
+     "match": "“And you attribute this color to the presence of a microscopic seaweed",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　微观海藻 / attribute...to..."
+    },
+    {
+     "t": "第 27 章 · 1430 “Yes; it is a mu",
+     "e": "“Yes; it is a mucilaginous purple matter, produced by the restless little plants known by the name of trichodesmia, and of which it requires 40,000 to occupy the space of a square 0.04 of an inch. Perhaps we shall meet some when we get to Tor.”",
+     "loc": "第 27 章 · 1430 · 先定位原文再独立生成",
+     "n": "该段落明确指出，一种黏液状紫色物质由名为“trichodesmia”的微小植物产生，其密度极高，需四万株才能覆盖0.04平方英寸空间。此描述强调物质的物理特性与生物来源的关联。未解决的问题是：为何作者称其“restless”（不安分），是否暗示其生长行为具有某种动态或破坏性？此为猜测，原文未明示。",
+     "role": "原文",
+     "match": "“Yes; it is a mucilaginous purple matter, produced by the restless lit",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 27 章 · 1431 “So, Captain Nem",
+     "e": "“So, Captain Nemo, it is not the first time you have overrun the Red Sea on board the Nautilus?”",
+     "loc": "第 27 章 · 1431 · 先定位原文再独立生成",
+     "n": "该句以“so”开头，暗示前文已有相关对话或事实铺垫，此处是对尼摩船长过往行为的直接质询，聚焦“红海”与“鹦鹉螺号”之关联。动词“overrun”明示其行为具有侵入性，但未说明具体性质（军事/探险），也未交代“非首次”的证据来源。此句未解决“为何红海成为其目标”或“前次行动结果如何”等未明示细节。",
+     "role": "原文",
+     "match": "“So, Captain Nemo, it is not the first time you have overrun the Red S",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　so / 红海 / 鹦鹉螺号 / 非首次 / 为何红海成为其目标 / 前次行动结果如何"
+    },
+    {
+     "t": "第 27 章 · 1432 “No, sir.”",
+     "e": "“No, sir.”",
+     "loc": "第 27 章 · 1432 · 先定位原文再独立生成",
+     "n": "“不，先生。”是直接的礼貌拒绝，语气中带敬意但立场坚定。它回应了某种命令或请求，表明说话者拒绝服从或接受，同时维持对对方身份的尊重。此短语常用于正式或权威场景，暗示说话者有明确立场，但未说明拒绝原因。原文未解释为何拒绝，也未交代对方身份或情境，留下“为何拒绝”的未解问题。",
+     "role": "原文",
+     "match": "“No, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不，先生。 / 为何拒绝"
+    },
+    {
+     "t": "第 27 章 · 1433 “As you spoke a ",
+     "e": "“As you spoke a while ago of the passage of the Israelites and of the catastrophe to the Egyptians, I will ask whether you have met with traces under the water of this great historical fact?”",
+     "loc": "第 27 章 · 1433 · 先定位原文再独立生成",
+     "n": "该短语引出对话者对先前提及的“以色列人渡海”与“埃及人遭遇灾难”的历史事件的追问，意在将神话或传说转化为可考的考古证据。其核心是通过“你刚才提到”建立语义衔接，引导对方回应是否发现水下遗迹。此句明示对话背景为历史叙述，但未说明提问者身份或其是否具备考古学立场，亦未解决“水下痕迹”是否真实存在这一关键问题。",
+     "role": "原文",
+     "match": "“As you spoke a while ago of the passage of the Israelites and of the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　以色列人渡海 / 埃及人遭遇灾难 / 你刚才提到 / 水下痕迹"
+    },
+    {
+     "t": "第 27 章 · 1434 “No, sir; and fo",
+     "e": "“No, sir; and for a very good reason.”",
+     "loc": "第 27 章 · 1434 · 先定位原文再独立生成",
+     "n": "这句话是直接回应对方的质疑或要求，语气坚定但礼貌，表明说话者拒绝的同时给出理由。其中“No, sir”体现对对方身份的尊重，而“and for a very good reason”暗示拒绝有充分依据，但未说明具体原因。该短语明示拒绝与理由存在，但未揭示理由内容，留下“何为好理由”的未解问题。",
+     "role": "原文",
+     "match": "“No, sir; and for a very good reason.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　何为好理由"
+    },
+    {
+     "t": "第 27 章 · 1435 “What is it?”",
+     "e": "“What is it?”",
+     "loc": "第 27 章 · 1435 · 先定位原文再独立生成",
+     "n": "“what is it?” 是一个直接询问事物性质或身份的疑问句，常用于初次接触或不确定情境中。它不包含复杂逻辑，仅要求对方说明当前对象是什么。该短语在对话中常作为转折点，引导后续解释或描述。但原文未说明提问者身份、语境或对方反应，无法判断其意图是否真诚或是否带有试探性。",
+     "role": "原文",
+     "match": "“What is it?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　what is it?"
+    },
+    {
+     "t": "第 27 章 · 1436 “It is, that the",
+     "e": "“It is, that the spot where Moses and his people passed is now so blocked up with sand that the camels can barely bathe their legs there. You can well understand that there would not be water enough for my Nautilus.”",
+     "loc": "第 27 章 · 1436 · 先定位原文再独立生成",
+     "n": "该句明示尼摩船长观察到摩西过河处如今被沙丘阻塞，骆驼难于涉水，暗示此地曾有水源。此描述与后文“Nautilus缺水”形成因果关联，说明地理变迁导致资源枯竭。但原文未解释为何沙丘会阻塞该地，亦未说明“Moses and his people”是否确指历史事件，其真实性存疑。",
+     "role": "原文",
+     "match": "“It is, that the spot where Moses and his people passed is now so bloc",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Nautilus缺水"
+    },
+    {
+     "t": "第 27 章 · 1437 “And the spot?”",
+     "e": "“And the spot?” I asked.",
+     "loc": "第 27 章 · 1437 · 先定位原文再独立生成",
+     "n": "“and the spot?” 是一个直接提问句，用于追问前文提及的某个具体位置或关键点。它暗示对话者已知某事，但需确认细节，可能涉及空间坐标、事件发生地或象征性地点。该短语与上下文中的“我”形成互动，显示对话中存在未明说的背景信息。未解决的问题是：前文提及的“spot”究竟指什么？是否为物理位置或隐喻场所？",
+     "role": "原文",
+     "match": "“And the spot?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　and the spot?"
+    },
+    {
+     "t": "第 27 章 · 1438 “The spot is sit",
+     "e": "“The spot is situated a little above the Isthmus of Suez, in the arm which formerly made a deep estuary when the Red Sea extended to the Salt Lakes. Now, whether this passage were miraculous or not, the Israelites, nevertheless, crossed there to reach the Promised Land, and Pharaoh’s army perished precisely on that spot; and I think that excavations made in the middle of the sand would bring to light a large number of arms and instruments of Egyptian origin.”",
+     "loc": "第 27 章 · 1438 · 先定位原文再独立生成",
+     "n": "该段落明确指出“地点位于苏伊士地峡上方不远处，处于曾为红海延伸至盐湖时形成的海湾内”。此地理描述与后文提及的“以色列人渡河”“埃及军覆灭”直接关联，暗示此处为关键渡口。作者推测此处埋藏大量埃及武器，但未说明为何仅此地有遗物，也未解释“奇迹”一词是否指自然现象或人为干预，此问题原文未解答。",
+     "role": "原文",
+     "match": "“The spot is situated a little above the Isthmus of Suez, in the arm w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　地点位于苏伊士地峡上方不远处，处于曾为红海延伸至盐湖时形成的海湾内 / 以色列人渡河 / 埃及军覆灭 / 奇迹"
+    },
+    {
+     "t": "第 27 章 · 1439 “That is evident",
+     "e": "“That is evident,” I replied; “and for the sake of archæologists let us hope that these excavations will be made sooner or later, when new towns are established on the isthmus, after the construction of the Suez Canal; a canal, however, very useless to a vessel like the Nautilus.”",
+     "loc": "第 27 章 · 1439 · 先定位原文再独立生成",
+     "n": "我回应称“这显而易见”，并为考古学家着想，希望未来在苏伊士运河建成后，新城镇在地峡上建立时，能开展挖掘工作。此语暗示考古价值与工程开发存在潜在冲突，因运河虽推动建设，却可能因船只如鹦鹉螺号无法通行而被视作无用。未解决的问题是：为何作者认为运河“无用”，是否仅因船只尺寸？",
+     "role": "原文",
+     "match": "“That is evident,” I replied; “and for the sake of archæologists let u",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这显而易见 / 无用"
+    },
+    {
+     "t": "第 27 章 · 1440 “The ancients we",
+     "e": "“Very likely; but useful to the whole world,” said Captain Nemo. “The ancients well understood the utility of a communication between the Red Sea and the Mediterranean for their commercial affairs; but they did not think of digging a canal direct, and took the Nile as an intermediate. Very probably the canal which united the Nile to the Red Sea was begun by Sesostris, if we may believe tradition. One thing is certain, that in the year 615 before Jesus Christ, Necos undertook the works of an alimentary canal to the waters of the Nile, across the plain of Egypt, looking toward Arabia. It took four days to go up this canal, and it was so wide that two triremes could go abreast. It was carried on by Darius, the son of Hystaspes, and probably finished by Ptolemy II. Strabo saw it navigated; but its decline from the point of departure, near Bubastes, to the Red Sea was so slight that it was only navigable for a few months in the year. This canal answered all commercial purposes to the age of Antoninus, when it was abandoned and blocked up with sand. Restored by order of the Caliph Omar, it was definitively destroyed in 761 or 762 by Caliph Al-Mansor, who wished to prevent the arrival of provisions to Mohammed-ben-Abdallah, who had revolted against him. During the expedition into Egypt, your General Bonaparte discovered traces of the works in the Desert of Suez; and, surprised by the tide, he nearly perished before regaining Hadjaroth, at the very place where Moses had encamped three thousand years before him.”",
+     "loc": "第 27 章 · 1440 · 先定位原文再独立生成",
+     "n": "古人清楚认识到红海与地中海之间水道的实用价值，但未选择直接开凿运河，而是借助尼罗河作为中介。这一认知推动了后世对尼罗河-红海运河的尝试，如塞索斯特里斯或内克奥斯所启动的工程，虽因水文条件限制仅能季节通航，却长期支撑商业活动。其衰败与政治干预（如哈里发封锁）最终导致废弃。未解问题：为何古人明知直接开凿更高效，却始终未付诸实践？",
+     "role": "原文",
+     "match": "“The ancients well understood the utility of a communication between t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

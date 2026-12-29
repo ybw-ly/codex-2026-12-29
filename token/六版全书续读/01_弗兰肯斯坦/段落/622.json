@@ -1,0 +1,64 @@
+{
+ "id": 622,
+ "text": "“My father!” cried I, while every feature and every muscle was relaxed from anguish to pleasure: “is my father indeed come? How kind, how very kind! But where is he, why does he not hasten to me?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "36",
+   196
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "feature",
+  "muscle",
+  "relaxed",
+  "kind"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   123
+  ],
+  [
+   123,
+   148
+  ],
+  [
+   148,
+   196
+  ]
+ ],
+ "center": [
+  12,
+  123
+ ],
+ "quote": " cried I, while every feature and every muscle was relaxed from anguish to pleasure: “is my father indeed come?",
+ "contrast": " But where is he, why does he not hasten to me?”",
+ "previous": 0.5543531179428101,
+ "link": 229,
+ "similarity": 0.6909,
+ "note": "邻段对照，线索「But」。跨章 229，共词 father, come。",
+ "ask": "结合「feature」，答复改变了先前哪项要求？",
+ "interpretation": "“cried I”表明说话者情绪爆发，是内心剧烈转变的外在表现。“every feature and every muscle was relaxed from anguish”说明其从极度痛苦中解脱，生理状态随之舒缓。此短语与后文“pleasure”形成情绪转折，凸显角色由绝望到惊喜的心理跃迁。但原文未解释“anguish”具体来源，亦未说明“relaxed”是否伴随动作或环境变化，此细节尚待补充。",
+ "anchor": "cried I, while every feature and every muscle was relaxed from anguish",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 162,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

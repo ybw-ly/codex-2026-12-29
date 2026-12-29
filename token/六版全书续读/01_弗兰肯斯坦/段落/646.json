@@ -1,0 +1,55 @@
+{
+ "id": 646,
+ "text": "A few days before we left Paris on our way to Switzerland, I received the following letter from Elizabeth:—",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "10",
+   107
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "paris",
+  "switzerland",
+  "following",
+  "received"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "A few days before we left Paris on our way to Switzerland, I received the following letter from Elizabeth:—",
+ "contrast": "",
+ "previous": 0.3682633340358734,
+ "link": 187,
+ "similarity": 0.6666,
+ "note": "与上段关联较弱。跨章 187，共词 letter, elizabeth。",
+ "ask": "结合「paris」，答复改变了先前哪项要求？",
+ "interpretation": "在前往瑞士前的几天，我收到伊丽莎白的信，表明此信件发生在行程即将启程的临界点，具有时间上的紧迫性。该短语明确交代事件发生的时间节点，与“离开巴黎”和“前往瑞士”的地理移动形成因果关联。但信件内容未说明为何此时寄出，是否为告别或紧急事务，原文未解。",
+ "anchor": "A few days before we left Paris on our way to Switzerland, I received ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 139,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "离开巴黎",
+  "前往瑞士"
+ ]
+}

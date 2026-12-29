@@ -1,0 +1,49 @@
+{
+ "id": 1012,
+ "text": "“Captain!”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "14",
+   10
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   10
+  ]
+ ],
+ "center": [
+  0,
+  10
+ ],
+ "quote": "“Captain!”",
+ "contrast": "",
+ "previous": 0.42980843782424927,
+ "link": 2301,
+ "similarity": 0.8479,
+ "note": "邻段对照。跨章 2301，向量相近，未命中共词。",
+ "ask": "结合「“Captain!”」，答复改变了先前哪项要求？",
+ "interpretation": "“Captain!”是直接称呼，表明说话者正向船长发出指令或警报，具有紧急或正式语境。该短语未说明说话者身份或具体事由，仅暗示权威层级与即时性。其后无动作描述，故无法判断是否已引发回应或后续事件。原文未交代“Captain”是否在场、是否听见，亦未说明该呼喊的后果或目的，留下“是否被响应”的未解疑问。",
+ "anchor": "“Captain!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 107,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "是否被响应"
+ ]
+}

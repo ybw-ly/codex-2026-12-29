@@ -1,0 +1,52 @@
+{
+ "id": 1097,
+ "text": "“Well, come and you will see.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "99",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "come",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“Well, come and you will see.”",
+ "contrast": "",
+ "previous": 0.4402143359184265,
+ "link": 734,
+ "similarity": 0.7553,
+ "note": "邻段对照。跨章 734，向量相近，未命中共词。",
+ "ask": "结合「come」，行动改变了谁的处境？",
+ "interpretation": "该短语为邀请式表达，明示说话人邀请对方实地观察，暗示其将展示某物或某场景。其结构“come and you will see”强调行动与结果的关联，暗示所见内容具有说服力或不可言喻性。但未说明“所见”为何物，也未交代说话人动机或对方反应，故无法判断其是否真诚或是否具有误导性。",
+ "anchor": "“Well, come and you will see.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 116,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "所见"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "source": "skin.glb",
+  "source_sha": "dd499cad205f21b923535286b78dc04708d2e82eb051cfaabec8bfb19b3f307b",
+  "operations": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.6,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 07_台钳",
+    "id": "made:9420cb344ebae105a438b50d764c7b8f",
+    "version": "1f00ea4f4789bf74"
+  },
+  "output": "forward.glb",
+  "sha": "95e24409d7035fc4590783e3262ada36c05f97a37be7c99d72c2e32999d999e7"
+}

@@ -1,0 +1,79 @@
+{
+ "id": 126,
+ "text": "“The ancient teachers of this science,” said he, “promised impossibilities, and performed nothing. The modern masters promise very little; they know that metals cannot be transmuted, and that the elixir of life is a chimera. But these philosophers, whose hands seem only made to dabble in dirt, and their eyes to pore over the microscope or crucible, have indeed performed miracles. They penetrate into the recesses of nature, and show how she works in her hiding places. They ascend into the heavens: they have discovered how the blood circulates, and the nature of the air we breathe. They have acquired new and almost unlimited powers; they can command the thunders of heaven, mimic the earthquake, and even mock the invisible world with its own shadows.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "17",
+   758
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "performed",
+  "elixir",
+  "earthquake",
+  "seem"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   224
+  ],
+  [
+   224,
+   382
+  ],
+  [
+   382,
+   471
+  ],
+  [
+   471,
+   586
+  ],
+  [
+   586,
+   758
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "“The ancient teachers of this science,” said he, “promised impossibilities, and performed nothing.",
+ "contrast": " But these philosophers, whose hands seem only made to dabble in dirt, and their eyes to pore over the microscope or crucible, have indeed performed miracles.",
+ "previous": 0.5813336968421936,
+ "link": 103,
+ "similarity": 0.6929,
+ "note": "邻段对照，线索「But」。跨章 103，共词 nature, little。",
+ "ask": "结合「performed」，观察者看不到什么？",
+ "interpretation": "该段落开篇以“古代教师”为对比对象，强调他们空谈不可能之事却无实际成果。此短语与后文“现代大师”形成对照，后者虽不许诺奇迹，却以实证科学取得突破。作者通过“承诺不可能”与“实际成就”之反差，凸显科学方法的效力。但未解释为何古代教师“承诺不可能”却未被社会质疑，亦未说明“承诺”是否构成其失败的根源。",
+ "anchor": "“The ancient teachers of this science,” said he, “promised impossibili",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 273,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "古代教师",
+  "现代大师",
+  "承诺不可能",
+  "实际成就",
+  "承诺不可能",
+  "承诺"
+ ]
+}

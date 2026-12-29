@@ -1,0 +1,59 @@
+{
+ "id": 759,
+ "text": "How all this will terminate I know not; but I had rather die than return shamefully-my purpose unfulfilled. Yet I fear such will be my fate; the men, unsupported by ideas of glory and honour, can never willingly continue to endure their present hardships.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "54",
+   255
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "unfulfilled",
+  "willingly",
+  "hardships",
+  "terminate"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   255
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "How all this will terminate I know not; but I had rather die than return shamefully-my purpose unfulfilled.",
+ "contrast": " Yet I fear such will be my fate; the men, unsupported by ideas of glory and honour, can never willingly continue to endure their present hardships.",
+ "previous": 0.5088728070259094,
+ "link": 16,
+ "similarity": 0.7102,
+ "note": "邻段对照，线索「but」。跨章 16，共词 glory, purpose, will。",
+ "ask": "结合「unfulfilled」，动机来自自述还是旁观推断？",
+ "interpretation": "作者承认自己无法预知当前局势的结局，但明确表达宁愿牺牲也不愿以未完成使命而蒙羞。此句体现其对荣誉的执着，与后文“恐惧命运如此”的矛盾形成张力。他将“荣誉”视为支撑士兵坚持的关键，但未说明为何士兵缺乏这种信念，也未解释如何重建这种信念。",
+ "anchor": "How all this will terminate I know not; but I had rather die than retu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 77,
+  "prompt_tokens": 171,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "恐惧命运如此",
+  "荣誉"
+ ]
+}

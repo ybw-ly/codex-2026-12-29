@@ -1,0 +1,60 @@
+{
+ "id": 478,
+ "text": "I tasted, more from curiosity than as a connoisseur, while Captain Nemo enchanted me with his extraordinary stories.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "68",
+   116
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "tasted",
+  "connoisseur",
+  "enchanted",
+  "stories"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "I tasted, more from curiosity than as a connoisseur, while Captain Nemo enchanted me with his extraordinary stories.",
+ "contrast": "",
+ "previous": 0.4969789385795593,
+ "link": 785,
+ "similarity": 0.7449,
+ "note": "邻段对照。跨章 785，共词 extraordinary, nemo。",
+ "ask": "结合「tasted」，动机来自自述还是旁观推断？",
+ "interpretation": "“我品尝”并非指实际饮食，而是比喻性地指“体验”或“感受”。作者强调自己并非出于专业鉴赏目的，而是出于好奇，与后文“船长尼摩用非凡故事吸引我”形成对照——前者是感官体验，后者是精神吸引。此句暗示作者对尼摩故事的投入非理性驱动，但未说明“品尝”具体指何种感官或心理层面的体验，也未解释“好奇”与“非鉴赏者”如何影响后续情节。",
+ "anchor": "I tasted, more from curiosity than as a connoisseur, while Captain Nem",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 140,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我品尝",
+  "体验",
+  "感受",
+  "船长尼摩用非凡故事吸引我",
+  "品尝",
+  "好奇",
+  "非鉴赏者"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": 873,
+ "text": "I had wished to visit the reef, 360 leagues long, against which the sea, always rough, broke with great violence, with a noise like thunder. But just then the inclined planes drew the Nautilus down to a great depth, and I could see nothing of the high coral walls. I had to content myself with the different specimens of fish brought up by the nets. I remarked, among others, some germons, a species of mackerel as large as a tunny, with bluish sides, and striped with transverse bands, that disappear with the animal’s life. These fish followed us in shoals, and furnished us with very delicate food. We took also a large number of giltheads, about one and a half inches long, tasting like dorys; and flying pyrapeds like submarine swallows, which, in dark nights, light alternately the air and water with their phosphorescent light. Among the mollusks and zoöphytes, I found in the meshes of the net several species of alcyonarians, echini, hammers, spurs, dials, cerites, and hyalleæ. The flora was represented by beautiful floating seaweeds, laminariæ, and macrocystes, impregnated with the mucilage that transudes through their pores; and among which I gathered an admirable Nemastoma Geliniarois, that was classed among the natural curiosities of the museum.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "9",
+   1264
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "among",
+  "species",
+  "tunny",
+  "striped"
+ ],
+ "spans": [
+  [
+   0,
+   140
+  ],
+  [
+   140,
+   264
+  ],
+  [
+   264,
+   349
+  ],
+  [
+   349,
+   525
+  ],
+  [
+   525,
+   601
+  ],
+  [
+   601,
+   834
+  ],
+  [
+   834,
+   987
+  ],
+  [
+   987,
+   1232
+  ],
+  [
+   1232,
+   1264
+  ]
+ ],
+ "center": [
+  0,
+  140
+ ],
+ "quote": "I had wished to visit the reef, 360 leagues long, against which the sea, always rough, broke with great violence, with a noise like thunder.",
+ "contrast": " But just then the inclined planes drew the Nautilus down to a great depth, and I could see nothing of the high coral walls.",
+ "previous": 0.5754175186157227,
+ "link": 2172,
+ "similarity": 0.8216,
+ "note": "邻段对照，线索「But」。跨章 2172，共词 among, species, laminari, seaweeds。",
+ "ask": "结合「among」，观察者看不到什么？",
+ "interpretation": "作者原欲探访绵延三百六十海里的珊瑚礁，其处海浪常汹涌，撞击礁石如雷鸣。但此时“ inclined planes”将鹦鹉螺沉至深海，使他无法目睹高耸的珊瑚壁。该短语点明作者的初始愿望与现实的冲突，强调自然景观的不可见性。未解问题：为何“ inclined planes”会突然下潜？是否与航行计划或外部因素有关？",
+ "anchor": "I had wished to visit the reef, 360 leagues long, against which the se",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 423,
+  "total_tokens": 522,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

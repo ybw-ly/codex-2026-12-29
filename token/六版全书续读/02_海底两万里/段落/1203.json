@@ -1,0 +1,72 @@
+{
+ "id": 1203,
+ "text": "At last, after walking two hours, we had attained a depth of about 300 yards, that is to say, the extreme limit on which coral begins to form. But there was no isolated bush, nor modest brushwood, at the bottom of lofty trees. It was an immense forest of large mineral vegetations, enormous petrified trees, united by garlands of elegant plumarias, sea bindweed, all adorned with clouds and reflections. We passed freely under their high branches, lost in the shade of the waves, while at our feet, tubipores, meandrines, stars, fungi, and caryophyllidæ formed a carpet of flowers sown with dazzling gems. What an indescribable spectacle!",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "51",
+   638
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "trees",
+  "garlands",
+  "bindweed",
+  "tubipores"
+ ],
+ "spans": [
+  [
+   0,
+   142
+  ],
+  [
+   142,
+   226
+  ],
+  [
+   226,
+   403
+  ],
+  [
+   403,
+   605
+  ],
+  [
+   605,
+   638
+  ]
+ ],
+ "center": [
+  0,
+  142
+ ],
+ "quote": "At last, after walking two hours, we had attained a depth of about 300 yards, that is to say, the extreme limit on which coral begins to form.",
+ "contrast": " But there was no isolated bush, nor modest brushwood, at the bottom of lofty trees.",
+ "previous": 0.7579518556594849,
+ "link": 921,
+ "similarity": 0.7701,
+ "note": "延续上段，线索「But」。跨章 921，共词 trees, garlands, bindweed, attained。",
+ "ask": "结合「trees」，观察者看不到什么？",
+ "interpretation": "经过两小时跋涉，终于抵达约300码深的海底，此处是珊瑚开始形成的最深极限。这一深度标志着环境从无珊瑚区过渡到珊瑚生长带，为后文“巨大矿物植被”“石化树木”等奇异景观提供了生态前提。作者明示此深度为珊瑚分布下限，但未解释为何此处无珊瑚而出现石化植物，亦未说明这些“矿物植被”是否与珊瑚共生或独立演化，构成未解之谜。",
+ "anchor": "At last, after walking two hours, we had attained a depth of about 300",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 270,
+  "total_tokens": 375,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "巨大矿物植被",
+  "石化树木",
+  "矿物植被"
+ ]
+}

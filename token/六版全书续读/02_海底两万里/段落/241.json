@@ -1,0 +1,55 @@
+{
+ "id": 241,
+ "text": "“Another more to the right,” cried the commander, “and five dollars to whoever will hit that infernal beast.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "66",
+   109
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "infernal",
+  "whoever",
+  "dollars",
+  "beast"
+ ],
+ "spans": [
+  [
+   0,
+   109
+  ]
+ ],
+ "center": [
+  0,
+  109
+ ],
+ "quote": "“Another more to the right,” cried the commander, “and five dollars to whoever will hit that infernal beast.”",
+ "contrast": "",
+ "previous": 0.45947518944740295,
+ "link": 103,
+ "similarity": 0.6187,
+ "note": "邻段对照。跨章 103，共词 whoever, dollars。",
+ "ask": "结合「infernal」，行动改变了谁的处境？",
+ "interpretation": "指挥官命令将目标再向右调整，同时悬赏五美元激励有人击中那头该死的野兽。此语表明战场指挥正通过调整方位和金钱激励来应对动态威胁，凸显战术紧迫性。悬赏机制暗示目标价值高且危险。但原文未说明“该死的野兽”具体为何物，也未交代为何“再向右”能有效应对，此为未解细节。",
+ "anchor": "“Another more to the right,” cried the commander, “and five dollars to",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 140,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "该死的野兽",
+  "再向右"
+ ]
+}

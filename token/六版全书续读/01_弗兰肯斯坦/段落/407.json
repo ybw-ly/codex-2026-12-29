@@ -1,0 +1,85 @@
+{
+ "id": 407,
+ "text": "“But Paradise Lost excited different and far deeper emotions. I read it, as I had read the other volumes which had fallen into my hands, as a true history. It moved every feeling of wonder and awe that the picture of an omnipotent God warring with his creatures was capable of exciting. I often referred the several situations, as their similarity struck me, to my own. Like Adam, I was apparently united by no link to any other being in existence; but his state was far different from mine in every other respect. He had come forth from the hands of God a perfect creature, happy and prosperous, guarded by the especial care of his Creator; he was allowed to converse with, and acquire knowledge from, beings of a superior nature: but I was wretched, helpless, and alone. Many times I considered Satan as the fitter emblem of my condition; for often, like him, when I viewed the bliss of my protectors, the bitter gall of envy rose within me.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "8",
+   943
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "different",
+  "read",
+  "volumes",
+  "link"
+ ],
+ "spans": [
+  [
+   0,
+   61
+  ],
+  [
+   61,
+   155
+  ],
+  [
+   155,
+   286
+  ],
+  [
+   286,
+   369
+  ],
+  [
+   369,
+   514
+  ],
+  [
+   514,
+   759
+  ],
+  [
+   759,
+   772
+  ],
+  [
+   772,
+   943
+  ]
+ ],
+ "center": [
+  0,
+  61
+ ],
+ "quote": "“But Paradise Lost excited different and far deeper emotions.",
+ "contrast": " Many times I considered Satan as the fitter emblem of my condition; for often, like him, when I viewed the bliss of my protectors, the bitter gall of envy rose within me.",
+ "previous": 0.742231547832489,
+ "link": 783,
+ "similarity": 0.7683,
+ "note": "延续上段，线索「But」。跨章 783，共词 fallen, capable, bitter, beings。",
+ "ask": "结合「different」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示作者对《失乐园》的情感反应远超此前阅读的书籍，强调其引发的“不同且更深”的情绪。此短语为段落主旨，后文通过对比亚当与自身处境，说明为何《失乐园》触动更深——因其中恶魔撒旦的形象更贴近作者的孤独与嫉妒。但原文未解释为何“更深”情绪源于“神与造物主的战争”这一主题，也未说明为何“历史感”阅读方式导致情感放大。",
+ "anchor": "“But Paradise Lost excited different and far deeper emotions.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 310,
+  "total_tokens": 418,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不同且更深",
+  "更深",
+  "神与造物主的战争",
+  "历史感"
+ ]
+}

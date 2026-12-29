@@ -1,0 +1,21 @@
+{
+  "source": "reading.md",
+  "source_sha": "fe081dedec3a5f9f56b1aa1819037f3d2d8ad4b382b14b264a94e1868ed80663",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 01_桃花源记",
+    "id": "made:e7776c5a5ef8e137f74c3dfd890a614e",
+    "version": "78b32ac63d28ffe1"
+  },
+  "output": "forward.md",
+  "sha": "5a08ad709e349aaac0ddc2d015f3892bfa86543e93461c27f77d007d9df6efba"
+}

@@ -1,0 +1,50 @@
+{
+ "id": 1146,
+ "text": "“You are right, Conseil.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "41",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "right",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“You are right, Conseil.”",
+ "contrast": "",
+ "previous": 0.4460983872413635,
+ "link": 2001,
+ "similarity": 0.8576,
+ "note": "邻段对照。跨章 2001，共词 right, conseil。",
+ "ask": "结合「right」，转变之前的必要条件是什么？",
+ "interpretation": "这句话是说话者对Conseil的判断或观点表示认同，属于直接肯定回应。它表明说话者承认Conseil的正确性，可能用于缓和紧张或强化共识。该短语与上下文中的对话关系紧密，暗示Conseil此前提出过关键意见。但原文未说明Conseil具体说了什么，也未交代为何说话者此刻才回应，这使我们无法判断其背后的情绪或决策动机。",
+ "anchor": "“You are right, Conseil.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 114,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

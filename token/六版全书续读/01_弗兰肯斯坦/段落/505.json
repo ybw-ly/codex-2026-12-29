@@ -1,0 +1,66 @@
+{
+ "id": 505,
+ "text": "“My dear father, reassure yourself. I love my cousin tenderly and sincerely. I never saw any woman who excited, as Elizabeth does, my warmest admiration and affection. My future hopes and prospects are entirely bound up in the expectation of our union.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "7",
+   253
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "reassure",
+  "warmest",
+  "prospects",
+  "tenderly"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   76
+  ],
+  [
+   76,
+   167
+  ],
+  [
+   167,
+   253
+  ]
+ ],
+ "center": [
+  35,
+  76
+ ],
+ "quote": " I love my cousin tenderly and sincerely.",
+ "contrast": " My future hopes and prospects are entirely bound up in the expectation of our union.”",
+ "previous": 0.7993374466896057,
+ "link": 663,
+ "similarity": 0.8037,
+ "note": "延续上段。跨章 663，共词 union, cousin, love, elizabeth。",
+ "ask": "结合「reassure」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示说话者对表亲怀有真挚情感，强调“tenderly and sincerely”以区别于世俗或功利性感情。结合后文“我从未见过任何女性像伊丽莎白那样激发我最热烈的钦佩与爱意”，可见“cousin”实为伊丽莎白，此句实为情感承诺，非字面亲属。但原文未解释为何称“cousin”而非直呼其名，亦未说明“tenderly”是否包含婚姻意图，此为未解细节。",
+ "anchor": "I love my cousin tenderly and sincerely.",
+ "offset": 36,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 160,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我从未见过任何女性像伊丽莎白那样激发我最热烈的钦佩与爱意"
+ ]
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "type0",
+    "text": "欢迎使用",
+    "x": 122.0,
+    "y": 133.0,
+    "width": 184,
+    "height": 45.5,
+    "color": "#fcfdff",
+    "outline": 0,
+    "shadow": 0,
+    "opacity": 1,
+    "score": 1.0
+  },
+  {
+    "id": "type1",
+    "text": "百度网盘同步空间",
+    "x": 262.0,
+    "y": 241.0,
+    "width": 450,
+    "height": 47.32,
+    "color": "#fcfdff",
+    "outline": 0,
+    "shadow": 0,
+    "opacity": 1,
+    "score": 0.999
+  },
+  {
+    "id": "type2",
+    "text": "一起来体验",
+    "x": 159.5,
+    "y": 329.5,
+    "width": 261,
+    "height": 48.230000000000004,
+    "color": "#fcfdff",
+    "outline": 0,
+    "shadow": 0,
+    "opacity": 1,
+    "score": 0.999
+  },
+  {
+    "id": "type3",
+    "text": "文件",
+    "x": 80.0,
+    "y": 413.0,
+    "width": 116,
+    "height": 56.42,
+    "color": "#fcfdff",
+    "outline": 0,
+    "shadow": 0,
+    "opacity": 1,
+    "score": 0.999
+  },
+  {
+    "id": "type4",
+    "text": "百度网盘同步空间",
+    "x": 231.0,
+    "y": 654.5,
+    "width": 256,
+    "height": 31.85,
+    "color": "#fcfdff",
+    "outline": 0,
+    "shadow": 0,
+    "opacity": 1,
+    "score": 0.999
+  }
+]

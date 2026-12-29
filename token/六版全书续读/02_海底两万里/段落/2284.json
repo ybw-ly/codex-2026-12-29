@@ -1,0 +1,107 @@
+{
+ "id": 2284,
+ "text": "On the 25th of May, the Nautilus, being at a depth of more than 1,918 fathoms, was on the precise spot where the rupture occurred which ruined the enterprise. It was within 638 miles of the coast of Ireland; and at half-past two in the afternoon they discovered that communication with Europe had ceased. The electricians on board resolved to cut the cable before fishing it up, and at eleven o’clock at night they had recovered the damaged part. They made another point and spliced it, and it was once more submerged. But some days after it broke again, and in the depths of the ocean could not be recaptured. The Americans, however, were not discouraged. Cyrus Field, the bold promoter of the enterprise, as he had sunk all his own fortune, set a new subscription on foot, which was at once answered, and another cable was constructed on better principles. The bundles of conducting wires were each enveloped in gutta-percha, and protected by a wadding of hemp, contained in a metallic covering. The Great Eastern sailed on the 13th of July, 1866. The operation worked well. But one incident occurred. Several times in unrolling the cable they observed that nails had been recently forced into it, evidently with the motive of destroying it. Captain Anderson, the officers and engineers, consulted together, and had it posted up that if the offender was surprised on board, he would be thrown without further trial into the sea. From that time the criminal attempt was never repeated.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "6",
+   1486
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "cable",
+  "occurred",
+  "enterprise",
+  "once"
+ ],
+ "spans": [
+  [
+   0,
+   158
+  ],
+  [
+   158,
+   304
+  ],
+  [
+   304,
+   446
+  ],
+  [
+   446,
+   518
+  ],
+  [
+   518,
+   610
+  ],
+  [
+   610,
+   656
+  ],
+  [
+   656,
+   858
+  ],
+  [
+   858,
+   997
+  ],
+  [
+   997,
+   1049
+  ],
+  [
+   1049,
+   1076
+  ],
+  [
+   1076,
+   1103
+  ],
+  [
+   1103,
+   1243
+  ],
+  [
+   1243,
+   1430
+  ],
+  [
+   1430,
+   1486
+  ]
+ ],
+ "center": [
+  0,
+  158
+ ],
+ "quote": "On the 25th of May, the Nautilus, being at a depth of more than 1,918 fathoms, was on the precise spot where the rupture occurred which ruined the enterprise.",
+ "contrast": " But some days after it broke again, and in the depths of the ocean could not be recaptured.",
+ "previous": 0.8044669032096863,
+ "link": 2195,
+ "similarity": 0.8118,
+ "note": "延续上段，线索「But」。跨章 2195，共词 board, several。",
+ "ask": "结合「cable」，转变之前的必要条件是什么？",
+ "interpretation": "五月二十五日，鹦鹉螺号在超过1918英寻的深海处，恰好位于此前电缆断裂、项目失败的同一位置。此句明示了事故发生的精确时空坐标，与后文“通信中断”“修复失败”形成因果链。该深度暗示工程难度，也解释为何断裂后无法回收。但原文未说明为何该处断裂具有决定性，亦未解释为何此前未在此处布设保护措施。",
+ "anchor": "On the 25th of May, the Nautilus, being at a depth of more than 1,918 ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 451,
+  "total_tokens": 550,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "通信中断",
+  "修复失败"
+ ]
+}

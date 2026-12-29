@@ -1,0 +1,72 @@
+{
+ "id": 2350,
+ "text": "I could stand it no longer. Mad, out of my mind, I rushed from my room into the saloon. Captain Nemo was there, mute, gloomy, implacable; he was looking through the port panel. A large mass cast a shadow on the water; and that it might lose nothing of her agony, the Nautilus was going down into the abyss with her. Ten yards from me I saw the open shell through which the water was rushing with the noise of thunder, then the double line of guns and the netting. The bridge was covered with black agitated shadows.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "53",
+   515
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "implacable",
+  "netting",
+  "agony",
+  "rushing"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ],
+  [
+   27,
+   87
+  ],
+  [
+   87,
+   176
+  ],
+  [
+   176,
+   315
+  ],
+  [
+   315,
+   463
+  ],
+  [
+   463,
+   515
+  ]
+ ],
+ "center": [
+  87,
+  176
+ ],
+ "quote": " Captain Nemo was there, mute, gloomy, implacable; he was looking through the port panel.",
+ "contrast": " Ten yards from me I saw the open shell through which the water was rushing with the noise of thunder, then the double line of guns and the netting.",
+ "previous": 0.8076938986778259,
+ "link": 2355,
+ "similarity": 0.8366,
+ "note": "延续上段。跨章 2355，共词 shadows, water, covered, longer。",
+ "ask": "结合「implacable」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长静默、阴郁、不可动摇，正凝视舷窗外。他未言语，未动容，与船体下沉的悲壮形成对照。此描写强化其冷峻与决绝，暗示他已接受命运或掌控结局。但为何他不干预或表达情绪？原文未解释其心理状态或动机，仅呈现视觉与情绪的并置，留下其行为逻辑未解之谜。",
+ "anchor": "Captain Nemo was there, mute, gloomy, implacable; he was looking throu",
+ "offset": 88,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 241,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

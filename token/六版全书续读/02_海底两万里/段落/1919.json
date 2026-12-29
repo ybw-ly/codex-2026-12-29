@@ -1,0 +1,79 @@
+{
+ "id": 1919,
+ "text": "“Then it was to procure fresh meat for my crew. Here it would be killing for killing’s sake. I know that is a privilege reserved for man, but I do not approve of such murderous pastime. In destroying the southern whale (like the Greenland whale, an inoffensive creature), your traders do a culpable action, Master Land. They have already depopulated the whole of Baffin’s Bay, and are annihilating a class of useful animals. Leave the unfortunate cetacea alone. They have plenty of natural enemies—cachalots, swordfish, and sawfish—without your troubling them.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "57",
+   561
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "killing",
+  "whale",
+  "approve",
+  "swordfish"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   92
+  ],
+  [
+   92,
+   185
+  ],
+  [
+   185,
+   319
+  ],
+  [
+   319,
+   424
+  ],
+  [
+   424,
+   461
+  ],
+  [
+   461,
+   561
+  ]
+ ],
+ "center": [
+  424,
+  461
+ ],
+ "quote": " Leave the unfortunate cetacea alone.",
+ "contrast": " I know that is a privilege reserved for man, but I do not approve of such murderous pastime.",
+ "previous": 0.5770447254180908,
+ "link": 81,
+ "similarity": 0.7499,
+ "note": "邻段对照，线索「but」。跨章 81，共词 animals。",
+ "ask": "结合「killing」，动机来自自述还是旁观推断？",
+ "interpretation": "该句直指作者对捕鲸行为的道德谴责，强调鲸类（cetacea）无罪，不应被人类主动猎杀。前文已指出捕鲸者滥杀无害物种，且破坏生态平衡，此句为总结性呼吁，与“killing for killing’s sake”形成因果呼应。作者将鲸类与自然天敌（如抹香鲸、剑鱼）并列，暗示其生存本有天敌制约，人类介入属多余。未解决的问题：作者未说明“自然天敌”是否足以维持鲸类种群稳定，亦未回应人类捕鲸是否真如其言“无害”。",
+ "anchor": "Leave the unfortunate cetacea alone.",
+ "offset": 425,
+ "usage": {
+  "completion_tokens": 140,
+  "prompt_tokens": 234,
+  "total_tokens": 374,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自然天敌",
+  "无害"
+ ]
+}

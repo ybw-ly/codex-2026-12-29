@@ -1,0 +1,68 @@
+{
+ "id": 504,
+ "text": "“I confess, my son, that I have always looked forward to your marriage with our dear Elizabeth as the tie of our domestic comfort, and the stay of my declining years. You were attached to each other from your earliest infancy; you studied together, and appeared, in dispositions and tastes, entirely suited to one another. But so blind is the experience of man that what I conceived to be the best assistants to my plan may have entirely destroyed it. You, perhaps, regard her as your sister, without any wish that she might become your wife. Nay, you may have met with another whom you may love; and, considering yourself as bound in honour to Elizabeth, this struggle may occasion the poignant misery which you appear to feel.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "6",
+   729
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "entirely",
+  "suited",
+  "poignant",
+  "earliest"
+ ],
+ "spans": [
+  [
+   0,
+   166
+  ],
+  [
+   166,
+   322
+  ],
+  [
+   322,
+   451
+  ],
+  [
+   451,
+   542
+  ],
+  [
+   542,
+   729
+  ]
+ ],
+ "center": [
+  0,
+  166
+ ],
+ "quote": "“I confess, my son, that I have always looked forward to your marriage with our dear Elizabeth as the tie of our domestic comfort, and the stay of my declining years.",
+ "contrast": " But so blind is the experience of man that what I conceived to be the best assistants to my plan may have entirely destroyed it.",
+ "previous": 0.4131481647491455,
+ "link": 656,
+ "similarity": 0.809,
+ "note": "邻段对照，线索「But」。跨章 656，共词 marriage, elizabeth, perhaps, love。",
+ "ask": "结合「entirely」，转变之前的必要条件是什么？",
+ "interpretation": "作者坦承，儿子的婚姻曾是他晚年安稳的核心寄托。此句明示父亲将儿媳人选视为家庭延续的关键，且情感上高度依赖这一安排。他强调儿子与伊丽莎白自幼亲密、志趣相投，暗示婚姻是理想状态。但随后转折指出，现实可能违背预期，暗示计划存在风险。未解决的问题是：父亲为何未提前察觉儿子对伊丽莎白的情感变化？这是否源于他过度依赖主观判断？",
+ "anchor": "“I confess, my son, that I have always looked forward to your marriage",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 263,
+  "total_tokens": 366,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

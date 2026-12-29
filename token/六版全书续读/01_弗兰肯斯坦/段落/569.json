@@ -1,0 +1,71 @@
+{
+ "id": 569,
+ "text": "I walked about the isle like a restless spectre, separated from all it loved, and miserable in the separation. When it became noon, and the sun rose higher, I lay down on the grass, and was overpowered by a deep sleep. I had been awake the whole of the preceding night, my nerves were agitated, and my eyes inflamed by watching and misery. The sleep into which I now sunk refreshed me; and when I awoke, I again felt as if I belonged to a race of human beings like myself, and I began to reflect upon what had passed with greater composure; yet still the words of the fiend rung in my ears like a death-knell, they appeared like a dream, yet distinct and oppressive as a reality.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "21",
+   679
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "sleep",
+  "isle",
+  "spectre",
+  "separated"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   218
+  ],
+  [
+   218,
+   339
+  ],
+  [
+   339,
+   584
+  ],
+  [
+   584,
+   679
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "I walked about the isle like a restless spectre, separated from all it loved, and miserable in the separation.",
+ "contrast": " The sleep into which I now sunk refreshed me; and when I awoke, I again felt as if I belonged to a race of human beings like myself, and I began to reflect upon what had passed with greater composure; yet still the words of the fiend rung in my",
+ "previous": 0.7812649607658386,
+ "link": 149,
+ "similarity": 0.8218,
+ "note": "延续上段，线索「if」。跨章 149，共词 sleep, dream, down, appeared。",
+ "ask": "结合「sleep」，动机来自自述还是旁观推断？",
+ "interpretation": "作者以“像一个不安的幽灵”形容自己在岛上徘徊，强调其精神状态的游离与孤绝。此短语直接关联“separated from all it loved”，揭示主角因情感割裂而陷入无依状态。明示其生理与心理的双重疲惫，暗示后续沉睡与清醒后的自我恢复。未解决的问题：为何“幽灵”比喻未被其他角色察觉？是否暗示主角已脱离社会认知？",
+ "anchor": "I walked about the isle like a restless spectre, separated from all it",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 273,
+  "total_tokens": 370,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "像一个不安的幽灵",
+  "幽灵"
+ ]
+}

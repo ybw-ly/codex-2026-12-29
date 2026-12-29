@@ -1,0 +1,49 @@
+{
+ "id": 200,
+ "text": "“Certainly, sir.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "25",
+   17
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "certainly"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“Certainly, sir.”",
+ "contrast": "",
+ "previous": 0.37094926834106445,
+ "link": 493,
+ "similarity": 0.8831,
+ "note": "与上段关联较弱。跨章 493，共词 certainly。",
+ "ask": "结合「certainly」，答复改变了先前哪项要求？",
+ "interpretation": "“Certainly, sir.” 是一种礼貌回应，表明说话者接受指令或请求，同时体现对对方身份的尊重。该短语常用于正式或上下级关系中，暗示服从与顺从。其结构简洁，语气恭敬，常伴随肢体语言如点头或微笑。但原文未说明该回应的具体情境，无法判断是否带有隐含情绪或后续动作，也未揭示说话者真实态度。",
+ "anchor": "“Certainly, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 110,
+  "total_tokens": 199,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

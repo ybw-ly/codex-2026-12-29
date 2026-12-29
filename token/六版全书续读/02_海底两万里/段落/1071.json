@@ -1,0 +1,62 @@
+{
+ "id": 1071,
+ "text": "“That which your D’Urville has done on the surface of the seas,” said Captain Nemo, “that have I done under them, and more easily, more completely than he. The Astrolabe and the Boussole, incessantly tossed about by the hurricanes, could not be worth the Nautilus, quiet repository of labor that she is, truly motionless in the midst of the waters.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "73",
+   349
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "done",
+  "labor",
+  "hurricanes",
+  "boussole"
+ ],
+ "spans": [
+  [
+   0,
+   155
+  ],
+  [
+   155,
+   349
+  ]
+ ],
+ "center": [
+  0,
+  155
+ ],
+ "quote": "“That which your D’Urville has done on the surface of the seas,” said Captain Nemo, “that have I done under them, and more easily, more completely than he.",
+ "contrast": " The Astrolabe and the Boussole, incessantly tossed about by the hurricanes, could not be worth the Nautilus, quiet repository of labor that she is, truly motionless in the midst of the waters.”",
+ "previous": 0.678133487701416,
+ "link": 1852,
+ "similarity": 0.7706,
+ "note": "延续上段。跨章 1852，共词 midst, seas, surface, nemo。",
+ "ask": "结合「done」，观察者看不到什么？",
+ "interpretation": "这句话是尼莫船长对德·乌尔维尔在海面航行成就的直接回应，他以此为引子，强调自己在海底的探索更彻底、更稳定。他将“表面航行”与“水下航行”对比，突出后者不受风暴干扰、更高效。此短语是尼莫引出自身优越性的起点，但未说明德·乌尔维尔具体做了什么，也未解释为何尼莫认为“表面”航行不如“水下”。原文未解决：尼莫如何定义“更完全”？是否仅指技术或范围？",
+ "anchor": "“That which your D’Urville has done on the surface of the seas,” said ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 200,
+  "total_tokens": 324,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "表面航行",
+  "水下航行",
+  "表面",
+  "水下",
+  "更完全"
+ ]
+}

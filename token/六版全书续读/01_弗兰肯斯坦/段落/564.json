@@ -1,0 +1,59 @@
+{
+ "id": 564,
+ "text": "“It is well. I go; but remember, I shall be with you on your wedding-night.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "16",
+   76
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "wedding",
+  "remember",
+  "night"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   76
+  ]
+ ],
+ "center": [
+  12,
+  76
+ ],
+ "quote": " I go; but remember, I shall be with you on your wedding-night.”",
+ "contrast": "“It is well.",
+ "previous": 0.4831358790397644,
+ "link": 18,
+ "similarity": 0.6394,
+ "note": "邻段对照，线索「but」。跨章 18，向量相近，未命中共词。",
+ "ask": "结合「wedding」，行动改变了谁的处境？",
+ "interpretation": "这句话是叙述者对即将离别的承诺，表面是告别，实则暗含威胁。\"I go\" 是行动的起点，\"but remember\" 转折强调后续影响，\"I shall be with you\" 用“伴随”暗示非自然存在，\"on your wedding-night\" 指定时间点强化恐怖感。明示的是离别与诅咒，猜测的是“伴随”是否指精神控制或死亡。原文未解释“伴随”如何实现，也未说明为何婚礼之夜是关键节点。",
+ "anchor": "I go; but remember, I shall be with you on your wedding-night.”",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 136,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "伴随",
+  "伴随",
+  "伴随"
+ ]
+}

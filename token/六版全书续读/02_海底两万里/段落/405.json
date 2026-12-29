@@ -1,0 +1,75 @@
+{
+ "id": 405,
+ "text": "For two hours more, New Land’s temper increased; he cried, he shouted, but in vain. The walls were deaf. There was no sound to be heard in the boat; all was still as death. It did not move, for I should have felt the trembling motion of the hull under the influence of the screw. Plunged in the depths of the waters, it belonged no longer to earth—this silence was dreadful.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "24",
+   374
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "shouted",
+  "deaf",
+  "temper",
+  "trembling"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   104
+  ],
+  [
+   104,
+   172
+  ],
+  [
+   172,
+   279
+  ],
+  [
+   279,
+   374
+  ]
+ ],
+ "center": [
+  104,
+  172
+ ],
+ "quote": " There was no sound to be heard in the boat; all was still as death.",
+ "contrast": "For two hours more, New Land’s temper increased; he cried, he shouted, but in vain.",
+ "previous": 0.6160275936126709,
+ "link": 2355,
+ "similarity": 0.7985,
+ "note": "邻段对照，线索「but」。跨章 2355，共词 dreadful, silence, earth, longer。",
+ "ask": "结合「shouted」，动机来自自述还是旁观推断？",
+ "interpretation": "该句强调船内绝对寂静，连声音都无，如同死亡般沉寂，与前文“他哭喊却无回应”形成因果：外部喧嚣被墙壁隔绝，内部更无回响。此“死寂”与后文“船未移动”呼应——若螺旋桨运转，船体应有震动，但无，暗示机械失灵或沉没。明示船内无声，猜测“死寂”是否因沉没或人为静默。原文未解释为何“无声音”与“船不动”同时发生，是否因引擎故障或水压影响？",
+ "anchor": "There was no sound to be heard in the boat; all was still as death.",
+ "offset": 105,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 205,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他哭喊却无回应",
+  "死寂",
+  "船未移动",
+  "死寂",
+  "无声音",
+  "船不动"
+ ]
+}

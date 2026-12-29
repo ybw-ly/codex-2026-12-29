@@ -1,0 +1,62 @@
+{
+ "id": 492,
+ "text": "“A smoking-room!” I cried. “Then one may smoke on board?”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "82",
+   57
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "smoking",
+  "smoke",
+  "cried",
+  "room"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   26
+  ],
+  [
+   26,
+   57
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“A smoking-room!”",
+ "contrast": " “Then one may smoke on board?”",
+ "previous": 0.6143988966941833,
+ "link": 2128,
+ "similarity": 0.7196,
+ "note": "邻段对照。跨章 2128，共词 cried。",
+ "ask": "结合「smoking」，答复改变了先前哪项要求？",
+ "interpretation": "“一个吸烟室！”我喊道，意在确认船上是否允许吸烟。此短语是直接引语，体现说话者对船上设施的即时反应，暗示其对吸烟权限的关切。该短语与后文“Then one may smoke on board?”形成因果衔接，前者为观察所得，后者为推论提问。原文未明确回应是否允许吸烟，仅留下规则是否存在的悬而未决之问。",
+ "anchor": "“A smoking-room!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 120,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "一个吸烟室！"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 1466,
+ "text": "The next day, the 10th of February, we sighted several ships running to windward. The Nautilus returned to its submarine navigation; but at noon, when her bearings were taken, the sea being deserted, she rose again to her waterline.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "4",
+   232
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "windward",
+  "waterline",
+  "navigation",
+  "ships"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   232
+  ]
+ ],
+ "center": [
+  81,
+  232
+ ],
+ "quote": " The Nautilus returned to its submarine navigation; but at noon, when her bearings were taken, the sea being deserted, she rose again to her waterline.",
+ "contrast": "The next day, the 10th of February, we sighted several ships running to windward.",
+ "previous": 0.6824668049812317,
+ "link": 2290,
+ "similarity": 0.7755,
+ "note": "延续上段，线索「but」。跨章 2290，共词 next, nautilus。",
+ "ask": "结合「windward」，转变之前的必要条件是什么？",
+ "interpretation": "“the Nautilus returned to its submarine navigation”表明潜艇重新潜入水下，执行隐蔽航行；“but at noon, when her bearings were taken”显示在正午进行定位观测，暗示此时需浮出水面。海面空无一船，说明环境安全，故“she rose again to her waterline”是为获取准确航向数据。未解决的问题：为何仅在正午观测？是否与日光或仪器精度有关？",
+ "anchor": "The Nautilus returned to its submarine navigation; but at noon, when h",
+ "offset": 82,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 169,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Nautilus returned to its submarine navigation"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": 179,
+ "text": "The order to stop her had been given, and the frigate now simply went on by her own momentum. The darkness was then profound; and however good the Canadian’s eyes were, I asked myself how he had managed to see, and what he had been able to see. My heart beat as if it would break. But Ned Land was not mistaken, and we all perceived the object he pointed to. At two cables’ length from the Abraham Lincoln, on the starboard quarter, the sea seemed to be illuminated all over. It was not a mere phosphoric phenomenon. The monster emerged some fathoms from the water, and then threw out that very intense but inexplicable light mentioned in the report of several captains. This magnificent irradiation must have been produced by an agent of great shining power. The luminous part traced on the sea an immense oval, much elongated, the center of which condensed a burning heat, whose overpowering brilliancy died out by successive gradations.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "4",
+   939
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "momentum",
+  "phosphoric",
+  "illuminated",
+  "mere"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   244
+  ],
+  [
+   244,
+   280
+  ],
+  [
+   280,
+   358
+  ],
+  [
+   358,
+   475
+  ],
+  [
+   475,
+   516
+  ],
+  [
+   516,
+   670
+  ],
+  [
+   670,
+   759
+  ],
+  [
+   759,
+   939
+  ]
+ ],
+ "center": [
+  759,
+  939
+ ],
+ "quote": " The luminous part traced on the sea an immense oval, much elongated, the center of which condensed a burning heat, whose overpowering brilliancy died out by successive gradations.",
+ "contrast": " The darkness was then profound; and however good the Canadian’s eyes were, I asked myself how he had managed to see, and what he had been able to see.",
+ "previous": 0.5116676092147827,
+ "link": 2073,
+ "similarity": 0.8078,
+ "note": "邻段对照，线索「however」。跨章 2073，共词 eyes。",
+ "ask": "结合「momentum」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语描述发光体在海面投射出一个巨大且拉长的椭圆形光斑，中心炽热耀眼，边缘渐弱。此光非自然磷光，而是某种强大光源所致，与前文“怪物浮出水面”直接关联，暗示其发光机制异常。明示其形态与亮度分布，但未解释光源本质或为何仅在特定位置发光。原文未解决：该发光体如何精准投射此形状，是否受生物结构控制？",
+ "anchor": "The luminous part traced on the sea an immense oval, much elongated, t",
+ "offset": 760,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 317,
+  "total_tokens": 422,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怪物浮出水面"
+ ]
+}

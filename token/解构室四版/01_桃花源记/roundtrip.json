@@ -1,0 +1,21 @@
+{
+  "domain": "01_桃花源记",
+  "project": "pae231da01e084095",
+  "node": "n6615d483f7314b42",
+  "rev": 4,
+  "trial": "解构室 · 01_桃花源记",
+  "card": "item:31dca1fc475d9e3ddf6bb95eda98a9e6",
+  "asset": "made:e7776c5a5ef8e137f74c3dfd890a614e",
+  "sha": "5a08ad709e349aaac0ddc2d015f3892bfa86543e93461c27f77d007d9df6efba",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

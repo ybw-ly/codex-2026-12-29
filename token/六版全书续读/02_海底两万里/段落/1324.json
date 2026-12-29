@@ -1,0 +1,56 @@
+{
+ "id": 1324,
+ "text": "Captain Nemo, Ned Land, Conseil, and I took our places in the stern of the boat. The master went to the tiller; his four companions leaned on their oars, the painter was cast off, and we sheered off.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "14",
+   199
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "painter",
+  "tiller",
+  "leaned",
+  "oars"
+ ],
+ "spans": [
+  [
+   0,
+   80
+  ],
+  [
+   80,
+   199
+  ]
+ ],
+ "center": [
+  0,
+  80
+ ],
+ "quote": "Captain Nemo, Ned Land, Conseil, and I took our places in the stern of the boat.",
+ "contrast": " The master went to the tiller; his four companions leaned on their oars, the painter was cast off, and we sheered off.",
+ "previous": 0.5108194351196289,
+ "link": 1485,
+ "similarity": 0.7858,
+ "note": "邻段对照。跨章 1485，共词 tiller, took, boat, went。",
+ "ask": "结合「painter」，行动改变了谁的处境？",
+ "interpretation": "四人——尼摩船长、内德·兰、孔塞伊和我——在小艇尾部就位，表明他们即将执行一项需要协同的行动。此句明示了人物分工与位置安排，暗示行动即将展开。尾部位置通常用于操控或观察，暗示他们可能负责方向或警戒。但原文未说明为何选择尾部，也未交代此行动的具体目标或风险。",
+ "anchor": "Captain Nemo, Ned Land, Conseil, and I took our places in the stern of",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 170,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

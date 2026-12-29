@@ -1,0 +1,55 @@
+{
+ "id": 984,
+ "text": "“Because this bird is as drunk as a quail.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "67",
+   43
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "drunk",
+  "quail",
+  "bird",
+  "because"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "“Because this bird is as drunk as a quail.”",
+ "contrast": "",
+ "previous": 0.34417739510536194,
+ "link": 1228,
+ "similarity": 0.5635,
+ "note": "与上段关联较弱，线索「Because」。跨章 1228，向量相近，未命中共词。",
+ "ask": "结合「drunk」，观察者看不到什么？",
+ "interpretation": "该句以比喻强调鸟的状态异常醉态，将“鸟”与“鹌鹑”作类比，暗示其醉态之程度可比鹌鹑之醉。此表达非字面意思，属夸张修辞，用于强化视觉或行为上的醉态印象。短语中“as drunk as a quail”为固定俗语结构，但“quail”在此语境中未具传统醉酒象征，属作者自创或语境挪用。未解决的问题：为何选择“鹌鹑”而非其他禽类？是否暗含文化隐喻？",
+ "anchor": "“Because this bird is as drunk as a quail.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 124,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹌鹑",
+  "鹌鹑"
+ ]
+}

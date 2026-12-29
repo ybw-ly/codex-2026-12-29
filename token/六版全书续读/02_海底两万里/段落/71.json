@@ -1,0 +1,53 @@
+{
+ "id": 71,
+ "text": "“We will think of them by and by.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "19",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "think",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  34
+ ],
+ "quote": "“We will think of them by and by.”",
+ "contrast": "",
+ "previous": 0.39992231130599976,
+ "link": 1266,
+ "similarity": 0.6398,
+ "note": "邻段对照。跨章 1266，共词 will。",
+ "ask": "结合「think」，行动改变了谁的处境？",
+ "interpretation": "该句表明说话人将稍后处理或考虑某事，暗示当前无暇深究，但承诺后续跟进。“by and by”强调时间上的延迟而非永久搁置，体现一种轻描淡写的态度。此短语与上下文中的拖延或回避行为相关，但未说明“他们”具体指谁，也未明确“稍后”何时发生，使读者无法判断其实际执行可能性。",
+ "anchor": "“We will think of them by and by.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 118,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们",
+  "稍后"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": 860,
+ "text": "“How do you know that?”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "53",
+   23
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "know"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ]
+ ],
+ "center": [
+  0,
+  23
+ ],
+ "quote": "“How do you know that?”",
+ "contrast": "",
+ "previous": 0.2597317695617676,
+ "link": 1091,
+ "similarity": 0.6846,
+ "note": "与上段关联较弱。跨章 1091，向量相近，未命中共词。",
+ "ask": "结合「know」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是直接疑问句，用于质疑对方认知的来源或依据，常出现在对话中要求对方提供证据或解释。它隐含对当前陈述可信度的怀疑，与上下文中的具体论断或事实形成互动。其作用是推动对话深入，但原文未说明该疑问是针对谁、关于何事，也未揭示提问者是否已掌握相关信息，这些均属未解决细节。",
+ "anchor": "“How do you know that?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 113,
+  "total_tokens": 203,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

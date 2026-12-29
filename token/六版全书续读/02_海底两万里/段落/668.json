@@ -1,0 +1,64 @@
+{
+ "id": 668,
+ "text": "I had made up my mind that I should never see him again, when, on the 16th of November, on returning to my room with Ned and Conseil, I found upon my table a note addressed to me. I opened it impatiently. It was written in a bold, clear hand, the characters rather pointed, recalling the German type. The note was worded as follows:",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "19",
+   332
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "note",
+  "addressed",
+  "impatiently",
+  "characters"
+ ],
+ "spans": [
+  [
+   0,
+   179
+  ],
+  [
+   179,
+   204
+  ],
+  [
+   204,
+   300
+  ],
+  [
+   300,
+   332
+  ]
+ ],
+ "center": [
+  0,
+  179
+ ],
+ "quote": "I had made up my mind that I should never see him again, when, on the 16th of November, on returning to my room with Ned and Conseil, I found upon my table a note addressed to me.",
+ "contrast": " It was written in a bold, clear hand, the characters rather pointed, recalling the German type.",
+ "previous": 0.5424070358276367,
+ "link": 35,
+ "similarity": 0.6681,
+ "note": "邻段对照。跨章 35，共词 follows, rather。",
+ "ask": "结合「note」，观察者看不到什么？",
+ "interpretation": "作者此前已决意不再与此人相见，但就在11月16日返回房间时，意外发现桌上有一封写给自己的信，形成心理转折。此短语表明作者曾有明确决绝态度，而“when, on the”则强调事件发生的时间点与场景，暗示转折的突然性。未说明为何此决定被打破，也未交代信件内容如何影响作者情绪，具体转折原因尚不明确。",
+ "anchor": "I had made up my mind that I should never see him again, when, on the ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 200,
+  "total_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

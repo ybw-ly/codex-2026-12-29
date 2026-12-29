@@ -1,0 +1,56 @@
+{
+ "id": 1600,
+ "text": "Saying which, Captain Nemo went toward a piece of furniture standing near the left panel of the saloon. Near this piece of furniture, I saw a chest bound with iron, on the cover of which was a copper plate, bearing the cipher of the Nautilus with its device.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "69",
+   258
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "furniture",
+  "piece",
+  "cover",
+  "near"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ],
+  [
+   103,
+   258
+  ]
+ ],
+ "center": [
+  103,
+  258
+ ],
+ "quote": " Near this piece of furniture, I saw a chest bound with iron, on the cover of which was a copper plate, bearing the cipher of the Nautilus with its device.",
+ "contrast": "Saying which, Captain Nemo went toward a piece of furniture standing near the left panel of the saloon.",
+ "previous": 0.37069961428642273,
+ "link": 516,
+ "similarity": 0.7516,
+ "note": "与上段关联较弱。跨章 516，共词 furniture, panel, toward, nemo。",
+ "ask": "结合「furniture」，动机来自自述还是旁观推断？",
+ "interpretation": "我注意到靠近那件家具处有一个铁箍包裹的箱子，箱盖上嵌有铜牌，刻着鹦鹉螺号的徽记。此细节暗示该箱具特殊用途，可能关联船长的私密或军事物品。铜牌与徽记的并置强化其身份象征意义。但原文未说明箱内物品或为何此处放置，亦未解释船长为何此时走向该家具。",
+ "anchor": "Near this piece of furniture, I saw a chest bound with iron, on the co",
+ "offset": 104,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 175,
+  "total_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

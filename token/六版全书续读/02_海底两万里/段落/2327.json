@@ -1,0 +1,67 @@
+{
+ "id": 2327,
+ "text": "“I shall do it,” he replied coldly. “And I advise you not to judge me, sir. Fate has shown you what you ought not to have seen. The attack has begun; go down.”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "30",
+   159
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "advise",
+  "coldly",
+  "shown",
+  "fate"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   75
+  ],
+  [
+   75,
+   127
+  ],
+  [
+   127,
+   159
+  ]
+ ],
+ "center": [
+  127,
+  159
+ ],
+ "quote": " The attack has begun; go down.”",
+ "contrast": " “And I advise you not to judge me, sir.",
+ "previous": 0.5446251630783081,
+ "link": 437,
+ "similarity": 0.7112,
+ "note": "邻段对照。跨章 437，共词 ought, seen。",
+ "ask": "结合「advise」，行动改变了谁的处境？",
+ "interpretation": "“the attack has begun; go down”是角色在确认敌方已发动攻击后，下达的决绝指令，暗示己方已无退路。此语与前文“fate has shown you what you ought not to have seen”形成因果：命运揭示了不该见之物，故必须迎战。但未说明“go down”是主动投降还是被迫牺牲，原文未明确其意图或后果。",
+ "anchor": "The attack has begun; go down.”",
+ "offset": 128,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 150,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the attack has begun; go down",
+  "fate has shown you what you ought not to have seen"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": 1606,
+ "text": "At that moment, Captain Nemo turned to me.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "75",
+   42
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "turned",
+  "moment",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ]
+ ],
+ "center": [
+  0,
+  42
+ ],
+ "quote": "At that moment, Captain Nemo turned to me.",
+ "contrast": "",
+ "previous": 0.5634259581565857,
+ "link": 1254,
+ "similarity": 0.8454,
+ "note": "邻段对照。跨章 1254，共词 moment, nemo。",
+ "ask": "结合「turned」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示了尼摩船长在某一特定时刻转向说话者，暗示此前有对话或事件触发其注意力。此动作是视觉与行为上的转折点，可能预示后续互动或揭示关键信息。但原文未说明“那一刻”具体指什么事件，也未交代转向的动机或情绪，因此无法判断其行为是主动回应、被动反应，还是策略性举动。",
+ "anchor": "At that moment, Captain Nemo turned to me.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 122,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那一刻"
+ ]
+}

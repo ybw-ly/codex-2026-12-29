@@ -1,0 +1,76 @@
+{
+ "id": 571,
+ "text": "Yet, before I departed, there was a task to perform, on which I shuddered to reflect: I must pack up my chemical instruments; and for that purpose I must enter the room which had been the scene of my odious work, and I must handle those utensils, the sight of which was sickening to me. The next morning, at daybreak, I summoned sufficient courage, and unlocked the door of my laboratory. The remains of the half-finished creature, whom I had destroyed, lay scattered on the floor, and I almost felt as if I had mangled the living flesh of a human being. I paused to collect myself, and then entered the chamber. With trembling hand I conveyed the instruments out of the room; but I reflected that I ought not to leave the relics of my work to excite the horror and suspicion of the peasants; and I accordingly put them into a basket, with a great quantity of stones, and, laying them up, determined to throw them into the sea that very night; and in the meantime I sat upon the beach, employed in cleaning and arranging my chemical apparatus.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "23",
+   1043
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "chemical",
+  "instruments",
+  "utensils",
+  "basket"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   286
+  ],
+  [
+   286,
+   388
+  ],
+  [
+   388,
+   554
+  ],
+  [
+   554,
+   612
+  ],
+  [
+   612,
+   857
+  ],
+  [
+   857,
+   1043
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Yet, before I departed, there was a task to perform, on which I shuddered to reflect: I must pack up my chemical instruments; and for that purpose I must enter the room which had been the scene of my odious work, and I must handle those utensils",
+ "contrast": "of stones, and, laying them up, determined to throw them into the sea that very night; and in the meantime I sat upon the beach, employed in cleaning and arranging my chemical apparatus.",
+ "previous": 0.6136014461517334,
+ "link": 140,
+ "similarity": 0.7606,
+ "note": "邻段对照，线索「Yet」。跨章 140，共词 room, work, chamber, living。",
+ "ask": "结合「chemical」，观察者看不到什么？",
+ "interpretation": "作者即将离开，却必须完成一件令他恐惧的任务：收拾化学仪器，而这些仪器曾用于他令人作呕的实验。他必须重返实验室，接触那些令他作呕的器具。这一任务与他此前的罪行直接关联，凸显其心理挣扎。他虽有勇气开门，却仍感恶心，暗示行为与记忆的强烈冲突。未解决的问题：他为何选择在离港前夜处理这些遗物，而非更早？这是否暗示他预感即将发生的事？",
+ "anchor": "Yet, before I departed, there was a task to perform, on which I shudde",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 347,
+  "total_tokens": 457,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

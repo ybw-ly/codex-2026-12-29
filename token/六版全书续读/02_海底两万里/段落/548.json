@@ -1,0 +1,80 @@
+{
+ "id": 548,
+ "text": "“Not at all. This boat is attached to the upper part of the hull of the Nautilus, and occupies a cavity made for it. It is decked, quite water-tight, and held together by solid bolts. This ladder leads to a man-hole made in the hull of the Nautilus, that corresponds with a similar hole made in the side of the boat. By this double opening I get into the small vessel. They shut the one belonging, to the Nautilus, I shut the other by means of screw pressure. I undo the bolts, and the little boat goes up to the surface of the sea with prodigious rapidity. I then open the panel of the bridge, carefully shut till then; I mast it, hoist my sail, take my oars, and I’m off.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "27",
+   674
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "hole",
+  "shut",
+  "bolts",
+  "hull"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   116
+  ],
+  [
+   116,
+   183
+  ],
+  [
+   183,
+   316
+  ],
+  [
+   316,
+   368
+  ],
+  [
+   368,
+   459
+  ],
+  [
+   459,
+   557
+  ],
+  [
+   557,
+   674
+  ]
+ ],
+ "center": [
+  12,
+  116
+ ],
+ "quote": " This boat is attached to the upper part of the hull of the Nautilus, and occupies a cavity made for it.",
+ "contrast": " I then open the panel of the bridge, carefully shut till then; I mast it, hoist my sail, take my oars, and I’m off.”",
+ "previous": 0.4959586560726166,
+ "link": 585,
+ "similarity": 0.807,
+ "note": "邻段对照。跨章 585，共词 boat, pressure, screw, means。",
+ "ask": "结合「hole」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明小艇固定于鹦鹉螺号船体上部，嵌入专为其设计的舱室，说明其结构为可拆卸但稳固安装。通过双孔（船体与小艇各一）实现进出，操作依赖螺栓与压力盖。此设计确保密封性与快速升降，但未说明小艇如何脱离船体后仍保持稳定，亦未解释其升降动力来源。",
+ "anchor": "This boat is attached to the upper part of the hull of the Nautilus, a",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 281,
+  "total_tokens": 373,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

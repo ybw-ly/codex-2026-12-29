@@ -1,0 +1,58 @@
+{
+ "id": 50,
+ "text": "On perceiving me, the stranger addressed me in English, although with a foreign accent. “Before I come on board your vessel,” said he, “will you have the kindness to inform me whither you are bound?”",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "55",
+   199
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "foreign",
+  "inform",
+  "accent",
+  "whither"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   199
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "On perceiving me, the stranger addressed me in English, although with a foreign accent.",
+ "contrast": " “Before I come on board your vessel,” said he, “will you have the kindness to inform me whither you are bound?”",
+ "previous": 0.6794333457946777,
+ "link": 578,
+ "similarity": 0.723,
+ "note": "延续上段，线索「although」。跨章 578，共词 inform, english, addressed, will。",
+ "ask": "结合「foreign」，答复改变了先前哪项要求？",
+ "interpretation": "当陌生人注意到我时，他用带外国口音的英语与我交谈，表明他虽非母语者，但具备基本沟通能力。此行为暗示他可能具备跨文化接触经验，或为实用目的而选择英语。口音的存在说明其语言能力非纯正，但足以完成基本交流。未说明他为何选择英语而非其他语言，也未解释其“感知”我的具体方式。",
+ "anchor": "On perceiving me, the stranger addressed me in English, although with ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 161,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "感知"
+ ]
+}

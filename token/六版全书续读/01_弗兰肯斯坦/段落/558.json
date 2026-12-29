@@ -1,0 +1,71 @@
+{
+ "id": 558,
+ "text": "“You have destroyed the work which you began; what is it that you intend? Do you dare to break your promise? I have endured toil and misery: I left Switzerland with you; I crept along the shores of the Rhine, among its willow islands, and over the summits of its hills. I have dwelt many months in the heaths of England, and among the deserts of Scotland. I have endured incalculable fatigue, and cold, and hunger; do you dare destroy my hopes?”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "10",
+   445
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "dare",
+  "endured",
+  "dwelt",
+  "heaths"
+ ],
+ "spans": [
+  [
+   0,
+   73
+  ],
+  [
+   73,
+   108
+  ],
+  [
+   108,
+   269
+  ],
+  [
+   269,
+   355
+  ],
+  [
+   355,
+   445
+  ]
+ ],
+ "center": [
+  355,
+  445
+ ],
+ "quote": " I have endured incalculable fatigue, and cold, and hunger; do you dare destroy my hopes?”",
+ "contrast": " I have endured toil and misery: I left Switzerland with you; I crept along the shores of the Rhine, among its willow islands, and over the summits of its hills.",
+ "previous": 0.39419397711753845,
+ "link": 712,
+ "similarity": 0.7345,
+ "note": "邻段对照。跨章 712，共词 endured, deserts, began。",
+ "ask": "结合「dare」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示说话者承受了难以估量的疲惫、寒冷与饥饿，这些是其追随对方迁徙所付出的具象代价。短语“do you dare”构成质问，将身体苦难与情感期待绑定，暗示对方行为违背承诺。但原文未说明“这些苦难是否直接导致希望被摧毁”，也未解释“希望”具体指什么，因此无法判断苦难与结果之间是否存在因果关系。",
+ "anchor": "I have endured incalculable fatigue, and cold, and hunger; do you dare",
+ "offset": 356,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 226,
+  "total_tokens": 319,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这些苦难是否直接导致希望被摧毁",
+  "希望"
+ ]
+}

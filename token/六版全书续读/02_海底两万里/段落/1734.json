@@ -1,0 +1,63 @@
+{
+ "id": 1734,
+ "text": "“Doubtless; but to extract this money the expense would be greater than the profit. Here, on the contrary, I have but to pick up what man has lost; and not only in Vigo Bay, but in a thousand other spots where shipwrecks have happened, and which are marked on my submarine map. Can you understand now the source of the millions I am worth?”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "58",
+   340
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "expense",
+  "shipwrecks",
+  "source",
+  "extract"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   277
+  ],
+  [
+   277,
+   340
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "“Doubtless; but to extract this money the expense would be greater than the profit.",
+ "contrast": " Here, on the contrary, I have but to pick up what man has lost; and not only in Vigo Bay, but in a thousand other spots where shipwrecks have happened, and which are marked on my submarine map.",
+ "previous": 0.6290481686592102,
+ "link": 514,
+ "similarity": 0.6918,
+ "note": "邻段对照，线索「but」。跨章 514，共词 understand。",
+ "ask": "结合「expense」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语表明说话者承认某种可能性，但强调其成本过高，无法盈利。这与后文形成对比：他无需“提取”财富，而是“拾取”他人遗失之物，暗示其财富来自无成本的掠夺性回收。此对比凸显其商业模式的非传统性。但原文未解释他如何确保这些沉船位置的精确性，也未说明他是否已实际执行这些打捞。",
+ "anchor": "“Doubtless; but to extract this money the expense would be greater tha",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 199,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "提取",
+  "拾取"
+ ]
+}

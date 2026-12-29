@@ -1,0 +1,65 @@
+{
+ "id": 133,
+ "text": "“Very well, my worthy harpooner, if some vertebrate, several hundred yards long, and large in proportion, can maintain itself in such depths—of those whose surface is represented by millions of square inches, that is by tens of millions of pounds, we must estimate the pressure they undergo. Consider, then, what must be the resistance of their bony structure, and the strength of their organization to withstand such pressure!”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "35",
+   428
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "millions",
+  "pressure",
+  "vertebrate",
+  "withstand"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   291
+  ],
+  [
+   291,
+   428
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“Very well, my worthy harpooner, if some vertebrate, several hundred yards long, and large in proportion, can maintain itself in such depths—of those whose surface is represented by millions of square inches, that is by tens of millions of pound",
+ "contrast": " Consider, then, what must be the resistance of their bony structure, and the strength of their organization to withstand such pressure!”",
+ "previous": 0.3314717710018158,
+ "link": 1853,
+ "similarity": 0.7067,
+ "note": "与上段关联较弱，线索「if」。跨章 1853，共词 pressure, structure, resistance, pounds。",
+ "ask": "结合「millions」，动机来自自述还是旁观推断？",
+ "interpretation": "该段落以“Very well, my worthy harpooner, if some vertebrate, several hundred yards long”开篇，是对前文假设的承接，用以引出对巨型生物在深海高压下生存能力的推演。作者通过“几英里长”的生物体，强调其表面积巨大，从而压力巨大，进而推导其骨骼与组织需具备超常强度。此短语为论证起点，与后文“压力”“结构强度”形成因果链。未解决的问题：作者未说明如何验证此类生物是否真实存在，亦未解释“几英里长”是否为合理假设。",
+ "anchor": "“Very well, my worthy harpooner, if some vertebrate, several hundred y",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 137,
+  "prompt_tokens": 206,
+  "total_tokens": 343,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几英里长",
+  "压力",
+  "结构强度",
+  "几英里长"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 1986,
+ "text": "“Sir,” said I to Captain Nemo, “to you belongs the honor of first setting foot on this land.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "9",
+   93
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "setting",
+  "belongs",
+  "foot",
+  "honor"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "“Sir,” said I to Captain Nemo, “to you belongs the honor of first setting foot on this land.”",
+ "contrast": "",
+ "previous": 0.5065946578979492,
+ "link": 1443,
+ "similarity": 0.7517,
+ "note": "邻段对照。跨章 1443，共词 honor, nemo。",
+ "ask": "结合「setting」，答复改变了先前哪项要求？",
+ "interpretation": "我向尼莫船长致意，称其为“先生”，并明确指出他应享有“首次踏上此地”的荣誉。此句以尊称开头，强调对尼莫的敬意，同时将“荣誉”这一抽象概念具象化为“首次登陆”的具体行为，暗示该行为具有开创性与象征意义。但原文未说明“此地”为何处，亦未解释为何此荣誉归于尼莫，其依据尚不明确。",
+ "anchor": "“Sir,” said I to Captain Nemo, “to you belongs the honor of first sett",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 143,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "先生",
+  "首次踏上此地",
+  "荣誉",
+  "首次登陆",
+  "此地"
+ ]
+}

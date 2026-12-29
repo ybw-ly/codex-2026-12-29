@@ -1,0 +1,92 @@
+{
+ "id": 1796,
+ "text": "While I was trying to fix in my mind every detail of this grand landscape Captain Nemo remained motionless, as if petrified in mute ecstasy, leaning on a mossy stone. Was he dreaming of those generations long since disappeared? Was he asking them the secret of human destiny? Was it here this strange man came to steep himself in historical recollections and live again this ancient life—he who wanted no modern one? What would I not have given to know his thoughts, to share them, to understand them! We remained for an hour at this place, contemplating the vast plain under the brightness of the lava, which was sometimes wonderfully intense. Rapid tremblings ran along the mountain caused by internal bubblings, deep noises distinctly transmitted through the liquid medium were echoed with majestic grandeur. At this moment the moon appeared through the mass of waters and threw her pale rays on the buried continent. It was but a gleam, but what an indescribable effect! The captain rose, cast one last look on the immense plain, and then bade me follow him.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "58",
+   1062
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "plain",
+  "remained",
+  "generations",
+  "contemplating"
+ ],
+ "spans": [
+  [
+   0,
+   166
+  ],
+  [
+   166,
+   227
+  ],
+  [
+   227,
+   275
+  ],
+  [
+   275,
+   416
+  ],
+  [
+   416,
+   501
+  ],
+  [
+   501,
+   644
+  ],
+  [
+   644,
+   811
+  ],
+  [
+   811,
+   920
+  ],
+  [
+   920,
+   974
+  ],
+  [
+   974,
+   1062
+  ]
+ ],
+ "center": [
+  0,
+  166
+ ],
+ "quote": "While I was trying to fix in my mind every detail of this grand landscape Captain Nemo remained motionless, as if petrified in mute ecstasy, leaning on a mossy stone.",
+ "contrast": " The captain rose, cast one last look on the immense plain, and then bade me follow him.",
+ "previous": 0.5808982253074646,
+ "link": 2343,
+ "similarity": 0.84,
+ "note": "邻段对照，线索「if」。跨章 2343，共词 moon, look, deep, nemo。",
+ "ask": "结合「plain」，观察者看不到什么？",
+ "interpretation": "作者正专注凝视眼前壮丽的景观，试图将每一处细节刻入脑海，此时尼莫船长却静止不动，仿佛被震撼得石化。这一描写强调作者的主观沉浸与船长的沉默对比，暗示船长正被场景触发深层情感或回忆。船长的“凝固”与作者的“记录”形成张力，暗示他可能正经历超越视觉的体验。但作者未说明船长为何如此反应，也未解释他是否真的“梦见”过去，这仍是未解之谜。",
+ "anchor": "While I was trying to fix in my mind every detail of this grand landsc",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 331,
+  "total_tokens": 449,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "凝固",
+  "记录",
+  "梦见"
+ ]
+}

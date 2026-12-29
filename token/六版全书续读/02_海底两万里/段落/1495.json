@@ -1,0 +1,56 @@
+{
+ "id": 1495,
+ "text": "“No,” said I; “the creature is wounded—look at the blood; but your weapon has not stuck in his body.”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "33",
+   101
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "stuck",
+  "wounded",
+  "weapon",
+  "blood"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "“No,” said I; “the creature is wounded—look at the blood; but your weapon has not stuck in his body.”",
+ "contrast": "",
+ "previous": 0.4755280613899231,
+ "link": 1355,
+ "similarity": 0.6512,
+ "note": "邻段对照，线索「but」。跨章 1355，共词 blood, creature。",
+ "ask": "结合「stuck」，观察者看不到什么？",
+ "interpretation": "说话者否定对方的某种假设，指出“生物”确实受伤（有血迹），但对方的武器未嵌入其体内，暗示攻击未成功或武器无效。此句通过对比“受伤”与“未刺入”形成矛盾，强化对武器失效的质疑。未解决的问题：为何血迹存在却无武器残留？是否另有伤口？",
+ "anchor": "“No,” said I; “the creature is wounded—look at the blood; but your wea",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 146,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "生物",
+  "受伤",
+  "未刺入"
+ ]
+}

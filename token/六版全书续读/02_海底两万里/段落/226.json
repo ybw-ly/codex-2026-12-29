@@ -1,0 +1,62 @@
+{
+ "id": 226,
+ "text": "For a whole hour, the frigate kept up this pace, without gaining six feet. It was humiliating for one of the swiftest sailers in the American navy. A stubborn anger seized the crew; the sailors abused the monster, who, as before, disdained to answer them; the captain no longer contented himself with twisting his beard—he gnawed it.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "51",
+   333
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "gaining",
+  "swiftest",
+  "beard",
+  "navy"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   147
+  ],
+  [
+   147,
+   333
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "For a whole hour, the frigate kept up this pace, without gaining six feet.",
+ "contrast": " A stubborn anger seized the crew; the sailors abused the monster, who, as before, disdained to answer them; the captain no longer contented himself with twisting his beard—he gnawed it.",
+ "previous": 0.6111358404159546,
+ "link": 157,
+ "similarity": 0.736,
+ "note": "邻段对照。跨章 157，共词 sailors, monster。",
+ "ask": "结合「gaining」，动机来自自述还是旁观推断？",
+ "interpretation": "整小时中，护卫舰以相同速度航行，却未前进一步，凸显其被拖拽的无力感。此描述强调时间长度与微小位移的对比，凸显敌方力量之强与己方之挫败。船长啃咬胡须的动作，是情绪失控的具象化，与“未前进六英尺”形成心理与物理双重失败的呼应。未解决的问题：为何敌舰能维持如此稳定姿态而不被击退？",
+ "anchor": "For a whole hour, the frigate kept up this pace, without gaining six f",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 194,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未前进六英尺"
+ ]
+}

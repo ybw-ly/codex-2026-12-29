@@ -1,0 +1,74 @@
+{
+ "id": 1803,
+ "text": "About four o’clock the soil, generally composed of a thick mud mixed with petrified wood, changed by degrees, and it became more stony and seemed strewn with conglomerate and pieces of basalt, with a sprinkling of lava and sulphurous obsidian. I thought that a mountainous region was succeeding the long plains, and accordingly, after a few evolutions of the Nautilus, I saw the southerly horizon blocked by a high wall which seemed to close all exit. Its summit evidently passed the level of the ocean. It must be a continent, or at least an island—one of the Canaries, or of the Cape Verde Islands. The bearings not being yet taken, perhaps designedly, I was ignorant of our exact position. In any case, such a wall seemed to me to mark the limits of that Atlantis of which we had in reality passed over only the smallest part.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "6",
+   829
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "wall",
+  "conglomerate",
+  "evolutions",
+  "canaries"
+ ],
+ "spans": [
+  [
+   0,
+   243
+  ],
+  [
+   243,
+   451
+  ],
+  [
+   451,
+   503
+  ],
+  [
+   503,
+   600
+  ],
+  [
+   600,
+   692
+  ],
+  [
+   692,
+   829
+  ]
+ ],
+ "center": [
+  243,
+  451
+ ],
+ "quote": " I thought that a mountainous region was succeeding the long plains, and accordingly, after a few evolutions of the Nautilus, I saw the southerly horizon blocked by a high wall which seemed to close all exit.",
+ "contrast": " The bearings not being yet taken, perhaps designedly, I was ignorant of our exact position.",
+ "previous": 0.4347182512283325,
+ "link": 1990,
+ "similarity": 0.8083,
+ "note": "邻段对照，线索「yet」。跨章 1990，共词 sulphurous, strewn, lava, region。",
+ "ask": "结合「wall」，观察者看不到什么？",
+ "interpretation": "我推断前方地形由平原过渡为山地，这一判断基于土壤成分渐变——从含石化木的黏土转为砾岩、玄武岩及硫磺黑曜石，暗示地势抬升。此认知引导我调整航向，最终发现南侧地平线被高墙阻隔，推测为大陆或岛屿。该短语是后续地理判断的直接前提，但未说明为何仅凭土壤变化即可断定地形转折，亦未解释为何高墙即代表“亚特兰蒂斯”的边界，其地理关联性仍存疑。",
+ "anchor": "I thought that a mountainous region was succeeding the long plains, an",
+ "offset": 244,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 298,
+  "total_tokens": 424,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚特兰蒂斯"
+ ]
+}

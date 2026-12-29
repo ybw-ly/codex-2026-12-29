@@ -1,0 +1,21 @@
+{
+  "source": "index.json",
+  "source_sha": "80dca85bd90f96afd81c179dd7c3610745205efd5f7062b0233d943d72c2b130",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 02_海底两万里",
+    "id": "made:816b5e122c14b93d0d3156c1ea823428",
+    "version": "31cacf90df8e763a"
+  },
+  "output": "forward.txt",
+  "sha": "f275b266f04e6655f235cbe7bab2fc865806aab2003b584b067547aaa28ea5fc"
+}

@@ -1,0 +1,52 @@
+{
+ "id": 559,
+ "text": "“A speed of fifty miles an hour.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "38",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "fifty",
+  "hour",
+  "speed",
+  "miles"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  33
+ ],
+ "quote": "“A speed of fifty miles an hour.”",
+ "contrast": "",
+ "previous": 0.2710079550743103,
+ "link": 239,
+ "similarity": 0.5903,
+ "note": "与上段关联较弱。跨章 239，向量相近，未命中共词。",
+ "ask": "结合「fifty」，行动改变了谁的处境？",
+ "interpretation": "该短语明示一个具体速度值，即每小时五十英里，用于描述某物体或交通工具的运动速率。它与上下文中的时间、距离或安全标准可能形成对比或关联，但原文未提供其他细节以支撑其用途或后果。未解决的问题是：为何此处强调此速度？是否用于警示、记录或比较？原文未解释其语境功能。",
+ "anchor": "“A speed of fifty miles an hour.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 116,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

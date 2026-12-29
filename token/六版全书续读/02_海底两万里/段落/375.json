@@ -1,0 +1,47 @@
+{
+ "id": 375,
+ "text": "N.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "53",
+   2
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   2
+  ]
+ ],
+ "center": [
+  0,
+  2
+ ],
+ "quote": "N.",
+ "contrast": "",
+ "previous": 0.5887274146080017,
+ "link": 51,
+ "similarity": 0.7553,
+ "note": "邻段对照。跨章 51，向量相近，未命中共词。",
+ "ask": "结合「N.」，行动改变了谁的处境？",
+ "interpretation": "该段落未提供具体文本内容，仅标注“N.”，无实际事件、论证或工艺可分析。短语“N.”在原文中未与其他细节建立明确联系，亦无明示或暗示的上下文支撑其功能或意义。当前无法提出任何原文尚未解决的具体问题，因缺乏实质内容。此标注可能为占位符或排版遗漏，需补充原文方可进一步解析。",
+ "anchor": "N.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 104,
+  "total_tokens": 194,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

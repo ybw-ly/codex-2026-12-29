@@ -1,0 +1,70 @@
+{
+ "id": 743,
+ "text": "Our conversations are not always confined to his own history and misfortunes. On every point of general literature he displays unbounded knowledge and a quick and piercing apprehension. His eloquence is forcible and touching; nor can I hear him, when he relates a pathetic incident, or endeavours to move the passions of pity or love, without tears. What a glorious creature must he have been in the days of his prosperity when he is thus noble and godlike in ruin! He seems to feel his own worth and the greatness of his fall.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "36",
+   527
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "conversations",
+  "piercing",
+  "touching",
+  "prosperity"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ],
+  [
+   77,
+   185
+  ],
+  [
+   185,
+   349
+  ],
+  [
+   349,
+   465
+  ],
+  [
+   465,
+   527
+  ]
+ ],
+ "center": [
+  465,
+  527
+ ],
+ "quote": " He seems to feel his own worth and the greatness of his fall.",
+ "contrast": " On every point of general literature he displays unbounded knowledge and a quick and piercing apprehension.",
+ "previous": 0.6364041566848755,
+ "link": 68,
+ "similarity": 0.73,
+ "note": "邻段对照。跨章 68，共词 eloquence, pity, noble, creature。",
+ "ask": "结合「conversations」，观察者看不到什么？",
+ "interpretation": "该句明示作者观察到此人即便在落魄时仍具自知之明与对自身命运的深刻体认。前文描述其谈吐犀利、情感动人，暗示其人格魅力未因境遇衰败而消减。短语“feel his own worth and the greatness of his fall”与前文“noble and godlike in ruin”形成因果呼应，强调其精神高度。但原文未解释：为何作者如此确信此人“感觉”到自身价值？是否基于其言辞或行为？此为未明示的推断。",
+ "anchor": "He seems to feel his own worth and the greatness of his fall.",
+ "offset": 466,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 225,
+  "total_tokens": 350,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "感觉"
+ ]
+}

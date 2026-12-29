@@ -1,0 +1,87 @@
+{
+ "id": 236,
+ "text": "What a pursuit! No, I cannot describe the emotion that vibrated through me. Ned Land kept his post, harpoon in hand. Several times the animal let us gain upon it. “We shall catch it! We shall catch it!” cried the Canadian. But just as he was going to strike the cetacean stole away with a rapidity that could not be estimated at less than thirty miles an hour, and even during our maximum of speed it bullied the frigate, going round and round it. A cry of fury broke from everyone.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "61",
+   482
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "catch",
+  "vibrated",
+  "round",
+  "maximum"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   75
+  ],
+  [
+   75,
+   116
+  ],
+  [
+   116,
+   162
+  ],
+  [
+   162,
+   182
+  ],
+  [
+   182,
+   202
+  ],
+  [
+   202,
+   222
+  ],
+  [
+   222,
+   447
+  ],
+  [
+   447,
+   482
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "What a pursuit!",
+ "contrast": " But just as he was going to strike the cetacean stole away with a rapidity that could not be estimated at less than thirty miles an hour, and even during our maximum of speed it bullied the frigate, going round and round it.",
+ "previous": 0.6078343987464905,
+ "link": 1500,
+ "similarity": 0.8054,
+ "note": "邻段对照，线索「But」。跨章 1500，共词 land。",
+ "ask": "结合「catch」，动机来自自述还是旁观推断？",
+ "interpretation": "“what a pursuit!” 是对前文所描述追逐场面的感叹，强调其激烈与不可预测性。该短语紧接对尼德·兰持矛紧追、鲸鱼忽快忽绕的描写，凸显动作的动态张力。它明示作者对场面的惊叹，但未解释为何如此令人震撼——是速度、危险，还是心理冲击？原文未解答“为何如此令人难忘”的深层原因。",
+ "anchor": "What a pursuit!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 215,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what a pursuit!",
+  "为何如此令人难忘"
+ ]
+}

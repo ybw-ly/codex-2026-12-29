@@ -1,0 +1,57 @@
+{
+ "id": 132,
+ "text": "“The devil!” exclaimed Ned.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "34",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "devil",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   27
+  ]
+ ],
+ "center": [
+  12,
+  27
+ ],
+ "quote": " exclaimed Ned.",
+ "contrast": "“The devil!”",
+ "previous": 0.36265048384666443,
+ "link": 673,
+ "similarity": 0.8462,
+ "note": "与上段关联较弱。跨章 673，共词 exclaimed。",
+ "ask": "结合「devil」，答复改变了先前哪项要求？",
+ "interpretation": "“exclaimed Ned.”表明说话者是Ned，且他情绪激动，语气强烈，暗示他刚说出“the devil!”这一带有惊愕或愤怒色彩的短语。该结构明示了人物与情绪状态，但未说明他为何如此反应，也未交代听者或场景背景，因此无法判断其行为动机或社会语境。原文未解释Ned为何突然惊呼，也未说明“the devil”在此处是字面、比喻或咒骂用语。",
+ "anchor": "exclaimed Ned.",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 110,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the devil!",
+  "the devil"
+ ]
+}

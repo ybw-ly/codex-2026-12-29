@@ -1,0 +1,64 @@
+{
+ "id": 151,
+ "text": "I passed the night wretchedly. Sometimes my pulse beat so quickly and hardly that I felt the palpitation of every artery; at others, I nearly sank to the ground through languor and extreme weakness. Mingled with this horror, I felt the bitterness of disappointment; dreams that had been my food and pleasant rest for so long a space were now become a hell to me; and the change was so rapid, the overthrow so complete!",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "6",
+   418
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "overthrow",
+  "pulse",
+  "languor",
+  "weakness"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   198
+  ],
+  [
+   198,
+   418
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "I passed the night wretchedly.",
+ "contrast": " Sometimes my pulse beat so quickly and hardly that I felt the palpitation of every artery; at others, I nearly sank to the ground through languor and extreme weakness.",
+ "previous": 0.5528029203414917,
+ "link": 569,
+ "similarity": 0.7753,
+ "note": "邻段对照。跨章 569，共词 felt, passed, night。",
+ "ask": "结合「overthrow」，转变之前的必要条件是什么？",
+ "interpretation": "“我度过了一个凄惨的夜晚”表明主角在生理与心理上遭受双重折磨，脉搏紊乱、虚弱欲倒，同时情绪从希望跌入绝望。此句为全段情绪基调，统领后文对身体痛苦与精神崩溃的描写。它与“梦想化为地狱”形成因果：生理痛苦是外在表现，心理崩溃是内在根源。但原文未解释为何“一夜之间”状态剧变，也未说明是否因外部刺激或内在失控导致。",
+ "anchor": "I passed the night wretchedly.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 197,
+  "total_tokens": 304,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我度过了一个凄惨的夜晚",
+  "梦想化为地狱",
+  "一夜之间"
+ ]
+}

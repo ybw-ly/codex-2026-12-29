@@ -1,0 +1,71 @@
+{
+ "id": 161,
+ "text": "We ascended into my room, and the servant presently brought breakfast; but I was unable to contain myself. It was not joy only that possessed me; I felt my flesh tingle with excess of sensitiveness, and my pulse beat rapidly. I was unable to remain for a single instant in the same place; I jumped over the chairs, clapped my hands, and laughed aloud. Clerval at first attributed my unusual spirits to joy on his arrival; but when he observed me more attentively he saw a wildness in my eyes for which he could not account; and my loud, unrestrained, heartless laughter, frightened and astonished him.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "17",
+   601
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "unable",
+  "sensitiveness",
+  "clapped",
+  "unrestrained"
+ ],
+ "spans": [
+  [
+   0,
+   106
+  ],
+  [
+   106,
+   225
+  ],
+  [
+   225,
+   351
+  ],
+  [
+   351,
+   596
+  ],
+  [
+   596,
+   601
+  ]
+ ],
+ "center": [
+  0,
+  106
+ ],
+ "quote": "We ascended into my room, and the servant presently brought breakfast; but I was unable to contain myself.",
+ "contrast": " Clerval at first attributed my unusual spirits to joy on his arrival; but when he observed me more attentively he saw a wildness in my eyes for which he could not account; and my loud, unrestrained, heartless laughter, frightened and astonished",
+ "previous": 0.7694908976554871,
+ "link": 224,
+ "similarity": 0.7435,
+ "note": "延续上段，线索「but」。跨章 224，共词 aloud, spirits, hands。",
+ "ask": "结合「unable」，动机来自自述还是旁观推断？",
+ "interpretation": "我们进入我的房间，仆人随即端来早餐，这一场景标志着叙述者从外部环境转入私密空间，也暗示时间推移与日常仪式的恢复。但“presently”一词暗示早餐来得迅速，与后文“我无法自持”的异常状态形成对比，凸显情绪失控的突兀性。此句为后续心理描写提供物理锚点，却未解释为何早餐后情绪骤变，也未说明“仆人”是否与叙述者关系特殊——这是原文未解答的细节。",
+ "anchor": "We ascended into my room, and the servant presently brought breakfast;",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 245,
+  "total_tokens": 359,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我无法自持",
+  "仆人"
+ ]
+}

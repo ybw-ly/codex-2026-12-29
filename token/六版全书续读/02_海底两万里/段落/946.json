@@ -1,0 +1,56 @@
+{
+ "id": 946,
+ "text": "These fruits inclose no kernel. Conseil brought a dozen to Ned Land, who placed them on a coal fire, after having cut them in thick slices, and while doing this repeating:",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "29",
+   171
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "kernel",
+  "slices",
+  "repeating",
+  "inclose"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   171
+  ]
+ ],
+ "center": [
+  31,
+  171
+ ],
+ "quote": " Conseil brought a dozen to Ned Land, who placed them on a coal fire, after having cut them in thick slices, and while doing this repeating:",
+ "contrast": "These fruits inclose no kernel.",
+ "previous": 0.6636276841163635,
+ "link": 1078,
+ "similarity": 0.5946,
+ "note": "延续上段。跨章 1078，共词 conseil。",
+ "ask": "结合「kernel」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil 带了十二个果实给 Ned Land，后者将其切片后置于煤火上加热，此行为暗示果实可能需通过热处理才能食用或提取其内容物。短语“who placed them on a coal fire”明确描述了操作动作，与“cut them in thick slices”形成工艺连贯性，表明处理步骤有顺序。但原文未说明加热目的或果实是否真的可食用，这一功能性问题尚未解答。",
+ "anchor": "Conseil brought a dozen to Ned Land, who placed them on a coal fire, a",
+ "offset": 32,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 157,
+  "total_tokens": 257,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

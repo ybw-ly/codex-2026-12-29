@@ -1,0 +1,52 @@
+{
+ "id": 1751,
+ "text": "“Or rather his banking-house; by that I mean the ocean, where his riches are safer than in the chests of the state.”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "9",
+   116
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "chests",
+  "house",
+  "banking",
+  "safer"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "“Or rather his banking-house; by that I mean the ocean, where his riches are safer than in the chests of the state.”",
+ "contrast": "",
+ "previous": 0.5138256549835205,
+ "link": 1734,
+ "similarity": 0.5895,
+ "note": "邻段对照。跨章 1734，向量相近，未命中共词。",
+ "ask": "结合「chests」，观察者看不到什么？",
+ "interpretation": "“Or rather his banking-house”是比喻，指财富的存放处非传统银行，而是海洋——暗示财富以贸易或航海形式流通。后句“where his riches are safer than in the chests of the state”强调海洋比国家金库更安全，暗含对官方金融体系的不信任。但未说明为何海洋更安全，也未解释“riches”具体指什么资产，是货物、货币还是利润？",
+ "anchor": "“Or rather his banking-house; by that I mean the ocean, where his rich",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 144,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

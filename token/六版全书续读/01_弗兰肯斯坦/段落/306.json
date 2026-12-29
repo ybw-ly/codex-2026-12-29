@@ -1,0 +1,79 @@
+{
+ "id": 306,
+ "text": "“I expected this reception,” said the daemon. “All men hate the wretched; how, then, must I be hated, who am miserable beyond all living things! Yet you, my creator, detest and spurn me, they creature, to whom thou art bound by ties only dissoluble by the annihilation of one of us. You purpose to kill me. How dare you sport thus with life? Do your duty towards me, and I will do mine towards you and the rest of mankind. If you will comply with my conditions, I will leave them and you at peace; but if you refuse, I will glut the maw of death, until it be satiated with the blood of your remaining friends.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "10",
+   610
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "spurn",
+  "kill",
+  "glut",
+  "reception"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   144
+  ],
+  [
+   144,
+   282
+  ],
+  [
+   282,
+   306
+  ],
+  [
+   306,
+   341
+  ],
+  [
+   341,
+   422
+  ],
+  [
+   422,
+   610
+  ]
+ ],
+ "center": [
+  422,
+  610
+ ],
+ "quote": " If you will comply with my conditions, I will leave them and you at peace; but if you refuse, I will glut the maw of death, until it be satiated with the blood of your remaining friends.”",
+ "contrast": " Yet you, my creator, detest and spurn me, they creature, to whom thou art bound by ties only dissoluble by the annihilation of one of us.",
+ "previous": 0.780315101146698,
+ "link": 482,
+ "similarity": 0.866,
+ "note": "延续上段，线索「Yet」。跨章 482，共词 hated, will, mankind, towards。",
+ "ask": "结合「spurn」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示弗兰肯斯坦的造物主若接受其条件，将不再危害人类与自身。此为造物主的胁迫性承诺，与前文“你欲杀我”形成因果逻辑：条件服从是其停止复仇的前提。但原文未解决的核心问题在于：造物主所设“条件”具体为何？其是否可被人类理性接受？此问题未在段落中给出明确答案，仅暗示存在某种可协商的妥协。",
+ "anchor": "If you will comply with my conditions, I will leave them and you at pe",
+ "offset": 423,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 263,
+  "total_tokens": 367,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你欲杀我",
+  "条件"
+ ]
+}

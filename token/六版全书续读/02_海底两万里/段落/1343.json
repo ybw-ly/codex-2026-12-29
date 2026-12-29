@@ -1,0 +1,83 @@
+{
+ "id": 1343,
+ "text": "Captain Nemo pointed with his hand to the enormous heap of oysters; and I could well understand that this mine was inexhaustible, for nature’s creative power is far beyond man’s instinct of destruction. Ned Land, faithful to his instinct, hastened to fill a net which he carried by his side with some of the finest specimens. But we could not stop. We must follow the captain, who seemed to guide himself by paths known only to himself. The ground was sensibly rising, and sometimes, on holding up my arm, it was above the surface of the sea. Then the level of the bank would sink capriciously. Often we rounded high rocks scarped into pyramids. In their dark fractures huge crustacea, perched upon their high claws like some war-machine, watched us with fixed eyes, and under our feet crawled various kinds of annelides.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "33",
+   821
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "instinct",
+  "annelides",
+  "high",
+  "paths"
+ ],
+ "spans": [
+  [
+   0,
+   202
+  ],
+  [
+   202,
+   325
+  ],
+  [
+   325,
+   348
+  ],
+  [
+   348,
+   436
+  ],
+  [
+   436,
+   542
+  ],
+  [
+   542,
+   594
+  ],
+  [
+   594,
+   645
+  ],
+  [
+   645,
+   821
+  ]
+ ],
+ "center": [
+  0,
+  202
+ ],
+ "quote": "Captain Nemo pointed with his hand to the enormous heap of oysters; and I could well understand that this mine was inexhaustible, for nature’s creative power is far beyond man’s instinct of destruction.",
+ "contrast": " But we could not stop.",
+ "previous": 0.594818115234375,
+ "link": 2159,
+ "similarity": 0.8542,
+ "note": "邻段对照，线索「But」。跨章 2159，共词 high, crustacea, finest, sink。",
+ "ask": "结合「instinct」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长用手指向堆积如山的牡蛎，这一动作暗示他正引导众人进入一个自然造物的奇观区，而非单纯展示资源。此行为与后文“我们无法阻止”形成对比，凸显船长的主导性。堆叠的牡蛎象征自然的丰饶，与“人类破坏本能”形成张力，强化生态主题。但原文未解释为何船长特意指向此处，也未说明这些牡蛎是否具特殊用途或象征意义，这一动机仍存疑。",
+ "anchor": "Captain Nemo pointed with his hand to the enormous heap of oysters; an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 294,
+  "total_tokens": 406,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们无法阻止",
+  "人类破坏本能"
+ ]
+}

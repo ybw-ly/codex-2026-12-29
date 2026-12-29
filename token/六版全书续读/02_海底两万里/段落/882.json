@@ -1,0 +1,74 @@
+{
+ "id": 882,
+ "text": "It was then three in the afternoon. The tide began to recede, being quite full. The Nautilus approached the island, that I still saw, with its remarkable border of screw-pines. He stood off it at about two miles distant. Suddenly a shock overthrew me. The Nautilus just touched a rock, and stayed immovable, laying lightly to port side.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "18",
+   336
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "overthrew",
+  "border",
+  "pines",
+  "stayed"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   79
+  ],
+  [
+   79,
+   176
+  ],
+  [
+   176,
+   220
+  ],
+  [
+   220,
+   251
+  ],
+  [
+   251,
+   336
+  ]
+ ],
+ "center": [
+  251,
+  336
+ ],
+ "quote": " The Nautilus just touched a rock, and stayed immovable, laying lightly to port side.",
+ "contrast": " The tide began to recede, being quite full.",
+ "previous": 0.5878558158874512,
+ "link": 1976,
+ "similarity": 0.85,
+ "note": "邻段对照。跨章 1976，共词 shock, three, nautilus。",
+ "ask": "结合「overthrew」，转变之前的必要条件是什么？",
+ "interpretation": "“the Nautilus just touched a rock, and stayed immovable, laying lightly”描述潜艇在接近岛屿时意外触礁，但未沉没或剧烈受损，仅轻微搁浅于船体左侧。此句强调动作的突然性与后果的轻微性，暗示潜艇具备良好操控性或结构强度。未说明为何触礁后未继续前行，也未解释“laying lightly”的具体技术含义，是原文未解答的细节。",
+ "anchor": "The Nautilus just touched a rock, and stayed immovable, laying lightly",
+ "offset": 252,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 192,
+  "total_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Nautilus just touched a rock, and stayed immovable, laying lightly"
+ ]
+}

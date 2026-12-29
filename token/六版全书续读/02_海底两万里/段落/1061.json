@@ -1,0 +1,53 @@
+{
+ "id": 1061,
+ "text": "“No, captain; but a danger still exists.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "63",
+   41
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "exists",
+  "danger"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ]
+ ],
+ "center": [
+  0,
+  41
+ ],
+ "quote": "“No, captain; but a danger still exists.”",
+ "contrast": "",
+ "previous": 0.5850814580917358,
+ "link": 1484,
+ "similarity": 0.7007,
+ "note": "邻段对照，线索「but」。跨章 1484，共词 danger。",
+ "ask": "结合「exists」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是回应“船长，危险已解除”的否定，强调危险并未完全消除。说话者承认当前状况并非安全，但未明确说明危险性质或来源，仅指出其持续存在。此语暗示某种隐性威胁或未被解决的隐患，与前文的“解除”形成对比。未说明危险为何未解除，也未交代应对措施，是原文尚未解决的具体问题。",
+ "anchor": "“No, captain; but a danger still exists.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 120,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长，危险已解除",
+  "解除"
+ ]
+}

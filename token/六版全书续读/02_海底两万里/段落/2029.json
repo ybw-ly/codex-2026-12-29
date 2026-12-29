@@ -1,0 +1,56 @@
+{
+ "id": 2029,
+ "text": "Saying which, Captain Nemo unfurled a black banner, bearing an N in gold quartered on its bunting. Then turning toward the orb of day, whose last rays lapped the horizon of the sea, he exclaimed:",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "52",
+   195
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "unfurled",
+  "bunting",
+  "banner",
+  "quartered"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   195
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "Saying which, Captain Nemo unfurled a black banner, bearing an N in gold quartered on its bunting.",
+ "contrast": " Then turning toward the orb of day, whose last rays lapped the horizon of the sea, he exclaimed:",
+ "previous": 0.3513956069946289,
+ "link": 2323,
+ "similarity": 0.7898,
+ "note": "与上段关联较弱。跨章 2323，共词 unfurled, black, nemo。",
+ "ask": "结合「unfurled」，答复改变了先前哪项要求？",
+ "interpretation": "“Saying which”表明前文话语刚结束，Nemo立即行动，凸显其果断。他升起黑旗，旗上金N标志象征身份或立场，与“orb of day”形成视觉与象征对比——黑旗代表决绝，日落象征终结或转折。此动作强化其权威与仪式感。但原文未说明该旗帜是否首次出现，亦未解释“N”为何具特殊含义，其象征意义仍悬而未决。",
+ "anchor": "Saying which, Captain Nemo unfurled a black banner, bearing an N in go",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 167,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

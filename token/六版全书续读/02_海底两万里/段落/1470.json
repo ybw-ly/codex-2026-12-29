@@ -1,0 +1,54 @@
+{
+ "id": 1470,
+ "text": "“No, Ned,” I replied; “but I have not your eyes, you know.”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "8",
+   59
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "eyes",
+  "know",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ]
+ ],
+ "center": [
+  0,
+  59
+ ],
+ "quote": "“No, Ned,” I replied; “but I have not your eyes, you know.”",
+ "contrast": "",
+ "previous": 0.4047345519065857,
+ "link": 948,
+ "similarity": 0.7468,
+ "note": "邻段对照，线索「but」。跨章 948，向量相近，未命中共词。",
+ "ask": "结合「eyes」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者对Ned的回应，明确否定Ned的某种假设或期待。说话者承认自己“没有你的眼睛”，暗示自己在观察力或判断力上不如Ned，但“you know”一词带出一种自知之明的语气，可能暗含谦逊或无奈。此句未解释“眼睛”具体指视觉能力还是象征性认知力，也未说明Ned此前说了什么，因此无法判断对话的完整语境。",
+ "anchor": "“No, Ned,” I replied; “but I have not your eyes, you know.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 136,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "没有你的眼睛",
+  "眼睛"
+ ]
+}

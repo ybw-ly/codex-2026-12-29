@@ -1,0 +1,50 @@
+{
+ "id": 1552,
+ "text": "“It will come to an end, Ned.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "20",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "come",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“It will come to an end, Ned.”",
+ "contrast": "",
+ "previous": 0.4867036044597626,
+ "link": 637,
+ "similarity": 0.8057,
+ "note": "邻段对照。跨章 637，向量相近，未命中共词。",
+ "ask": "结合「come」，转变之前的必要条件是什么？",
+ "interpretation": "这句话是说话者对奈德的直接宣告，暗示某场冲突或状态即将终结。其语气带有终结性与预示感，可能针对战争、政治危机或个人命运。Ned作为听者，被赋予了角色关联，暗示他将经历或见证这一终结。但未说明“它”具体指什么，也未交代说话者身份或动机，因此“它”所指对象仍属未解之谜。",
+ "anchor": "“It will come to an end, Ned.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 118,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

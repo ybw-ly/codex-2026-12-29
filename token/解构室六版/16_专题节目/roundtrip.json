@@ -1,0 +1,21 @@
+{
+  "domain": "16_专题节目",
+  "project": "p2f5bc74a821147de",
+  "node": "nadce6c193e764018",
+  "rev": 4,
+  "trial": "解构室 · 16_专题节目",
+  "card": "item:3041288b0109fb6d43fbf7d2c3e6f45d",
+  "asset": "made:edf4ca82f16d27fc3fc8e60c43c4830a",
+  "sha": "8a4e1c3a43d84f8b3d0ec789e6e794e5c83bc6d449b3c2d94f30459017570a8d",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

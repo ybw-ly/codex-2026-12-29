@@ -1,0 +1,55 @@
+{
+ "id": 1482,
+ "text": "“Only,” continued the captain, “I advise you for your own sake not to miss the creature.”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "20",
+   89
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "advise",
+  "sake",
+  "miss",
+  "creature"
+ ],
+ "spans": [
+  [
+   0,
+   89
+  ]
+ ],
+ "center": [
+  0,
+  89
+ ],
+ "quote": "“Only,” continued the captain, “I advise you for your own sake not to miss the creature.”",
+ "contrast": "",
+ "previous": 0.3711181581020355,
+ "link": 1925,
+ "similarity": 0.7057,
+ "note": "与上段关联较弱。跨章 1925，向量相近，未命中共词。",
+ "ask": "结合「advise」，动机来自自述还是旁观推断？",
+ "interpretation": "“Only”在此处强调转折，暗示前文可能有相反建议或预期，而“我建议你为自身利益不要错过它”则明确表达劝告意图。该句承接前文语境，通过“for your own sake”强化劝告的利害关系，暗示该“creature”具有不可忽视的价值或危险性。但原文未说明“creature”具体为何物，也未解释为何“only”在此处转折，其语用动机尚不明确。",
+ "anchor": "“Only,” continued the captain, “I advise you for your own sake not to ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 139,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我建议你为自身利益不要错过它",
+  "only"
+ ]
+}

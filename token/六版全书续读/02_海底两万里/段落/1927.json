@@ -1,0 +1,63 @@
+{
+ "id": 1927,
+ "text": "The Canadian did not put himself out enough to shrug his shoulders. Attack cetacea with blows of a spur! Who had ever heard of such a thing?",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "65",
+   140
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "shrug",
+  "blows",
+  "cetacea",
+  "shoulders"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   104
+  ],
+  [
+   104,
+   140
+  ]
+ ],
+ "center": [
+  67,
+  104
+ ],
+ "quote": " Attack cetacea with blows of a spur!",
+ "contrast": "The Canadian did not put himself out enough to shrug his shoulders.",
+ "previous": 0.6227864027023315,
+ "link": 2231,
+ "similarity": 0.7294,
+ "note": "邻段对照。跨章 2231，共词 canadian。",
+ "ask": "结合「shrug」，行动改变了谁的处境？",
+ "interpretation": "该短语描述一种荒谬的攻击方式，即用马蹄铁攻击鲸类，这在现实中毫无依据，凸显作者对荒唐行为的讽刺。前文提到加拿大人未表现出不屑或无奈，暗示其对这种荒谬行为的默许或冷漠。此句与“谁听说过”形成反差，强化荒谬感。未解决的问题：为何作者选择“马蹄铁”而非其他工具？是否暗含特定象征？",
+ "anchor": "Attack cetacea with blows of a spur!",
+ "offset": 68,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 141,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "谁听说过",
+  "马蹄铁"
+ ]
+}

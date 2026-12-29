@@ -1,0 +1,75 @@
+{
+ "id": 1854,
+ "text": "“What a situation to be in!” I exclaimed. “To overrun these deep regions where man has never trod! Look, captain, look at these magnificent rocks, these uninhabited grottoes, these lowest receptacles of the globe, where life is no longer possible! What unknown sights are here! Why should we be unable to preserve a remembrance of them?”",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "9",
+   337
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "look",
+  "overrun",
+  "uninhabited",
+  "sights"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   41
+  ],
+  [
+   41,
+   98
+  ],
+  [
+   98,
+   247
+  ],
+  [
+   247,
+   277
+  ],
+  [
+   277,
+   337
+  ]
+ ],
+ "center": [
+  98,
+  247
+ ],
+ "quote": " Look, captain, look at these magnificent rocks, these uninhabited grottoes, these lowest receptacles of the globe, where life is no longer possible!",
+ "contrast": " Why should we be unable to preserve a remembrance of them?”",
+ "previous": 0.587704062461853,
+ "link": 1780,
+ "similarity": 0.7537,
+ "note": "邻段对照，线索「Why」。跨章 1780，共词 regions, rocks。",
+ "ask": "结合「look」，观察者看不到什么？",
+ "interpretation": "作者通过“Look, captain, look at these magnificent rocks, these uninhabited grottoes”这一呼告，强调眼前地貌的壮丽与荒寂，意在唤起同伴对自然奇观的直观震撼。此句与前文“从未有人踏足之地”形成空间上的纵深感，强化探索的孤绝性。但作者未解释为何这些景观值得铭记，也未说明“保存记忆”的具体方式，这一动机仍悬而未决。",
+ "anchor": "Look, captain, look at these magnificent rocks, these uninhabited grot",
+ "offset": 99,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 193,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "从未有人踏足之地",
+  "保存记忆"
+ ]
+}

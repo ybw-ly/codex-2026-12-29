@@ -1,0 +1,54 @@
+{
+ "id": 1837,
+ "text": "We had arrived at the foot of some sturdy dragon trees, which had pushed aside the rocks with their strong roots, when Ned Land exclaimed:",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "40",
+   138
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "dragon",
+  "aside",
+  "roots",
+  "pushed"
+ ],
+ "spans": [
+  [
+   0,
+   138
+  ]
+ ],
+ "center": [
+  0,
+  138
+ ],
+ "quote": "We had arrived at the foot of some sturdy dragon trees, which had pushed aside the rocks with their strong roots, when Ned Land exclaimed:",
+ "contrast": "",
+ "previous": 0.6004905700683594,
+ "link": 957,
+ "similarity": 0.7247,
+ "note": "邻段对照。跨章 957，共词 trees, land。",
+ "ask": "结合「dragon」，观察者看不到什么？",
+ "interpretation": "我们抵达了龙树根部，这些树根强劲到能推开岩石。此句明示环境险峻，龙树根系强大，暗示自然力量之盛。短语“push aside the rocks”与“sturdy”形成因果：根系坚固→推移巨石。未解问题：为何龙树根系如此发达？是否与地质或气候有关？原文未提。",
+ "anchor": "We had arrived at the foot of some sturdy dragon trees, which had push",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 143,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "push aside the rocks"
+ ]
+}

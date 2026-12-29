@@ -1,0 +1,50 @@
+{
+ "id": 1058,
+ "text": "“Exactly, and I came to say to you—”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "60",
+   36
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "exactly",
+  "came"
+ ],
+ "spans": [
+  [
+   0,
+   36
+  ]
+ ],
+ "center": [
+  0,
+  36
+ ],
+ "quote": "“Exactly, and I came to say to you—”",
+ "contrast": "",
+ "previous": 0.4088082015514374,
+ "link": 2200,
+ "similarity": 0.6307,
+ "note": "邻段对照。跨章 2200，向量相近，未命中共词。",
+ "ask": "结合「exactly」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为对话转折点，表明说话者认同前文观点后，即将提出新内容。其“Exactly”强化认同，暗示前文有共识基础；“I came to say to you—”则预示后续将主动传递信息，具有目的性。但未说明所“说”的具体内容，也未明确对方是否已预期此转折，故仍存疑：说话者是否在引导对方注意后续重点？其意图是否隐含说服或警示？",
+ "anchor": "“Exactly, and I came to say to you—”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 124,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

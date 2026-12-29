@@ -1,0 +1,63 @@
+{
+ "id": 1602,
+ "text": "They were ingots of gold. From whence came this precious metal, which represented an enormous sum? Where did the captain gather this gold from and what was he going to do with it?",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "71",
+   179
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "gold",
+  "whence",
+  "gather",
+  "ingots"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   98
+  ],
+  [
+   98,
+   179
+  ]
+ ],
+ "center": [
+  98,
+  179
+ ],
+ "quote": " Where did the captain gather this gold from and what was he going to do with it?",
+ "contrast": " From whence came this precious metal, which represented an enormous sum?",
+ "previous": 0.6010407209396362,
+ "link": 1730,
+ "similarity": 0.6067,
+ "note": "邻段对照。跨章 1730，共词 gold, ingots, precious。",
+ "ask": "结合「gold」，答复改变了先前哪项要求？",
+ "interpretation": "该短语聚焦于对船长获取黄金来源及用途的追问，暗示其行为异常且动机不明。前文提及“金锭”与“巨额价值”，但未说明金子如何进入船长之手，亦未解释其后续用途。明示部分为对事实的质疑，猜测部分则隐含对船长行为的道德或法律疑虑。原文未解决的核心问题：船长是否合法获得黄金？其行为是否与海盗或走私有关？",
+ "anchor": "Where did the captain gather this gold from and what was he going to d",
+ "offset": 99,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 153,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "金锭",
+  "巨额价值"
+ ]
+}

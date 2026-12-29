@@ -1,0 +1,56 @@
+{
+ "id": 2154,
+ "text": "“What do you mean?” said Conseil.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "9",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "mean",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“What do you mean?”",
+ "contrast": " said Conseil.",
+ "previous": 0.392483115196228,
+ "link": 801,
+ "similarity": 0.84,
+ "note": "邻段对照。跨章 801，共词 conseil。",
+ "ask": "结合「mean」，答复改变了先前哪项要求？",
+ "interpretation": "“what do you mean”是康塞尔直接对前文疑问的回应，表明他尚未理解对方话语的含义，或对对方的表述感到困惑。该短语作为对话中的转折点，暗示前文存在语义模糊或未被充分解释的内容。它与康塞尔的被动反应形成对比，凸显其角色的服从性。但原文未说明康塞尔为何困惑，也未交代前文具体说了什么，导致语境缺失。",
+ "anchor": "“What do you mean?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 114,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what do you mean"
+ ]
+}

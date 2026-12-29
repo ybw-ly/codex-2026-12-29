@@ -1,0 +1,57 @@
+{
+ "id": 881,
+ "text": "I wondered if Captain Nemo, foolishly imprudent, would steer his vessel into that pass where Dumont d’Urville’s two corvettes touched; when, swerving again, and cutting straight through to the west, he steered for the island of Gilboa.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "17",
+   235
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "wondered",
+  "steer",
+  "corvettes",
+  "imprudent"
+ ],
+ "spans": [
+  [
+   0,
+   235
+  ]
+ ],
+ "center": [
+  0,
+  235
+ ],
+ "quote": "I wondered if Captain Nemo, foolishly imprudent, would steer his vessel into that pass where Dumont d’Urville’s two corvettes touched; when, swerving again, and cutting straight through to the west, he steered for the island of Gilboa.",
+ "contrast": "",
+ "previous": 0.7006092667579651,
+ "link": 2287,
+ "similarity": 0.7369,
+ "note": "延续上段，线索「if」。跨章 2287，共词 nemo。",
+ "ask": "结合「wondered」，动机来自自述还是旁观推断？",
+ "interpretation": "作者推测尼莫船长若“愚蠢鲁莽”，可能驶入杜蒙·杜尔维尔两艘护卫舰曾经过的海峡；但实际他转向西行，直奔吉尔boa岛。此句以“我怀疑”引出假设性判断，将“愚蠢鲁莽”作为对船长行为的道德评价，与后文实际航向形成对比。未解决的问题：作者为何用“愚蠢鲁莽”形容船长？是否基于前文暗示的危险？",
+ "anchor": "I wondered if Captain Nemo, foolishly imprudent, would steer his vesse",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 174,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "愚蠢鲁莽",
+  "我怀疑",
+  "愚蠢鲁莽",
+  "愚蠢鲁莽"
+ ]
+}

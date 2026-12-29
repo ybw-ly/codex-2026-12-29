@@ -1,0 +1,54 @@
+{
+ "id": 1163,
+ "text": "“Are you a doctor, M. Aronnax?”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "11",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "doctor",
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   31
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“Are you a doctor, M.",
+ "contrast": " Aronnax?”",
+ "previous": 0.4546281695365906,
+ "link": 1599,
+ "similarity": 0.8462,
+ "note": "邻段对照。跨章 1599，共词 aronnax。",
+ "ask": "结合「doctor」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接提问，用于确认对方身份，带有正式礼貌语气。称呼“M.”表明说话者尊重对方，符合19世纪欧洲社会礼仪。提问内容聚焦“doctor”，暗示对方可能具备医学背景或学术头衔。此句未揭示提问者动机，仅确认身份，未展开后续行动或深层意图。问题未解决：提问者为何如此关切对方是否为医生？是否与当前情境有直接关联？",
+ "anchor": "“Are you a doctor, M.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 121,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

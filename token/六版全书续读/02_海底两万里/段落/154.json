@@ -1,0 +1,88 @@
+{
+ "id": 154,
+ "text": "The 20th of July, the Tropic of Capricorn was cut by 105° of longitude,and the 27th of the same month we crossed the equator on the 110th meridian. This passed, the frigate took a more decided westerly direction, and scoured the central waters of the Pacific. Commander Farragut thought, and with reason, that it was better to remain in deep water, and keep clear of continents or islands, which the beast itself seemed to shun (perhaps because there was not enough water for him! suggested the greater part of the crew). The frigate passed at some distance from the Marquesas and the Sandwich Islands, crossed the Tropic of Cancer, and made for the China Seas. We were on the theater of the last diversions of the monster; and to say truth, we no longer lived on board. Hearts palpitated, fearfully preparing themselves for future incurable aneurism. The entire ship’s crew were undergoing a nervous excitement, of which I can give no idea; they could not eat, they could not sleep: twenty times a day, a misconception or an optical illusion of some sailor seated on the taffrail would cause dreadful perspirations, and these emotions, twenty times repeated, kept us in a state of excitement so violent that a reaction was unavoidable.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "15",
+   1236
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "excitement",
+  "tropic",
+  "crossed",
+  "times"
+ ],
+ "spans": [
+  [
+   0,
+   147
+  ],
+  [
+   147,
+   259
+  ],
+  [
+   259,
+   480
+  ],
+  [
+   480,
+   521
+  ],
+  [
+   521,
+   661
+  ],
+  [
+   661,
+   770
+  ],
+  [
+   770,
+   851
+  ],
+  [
+   851,
+   1096
+  ],
+  [
+   1096,
+   1236
+  ]
+ ],
+ "center": [
+  0,
+  147
+ ],
+ "quote": "The 20th of July, the Tropic of Capricorn was cut by 105° of longitude,and the 27th of the same month we crossed the equator on the 110th meridian.",
+ "contrast": " Commander Farragut thought, and with reason, that it was better to remain in deep water, and keep clear of continents or islands, which the beast itself seemed to shun (perhaps because there was not enough water for him!",
+ "previous": 0.6554074287414551,
+ "link": 797,
+ "similarity": 0.7929,
+ "note": "邻段对照，线索「because」。跨章 797，共词 tropic, crossed, islands, sandwich。",
+ "ask": "结合「excitement」，动机来自自述还是旁观推断？",
+ "interpretation": "七月二十日，船行至南回归线被经度105°横切之处，表明船已穿越南纬23.5°，进入南半球热带海域。此句为航行坐标记录，与后文“穿越赤道”“向西航行”形成地理序列，暗示船正深入太平洋中央。但未说明为何此坐标点被特意记录，亦未解释其与“怪物”活动区域的关联，读者仍不知作者为何强调此经纬度。",
+ "anchor": "The 20th of July, the Tropic of Capricorn was cut by 105° of longitude",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 407,
+  "total_tokens": 513,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "穿越赤道",
+  "向西航行",
+  "怪物"
+ ]
+}

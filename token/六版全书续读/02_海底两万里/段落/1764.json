@@ -1,0 +1,53 @@
+{
+ "id": 1764,
+ "text": "“Propose, captain.”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "22",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "propose"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“Propose, captain.”",
+ "contrast": "",
+ "previous": 0.6001958847045898,
+ "link": 2255,
+ "similarity": 0.7575,
+ "note": "邻段对照。跨章 2255，向量相近，未命中共词。",
+ "ask": "结合「propose」，答复改变了先前哪项要求？",
+ "interpretation": "“Propose, captain.”是命令式短语，直译为“提议，船长”，暗示说话者要求船长提出方案或决策。该短语在语境中可能用于紧急或权威场合，体现下属对上级的直接指令。其“propose”一词强调行动导向，而“captain”则赋予权威性。未说明提议内容或情境，故无法判断是否为战术、策略或日常指令。原文未解释“提议”具体指什么，也未说明为何此时需船长提出。",
+ "anchor": "“Propose, captain.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 112,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "提议，船长",
+  "propose",
+  "提议"
+ ]
+}

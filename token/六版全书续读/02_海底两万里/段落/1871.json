@@ -1,0 +1,54 @@
+{
+ "id": 1871,
+ "text": "“Certainly, under existing conditions, ten men, at the most, ought to be enough.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "9",
+   81
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "existing",
+  "conditions",
+  "ought",
+  "certainly"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ]
+ ],
+ "center": [
+  0,
+  81
+ ],
+ "quote": "“Certainly, under existing conditions, ten men, at the most, ought to be enough.”",
+ "contrast": "",
+ "previous": 0.44351857900619507,
+ "link": 1022,
+ "similarity": 0.6428,
+ "note": "邻段对照。跨章 1022，向量相近，未命中共词。",
+ "ask": "结合「existing」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示在当前条件下，十人最多足以应对。此判断基于对现状的评估，隐含前提为资源与任务匹配。短语“under existing conditions”限定判断范围，强调现实约束；“at the most”设上限，暗示实际可能更少。未解决的问题：何为“足够”？是否考虑突发状况或效率波动？",
+ "anchor": "“Certainly, under existing conditions, ten men, at the most, ought to ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 136,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "足够"
+ ]
+}

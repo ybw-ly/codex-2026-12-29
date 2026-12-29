@@ -1,0 +1,72 @@
+{
+ "id": 391,
+ "text": "“The Turk allowed this intimacy to take place, and encouraged the hopes of the youthful lovers, while in his heart he had formed far other plans. He loathed the idea that his daughter should be united to a Christian; but he feared the resentment of Felix, if he should appear lukewarm; for he knew that he was still in the power of his deliverer, if he should choose to betray him to the Italian state which they inhabited. He revolved a thousand plans by which he should be enabled to prolong the deceit until it might be no longer necessary, and secretly to take his daughter with him when he departed. His plans were facilitated by the news which arrived from Paris.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "13",
+   669
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "plans",
+  "daughter",
+  "take",
+  "encouraged"
+ ],
+ "spans": [
+  [
+   0,
+   145
+  ],
+  [
+   145,
+   390
+  ],
+  [
+   390,
+   423
+  ],
+  [
+   423,
+   604
+  ],
+  [
+   604,
+   669
+  ]
+ ],
+ "center": [
+  0,
+  145
+ ],
+ "quote": "“The Turk allowed this intimacy to take place, and encouraged the hopes of the youthful lovers, while in his heart he had formed far other plans.",
+ "contrast": " He loathed the idea that his daughter should be united to a Christian; but he feared the resentment of Felix, if he should appear lukewarm; for he knew that he was still in the power of his deliverer, if he should choose to betray him to the It",
+ "previous": 0.6410927176475525,
+ "link": 95,
+ "similarity": 0.6796,
+ "note": "邻段对照，线索「but」。跨章 95，共词 united。",
+ "ask": "结合「plans」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明土耳其人表面上默许并推动青年男女的亲密关系，实则暗中另有图谋。他虽厌恶女儿与基督徒结合，却因惧怕被救赎者菲利克斯报复而不敢揭穿。此“允许”与“鼓励”是其维持假象的策略，为后续私带女儿离境铺路。但原文未说明他为何在明知对方掌握其命运时仍选择纵容，亦未交代其“鼓励”的具体手段或心理动机。",
+ "anchor": "“The Turk allowed this intimacy to take place, and encouraged the hope",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 251,
+  "total_tokens": 358,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "允许",
+  "鼓励",
+  "鼓励"
+ ]
+}

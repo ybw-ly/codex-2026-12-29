@@ -1,0 +1,21 @@
+{
+  "source": "ui.json",
+  "source_sha": "3549c02182055d37acd3a2c13430815e3d0863411f42817a0d3dcab0abdb0def",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 10_资源调度",
+    "id": "made:2baf4e597482ac964894326911a0680b",
+    "version": "59344a2b8d14afb7"
+  },
+  "output": "forward.txt",
+  "sha": "48241239748719569e5285085da4e1a41c8997cd9cdc50119146fa4862bf91af"
+}

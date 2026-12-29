@@ -1,0 +1,117 @@
+{
+ "id": 134,
+ "text": "One of the phenomena which had peculiarly attracted my attention was the structure of the human frame, and, indeed, any animal endued with life. Whence, I often asked myself, did the principle of life proceed? It was a bold question, and one which has ever been considered as a mystery; yet with how many things are we upon the brink of becoming acquainted, if cowardice or carelessness did not restrain our inquiries. I revolved these circumstances in my mind, and determined thenceforth to apply myself more particularly to those branches of natural philosophy which relate to physiology. Unless I had been animated by an almost supernatural enthusiasm, my application to this study would have been irksome, and almost intolerable. To examine the causes of life, we must first have recourse to death. I became acquainted with the science of anatomy: but this was not sufficient; I must also observe the natural decay and corruption of the human body. In my education my father had taken the greatest precautions that my mind should be impressed with no supernatural horrors. I do not ever remember to have trembled at a tale of superstition, or to have feared the apparition of a spirit. Darkness had no effect upon my fancy; and a churchyard was to me merely the receptacle of bodies deprived of life, which, from being the seat of beauty and strength, had become food for the worm. Now I was led to examine the cause and progress of this decay, and forced to spend days and nights in vaults and charnel-houses. My attention was fixed upon every object the most insupportable to the delicacy of the human feelings. I saw how the fine form of man was degraded and wasted; I beheld the corruption of death succeed to the blooming cheek of life; I saw how the worm inherited the wonders of the eye and brain. I paused, examining and analysing all the minutiae of causation, as exemplified in the change from life to death, and death to life, until from the midst of this darkness a sudden light broke in upon me—a light so brilliant and wondrous, yet so simple, that while I became dizzy with the immensity of the prospect which it illustrated, I was surprised, that among so many men of genius who had directed their inquiries towards the same science, that I alone should be reserved to discover so astonishing a secret.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "4",
+   2322
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "corruption",
+  "examine",
+  "decay",
+  "worm"
+ ],
+ "spans": [
+  [
+   0,
+   144
+  ],
+  [
+   144,
+   209
+  ],
+  [
+   209,
+   418
+  ],
+  [
+   418,
+   590
+  ],
+  [
+   590,
+   733
+  ],
+  [
+   733,
+   802
+  ],
+  [
+   802,
+   952
+  ],
+  [
+   952,
+   1076
+  ],
+  [
+   1076,
+   1189
+  ],
+  [
+   1189,
+   1385
+  ],
+  [
+   1385,
+   1514
+  ],
+  [
+   1514,
+   1617
+  ],
+  [
+   1617,
+   1808
+  ],
+  [
+   1808,
+   2053
+  ],
+  [
+   2053,
+   2298
+  ],
+  [
+   2298,
+   2322
+  ]
+ ],
+ "center": [
+  0,
+  144
+ ],
+ "quote": "One of the phenomena which had peculiarly attracted my attention was the structure of the human frame, and, indeed, any animal endued with life.",
+ "contrast": " It was a bold question, and one which has ever been considered as a mystery; yet with how many things are we upon the brink of becoming acquainted, if cowardice or carelessness did not restrain our inquiries.",
+ "previous": 0.7175070643424988,
+ "link": 107,
+ "similarity": 0.794,
+ "note": "延续上段，线索「yet」。跨章 107，共词 natural, attention, science, astonishing。",
+ "ask": "结合「corruption」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语引出作者对生命结构的专注，是其科学探索的起点。作者将“生命结构”与“动物生命”并列，暗示其研究对象具有普遍性。此现象引发他对“生命原理来源”的追问，为后文转向解剖学与腐化观察埋下伏笔。明示其研究动机源于好奇与理性，但未解释为何“生命结构”比其他现象更吸引他，亦未说明该现象如何具体促成其转向生理学。",
+ "anchor": "One of the phenomena which had peculiarly attracted my attention was t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 595,
+  "total_tokens": 702,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "生命结构",
+  "动物生命",
+  "生命原理来源",
+  "生命结构"
+ ]
+}

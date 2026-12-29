@@ -1,0 +1,64 @@
+{
+ "id": 730,
+ "text": "One of the Nautilus men gave me a simple gun, the butt end of which, made of steel hollow in the center, was rather large. It served as a reservoir for compressed air, which a valve worked by a spring allowed to escape into a metal tube. A box of projectiles, in a groove, in the thickness of the butt end, contained about twenty of these electric balls, which by means of a spring were forced into the barrel of the gun. As soon as one shot was fired, another was ready.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "14",
+   471
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "butt",
+  "spring",
+  "hollow",
+  "compressed"
+ ],
+ "spans": [
+  [
+   0,
+   122
+  ],
+  [
+   122,
+   237
+  ],
+  [
+   237,
+   421
+  ],
+  [
+   421,
+   471
+  ]
+ ],
+ "center": [
+  0,
+  122
+ ],
+ "quote": "One of the Nautilus men gave me a simple gun, the butt end of which, made of steel hollow in the center, was rather large.",
+ "contrast": " A box of projectiles, in a groove, in the thickness of the butt end, contained about twenty of these electric balls, which by means of a spring were forced into the barrel of the gun.",
+ "previous": 0.5563831925392151,
+ "link": 714,
+ "similarity": 0.6956,
+ "note": "邻段对照。跨章 714，共词 balls, forced, steel, large。",
+ "ask": "结合「butt」，动机来自自述还是旁观推断？",
+ "interpretation": "一名尼摩船长的随从向我递来一把简易枪械，其枪托末端为钢制中空结构，体积较大，用作压缩空气储藏室。弹簧驱动阀门可释放空气进入金属枪管，推动电击弹丸入膛。弹丸收纳于枪托内凹槽中，约二十枚，由弹簧自动推入枪管，射出一发后下一发即备好。此设计体现空气动力与机械联动的简易性，但未说明如何确保弹丸在高压下稳定推进，亦未解释电击弹丸的触发机制。",
+ "anchor": "One of the Nautilus men gave me a simple gun, the butt end of which, m",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 129,
+  "prompt_tokens": 225,
+  "total_tokens": 354,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

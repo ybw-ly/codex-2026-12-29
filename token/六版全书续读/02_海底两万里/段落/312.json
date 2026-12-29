@@ -1,0 +1,72 @@
+{
+ "id": 312,
+ "text": "The Canadian’s last words produced a sudden revolution in my brain. I wriggled myself quickly to the top of the being, or object, half out of the water, which served us for a refuge. I kicked it. It was evidently a hard, impenetrable body, and not the soft substance that forms the bodies of the great marine mammalia. But this hard body might be a bony carapace, like that of the antediluvian animals; and I should be free to class this monster among amphibious reptiles, such as tortoises or alligators.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "60",
+   505
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "hard",
+  "wriggled",
+  "antediluvian",
+  "body"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   182
+  ],
+  [
+   182,
+   195
+  ],
+  [
+   195,
+   318
+  ],
+  [
+   318,
+   505
+  ]
+ ],
+ "center": [
+  67,
+  182
+ ],
+ "quote": " I wriggled myself quickly to the top of the being, or object, half out of the water, which served us for a refuge.",
+ "contrast": " But this hard body might be a bony carapace, like that of the antediluvian animals; and I should be free to class this monster among amphibious reptiles, such as tortoises or alligators.",
+ "previous": 0.5201462507247925,
+ "link": 2210,
+ "similarity": 0.748,
+ "note": "邻段对照，线索「But」。跨章 2210，共词 body, substance, animals, monster。",
+ "ask": "结合「hard」，转变之前的必要条件是什么？",
+ "interpretation": "我迅速爬到该生物或物体的顶部，它半浮于水面，充当我们的避难所。这一动作表明我试图占据有利位置以观察或应对该物体，暗示其具有某种结构支撑我攀爬。该短语与后文“踢它”形成动作连贯性，也与“硬质外壳”推断相呼应，说明我通过触碰确认其非软体动物。未解决的问题：为何我选择“爬到顶部”而非其他位置？是否因该物体有特定功能或威胁性？",
+ "anchor": "I wriggled myself quickly to the top of the being, or object, half out",
+ "offset": 68,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 239,
+  "total_tokens": 355,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "踢它",
+  "硬质外壳",
+  "爬到顶部"
+ ]
+}

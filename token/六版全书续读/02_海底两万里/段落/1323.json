@@ -1,0 +1,70 @@
+{
+ "id": 1323,
+ "text": "The night was still dark. Layers of clouds covered the sky, allowing but few stars to be seen. I looked on the side where the land lay, and saw nothing but a dark line inclosing three parts of the horizon, from southwest to northwest. The Nautilus, having returned during the night up the western coast of Ceylon, was now west of the bay, or rather gulf, formed by the mainland and the island of Manaar. There, under the dark waters, stretched the pintadine bank, an inexhaustible field of pearls, the length of which is more than twenty miles.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "13",
+   544
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "dark",
+  "mainland",
+  "pintadine",
+  "southwest"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   94
+  ],
+  [
+   94,
+   234
+  ],
+  [
+   234,
+   403
+  ],
+  [
+   403,
+   544
+  ]
+ ],
+ "center": [
+  403,
+  544
+ ],
+ "quote": " There, under the dark waters, stretched the pintadine bank, an inexhaustible field of pearls, the length of which is more than twenty miles.",
+ "contrast": " Layers of clouds covered the sky, allowing but few stars to be seen.",
+ "previous": 0.5486701726913452,
+ "link": 1845,
+ "similarity": 0.7941,
+ "note": "邻段对照，线索「but」。跨章 1845，共词 layers, night, clouds, west。",
+ "ask": "结合「dark」，观察者看不到什么？",
+ "interpretation": "该句明示“ pintadine bank”位于“dark waters”之下，其形态为横向延展，长度超二十英里，且被描述为“inexhaustible field of pearls”，暗示其珍珠资源丰富。此句与前文“dark sky”“dark line”形成视觉呼应，强化环境幽暗氛围。未解决的问题：为何作者未说明“pintadine bank”在夜间为何可见？是否因潜艇照明或自然反光？",
+ "anchor": "There, under the dark waters, stretched the pintadine bank, an inexhau",
+ "offset": 404,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 242,
+  "total_tokens": 344,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "dark sky"
+ ]
+}

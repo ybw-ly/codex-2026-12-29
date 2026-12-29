@@ -1,0 +1,52 @@
+{
+ "id": 293,
+ "text": "Conseil made a last effort, and leaning on my shoulder, while I struck out in a despairing effort, he raised himself half out of the water, then fell back exhausted.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "41",
+   165
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "effort",
+  "despairing",
+  "shoulder",
+  "exhausted"
+ ],
+ "spans": [
+  [
+   0,
+   165
+  ]
+ ],
+ "center": [
+  0,
+  165
+ ],
+ "quote": "Conseil made a last effort, and leaning on my shoulder, while I struck out in a despairing effort, he raised himself half out of the water, then fell back exhausted.",
+ "contrast": "",
+ "previous": 0.49294859170913696,
+ "link": 65,
+ "similarity": 0.7028,
+ "note": "邻段对照。跨章 65，共词 conseil。",
+ "ask": "结合「effort」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil在濒临极限时靠在“我”肩上，同时“我”奋力划水，他借力撑起半身出水，随即因耗尽气力倒回水中。此处“leaning on my shoulder”与“while I struck”形成动作同步性，暗示两人在极端环境下互相支撑。未解问题：为何Conseil选择此时靠肩而非其他方式？是否因体力分配或心理依赖？",
+ "anchor": "Conseil made a last effort, and leaning on my shoulder, while I struck",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 155,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

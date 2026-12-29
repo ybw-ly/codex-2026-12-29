@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1041",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 21 章 · 1041 “Yes, my boy; it",
+     "e": "“Yes, my boy; it is a left shell.”",
+     "loc": "第 21 章 · 1041 · 先定位原文再独立生成",
+     "n": "这句话是对话中确认性回应，表明说话者认同对方观察到的“左壳”这一事实，语气带安抚或肯定意味。其中“my boy”暗示说话者与听者有亲密或权威关系，“left shell”可能指某种遗骸或工具残片，其“左”属性具有特定考古或功能意义。但原文未说明“左壳”为何重要，也未解释为何需确认此细节，其背后判断依据尚不明确。",
+     "role": "原文",
+     "match": "“Yes, my boy; it is a left shell.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　左壳 / 左壳"
+    },
+    {
+     "t": "第 21 章 · 1042 Shells are all r",
+     "e": "Shells are all right-handed, with rare exceptions; and when by chance their spiral is left, amateurs are ready to pay their weight in gold.",
+     "loc": "第 21 章 · 1042 · 先定位原文再独立生成",
+     "n": "螺壳普遍呈右旋，极少数例外；若偶然出现左旋，爱好者愿以黄金等价交换。此句强调右旋为常态，左旋属罕见且具收藏价值。\"when by chance\" 表示左旋非刻意，属偶然现象，凸显其稀缺性。未解决的问题：为何左旋螺壳在自然界中极少出现？是否与生物发育机制相关？",
+     "role": "原文",
+     "match": "Shells are all right-handed, with rare exceptions; and when by chance ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1043 Conseil and I we",
+     "e": "Conseil and I were absorbed in the contemplation of our treasure, and I was promising myself to enrich the museum with it, when a stone, unfortunately thrown by a native, struck against and broke the precious object in Conseil’s hand. I uttered a cry of despair! Conseil took up his gun, and aimed at a savage who was poising his sling at ten yards from him. I would have stopped him, but his blow took effect, and broke the bracelet of amulets which encircled the arm of the savage.",
+     "loc": "第 21 章 · 1043 · 先定位原文再独立生成",
+     "n": "Conseil和我正专注凝视宝藏，表明我们当时沉浸于对珍贵物品的欣赏与占有欲中，尚未意识到潜在危险。这一状态与后文石块意外击碎宝物形成因果：因专注而疏忽，导致损失。同时，它与Conseil随后的激烈反应形成对比——从沉醉到暴怒。原文未说明我们为何如此专注，也未解释为何未提前防范，这仍是未解之谜。",
+     "role": "原文",
+     "match": "Conseil and I were absorbed in the contemplation of our treasure, and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1044 cried I; “Consei",
+     "e": "“Conseil!” cried I; “Conseil!”",
+     "loc": "第 21 章 · 1044 · 先定位原文再独立生成",
+     "n": "“cried I; ‘Conseil!’” 是作者在紧急情境下发出的呼喊，表明主角正试图唤醒或吸引名为Conseil的人物注意。此句结构为倒装，强调呼喊动作，凸显紧迫感。Conseil作为被呼唤者，其身份未明，但呼喊方式暗示其重要性。原文未说明Conseil是否回应，亦未交代为何此刻必须呼喊，留下角色关系与情境动机未解之谜。",
+     "role": "原文",
+     "match": "cried I; “Conseil!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　cried I; ‘Conseil!"
+    },
+    {
+     "t": "第 21 章 · 1045 do you not see t",
+     "e": "“Well, sir! do you not see that the cannibal has commenced the attack?”",
+     "loc": "第 21 章 · 1045 · 先定位原文再独立生成",
+     "n": "这句话是说话者对听者发出的紧急质问，意在强调“食人者已开始进攻”，并试图唤醒对方的警觉。其结构为反问句，通过否定疑问形式加强语气，暗示听者应已察觉或应立即行动。短语“cannibal has commenced the attack”是核心信息，明确指出攻击已发生。但未说明攻击者身份、听者反应或环境背景，因此无法判断听者是否真的“看见”或是否具备应对能力。",
+     "role": "原文",
+     "match": "do you not see that the cannibal has commenced the attack?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　食人者已开始进攻 / 看见"
+    },
+    {
+     "t": "第 21 章 · 1046 “A shell is not ",
+     "e": "“A shell is not worth the life of a man,” said I.",
+     "loc": "第 21 章 · 1046 · 先定位原文再独立生成",
+     "n": "这句话是说话者在目睹战争残酷后发出的道德判断，强调生命高于武器价值。其中“shell”指炮弹，象征战争暴力，“life of a man”则直指个体生命尊严。此语句通过对比凸显战争的非理性，暗示说话者反对无意义的牺牲。但原文未说明说话者为何在此时说出此语，也未交代其身份或所处战场情境，使动机与背景存疑。",
+     "role": "原文",
+     "match": "“A shell is not worth the life of a man,” said I.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1047 cried Conseil; “",
+     "e": "“Ah! the scoundrel!” cried Conseil; “I would rather he had broken my shoulder!”",
+     "loc": "第 21 章 · 1047 · 先定位原文再独立生成",
+     "n": "Conseil情绪激动地喊出这句话，表达他对某人行为的愤怒与不满。他宁愿对方伤及自己肩膀，也比对方继续伤害他人更可接受，暗示他更重视他人安全或自身尊严。此语与前文“scoundrel”形成情绪递进，强化谴责语气。但原文未说明“他”具体做了什么，也未交代Conseil为何如此极端，其心理动机尚不明确。",
+     "role": "原文",
+     "match": "cried Conseil; “I would rather he had broken my shoulder!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1048 The thunderbolt ",
+     "e": "Conseil was in earnest, but I was not of his opinion. However, the situation had changed some minutes before, and we had not perceived. A score of canoes surrounded the Nautilus. These canoes, scooped out of the trunk of a tree, long, narrow, well adapted for speed, were balanced by means of a long bamboo pole, which floated on the water. They were managed by skillful, half-naked paddlers, and I watched their advance with some uneasiness. It was evident that these Papuans had already had dealings with the Europeans, and knew their ships. But this long iron cylinder anchored in the bay, without masts or chimney, what could they think of it? Nothing good, for at first they kept at a respectful distance. However, seeing it motionless, by degrees they took courage, and sought to familiarize themselves with it. Now this familiarity was precisely what it was necessary to avoid. Our arms, which were noiseless, could only produce a moderate effect on the savages, who have little respect for aught but blustering things. The thunderbolt without the reverberations of thunder would frighten man but little, though the danger lies in the lightning, not in the noise.",
+     "loc": "第 21 章 · 1048 · 先定位原文再独立生成",
+     "n": "该短语比喻无声的武器（如电击或无声枪械）缺乏威慑力，因原住民畏惧的是“喧嚣”而非“实质危险”。前文指出，纳维亚人（Papuans）熟悉欧洲船只，但对无烟无帆的“铁圆柱”（Nautilus）存疑，故保持距离。后文强调，若他们不惧“无声之雷”，则“闪电”（真实威胁）将无效。此比喻揭示：无声武器在原始文化中难以制造心理震慑，而真正危险在于其物理破坏力。未解问题：为何作者认为“闪电”比“雷声”更危险？是否因技术差异？",
+     "role": "原文",
+     "match": "The thunderbolt without the reverberations of thunder would frighten m",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　喧嚣 / 实质危险 / 铁圆柱 / 无声之雷 / 闪电 / 闪电 / 雷声"
+    },
+    {
+     "t": "第 21 章 · 1049 At this moment t",
+     "e": "At this moment the canoes approached the Nautilus, and a shower of arrows alighted on her.",
+     "loc": "第 21 章 · 1049 · 先定位原文再独立生成",
+     "n": "此时独木舟逼近鹦鹉螺号，箭矢如雨般落下。此句明示敌方从水陆夹击，箭雨象征攻击强度。短语“at this moment”强调时间点的紧迫性，与“approached”形成动态衔接，暗示防御方无缓冲时间。“shower of arrows”通过比喻强化视觉冲击力，但未说明箭矢来源或是否致命。原文未解释为何敌方选择此攻击方式，亦未交代鹦鹉螺号是否已察觉威胁。",
+     "role": "原文",
+     "match": "At this moment the canoes approached the Nautilus, and a shower of arr",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　at this moment"
+    },
+    {
+     "t": "第 21 章 · 1050 I ventured to kn",
+     "e": "I went down to the saloon, but found no one there. I ventured to knock at the door that opened into the captain’s room. “Come in,” was the answer.",
+     "loc": "第 21 章 · 1050 · 先定位原文再独立生成",
+     "n": "“我冒险敲了通往船长房间的门”表明说话人明知无人在公共区域，仍主动试探船长房门，暗示其对船长的期待或紧张心理。此句中的“ventured”强调行为的谨慎与风险，与前文“found no one there”形成因果：因无人应答，故选择冒险敲门。未说明敲门后是否被允许进入，或船长是否在内，是原文未解决的细节。",
+     "role": "原文",
+     "match": "I ventured to knock at the door that opened into the captain’s room.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我冒险敲了通往船长房间的门"
+    },
+    {
+     "t": "第 21 章 · 1051 I entered, and f",
+     "e": "I entered, and found Captain Nemo deep in algebraical calculations of x and other quantities.",
+     "loc": "第 21 章 · 1051 · 先定位原文再独立生成",
+     "n": "我进入时，发现尼莫船长正专注于代数计算，涉及x等变量。此句明示我突入场景，尼莫沉浸于数学推演，暗示其理性与孤绝。代数计算与“x”等变量，暗示其科学探索或隐秘计划。未解问题：为何他在此刻进行此类计算？是否与潜艇航行或复仇有关？",
+     "role": "原文",
+     "match": "I entered, and found Captain Nemo deep in algebraical calculations of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1052 “I am disturbing",
+     "e": "“I am disturbing you,” said I, for courtesy’s sake.",
+     "loc": "第 21 章 · 1052 · 先定位原文再独立生成",
+     "n": "这句话是说话者出于礼貌而主动承认打扰对方，表面谦逊实则可能暗含目的。短语“for courtesy’s sake”表明行为动机是礼节，而非真实无意。但“disturbing you”与“courtesy”形成张力：礼节常需克制，此处却以“打扰”为前提，暗示行为背后有未言明意图。原文未解释为何如此“礼貌地打扰”，动机是否真诚存疑。",
+     "role": "原文",
+     "match": "“I am disturbing you,” said I, for courtesy’s sake.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　打扰 / 礼貌地打扰"
+    },
+    {
+     "t": "第 21 章 · 1053 Aronnax,” replie",
+     "e": "“That is true, M. Aronnax,” replied the captain; “but I think you have serious reasons for wishing to see me?”",
+     "loc": "第 21 章 · 1053 · 先定位原文再独立生成",
+     "n": "船长回应阿龙纳斯时，暗示对方有重要目的，语气中带试探与警觉。此短语“you have serious reasons”表明船长已察觉阿龙纳斯的意图非偶然，但未明确其动机，仅以“serious”一词暗示其可能涉及危险或不可告人的秘密。船长的“but”转折显示他虽承认对方陈述，却保留立场。未解决的问题：船长为何如此谨慎？是否因过往经验或当前局势？",
+     "role": "原文",
+     "match": "Aronnax,” replied the captain; “but I think you have serious reasons f",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1054 “Very grave ones",
+     "e": "“Very grave ones; the natives are surrounding us in their canoes, and in a few minutes we shall certainly be attacked by many hundreds of savages.”",
+     "loc": "第 21 章 · 1054 · 先定位原文再独立生成",
+     "n": "“Very grave ones”指当前处境极度危险，因原住民已乘独木舟包围船只，暗示敌意已具规模。此短语与“in their canoes”形成空间压迫感，凸显人数之众与攻击迫近。明示敌方行动在即，但未说明为何原住民选择水路包围，亦未交代己方是否有防御准备，此为原文未解之关键。",
+     "role": "原文",
+     "match": "“Very grave ones; the natives are surrounding us in their canoes, and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1055 said Captain Nem",
+     "e": "“Ah!” said Captain Nemo quietly. “They are come with their canoes?”",
+     "loc": "第 21 章 · 1055 · 先定位原文再独立生成",
+     "n": "“said Captain Nemo quietly”表明说话者情绪克制，语调低沉，暗示其对当前情境的警觉或隐忍。此短语与后文“他们带着独木舟来了”形成张力，暗示Nemo已预判对方行动，但选择不声张。明示的是Nemo的反应方式，猜测其内心是否已有应对策略。原文未交代他为何如此安静，也未说明“他们”是否为威胁或盟友。",
+     "role": "原文",
+     "match": "said Captain Nemo quietly.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们带着独木舟来了 / 他们"
+    },
+    {
+     "t": "第 21 章 · 1056 “Yes, sir.”",
+     "e": "“Yes, sir.”",
+     "loc": "第 21 章 · 1056 · 先定位原文再独立生成",
+     "n": "“yes, sir” 是一种正式回应，表明说话者服从或确认上级指令。它常用于军事、职场或权威场景，体现等级秩序与尊重。该短语简洁，无修饰，暗示对话中权力结构已确立。但原文未说明是谁在回应、为何回应，也未交代上下文中的具体指令或情绪。因此，无法判断该回应是被动服从还是主动认同，其背后动机仍存疑。",
+     "role": "原文",
+     "match": "“Yes, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes, sir"
+    },
+    {
+     "t": "第 21 章 · 1057 “Well, sir, we m",
+     "e": "“Well, sir, we must close the hatches.”",
+     "loc": "第 21 章 · 1057 · 先定位原文再独立生成",
+     "n": "这句话是命令式陈述，表明说话者正要求对方执行紧急操作——关闭舱盖。语气中带“well”暗示情境已紧迫或此前已有铺垫，而“sir”显示说话者对听者有等级或尊重关系。关闭舱盖是船舶或潜艇等密闭空间的应急措施，通常用于防进水或维持气压。但原文未说明为何需关闭舱盖，也未交代当前环境或风险来源，因此具体触发原因仍属未解之谜。",
+     "role": "原文",
+     "match": "“Well, sir, we must close the hatches.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well"
+    },
+    {
+     "t": "第 21 章 · 1058 “Exactly, and I ",
+     "e": "“Exactly, and I came to say to you—”",
+     "loc": "第 21 章 · 1058 · 先定位原文再独立生成",
+     "n": "该短语为对话转折点，表明说话者认同前文观点后，即将提出新内容。其“Exactly”强化认同，暗示前文有共识基础；“I came to say to you—”则预示后续将主动传递信息，具有目的性。但未说明所“说”的具体内容，也未明确对方是否已预期此转折，故仍存疑：说话者是否在引导对方注意后续重点？其意图是否隐含说服或警示？",
+     "role": "原文",
+     "match": "“Exactly, and I came to say to you—”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1059 “Nothing can be ",
+     "e": "“Nothing can be more simple,” said Captain Nemo. And pressing an electric button, he transmitted an order to the ship’s crew.",
+     "loc": "第 21 章 · 1059 · 先定位原文再独立生成",
+     "n": "这句话是尼莫船长在操作电钮前的陈述，强调他即将执行的动作极其简单直接。此语与后文“按电钮发令”形成因果呼应，凸显其技术操作的高效与权威。明示的是动作的简易性，但未说明为何他如此强调，也未解释该操作在整体计划中的作用，这使读者无法判断其背后的战略意图。",
+     "role": "原文",
+     "match": "“Nothing can be more simple,” said Captain Nemo.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　按电钮发令"
+    },
+    {
+     "t": "第 21 章 · 1060 “The pinnace is ",
+     "e": "“It is all done, sir,” said he, after some moments. “The pinnace is ready, and the hatches are closed. You do not fear, I imagine, that these gentlemen could stave in walls on which the balls of your frigate have had no effect?”",
+     "loc": "第 21 章 · 1060 · 先定位原文再独立生成",
+     "n": "这句话表明船员已完成准备工作，小艇已备妥、舱盖已密封，暗示防御措施已就绪。此状态与后文对敌方力量的质疑形成对照，即敌舰炮火未击穿船体，故无需担忧。但原文未明确说明“hatches closed”是否为防炮击或防水，也未交代为何此时才完成准备，存在操作顺序与动机未解之谜。",
+     "role": "原文",
+     "match": "“The pinnace is ready, and the hatches are closed.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　hatches closed"
+    },
+    {
+     "t": "第 21 章 · 1061 “No, captain; bu",
+     "e": "“No, captain; but a danger still exists.”",
+     "loc": "第 21 章 · 1061 · 先定位原文再独立生成",
+     "n": "这句话是回应“船长，危险已解除”的否定，强调危险并未完全消除。说话者承认当前状况并非安全，但未明确说明危险性质或来源，仅指出其持续存在。此语暗示某种隐性威胁或未被解决的隐患，与前文的“解除”形成对比。未说明危险为何未解除，也未交代应对措施，是原文尚未解决的具体问题。",
+     "role": "原文",
+     "match": "“No, captain; but a danger still exists.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船长，危险已解除 / 解除"
+    },
+    {
+     "t": "第 21 章 · 1062 “What is that, s",
+     "e": "“What is that, sir?”",
+     "loc": "第 21 章 · 1062 · 先定位原文再独立生成",
+     "n": "该短语是直接引语，表明说话者对某物或某事感到困惑或质疑，带有礼貌的敬语“sir”显示说话者可能地位较低或对对方身份有所尊重。此句常用于对话中引发后续解释或澄清，其功能是开启信息交流。未说明说话者所指对象，也未交代对方反应，因此无法判断对话背景或意图。",
+     "role": "原文",
+     "match": "“What is that, sir?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1063 “It is that to-m",
+     "e": "“It is that to-morrow, at about this hour, we must open the hatches to renew the air of the Nautilus. Now if, at this moment, the Papuans should occupy the platform, I do not see how you could prevent them from entering.”",
+     "loc": "第 21 章 · 1063 · 先定位原文再独立生成",
+     "n": "明日此时需开启舱门换气，此为既定程序，不可更改。若此时帕皮人占据平台，因无物理阻隔或警报机制，无法阻止其进入。该句明示操作时间与不可控风险，暗示潜艇系统依赖固定周期，而外部威胁未被纳入安全预案。未解决的问题：为何不提前调整换气时间或设置物理屏障？",
+     "role": "原文",
+     "match": "“It is that to-morrow, at about this hour, we must open the hatches to",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1064 “Then, sir, you ",
+     "e": "“Then, sir, you suppose that they will board us?”",
+     "loc": "第 21 章 · 1064 · 先定位原文再独立生成",
+     "n": "该句为直接引语，角色以“先生”尊称对方，语气带质疑，暗示对方对敌方可能登船的判断存疑。短语“board us”明确指敌舰登船攻击，与前文军事情境直接关联。其“suppose”一词表明说话者尚未确认敌方意图，仅表达推测。未解决的问题：说话者为何质疑对方判断？是否因情报不足或战术分歧？",
+     "role": "原文",
+     "match": "“Then, sir, you suppose that they will board us?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　先生"
+    },
+    {
+     "t": "第 21 章 · 1065 “I am certain of",
+     "e": "“I am certain of it.”",
+     "loc": "第 21 章 · 1065 · 先定位原文再独立生成",
+     "n": "该短语表达说话者对某事的绝对确信，常用于强调其判断无误。它与上下文中的证据或先前陈述形成逻辑支撑，强化说服力。但原文未说明“它”指代何事，也未提供判断依据，因此无法确认其确信是否合理。此短语虽具情感强度，却未解决“确信对象”的具体性问题，属于明示态度，但隐含认知漏洞。",
+     "role": "原文",
+     "match": "“I am certain of it.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　确信对象"
+    },
+    {
+     "t": "第 21 章 · 1066 After all, these",
+     "e": "“Well, sir, let them come. I see no reason for hindering them. After all, these Papuans are poor creatures, and I am unwilling that my visit to the island of Gueberoan should cost the life of a single one of these wretches.”",
+     "loc": "第 21 章 · 1066 · 先定位原文再独立生成",
+     "n": "该句表明说话者以“毕竟”为转折，承认其立场的合理性，但实则以轻蔑口吻将“Papuans”贬为“可怜的生物”，并以此为由拒绝采取可能致死的行动。此表述与前文“不阻碍他们”形成逻辑矛盾——若真因怜悯而阻止，应直接拒绝；但其“不愿”一词暗示其动机并非真正仁慈，而是规避责任。未解决的问题：为何“不愿”导致生命损失，却仍允许行动继续？",
+     "role": "原文",
+     "match": "After all, these Papuans are poor creatures, and I am unwilling that m",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　毕竟 / 可怜的生物 / 不阻碍他们 / 不愿 / 不愿"
+    },
+    {
+     "t": "第 21 章 · 1067 Upon that I was ",
+     "e": "Upon that I was going away; but Captain Nemo detained me, and asked me to sit down by him. He questioned me with interest about our excursions on shore, and our hunting, and seemed not to understand the craving for meat that possessed the Canadian. Then the conversation turned on various subjects, and without being more communicative, Captain Nemo showed himself more amiable.",
+     "loc": "第 21 章 · 1067 · 先定位原文再独立生成",
+     "n": "我正准备离开时，尼摩船长却拦住了我，邀请我坐下。这一举动表明他有意延续对话，而非任我离去。他随后关心地询问我在陆地上的探险和狩猎经历，暗示他对我行为的关注。此句是后续交流的起点，其“ detain”一词凸显船长主动干预的意图，与后文他“更友善”的表现形成衔接。但未说明他为何突然改变态度，动机尚不明确。",
+     "role": "原文",
+     "match": "Upon that I was going away; but Captain Nemo detained me, and asked me",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　更友善"
+    },
+    {
+     "t": "第 21 章 · 1068 Among other thin",
+     "e": "Among other things, we happened to speak of the situation of the Nautilus, run aground in exactly the same spot in this strait where Dumont d’Urville was nearly lost. Apropos of this:",
+     "loc": "第 21 章 · 1068 · 先定位原文再独立生成",
+     "n": "这段文字提及作者与他人偶然谈及“鹦鹉螺号”搁浅于与杜蒙·德·乌尔维尔船队曾险些遇难的同一地点。此短语“Among other things, we happened to speak of the Nautilus”表明对话主题是偶然触发的，非刻意展开，暗示此前对话内容可能更广泛。该短语与“搁浅地点”“历史事件”形成关联，暗示作者借历史类比强化当下处境的戏剧性。但原文未解释为何选择此地点作为对话切入点，也未说明作者是否借此暗喻命运重演。",
+     "role": "原文",
+     "match": "Among other things, we happened to speak of the situation of the Nauti",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / Among other things, we happened to speak of the Nautilus / 搁浅地点 / 历史事件"
+    },
+    {
+     "t": "第 21 章 · 1069 “This D’Urville ",
+     "e": "“This D’Urville was one of your great sailors,” said the captain to me; “one of your most intelligent navigators. He is the Captain Cook of you Frenchmen. Unfortunate man of science, after having braved the icebergs of the South Pole, the coral reefs of Oceania, the cannibals of the Pacific, to perish miserably in a railway train! If this energetic man could have reflected during the last moments of his life, what must have been uppermost in his last thoughts, do you suppose?”",
+     "loc": "第 21 章 · 1069 · 先定位原文再独立生成",
+     "n": "这句话是船长对说话者直接说出的评价，明确指出“D’Urville”是“你们法国的伟大水手”，带有对法国航海传统的肯定。此评价与后文将他比作“法国的库克”形成呼应，强化其历史地位。但该句未说明船长为何如此评价，也未解释D’Urville的死亡如何与他的航海成就相关。原文未解决的问题是：船长为何在提及死亡时仍强调其航海功绩？",
+     "role": "原文",
+     "match": "“This D’Urville was one of your great sailors,” said the captain to me",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你们法国的伟大水手 / 法国的库克"
+    },
+    {
+     "t": "第 21 章 · 1070 Then, chart in h",
+     "e": "So speaking, Captain Nemo seemed moved, and his emotion gave me a better opinion of him. Then, chart in hand, we reviewed the travels of the French navigator, his voyages of circumnavigation, his double detention at the South Pole, which led to the discovery of Adelaide and Louis Philippe, and fixing the hydrographical bearings of the principal islands of Oceania.",
+     "loc": "第 21 章 · 1070 · 先定位原文再独立生成",
+     "n": "此时，手持海图，他们回顾了这位法国航海家的航行轨迹，说明他们正借助地图与历史记录梳理其探险路线。这一动作暗示了对航海数据的系统性复盘，也凸显了海图在地理确认中的核心作用。但原文未说明为何此刻要重审这些旧迹，也未解释“双次南极滞留”与“发现阿德莱德与路易·菲利普”之间的具体关联。",
+     "role": "原文",
+     "match": "Then, chart in hand, we reviewed the travels of the French navigator, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　双次南极滞留 / 发现阿德莱德与路易·菲利普"
+    },
+    {
+     "t": "第 21 章 · 1071 “That which your",
+     "e": "“That which your D’Urville has done on the surface of the seas,” said Captain Nemo, “that have I done under them, and more easily, more completely than he. The Astrolabe and the Boussole, incessantly tossed about by the hurricanes, could not be worth the Nautilus, quiet repository of labor that she is, truly motionless in the midst of the waters.”",
+     "loc": "第 21 章 · 1071 · 先定位原文再独立生成",
+     "n": "这句话是尼莫船长对德·乌尔维尔在海面航行成就的直接回应，他以此为引子，强调自己在海底的探索更彻底、更稳定。他将“表面航行”与“水下航行”对比，突出后者不受风暴干扰、更高效。此短语是尼莫引出自身优越性的起点，但未说明德·乌尔维尔具体做了什么，也未解释为何尼莫认为“表面”航行不如“水下”。原文未解决：尼莫如何定义“更完全”？是否仅指技术或范围？",
+     "role": "原文",
+     "match": "“That which your D’Urville has done on the surface of the seas,” said ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　表面航行 / 水下航行 / 表面 / 水下 / 更完全"
+    },
+    {
+     "t": "第 21 章 · 1072 “To-morrow,” add",
+     "e": "“To-morrow,” added the captain, rising, “to-morrow, at twenty minutes to three P.M., the Nautilus shall float, and leave the Strait of Torres uninjured.”",
+     "loc": "第 21 章 · 1072 · 先定位原文再独立生成",
+     "n": "船长起身补充道“明天”，明确时间点为“明天下午三点前两分钟”，此语句通过重复“to-morrow”强化行动紧迫性，结合“rising”动作暗示权威性与决断力。时间精确到分钟，显示计划严密。但原文未说明“浮起”具体指潜艇升出水面还是脱离海峡，亦未交代“无损伤”是否指物理或象征层面，此细节尚待澄清。",
+     "role": "原文",
+     "match": "“To-morrow,” added the captain, rising, “to-morrow, at twenty minutes ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　明天 / 明天下午三点前两分钟 / 浮起 / 无损伤"
+    },
+    {
+     "t": "第 21 章 · 1073 Having curtly pr",
+     "e": "Having curtly pronounced these words, Captain Nemo bowed slightly. This was to dismiss me, and I went back to my room.",
+     "loc": "第 21 章 · 1073 · 先定位原文再独立生成",
+     "n": "这句话描述了尼摩船长在说完话后以轻微鞠躬的方式结束对话，动作简短而庄重，暗示他对说话者的态度是冷淡且带有权威性的。这一礼节性动作与“curtly”（简短生硬）形成呼应，表明他并非出于礼貌，而是以命令式姿态结束交流。但未说明他为何如此对待“我”，也未解释“我”是否理解其意图，这使读者无法判断其行为背后的动机。",
+     "role": "原文",
+     "match": "Having curtly pronounced these words, Captain Nemo bowed slightly.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1074 There I found Co",
+     "e": "There I found Conseil, who wished to know the result of my interview with the captain.",
+     "loc": "第 21 章 · 1074 · 先定位原文再独立生成",
+     "n": "此处描述主角在某处遇见康塞尔，后者急于询问与船长会谈的结果。该句明示了康塞尔的主动行为和信息需求，暗示他与主角关系密切且关心事件进展。短语“wished to know”表明康塞尔并非直接要求，而是带有期待或焦虑的询问。未解决的问题是：康塞尔为何如此关注会谈结果？是否因他自身利益或未知风险？",
+     "role": "原文",
+     "match": "There I found Conseil, who wished to know the result of my interview w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1075 “My boy,” said I",
+     "e": "“My boy,” said I, “when I feigned to believe that his Nautilus was threatened by the natives of Papua, the captain answered me very sarcastically. I have but one thing to say to you: Have confidence in him, and go to sleep in peace.”",
+     "loc": "第 21 章 · 1075 · 先定位原文再独立生成",
+     "n": "“我的孩子”，我说，“当我假装相信他的鹦鹉螺号正被巴布亚土著威胁时，船长回应我非常讽刺。我只有一句话送给你：相信他，安心入睡。”此处“my boy”是说话者对听者的亲昵称呼，暗示信任与安抚；“feigned to believe”表明说话者故意制造假象以测试船长反应；“Nautilus”是船名，也是船长的象征；“sarcastic”显示船长对假危机的不屑，暗示其自信与掌控力。未解决的问题：为何说话者要故意制造假象？是否为测试或另有目的？",
+     "role": "原文",
+     "match": "“My boy,” said I, “when I feigned to believe that his Nautilus was thr",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我的孩子 / 当我假装相信他的鹦鹉螺号正被巴布亚土著威胁时，船长回应我非常讽刺。我只有一句话送给你：相信他，安心入睡。 / my boy"
+    },
+    {
+     "t": "第 21 章 · 1076 “Have you no nee",
+     "e": "“Have you no need of my services, sir?”",
+     "loc": "第 21 章 · 1076 · 先定位原文再独立生成",
+     "n": "该句为直接引语，以反问语气表达说话者对对方是否需要其服务的质疑，带有轻微的试探或不满。句中“sir”表明说话者对对方身份的尊重或默认其地位，而“no need”暗示对方可能已忽略或轻视其价值。此句未明确说明情境，但可推断说话者此前曾提供帮助或处于被忽视状态。未解决的问题：为何说话者如此强调“服务”，是否暗示其角色被低估？",
+     "role": "原文",
+     "match": "“Have you no need of my services, sir?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　服务"
+    },
+    {
+     "t": "第 21 章 · 1077 What is Ned Land",
+     "e": "“No, my friend. What is Ned Land doing?”",
+     "loc": "第 21 章 · 1077 · 先定位原文再独立生成",
+     "n": "该短语是对话中一句直接提问，用于打断前文并聚焦于角色Ned Land当前的行为状态。它暗示说话者对Ned Land的举动感到意外或不解，可能预示其行为与情境不符。此句未解释具体动作，仅设问，需结合上下文推断其意图。未解决的问题是：说话者为何突然关注Ned Land？是否因他即将采取行动？",
+     "role": "原文",
+     "match": "What is Ned Land doing?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1078 “If you will exc",
+     "e": "“If you will excuse me, sir,” answered Conseil, “friend Ned is busy making a kangaroo-pie, which will be a marvel.”",
+     "loc": "第 21 章 · 1078 · 先定位原文再独立生成",
+     "n": "Conseil礼貌地打断对方，说明朋友Ned正忙着制作“袋鼠派”，暗示这道点心非同寻常。此句结构为礼貌性让步，用“if you will excuse me”软化打断，后接具体事务说明。短语“friend Ned is busy making”点明人物与行为，但未说明派的制作状态或是否完成。原文未解释“marvel”具体指风味、外观还是工艺难度，亦未交代Ned为何此时制作。",
+     "role": "原文",
+     "match": "“If you will excuse me, sir,” answered Conseil, “friend Ned is busy ma",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　袋鼠派 / if you will excuse me"
+    },
+    {
+     "t": "第 21 章 · 1079 The presence of ",
+     "e": "I remained alone, and went to bed, but slept indifferently. I heard the noise of the savages, who stamped on the platform, uttering deafening cries. The night passed thus, without disturbing the ordinary repose of the crew. The presence of these cannibals affected them no more than the soldiers of a masked battery care for the ants that crawl over its front.",
+     "loc": "第 21 章 · 1079 · 先定位原文再独立生成",
+     "n": "该短语通过类比强调船员对食人族的漠然，将他们与“掩体前的士兵”对比，暗示食人族的威胁在船员眼中微不足道。士兵不关心蚂蚁爬行，类比中隐含“威胁被忽视”的明示逻辑。但原文未解释为何船员如此无动于衷——是恐惧被压抑？还是认知上未将食人族视为真实威胁？这一心理机制未被说明。",
+     "role": "原文",
+     "match": "The presence of these cannibals affected them no more than the soldier",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　掩体前的士兵 / 威胁被忽视"
+    },
+    {
+     "t": "第 21 章 · 1080 The inner air wa",
+     "e": "At six in the morning I rose. The hatches had not been opened. The inner air was not renewed, but the reservoirs, filled ready for any emergency, were now resorted to, and discharged several cubic feet of oxygen into the exhausted atmosphere of the Nautilus.",
+     "loc": "第 21 章 · 1080 · 先定位原文再独立生成",
+     "n": "清晨六点，舱内空气未被更新，但备用氧气储罐被启用，向缺氧环境释放氧气。此处“not renewed”表明无自然通风或循环，而“reservoirs, filled ready for an”暗示系统预设应急机制，储罐已预先充氧，体现技术冗余。未解决的问题：为何未开舱盖却仍需依赖储罐，而非其他补氧方式？",
+     "role": "原文",
+     "match": "The inner air was not renewed, but the reservoirs, filled ready for an",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1081 I worked in my r",
+     "e": "I worked in my room till noon, without having seen Captain Nemo, even for an instant. On board no preparations for departure were visible.",
+     "loc": "第 21 章 · 1081 · 先定位原文再独立生成",
+     "n": "作者在房间工作至中午，期间未与尼莫船长有任何接触，连一瞬未见。此句强调作者的孤立状态，暗示船长刻意回避或未参与船上事务。与后文“船上无离港准备”形成对照，暗示船长可能在隐瞒行程或故意拖延。未解决的问题：为何作者未见船长，却未察觉船长的缺席？是否因作者被刻意隔离？",
+     "role": "原文",
+     "match": "I worked in my room till noon, without having seen Captain Nemo, even ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　船上无离港准备"
+    },
+    {
+     "t": "第 21 章 · 1082 In ten minutes i",
+     "e": "I waited still some time, then went into the large saloon. The clock marked half-past two. In ten minutes it would be high tide, and if Captain Nemo had not made a rash promise, the Nautilus would be immediately detached. If not, many months would pass ere she could leave her bed of coral.",
+     "loc": "第 21 章 · 1082 · 先定位原文再独立生成",
+     "n": "十分钟后潮水将至，若尼莫船长未轻率许诺，鹦鹉螺号将立即离岸。此句以“潮水”为时间锚点，强调行动紧迫性，与“若未许诺”形成条件转折，凸显船长承诺对计划的决定性影响。未解问题：为何“轻率承诺”会直接导致延迟？原文未说明承诺内容或后果机制。",
+     "role": "原文",
+     "match": "In ten minutes it would be high tide, and if Captain Nemo had not made",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　潮水 / 若未许诺 / 轻率承诺"
+    },
+    {
+     "t": "第 21 章 · 1083 However, some wa",
+     "e": "However, some warning vibrations began to be felt in the vessel. I heard the keel grating against the rough, calcareous bottom of the coral reef.",
+     "loc": "第 21 章 · 1083 · 先定位原文再独立生成",
+     "n": "该句表明船体开始感受到预警性的震动，暗示即将发生危险。此描述与后文“龙骨刮擦珊瑚礁的钙质底部”形成因果关联，震动是礁石摩擦的前兆。明示的是震动发生，猜测的是震动是否已导致结构损伤。原文未说明震动是否已造成实际损害，也未交代船员是否采取应对措施。",
+     "role": "原文",
+     "match": "However, some warning vibrations began to be felt in the vessel.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　龙骨刮擦珊瑚礁的钙质底部"
+    },
+    {
+     "t": "第 21 章 · 1084 At five-and-twen",
+     "e": "At five-and-twenty minutes to three, Captain Nemo appeared in the saloon.",
+     "loc": "第 21 章 · 1084 · 先定位原文再独立生成",
+     "n": "五点差二十分时，尼莫船长出现在沙龙。这一时间点暗示事件发生在下午三点前，具有精确的时间锚点，强化了小说中时间流逝的严谨性。船长的突然现身与沙龙的私密空间形成对比，暗示其行为非日常。但原文未说明他为何在此时出现，也未交代其目的，读者无法判断其行动是否预设或突发。",
+     "role": "原文",
+     "match": "At five-and-twenty minutes to three, Captain Nemo appeared in the salo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1085 “We are going to",
+     "e": "“We are going to start,” said he.",
+     "loc": "第 21 章 · 1085 · 先定位原文再独立生成",
+     "n": "该句为直接引语，表明说话者即将启动某项行动，语义上具有预告性。主语“he”未指明身份，但“we”暗示群体参与，暗示后续动作需多人协作。此句结构简洁，无修饰成分，强调动作的即时性。未说明“start”的具体内容或场景，亦未交代“he”为何如此宣布，故其动机与语境仍存疑。",
+     "role": "原文",
+     "match": "“We are going to start,” said he.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　we"
+    },
+    {
+     "t": "第 21 章 · 1086 “Ah!”",
+     "e": "“Ah!” replied I.",
+     "loc": "第 21 章 · 1086 · 先定位原文再独立生成",
+     "n": "“Ah!” 是人物在回应前一句对话时的语气词，表明其情绪或反应的突然性，可能带有惊讶、认同或转折意味。它未附加具体语义，仅作为情绪标记，与上下文的对话节奏形成互动。该词暗示说话者正从某种状态切换至回应状态，但未说明其情绪倾向或对话内容的实质。原文未解释“Ah!”背后的心理动机或其在情节中的功能。",
+     "role": "原文",
+     "match": "“Ah!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1087 “I have given th",
+     "e": "“I have given the order to open the hatches.”",
+     "loc": "第 21 章 · 1087 · 先定位原文再独立生成",
+     "n": "这句话明示了说话者已下达指令，要求开启舱口，属于明确的行动命令。其语境暗示该指令已执行或即将执行，可能涉及紧急或关键操作。短语中的“hatches”指代具体物理结构，与“order”形成动作与对象的直接关联。未解决的问题是：谁下达此令？为何此时开启舱口？是否有后续动作或风险未被提及？",
+     "role": "原文",
+     "match": "“I have given the order to open the hatches.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1088 “And the Papuans",
+     "e": "“And the Papuans?”",
+     "loc": "第 21 章 · 1088 · 先定位原文再独立生成",
+     "n": "该短语为一句设问，直接点出对巴布亚人（Papuans）的关注，暗示此前讨论可能未涵盖此群体。其出现常作为转折或补充，意在强调被忽略的边缘群体。与前文逻辑关联不明，或为后续论述铺垫。原文未解释为何此时提及巴布亚人，亦未说明其与前述议题的关联，此点尚待澄清。",
+     "role": "原文",
+     "match": "“And the Papuans?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1089 answered Captain",
+     "e": "“The Papuans?” answered Captain Nemo, slightly shrugging his shoulders.",
+     "loc": "第 21 章 · 1089 · 先定位原文再独立生成",
+     "n": "这句话中，Captain Nemo 以轻微耸肩的姿态回应“Papuans?”，表明他对这一提问持轻蔑或漠不关心的态度。耸肩动作强化了他言语中的疏离感，暗示他视该问题为无足轻重或不值得认真对待。此细节与前文提问形成语义张力，凸显角色间认知或立场差异。但原文未说明他为何如此反应，也未解释“Papuans”在上下文中的具体指涉。",
+     "role": "原文",
+     "match": "answered Captain Nemo, slightly shrugging his shoulders.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1090 “Will they not c",
+     "e": "“Will they not come inside the Nautilus?”",
+     "loc": "第 21 章 · 1090 · 先定位原文再独立生成",
+     "n": "这句话是角色对潜艇“鹦鹉螺号”是否会被他人进入的质疑，隐含对封闭空间安全性的担忧。它与前文提到的“无人能轻易进入”形成对比，暗示外部威胁仍存。明示的是对入侵可能性的怀疑，但未说明“他们”具体指谁，也未解释为何担忧。原文未解决“他们”是谁，以及为何不主动阻止潜在入侵者。",
+     "role": "原文",
+     "match": "“Will they not come inside the Nautilus?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 无人能轻易进入 / 他们 / 他们"
+    },
+    {
+     "t": "第 21 章 · 1091 “How?”",
+     "e": "“How?”",
+     "loc": "第 21 章 · 1091 · 先定位原文再独立生成",
+     "n": "“如何？”这一短语在对话中作为疑问词，直接指向前文未明确说明的手段或方式，暗示提问者期待具体操作或解释。它与上下文形成互动，要求对方补充行为逻辑或因果链条。但原文未交代提问者所指对象，也未说明其提问动机，因此无法判断该疑问是针对方法、结果还是隐含假设，这构成一个未解决的语义缺口。",
+     "role": "原文",
+     "match": "“How?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　如何？"
+    },
+    {
+     "t": "第 21 章 · 1092 “Only by leaping",
+     "e": "“Only by leaping over the hatches you have opened.”",
+     "loc": "第 21 章 · 1092 · 先定位原文再独立生成",
+     "n": "该句强调行动必须超越自身制造的障碍，暗示责任与后果的循环：你开启的“舱口”（hatches）代表你主动创造的困境或选择，唯有“跃过”才能突破。此语含隐喻，将抽象困境具象化为物理动作，强化紧迫感。但未说明“舱口”具体指代何种情境，亦未解释“跃过”是否需协作或牺牲，其深层机制尚待厘清。",
+     "role": "原文",
+     "match": "“Only by leaping over the hatches you have opened.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　舱口 / 跃过 / 舱口 / 跃过"
+    },
+    {
+     "t": "第 21 章 · 1093 Aronnax,” quietl",
+     "e": "“M. Aronnax,” quietly answered Captain Nemo, “they will not enter the hatches of the Nautilus in that way, even if they were open.”",
+     "loc": "第 21 章 · 1093 · 先定位原文再独立生成",
+     "n": "尼莫船长平静回应阿龙纳斯，指出敌人不会以那种方式进入鹦鹉螺号舱口，即便舱口敞开。此语暗示船体防御严密，或敌人缺乏有效手段突破。其“quietly”语气强化自信与掌控感，暗示此前已评估过敌情。未说明敌人具体手段或舱口状态，亦未解释为何“即使敞开”也无效，留下防御机制细节未解。",
+     "role": "原文",
+     "match": "Aronnax,” quietly answered Captain Nemo, “they will not enter the hatc",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　即使敞开"
+    },
+    {
+     "t": "第 21 章 · 1094 I looked at the ",
+     "e": "I looked at the captain.",
+     "loc": "第 21 章 · 1094 · 先定位原文再独立生成",
+     "n": "该句明示“我”将视线转向船长，是视觉动作的直接描述，暗示观察者与被观察者之间存在互动或张力。此动作可能预示后续对话或决策，但未说明观察目的或情绪状态。未解决的问题是：为何此时“我”选择注视船长？是否因紧张、质疑或期待其回应？",
+     "role": "原文",
+     "match": "I looked at the captain.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1095 “You do not unde",
+     "e": "“You do not understand?” said he.",
+     "loc": "第 21 章 · 1095 · 先定位原文再独立生成",
+     "n": "该短语是人物直接对听者表达的质疑，语气带有轻微的失望或强调，暗示对方未领会其言外之意。它与前文语境形成互动，可能回应对方的误解或沉默。明示的是说话者认为对方缺乏理解，但未说明“什么”未被理解，也未解释为何对方会误解。原文未解决的核心问题是：说话者所指的“不理解”具体指什么内容，以及他为何如此断言。",
+     "role": "原文",
+     "match": "“You do not understand?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　什么 / 不理解"
+    },
+    {
+     "t": "第 21 章 · 1096 “Hardly.”",
+     "e": "“Hardly.”",
+     "loc": "第 21 章 · 1096 · 先定位原文再独立生成",
+     "n": "“Hardly.” 是一个否定副词，表示“几乎不”，常用于强调否定程度。它通常与助动词或情态动词连用，如“hardly ever”或“hardly had he...”。该词在语境中常用于弱化或转折语气，暗示前文所述情况几乎不存在或极不成立。其后常接完成时态或过去时态，以强调动作的未发生性。原文未说明具体语境，故无法判断其是否用于转折、强调或反讽，需结合上下文确认其实际功能。",
+     "role": "原文",
+     "match": "“Hardly.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　几乎不 / hardly ever / hardly had he..."
+    },
+    {
+     "t": "第 21 章 · 1097 “Well, come and ",
+     "e": "“Well, come and you will see.”",
+     "loc": "第 21 章 · 1097 · 先定位原文再独立生成",
+     "n": "该短语为邀请式表达，明示说话人邀请对方实地观察，暗示其将展示某物或某场景。其结构“come and you will see”强调行动与结果的关联，暗示所见内容具有说服力或不可言喻性。但未说明“所见”为何物，也未交代说话人动机或对方反应，故无法判断其是否真诚或是否具有误导性。",
+     "role": "原文",
+     "match": "“Well, come and you will see.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　所见"
+    },
+    {
+     "t": "第 21 章 · 1098 There Ned Land a",
+     "e": "I directed my steps toward the central staircase. There Ned Land and Conseil were slyly watching some of the ship’s crew, who were opening the hatches, while cries of rage and fearful vociferations resounded outside.",
+     "loc": "第 21 章 · 1098 · 先定位原文再独立生成",
+     "n": "此处描述尼德·兰与康塞尔在中央楼梯附近隐蔽观察船员开启舱盖，暗示他们正暗中监视，可能为后续行动做准备。\"slyly\"表明其行为非公开，带有潜伏意图。此句与外部“怒吼”形成内外对比，凸显紧张氛围。未说明他们为何监视，动机未明。",
+     "role": "原文",
+     "match": "There Ned Land and Conseil were slyly watching some of the ship’s crew",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怒吼"
+    },
+    {
+     "t": "第 21 章 · 1099 But the first na",
+     "e": "The port lids were pulled down outside. Twenty horrible faces appeared. But the first native who placed his hand on the stair-rail, struck from behind by some invisible force, I know not what, fled, uttering the most fearful cries, and making the wildest contortions.",
+     "loc": "第 21 章 · 1099 · 先定位原文再独立生成",
+     "n": "当第一位原住民触碰楼梯扶手时，他被某种无形力量从背后击中，随即惊恐逃窜。此句强调“触碰扶手”是触发事件的明确动作，而“被击中”暗示存在超自然或不可见的威胁。该动作与前文“恐怖面孔出现”形成因果关联，暗示楼梯区域成为危险焦点。未解决的问题：为何仅此人遭击？是否扶手本身具有特殊意义？",
+     "role": "原文",
+     "match": "But the first native who placed his hand on the stair-rail, struck fro",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　触碰扶手 / 被击中 / 恐怖面孔出现"
+    },
+    {
+     "t": "第 21 章 · 1100 Ten of his compa",
+     "e": "Ten of his companions followed him. They met with the same fate.",
+     "loc": "第 21 章 · 1100 · 先定位原文再独立生成",
+     "n": "十位同伴跟随他，表明其影响力或号召力，也暗示行动具有集体性。此句为事件起点，后续“他们遭遇相同命运”说明该行为后果一致。明示同伴数量与跟随行为，但未说明为何选择十人、是否自愿或是否有预谋。未解决的问题：为何仅十人跟随？是否代表某种象征或实际限制？",
+     "role": "原文",
+     "match": "Ten of his companions followed him.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他们遭遇相同命运"
+    },
+    {
+     "t": "第 21 章 · 1101 Ned Land, carrie",
+     "e": "Conseil was in ecstasy. Ned Land, carried away by his violent instincts, rushed on to the staircase. But the moment he seized the rail with both hands, he, in his turn, was overthrown.",
+     "loc": "第 21 章 · 1101 · 先定位原文再独立生成",
+     "n": "Ned Land因暴力本能驱使，冲向楼梯，此动作与Conseil的狂喜形成对比，暗示其行为冲动且失控。短语“carried away by his violent instincts”明示其受本能控制，非理性行动，与后文“被推倒”构成因果链。未解决的问题：为何Conseil未阻止他？是否因自身状态或环境限制？",
+     "role": "原文",
+     "match": "Ned Land, carried away by his violent instincts, rushed on to the stai",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　被推倒"
+    },
+    {
+     "t": "第 21 章 · 1102 “I am struck by ",
+     "e": "“I am struck by a thunderbolt,” cried he, with an oath.",
+     "loc": "第 21 章 · 1102 · 先定位原文再独立生成",
+     "n": "该句明示人物因突发惊雷而受惊，伴随咒骂，暗示其情绪剧烈波动。短语“I am struck by a thunderbolt”为比喻，非字面遭雷击，而是形容震惊或震撼。与“with an oath”结合，强化其情绪失控的戏剧性。未解决的问题：为何此比喻未被其他角色察觉或回应？是否暗示人物孤立或场景特殊？",
+     "role": "原文",
+     "match": "“I am struck by a thunderbolt,” cried he, with an oath.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 21 章 · 1103 It was no rail, ",
+     "e": "This explained all. It was no rail, but a metallic cable, charged with electricity from the deck, communicating with the platform. Whoever touched it felt a powerful shock—and this shock would have been mortal, if Captain Nemo had discharged into the conductor the whole force of the current. It might truly be said that between his assailants and himself he had stretched a network of electricity which none could pass with impunity.",
+     "loc": "第 21 章 · 1103 · 先定位原文再独立生成",
+     "n": "该句明确指出，所谓“轨道”实为一根从甲板引电的金属电缆，其功能是传导电流。此设计使任何触碰者都会遭受电击，而若尼莫船长释放全部电流，后果将致命。电缆作为物理屏障，与平台构成电学连接，形成“电网”概念。未解决的问题：为何仅用单根电缆而非多根或网状结构？是否因成本或技术限制？",
+     "role": "原文",
+     "match": "It was no rail, but a metallic cable, charged with electricity from th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　轨道 / 电网"
+    },
+    {
+     "t": "第 21 章 · 1104 As for us, half-",
+     "e": "Meanwhile, the exasperated Papuans had beaten a retreat, paralyzed with terror. As for us, half-laughing, we consoled and rubbed the unfortunate Ned Land, who swore like one possessed.",
+     "loc": "第 21 章 · 1104 · 先定位原文再独立生成",
+     "n": "“as for us, half-laughing”表明叙述者与同伴在目睹帕皮人溃逃后情绪复杂：既因对方恐惧而退却感到荒谬，又因自身处境安全而略带戏谑。他们“consoled and rubbed” Ned Land，显示其伤势或情绪受挫，而“unfortunate”一词暗示Ned Land虽被同伴安抚，却仍处于被动或受责备状态。此句未解释为何Ned Land被如此对待，也未说明“half-laughing”是否源于对帕皮人恐惧的嘲讽或对自身行为的自嘲。",
+     "role": "原文",
+     "match": "As for us, half-laughing, we consoled and rubbed the unfortunate Ned L",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　as for us, half-laughing"
+    },
+    {
+     "t": "第 21 章 · 1105 But, at this mom",
+     "e": "But, at this moment, the Nautilus, raised by the last waves of the tide, quitted her coral bed exactly at the fortieth minute fixed by the captain. Her screw swept the waters slowly and majestically. Her speed increased gradually, and sailing on the surface of the ocean, she quitted safe and sound the dangerous passes of the Straits of Torres.",
+     "loc": "第 21 章 · 1105 · 先定位原文再独立生成",
+     "n": "此刻，鹦鹉螺号随潮汐最后一波上升，恰在船长设定的第四十分钟准时离岸。此短语强调时间精确性与自然力量的协同，暗示船长对潮汐的精密计算。但未说明“最后一波”如何被感知或测量，也未解释为何必须在此刻启航，是未解的技术或战术细节。",
+     "role": "原文",
+     "match": "But, at this moment, the Nautilus, raised by the last waves of the tid",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最后一波"
+    },
+    {
+     "t": "第 22 章 · 1108 THE FOLLOWING DA",
+     "e": "THE FOLLOWING DAY, 10TH of January, the Nautilus continued her course between two seas, but with such remarkable speed that I could not estimate it at less than thirty-five miles an hour. The rapidity of her screw was such that I could neither follow nor count its evolutions. When I reflected that this marvelous electric agent, after having afforded motion, heat, and light to the Nautilus, still protected her from outward attack, and transformed her into an ark of safety which no profane hand might touch without being thunder-stricken, my admiration was unbounded, and from the structure it extended to the engineer who had called it into existence.",
+     "loc": "第 22 章 · 1108 · 先定位原文再独立生成",
+     "n": "次日一月十日，鹦鹉螺号继续航行于两海之间，速度惊人，达每小时三十五英里以上。作者强调其航速之快，连螺旋桨的旋转都无法看清，凸显其动力系统的非凡。此句为后续对电能多用途的赞叹铺垫，明示时间与状态，暗示技术已超越常规认知。未解决的问题：为何作者未说明航行方向或目标海域？",
+     "role": "原文",
+     "match": "THE FOLLOWING DAY, 10TH of January, the Nautilus continued her course ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1109 Our course was d",
+     "e": "Our course was directed to the west, and on the 11th of January we doubled Cape Wessel, situated in 135° longitude and 10° north latitude, which forms the east point of the Gulf of Carpentaria. The reefs were still numerous, but more equalized, and marked on the chart with extreme precision. The Nautilus easily avoided the breakers of Money to port, and the Victoria reefs to starboard, placed at 130° longitude, and on the tenth parallel which we strictly followed.",
+     "loc": "第 22 章 · 1109 · 先定位原文再独立生成",
+     "n": "船队向西航行，于一月十一日绕过位于东经135度、北纬10度的韦塞尔角，该角为卡奔塔利亚湾东端。此地礁石虽仍密集，但分布更均匀，且在海图上标注精确。鹦鹉螺号顺利避开左侧“金钱礁”与右侧“维多利亚礁”，二者位于东经130度、北纬10度，航程中严格沿此纬线航行。未说明为何选择此纬线，亦未解释绕过韦塞尔角后是否调整航向。",
+     "role": "原文",
+     "match": "Our course was directed to the west, and on the 11th of January we dou",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　金钱礁 / 维多利亚礁"
+    },
+    {
+     "t": "第 22 章 · 1110 On the 13th of J",
+     "e": "On the 13th of January, Captain Nemo arrived in the Sea of Timor, and recognized the island of that name in 122° longitude.",
+     "loc": "第 22 章 · 1110 · 先定位原文再独立生成",
+     "n": "1月13日，尼莫船长抵达帝汶海，明确其地理坐标为122°经度，确认了帝汶岛的存在。此句明示其航行至该海域并完成定位，暗示其具备精确导航能力。但未说明为何选择此时抵达，亦未解释其在帝汶海的具体目的，如是否为补给、观测或规避追捕，此动机仍属原文未解之谜。",
+     "role": "原文",
+     "match": "On the 13th of January, Captain Nemo arrived in the Sea of Timor, and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1111 From this point ",
+     "e": "From this point the direction of the Nautilus inclined toward the southwest. Her head was set for the Indian Ocean. Where would the fancy of Captain Nemo carry us next? Would he return to the coast of Asia, or would he approach again the shores of Europe? Improbable conjectures both, for a man who fled from inhabited continents. Then, would he descend to the south? Was he going to double the Cape of Good Hope, then Cape Horn, and finally go as far as the antarctic pole? Would he come back at last to the Pacific, where his Nautilus could sail free and independently? Time would show.",
+     "loc": "第 22 章 · 1111 · 先定位原文再独立生成",
+     "n": "从该点起，鹦鹉螺号航向转向西南，目标为印度洋。这一转向暗示其脱离此前的亚洲或欧洲沿海路径，转向更南或更远的海域。作者通过“inclined toward the southwest”明确其航向变化，同时以疑问句引出后续可能的航线，如绕好望角、经合恩角或抵达南极。但未说明为何选择西南而非其他方向，也未解释其规避大陆的深层动机，此为原文未解之谜。",
+     "role": "原文",
+     "match": "From this point the direction of the Nautilus inclined toward the sout",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1112 After having ski",
+     "e": "After having skirted the sands of Cartier, of Hibernia, Seringapatam, and Scott, last efforts of the solid against the liquid element, on the 14th of January we lost sight of land altogether. The speed of the Nautilus was considerably abated, and with irregular course she sometimes swam in the bosom of the waters, sometimes floated on their surface.",
+     "loc": "第 22 章 · 1112 · 先定位原文再独立生成",
+     "n": "该短语描述潜艇“鹦鹉螺号”此前绕行过卡蒂尔、希伯尼亚、锡兰和斯科特等沙洲或浅滩，这些是其对抗海洋环境的最后努力。此处“skirted”表明潜艇曾贴近但未深入这些危险区域航行，暗示其此前已多次遭遇水下或水面障碍。短语与后文“失去陆地”形成因果：因绕行这些区域，潜艇已深入海洋腹地，最终彻底脱离陆地。未解决的问题：为何这些沙洲被列为“最后努力”，是否暗示其已无退路？",
+     "role": "原文",
+     "match": "After having skirted the sands of Cartier, of Hibernia, Seringapatam, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 失去陆地 / 最后努力"
+    },
+    {
+     "t": "第 22 章 · 1113 During this peri",
+     "e": "During this period of the voyage, Captain Nemo made some interesting experiments on the varied temperature of the sea, in different beds. Under ordinary conditions, these observations are made by means of rather complicated instruments, and with somewhat doubtful results, by means of thermometrical sounding-leads, the glasses often breaking under the pressure of the water, or an apparatus grounded on the variations of the resistance of metals to the electric currents. Results so obtained could not be correctly calculated. On the contrary, Captain Nemo went himself to test the temperature in the depths of the sea, and his thermometer, placed in communication with the different sheets of water, gave him the required degree immediately and accurately.",
+     "loc": "第 22 章 · 1113 · 先定位原文再独立生成",
+     "n": "在航行此阶段，尼莫船长亲自下潜测量不同水层温度，摒弃了传统易损或误差大的仪器，改用可直接读取的精密温度计，实现即时准确测量。此举凸显其技术自主性与实验严谨性，但原文未说明其温度计如何抵抗深海压力，亦未解释为何该设备能优于传统方法，此为未解技术细节。",
+     "role": "原文",
+     "match": "During this period of the voyage, Captain Nemo made some interesting e",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1114 this experience ",
+     "e": "It was thus that, either by overloading her reservoirs, or by descending obliquely by means of her inclined planes the Nautilus successively attained the depth of three, four, five, seven, nine, and ten thousand yards, and the definite result of this experience was, that the sea preserved an average temperature of four degrees and a half, at a depth of five thousand fathoms, under all latitudes.",
+     "loc": "第 22 章 · 1114 · 先定位原文再独立生成",
+     "n": "这段文字描述鹦鹉螺号通过不同方式下潜至多个深度后，其观测结果表明：在五万英尺深海处，海水平均温度恒定为四点五度，且不受纬度影响。短语“this experience was, that the sea preserved an average temperature of”明确总结了前文下潜实验的直接观测结果，即温度稳定性。但原文未解释为何该温度在五万英尺处稳定，也未说明不同纬度下温度是否完全一致，存在未解答的机制问题。",
+     "role": "原文",
+     "match": "this experience was, that the sea preserved an average temperature of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1115 On the 16th of J",
+     "e": "On the 16th of January, the Nautilus seemed becalmed, only a few yards beneath the surface of the waves. Her electric apparatus remained inactive, and her motionless screw left her to drift at the mercy of the currents. I supposed that the crew was occupied with interior repairs, rendered necessary by the violence of the mechanical movements of the machine.",
+     "loc": "第 22 章 · 1115 · 先定位原文再独立生成",
+     "n": "一月十六日，鹦鹉螺号看似静止于水面下数码，暗示其未受风浪推动，也未依赖电力推进。此状态表明船体被水流裹挟，而非主动航行。结合后文“电动装置失灵”与“螺旋桨静止”，可推断其动力系统瘫痪，被迫随流漂移。但为何仅“几码”之深？未说明是否为刻意潜行或被动下沉，此细节未解。",
+     "role": "原文",
+     "match": "On the 16th of January, the Nautilus seemed becalmed, only a few yards",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　电动装置失灵 / 螺旋桨静止 / 几码"
+    },
+    {
+     "t": "第 22 章 · 1116 The hatches of t",
+     "e": "My companions and I then witnessed a curious spectacle. The hatches of the saloon were open, and as the beacon-light of the Nautilus was not in action, a dim obscurity reigned, in the midst of the waters. I observed the state of the sea under these conditions, and the largest fish appeared to me no more than scarcely defined shadows, when the Nautilus found herself suddenly transported into full light. I thought at first that the beacon had been lighted, and was casting its electric radiance into the liquid mass. I was mistaken, and after a rapid survey perceived my error.",
+     "loc": "第 22 章 · 1116 · 先定位原文再独立生成",
+     "n": "舱门敞开，而鹦鹉螺号的灯塔未亮，导致水下一片昏暗。作者观察到海面在无光条件下鱼群如模糊影子，但当船突然进入强光时，误以为是灯塔电光所致。实则灯塔未开，光来自外部。此段明示环境与视觉错觉，但未解释为何“突然进入强光”且未说明光源真实来源。",
+     "role": "原文",
+     "match": "The hatches of the saloon were open, and as the beacon-light of the Na",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　突然进入强光"
+    },
+    {
+     "t": "第 22 章 · 1117 The Nautilus flo",
+     "e": "The Nautilus floated in the midst of a phosphorescent bed, which, in this obscurity, became quite dazzling. It was produced by myriads of luminous animalculæ, whose brilliancy was increased as they glided over the metallic hull of the vessel. I was surprised by lightning in the midst of these luminous sheets, as though they had been rivulets of lead melted in an ardent furnace, or metallic masses brought to a white heat, so that, by force of contrast, certain portions of light appeared to cast a shade in the midst of the general ignition, from which all shade seemed banished. No; this was not the calm irradiation of our ordinary lightning. There was unusual life and vigor; this was truly living light!",
+     "loc": "第 22 章 · 1117 · 先定位原文再独立生成",
+     "n": "“Nautilus漂浮在发光的床铺中”描述潜艇置身于生物发光的海底环境，这种光由无数微小发光生物产生，其亮度因接触金属船体而增强。明示的是潜艇与发光生物的物理共存，暗示光与金属的互动强化视觉效果。未解决的问题是：为何这些生物在金属表面发光更亮？是否因金属反射或生物自身特性？",
+     "role": "原文",
+     "match": "The Nautilus floated in the midst of a phosphorescent bed, which, in t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Nautilus漂浮在发光的床铺中"
+    },
+    {
+     "t": "第 22 章 · 1118 In reality, it w",
+     "e": "In reality, it was an infinite agglomeration of colored infusoria, of veritable globules of diaphanous jelly, provided with a thread-like tentacle, and of which as many as twenty-five thousand have been counted in less than two cubic half-inches of water; and their light was increased by the glimmering peculiar to the medusæ, starfish, aurelia, and other phosphorescent zoöphytes, impregnated by the grease of the organic matter decomposed by the sea, and, perhaps, the mucus secreted by the fish.",
+     "loc": "第 22 章 · 1118 · 先定位原文再独立生成",
+     "n": "该短语揭示了视觉上看似某种发光现象的实质：它并非单一光源，而是由无数微小生物——有色原生动物（infusoria）——密集聚集构成。这些生物体呈半透明胶状，具纤细触手，密度极高，每半立方英寸水体中可达二万五千个。其发光效果叠加了其他发光生物（如水母、海星）的微光，源于有机物分解产生的油脂与鱼类分泌的黏液。未解问题：为何这些原生动物自身发光机制未被直接说明？其发光是否与周围环境物质有关？",
+     "role": "原文",
+     "match": "In reality, it was an infinite agglomeration of colored infusoria, of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 1119 During several h",
+     "e": "During several hours the Nautilus floated in these brilliant waves, and our admiration increased as we watched the marine monsters disporting themselves like salamanders. I saw there, in the midst of this fire that burns not, the swift and elegant porpoise (the indefatigable clown of the ocean), and some sword-fish ten feet long, those prophetic heralds of the hurricane, whose formidable sword would now and then strike the glass of the saloon. Then appeared the smaller fish, the variegated balista, the leaping mackerel, wolfthorntails, and a hundred others which striped the luminous atmosphere as they swam. This dazzling spectacle was enchanting! Perhaps some atmospheric condition increased the intensity of this phenomenon. Perhaps some storm agitated the surface of the waves. But, at this depth of some yards, the Nautilus was unmoved by its fury, and reposed peacefully in still water.",
+     "loc": "第 22 章 · 1119 · 先定位原文再独立生成",
+     "n": "“During several hours the Nautilus floated in these brilliant waves” 描述潜艇在波光粼粼的海面静止漂浮，与后文“海洋生物如火中游动”形成视觉对照，暗示环境异常明亮。此句明示时间与状态，暗含“波浪非寻常”——因下文提及风暴预兆却无动荡，引发疑问：为何风暴未扰动潜艇，而波光却异常强烈？此现象是否与深度或大气层折射有关？原文未解释“波光为何如此耀眼”。",
+     "role": "原文",
+     "match": "During several hours the Nautilus floated in these brilliant waves, an",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　海洋生物如火中游动 / 波浪非寻常 / 波光为何如此耀眼"
+    },
+    {
+     "t": "第 22 章 · 1120 Like snails, we ",
+     "e": "So we progressed, incessantly charmed by some new marvel. Conseil arranged and classed his zoöphytes, his articulata, his mollusks, his fishes. The days passed rapidly away, and I took no account of them. Ned, according to habit, tried to vary the diet on board. Like snails, we were fixed to our shells, and I declare it is easy to lead a snail’s life.",
+     "loc": "第 22 章 · 1120 · 先定位原文再独立生成",
+     "n": "该句明示“我们如同蜗牛般被束缚在壳中”，比喻团队在潜艇内行动受限。前文提到“Conseil分类生物”“我未计日月”，暗示科研与生活节奏被压缩；后文“Ned尝试改变饮食”则暗含环境单调。作者用“蜗牛”类比，强调封闭空间中的被动与适应性。未解决的问题：为何作者称“容易过蜗牛般生活”，却未解释这种“易”是否包含心理上的满足或无奈？",
+     "role": "原文",
+     "match": "Like snails, we were fixed to our shells, and I declare it is easy to ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们如同蜗牛般被束缚在壳中 / Conseil分类生物 / 我未计日月 / Ned尝试改变饮食 / 蜗牛 / 容易过蜗牛般生活"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

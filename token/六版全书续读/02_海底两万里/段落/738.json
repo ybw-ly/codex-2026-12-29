@@ -1,0 +1,76 @@
+{
+ "id": 738,
+ "text": "After some minutes, a loud hissing was heard. I felt the cold mount from my feet to my chest. Evidently from some part of the vessel they had by means of a tap given entrance to the water, which was invading us, and with which the room was soon filled. A second door cut in the side of the Nautilus then opened. We saw a faint light. In another instant our feet trod the bottom of the sea.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "22",
+   389
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "faint",
+  "mount",
+  "trod",
+  "invading"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   93
+  ],
+  [
+   93,
+   252
+  ],
+  [
+   252,
+   311
+  ],
+  [
+   311,
+   333
+  ],
+  [
+   333,
+   389
+  ]
+ ],
+ "center": [
+  0,
+  45
+ ],
+ "quote": "After some minutes, a loud hissing was heard.",
+ "contrast": " In another instant our feet trod the bottom of the sea.",
+ "previous": 0.7232305407524109,
+ "link": 774,
+ "similarity": 0.8343,
+ "note": "延续上段。跨章 774，共词 door, felt, opened, soon。",
+ "ask": "结合「faint」，动机来自自述还是旁观推断？",
+ "interpretation": "几分钟后，一声刺耳的嘶嘶声响起，标志着水开始从船体某处通过阀门涌入。这一声响是水压突破密封的直接信号，与随后“冷意自脚底蔓延至胸膛”形成感官联动，暗示环境正迅速恶化。嘶嘶声与“门开启”“踏上海底”构成时间与空间的递进，但原文未说明为何阀门会突然开启，也未交代操作者身份或动机，这一关键转折仍属未解之谜。",
+ "anchor": "After some minutes, a loud hissing was heard.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 203,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "冷意自脚底蔓延至胸膛",
+  "门开启",
+  "踏上海底"
+ ]
+}

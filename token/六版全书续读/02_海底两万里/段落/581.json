@@ -1,0 +1,74 @@
+{
+ "id": 581,
+ "text": "“That electricity alone can give,” said the captain hastily. “I repeat, sir, that the dynamic power of my engines is almost infinite. The pumps of the Nautilus have an enormous power, as you must have observed when their jets of water burst like a torrent upon the Abraham Lincoln. Besides, I use subsidiary reservoirs only to attain a mean depth of 750 to 1,000 fathoms, and that with a view of managing my machines. Also, when I have a mind to visit the depths of the ocean five or six miles below the surface, I make use of slower but not less infallible means.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "20",
+   565
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "power",
+  "hastily",
+  "dynamic",
+  "machines"
+ ],
+ "spans": [
+  [
+   0,
+   60
+  ],
+  [
+   60,
+   133
+  ],
+  [
+   133,
+   281
+  ],
+  [
+   281,
+   417
+  ],
+  [
+   417,
+   565
+  ]
+ ],
+ "center": [
+  417,
+  565
+ ],
+ "quote": " Also, when I have a mind to visit the depths of the ocean five or six miles below the surface, I make use of slower but not less infallible means.”",
+ "contrast": "“That electricity alone can give,” said the captain hastily.",
+ "previous": 0.7019374966621399,
+ "link": 536,
+ "similarity": 0.7361,
+ "note": "延续上段，线索「but」。跨章 536，共词 pumps, electricity, reservoirs, depths。",
+ "ask": "结合「power」，动机来自自述还是旁观推断？",
+ "interpretation": "该句说明船长在常规动力下可维持750至1000英寻深度，但若需下潜至五至六英里深处，他将改用“更慢但同样可靠”的方法。此“更慢”暗示非电力驱动，可能依赖机械或重力系统，与前文“电力无限”形成对比。原文未解释“更慢”具体指何种技术，亦未说明为何该方法“同样可靠”。",
+ "anchor": "Also, when I have a mind to visit the depths of the ocean five or six ",
+ "offset": 418,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 250,
+  "total_tokens": 350,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "更慢但同样可靠",
+  "更慢",
+  "电力无限",
+  "更慢",
+  "同样可靠"
+ ]
+}

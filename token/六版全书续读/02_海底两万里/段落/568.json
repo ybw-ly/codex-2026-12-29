@@ -1,0 +1,68 @@
+{
+ "id": 568,
+ "text": "“These two hulls are composed of steel plates, whose density is from .07 to .08 that of water. The first is not less than two inches and a half thick, and weighs 394 tons. The second envelope, the keel, twenty inches high and ten thick, weighs alone sixty-two tons. The engine, the ballast, the several accessories and apparatus appendages, the partitions and bulkheads, weigh 961.62 tons. Do you follow all this?”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "7",
+   414
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "weighs",
+  "tons",
+  "inches",
+  "thick"
+ ],
+ "spans": [
+  [
+   0,
+   94
+  ],
+  [
+   94,
+   171
+  ],
+  [
+   171,
+   265
+  ],
+  [
+   265,
+   389
+  ],
+  [
+   389,
+   414
+  ]
+ ],
+ "center": [
+  265,
+  389
+ ],
+ "quote": " The engine, the ballast, the several accessories and apparatus appendages, the partitions and bulkheads, weigh 961.62 tons.",
+ "contrast": "“These two hulls are composed of steel plates, whose density is from .07 to .08 that of water.",
+ "previous": 0.6065775752067566,
+ "link": 851,
+ "similarity": 0.619,
+ "note": "邻段对照。跨章 851，共词 water。",
+ "ask": "结合「weighs」，转变之前的必要条件是什么？",
+ "interpretation": "该短语指代船舶内部除外壳外的各类机械与结构部件，其总重961.62吨，与前文提及的两层钢制船体重量相加，凸显整船结构之庞大。此部分重量占比极高，暗示其对船舶稳定性与功能支撑的关键性。原文未说明这些部件如何分布于船体，亦未解释其具体功能与材料构成，故其内部构造与重量分配仍存疑。",
+ "anchor": "The engine, the ballast, the several accessories and apparatus appenda",
+ "offset": 266,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 219,
+  "total_tokens": 319,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

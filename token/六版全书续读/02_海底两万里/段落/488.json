@@ -1,0 +1,74 @@
+{
+ "id": 488,
+ "text": "“Twelve thousand, M. Aronnax. These are the only ties which bind me to the earth. But I had done with the world on the day when my Nautilus plunged for the first time beneath the waters. That day I bought my last volumes, my last pamphlets, my last papers, and from that time I wish to think that men no longer think or write. These books, professor, are at your service besides, and you can make use of them freely.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "78",
+   417
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "ties",
+  "pamphlets",
+  "last",
+  "bind"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   29
+  ],
+  [
+   29,
+   81
+  ],
+  [
+   81,
+   186
+  ],
+  [
+   186,
+   326
+  ],
+  [
+   326,
+   417
+  ]
+ ],
+ "center": [
+  186,
+  326
+ ],
+ "quote": " That day I bought my last volumes, my last pamphlets, my last papers, and from that time I wish to think that men no longer think or write.",
+ "contrast": " But I had done with the world on the day when my Nautilus plunged for the first time beneath the waters.",
+ "previous": 0.5478392243385315,
+ "link": 2260,
+ "similarity": 0.7853,
+ "note": "邻段对照，线索「But」。跨章 2260，共词 last, aronnax, nautilus。",
+ "ask": "结合「ties」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“我”在鹦鹉螺号首次潜入海底的那天，购买了最后的书籍、小册子和文献，此后便不再关注人类的思想与文字。此行为与前文“我与地球仅存的联系是十二万”形成对照，暗示“我”已彻底脱离陆地文明。但未说明“我”为何在那一刻决定断绝与人类思想的联系，也未解释“我”是否真正停止阅读或思考，这仍是原文未解决的具体问题。",
+ "anchor": "That day I bought my last volumes, my last pamphlets, my last papers, ",
+ "offset": 187,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 217,
+  "total_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我与地球仅存的联系是十二万"
+ ]
+}

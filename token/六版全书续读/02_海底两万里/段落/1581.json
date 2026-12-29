@@ -1,0 +1,54 @@
+{
+ "id": 1581,
+ "text": "“We shall see,” replied Ned Land, shaking his head determinedly.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "49",
+   64
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "shaking",
+  "determinedly",
+  "head",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   64
+  ]
+ ],
+ "center": [
+  0,
+  64
+ ],
+ "quote": "“We shall see,” replied Ned Land, shaking his head determinedly.",
+ "contrast": "",
+ "previous": 0.47022566199302673,
+ "link": 380,
+ "similarity": 0.862,
+ "note": "邻段对照。跨章 380，共词 replied, land。",
+ "ask": "结合「shaking」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是内德·兰德在面对未知或不可控局面时的典型回应，他摇头表示不认同或不信任当前方案，同时“we shall see”暗示保留态度，强调结果未定。动作“shaking his head determinedly”强化其固执与决断，表明他虽不赞同，但已下定决心。未解决的问题：他究竟在拒绝什么？是计划、权威，还是某种潜在风险？原文未明确其反对对象。",
+ "anchor": "“We shall see,” replied Ned Land, shaking his head determinedly.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 128,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "we shall see"
+ ]
+}

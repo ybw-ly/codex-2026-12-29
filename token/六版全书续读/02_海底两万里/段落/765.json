@@ -1,0 +1,93 @@
+{
+ "id": 765,
+ "text": "As we walked, I thought the light of our Ruhmkorff apparatus could not fail to draw some inhabitant from its dark couch. But if they did approach us, they at least kept at a respectful distance from the hunters. Several times I saw Captain Nemo stop, put his gun to his shoulder, and after some moments drop it and walk on. At last, after about four hours, this marvelous excursion came to an end. A wall of superb rocks, in an imposing mass, rose before us, a heap of gigantic blocks, an enormous steep granite shore, forming dark grottoes, but which presented no practicable slope; it was the prop of the island of Crespo. It was the earth! Captain Nemo stopped suddenly. A gesture of his brought us all to a halt; and however desirous I might be to scale the wall, I was obliged to stop. Here ended Captain Nemo’s domains, and he would not go beyond them. Further on was a portion of the globe he might not trample upon.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "17",
+   923
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "stop",
+  "wall",
+  "dark",
+  "respectful"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   211
+  ],
+  [
+   211,
+   323
+  ],
+  [
+   323,
+   397
+  ],
+  [
+   397,
+   624
+  ],
+  [
+   624,
+   642
+  ],
+  [
+   642,
+   673
+  ],
+  [
+   673,
+   790
+  ],
+  [
+   790,
+   858
+  ],
+  [
+   858,
+   923
+  ]
+ ],
+ "center": [
+  642,
+  673
+ ],
+ "quote": " Captain Nemo stopped suddenly.",
+ "contrast": " But if they did approach us, they at least kept at a respectful distance from the hunters.",
+ "previous": 0.7019271850585938,
+ "link": 1993,
+ "similarity": 0.8399,
+ "note": "延续上段，线索「But」。跨章 1993，共词 further, nemo。",
+ "ask": "结合「stop」，行动改变了谁的处境？",
+ "interpretation": "Captain Nemo突然停下，是因前方出现不可逾越的岩壁，即Crespo岛的天然屏障，象征他领土的边界。此动作与前文他多次因潜在威胁而暂停射击形成呼应，体现他对“禁区”的敬畏。明示的是他停止前行，猜测的是他是否因岩壁象征“地球”而产生仪式性停顿。原文未解释他为何认定此岩壁是“地球”的象征，也未说明“地球”在此语境中的确切含义。",
+ "anchor": "Captain Nemo stopped suddenly.",
+ "offset": 643,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 321,
+  "total_tokens": 430,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "禁区",
+  "地球",
+  "地球",
+  "地球"
+ ]
+}

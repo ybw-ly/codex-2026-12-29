@@ -1,0 +1,56 @@
+{
+ "id": 1005,
+ "text": "“Very nearly—they are savages.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "7",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "savages",
+  "nearly"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ]
+ ],
+ "center": [
+  0,
+  31
+ ],
+ "quote": "“Very nearly—they are savages.”",
+ "contrast": "",
+ "previous": 0.5366863012313843,
+ "link": 1923,
+ "similarity": 0.639,
+ "note": "邻段对照。跨章 1923，向量相近，未命中共词。",
+ "ask": "结合「savages」，观察者看不到什么？",
+ "interpretation": "该句明示说话者认为对方“几乎就是野蛮人”，语气强烈，暗示其行为或文化已接近原始或非文明状态。短语“Very nearly”强调程度接近，但未完全等同，暗示说话者保留一丝理性或保留空间。此评价与前文可能的对比（如文明人）构成价值判断，但未说明“野蛮”的具体标准或依据，也未解释为何“几乎”而非“完全”。原文未解决“野蛮”的定义及其评判标准。",
+ "anchor": "“Very nearly—they are savages.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 116,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几乎就是野蛮人",
+  "野蛮",
+  "几乎",
+  "完全",
+  "野蛮"
+ ]
+}

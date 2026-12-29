@@ -1,0 +1,78 @@
+{
+ "id": 183,
+ "text": "“Now, dear Victor, I dare say you wish to be indulged in a little gossip concerning the good people of Geneva. The pretty Miss Mansfield has already received the congratulatory visits on her approaching marriage with a young Englishman, John Melbourne, Esq. Her ugly sister, Manon, married M. Duvillard, the rich banker, last autumn. Your favourite schoolfellow, Louis Manoir, has suffered several misfortunes since the departure of Clerval from Geneva. But he has already recovered his spirits, and is reported to be on the point of marrying a very lively pretty Frenchwoman, Madame Tavernier. She is a widow, and much older than Manoir; but she is very much admired, and a favourite with everybody.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "11",
+   700
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "pretty",
+  "manoir",
+  "favourite",
+  "congratulatory"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   257
+  ],
+  [
+   257,
+   292
+  ],
+  [
+   292,
+   333
+  ],
+  [
+   333,
+   453
+  ],
+  [
+   453,
+   594
+  ],
+  [
+   594,
+   700
+  ]
+ ],
+ "center": [
+  594,
+  700
+ ],
+ "quote": " She is a widow, and much older than Manoir; but she is very much admired, and a favourite with everybody.",
+ "contrast": " But he has already recovered his spirits, and is reported to be on the point of marrying a very lively pretty Frenchwoman, Madame Tavernier.",
+ "previous": 0.5781146287918091,
+ "link": 27,
+ "similarity": 0.6497,
+ "note": "邻段对照，线索「But」。跨章 27，共词 already, married, marriage, young。",
+ "ask": "结合「pretty」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示Madame Tavernier为寡妇，且年龄远超Manoir，但社会评价极高，广受喜爱。此对比凸显年龄与婚姻状态的反差，暗示社会对“合适”伴侣的期待。原文未解释为何年长寡妇仍受追捧，亦未说明Manoir是否因经济或社会压力而接受这段婚姻。此矛盾点尚未解决。",
+ "anchor": "She is a widow, and much older than Manoir; but she is very much admir",
+ "offset": 595,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 272,
+  "total_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "合适"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 676,
+ "text": "“That seems to me to be clearly indicated,” said I, reading the letter once more.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "29",
+   81
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "letter",
+  "reading",
+  "seems",
+  "clearly"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ]
+ ],
+ "center": [
+  0,
+  81
+ ],
+ "quote": "“That seems to me to be clearly indicated,” said I, reading the letter once more.",
+ "contrast": "",
+ "previous": 0.3724023997783661,
+ "link": 2086,
+ "similarity": 0.6027,
+ "note": "与上段关联较弱。跨章 2086，共词 reading。",
+ "ask": "结合「letter」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是叙述者在重读信件后，对信中内容做出的主观判断，表明他确信某事已被明确表达。此语句中的“seems to me”体现主观认知，“clearly indicated”强调信件内容的明确性，而“reading the letter once more”暗示此前可能未完全理解，重读后确认。未解决的问题：叙述者“我”为何此前未察觉？是否因情绪或疏忽？",
+ "anchor": "“That seems to me to be clearly indicated,” said I, reading the letter",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 133,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

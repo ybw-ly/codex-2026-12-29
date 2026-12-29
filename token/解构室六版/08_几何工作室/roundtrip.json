@@ -1,0 +1,21 @@
+{
+  "domain": "08_几何工作室",
+  "project": "pea07c563a9ec49a5",
+  "node": "n34d01f4f69764673",
+  "rev": 4,
+  "trial": "解构室 · 08_几何工作室",
+  "card": "item:adbb8665a8f1c9a1567a9cb2dca1ed3b",
+  "asset": "made:609942eaf39cc7cb491cb2b0a0d6f77a",
+  "sha": "99f054233f3a3df410896f2289ad8019256c0677f4faceb91bd62d642da3f35a",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

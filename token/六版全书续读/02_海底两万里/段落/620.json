@@ -1,0 +1,59 @@
+{
+ "id": 620,
+ "text": "Toward the middle of the platform the long-boat, half buried in the hull of the vessel, formed a slight excrescence. Fore and aft rose two cages of medium height with inclined sides, and partly closed by thick lenticular glasses; one destined for the steersman who directed the Nautilus, the other containing a brilliant lantern to give light on the road.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "12",
+   355
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "fore",
+  "cages",
+  "lenticular",
+  "containing"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ],
+  [
+   116,
+   355
+  ]
+ ],
+ "center": [
+  116,
+  355
+ ],
+ "quote": " Fore and aft rose two cages of medium height with inclined sides, and partly closed by thick lenticular glasses; one destined for the steersman who directed the Nautilus, the other containing a brilliant lantern to give light on the road.",
+ "contrast": "Toward the middle of the platform the long-boat, half buried in the hull of the vessel, formed a slight excrescence.",
+ "previous": 0.7352375984191895,
+ "link": 1521,
+ "similarity": 0.7765,
+ "note": "延续上段。跨章 1521，共词 lenticular, glasses, rose, platform。",
+ "ask": "结合「fore」，观察者看不到什么？",
+ "interpretation": "两座中等高度的笼状结构沿船体前后方向竖立，侧壁呈倾斜状，这是为容纳关键操作人员与照明设备而设。其“前后升起”的布局确保了操作视野与照明覆盖范围，符合潜艇航行时对操控与照明的实用需求。但原文未说明为何选择倾斜侧壁而非垂直结构，也未解释其与“厚透镜玻璃”的具体配合方式。",
+ "anchor": "Fore and aft rose two cages of medium height with inclined sides, and ",
+ "offset": 117,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 192,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "前后升起",
+  "厚透镜玻璃"
+ ]
+}

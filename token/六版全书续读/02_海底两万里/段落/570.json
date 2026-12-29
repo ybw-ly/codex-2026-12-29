@@ -1,0 +1,70 @@
+{
+ "id": 570,
+ "text": "“Then, when the Nautilus is afloat under these circumstances, one-tenth is out of the water. Now, if I have made reservoirs of a size equal to this tenth, or capable of holding 150 tons, and if I fill them with water, the boat, weighing then 1,507 tons, will be completely immersed. That would happen, professor. These reservoirs are in the lower parts of the Nautilus. I turn on taps and they fill, and the vessel sinks that had just been level with the surface.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "9",
+   464
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "tenth",
+  "fill",
+  "tons",
+  "reservoirs"
+ ],
+ "spans": [
+  [
+   0,
+   92
+  ],
+  [
+   92,
+   282
+  ],
+  [
+   282,
+   312
+  ],
+  [
+   312,
+   369
+  ],
+  [
+   369,
+   464
+  ]
+ ],
+ "center": [
+  0,
+  92
+ ],
+ "quote": "“Then, when the Nautilus is afloat under these circumstances, one-tenth is out of the water.",
+ "contrast": " Now, if I have made reservoirs of a size equal to this tenth, or capable of holding 150 tons, and if I fill them with water, the boat, weighing then 1,507 tons, will be completely immersed.",
+ "previous": 0.33828961849212646,
+ "link": 1694,
+ "similarity": 0.8082,
+ "note": "与上段关联较弱，线索「if」。跨章 1694，共词 reservoirs, nautilus。",
+ "ask": "结合「tenth」，转变之前的必要条件是什么？",
+ "interpretation": "当鹦鹉螺号在当前条件下浮于水面时，其十分之一体积在水面上。若在船体下部设置容积等同于该部分、可装150吨水的储水舱，并注满水，整船重1507吨将完全沉没。此机制依赖于水舱位置与注水控制，使船体通过排水量变化实现沉浮。未解决的问题：为何仅注水至“十分之一”即可使整船沉没？是否因水舱分布或船体结构导致浮力骤降？",
+ "anchor": "“Then, when the Nautilus is afloat under these circumstances, one-tent",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 232,
+  "total_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "十分之一"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": 2056,
+ "text": "“An enormous block of ice, a whole mountain, has turned over,” he replied. “When icebergs are undermined at their base by warmer water or reiterated shocks, their center of gravity rises, and the whole thing turns over. This is what has happened; one of these blocks, as it fell, struck the Nautilus, then, gliding under its hull, raised it with irresistible force, bringing it into beds which are not so thick, where it is lying on its side.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "26",
+   443
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "warmer",
+  "shocks",
+  "whole",
+  "gliding"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   219
+  ],
+  [
+   219,
+   443
+  ]
+ ],
+ "center": [
+  74,
+  219
+ ],
+ "quote": " “When icebergs are undermined at their base by warmer water or reiterated shocks, their center of gravity rises, and the whole thing turns over.",
+ "contrast": "“An enormous block of ice, a whole mountain, has turned over,” he replied.",
+ "previous": 0.38110679388046265,
+ "link": 1940,
+ "similarity": 0.7108,
+ "note": "邻段对照。跨章 1940，共词 whole, icebergs, fell, thick。",
+ "ask": "结合「warmer」，转变之前的必要条件是什么？",
+ "interpretation": "冰山底部受暖水侵蚀或反复冲击时，重心上移导致翻转。此机制解释了冰山倾覆的物理原因，与“Nautilus”被撞后被抬升的场景直接关联。暖水侵蚀和冲击共同作用使冰山失稳，翻转后底部滑行并托起船体。原文未说明暖水来源或冲击频率，亦未解释为何翻转后冰山能“滑行”并“抬升”船体，缺乏力学细节支撑。",
+ "anchor": "“When icebergs are undermined at their base by warmer water or reitera",
+ "offset": 75,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 216,
+  "total_tokens": 326,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "滑行",
+  "抬升"
+ ]
+}

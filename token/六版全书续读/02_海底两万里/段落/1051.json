@@ -1,0 +1,52 @@
+{
+ "id": 1051,
+ "text": "I entered, and found Captain Nemo deep in algebraical calculations of x and other quantities.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "53",
+   93
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "quantities",
+  "calculations",
+  "algebraical",
+  "entered"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "I entered, and found Captain Nemo deep in algebraical calculations of x and other quantities.",
+ "contrast": "",
+ "previous": 0.4671030640602112,
+ "link": 1314,
+ "similarity": 0.731,
+ "note": "邻段对照。跨章 1314，共词 nemo。",
+ "ask": "结合「quantities」，动机来自自述还是旁观推断？",
+ "interpretation": "我进入时，发现尼莫船长正专注于代数计算，涉及x等变量。此句明示我突入场景，尼莫沉浸于数学推演，暗示其理性与孤绝。代数计算与“x”等变量，暗示其科学探索或隐秘计划。未解问题：为何他在此刻进行此类计算？是否与潜艇航行或复仇有关？",
+ "anchor": "I entered, and found Captain Nemo deep in algebraical calculations of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 134,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

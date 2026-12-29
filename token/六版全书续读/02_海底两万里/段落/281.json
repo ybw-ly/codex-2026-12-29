@@ -1,0 +1,96 @@
+{
+ "id": 281,
+ "text": "Nevertheless, our situation was no less terrible. Perhaps our disappearance had not been noticed; and if it had been, the frigate could not tack, being without its helm. Conseil argued on this supposition, and laid his plans accordingly. This phlegmatic boy was perfectly self-possessed. We then decided that, as our only chance of safety was being picked up by the Abraham Lincoln’s boats, we ought to manage so as to wait for them as long as possible. I resolved then to husband our strength, so that both should not be exhausted at the same time; and this is how we managed: while one of us lay on our back, quite still, with arms crossed, and legs stretched out, the other would swim and push the other on in front. This towing business did not last more than ten minutes each; and relieving each other thus, we could swim on for some hours, perhaps till daybreak. Poor chance! But hope is so firmly rooted in the heart of man! Moreover, there were two of us. Indeed, I declare (though it may seem improbable) if I sought to destroy all hope, if I wished to despair, I could not.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "28",
+   1083
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "swim",
+  "hope",
+  "chance",
+  "tack"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ],
+  [
+   49,
+   169
+  ],
+  [
+   169,
+   237
+  ],
+  [
+   237,
+   287
+  ],
+  [
+   287,
+   453
+  ],
+  [
+   453,
+   698
+  ],
+  [
+   698,
+   719
+  ],
+  [
+   719,
+   868
+  ],
+  [
+   868,
+   881
+  ],
+  [
+   881,
+   931
+  ],
+  [
+   931,
+   963
+  ],
+  [
+   963,
+   1083
+  ]
+ ],
+ "center": [
+  49,
+  169
+ ],
+ "quote": " Perhaps our disappearance had not been noticed; and if it had been, the frigate could not tack, being without its helm.",
+ "contrast": "Nevertheless, our situation was no less terrible.",
+ "previous": 0.5779117345809937,
+ "link": 2319,
+ "similarity": 0.7974,
+ "note": "邻段对照，线索「if」。跨章 2319，共词 perhaps, terrible, abraham, lincoln。",
+ "ask": "结合「swim」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语提出两种可能性：一是我们尚未被发现，二是即使被发现，敌舰因无舵无法转向。这是 Conseil 基于现实约束制定逃生策略的前提。他据此规划轮流游泳拖拽的方案，以延长等待救援的时间。明示的是敌舰的行动受限，猜测的是敌舰是否真会因无舵而无法应对。未解决的问题是：若敌舰确实无舵，是否仍可能通过其他方式（如火炮或声呐）定位并攻击我们？",
+ "anchor": "Perhaps our disappearance had not been noticed; and if it had been, th",
+ "offset": 50,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 357,
+  "total_tokens": 468,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

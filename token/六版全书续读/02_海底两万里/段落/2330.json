@@ -1,0 +1,66 @@
+{
+ "id": 2330,
+ "text": "We could but obey. About fifteen of the sailors surrounded the captain, looking with implacable hatred at the vessel nearing them. One could feel that the same desire of vengeance animated every soul. I went down at the moment another projectile struck the Nautilus, and I heard the captain exclaim:",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "33",
+   299
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "projectile",
+  "implacable",
+  "animated",
+  "obey"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   130
+  ],
+  [
+   130,
+   200
+  ],
+  [
+   200,
+   299
+  ]
+ ],
+ "center": [
+  18,
+  130
+ ],
+ "quote": " About fifteen of the sailors surrounded the captain, looking with implacable hatred at the vessel nearing them.",
+ "contrast": "We could but obey.",
+ "previous": 0.41925257444381714,
+ "link": 1852,
+ "similarity": 0.7265,
+ "note": "邻段对照，线索「but」。跨章 1852，共词 heard, nautilus。",
+ "ask": "结合「projectile」，动机来自自述还是旁观推断？",
+ "interpretation": "约十五名水手围住船长，目光中充满不可调和的仇恨，直视逼近的船只。此场景暗示水手们集体怀有复仇动机，与前文“我们只能服从”形成张力，凸显压抑的集体情绪。围堵动作与凝视姿态强化了胁迫氛围。但原文未说明水手为何仇恨该船，亦未交代船长是否知情或如何应对，此矛盾尚未解决。",
+ "anchor": "About fifteen of the sailors surrounded the captain, looking with impl",
+ "offset": 19,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 172,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们只能服从"
+ ]
+}

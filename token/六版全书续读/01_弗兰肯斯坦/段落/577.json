@@ -1,0 +1,84 @@
+{
+ "id": 577,
+ "text": "How mutable are our feelings, and how strange is that clinging love we have of life even in the excess of misery! I constructed another sail with a part of my dress, and eagerly steered my course towards the land. It had a wild and rocky appearance; but, as I approached nearer, I easily perceived the traces of cultivation. I saw vessels near the shore, and found myself suddenly transported back to the neighborhood of civilised man. I carefully traced the windings of the land, and hailed a steeple which I at length saw issuing from behind a small promontory. As I was in a state of extreme debility, I resolved to sail directly towards the town, as a place where I could most easily procure nourishment. Fortunately I had money with me. As I turned the promontory, I perceived a small neat town and a good harbour, which I entered, my heart bounding with joy at my unexpected escape.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "29",
+   888
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "promontory",
+  "sail",
+  "small",
+  "easily"
+ ],
+ "spans": [
+  [
+   0,
+   113
+  ],
+  [
+   113,
+   213
+  ],
+  [
+   213,
+   324
+  ],
+  [
+   324,
+   435
+  ],
+  [
+   435,
+   563
+  ],
+  [
+   563,
+   708
+  ],
+  [
+   708,
+   741
+  ],
+  [
+   741,
+   888
+  ]
+ ],
+ "center": [
+  741,
+  888
+ ],
+ "quote": " As I turned the promontory, I perceived a small neat town and a good harbour, which I entered, my heart bounding with joy at my unexpected escape.",
+ "contrast": " It had a wild and rocky appearance; but, as I approached nearer, I easily perceived the traces of cultivation.",
+ "previous": 0.6027348041534424,
+ "link": 692,
+ "similarity": 0.7849,
+ "note": "邻段对照，线索「but」。跨章 692，共词 excess, misery。",
+ "ask": "结合「promontory」，观察者看不到什么？",
+ "interpretation": "作者在体力极度虚弱时，仍执意驶向陆地，最终在绕过岬角时发现了一座整洁的小镇与良港。此句承接前文“我”对文明的渴望与求生本能，视觉上的“小而整洁”与“好港”暗示安全与资源，强化了“意外逃脱”的喜悦。但原文未说明该镇是否接纳“我”，也未交代“我”如何获得食物或庇护，这构成一个未解决的现实困境。",
+ "anchor": "As I turned the promontory, I perceived a small neat town and a good h",
+ "offset": 742,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 309,
+  "total_tokens": 416,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "小而整洁",
+  "好港",
+  "意外逃脱"
+ ]
+}

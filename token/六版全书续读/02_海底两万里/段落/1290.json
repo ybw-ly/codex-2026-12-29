@@ -1,0 +1,70 @@
+{
+ "id": 1290,
+ "text": "“Did I say sharks?” said I hurriedly. “I meant to say a hundred and fifty pearls. Sharks would not be sense.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "41",
+   109
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "sharks",
+  "hurriedly",
+  "sense",
+  "meant"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   37
+  ],
+  [
+   37,
+   81
+  ],
+  [
+   81,
+   109
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“Did I say sharks?”",
+ "contrast": " “I meant to say a hundred and fifty pearls.",
+ "previous": 0.6828010082244873,
+ "link": 804,
+ "similarity": 0.6822,
+ "note": "延续上段。跨章 804，向量相近，未命中共词。",
+ "ask": "结合「sharks」，答复改变了先前哪项要求？",
+ "interpretation": "“Did I say sharks?” 是说话者在意识到自己口误后立即的自我纠正，表明原意并非“鲨鱼”，而是“一百五十颗珍珠”。该短语凸显语言失误的即时反应，也暗示“鲨鱼”在语境中不合逻辑（“Sharks would not be sense”）。此句明示口误与修正意图，但未解释为何“鲨鱼”会引发误解，也未说明“珍珠”为何更合理——这仍是未解的语境矛盾。",
+ "anchor": "“Did I say sharks?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 134,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鲨鱼",
+  "一百五十颗珍珠",
+  "鲨鱼",
+  "鲨鱼",
+  "珍珠"
+ ]
+}

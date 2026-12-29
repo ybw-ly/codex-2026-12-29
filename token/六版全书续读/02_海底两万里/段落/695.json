@@ -1,0 +1,52 @@
+{
+ "id": 695,
+ "text": "“That is a diving apparatus,” said I.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "48",
+   37
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "diving",
+  "apparatus"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“That is a diving apparatus,” said I.",
+ "contrast": "",
+ "previous": 0.477529913187027,
+ "link": 1320,
+ "similarity": 0.6167,
+ "note": "邻段对照。跨章 1320，向量相近，未命中共词。",
+ "ask": "结合「diving」，观察者看不到什么？",
+ "interpretation": "这句话是叙述者直接引语，表明他识别出眼前物体为“潜水装置”。此语句结构简洁，通过“said I”强化第一人称视角，暗示说话人正观察并确认某物功能。该短语与上下文关联，可能用于引出后续对潜水设备的描写或情节转折。但原文未说明该装置为何出现、是否被他人使用，或叙述者为何此刻说出此语，这些细节尚待补充。",
+ "anchor": "“That is a diving apparatus,” said I.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 118,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "潜水装置"
+ ]
+}

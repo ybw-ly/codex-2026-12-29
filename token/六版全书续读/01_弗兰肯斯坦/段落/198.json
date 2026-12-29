@@ -1,0 +1,52 @@
+{
+ "id": 198,
+ "text": "ON MY RETURN, I found the following letter from my father:—",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "2",
+   59
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "following",
+  "letter",
+  "return",
+  "found"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ]
+ ],
+ "center": [
+  0,
+  59
+ ],
+ "quote": "ON MY RETURN, I found the following letter from my father:—",
+ "contrast": "",
+ "previous": 0.39313551783561707,
+ "link": 501,
+ "similarity": 0.6531,
+ "note": "邻段对照。跨章 501，共词 return, father。",
+ "ask": "结合「following」，答复改变了先前哪项要求？",
+ "interpretation": "作者归返后发现父亲来信，此句明示时间点与事件触发点，暗示此前有离家或外出经历。短语“ON MY RETURN”强调动作的完成性，与“found”构成被动接收状态，说明信件是意外或延迟发现。未说明信件内容或父亲为何此时写信，亦未交代作者情绪或后续行动，故信件动机与作者反应仍属未解之谜。",
+ "anchor": "ON MY RETURN, I found the following letter from my father:—",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 129,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

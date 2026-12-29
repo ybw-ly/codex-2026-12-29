@@ -1,0 +1,56 @@
+{
+ "id": 1546,
+ "text": "“What I have to tell you is very simple. We are in Europe; and before Captain Nemo’s caprices drag us once more to the bottom of the Polar seas, or lead us into Oceania, I ask to leave the Nautilus.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "14",
+   199
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "caprices",
+  "drag",
+  "oceania",
+  "polar"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ],
+  [
+   40,
+   199
+  ]
+ ],
+ "center": [
+  40,
+  199
+ ],
+ "quote": " We are in Europe; and before Captain Nemo’s caprices drag us once more to the bottom of the Polar seas, or lead us into Oceania, I ask to leave the Nautilus.”",
+ "contrast": "“What I have to tell you is very simple.",
+ "previous": 0.547500491142273,
+ "link": 1685,
+ "similarity": 0.7509,
+ "note": "邻段对照。跨章 1685，共词 seas, nemo, nautilus。",
+ "ask": "结合「caprices」，答复改变了先前哪项要求？",
+ "interpretation": "当前段落中，说话者强调当前位置在欧洲，暗示地理上的安全与可控性。短语“We are in Europe”与后半句“before Captain Nemo’s caprices drag us...”形成对比：前者是现实锚点，后者是潜在危险。前者为明示事实，后者是猜测性警告。未解决的问题是：说话者如何确信Nemo不会立即改变航向？是否基于对Nemo性格的预判？",
+ "anchor": "We are in Europe; and before Captain Nemo’s caprices drag us once more",
+ "offset": 41,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 168,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

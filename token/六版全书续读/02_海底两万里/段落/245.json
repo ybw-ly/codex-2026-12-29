@@ -1,0 +1,52 @@
+{
+ "id": 245,
+ "text": "“I will pursue that beast till my frigate bursts up.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "70",
+   53
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "bursts",
+  "pursue",
+  "beast",
+  "till"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ]
+ ],
+ "center": [
+  0,
+  53
+ ],
+ "quote": "“I will pursue that beast till my frigate bursts up.”",
+ "contrast": "",
+ "previous": 0.5051161050796509,
+ "link": 595,
+ "similarity": 0.7271,
+ "note": "邻段对照。跨章 595，共词 frigate, will。",
+ "ask": "结合「bursts」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是说话者对追击敌方舰船的决绝承诺，强调其不惜牺牲己方战舰也要完成任务。其中“till my frigate bursts up”暗示极端的战斗意志，但“bursts up”可能指爆炸或解体，属明示动作。该短语与“beast”形成拟人化敌对形象，强化敌我矛盾。未解决的问题：为何选择“frigate”而非其他舰种？是否暗示其舰型脆弱或战术定位特殊？",
+ "anchor": "“I will pursue that beast till my frigate bursts up.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 124,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

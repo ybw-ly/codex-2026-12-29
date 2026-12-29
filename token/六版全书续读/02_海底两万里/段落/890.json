@@ -1,0 +1,60 @@
+{
+ "id": 890,
+ "text": "“Besides, M. Aronnax, the Nautilus is not lost; it will carry you yet into the midst of the marvels of the ocean. Our voyage is only begun, and I do not wish to be deprived so soon of the honor of your company.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "26",
+   211
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "deprived",
+  "marvels",
+  "begun",
+  "company"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   113
+  ],
+  [
+   113,
+   211
+  ]
+ ],
+ "center": [
+  12,
+  113
+ ],
+ "quote": " Aronnax, the Nautilus is not lost; it will carry you yet into the midst of the marvels of the ocean.",
+ "contrast": " Our voyage is only begun, and I do not wish to be deprived so soon of the honor of your company.”",
+ "previous": 0.5240107774734497,
+ "link": 460,
+ "similarity": 0.7908,
+ "note": "邻段对照，线索「yet」。跨章 460，共词 marvels, aronnax, will。",
+ "ask": "结合「deprived」，行动改变了谁的处境？",
+ "interpretation": "阿龙纳斯被安抚，潜艇未沉没，仍能带他深入海洋奇观。此语强调旅程才刚启程，不容中断。作者以“not lost”与“will carry you”形成因果，暗示技术保障与未来探索的确定性。但未说明为何此前遭遇危险，亦未解释“midst of the marvels”具体指哪些奇观，此为原文未解之谜。",
+ "anchor": "Aronnax, the Nautilus is not lost; it will carry you yet into the mids",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 176,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

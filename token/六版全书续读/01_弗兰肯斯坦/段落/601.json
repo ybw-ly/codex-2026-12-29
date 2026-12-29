@@ -1,0 +1,67 @@
+{
+ "id": 601,
+ "text": "This sound disturbed an old woman who was sleeping in a chair beside me. She was a hired nurse, the wife of one of the turnkeys, and her countenance expressed all those bad qualities which often characterise that class. The lines of her face were hard and rude, like that of persons accustomed to see without sympathising in sights of misery. Her tone expressed her entire indifference; she addressed me in English, and the voice struck me as one that I had heard during my sufferings:—",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "15",
+   486
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "turnkeys",
+  "sympathising",
+  "expressed",
+  "sleeping"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   219
+  ],
+  [
+   219,
+   342
+  ],
+  [
+   342,
+   486
+  ]
+ ],
+ "center": [
+  342,
+  486
+ ],
+ "quote": " Her tone expressed her entire indifference; she addressed me in English, and the voice struck me as one that I had heard during my sufferings:—",
+ "contrast": " She was a hired nurse, the wife of one of the turnkeys, and her countenance expressed all those bad qualities which often characterise that class.",
+ "previous": 0.5168805718421936,
+ "link": 346,
+ "similarity": 0.658,
+ "note": "邻段对照。跨章 346，共词 tone, rude, beside, addressed。",
+ "ask": "结合「turnkeys」，答复改变了先前哪项要求？",
+ "interpretation": "该句描述老妇人说话时毫无情感，语气冷漠，且用英语与“我”交谈，其声音让“我”联想到自己受苦时曾听过的音调。这暗示她虽是看护者，却缺乏同理心，与前文“面容刻薄”“习惯漠视苦难”形成呼应。未解问题：为何她用英语？是否因身份或环境所致？原文未说明其语言选择的动机。",
+ "anchor": "Her tone expressed her entire indifference; she addressed me in Englis",
+ "offset": 343,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 215,
+  "total_tokens": 314,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "面容刻薄",
+  "习惯漠视苦难"
+ ]
+}

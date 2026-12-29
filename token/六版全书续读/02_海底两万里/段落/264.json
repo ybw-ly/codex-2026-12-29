@@ -1,0 +1,52 @@
+{
+ "id": 264,
+ "text": "I seized with one hand my faithful Conseil’s arm.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "11",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "faithful",
+  "seized",
+  "hand",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ]
+ ],
+ "center": [
+  0,
+  49
+ ],
+ "quote": "I seized with one hand my faithful Conseil’s arm.",
+ "contrast": "",
+ "previous": 0.40568965673446655,
+ "link": 1043,
+ "similarity": 0.6642,
+ "note": "邻段对照。跨章 1043，共词 hand, conseil。",
+ "ask": "结合「faithful」，转变之前的必要条件是什么？",
+ "interpretation": "作者用“seized with one hand”强调动作的突然性和力量感，暗示情绪紧张或危机临近。修饰语“faithful Conseil’s arm”表明Conseil是作者信任的同伴，此动作可能带有保护、控制或紧急引导的意图。该句未说明为何只用一只手，也未交代Conseil的反应，因此无法判断是否为防御性或攻击性行为，以及作者是否在寻求帮助或阻止对方。",
+ "anchor": "I seized with one hand my faithful Conseil’s arm.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 124,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": 520,
+ "text": "Captain Nemo pointed to a seat.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "110",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "seat",
+  "pointed",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ]
+ ],
+ "center": [
+  0,
+  31
+ ],
+ "quote": "Captain Nemo pointed to a seat.",
+ "contrast": "",
+ "previous": 0.4694352447986603,
+ "link": 1314,
+ "similarity": 0.8638,
+ "note": "邻段对照。跨章 1314，共词 nemo。",
+ "ask": "结合「seat」，行动改变了谁的处境？",
+ "interpretation": "尼莫船长指向一个座位，这一动作暗示他正引导或安排某人就座，可能具有仪式性或功能性目的。该短语未说明对象是谁，也未交代场景背景，仅呈现一个视觉指令。其与“指向”行为的关联性明确，但未解释为何选择该座位、是否预设某种秩序或权力关系。原文未解决：尼莫船长为何在此刻做出此动作？",
+ "anchor": "Captain Nemo pointed to a seat.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 116,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "指向"
+ ]
+}

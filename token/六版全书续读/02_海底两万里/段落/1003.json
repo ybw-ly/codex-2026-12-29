@@ -1,0 +1,60 @@
+{
+ "id": 1003,
+ "text": "A second stone, carefully aimed, that made a savory pigeon’s leg fall from Conseil’s hand, gave still more weight to his observation. We all three arose, shouldered our guns, and were ready to reply to any attack.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "5",
+   213
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "aimed",
+  "savory",
+  "arose",
+  "shouldered"
+ ],
+ "spans": [
+  [
+   0,
+   133
+  ],
+  [
+   133,
+   213
+  ]
+ ],
+ "center": [
+  0,
+  133
+ ],
+ "quote": "A second stone, carefully aimed, that made a savory pigeon’s leg fall from Conseil’s hand, gave still more weight to his observation.",
+ "contrast": " We all three arose, shouldered our guns, and were ready to reply to any attack.",
+ "previous": 0.604047417640686,
+ "link": 2230,
+ "similarity": 0.6507,
+ "note": "邻段对照。跨章 2230，共词 attack, ready, conseil。",
+ "ask": "结合「aimed」，转变之前的必要条件是什么？",
+ "interpretation": "该短语描述第二块石头被精准投掷，击落了 Conseil 手中的一条美味鸽腿，这一动作强化了前文观察的分量。石头的“精心瞄准”暗示投掷者有意识地制造干扰或展示能力，而“鸽腿掉落”是具体结果，与“观察”形成因果关联。但原文未说明投掷者动机或是否故意挑衅，此动机未被解释。",
+ "anchor": "A second stone, carefully aimed, that made a savory pigeon’s leg fall ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 164,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "精心瞄准",
+  "鸽腿掉落",
+  "观察"
+ ]
+}

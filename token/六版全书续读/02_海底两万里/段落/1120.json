@@ -1,0 +1,75 @@
+{
+ "id": 1120,
+ "text": "So we progressed, incessantly charmed by some new marvel. Conseil arranged and classed his zoöphytes, his articulata, his mollusks, his fishes. The days passed rapidly away, and I took no account of them. Ned, according to habit, tried to vary the diet on board. Like snails, we were fixed to our shells, and I declare it is easy to lead a snail’s life.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "15",
+   353
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "articulata",
+  "vary",
+  "charmed",
+  "marvel"
+ ],
+ "spans": [
+  [
+   0,
+   57
+  ],
+  [
+   57,
+   143
+  ],
+  [
+   143,
+   204
+  ],
+  [
+   204,
+   262
+  ],
+  [
+   262,
+   353
+  ]
+ ],
+ "center": [
+  262,
+  353
+ ],
+ "quote": " Like snails, we were fixed to our shells, and I declare it is easy to lead a snail’s life.",
+ "contrast": " Ned, according to habit, tried to vary the diet on board.",
+ "previous": 0.6378631591796875,
+ "link": 1032,
+ "similarity": 0.7499,
+ "note": "邻段对照。跨章 1032，共词 board, conseil。",
+ "ask": "结合「articulata」，行动改变了谁的处境？",
+ "interpretation": "该句明示“我们如同蜗牛般被束缚在壳中”，比喻团队在潜艇内行动受限。前文提到“Conseil分类生物”“我未计日月”，暗示科研与生活节奏被压缩；后文“Ned尝试改变饮食”则暗含环境单调。作者用“蜗牛”类比，强调封闭空间中的被动与适应性。未解决的问题：为何作者称“容易过蜗牛般生活”，却未解释这种“易”是否包含心理上的满足或无奈？",
+ "anchor": "Like snails, we were fixed to our shells, and I declare it is easy to ",
+ "offset": 263,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 210,
+  "total_tokens": 323,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们如同蜗牛般被束缚在壳中",
+  "Conseil分类生物",
+  "我未计日月",
+  "Ned尝试改变饮食",
+  "蜗牛",
+  "容易过蜗牛般生活"
+ ]
+}

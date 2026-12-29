@@ -1,0 +1,51 @@
+{
+ "id": 1608,
+ "text": "“I was saying nothing, captain.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "77",
+   32
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "saying"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ]
+ ],
+ "center": [
+  0,
+  32
+ ],
+ "quote": "“I was saying nothing, captain.”",
+ "contrast": "",
+ "previous": 0.562065601348877,
+ "link": 1922,
+ "similarity": 0.735,
+ "note": "邻段对照。跨章 1922，向量相近，未命中共词。",
+ "ask": "结合「saying」，答复改变了先前哪项要求？",
+ "interpretation": "该句是角色对船长的直接回应，明示其当时未发言，强调沉默状态。短语中“was saying nothing”为过去进行时，暗示动作在特定时刻未发生，而“captain”表明对话对象为权威人物，强化语境中的服从或回避氛围。未解决的问题：为何角色在此刻强调“没说话”，是否因被怀疑或有隐情？",
+ "anchor": "“I was saying nothing, captain.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 114,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "没说话"
+ ]
+}

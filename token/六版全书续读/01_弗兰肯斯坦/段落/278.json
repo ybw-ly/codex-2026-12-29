@@ -1,0 +1,74 @@
+{
+ "id": 278,
+ "text": "And on the morrow Justine died. Elizabeth’s heart-rending eloquence failed to move the judges from their settled conviction in the criminality of the saintly sufferer. My passionate and indignant appeals were lost upon them. And when I received their cold answers, and heard the harsh unfeeling reasoning of these men, my purposed avowal died away on my lips. Thus I might proclaim myself a madman, but not revoke the sentence passed upon my wretched victim. She perished on the scaffold as a murderess!",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "32",
+   503
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "died",
+  "settled",
+  "saintly",
+  "sufferer"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   167
+  ],
+  [
+   167,
+   224
+  ],
+  [
+   224,
+   359
+  ],
+  [
+   359,
+   458
+  ],
+  [
+   458,
+   503
+  ]
+ ],
+ "center": [
+  31,
+  167
+ ],
+ "quote": " Elizabeth’s heart-rending eloquence failed to move the judges from their settled conviction in the criminality of the saintly sufferer.",
+ "contrast": " Thus I might proclaim myself a madman, but not revoke the sentence passed upon my wretched victim.",
+ "previous": 0.669087827205658,
+ "link": 289,
+ "similarity": 0.7962,
+ "note": "延续上段，线索「but」。跨章 289，共词 scaffold, justine, heard。",
+ "ask": "结合「died」，转变之前的必要条件是什么？",
+ "interpretation": "Elizabeth的悲痛言辞未能动摇法官对Justine有罪的固执信念，说明法官已先入为主，认定其为“圣洁的受害者”却仍判其死刑。此句强调言辞无效，凸显司法冷漠与道德认知的割裂。未解决的问题：为何法官如此坚定？是否因社会舆论或宗教压力？原文未揭示其心理动因。",
+ "anchor": "Elizabeth’s heart-rending eloquence failed to move the judges from the",
+ "offset": 32,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 227,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "圣洁的受害者"
+ ]
+}

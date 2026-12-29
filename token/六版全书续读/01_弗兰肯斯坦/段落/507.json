@@ -1,0 +1,80 @@
+{
+ "id": 507,
+ "text": "I listened to my father in silence, and remained for some time incapable of offering any reply. I revolved rapidly in my mind a multitude of thoughts, and endeavoured to arrive at some conclusion. Alas! to me the idea of an immediate union with my Elizabeth was one of horror and dismay. I was bound by a solemn promise, which I had not yet fulfilled, and dared not break; or, if I did, what manifold miseries might not impend over me and my devoted family! Could I enter into a festival with this deadly weight yet hanging round my neck, and bowing me to the ground. I must perform my engagement, and let the monster depart with his mate, before I allowed myself to enjoy the delight of an union from which I expected peace.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "9",
+   725
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "union",
+  "offering",
+  "dismay",
+  "engagement"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   196
+  ],
+  [
+   196,
+   202
+  ],
+  [
+   202,
+   287
+  ],
+  [
+   287,
+   457
+  ],
+  [
+   457,
+   567
+  ],
+  [
+   567,
+   725
+  ]
+ ],
+ "center": [
+  567,
+  725
+ ],
+ "quote": " I must perform my engagement, and let the monster depart with his mate, before I allowed myself to enjoy the delight of an union from which I expected peace.",
+ "contrast": " I was bound by a solemn promise, which I had not yet fulfilled, and dared not break; or, if I did, what manifold miseries might not impend over me and my devoted family!",
+ "previous": 0.727110743522644,
+ "link": 655,
+ "similarity": 0.7819,
+ "note": "延续上段，线索「yet」。跨章 655，共词 deadly, alas, family, peace。",
+ "ask": "结合「union」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明说话者因未履行对某人的承诺而被迫优先完成此事，即使这与他渴望的婚姻幸福相冲突。他将对方称为“怪物”，暗示其行为或存在令人憎恶，而“让怪物带走他的伴侣”则体现他宁愿牺牲个人幸福，也要遵守承诺。此句与前文“对立即与伊丽莎白结合的恐惧”形成因果：承诺是障碍，而非情感驱动。未解决的问题是：为何他如此执着于履行承诺，而未考虑其后果或情感代价？",
+ "anchor": "I must perform my engagement, and let the monster depart with his mate",
+ "offset": 568,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 273,
+  "total_tokens": 389,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怪物",
+  "让怪物带走他的伴侣",
+  "对立即与伊丽莎白结合的恐惧"
+ ]
+}

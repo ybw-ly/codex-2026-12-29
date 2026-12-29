@@ -1,0 +1,56 @@
+{
+ "id": 467,
+ "text": "I followed Captain Nemo; and as soon as I had passed through the door, I found myself in a kind of passage lighted by electricity, similar to the waist of a ship. After we had proceeded a dozen yards, a second door opened before me.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "57",
+   232
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "door",
+  "waist",
+  "proceeded",
+  "similar"
+ ],
+ "spans": [
+  [
+   0,
+   162
+  ],
+  [
+   162,
+   232
+  ]
+ ],
+ "center": [
+  0,
+  162
+ ],
+ "quote": "I followed Captain Nemo; and as soon as I had passed through the door, I found myself in a kind of passage lighted by electricity, similar to the waist of a ship.",
+ "contrast": " After we had proceeded a dozen yards, a second door opened before me.",
+ "previous": 0.4390489161014557,
+ "link": 2377,
+ "similarity": 0.7637,
+ "note": "邻段对照。跨章 2377，共词 door, opened, nemo。",
+ "ask": "结合「door」，转变之前的必要条件是什么？",
+ "interpretation": "我跟随尼摩船长穿过一扇门后，立即进入一条由电光照明的通道，其结构类似船体中部。此句明示“我”跟随船长进入新空间，且空间照明方式与船体结构相关，暗示环境设计具有船内特征。未解决的问题是：为何“我”能如此轻易跟随船长进入，且通道设计为何如此特殊？",
+ "anchor": "I followed Captain Nemo; and as soon as I had passed through the door,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 170,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,74 @@
+{
+ "id": 1465,
+ "text": "THAT SAME EVENING, IN 21° 30’ north latitude, the Nautilus floated on the surface of the sea, approaching the Arabian coast. I saw Djeddah, the most important counting-house of Egypt, Syria, Turkey, and India. I distinguished clearly enough its buildings, the vessels anchored at the quays, and those whose draught of water obliged them to anchor in the roads. The sun, rather low on the horizon, struck full on the houses of the town, bringing out their whiteness. Outside, some wooden cabins, and some made of reeds, showed the quarter inhabited by the Bedouins. Soon Djeddah was shut out from view by the shadows of night, and the Nautilus found herself under water slightly phosphorescent.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "3",
+   693
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "djeddah",
+  "turkey",
+  "counting",
+  "house"
+ ],
+ "spans": [
+  [
+   0,
+   124
+  ],
+  [
+   124,
+   209
+  ],
+  [
+   209,
+   360
+  ],
+  [
+   360,
+   465
+  ],
+  [
+   465,
+   564
+  ],
+  [
+   564,
+   693
+  ]
+ ],
+ "center": [
+  564,
+  693
+ ],
+ "quote": " Soon Djeddah was shut out from view by the shadows of night, and the Nautilus found herself under water slightly phosphorescent.",
+ "contrast": "THAT SAME EVENING, IN 21° 30’ north latitude, the Nautilus floated on the surface of the sea, approaching the Arabian coast.",
+ "previous": 0.5603535175323486,
+ "link": 1938,
+ "similarity": 0.7873,
+ "note": "邻段对照。跨章 1938，共词 town, latitude, showed, horizon。",
+ "ask": "结合「djeddah」，观察者看不到什么？",
+ "interpretation": "当夜幕降临，夜色遮蔽了达赫拉港的景象，鹦鹉螺号随之潜入海面下，海水因生物发光而泛着微光。这一过渡既标志着视觉观察的终止，也象征着从陆地文明到海洋未知的转换。夜色遮蔽城市与船只，暗示人类活动的暂时隐退，而“磷光海水”则预示潜行状态的开始。但原文未说明为何此时选择下潜，是否因安全、任务或自然现象？",
+ "anchor": "Soon Djeddah was shut out from view by the shadows of night, and the N",
+ "offset": 565,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 279,
+  "total_tokens": 390,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "磷光海水"
+ ]
+}

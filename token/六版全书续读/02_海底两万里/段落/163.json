@@ -1,0 +1,60 @@
+{
+ "id": 163,
+ "text": "In looking at Conseil, I could see he was undergoing a little of the general influence. At least I thought so. Perhaps for the first time his nerves vibrated to a sentiment of curiosity.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "24",
+   186
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "vibrated",
+  "undergoing",
+  "nerves",
+  "curiosity"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   110
+  ],
+  [
+   110,
+   186
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "In looking at Conseil, I could see he was undergoing a little of the general influence.",
+ "contrast": " Perhaps for the first time his nerves vibrated to a sentiment of curiosity.",
+ "previous": 0.5873429775238037,
+ "link": 63,
+ "similarity": 0.7211,
+ "note": "邻段对照。跨章 63，共词 time, conseil。",
+ "ask": "结合「vibrated」，动机来自自述还是旁观推断？",
+ "interpretation": "观察康塞尔时，我察觉他正受到某种普遍影响，可能首次对好奇产生神经反应。此处“undergoing a little of the general influence”指康塞尔被某种集体情绪或环境氛围轻微感染，暗示他性格原本沉稳，此刻开始萌生对外界刺激的敏感。但“general influence”具体为何种影响，原文未明示，仅推测为环境或事件引发的集体心理波动。",
+ "anchor": "In looking at Conseil, I could see he was undergoing a little of the g",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 157,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": 73,
+ "text": "“They will keep them at the hotel.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "21",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "hotel",
+  "keep",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  35
+ ],
+ "quote": "“They will keep them at the hotel.”",
+ "contrast": "",
+ "previous": 0.28619813919067383,
+ "link": 1319,
+ "similarity": 0.585,
+ "note": "与上段关联较弱。跨章 1319，向量相近，未命中共词。",
+ "ask": "结合「hotel」，行动改变了谁的处境？",
+ "interpretation": "该句明示“他们将把他们留在酒店”，暗示某人或某物（“them”）被安排住宿，且“they”具有控制权。短语“at the hotel”限定地点，说明安排非临时性，可能涉及住宿、看管或暂留。未解决的问题：未说明“they”是谁，“them”指何人或物，以及为何选择酒店而非其他场所，缺乏上下文支撑。",
+ "anchor": "“They will keep them at the hotel.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 116,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们将把他们留在酒店",
+  "they",
+  "they"
+ ]
+}

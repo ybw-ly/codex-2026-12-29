@@ -1,0 +1,58 @@
+{
+ "id": 131,
+ "text": "“Precisely, Ned; so that at 32 feet beneath the surface of the sea you would undergo a pressure of 97,500 lbs.; at 320 feet, ten times that pressure; at 3,200 feet, a hundred times that pressure; lastly, at 32,000 feet, a thousand times that pressure would be 97,500,000 lbs.—that is to say, that you would be flattened as if you had been drawn from the plates of an hydraulic machine!”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "33",
+   386
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "pressure",
+  "times",
+  "feet",
+  "undergo"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   386
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“Precisely, Ned; so that at 32 feet beneath the surface of the sea you would undergo a pressure of 97,500 lbs.; at 320 feet, ten times that pressure; at 3,200 feet, a hundred times that pressure; lastly, at 32,000 feet, a thousand times that pre",
+ "contrast": "ssure would be 97,500,000 lbs.—that is to say, that you would be flattened as if you had been drawn from the plates of an hydraulic machine!”",
+ "previous": 0.42874011397361755,
+ "link": 580,
+ "similarity": 0.7505,
+ "note": "邻段对照，线索「if」。跨章 580，共词 pressure, feet, surface。",
+ "ask": "结合「pressure」，动机来自自述还是旁观推断？",
+ "interpretation": "该句以“Precisely, Ned”开头，明确回应前文，强调下述数据的精确性。它指出在海面下32英尺处，承受压力为97,500磅，此数值为后续倍数关系（如320英尺为十倍、3200英尺为百倍）的起点。短语“so that at 32 feet...”建立因果逻辑：此处压力值是推导更深水压的基准。原文未解释为何32英尺对应此数值，亦未说明该数据是否实测或理论推导。",
+ "anchor": "“Precisely, Ned; so that at 32 feet beneath the surface of the sea you",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 133,
+  "prompt_tokens": 241,
+  "total_tokens": 374,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "so that at 32 feet..."
+ ]
+}

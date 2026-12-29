@@ -1,0 +1,56 @@
+{
+ "id": 1397,
+ "text": "The next day, the 7th of February, we entered the Straits of Bab-el-mandeb, the name of which, in the Arab tongue, means “The gate of tears.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "20",
+   141
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "mandeb",
+  "tears",
+  "arab",
+  "gate"
+ ],
+ "spans": [
+  [
+   0,
+   141
+  ]
+ ],
+ "center": [
+  0,
+  141
+ ],
+ "quote": "The next day, the 7th of February, we entered the Straits of Bab-el-mandeb, the name of which, in the Arab tongue, means “The gate of tears.”",
+ "contrast": "",
+ "previous": 0.338207483291626,
+ "link": 1676,
+ "similarity": 0.6039,
+ "note": "与上段关联较弱。跨章 1676，共词 february, straits。",
+ "ask": "结合「mandeb」，动机来自自述还是旁观推断？",
+ "interpretation": "次日二月七日，我们驶入了曼德海峡，此地阿拉伯语名意为“泪之门”。该短语明确标示事件发生的具体日期与地点，暗示航行进入战略要道。名称“泪之门”可能隐喻其历史冲突或地理险要，但原文未解释其命名缘由或当前政治状态。未解决的问题：为何称“泪之门”，是否与过往战争或贸易相关？",
+ "anchor": "The next day, the 7th of February, we entered the Straits of Bab-el-ma",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 161,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "泪之门",
+  "泪之门",
+  "泪之门"
+ ]
+}

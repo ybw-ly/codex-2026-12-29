@@ -1,0 +1,49 @@
+{
+ "id": 2182,
+ "text": "“Where, pray, might that be?”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "13",
+   29
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "pray"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ]
+ ],
+ "center": [
+  0,
+  29
+ ],
+ "quote": "“Where, pray, might that be?”",
+ "contrast": "",
+ "previous": 0.3120313882827759,
+ "link": 1631,
+ "similarity": 0.6788,
+ "note": "与上段关联较弱。跨章 1631，向量相近，未命中共词。",
+ "ask": "结合「pray」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为反问式疑问句，含轻微讽刺或调侃语气，通过“pray”（请）与“might”（可能）的搭配，暗示说话人对对方所指地点的荒谬性或不确定性感到不耐烦。其结构将疑问与礼貌混用，凸显语境中对话双方的微妙张力。未明确说明“that”具体指代何物，亦未交代提问者为何质疑，故“that”的指代对象仍属未解之谜。",
+ "anchor": "“Where, pray, might that be?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 119,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

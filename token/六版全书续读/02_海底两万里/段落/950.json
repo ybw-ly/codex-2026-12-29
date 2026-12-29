@@ -1,0 +1,60 @@
+{
+ "id": 950,
+ "text": "After some minutes, the part of the fruits that was exposed to the fire was completely roasted. The interior looked like a white pastry, a sort of soft crumb, the flavor of which was like that of an artichoke.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "33",
+   209
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "roasted",
+  "pastry",
+  "crumb",
+  "exposed"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   209
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "After some minutes, the part of the fruits that was exposed to the fire was completely roasted.",
+ "contrast": " The interior looked like a white pastry, a sort of soft crumb, the flavor of which was like that of an artichoke.",
+ "previous": 0.35307610034942627,
+ "link": 1836,
+ "similarity": 0.6106,
+ "note": "与上段关联较弱。跨章 1836，向量相近，未命中共词。",
+ "ask": "结合「roasted」，观察者看不到什么？",
+ "interpretation": "几分钟后，果实受火部分已完全烤熟，内部呈白色松软质地，风味类似洋蓟。此短语点明时间与受热区域，暗示火候控制精准，使外焦内嫩。但未说明为何仅“部分”受热，亦未解释为何“白色松软”与“洋蓟味”并存，其风味来源尚不明确。",
+ "anchor": "After some minutes, the part of the fruits that was exposed to the fir",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 162,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "部分",
+  "白色松软",
+  "洋蓟味"
+ ]
+}

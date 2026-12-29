@@ -1,0 +1,60 @@
+{
+ "id": 1514,
+ "text": "At a quarter past nine, the vessel having returned to the surface, I mounted the platform. Most impatient to pass through Captain Nemo’s tunnel, I could not stay in one place, so came to breathe the fresh night-air.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "52",
+   215
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "impatient",
+  "stay",
+  "tunnel",
+  "breathe"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   215
+  ]
+ ],
+ "center": [
+  90,
+  215
+ ],
+ "quote": " Most impatient to pass through Captain Nemo’s tunnel, I could not stay in one place, so came to breathe the fresh night-air.",
+ "contrast": "At a quarter past nine, the vessel having returned to the surface, I mounted the platform.",
+ "previous": 0.6769185066223145,
+ "link": 2019,
+ "similarity": 0.8326,
+ "note": "延续上段。跨章 2019，共词 mounted, returned, platform, nemo。",
+ "ask": "结合「impatient」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“我极度渴望穿过尼莫船长的隧道”，此渴望驱动我无法静止，遂前往呼吸新鲜空气。此行为与“返回水面后登平台”构成因果：因急于穿越隧道，故主动离开平台。未解决的问题是：为何“最急切”要穿越隧道？原文未说明动机或隧道的特殊性。",
+ "anchor": "Most impatient to pass through Captain Nemo’s tunnel, I could not stay",
+ "offset": 91,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 162,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我极度渴望穿过尼莫船长的隧道",
+  "返回水面后登平台",
+  "最急切"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 1084,
+ "text": "At five-and-twenty minutes to three, Captain Nemo appeared in the saloon.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "86",
+   73
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "minutes",
+  "appeared",
+  "saloon",
+  "twenty"
+ ],
+ "spans": [
+  [
+   0,
+   73
+  ]
+ ],
+ "center": [
+  0,
+  73
+ ],
+ "quote": "At five-and-twenty minutes to three, Captain Nemo appeared in the saloon.",
+ "contrast": "",
+ "previous": 0.44261816143989563,
+ "link": 520,
+ "similarity": 0.7855,
+ "note": "邻段对照。跨章 520，共词 nemo。",
+ "ask": "结合「minutes」，行动改变了谁的处境？",
+ "interpretation": "五点差二十分时，尼莫船长出现在沙龙。这一时间点暗示事件发生在下午三点前，具有精确的时间锚点，强化了小说中时间流逝的严谨性。船长的突然现身与沙龙的私密空间形成对比，暗示其行为非日常。但原文未说明他为何在此时出现，也未交代其目的，读者无法判断其行动是否预设或突发。",
+ "anchor": "At five-and-twenty minutes to three, Captain Nemo appeared in the salo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 135,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

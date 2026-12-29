@@ -1,0 +1,65 @@
+{
+ "id": 29,
+ "text": "On my arrival at New York, the question was at its height. The hypothesis of the floating island, and the unapproachable sand-bank, supported by minds little competent to form a judgment, was abandoned. And, indeed, unless this shoal had a machine in its stomach, how could it change its position with such astonishing rapidity?",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "5",
+   328
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "minds",
+  "stomach",
+  "supported",
+  "shoal"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   202
+  ],
+  [
+   202,
+   328
+  ]
+ ],
+ "center": [
+  58,
+  202
+ ],
+ "quote": " The hypothesis of the floating island, and the unapproachable sand-bank, supported by minds little competent to form a judgment, was abandoned.",
+ "contrast": " And, indeed, unless this shoal had a machine in its stomach, how could it change its position with such astonishing rapidity?",
+ "previous": 0.6710357069969177,
+ "link": 2355,
+ "similarity": 0.7355,
+ "note": "延续上段，线索「unless」。跨章 2355，向量相近，未命中共词。",
+ "ask": "结合「minds」，行动改变了谁的处境？",
+ "interpretation": "作者抵达纽约时，关于“浮岛”与“不可接近的沙洲”的假说正备受争议，但因支持者缺乏判断力，该假说已被放弃。作者质疑：若沙洲无内部机械装置，如何能在极短时间内移动？此句明示沙洲移动之谜与假说相关，但未解释“机器在胃里”是否为真实机制，亦未说明为何“无机器”就不可能移动——这是原文未解决的矛盾。",
+ "anchor": "The hypothesis of the floating island, and the unapproachable sand-ban",
+ "offset": 59,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 185,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "浮岛",
+  "不可接近的沙洲",
+  "机器在胃里",
+  "无机器"
+ ]
+}

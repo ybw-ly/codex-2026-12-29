@@ -1,0 +1,71 @@
+{
+ "id": 2123,
+ "text": "“I know it, sir. Therefore we must not reckon on the aid of nature, but on our own exertions. We must stop this solidification. Not only will the side walls be pressed together; but there is not ten feet of water before or behind the Nautilus. The congelation gains on us on all sides.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "28",
+   286
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "reckon",
+  "congelation",
+  "solidification",
+  "exertions"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   93
+  ],
+  [
+   93,
+   127
+  ],
+  [
+   127,
+   243
+  ],
+  [
+   243,
+   286
+  ]
+ ],
+ "center": [
+  93,
+  127
+ ],
+ "quote": " We must stop this solidification.",
+ "contrast": " Therefore we must not reckon on the aid of nature, but on our own exertions.",
+ "previous": 0.6323817372322083,
+ "link": 560,
+ "similarity": 0.7331,
+ "note": "邻段对照，线索「Therefore」。跨章 560，共词 nautilus。",
+ "ask": "结合「reckon」，转变之前的必要条件是什么？",
+ "interpretation": "“我们必须阻止这种凝固”是尼摩船长在面对海水结冰威胁时的直接指令，强调人类行动必须取代自然进程。他指出冰层在船体四周推进，尤其前后十英尺水域已冻结，侧壁受压，形势危急。此句与“我们不能依赖自然”形成因果：自然正在恶化局势，唯有主动干预才能逆转。未解决的问题：为何他未说明具体解冻手段？",
+ "anchor": "We must stop this solidification.",
+ "offset": 94,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 174,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们必须阻止这种凝固",
+  "我们不能依赖自然"
+ ]
+}

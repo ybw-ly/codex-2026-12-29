@@ -1,0 +1,54 @@
+{
+ "id": 546,
+ "text": "serves either as a fishing or as a pleasure boat.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "25",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "serves",
+  "pleasure",
+  "fishing",
+  "either"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ]
+ ],
+ "center": [
+  0,
+  50
+ ],
+ "quote": "serves either as a fishing or as a pleasure boat.”",
+ "contrast": "",
+ "previous": 0.4613426625728607,
+ "link": 388,
+ "similarity": 0.4763,
+ "note": "邻段对照。跨章 388，共词 boat。",
+ "ask": "结合「serves」，观察者看不到什么？",
+ "interpretation": "该短语表明此船具有双重用途，既可作渔船也可作游船。其“either...or...”结构强调功能的二元选择性，暗示船体设计或使用场景具备灵活性。明示的是功能属性，未明示的是为何设计者同时赋予两种用途，或是否存在经济或法规因素驱动此选择。原文未解释其用途转换机制或实际使用频率。",
+ "anchor": "serves either as a fishing or as a pleasure boat.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 124,
+  "total_tokens": 210,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "either...or..."
+ ]
+}

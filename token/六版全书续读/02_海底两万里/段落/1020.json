@@ -1,0 +1,51 @@
+{
+ "id": 1020,
+ "text": "“But, captain——”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "22",
+   16
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   16
+  ]
+ ],
+ "center": [
+  0,
+  16
+ ],
+ "quote": "“But, captain——”",
+ "contrast": "",
+ "previous": 0.35627126693725586,
+ "link": 691,
+ "similarity": 0.8623,
+ "note": "与上段关联较弱，线索「But」。跨章 691，向量相近，未命中共词。",
+ "ask": "结合「“But, captain——”」，答复改变了先前哪项要求？",
+ "interpretation": "“但，船长——”是对话中突然插入的打断语，暗示说话者欲言又止或情绪急迫，可能因紧急状况或强烈情绪打断原对话。此短语未完成，表明后续内容被截断或未展开，与上下文形成悬置张力。其未说明打断原因，也未交代对方反应，留下“为何打断”“是否成功”等未解问题。",
+ "anchor": "“But, captain——”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 110,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "但，船长——",
+  "为何打断",
+  "是否成功"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 67,
+ "text": "“Yes, my boy, make preparations for me and yourself too. We leave in two hours.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "15",
+   80
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "preparations",
+  "yourself",
+  "leave",
+  "make"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   80
+  ]
+ ],
+ "center": [
+  56,
+  80
+ ],
+ "quote": " We leave in two hours.”",
+ "contrast": "“Yes, my boy, make preparations for me and yourself too.",
+ "previous": 0.4458516538143158,
+ "link": 1582,
+ "similarity": 0.6749,
+ "note": "邻段对照。跨章 1582，向量相近，未命中共词。",
+ "ask": "结合「preparations」，行动改变了谁的处境？",
+ "interpretation": "这句话是说话者对听者下达的明确指令，强调即将发生的行动——离开，且时间紧迫，仅剩两小时。它与前文“make preparations”形成因果关系：因需离开，故须准备。此句明示时间约束与行动目标，但未说明目的地或交通工具，亦未解释为何如此急迫，这些细节原文未提供。",
+ "anchor": "We leave in two hours.”",
+ "offset": 57,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 125,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

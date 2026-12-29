@@ -1,0 +1,58 @@
+{
+ "id": 2364,
+ "text": "“The sea is bad, the wind violent, but twenty miles in that light boat of the Nautilus does not frighten me. Unknown to the crew I have been able to procure food and some bottles of water.”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "12",
+   189
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "bottles",
+  "procure",
+  "frighten",
+  "violent"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   189
+  ]
+ ],
+ "center": [
+  0,
+  108
+ ],
+ "quote": "“The sea is bad, the wind violent, but twenty miles in that light boat of the Nautilus does not frighten me.",
+ "contrast": " Unknown to the crew I have been able to procure food and some bottles of water.”",
+ "previous": 0.6020466685295105,
+ "link": 1852,
+ "similarity": 0.7916,
+ "note": "邻段对照，线索「but」。跨章 1852，共词 water, nautilus。",
+ "ask": "结合「bottles」，动机来自自述还是旁观推断？",
+ "interpretation": "这段文字描述了主角在恶劣海况下乘轻舟航行二十英里的场景，强调其不惧风浪。短语“the sea is bad, the wind violent”明示环境危险，而“but twenty miles in that light boat”则凸显其冒险行为与轻舟的脆弱形成对比。此句暗示主角的冷静与自信，但未说明为何轻舟能支撑如此远航，也未解释他如何在无船员知情的情况下获取物资。",
+ "anchor": "“The sea is bad, the wind violent, but twenty miles in that light boat",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 159,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the sea is bad, the wind violent"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": 1880,
+ "text": "“Here it is, then,” said I. “In one hour each man consumes the oxygen contained in twenty gallons of air; and in twenty-four, that contained in 480 gallons. We must, therefore, find how many times 480 gallons of air the Nautilus contains.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "18",
+   239
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "gallons",
+  "contained",
+  "consumes",
+  "twenty"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ],
+  [
+   27,
+   156
+  ],
+  [
+   156,
+   239
+  ]
+ ],
+ "center": [
+  27,
+  156
+ ],
+ "quote": " “In one hour each man consumes the oxygen contained in twenty gallons of air; and in twenty-four, that contained in 480 gallons.",
+ "contrast": " We must, therefore, find how many times 480 gallons of air the Nautilus contains.”",
+ "previous": 0.3432208299636841,
+ "link": 2101,
+ "similarity": 0.7019,
+ "note": "与上段关联较弱，线索「therefore」。跨章 2101，共词 nautilus。",
+ "ask": "结合「gallons」，行动改变了谁的处境？",
+ "interpretation": "该句明示人类每小时消耗相当于二十加仑空气中的氧气量，为后续计算潜艇内空气总量提供基础数据。此数值与“二十四小时四百八十加仑”形成比例关系，暗示氧气消耗速率恒定。但原文未说明“二十加仑”是否为标准值或实测值，亦未解释为何以此为基准，此为未解决之具体问题。",
+ "anchor": "“In one hour each man consumes the oxygen contained in twenty gallons ",
+ "offset": 28,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 174,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "二十四小时四百八十加仑",
+  "二十加仑"
+ ]
+}

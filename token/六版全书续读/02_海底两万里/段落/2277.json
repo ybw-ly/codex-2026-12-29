@@ -1,0 +1,64 @@
+{
+ "id": 2277,
+ "text": "“We know now,” said Ned, “that we can expect nothing from this man. The Nautilus is nearing Long Island. We will escape, whatever the weather may be.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "42",
+   150
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "expect",
+  "nearing",
+  "weather",
+  "whatever"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   104
+  ],
+  [
+   104,
+   150
+  ]
+ ],
+ "center": [
+  67,
+  104
+ ],
+ "quote": " The Nautilus is nearing Long Island.",
+ "contrast": "“We know now,” said Ned, “that we can expect nothing from this man.",
+ "previous": 0.5392287373542786,
+ "link": 901,
+ "similarity": 0.7943,
+ "note": "邻段对照。跨章 901，共词 know, will, nautilus。",
+ "ask": "结合「expect」，行动改变了谁的处境？",
+ "interpretation": "“the Nautilus is nearing Long Island”表明潜艇正接近陆地，暗示即将面临外部干预或逃脱机会。此句与Ned对“无法指望此人”的判断形成因果：因接近安全地带，他们可不顾风险脱身。但原文未说明“Long Island”具体指哪一端，也未交代当地是否有追兵或自然障碍，使“无论天气如何”能否实现存疑。",
+ "anchor": "The Nautilus is nearing Long Island.",
+ "offset": 68,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 143,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the Nautilus is nearing Long Island",
+  "无法指望此人",
+  "无论天气如何"
+ ]
+}

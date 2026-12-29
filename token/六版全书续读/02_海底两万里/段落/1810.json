@@ -1,0 +1,54 @@
+{
+ "id": 1810,
+ "text": "“It always floats.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "13",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "floats",
+  "always"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“It always floats.”",
+ "contrast": "",
+ "previous": 0.6151921153068542,
+ "link": 480,
+ "similarity": 0.6555,
+ "note": "邻段对照。跨章 480，向量相近，未命中共词。",
+ "ask": "结合「floats」，行动改变了谁的处境？",
+ "interpretation": "“它总是浮着”是观察者对某物持续漂浮状态的陈述，暗示该物在液体中稳定不沉，可能因密度或结构设计所致。此短语强调“总是”，表明无例外，暗示物理或行为规律。但未说明“它”为何物、在何种液体、是否受外力影响，也未解释浮力机制。原文未解决“为何总是浮”的根本原因。",
+ "anchor": "“It always floats.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 108,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "它总是浮着",
+  "总是",
+  "为何总是浮"
+ ]
+}

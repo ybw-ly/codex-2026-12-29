@@ -1,0 +1,55 @@
+{
+ "id": 964,
+ "text": "“But they are eatable,” replied the harpooner.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "47",
+   46
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "eatable",
+  "harpooner",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ]
+ ],
+ "center": [
+  0,
+  46
+ ],
+ "quote": "“But they are eatable,” replied the harpooner.",
+ "contrast": "",
+ "previous": 0.36392083764076233,
+ "link": 202,
+ "similarity": 0.7252,
+ "note": "与上段关联较弱，线索「But」。跨章 202，共词 harpooner。",
+ "ask": "结合「eatable」，答复改变了先前哪项要求？",
+ "interpretation": "该句为捕鲸手的直接回应，明示其对前文所提“鲸鱼不可食用”或类似质疑的反驳，强调鲸肉可食。此回应与前文对话形成对抗性张力，凸显角色立场。但原文未说明其“可食”依据，亦未交代是否真有食用行为，故“可食”是否属实、为何如此断言，仍属未解之谜。",
+ "anchor": "“But they are eatable,” replied the harpooner.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 124,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鲸鱼不可食用",
+  "可食",
+  "可食"
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": 781,
+ "text": "“After the murder of Clerval I returned to Switzerland heart-broken and overcome. I pitied Frankenstein; my pity amounted to horror: I abhorred myself. But when I discovered that he, the author at once of my existence and of its unspeakable torments, dared to hope for happiness; that while he accumulated wretchedness and despair upon me he sought his own enjoyment in feelings and passions from the indulgence of which I was for ever barred, then impotent envy and bitter indignation filled me with an insatiable thirst for vengeance. I recollected my threat and resolved that it should be accomplished. I knew that I was preparing for myself a deadly torture; but I was the slave, not the master, of an impulse which I detested, yet could not disobey. Yet when she died!-nay, then I was not miserable. I had cast off all feeling, subdued all anguish, to riot in the excess of my despair. Evil thenceforth became my good. Urged thus far, I had no choice but to adapt my nature to an element which I had willingly chosen. The completion of my demoniacal design became an insatiable passion. And now it is ended; there is my last victim!”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "77",
+   1138
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "insatiable",
+  "amounted",
+  "unspeakable",
+  "impotent"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   151
+  ],
+  [
+   151,
+   396
+  ],
+  [
+   396,
+   536
+  ],
+  [
+   536,
+   605
+  ],
+  [
+   605,
+   754
+  ],
+  [
+   754,
+   773
+  ],
+  [
+   773,
+   804
+  ],
+  [
+   804,
+   890
+  ],
+  [
+   890,
+   923
+  ],
+  [
+   923,
+   1022
+  ],
+  [
+   1022,
+   1091
+  ],
+  [
+   1091,
+   1138
+  ]
+ ],
+ "center": [
+  81,
+  151
+ ],
+ "quote": " I pitied Frankenstein; my pity amounted to horror: I abhorred myself.",
+ "contrast": " But when I discovered that he, the author at once of my existence and of its unspeakable torments, dared to hope for happiness; that while he accumulated wretchedness and despair upon me he sought his own enjoyment in feelings and passions from",
+ "previous": 0.7763769030570984,
+ "link": 630,
+ "similarity": 0.8374,
+ "note": "延续上段，线索「But」。跨章 630，共词 detested, anguish, once, clerval。",
+ "ask": "结合「insatiable」，动机来自自述还是旁观推断？",
+ "interpretation": "该句揭示叙述者对弗兰肯斯坦的同情已升华为恐惧，同时自我厌恶达到极致。这种“怜悯转化为恐怖”的心理状态，源于他意识到自己是弗兰肯斯坦创造物，却因被遗弃而承受痛苦。他“厌恶自己”是因为无法控制自身对复仇的冲动，尽管明知这是自我惩罚。此句与后文“嫉妒与愤恨”形成心理递进，但未解释为何“怜悯”会突然转为“恐怖”，也未说明“自我厌恶”是否源于对自身行为的道德判断，而非单纯情感失控。",
+ "anchor": "I pitied Frankenstein; my pity amounted to horror: I abhorred myself.",
+ "offset": 82,
+ "usage": {
+  "completion_tokens": 127,
+  "prompt_tokens": 377,
+  "total_tokens": 504,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怜悯转化为恐怖",
+  "厌恶自己",
+  "嫉妒与愤恨",
+  "怜悯",
+  "恐怖",
+  "自我厌恶"
+ ]
+}

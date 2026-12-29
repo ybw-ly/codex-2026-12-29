@@ -1,0 +1,53 @@
+{
+ "id": 1545,
+ "text": "“Now, Ned, we listen; what have you to tell us?”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "13",
+   48
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "listen",
+  "tell"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "“Now, Ned, we listen; what have you to tell us?”",
+ "contrast": "",
+ "previous": 0.2816847860813141,
+ "link": 974,
+ "similarity": 0.7763,
+ "note": "与上段关联较弱。跨章 974，向量相近，未命中共词。",
+ "ask": "结合「listen」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是对话的开场白，语气正式而专注，表明说话者已准备好倾听对方陈述。它直接点明“Ned”为当前发言者，同时“we listen”暗示群体在场，具有集体决策或审问的语境。“what have you to tell us?”则要求对方提供信息，带有期待或质询意味。该短语未说明听者身份或Ned的立场，也未解释为何此刻必须发言，是明示的对话结构，但未解决“为何此时听”或“听者目的为何”等未明示问题。",
+ "anchor": "“Now, Ned, we listen; what have you to tell us?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 131,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何此时听",
+  "听者目的为何"
+ ]
+}

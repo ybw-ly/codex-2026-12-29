@@ -1,0 +1,82 @@
+{
+ "id": 80,
+ "text": "He then told me that he would commence his narrative the next day when I should be at leisure. This promise drew from me the warmest thanks. I have resolved every night, when I am not imperatively occupied by my duties, to record, as nearly as possible in his own words, what he has related during the day. If I should be engaged, I will at least make notes. This manuscript will doubtless afford you the greatest pleasure; but to me, who know him, and who hear it from his own lips, with what interest and sympathy shall I read it in some future day! Even now, as I commence my task, his full-toned voice swells in my ears; his lustrous eyes dwell on me with all their melancholy sweetness; I see his thin hand raised in animation, while the lineaments of his face are irradiated by the soul within. Strange and harrowing must be his story; frightful the storm which embraced the gallant vessel on its course, and wrecked it—thus!",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "87",
+   931
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "commence",
+  "warmest",
+  "lustrous",
+  "lineaments"
+ ],
+ "spans": [
+  [
+   0,
+   94
+  ],
+  [
+   94,
+   140
+  ],
+  [
+   140,
+   306
+  ],
+  [
+   306,
+   358
+  ],
+  [
+   358,
+   551
+  ],
+  [
+   551,
+   796
+  ],
+  [
+   796,
+   800
+  ],
+  [
+   800,
+   931
+  ]
+ ],
+ "center": [
+  0,
+  94
+ ],
+ "quote": "He then told me that he would commence his narrative the next day when I should be at leisure.",
+ "contrast": " If I should be engaged, I will at least make notes.",
+ "previous": 0.7195309400558472,
+ "link": 699,
+ "similarity": 0.7755,
+ "note": "延续上段，线索「If」。跨章 699，共词 related, story, strange, make。",
+ "ask": "结合「commence」，答复改变了先前哪项要求？",
+ "interpretation": "他当时告知我，将在次日我有空时开始讲述他的故事。这一承诺触发了我最诚挚的感谢。我决定每晚在无紧急事务时，尽可能用他原话记录当日所述；若忙碌则至少做笔记。此手稿将令你愉悦，而对我而言，因深知他、亲耳聆听，未来重读时必更富情感与共鸣。此刻动笔，他声音已在我耳畔回响。原文未解：为何他特意选择“次日我有空时”而非更早？是否隐含对叙述时机的谨慎考量？",
+ "anchor": "He then told me that he would commence his narrative the next day when",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 129,
+  "prompt_tokens": 325,
+  "total_tokens": 454,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "次日我有空时"
+ ]
+}

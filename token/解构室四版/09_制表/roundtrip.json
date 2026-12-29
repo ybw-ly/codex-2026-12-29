@@ -1,0 +1,21 @@
+{
+  "domain": "09_制表",
+  "project": "p00eb659e70624200",
+  "node": "naf173c1a34b6457b",
+  "rev": 4,
+  "trial": "解构室 · 09_制表",
+  "card": "item:332e9768017a997ab720cee106884b8e",
+  "asset": "made:08dca0701880c2066da9dd9e85bd72f7",
+  "sha": "2e30d8c7815affde9cbc65657e63178cecb97efde880b1263c47ae45b8065d61",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

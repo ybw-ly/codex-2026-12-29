@@ -1,0 +1,58 @@
+{
+ "id": 817,
+ "text": "I could observe closely these curious walls, for perpendicularly they were more than 300 yards deep, and our electric sheets lighted up this calcareous matter brilliantly. Replying to a question Conseil asked me as to the time these colossal barriers took to be raised, I astonished him much by telling him that learned men reckoned it about the eighth of an inch in a hundred years.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "10",
+   383
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "eighth",
+  "perpendicularly",
+  "replying",
+  "barriers"
+ ],
+ "spans": [
+  [
+   0,
+   171
+  ],
+  [
+   171,
+   383
+  ]
+ ],
+ "center": [
+  0,
+  171
+ ],
+ "quote": "I could observe closely these curious walls, for perpendicularly they were more than 300 yards deep, and our electric sheets lighted up this calcareous matter brilliantly.",
+ "contrast": " Replying to a question Conseil asked me as to the time these colossal barriers took to be raised, I astonished him much by telling him that learned men reckoned it about the eighth of an inch in a hundred years.",
+ "previous": 0.5883727669715881,
+ "link": 2064,
+ "similarity": 0.6486,
+ "note": "邻段对照。跨章 2064，共词 sheets, walls, yards。",
+ "ask": "结合「eighth」，观察者看不到什么？",
+ "interpretation": "我能够近距离观察这些奇特的岩壁，因为它们垂直方向上深达三百多码，电光照射下石灰质结构格外明亮。此处“perpendicularly they”强调岩壁垂直深度，与“300 yards deep”形成空间维度的明确对应，凸显其规模之巨。但原文未解释为何垂直测量能代表整体结构形成时间，也未说明“八百分之一英寸百年”的速率如何与垂直厚度关联，这一数据与观测维度之间缺乏直接推导。",
+ "anchor": "I could observe closely these curious walls, for perpendicularly they ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 196,
+  "total_tokens": 304,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "八百分之一英寸百年"
+ ]
+}

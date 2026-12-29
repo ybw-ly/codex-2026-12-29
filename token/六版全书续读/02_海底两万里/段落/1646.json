@@ -1,0 +1,62 @@
+{
+ "id": 1646,
+ "text": "It was plain to me that this Mediterranean, inclosed in the midst of those countries which he wished to avoid, was distasteful to Captain Nemo. Those waves and those breezes brought back too many remembrances, if not too many regrets. Here he had no longer that independence and that liberty of gait which he had when in the open seas, and his Nautilus felt itself cramped between the close shores of Africa and Europe.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "5",
+   419
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "remembrances",
+  "regrets",
+  "cramped",
+  "inclosed"
+ ],
+ "spans": [
+  [
+   0,
+   143
+  ],
+  [
+   143,
+   234
+  ],
+  [
+   234,
+   419
+  ]
+ ],
+ "center": [
+  0,
+  143
+ ],
+ "quote": "It was plain to me that this Mediterranean, inclosed in the midst of those countries which he wished to avoid, was distasteful to Captain Nemo.",
+ "contrast": " Those waves and those breezes brought back too many remembrances, if not too many regrets.",
+ "previous": 0.6729419231414795,
+ "link": 2159,
+ "similarity": 0.7885,
+ "note": "延续上段，线索「if」。跨章 2159，共词 shores, brought, back, open。",
+ "ask": "结合「remembrances」，动机来自自述还是旁观推断？",
+ "interpretation": "我明确感知到，地中海对尼莫船长而言并不合意，因其被非洲与欧洲大陆夹在中间，令他失去在公海时的自由与独立。此处的“inclosed”强调地理上的封闭性，与他过往的无拘无束形成对比，也解释了为何他“distasteful”——回忆与遗憾在此地被触发。但原文未说明他为何选择避开地中海，也未解释“Nautilus感到被束缚”是否源于船长主观感受或客观环境限制。",
+ "anchor": "It was plain to me that this Mediterranean, inclosed in the midst of t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 206,
+  "total_tokens": 318,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Nautilus感到被束缚"
+ ]
+}

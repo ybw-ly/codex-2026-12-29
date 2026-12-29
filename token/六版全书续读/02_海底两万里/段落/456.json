@@ -1,0 +1,49 @@
+{
+ "id": 456,
+ "text": "“Simply.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "46",
+   9
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "simply"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ]
+ ],
+ "center": [
+  0,
+  9
+ ],
+ "quote": "“Simply.”",
+ "contrast": "",
+ "previous": 0.3218066990375519,
+ "link": 836,
+ "similarity": 0.6972,
+ "note": "与上段关联较弱。跨章 836，向量相近，未命中共词。",
+ "ask": "结合「simply」，行动改变了谁的处境？",
+ "interpretation": "“Simply.” 是一个副词，用于强调动作或状态的简洁性，常暗示无需复杂步骤或额外修饰。在语境中，它可能回应前文的复杂说明，以突出简化后的结果或结论。其与前后文的联系在于对比：前文可能铺陈细节，后文则用“Simply.” 总结核心。未解决的问题是：作者为何选择此词而非其他简化表达？是否隐含对读者认知的假设？",
+ "anchor": "“Simply.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 106,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

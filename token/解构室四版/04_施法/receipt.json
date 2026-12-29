@@ -1,0 +1,31 @@
+{
+  "source": "source.glb",
+  "source_sha": "cf898585da33fab50c724d31605fb931eb2912e6d2280092141e98ca81ad507d",
+  "operations": [
+    [
+      "sequence",
+      {
+        "clip": 61,
+        "second": 62,
+        "fade": 0.2
+      }
+    ],
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.1,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 04_施法",
+    "id": "made:c41c3ee913c426e2c385bb93f94b19b0",
+    "version": "c7cb9a58e94f20e1"
+  },
+  "output": "forward.glb",
+  "sha": "34707d6b9c677d98d388c1fda041e36a649568f7fe8510e169abe9e31d572a62"
+}

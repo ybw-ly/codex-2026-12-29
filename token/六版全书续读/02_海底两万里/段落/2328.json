@@ -1,0 +1,49 @@
+{
+ "id": 2328,
+ "text": "“What is this vessel?”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "31",
+   22
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "vessel"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ]
+ ],
+ "center": [
+  0,
+  22
+ ],
+ "quote": "“What is this vessel?”",
+ "contrast": "",
+ "previous": 0.4117508828639984,
+ "link": 1131,
+ "similarity": 0.7501,
+ "note": "邻段对照。跨章 1131，向量相近，未命中共词。",
+ "ask": "结合「vessel」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接提问，用于确认某器物身份或功能，暗示观察者对眼前器物缺乏认知。其语境中未提供器物描述或背景，仅以疑问形式触发认知需求。此问句与后续可能的解释或展示形成互动，但原文未说明提问者身份、器物状态或回应方式，亦未揭示提问目的是否出于好奇、学术或文化意图。核心问题：提问者为何在此时提出此问？",
+ "anchor": "“What is this vessel?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 111,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

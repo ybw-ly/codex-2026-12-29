@@ -1,0 +1,71 @@
+{
+ "id": 733,
+ "text": "But now, when I appeared almost within grasp of my foe, my hopes were suddenly extinguished, and I lost all trace of him more utterly than I had ever done before. A ground sea was heard; the thunder of its progress, as the waters rolled and swelled beneath me, became every moment more ominous and terrific. I pressed on, but in vain. The wind arose; the sea roared; and, as with the mighty shock of an earthquake, it split and cracked with a tremendous and overwhelming sound. The work was soon finished: in a few minutes a tumultuous sea rolled between me and my enemy, and I was left drifting on a scattered piece of ice, that was continually lessening, and thus preparing for me a hideous death.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "25",
+   699
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "rolled",
+  "earthquake",
+  "split",
+  "cracked"
+ ],
+ "spans": [
+  [
+   0,
+   162
+  ],
+  [
+   162,
+   307
+  ],
+  [
+   307,
+   334
+  ],
+  [
+   334,
+   477
+  ],
+  [
+   477,
+   699
+  ]
+ ],
+ "center": [
+  477,
+  699
+ ],
+ "quote": " The work was soon finished: in a few minutes a tumultuous sea rolled between me and my enemy, and I was left drifting on a scattered piece of ice, that was continually lessening, and thus preparing for me a hideous death.",
+ "contrast": "But now, when I appeared almost within grasp of my foe, my hopes were suddenly extinguished, and I lost all trace of him more utterly than I had ever done before.",
+ "previous": 0.706031858921051,
+ "link": 574,
+ "similarity": 0.8014,
+ "note": "延续上段，线索「But」。跨章 574，共词 roared, waters, continually, wind。",
+ "ask": "结合「rolled」，转变之前的必要条件是什么？",
+ "interpretation": "“the work was soon finished”指自然力量完成其破坏性动作，即海浪在几分钟内形成汹涌屏障，彻底隔绝了叙述者与敌人的接触。此短语与前文“thunder of its progress”“split and cracked”形成因果链，强调自然力量的不可抗性。但原文未说明“work”具体指什么，是海浪的物理运动，还是某种隐喻性“安排”？这一模糊性使读者无法确认“work”的主体与意图。",
+ "anchor": "The work was soon finished: in a few minutes a tumultuous sea rolled b",
+ "offset": 478,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 270,
+  "total_tokens": 380,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the work was soon finished",
+  "安排"
+ ]
+}

@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "01_弗兰肯斯坦 · 0641",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 22 章 · 641 My father had of",
+     "e": "My father had often, during my imprisonment, heard me make the same assertion; when I thus accused myself he sometimes seemed to desire an explanation, and at others he appeared to consider it as the offspring of delirium, and that, during my illness, some idea of this kind had presented itself to my imagination, the remembrance of which I preserved in my convalescence. I avoided explanation, and maintained a continual silence concerning the wretch I had created. I had a persuasion that I should be supposed mad; and this in itself would for ever have chained my tongue. But, besides, I could not bring myself to disclose a secret which would fill my hearer with consternation, and make fear and unnatural horror the inmates of his breast. I checked, therefore, my impatient thirst for sympathy, and was silent when I would have given the world to have confided the fatal secret. Yet still words like those I have recorded would burst uncontrollably from me. I could offer no explanation of them; but their truth in part relieved the burden of my mysterious woe.",
+     "loc": "第 22 章 · 641 · 先定位原文再独立生成",
+     "n": "父亲在“我”被监禁期间多次听到“我”重复同一说法，这表明“我”在困境中反复强调自身罪责，暗示其心理状态的固执与痛苦。父亲对此反应不一，有时想听解释，有时则认为是病中幻觉的残留。这一短语是后续沉默与恐惧的起点，揭示“我”因害怕被视作疯癫或引发他人恐惧而选择缄默。但未解释为何父亲会“多次”听到同一句话，也未说明“我”为何持续重复，是否与精神状态或自我惩罚机制有关。",
+     "role": "原文",
+     "match": "My father had often, during my imprisonment, heard me make the same as",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　多次"
+    },
+    {
+     "t": "第 22 章 · 642 Upon this occasi",
+     "e": "Upon this occasion my father said, with an expression of unbounded wonder, “My dearest Victor, what infatuation is this? My dear son, I entreat you never to make such an assertion again.”",
+     "loc": "第 22 章 · 642 · 先定位原文再独立生成",
+     "n": "父亲在这一时刻说出这句话，表情充满难以置信的惊讶，直接否定儿子的主张，语气带有恳求。此句明示父亲情绪强烈且态度严肃，暗示儿子的言论令他震惊。但原文未说明儿子具体说了什么，也未交代父亲为何如此反应，这使读者无法判断事件的深层动机或背景。",
+     "role": "原文",
+     "match": "Upon this occasion my father said, with an expression of unbounded won",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 643 A thousand times",
+     "e": "“I am not mad,” I cried energetically; “the sun and the heavens, who have viewed my operations, can bear witness of my truth. I am the assassin of those most innocent victims; they died by my machinations. A thousand times would I have shed my own blood, drop by drop, to have saved their lives; but I could not, my father, indeed I could not sacrifice the whole human race.”",
+     "loc": "第 22 章 · 643 · 先定位原文再独立生成",
+     "n": "该句明示说话者愿为救无辜者甘愿自残，强调其道德挣扎之深。短语“drop by drop”具象化牺牲之缓慢与持续，强化其痛苦与决心。此句与前文“我非疯癫”形成对比，用极端牺牲反衬其理性与悲悯。但原文未解释为何“无法牺牲全人类”，此矛盾未解：若其动机纯善，为何不牺牲部分人类？",
+     "role": "原文",
+     "match": "A thousand times would I have shed my own blood, drop by drop, to have",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我非疯癫 / 无法牺牲全人类"
+    },
+    {
+     "t": "第 22 章 · 644 The conclusion o",
+     "e": "The conclusion of this speech convinced my father that my ideas were deranged, and he instantly changed the subject of our conversation and endeavoured to alter the course of my thoughts. He wished as much as possible to obliterate the memory of the scenes that had taken place in Ireland, and never alluded to them, or suffered me to speak of my misfortunes.",
+     "loc": "第 22 章 · 644 · 先定位原文再独立生成",
+     "n": "该段落明示父亲因演讲结尾而认定“我的想法疯癫”，随即转移话题并试图压制相关记忆。此判断直接触发其后续行为：回避爱尔兰往事、禁止我提及不幸。短语“convinced my father that my ideas were deranged”是触发点，与父亲的回避行为构成因果链。未解决的问题：父亲为何仅凭“结论”就认定“疯癫”，其判断依据是否明确？",
+     "role": "原文",
+     "match": "The conclusion of this speech convinced my father that my ideas were d",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我的想法疯癫 / 结论 / 疯癫"
+    },
+    {
+     "t": "第 22 章 · 645 As time passed a",
+     "e": "As time passed away I became more calm: misery had her dwelling in my heart, but I no longer talked in the same incoherent manner of my own crimes; sufficient for me was the consciousness of them. By the utmost self-violence, I curbed the imperious voice of wretchedness, which sometimes desired to declare itself to the whole world; and my manners were calmer and more composed than they had ever been since my journey to the sea of ice.",
+     "loc": "第 22 章 · 645 · 先定位原文再独立生成",
+     "n": "随着时间流逝，叙述者内心平静下来：痛苦虽仍盘踞心间，却不再以失控行为外泄。此句明示其情绪从混乱转向内敛，痛苦未消，但表达方式已受控。短语“misery had her dwelling in my heart”暗示痛苦持续存在，但“became more calm”表明其已学会压抑。未解问题：为何痛苦未被根除，却未引发进一步崩溃？此为明示事实，非作者意图或背景推断。",
+     "role": "原文",
+     "match": "As time passed away I became more calm: misery had her dwelling in my ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 646 A few days befor",
+     "e": "A few days before we left Paris on our way to Switzerland, I received the following letter from Elizabeth:—",
+     "loc": "第 22 章 · 646 · 先定位原文再独立生成",
+     "n": "在前往瑞士前的几天，我收到伊丽莎白的信，表明此信件发生在行程即将启程的临界点，具有时间上的紧迫性。该短语明确交代事件发生的时间节点，与“离开巴黎”和“前往瑞士”的地理移动形成因果关联。但信件内容未说明为何此时寄出，是否为告别或紧急事务，原文未解。",
+     "role": "原文",
+     "match": "A few days before we left Paris on our way to Switzerland, I received ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　离开巴黎 / 前往瑞士"
+    },
+    {
+     "t": "第 22 章 · 647 “My dear Friend,",
+     "e": "“My dear Friend,—It gave me the greatest pleasure to receive a letter from my uncle dated at Paris; you are no longer at a formidable distance, and I may hope to see you in less than a fortnight. My poor cousin, how much you must have suffered! I expect to see you looking even more ill than when you quitted Geneva. This winter has been passed most miserably, tortured as I have been by anxious suspense; yet I hope to see peace in your countenance, and to find that your heart is not totally void of comfort and tranquillity.",
+     "loc": "第 22 章 · 647 · 先定位原文再独立生成",
+     "n": "作者以“我的挚友”开头，表达收到侄子信件时的喜悦，强调这封来自巴黎的信件带来的情感慰藉。此句为整段情感基调，奠定后续对亲友近况的关切。作者将“收到信”与“距离缩短”“期待相见”直接关联，暗示通信是维系情感的重要手段。但未说明为何此信特别珍贵，也未解释为何此前无信，属未明示细节。",
+     "role": "原文",
+     "match": "“My dear Friend,—It gave me the greatest pleasure to receive a letter ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我的挚友 / 收到信 / 距离缩短 / 期待相见"
+    },
+    {
+     "t": "第 22 章 · 648 I would not dist",
+     "e": "“Yet I fear that the same feelings now exist that made you so miserable a year ago, even perhaps augmented by time. I would not disturb you at this period when so many misfortunes weigh upon you; but a conversation that I had with my uncle previous to his departure renders some explanation necessary before we meet.",
+     "loc": "第 22 章 · 648 · 先定位原文再独立生成",
+     "n": "作者明确表示不愿在此时打扰对方，因对方正承受多重不幸。此句与前文“恐惧相同情绪重现”形成因果：担忧对方情绪恶化，故主动回避。同时，后文提及与叔叔的谈话需解释，暗示此句为过渡，为后续说明铺垫。未解决的问题：为何作者明知对方痛苦仍坚持解释？是否另有隐情？",
+     "role": "原文",
+     "match": "I would not disturb you at this period when so many misfortunes weigh ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　恐惧相同情绪重现"
+    },
+    {
+     "t": "第 22 章 · 649 you may possibly",
+     "e": "“Explanation! you may possibly say; what can Elizabeth have to explain? If you really say this, my questions are answered, and all my doubts satisfied. But you are distant from me, and it is possible that you may dread, and yet be pleased with this explanation; and, in a probability of this being the case, I dare not any longer postpone writing what, during your absence, I have often wished to express to you, but have never had the courage to begin.",
+     "loc": "第 22 章 · 649 · 先定位原文再独立生成",
+     "n": "该短语是作者对读者可能反应的预设，暗示读者或他人会质疑伊丽莎白为何需要解释。作者借此引出自己写作的动机——并非因伊丽莎白有错，而是因距离与顾虑使作者不敢久候。此句为后续情感倾诉铺垫，明示作者的犹豫与情感张力，但未解释“伊丽莎白是否真有可解释之事”，此点原文未明示，属未解决之疑问。",
+     "role": "原文",
+     "match": "you may possibly say; what can Elizabeth have to explain?",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　伊丽莎白是否真有可解释之事"
+    },
+    {
+     "t": "第 22 章 · 650 “You well know, ",
+     "e": "“You well know, Victor, that our union had been the favourite plan of your parents ever since our infancy. We were told this when young, and taught to look forward to it as an event that would certainly take place. We were affectionate playfellows during childhood, and, I believe, dear and valued friends to one another as we grew older. But as brother and sister often entertain a lively affection towards each other without desiring a more intimate union, may not such also be our case? Tell me, dearest Victor. Answer me, I conjure you, by our mutual happiness, with simple truth—Do you not love another?",
+     "loc": "第 22 章 · 650 · 先定位原文再独立生成",
+     "n": "该短语表明说话者（即克莱尔）认为维克多早已知晓两人自幼被安排结合的计划，此计划由父母早年设定，且双方曾被教导视其为必然发生之事。这与后文“我们曾是亲密玩伴”形成对比，暗示情感并非完全由理性或安排驱动。但未说明维克多是否曾质疑此计划，亦未明确克莱尔是否在暗示其感情已变。原文未解决的核心问题是：维克多是否真正认同此计划，或是否已因情感变化而拒绝它。",
+     "role": "原文",
+     "match": "“You well know, Victor, that our union had been the favourite plan of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们曾是亲密玩伴"
+    },
+    {
+     "t": "第 22 章 · 651 “You have travel",
+     "e": "“You have travelled; you have spent several years of your life at Ingolstadt; and I confess to you, my friend, that when I saw you last autumn so unhappy, flying to solitude, from the society of every creature, I could not help supposing that you might regret our connection, and believe yourself bound in honour to fulfil the wishes of your parents although they opposed themselves to your inclinations. But this is false reasoning. I confess to you, my friend, that I love you, and that in my airy dreams of futurity you have been my constant friend and companion. But it is your happiness I desire as well as my own when I declare to you that our marriage would render me eternally miserable unless it were the dictate of your own free choice. Even now I weep to think that, borne down as you are by the cruellest misfortunes, you may stifle, by the word honour, all hope of that love and happiness which would alone restore you to yourself. I, who have so disinterested an affection for you, may increase your miseries tenfold by being an obstacle to your wishes. Ah! Victor, be assured that your cousin and playmate has too sincere a love for you not to be made miserable by this supposition. Be happy, my friend; and if you obey me in this one request, remain satisfied that nothing on earth will have the power to interrupt my tranquillity.",
+     "loc": "第 22 章 · 651 · 先定位原文再独立生成",
+     "n": "这段文字中，“You have travelled; you have spent several years of your life at Ingolstadt”是叙述者对弗兰肯斯坦的回顾，强调其经历的广度与时间长度，暗示其成熟与独立。此句为后续情感诉求铺垫——因长期分离与成长，叙述者对弗兰肯斯坦的依恋更显深刻。但未明确说明旅行或居住是否影响了弗兰肯斯坦对婚姻的态度，也未解释为何“Ingolstadt”这一地点具有特殊情感意义，这仍是原文未解答的细节。",
+     "role": "原文",
+     "match": "“You have travelled; you have spent several years of your life at Ingo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 652 My uncle will se",
+     "e": "“Do not let this letter disturb you; do not answer tomorrow, or the next day, or even until you come, if it will give you pain. My uncle will send me news of your health; and if I see but one smile on your lips when we meet, occasioned by this or any other exertion of mine, I shall need no other happiness.",
+     "loc": "第 22 章 · 652 · 先定位原文再独立生成",
+     "n": "作者明确表示，叔叔会传递对方健康状况的消息，体现对对方安危的关切。后半句“若见面时仅见你唇边一丝笑意”，即无论因何事，只要对方露出微笑，作者即满足。此句将“健康消息”与“微笑”并置，暗示作者以情感回应替代实际关怀，未解决的问题是：为何作者如此强调“仅一个微笑”，是否隐含对对方长期沉默或冷漠的担忧？",
+     "role": "原文",
+     "match": "My uncle will send me news of your health; and if I see but one smile ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　若见面时仅见你唇边一丝笑意 / 健康消息 / 微笑 / 仅一个微笑"
+    },
+    {
+     "t": "第 22 章 · 653 —ELIZABETH LAVEN",
+     "e": "—ELIZABETH LAVENZA.",
+     "loc": "第 22 章 · 653 · 先定位原文再独立生成",
+     "n": "“ELIZABETH LAVENZA”是文本中明确出现的人名，作为人物标识被提及，暗示其在情节中具有特定角色或关联。该名字未附带任何描述或背景，仅作为标签存在，可能用于后续情节展开或人物关系建立。当前段落未解释其身份或作用，也未说明为何在此处被强调。未解决的问题是：为何作者在此处单独列出此名，而不与其他角色并列？",
+     "role": "原文",
+     "match": "—ELIZABETH LAVENZA.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 654 GENEVA, MAY 18TH",
+     "e": "GENEVA, MAY 18TH, 17—",
+     "loc": "第 22 章 · 654 · 先定位原文再独立生成",
+     "n": "该短语为日期与地点标识，明示事件发生于17年5月18日的日内瓦。其格式“GENEVA, MAY 18TH, 17—”暗示年份缺失个位数，可能为1787或1797等，但未明确。此标识常用于正式文件或通信，表明事件的时空坐标。未解决的问题是：为何年份仅写“17”，是否为笔误或特定纪年习惯？",
+     "role": "原文",
+     "match": "GENEVA, MAY 18TH, 17—",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 655 This letter revi",
+     "e": "This letter revived in my memory what I had before forgotten, the threat of the fiend—“I will be with you on your wedding-night!” Such was my sentence, and on that night would the daemon employ every art to destroy me, and tear me from the glimpse of happiness which promised partly to console my sufferings. On that night he had determined to consummate his crimes by my death. Well, be it so; a deadly struggle would then assuredly take place, in which if he were victorious I should be at peace, and his power over me be at an end. If he were vanquished I should be a free man. Alas! what freedom? such as the peasant enjoys when his family have been massacred before his eyes, his cottage burnt, his lands laid waste, and he is turned adrift, homeless, penniless, and alone, but free. Such would be my liberty except that in my Elizabeth I possessed a treasure; alas! balanced by those horrors of remorse and guilt which would pursue me until death.",
+     "loc": "第 22 章 · 655 · 先定位原文再独立生成",
+     "n": "这封信唤醒了我遗忘的威胁——“我将在你婚礼之夜与你同在！”此句是作者曾下的诅咒，而魔鬼确已计划在那夜终结作者生命，以完成其罪孽。作者承认自己将面临生死对决：若死，恶魔得逞，作者得解脱；若活，虽“自由”，实则如被屠戮后流离失所的农夫，仅余空壳自由。但作者仍拥有伊丽莎白，此为珍宝，却无法抵消罪孽与悔恨的追索。未解之问：作者为何仍愿赴死？是因恐惧恶魔，还是因对伊丽莎白的执念？",
+     "role": "原文",
+     "match": "This letter revived in my memory what I had before forgotten, the thre",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我将在你婚礼之夜与你同在！ / 自由"
+    },
+    {
+     "t": "第 22 章 · 656 I resolved, ther",
+     "e": "Sweet and beloved Elizabeth! I read and re-read her letter and some softened feelings stole into my heart and dared to whisper paradisiacal dreams of love and joy; but the apple was already eaten, and the angel’s arm bared to drive me from all hope. Yet I would die to make her happy. If the monster executed his threat, death was inevitable; yet, again, I considered whether my marriage would hasten my fate. My destruction might indeed arrive a few months sooner; but if my torturer should suspect that I postponed it influenced by his menaces he would surely find other, and perhaps more dreadful, means of revenge. He had vowed to be with me on my wedding-night, yet he did not consider that threat as binding him to peace in the meantime; for, as if to show me that he was not yet satiated with blood, he had murdered Clerval immediately after the enunciation of his threats. I resolved, therefore, that if my immediate union with my cousin would conduce either to hers or my father’s happiness, my adversary’s designs against my life should not retard it a single hour.",
+     "loc": "第 22 章 · 656 · 先定位原文再独立生成",
+     "n": "作者在此处明确表达其决断：若与表亲的婚姻能增进她或父亲的幸福，他愿不因仇敌威胁而推迟婚期。此句承接前文对死亡威胁的权衡，体现其理性权衡利弊的思维。他将婚姻视为可牺牲的工具，以换取他人之乐，同时规避仇敌因延迟而采取更残酷报复的可能。但原文未说明“增进幸福”具体指什么，亦未交代他如何确信仇敌不会因婚姻而改变报复策略。",
+     "role": "原文",
+     "match": "I resolved, therefore, that if my immediate union with my cousin would",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　增进幸福"
+    },
+    {
+     "t": "第 22 章 · 657 In this state of",
+     "e": "In this state of mind I wrote to Elizabeth. My letter was calm and affectionate. “I fear, my beloved girl,” I said, “little happiness remains for us on earth; yet all that I may one day enjoy is centred in you. Chase away your idle fears; to you alone do I consecrate my life and my endeavours for contentment. I have one secret, Elizabeth, a dreadful one; when revealed to you it will chill your frame with horror, and then, far from being surprised at my misery, you will only wonder that I survive what I have endured. I will confide this tale of misery and terror to you the day after our marriage shall take place; for, my sweet cousin, there must be perfect confidence between us. But until then, I conjure you, do not mention or allude to it. This I most earnestly entreat, and I know you will comply.”",
+     "loc": "第 22 章 · 657 · 先定位原文再独立生成",
+     "n": "作者在特定心理状态下致信伊丽莎白，信中语气平静而深情，却暗藏重大秘密。他将婚姻后才透露的恐怖往事托付给伊丽莎白，强调必须保持绝对信任，并恳求她在此之前不得提及。此句点明写作动机与心理状态，是后续所有行为的起点。但作者为何选择此时写信？是否因情绪波动或外部压力？原文未解释触发点。",
+     "role": "原文",
+     "match": "In this state of mind I wrote to Elizabeth.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 658 The sweet girl w",
+     "e": "In about a week after the arrival of Elizabeth’s letter we returned to Geneva. The sweet girl welcomed me with warm affection; yet tears were in her eyes as she beheld my emaciated frame and feverish cheeks. I saw a change in her also. She was thinner and had lost much of that heavenly vivacity that had before charmed me; but her gentleness and soft looks of compassion made her a more fit companion for one blasted and miserable as I was.",
+     "loc": "第 22 章 · 658 · 先定位原文再独立生成",
+     "n": "女孩以热情迎接我，但眼中含泪，显露出她对我的病弱状态的深切同情。这“yet tears were in her eyes”与前文“warm affection”形成对比，暗示她的情感复杂：既有温柔接纳，又有忧心与怜悯。她的变化——瘦削、活力减退——与我之衰弱形成互文，强化了两人处境的共鸣。但原文未说明她为何在信件抵达后一周才重逢，也未解释她“天赐活力”的丧失是否与我有关。",
+     "role": "原文",
+     "match": "The sweet girl welcomed me with warm affection; yet tears were in her ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　天赐活力"
+    },
+    {
+     "t": "第 22 章 · 659 Memory brought m",
+     "e": "The tranquillity which I now enjoyed did not endure. Memory brought madness with it; and when I thought of what had passed a real insanity possessed me; sometimes I was furious and burnt with rage; sometimes low and despondent. I neither spoke nor looked at any one, but sat motionless, bewildered by the multitude of miseries that overcame me.",
+     "loc": "第 22 章 · 659 · 先定位原文再独立生成",
+     "n": "记忆的回溯触发了疯狂，过去经历的重演直接导致精神崩溃，情绪在狂怒与沮丧间剧烈波动。此短语明确指出“记忆”是引发“疯狂”的直接诱因，与后文“我既不说话也不看任何人”的行为形成因果链。但原文未解释为何仅“回忆过去”就足以引发如此剧烈的精神状态，也未说明记忆内容是否具特定触发性。",
+     "role": "原文",
+     "match": "Memory brought madness with it; and when I thought of what had passed ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　记忆 / 疯狂 / 我既不说话也不看任何人 / 回忆过去"
+    },
+    {
+     "t": "第 22 章 · 660 Elizabeth alone ",
+     "e": "Elizabeth alone had the power to draw me from these fits; her gentle voice would soothe me when transported by passion, and inspire me with human feelings when sunk in torpor. She wept with me and for me. When reason returned she would remonstrate and endeavour to inspire me with resignation. Ah! it is well for the unfortunate to be resigned, but for the guilty there is no peace. The agonies of remorse poison the luxury there is otherwise sometimes found in indulging the excess of grief.",
+     "loc": "第 22 章 · 660 · 先定位原文再独立生成",
+     "n": "该句明示伊丽莎白是唯一能从作者情绪失控中将其拉回的人，其温柔声音具安抚与唤醒人性之效。此能力与后文“她为我哭泣”“理性恢复时劝导我”形成递进，凸显其情感与理性双重作用。但原文未解释为何“唯有她”具备此力量，亦未说明其他人物是否曾尝试或失败，此为未解之点。",
+     "role": "原文",
+     "match": "Elizabeth alone had the power to draw me from these fits; her gentle v",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　她为我哭泣 / 理性恢复时劝导我 / 唯有她"
+    },
+    {
+     "t": "第 22 章 · 661 Soon after my ar",
+     "e": "Soon after my arrival, my father spoke of my immediate marriage with Elizabeth. I remained silent.",
+     "loc": "第 22 章 · 661 · 先定位原文再独立生成",
+     "n": "父亲在“我”刚抵达后不久便提出要立即安排与伊丽莎白的婚姻，这表明他急于推进此事，可能出于家族或社会压力。该短语强调时间紧迫性与父亲的主导性，暗示“我”尚未准备就绪。但原文未说明父亲为何如此急切，也未交代“我”沉默的具体原因，是抗拒、无奈还是默认？",
+     "role": "原文",
+     "match": "Soon after my arrival, my father spoke of my immediate marriage with E",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 662 “Have you, then,",
+     "e": "“Have you, then, some other attachment?”",
+     "loc": "第 22 章 · 662 · 先定位原文再独立生成",
+     "n": "该句为转折质询，暗示前文已提及某人情感依附，现质疑是否存在其他未言明的牵连。\"then\"强化语境延续性，\"some other attachment\"含糊指涉非当前讨论对象的情感或责任。明示为对前文的追问，但未明确“其他”为何物，亦未说明“attachment”是否指情感、义务或物质关系，此模糊性构成原文未解之问：究竟何种“其他”被质疑？",
+     "role": "原文",
+     "match": "“Have you, then, some other attachment?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　其他 / 其他"
+    },
+    {
+     "t": "第 22 章 · 663 I love Elizabeth",
+     "e": "“None on earth. I love Elizabeth, and look forward to our union with delight. Let the day therefore be fixed; and on it I will consecrate myself, in life or death, to the happiness of my cousin.”",
+     "loc": "第 22 章 · 663 · 先定位原文再独立生成",
+     "n": "该句明示说话者对伊丽莎白的爱与对两人结合的热切期待，情感真挚且具仪式感。“with delight”强调主观愉悦，非被动接受。此情感与后文“consecrate myself...to the happiness of my cousin”形成逻辑递进：爱是动机，结合是承诺，牺牲是保障。未解决的问题：为何称伊丽莎白为“cousin”？此称谓是否暗示社会关系或情感亲密度？原文未解释。",
+     "role": "原文",
+     "match": "I love Elizabeth, and look forward to our union with delight.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　consecrate myself...to the happiness of my cousin"
+    },
+    {
+     "t": "第 22 章 · 664 Heavy misfortune",
+     "e": "“My dear Victor, do not speak thus. Heavy misfortunes have befallen us; but let us only cling closer to what remains, and transfer our love for those whom we have lost to those who yet live. Our circle will be small, but bound close by the ties of affection and mutual misfortune. And when time shall have softened your despair, new and dear objects of care will be born to replace those of whom we have been so cruelly deprived.”",
+     "loc": "第 22 章 · 664 · 先定位原文再独立生成",
+     "n": "该段落中，“Heavy misfortunes have befallen us; but let us only cling closer to what remains” 表达了面对重大不幸时，应专注于尚存之物，而非沉溺于失去。前半句陈述现实困境，后半句提出应对策略，强调情感联结与互助。此短语与后文“transfer love to the living”形成递进，共同构建重建情感纽带的方案。但原文未明确说明“what remains”具体指代哪些人或物，亦未解释如何实现“cling closer”的实际机制。",
+     "role": "原文",
+     "match": "Heavy misfortunes have befallen us; but let us only cling closer to wh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　transfer love to the living"
+    },
+    {
+     "t": "第 22 章 · 665 thus put, as I i",
+     "e": "Such were the lessons of my father. But to me the remembrance of the threat returned: nor can you wonder that, omnipotent as the fiend had yet been in his deeds of blood, I should almost regard him as invincible, and that when he had pronounced the words, “I shall be with you on your wedding-night,” I should regard the threatened fate as unavoidable. But death was no evil to me if the loss of Elizabeth were balanced with it; and I therefore, with a contented and even cheerful countenance, agreed with my father that, if my cousin would consent, the ceremony should take place in ten days, and thus put, as I imagined, the seal to my fate.",
+     "loc": "第 22 章 · 665 · 先定位原文再独立生成",
+     "n": "“thus put, as I imagined, the seal to my fate”表明叙述者主观认为自己已通过同意婚礼安排，正式锁定了命运走向。此短语与前文“我几乎视他为不可战胜”“死亡若能换得伊丽莎白之失则无惧”形成心理因果：他主动接受婚期，是因认定威胁不可逆，且以死亡为代价换取所爱之物。但原文未说明他是否真正理解“封印命运”的后果，亦未交代此决定是否被他人察觉或影响。",
+     "role": "原文",
+     "match": "thus put, as I imagined, the seal to my fate.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我几乎视他为不可战胜 / 死亡若能换得伊丽莎白之失则无惧 / 封印命运"
+    },
+    {
+     "t": "第 22 章 · 666 But, as if posse",
+     "e": "Great God! if for one instant I had thought what might be the hellish intention of my fiendish adversary, I would rather have banished myself for ever from my native country, and wandered a friendless outcast over the earth, than have consented to this miserable marriage. But, as if possessed of magic powers, the monster had blinded me to his real intentions; and when I thought that I had prepared only my own death, I hastened that of a far dearer victim.",
+     "loc": "第 22 章 · 666 · 先定位原文再独立生成",
+     "n": "该句明示“怪物”通过某种超自然力量使叙述者丧失判断力，误判自身行为后果。此“魔法般的力量”与前文“若早知其恶意”形成对比，凸显叙述者被操控的被动性。其“盲目”状态导致他误将自我毁灭当作唯一选择，实则加速了他人之死。未解问题：为何叙述者未在察觉前兆时反抗或逃离？此“魔法”是否具持续性？",
+     "role": "原文",
+     "match": "But, as if possessed of magic powers, the monster had blinded me to hi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　怪物 / 魔法般的力量 / 若早知其恶意 / 盲目 / 魔法"
+    },
+    {
+     "t": "第 22 章 · 667 As the period fi",
+     "e": "As the period fixed for our marriage drew nearer, whether from cowardice or a prophetic feeling, I felt my heart sink within me. But I concealed my feelings by an appearance of hilarity, that brought smiles and joy to the countenance of my father, but hardly deceived the ever-watchful and nicer eye of Elizabeth. She looked forward to our union with placid contentment, not unmingled with a little fear, which past misfortunes had impressed, that what now appeared certain and tangible happiness might soon dissipate into an airy dream, and leave no trace but deep and everlasting regret.",
+     "loc": "第 22 章 · 667 · 先定位原文再独立生成",
+     "n": "随着婚期临近，作者因怯懦或预感而心沉，却强作欢颜以取悦父亲，却难瞒过伊丽莎白敏锐的观察。她对婚姻抱持平静的满足，但夹杂着过往不幸带来的忧虑，担心眼前幸福终将如幻梦消散，只余悔恨。此处“cowardice”与“prophetic feeling”并列，暗示作者心理矛盾：既惧怕又预感不祥，但未说明其具体恐惧对象或预感来源，亦未解释为何伊丽莎白能察觉而父亲未觉。",
+     "role": "原文",
+     "match": "As the period fixed for our marriage drew nearer, whether from cowardi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 668 It was agreed th",
+     "e": "Preparations were made for the event; congratulatory visits were received; and all wore a smiling appearance. I shut up, as well as I could, in my own heart the anxiety that preyed there, and entered with seeming earnestness into the plans of my father, although they might only serve as the decorations of my tragedy. Through my father’s exertions, a part of the inheritance of Elizabeth had been restored to her by the Austrian government. A small possession on the shores of Como belonged to her. It was agreed that, immediately after our union, we should proceed to Villa Lavenza, and spend our first days of happiness beside the beautiful lake near which it stood.",
+     "loc": "第 22 章 · 668 · 先定位原文再独立生成",
+     "n": "该短语表明双方已达成协议，婚礼后即刻前往维拉拉文萨。此安排与前文父亲努力恢复伊丽莎白部分遗产、以及他们即将在科莫湖畔共度初婚之日的设定直接关联，体现计划的仪式性与情感寄托。但原文未说明为何选择此地，也未交代实际行程是否受阻或是否如期执行，这一细节尚无解答。",
+     "role": "原文",
+     "match": "It was agreed that, immediately after our union, we should proceed to ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 669 In the meantime ",
+     "e": "In the meantime I took every precaution to defend my person in case the fiend should openly attack me. I carried pistols and a dagger constantly about me, and was ever on the watch to prevent artifice; and by these means gained a greater degree of tranquillity. Indeed, as the period approached, the threat appeared more as a delusion, not to be regarded as worthy to disturb my peace, while the happiness I hoped for in my marriage wore a greater appearance of certainty as the day fixed for its solemnisation drew nearer and I heard it continually spoken of as an occurrence which no accident could possibly prevent.",
+     "loc": "第 22 章 · 669 · 先定位原文再独立生成",
+     "n": "作者在这一阶段为防备可能的袭击，采取了切实的自我保护措施，包括随身携带手枪与匕首，并保持高度警觉。这些行动直接回应了“fiend”可能的公开攻击威胁，构成其心理安全感的物质基础。然而，作者并未说明这些措施是否实际有效，也未解释为何“fiend”威胁在临近婚期时被他视为幻觉，这仍是一个未解决的矛盾点。",
+     "role": "原文",
+     "match": "In the meantime I took every precaution to defend my person in case th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 670 Elizabeth seemed",
+     "e": "Elizabeth seemed happy; my tranquil demeanour contributed greatly to calm her mind. But on the day that was to fulfil my wishes and my destiny she was melancholy, and a presentiment of evil pervaded her; and perhaps also she thought of the dreadful secret which I had promised to reveal to her on the following day. My father was in the meantime overjoyed, and, in the bustle of preparation, only recognised in the melancholy of his niece the diffidence of a bride.",
+     "loc": "第 22 章 · 670 · 先定位原文再独立生成",
+     "n": "伊丽莎白表面看似愉悦，而我的平静举止在很大程度上安抚了她。这一描述表明，我的情绪状态直接影响了她的心理状态，暗示我刻意维持冷静以稳定她的情绪。但后文转折指出，当天她情绪低落，预感不祥，说明我的“平静”未能持续或已失效。原文未解释为何我的平静在关键时刻失效，也未说明她是否因其他因素（如秘密）而忧郁。",
+     "role": "原文",
+     "match": "Elizabeth seemed happy; my tranquil demeanour contributed greatly to c",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　平静"
+    },
+    {
+     "t": "第 22 章 · 671 After the ceremo",
+     "e": "After the ceremony was performed a large party assembled at my father’s; but it was agreed that Elizabeth and I should commence our journey by water, sleeping that night at Evian, and continuing our voyage on the following day. The day was fair, the wind favourable, all smiled on our nuptial embarkation.",
+     "loc": "第 22 章 · 671 · 先定位原文再独立生成",
+     "n": "仪式结束后，大量宾客聚集在我父亲家中，这是婚礼后的常规社交安排，暗示家族重视并以盛大场面迎接新婚。此句明示宾客聚集地点，但未说明宾客具体身份或他们为何聚集于此，也未解释为何后续安排乘船出行。原文未解决宾客聚集与水路启程之间的逻辑衔接问题。",
+     "role": "原文",
+     "match": "After the ceremony was performed a large party assembled at my father’",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 672 We passed rapidl",
+     "e": "Those were the last moments of my life during which I enjoyed the feeling of happiness. We passed rapidly along: the sun was hot, but we were sheltered from its rays by a kind of canopy, while we enjoyed the beauty of the scene, sometimes on one side of the lake, where we saw Mont Salêve, the pleasant banks of Montalègre, and at a distance, surmounting all, the beautiful Mont Blanc, and the assemblage of snowy mountains that in vain endeavour to emulate her; sometimes coasting the opposite banks, we saw the mighty Jura opposing its dark side to the ambition that would quit its native country, and an almost insurmountable barrier to the invader who should wish to enslave it.",
+     "loc": "第 22 章 · 672 · 先定位原文再独立生成",
+     "n": "这段文字描述了作者生命中最后的幸福时刻，他与同伴乘船快速前行，虽烈日当空，却因船篷遮蔽而无惧灼热。此短语“we passed rapidly along”点明行进状态，与后文“sun was hot”形成感官对比，而“sheltered from its rays”则强调物理遮蔽带来的舒适感，与后文所见山景形成空间与情绪的过渡。未解问题：为何作者强调“最后的幸福时刻”，却未说明此行是否与死亡相关？",
+     "role": "原文",
+     "match": "We passed rapidly along: the sun was hot, but we were sheltered from i",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　we passed rapidly along / 最后的幸福时刻"
+    },
+    {
+     "t": "第 22 章 · 673 I took the hand ",
+     "e": "I took the hand of Elizabeth: “You are sorrowful, my love. Ah! if you knew what I have suffered, and what I may yet endure, you would endeavour to let me taste the quiet and freedom from despair that this one day at least permits me to enjoy.”",
+     "loc": "第 22 章 · 673 · 先定位原文再独立生成",
+     "n": "说话者主动握住伊丽莎白的手，以亲密姿态开启倾诉，表明情感联结与安抚意图。“You are sorrowful, my love”直指对方情绪状态，同时用“my love”强化关系亲密度，暗示说话者已将对方纳入情感共同体。此句为后续自白铺垫情绪基调，但未说明伊丽莎白是否回应或是否理解此情感表达，其情绪反应与关系动态仍存疑。",
+     "role": "原文",
+     "match": "I took the hand of Elizabeth: “You are sorrowful, my love.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 674 “Be happy, my de",
+     "e": "“Be happy, my dear Victor,” replied Elizabeth; “there is, I hope, nothing to distress you; and be assured that if a lively joy is not painted in my face, my heart is contented. Something whispers to me not to depend too much on the prospect that is opened before us; but I will not listen to such a sinister voice. Observe how fast we move along, and how the clouds, which sometimes obscure and sometimes rise above the dome of Mont Blanc, render this scene of beauty still more interesting. Look also at the innumerable fish that are swimming in the clear waters, where we can distinguish every pebble that lies at the bottom. What a divine day! how happy and serene all nature appears!”",
+     "loc": "第 22 章 · 674 · 先定位原文再独立生成",
+     "n": "Elizabeth 直接对 Victor 表达安慰，明示她希望他无烦忧，语气亲切且带劝慰。此句是她情绪的起点，后续内容皆围绕“快乐”与“自然之美”展开，构成情感铺垫。她强调“心满意足”，暗示她虽表面乐观，实则暗含对未来的不安（“something whispers...”），但选择忽略。未解决的问题：她为何如此笃定 Victor 无烦忧？是否基于对他的了解，还是单纯安慰？",
+     "role": "原文",
+     "match": "“Be happy, my dear Victor,” replied Elizabeth; “there is, I hope, noth",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　快乐 / 自然之美 / 心满意足 / something whispers..."
+    },
+    {
+     "t": "第 22 章 · 675 Thus Elizabeth e",
+     "e": "Thus Elizabeth endeavoured to divert her thoughts and mine from all reflection upon melancholy subjects. But her temper was fluctuating; joy for a few instants shone in her eyes, but it continually gave place to distraction and reverie.",
+     "loc": "第 22 章 · 675 · 先定位原文再独立生成",
+     "n": "伊丽莎白试图转移我们对忧郁话题的思考，但她的性情不稳定，短暂的喜悦随即被分心与沉思取代。此处“divert her thoughts and mine”表明她主动干预两人心理状态，试图营造轻松氛围，但“fluctuating”与“reverie”揭示其努力无效，情绪反复。未解决的问题：为何她如此执着于转移注意力？是否暗示她自身亦受情绪困扰？",
+     "role": "原文",
+     "match": "Thus Elizabeth endeavoured to divert her thoughts and mine from all re",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 22 章 · 676 The sun sunk low",
+     "e": "The sun sunk lower in the heavens; we passed the river Drance, and observed its path through the chasms of the higher, and the glens of the lower hills. The Alps here come closer to the lake, and we approached the amphitheatre of mountains which forms its eastern boundary. The spire of Evian shone under the woods that surrounded it, and the range of mountain above mountain by which it was overhung.",
+     "loc": "第 22 章 · 676 · 先定位原文再独立生成",
+     "n": "太阳逐渐西沉，标志着白昼将尽；此时队伍越过德拉恩河，目睹其蜿蜒穿行于高处峡谷与低地山坳之间。此句以视觉动态勾勒行进轨迹，将自然地貌与天象变化并置，强化空间移动感。太阳下沉暗示时间推移，而河流穿行则暗示地形起伏。未解问题：为何作者特意强调“太阳下沉”与“过河”同步发生？是否为隐喻时间与空间的双重过渡？",
+     "role": "原文",
+     "match": "The sun sunk lower in the heavens; we passed the river Drance, and obs",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　太阳下沉 / 过河"
+    },
+    {
+     "t": "第 22 章 · 677 The sun sunk ben",
+     "e": "The wind, which had hitherto carried us along with amazing rapidity, sunk at sunset to a light breeze; the soft air just ruffled the water, and caused a pleasant motion among the trees as we approached the shore, from which it wafted the most delightful scent of flowers and hay. The sun sunk beneath the horizon as we landed; and as I touched the shore, I felt those cares and fears revive which soon were to clasp me and cling to me for.... ever.",
+     "loc": "第 22 章 · 677 · 先定位原文再独立生成",
+     "n": "日落时分，太阳沉入地平线，与登陆动作同步发生，暗示自然节奏与人类行为的交汇。作者触岸瞬间感知旧日忧惧复燃，此动作触发心理转变，强化“永恒”之预感。但“沉入地平线”是否象征希望终结？“触岸”是否必然引发情绪回溯？原文未解释为何仅“触岸”即触发深层恐惧，缺乏因果机制说明。",
+     "role": "原文",
+     "match": "The sun sunk beneath the horizon as we landed; and as I touched the sh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　永恒 / 沉入地平线 / 触岸 / 触岸"
+    },
+    {
+     "t": "第 23 章 · 679 IT WAS EIGHT O‘C",
+     "e": "IT WAS EIGHT O‘CLOCK when we landed; we walked for a short time on the shore enjoying the transitory light, and then retired to the inn and contemplated the lovely scene of waters, woods, and mountains, obscured in darkness, yet still displaying their black outlines.",
+     "loc": "第 23 章 · 679 · 先定位原文再独立生成",
+     "n": "落地时已是八点，众人短暂沿岸漫步，享受暮色将逝的光影。此句以时间锚定行动，强调“短暂”与“享受”的即时性，暗示自然之景尚在可赏之境。时间与行为形成因果：八点落地促成步行，步行又因“transitory light”而生。未解问题：为何选择“短时间”？是否因后续“退入客栈”之决定？",
+     "role": "原文",
+     "match": "IT WAS EIGHT O‘CLOCK when we landed; we walked for a short time on the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　短暂 / 享受 / 短时间 / 退入客栈"
+    },
+    {
+     "t": "第 23 章 · 680 The wind, which ",
+     "e": "The wind, which had fallen in the south, now rose with great violence in the west. The moon had reached her summit in the heavens and was beginning to descend; the clouds swept across it swifter than the flight of the vulture and dimmed her rays, while the lake reflected the scene of the busy heavens, rendered still busier by the restless waves that were beginning to rise. Suddenly a heavy storm of rain descended.",
+     "loc": "第 23 章 · 680 · 先定位原文再独立生成",
+     "n": "风此前在南方减弱，此刻在西方猛烈增强，这一转变暗示天气系统正从稳定转向剧烈动荡。作者通过“with great violence”强调风势突变的破坏性，与后文暴雨、云层疾驰形成因果呼应。此句明示风向与强度的突变，但未说明为何风从南转西，也未解释其对湖面或月光的具体影响，这一因果链条尚待补充。",
+     "role": "原文",
+     "match": "The wind, which had fallen in the south, now rose with great violence ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 681 I was anxious an",
+     "e": "I had been calm during the day; but so soon as night obscured the shapes of objects, a thousand fears arose in my mind. I was anxious and watchful, while my right hand grasped a pistol which was hidden in my bosom; every sound terrified me; but I resolved that I would sell my life dearly, and not shrink from the conflict until my own life, or that of my adversary, was extinguished.",
+     "loc": "第 23 章 · 681 · 先定位原文再独立生成",
+     "n": "作者在夜色降临后陷入高度警觉状态，心理恐惧加剧，但刻意保持镇定以应对潜在威胁。右手紧握藏于胸膛的枪支，这一动作强化了其防御姿态与心理紧张的矛盾性——既想自保又不愿退缩。枪支位置暗示其随时准备反击，但未说明是否已确认敌人存在。原文未解决：作者为何选择将枪藏于胸膛而非更易取用处？",
+     "role": "原文",
+     "match": "I was anxious and watchful, while my right hand grasped a pistol which",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 682 Elizabeth observ",
+     "e": "Elizabeth observed my agitation for some time in timid and fearful silence; but there was something in my glance which communicated terror to her, and trembling she asked, “What is it that agitates you, my dear Victor? What is it you fear?”",
+     "loc": "第 23 章 · 682 · 先定位原文再独立生成",
+     "n": "伊丽莎白目睹我情绪激动，却以怯懦沉默应对，说明她虽察觉异常，却因恐惧而不敢直面。她的“timid and fearful silence”暗示她内心不安，可能源于对未知威胁的预感。此短语与后文“glance communicated terror”形成因果：我的眼神引发她的恐惧，而她沉默是恐惧的外在表现。未解问题：为何她不主动询问或寻求解释？是性格使然，还是另有隐情？",
+     "role": "原文",
+     "match": "Elizabeth observed my agitation for some time in timid and fearful sil",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　glance communicated terror"
+    },
+    {
+     "t": "第 23 章 · 683 peace, peace, my",
+     "e": "“Oh! peace, peace, my love,” replied I; “this night and all will be safe: but this night is dreadful, very dreadful.”",
+     "loc": "第 23 章 · 683 · 先定位原文再独立生成",
+     "n": "说话者重复“peace, peace”以安抚对方，同时强调“this night and all will be safe”，暗示他试图用平静之语掩盖内心对当晚危险的预感。“dreadful”一词与“safe”形成矛盾，暴露其心理张力。明示的是安抚与恐惧并存，猜测的是他是否在撒谎或试图控制局势。未解决的问题：为何他明知“dreadful”仍宣称“safe”？",
+     "role": "原文",
+     "match": "peace, peace, my love,” replied I; “this night and all will be safe: b",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 684 I passed an hour",
+     "e": "I passed an hour in this state of mind, when suddenly I reflected how fearful the combat which I momentarily expected would be to my wife, and I earnestly entreated her to retire, resolving not to join her until I had obtained some knowledge as to the situation of my enemy.",
+     "loc": "第 23 章 · 684 · 先定位原文再独立生成",
+     "n": "作者在某一心理状态下持续一小时，期间突然意识到即将到来的战斗将对妻子构成极大危险。这一反思触发了他主动请求妻子退避的行动，显示出他对妻子安全的关切。该短语强调心理状态的持续性与转折点的突兀性，暗示此前他可能未充分考虑后果。未解决的问题：为何作者在战斗前未提前预判风险？是否因情绪或认知偏差导致延迟反应？",
+     "role": "原文",
+     "match": "I passed an hour in this state of mind, when suddenly I reflected how ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 685 This state laste",
+     "e": "She left me, and I continued some time walking up and down the passages of the house, and inspecting every corner that might afford a retreat to my adversary. But I discovered no trace of him, and was beginning to conjecture that some fortunate chance had intervened to prevent the execution of his menaces, when suddenly I heard a shrill and dreadful scream. It came from the room into which Elizabeth had retired. As I heard it, the whole truth rushed into my mind, my arms dropped, the motion of every muscle and fibre was suspended; I could feel the blood trickling in my veins and tingling in the extremities of my limbs. This state lasted but for an instant; the scream was repeated, and I rushed into the room.",
+     "loc": "第 23 章 · 685 · 先定位原文再独立生成",
+     "n": "此句描述主角在听到尖锐 scream 后，身体瞬间陷入僵直状态，但仅持续一瞬，因第二次 scream 而立刻行动。该状态是生理与心理的极端反应，与前文“血流四肢发麻”形成感官联动，强化惊惧程度。但原文未解释为何“一瞬”后能立刻行动，未说明神经反应机制或心理阈值如何突破，属未解细节。",
+     "role": "原文",
+     "match": "This state lasted but for an instant; the scream was repeated, and I r",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　血流四肢发麻 / 一瞬"
+    },
+    {
+     "t": "第 23 章 · 686 Why am I here to",
+     "e": "Great God! why did I not then expire! Why am I here to relate the destruction of the best hope and the purest creature of earth? She was there, lifeless and inanimate, thrown across the bed, her head hanging down, and her pale and distorted features half covered by her hair. Everywhere I turn I see the same figure—her bloodless arms and relaxed form flung by the murderer on its bridal bier. Could I behold this and live? Alas! life is obstinate and clings closest where it is most hated. For a moment only did I lose recollection; I fell senseless on the ground.",
+     "loc": "第 23 章 · 686 · 先定位原文再独立生成",
+     "n": "作者以“Why am I here to relate the destruction...”开篇，直指自身目睹惨剧后的心理挣扎，强调“best hope and purest creature”之死带来的道德与情感重压。此短语与后文“lifeless and inanimate”“bloodless arms”等具象描写形成对照，强化其“最纯洁者”的象征性。但作者未解释为何“我”仍能存活并叙述此事，也未说明“best hope”是否指代特定人物或抽象理想，这一矛盾尚未解决。",
+     "role": "原文",
+     "match": "Why am I here to relate the destruction of the best hope and the pures",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　Why am I here to relate the destruction... / best hope and purest creature / 最纯洁者"
+    },
+    {
+     "t": "第 23 章 · 687 When I recovered",
+     "e": "When I recovered, I found myself surrounded by the people of the inn; their countenances expressed a breathless terror: but the horror of others appeared only as a mockery, a shadow of the feelings that oppressed me. I escaped from them to the room where lay the body of Elizabeth, my love, my wife, so lately living, so dear, so worthy. She had been moved from the posture in which I had first beheld her; and now, as she lay, her head upon her arm, and a handkerchief thrown across her face and neck, I might have supposed her asleep. I rushed towards her, and embraced her with ardour; but the deadly languor and coldness of the limbs told me that what I now held in my arms had ceased to be the Elizabeth whom I had loved and cherished. The murderous mark of the fiend’s grasp was on her neck, and the breath had ceased to issue from her lips.",
+     "loc": "第 23 章 · 687 · 先定位原文再独立生成",
+     "n": "作者苏醒后发现自己被客栈众人包围，其面部表情流露出惊恐，但这种恐惧对他而言只是表象，无法触及他内心真实的创伤。这一场景暗示他刚经历剧烈冲击，众人反应与他情绪形成对比，凸显他心理状态的孤立与扭曲。未解决的问题：为何众人反应如此统一？是否暗示某种集体性事件或作者心理投射？",
+     "role": "原文",
+     "match": "When I recovered, I found myself surrounded by the people of the inn; ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 688 While I still hu",
+     "e": "While I still hung over her in the agony of despair, I happened to look up. The windows of the room had before been darkened, and I felt a kind of panic on seeing the pale yellow light of the moon illuminate the chamber. The shutters had been thrown back; and, with a sensation of horror not to be described, I saw at the open window a figure the most hideous and abhorred. A grin was on the face of the monster; he seemed to jeer as with his fiendish finger he pointed towards the corpse of my wife. I rushed towards the window and, drawing a pistol from my bosom, fired; but he eluded me, leaped from his station, and, running with the swiftness of lightning, plunged into the lake.",
+     "loc": "第 23 章 · 688 · 先定位原文再独立生成",
+     "n": "作者在妻子尸身旁仍陷于绝望痛苦时，偶然抬头，发现月光穿透窗扉照亮房间，引发恐慌。此短语点明主角心理状态与突发视觉刺激的并置：绝望未消，却因环境突变触发惊惧。月光与窗扉开启构成视觉转折，为后续怪物现身铺垫。未解问题：为何主角在极度悲痛中“偶然抬头”，是否暗示其意识已部分涣散？",
+     "role": "原文",
+     "match": "While I still hung over her in the agony of despair, I happened to loo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　偶然抬头"
+    },
+    {
+     "t": "第 23 章 · 689 I pointed to the",
+     "e": "The report of the pistol brought a crowd into the room. I pointed to the spot where he had disappeared, and we followed the track with boats; nets were cast, but in vain. After passing several hours, we returned hopeless, most of my companions believing it to have been a form conjured up by my fancy. After having landed, they proceeded to search the country, parties going in different directions among the woods and vines.",
+     "loc": "第 23 章 · 689 · 先定位原文再独立生成",
+     "n": "我指向他消失的地方，众人随之乘船追踪。此动作触发集体行动，暗示观察者确认了失踪位置，推动后续搜寻。但“tr”未完整，原文应为“track”，与“nets were cast, but in vain”形成对比：视觉追踪失败后转为物理搜捕，仍无果。未解决的问题：为何众人未在最初就怀疑“幻象”说，而是在登陆后才分散搜索？",
+     "role": "原文",
+     "match": "I pointed to the spot where he had disappeared, and we followed the tr",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　幻象"
+    },
+    {
+     "t": "第 23 章 · 690 I attempted to a",
+     "e": "I attempted to accompany them, and proceeded a short distance from the house; but my head whirled round, my steps were like those of a drunken man, I fell at last in a state of utter exhaustion; a film covered my eyes, and my skin was parched with the heat of fever. In this state I was carried back and placed on a bed, hardly conscious of what had happened; my eyes wandered round the room as if to seek something that I had lost.",
+     "loc": "第 23 章 · 690 · 先定位原文再独立生成",
+     "n": "作者试图跟随他人，仅走出房屋一小段距离，即出现身体失控症状，暗示其健康状况已严重恶化。此短语为后续描述眩晕、步态不稳、昏厥等状态设下行动起点，形成“行动—衰竭”因果链。但未说明为何仅“短距离”即致病，亦未交代“他们”是谁或为何作者要跟随，这些细节原文未解。",
+     "role": "原文",
+     "match": "I attempted to accompany them, and proceeded a short distance from the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　行动—衰竭 / 短距离 / 他们"
+    },
+    {
+     "t": "第 23 章 · 691 After an interva",
+     "e": "After an interval I arose and, as if by instinct, crawled into the room where the corpse of my beloved lay. There were women weeping around—I hung over it, and joined my sad tears to theirs—all this time no distinct idea presented itself to my mind; but my thoughts rambled to various subjects, reflecting confusedly on my misfortunes and their cause. I was bewildered in a cloud of wonder and horror. The death of William, the execution of Justine, the murder of Clerval, and lastly of my wife; even at that moment I knew not that my only remaining friends were safe from the malignity of the fiend; my father even now might be writhing under his grasp, and Ernest might be dead at his feet. This idea made me shudder and recalled me to action. I started up and resolved to return to Geneva with all possible speed.",
+     "loc": "第 23 章 · 691 · 先定位原文再独立生成",
+     "n": "作者在经历一段沉默后突然起身，仿佛本能驱使，爬进妻子尸体所在的房间。这一动作体现其心理崩溃后的自动反应，而非理性选择，暗示潜意识中对亡妻的执念与无法控制的悲痛。与后文“我思绪混乱”形成因果：身体行为先于意识清醒。未解问题：为何“本能”会如此强烈？是否与前文“fiend”的威胁有关？",
+     "role": "原文",
+     "match": "After an interval I arose and, as if by instinct, crawled into the roo",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我思绪混乱 / 本能"
+    },
+    {
+     "t": "第 23 章 · 692 There were no ho",
+     "e": "There were no horses to be procured, and I must return by the lake; but the wind was unfavourable and the rain fell in torrents. However, it was hardly morning, and I might reasonably hope to arrive by night. I hired men to row, and took an oar myself; for I had always experienced relief from mental torment in bodily exercise. But the overflowing misery I now felt, and the excess of agitation that I endured, rendered me incapable of any exertion. I threw down the oar, and leaning my head upon my hands gave way to every gloomy idea that arose. If I looked up, I saw the scenes which were familiar to me in my happier time, and which I had contemplated but the day before in the company of her who was now but a shadow and a recollection. Tears streamed from my eyes. The rain had ceased for a moment, and I saw the fish play in the waters as they had done a few hours before; they had then been observed by Elizabeth. Nothing is so painful to the human mind as a great and sudden change. The sun might shine or the clouds might lower: but nothing could appear to me as it had done the day before. A fiend had snatched from me every hope of future happiness: no creature had ever been so miserable as I was; so frightful an event is single in the history of man.",
+     "loc": "第 23 章 · 692 · 先定位原文再独立生成",
+     "n": "作者因无法租到马匹，被迫沿湖返回，此为现实约束下的无奈选择。湖路虽非首选，但尚存可乘之机，故他暂存希望。此短语明示其行动受限，与后文“风不利、暴雨倾盆”形成双重阻碍，凸显其处境之艰难。但“尚非正午”暗示时间尚早，为后续“夜行”埋下伏笔。未解之问：为何作者不考虑其他交通方式？是否因湖路更贴近情感记忆？",
+     "role": "原文",
+     "match": "There were no horses to be procured, and I must return by the lake; bu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　风不利、暴雨倾盆 / 尚非正午 / 夜行"
+    },
+    {
+     "t": "第 23 章 · 693 Mine has been a ",
+     "e": "But why should I dwell upon the incidents that followed this last overwhelming event? Mine has been a tale of horrors; I have reached their acme, and what I must now relate can but be tedious to you. Know that, one by one, my friends were snatched away; I was left desolate. My own strength is exhausted; and I must tell, in a few words, what remains of my hideous narration.",
+     "loc": "第 23 章 · 693 · 先定位原文再独立生成",
+     "n": "作者承认自己经历的恐怖已达顶点，暗示后续事件虽仍需叙述，但已无新冲击力。此语承接前文“last overwhelming event”，表明转折点已过，余下内容将趋于平淡。作者自述“exhausted”与“tedious”形成因果，暗示叙述动机已非情感驱动。未解问题：为何作者仍坚持讲述，若已无新恐怖，是否另有隐情？",
+     "role": "原文",
+     "match": "Mine has been a tale of horrors; I have reached their acme, and what I",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 694 My father and Er",
+     "e": "I arrived at Geneva. My father and Ernest yet lived; but the former sunk under the tidings that I bore. I see him now, excellent and venerable old man! his eyes wandered in vacancy, for they had lost their charm and their delight—his Elizabeth, his more than daughter, whom he doated on with all that affection which a man feels, who in the decline of life, having few affections, clings more earnestly to those that remain. Cursed, cursed be the fiend that brought misery on his grey hairs, and doomed him to waste in wretchedness! He could not live under the horrors that were accumulated around him; the springs of existence suddenly gave way: he was unable to rise from his bed, and in a few days he died in my arms.",
+     "loc": "第 23 章 · 694 · 先定位原文再独立生成",
+     "n": "作者抵达日内瓦时，父亲与Ernest尚在人世，但父亲因得知作者所携带的消息而崩溃。此短语点明父亲的猝然衰亡源于“消息”本身，而非自然衰老。消息内容未明示，但足以摧毁父亲精神支柱——其挚爱Elizabeth的死亡。作者未解释“消息”为何如此致命，亦未说明Ernest是否知情或受影响，仅暗示父亲的崩溃与“tidings”直接相关，而“yet lived”与“sunk”形成强烈对比，凸显悲剧性转折。",
+     "role": "原文",
+     "match": "My father and Ernest yet lived; but the former sunk under the tidings ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　消息 / 消息"
+    },
+    {
+     "t": "第 23 章 · 695 Melancholy follo",
+     "e": "What then became of me? I know not; I lost sensation, and chains and darkness were the only objects that pressed upon me. Sometimes, indeed, I dreamt that I wandered in flowery meadows and pleasant vales with the friends of my youth; but I awoke, and found myself in a dungeon. Melancholy followed, but by degrees I gained a clear conception of my miseries and situation, and was then released from my prison. For they had called me mad; and during many months, as I understood, a solitary cell had been my habitation.",
+     "loc": "第 23 章 · 695 · 先定位原文再独立生成",
+     "n": "作者在失去知觉后被囚禁，情绪陷入忧郁，但逐渐开始清晰认知自身处境与痛苦。此句承接前文“梦中自由”与“现实牢狱”的反差，强调心理从混沌到清醒的过渡。明示“忧郁随之而来”与“逐步认知”为事实，但“清醒认知”的具体触发点未说明。未解决的问题：作者如何从忧郁中逐步获得清晰认知？是否依赖外界干预或内在力量？",
+     "role": "原文",
+     "match": "Melancholy followed, but by degrees I gained a clear conception of my ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　梦中自由 / 现实牢狱 / 忧郁随之而来 / 逐步认知 / 清醒认知"
+    },
+    {
+     "t": "第 23 章 · 696 Liberty, however",
+     "e": "Liberty, however, had been an useless gift to me had I not, as I awakened to reason, at the same time awakened to revenge. As the memory of past misfortunes pressed upon me, I began to reflect on their cause—the monster whom I had created, the miserable daemon whom I had sent abroad into the world for my destruction. I was possessed by a maddening rage when I thought of him, and desired and ardently prayed that I might have him within my grasp to wreak a great and signal revenge on his cursed head.",
+     "loc": "第 23 章 · 696 · 先定位原文再独立生成",
+     "n": "自由若无复仇之念，对“我”毫无用处。觉醒理性之时，“我”同步觉醒复仇意志，因过往不幸的回忆激发对造物的怨恨。自由在此成为复仇的工具，而非解放。未解问题：为何“我”在理性觉醒时必然同步产生复仇欲？是否理性本身即被复仇动机所扭曲？",
+     "role": "原文",
+     "match": "Liberty, however, had been an useless gift to me had I not, as I awake",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 697 Nor did my hate ",
+     "e": "Nor did my hate long confine itself to useless wishes; I began to reflect on the best means of securing him; and for this purpose, about a month after my release, I repaired to a criminal judge in the town, and told him that I had an accusation to make; that I knew the destroyer of my family; and that I required him to exert his whole authority for the apprehension of the murderer.",
+     "loc": "第 23 章 · 697 · 先定位原文再独立生成",
+     "n": "恨意未久即超越空泛愿望，主角转而谋划实际复仇手段。约一个月后，他主动前往当地刑事法官处，明确陈述自己掌握凶手线索，并要求法官动用全部职权缉拿凶手。此行为体现从情绪宣泄转向理性行动的转变，但未说明法官是否受理或主角如何获知凶手信息，亦未交代后续行动是否成功。",
+     "role": "原文",
+     "match": "Nor did my hate long confine itself to useless wishes; I began to refl",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 698 The magistrate l",
+     "e": "The magistrate listened to me with attention and kindness:—“Be assured, sir,” said he, “no pains or exertions on my part shall be spared to discover the villain.”",
+     "loc": "第 23 章 · 698 · 先定位原文再独立生成",
+     "n": "官员专注而友善地倾听我，随即以“请放心”开篇，表明其承诺将竭尽全力追查罪犯。此短语“Be assured”是其态度的明示性表达，强调承诺的确定性，与前文“attention and kindness”形成情感与行动的双重支撑。但原文未说明他是否已掌握线索，或是否具备追查能力，这一关键问题尚未解决。",
+     "role": "原文",
+     "match": "The magistrate listened to me with attention and kindness:—“Be assured",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　请放心"
+    },
+    {
+     "t": "第 23 章 · 699 “I thank you,” r",
+     "e": "“I thank you,” replied I; “listen, therefore, to the deposition that I have to make. It is indeed a tale so strange that I should fear you would not credit it were there not something in truth which, however wonderful, forces conviction. The story is too connected to be mistaken for a dream, and I have no motive for falsehood.” My manner, as I thus addressed him, was impressive but calm; I had formed in my own heart a resolution to pursue my destroyer to death; and this purpose quieted my agony, and for an interval reconciled me to life. I now related my history, briefly, but with firmness and precision, marking the dates with accuracy, and never deviating into invective or exclamation.",
+     "loc": "第 23 章 · 699 · 先定位原文再独立生成",
+     "n": "“我感谢你”，我答道，“请听我接下来的陈述。这故事虽奇，却因真实而令人信服。”此句表明说话者在获得对方许可后，正式开启叙述，强调其内容虽怪异却有真实基础。他用“deposition”一词暗示这是严肃的证词，非虚构。其语气冷静、有条理，与后文“无动机说谎”“精确记述日期”形成呼应。未解决的问题：为何他如此强调“感谢”？是否暗示此前曾被质疑或拒绝？",
+     "role": "原文",
+     "match": "“I thank you,” replied I; “listen, therefore, to the deposition that I",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我感谢你 / 请听我接下来的陈述。这故事虽奇，却因真实而令人信服。 / 无动机说谎 / 精确记述日期 / 感谢"
+    },
+    {
+     "t": "第 23 章 · 700 The magistrate a",
+     "e": "The magistrate appeared at first perfectly incredulous, but as I continued he became more attentive and interested; I saw him sometimes shudder with horror, at others a lively surprise, unmingled with disbelief, was painted on his countenance.",
+     "loc": "第 23 章 · 700 · 先定位原文再独立生成",
+     "n": "该句描述官员初始完全不信，但随着叙述推进，其态度转为专注与兴趣。短语“appeared at first perfectly incredulous”明示其初始状态，后接“as I continued”暗示叙述者持续施压或展开细节，从而引发对方反应。此过渡体现认知转变的动态过程。未解决的问题：为何官员在“继续”后反应如此剧烈？是否因叙述内容本身具冲击性？",
+     "role": "原文",
+     "match": "The magistrate appeared at first perfectly incredulous, but as I conti",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　继续"
+    },
+    {
+     "t": "第 23 章 · 701 When I had concl",
+     "e": "When I had concluded my narration, I said, “This is the being whom I accuse, and for whose seizure and punishment I call upon you to exert your whole power. It is your duty as a magistrate, and I believe and hope that your feelings as a man will not revolt from the execution of those functions on this occasion.",
+     "loc": "第 23 章 · 701 · 先定位原文再独立生成",
+     "n": "叙述完毕后，我明确指出“此人即我指控的对象”，并要求对方动用全部权力将其逮捕惩处。此句是控诉的收束与权力移交的转折点，将此前的陈述转化为司法行动的指令。明示的是控诉对象与行动要求，隐含的是对对方职责与良知的双重倚重。未解决的问题：为何我如此强调“你作为法官的职责”，而未提及对方是否已知此人身份？",
+     "role": "原文",
+     "match": "When I had concluded my narration, I said, “This is the being whom I a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　此人即我指控的对象 / 你作为法官的职责"
+    },
+    {
+     "t": "第 23 章 · 702 This address cau",
+     "e": "This address caused a considerable change in the physiognomy of my own auditor. He had heard my story with that half kind of belief that is given to a tale of spirits and supernatural events; but when he was called upon to act officially in consequence, the whole tide of his incredulity returned. He, however, answered mildly, “I would willingly afford you every aid in your pursuit; but the creature of whom you speak appears to have powers which would put all my exertions to defiance. Who can follow an animal which can traverse the sea of ice, and inhabit caves and dens where no man would venture to intrude? Besides, some months have elapsed since the commission of his crimes, and no one can conjecture to what place he has wandered, or what region he may now inhabit.”",
+     "loc": "第 23 章 · 702 · 先定位原文再独立生成",
+     "n": "这段文字中，“This address caused a considerable change in the physiognomy of my own auditor”表明说话者（叙述者）的听众在听到其陈述后，面部表情和神态发生了明显转变。此前听众虽半信半疑，但当被要求采取官方行动时，其不信任感重新浮现。这一变化暗示听众从被动接受转向主动抗拒，但其态度仍保持克制。原文未解释为何“physiognomy”（面部神态）能准确反映其心理转变，也未说明听众是否真正理解了叙述者的意图或证据。",
+     "role": "原文",
+     "match": "This address caused a considerable change in the physiognomy of my own",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 703 “I do not doubt ",
+     "e": "“I do not doubt that he hovers near the spot which I inhabit; and if he has indeed taken refuge in the Alps, he may be hunted like the chamois, and destroyed as a beast of prey. But I perceive your thoughts: you do not credit my narrative, and do not intend to pursue my enemy with the punishment which is his desert.”",
+     "loc": "第 23 章 · 703 · 先定位原文再独立生成",
+     "n": "作者确信敌人正徘徊于自己所在之地，若敌藏身阿尔卑斯山，则可如猎捕岩羚羊般将其剿灭。此句明示作者对敌踪的判断与处置方案，强调地理关联与猎杀可行性。但未说明“我”如何获知敌踪，亦未解释为何“我”能确信敌在阿尔卑斯，此为原文未解之谜。",
+     "role": "原文",
+     "match": "“I do not doubt that he hovers near the spot which I inhabit; and if h",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 704 As I spoke, rage",
+     "e": "As I spoke, rage sparkled in my eyes; the magistrate was intimidated: —“You are mistaken,” said he, “I will exert myself; and if it is in my power to seize the monster, be assured that he shall suffer punishment proportionate to his crimes. But I fear, from what you have yourself described to be his properties, that this will prove impracticable; and thus, while every proper measure is pursued, you should make up your mind to disappointment.”",
+     "loc": "第 23 章 · 704 · 先定位原文再独立生成",
+     "n": "说话时，我眼中燃起怒火，使法官心生畏惧。此句明示我情绪激烈，且直接导致法官态度软化。法官随后的回应虽称愿尽力惩治怪物，但实则因我描述的怪物特性而预判失败，暗示其行动受限。此处未解的问题是：为何法官仅因“我描述的特性”就断定无法抓捕？是否另有隐情未明？",
+     "role": "原文",
+     "match": "As I spoke, rage sparkled in my eyes; the magistrate was intimidated: ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我描述的特性"
+    },
+    {
+     "t": "第 23 章 · 705 You refuse my ju",
+     "e": "“That cannot be; but all that I can say will be of little avail. My revenge is of no moment to you; yet, while I allow it to be a vice, I confess that it is the devouring and only passion of my soul. My rage is unspeakable when I reflect that the murderer, whom I have turned loose upon society, still exists. You refuse my just demand: I have but one resource; and I devote myself, either in my life or death, to his destruction. ”",
+     "loc": "第 23 章 · 705 · 先定位原文再独立生成",
+     "n": "你拒绝我的正当要求，我别无选择，只能倾尽生命或死亡之力去摧毁他。此句表明说话者已将复仇视为唯一出路，其“正当要求”暗示诉求合理但遭拒，而“但无其他资源”强调其处境绝境。此逻辑链条中，“正当”与“无资源”形成张力：合理诉求为何无法被接受？原文未解释对方拒绝的动机或是否有替代方案，仅明示其决绝态度，未说明为何“正当”诉求被无视。",
+     "role": "原文",
+     "match": "You refuse my just demand: I have but one resource; and I devote mysel",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　正当要求 / 但无其他资源 / 正当 / 无资源 / 正当"
+    },
+    {
+     "t": "第 23 章 · 706 I trembled with ",
+     "e": "I trembled with excess of agitation as I said this; there was a frenzy in my manner and something, I doubt not, of that haughty fierceness which the martyrs of old are said to have possessed. But to a Genevan magistrate, whose mind was occupied by far other ideas than those of devotion and heroism, this elevation of mind had much the appearance of madness. He endeavoured to soothe me as a nurse does a child, and reverted to my tale as the effects of delirium.",
+     "loc": "第 23 章 · 706 · 先定位原文再独立生成",
+     "n": "说话者因极度激动而颤抖，举止狂热，甚至带有古代殉道者传说中的傲慢凶猛。这种情绪表现被日内瓦官员视为疯癫，因其思维聚焦于世俗事务，无法理解这种精神亢奋。短语“frenzy”强调其行为失控、情绪激烈，与官员的理性判断形成对比。未解决的问题：为何说话者如此激动？是否有更深层动机未被揭示？",
+     "role": "原文",
+     "match": "I trembled with excess of agitation as I said this; there was a frenzy",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 707 “Man,” I cried, ",
+     "e": "“Man,” I cried, “how ignorant art thou in thy pride of wisdom! Cease; you know not what it is you say.”",
+     "loc": "第 23 章 · 707 · 先定位原文再独立生成",
+     "n": "这句话是说话者对“人”的直接斥责，强调对方因自诩智慧而陷入无知。短语“how ignorant art thou in thy pride of wisdom”直指其傲慢与认知错位，将“骄傲”与“无知”并置，形成强烈反讽。说话者以“Man”开头，暗示普遍性批判，但未说明具体情境或对象身份。未解决的问题：为何说话者如此愤怒？是否因对方言论本身，还是其态度？",
+     "role": "原文",
+     "match": "“Man,” I cried, “how ignorant art thou in thy pride of wisdom!",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　骄傲 / 无知"
+    },
+    {
+     "t": "第 23 章 · 708 I broke from the",
+     "e": "I broke from the house angry and disturbed, and retired to meditate on some other mode of action.",
+     "loc": "第 23 章 · 708 · 先定位原文再独立生成",
+     "n": "作者因愤怒与不安离开住所，随即退避静思，意图寻找替代行动方案。此句明示情绪驱动行为，且“meditate on”暗示理性反思，但未说明所思内容或是否成功找到新方案。原文未解决：作者最终是否采纳新策略？静思结果如何？",
+     "role": "原文",
+     "match": "I broke from the house angry and disturbed, and retired to meditate on",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 710 I was hurried aw",
+     "e": "MY PRESENT SITUATION WAS one in which all voluntary thought was swallowed up and lost. I was hurried away by fury; revenge alone endowed me with strength and composure; it moulded my feelings, and allowed me to be calculating and calm, at periods when otherwise delirium or death would have been my portion.",
+     "loc": "第 24 章 · 710 · 先定位原文再独立生成",
+     "n": "该句描述主角被愤怒驱使，唯有复仇赋予其力量与镇定。此处“hurried away by fury”表明情绪失控的被动状态，而“revenge alone endowed me with strength and”则强调复仇是唯一能稳定其精神的机制。二者构成因果：愤怒使人失控，复仇则提供控制力。未解决的问题：为何复仇能产生这种心理效应？原文未解释其生理或心理机制。",
+     "role": "原文",
+     "match": "I was hurried away by fury; revenge alone endowed me with strength and",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 711 My first resolut",
+     "e": "My first resolution was to quit Geneva for ever; my country, which, when I was happy and beloved, was dear to me, now, in my adversity, became hateful. I provided myself with a sum of money, together with a few jewels which had belonged to my mother, and departed.",
+     "loc": "第 24 章 · 711 · 先定位原文再独立生成",
+     "n": "作者首度决意永远离开日内瓦，因身处逆境，故对祖国由爱转恨。此“which”引导的定语从句明确说明“国家”在顺境时令人眷恋，而今却令人厌恶，凸显情感转折。该句与后文“我携款与母遗珠宝离境”形成因果：情绪驱动行动。未解问题：作者为何在“幸福受爱”时爱国家，而“逆境”即刻引发恨意？此因果是否必然？",
+     "role": "原文",
+     "match": "My first resolution was to quit Geneva for ever; my country, which, wh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　国家 / 我携款与母遗珠宝离境 / 幸福受爱 / 逆境"
+    },
+    {
+     "t": "第 24 章 · 712 How I have lived",
+     "e": "And now my wanderings began, which are to cease but with life. I have traversed a vast portion of the earth, and have endured all the hardships which travellers, in deserts and barbarous countries, are wont to meet. How I have lived I hardly know; many times have I stretched my failing limbs upon the sandy plain and prayed for death. But revenge kept me alive; I dared not die and leave my adversary in being.",
+     "loc": "第 24 章 · 712 · 先定位原文再独立生成",
+     "n": "作者坦言自己生存状态模糊，多次因身体衰弱躺卧沙地，濒临死亡。此句与前文“穿越广袤土地、承受旅人之苦”形成对照，凸显其生存之艰难。后文“复仇”解释其坚持之动机，属明示因果。但原文未说明“复仇”对象是谁，亦未交代其如何具体维持生命，此为未解之点。",
+     "role": "原文",
+     "match": "How I have lived I hardly know; many times have I stretched my failing",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　穿越广袤土地、承受旅人之苦 / 复仇 / 复仇"
+    },
+    {
+     "t": "第 24 章 · 713 When I quitted G",
+     "e": "When I quitted Geneva my first labour was to gain some clue by which I might trace the steps of my fiendish enemy. But my plan was unsettled; and I wandered many hours round the confines of the town, uncertain what path I should pursue. As night approached, I found myself at the entrance of the cemetery where William, Elizabeth, and my father reposed. I entered it and approached the tomb which marked their graves. Everything was silent, except the leaves of the trees, which were gently agitated by the wind; the night was nearly dark; and the scene would have been solemn and affecting even to an uninterested observer. The spirits of the departed seemed to flit around and to cast a shadow, which was felt but not seen, around the head of the mourner.",
+     "loc": "第 24 章 · 713 · 先定位原文再独立生成",
+     "n": "作者离开日内瓦后首要任务是寻找线索以追踪敌人的行踪，这表明他已明确意识到敌人存在且需被追查。此短语确立了后续行动的动机与目标，与后文“我徘徊不定”形成张力——目标明确但路径未定。夜幕降临后他直奔墓园，暗示他选择从死者相关线索入手，但未说明为何选此地。原文未解释他如何判断敌人与死者有关，亦未交代线索来源。",
+     "role": "原文",
+     "match": "When I quitted Geneva my first labour was to gain some clue by which I",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我徘徊不定"
+    },
+    {
+     "t": "第 24 章 · 714 They were dead, ",
+     "e": "The deep grief which this scene had at first excited quickly gave way to rage and despair. They were dead, and I lived; their murderer also lived, and to destroy him I must drag out my weary existence. I knelt on the grass and kissed the earth, and with quivering lips exclaimed, “By the sacred earth on which I kneel, by the shades that wander near me, by the deep and eternal grief that I feel, I swear; and by thee, O Night, and the spirits that preside over thee, to pursue the daemon who caused this misery until he or I shall perish in mortal conflict. For this purpose I will preserve my life: to execute this dear revenge will I again behold the sun and tread the green herbage of earth, which otherwise should vanish from my eyes for ever. And I call on you, spirits of the dead; and on you, wandering ministers of vengeance, to aid and conduct me in my work. Let the cursed and hellish monster drink deep of agony; let him feel the despair that now torments me.”",
+     "loc": "第 24 章 · 714 · 先定位原文再独立生成",
+     "n": "该短语揭示主角在目睹亲人死亡后，面对自身与凶手皆存活的现实，产生强烈复仇动机。他将生命视为复仇工具，强调“必须活下来”以完成复仇。此句与后文“我将再次看见太阳”形成因果：生存目的即复仇。但原文未解释他为何确信凶手“也活着”，亦未说明他如何确认凶手身份或位置，这些细节未被展开。",
+     "role": "原文",
+     "match": "They were dead, and I lived; their murderer also lived, and to destroy",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　必须活下来 / 我将再次看见太阳 / 也活着"
+    },
+    {
+     "t": "第 24 章 · 715 I had begun my a",
+     "e": "I had begun my abjuration with solemnity and an awe which almost assured me that the shades of my murdered friends heard and approved my devotion; but the furies possessed me as I concluded, and rage choked my utterance.",
+     "loc": "第 24 章 · 715 · 先定位原文再独立生成",
+     "n": "作者起初以庄重与敬畏开始宣誓，暗示他深信亡友的幽灵会感知并认可他的虔诚。这种情绪与后文“furies possessed me”形成鲜明对比，表明其心理状态由虔诚转向狂怒。此处“solemnity and an awe”是明示的外在表现，与“heard and approved”构成因果逻辑。但原文未解释为何他“几乎确信”亡灵会回应，这种信念的来源未被说明。",
+     "role": "原文",
+     "match": "I had begun my abjuration with solemnity and an awe which almost assur",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　几乎确信"
+    },
+    {
+     "t": "第 24 章 · 716 I was answered t",
+     "e": "I was answered through the stillness of night by a loud and fiendish laugh. It rung on my ears long and heavily; the mountains re-echoed it, and I felt as if all hell surrounded me with mockery and laughter. Surely in that moment I should have been possessed by frenzy, and have destroyed my miserable existence, but that my vow was heard and that I was reserved for vengeance. The laughter died away; when a well-known and abhorred voice, apparently close to my ear, addressed me in an audible whisper—“I am satisfied: miserable wretch! you have determined to live, and I am satisfied.”",
+     "loc": "第 24 章 · 716 · 先定位原文再独立生成",
+     "n": "夜的寂静中，一声刺耳而恶魔般的笑声回应了我，这笑声沉重而持久，回荡于山间，令我仿佛被地狱的嘲讽与狂笑包围。此短语点明恐怖氛围的突变——原本宁静的夜晚被恶意打破，笑声成为超自然力量的具象化。它与后文“我本应疯狂”形成对比，暗示主角未崩溃源于誓言。未解问题：为何笑声“通过寂静”传来？是否暗示声音非自然产生？",
+     "role": "原文",
+     "match": "I was answered through the stillness of night by a loud and fiendish l",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我本应疯狂 / 通过寂静"
+    },
+    {
+     "t": "第 24 章 · 717 Suddenly the bro",
+     "e": "I darted towards the spot from which the sound proceeded; but the devil eluded my grasp. Suddenly the broad disk of the moon arose and shone full upon his ghasdy and distorted shape as he fled with more than mortal speed.",
+     "loc": "第 24 章 · 717 · 先定位原文再独立生成",
+     "n": "月盘骤然升起，直射其扭曲身形，强化了恶魔逃逸时的诡异与超自然感。此句通过月光的“full upon”强调视觉冲击，与“ghasdy”（畸形）形成感官联动，凸显其非人特质。但月升时机如何精准对应恶魔逃逸？原文未说明月相或时间逻辑，仅明示视觉效果，未解释为何月光在此刻恰好揭露其形态。",
+     "role": "原文",
+     "match": "Suddenly the broad disk of the moon arose and shone full upon his ghas",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 718 The blue Mediter",
+     "e": "I pursued him; and for many months this has been my task. Guided by a slight clue I followed the windings of the Rhone, but vainly. The blue Mediterranean appeared; and, by a strange chance, I saw the fiend enter by night and hide himself in a vessel bound for the Black Sea. I took my passage in the same ship; but he escaped, I know not how.",
+     "loc": "第 24 章 · 718 · 先定位原文再独立生成",
+     "n": "地中海的湛蓝景象出现时，我偶然目睹了那个恶魔夜间登船，藏身驶向黑海的船只。这一“奇怪的巧合”使我的追踪有了转机，我随即登上了同一艘船，却未能阻止他逃脱。此处“奇怪的巧合”是明示的转折点，连接了地理线索与行动契机。但原文未解释为何“我”能如此精准地目睹其登船，也未说明“他”如何在船上逃脱。",
+     "role": "原文",
+     "match": "The blue Mediterranean appeared; and, by a strange chance, I saw the f",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　奇怪的巧合 / 奇怪的巧合"
+    },
+    {
+     "t": "第 24 章 · 719 Often, when all ",
+     "e": "Amidst the wilds of Tartary and Russia, although he still evaded me, I have ever followed in his track. Sometimes the peasants, scared by this horrid apparition, informed me of his path; sometimes he himself, who feared that if I lost all trace of him I should despair and die, left some mark to guide me. The snows descended on my head, and I saw the print of his huge step on the white plain. To you first entering on life, to whom care is new and agony unknown, how can you understand what I have felt and still feel? Cold, want, and fatigue were the least pains which I was destined to endure; I was cursed by some devil, and carried about with me my eternal hell; yet still a spirit of good followed and directed my steps; and, when I most murmured, would suddenly extricate me from seemingly insurmountable difficulties. Sometimes, when nature, overcome by hunger, sunk under the exhaustion, a repast was prepared for me in the desert that restored and inspirited me. The fare was, indeed, coarse, such as the peasants of the country ate; but I will not doubt that it was set there by the spirits that I had invoked to aid me. Often, when all was dry, the heavens cloudless, and I was parched by thirst, a slight cloud would bedim the sky, shed the few drops that revived me, and vanish.",
+     "loc": "第 24 章 · 719 · 先定位原文再独立生成",
+     "n": "该句描述主角在极度缺水、天空无云的荒漠中，突然有微云遮天，滴下几滴水珠解渴，随后云消。此现象与前文“雪中足迹”“食物出现”并列，构成“自然奇迹”序列，暗示某种超自然力量在暗中干预。明示为环境极端与意外降水的因果关系，但未解释为何仅在主角濒临绝境时才出现，也未说明是否每次皆如此，或是否与“善灵”有关。原文未解决：这些“恩赐”是否具有规律性？是否仅限于主角？",
+     "role": "原文",
+     "match": "Often, when all was dry, the heavens cloudless, and I was parched by t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　雪中足迹 / 食物出现 / 自然奇迹 / 善灵 / 恩赐"
+    },
+    {
+     "t": "第 24 章 · 720 I followed, when",
+     "e": "I followed, when I could, the courses of the rivers; but the daemon generally avoided these, as it was here that the population of the country chiefly collected. In other places human beings were seldom seen; and I generally subsisted on the wild animals that crossed my path. I had money with me, and gained the friendship of the villagers by distributing it; or I brought with me some food that I had killed, which, after taking a small part, I always presented to those who had provided me with fire and utensils for cooking.",
+     "loc": "第 24 章 · 720 · 先定位原文再独立生成",
+     "n": "作者跟随河流前行，但“daemon”（此处指代某种神秘存在或自身）常避开河流，因人类聚居于此。此行为体现其规避人群的倾向，与作者依赖河流作为移动路径形成对比。作者通过分发金钱或猎物换取村民支持，暗示其生存策略依赖人际互动。未解问题：为何“daemon”回避人类聚居区？是否因恐惧或本能？",
+     "role": "原文",
+     "match": "I followed, when I could, the courses of the rivers; but the daemon ge",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

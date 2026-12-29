@@ -1,0 +1,52 @@
+{
+ "id": 1314,
+ "text": "Captain Nemo was awaiting me.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "4",
+   29
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "awaiting",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ]
+ ],
+ "center": [
+  0,
+  29
+ ],
+ "quote": "Captain Nemo was awaiting me.",
+ "contrast": "",
+ "previous": 0.6571643948554993,
+ "link": 520,
+ "similarity": 0.8638,
+ "note": "邻段对照。跨章 520，共词 nemo。",
+ "ask": "结合「awaiting」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示尼莫船长正在等待说话者，暗示其主动安排或预知对方到来。动词“awaiting”表明等待是主动且有目的的，非被动状态。此句与前文“我登船”形成因果衔接，说明尼莫船长已提前准备迎接。但原文未说明尼莫为何等待，也未交代其情绪或动机，这一动机问题尚未解决。",
+ "anchor": "Captain Nemo was awaiting me.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 114,
+  "total_tokens": 204,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我登船"
+ ]
+}

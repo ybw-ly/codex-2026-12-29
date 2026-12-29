@@ -1,0 +1,66 @@
+{
+ "id": 821,
+ "text": "That day being Christmas Day, Ned Land seemed to regret sorely the non-celebration of “Christmas,” the family fête of which Protestants are so fond. I had not seen Captain Nemo for a week when, on the morning of the 27th, he came into the large drawing-room, always seeming as if he had seen you five minutes before. I was busily tracing the route of the Nautilus on the planisphere. The captain came up to me, put his finger on one spot on the chart, and said this single word:",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "14",
+   478
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "christmas",
+  "seen",
+  "seeming",
+  "finger"
+ ],
+ "spans": [
+  [
+   0,
+   148
+  ],
+  [
+   148,
+   316
+  ],
+  [
+   316,
+   383
+  ],
+  [
+   383,
+   478
+  ]
+ ],
+ "center": [
+  316,
+  383
+ ],
+ "quote": " I was busily tracing the route of the Nautilus on the planisphere.",
+ "contrast": " I had not seen Captain Nemo for a week when, on the morning of the 27th, he came into the large drawing-room, always seeming as if he had seen you five minutes before.",
+ "previous": 0.5594151020050049,
+ "link": 1942,
+ "similarity": 0.7796,
+ "note": "邻段对照，线索「if」。跨章 1942，共词 land, nemo, nautilus。",
+ "ask": "结合「christmas」，行动改变了谁的处境？",
+ "interpretation": "作者描述主角正专注在海图上追踪“鹦鹉螺号”的航行轨迹，暗示其对船只行进的持续关注。此行为与尼摩船长随后精准指向地图某点形成呼应，暗示船长可能正通过该轨迹传达重要信息。该句明示主角的专注状态，但未说明其为何如此专注，亦未解释尼摩船长为何在此时介入，此为原文未解答之点。",
+ "anchor": "I was busily tracing the route of the Nautilus on the planisphere.",
+ "offset": 317,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 231,
+  "total_tokens": 326,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

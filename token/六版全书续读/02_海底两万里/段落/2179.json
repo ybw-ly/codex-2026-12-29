@@ -1,0 +1,49 @@
+{
+ "id": 2179,
+ "text": "“Yes, Ned.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "10",
+   11
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   11
+  ]
+ ],
+ "center": [
+  0,
+  11
+ ],
+ "quote": "“Yes, Ned.”",
+ "contrast": "",
+ "previous": 0.5230849385261536,
+ "link": 948,
+ "similarity": 0.8289,
+ "note": "邻段对照。跨章 948，向量相近，未命中共词。",
+ "ask": "结合「“Yes, Ned.”」，答复改变了先前哪项要求？",
+ "interpretation": "“是的，奈德。”这句简短回应表明说话者对奈德的提议或指令表示认同，语气中性但略带顺从。它在对话中起到确认作用，暗示此前有某种请求或陈述，而当前回应维持了角色间权力或服从关系。未说明为何回应如此简短，也未解释奈德是否期待更复杂的回应，这使角色动机和对话张力尚不明确。",
+ "anchor": "“Yes, Ned.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 108,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "是的，奈德。"
+ ]
+}

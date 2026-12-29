@@ -1,0 +1,58 @@
+{
+ "id": 494,
+ "text": "“I swear,” he cried, “by the sun, and by the blue sky of Heaven, and by the fire of love that burns my heart, that if you grant my prayer, while they exist you shall never behold me again. Depart to your home, and commence your labours: I shall watch their progress with unutterable anxiety; and fear not but that when you are ready I shall appear.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "18",
+   349
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "grant",
+  "ready",
+  "burns",
+  "prayer"
+ ],
+ "spans": [
+  [
+   0,
+   188
+  ],
+  [
+   188,
+   349
+  ]
+ ],
+ "center": [
+  0,
+  188
+ ],
+ "quote": "“I swear,” he cried, “by the sun, and by the blue sky of Heaven, and by the fire of love that burns my heart, that if you grant my prayer, while they exist you shall never behold me again.",
+ "contrast": " Depart to your home, and commence your labours: I shall watch their progress with unutterable anxiety; and fear not but that when you are ready I shall appear.”",
+ "previous": 0.5730116963386536,
+ "link": 735,
+ "similarity": 0.7442,
+ "note": "邻段对照，线索「if」。跨章 735，共词 swear, appear, heart。",
+ "ask": "结合「grant」，答复改变了先前哪项要求？",
+ "interpretation": "他以太阳、天堂的蓝天和燃烧的心中之爱发誓，若对方应允其祈求，自己将永不复现。此誓语强化其承诺之严肃性，通过自然与情感意象构建神圣性，暗示其誓言不可违。但未说明为何选择这些具体象征，亦未解释“永不复现”是否包含死亡或隐退，原文未解答其真实意图与后果。",
+ "anchor": "“I swear,” he cried, “by the sun, and by the blue sky of Heaven, and b",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 203,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "永不复现"
+ ]
+}

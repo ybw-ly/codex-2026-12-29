@@ -1,0 +1,76 @@
+{
+ "id": 2374,
+ "text": "Then a sudden thought terrified me. Captain Nemo had left his room. He was in the saloon, which I must cross to fly. There I should meet him for the last time. He would see me, perhaps speak to me. A gesture of his might destroy me, a single word chain me on board.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "22",
+   265
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "terrified",
+  "destroy",
+  "chain",
+  "sudden"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ],
+  [
+   35,
+   67
+  ],
+  [
+   67,
+   116
+  ],
+  [
+   116,
+   159
+  ],
+  [
+   159,
+   197
+  ],
+  [
+   197,
+   265
+  ]
+ ],
+ "center": [
+  116,
+  159
+ ],
+ "quote": " There I should meet him for the last time.",
+ "contrast": " Captain Nemo had left his room.",
+ "previous": 0.5823808908462524,
+ "link": 2043,
+ "similarity": 0.8276,
+ "note": "邻段对照。跨章 2043，共词 left, saloon, thought, board。",
+ "ask": "结合「terrified」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示“我”即将在沙龙与尼莫船长相遇，且此会面将是最后一次。此语暗示“我”已无退路，必须穿越沙龙，而尼莫船长的在场构成致命风险。该句与前文“船长已离开房间”“我必须穿越沙龙”形成因果链，强化了“最后一次”的紧迫性。但原文未说明尼莫船长为何在此时出现，也未解释“我”为何明知危险仍选择穿越，此动机未被解答。",
+ "anchor": "There I should meet him for the last time.",
+ "offset": 117,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 175,
+  "total_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长已离开房间",
+  "我必须穿越沙龙",
+  "最后一次"
+ ]
+}

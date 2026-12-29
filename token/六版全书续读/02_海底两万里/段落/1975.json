@@ -1,0 +1,67 @@
+{
+ "id": 1975,
+ "text": "In this open sea, the Nautilus had taken its course direct to the pole, without leaving the fifty-second meridian. From 67° 30’ to 90°, twenty-two degrees and a half of latitude remained to travel; that is, about five hundred leagues. The Nautilus kept up a mean speed of twenty-six miles an hour—the speed of an express train. If that was kept up, in forty hours we should reach the pole.",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "40",
+   389
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "pole",
+  "kept",
+  "travel",
+  "speed"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   234
+  ],
+  [
+   234,
+   327
+  ],
+  [
+   327,
+   389
+  ]
+ ],
+ "center": [
+  0,
+  114
+ ],
+ "quote": "In this open sea, the Nautilus had taken its course direct to the pole, without leaving the fifty-second meridian.",
+ "contrast": " If that was kept up, in forty hours we should reach the pole.",
+ "previous": 0.32223260402679443,
+ "link": 1233,
+ "similarity": 0.8083,
+ "note": "与上段关联较弱，线索「If」。跨章 1233，共词 kept, speed, twenty, forty。",
+ "ask": "结合「pole」，行动改变了谁的处境？",
+ "interpretation": "在无垠海域中，鹦鹉螺号径直向北极航行，未偏离五十第二经线。此句明示其航向为直线，且严格沿固定经度推进，暗示其导航系统精准。与后文“从67°30′至90°”的纬度差及“平均时速二十六英里”形成工艺支撑：直线路径使距离计算简化，速度恒定则便于预估抵达时间。但未说明为何选择此特定经线，亦未解释如何规避冰山或洋流干扰，此为原文未解决之具体问题。",
+ "anchor": "In this open sea, the Nautilus had taken its course direct to the pole",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 130,
+  "prompt_tokens": 212,
+  "total_tokens": 342,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "从67°30′至90°",
+  "平均时速二十六英里"
+ ]
+}

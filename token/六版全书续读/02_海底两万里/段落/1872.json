@@ -1,0 +1,54 @@
+{
+ "id": 1872,
+ "text": "“Well, why should there be any more?”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "10",
+   37
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   37
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“Well, why should there be any more?”",
+ "contrast": "",
+ "previous": 0.3929238021373749,
+ "link": 713,
+ "similarity": 0.7041,
+ "note": "邻段对照，线索「why」。跨章 713，向量相近，未命中共词。",
+ "ask": "结合「“Well, why should th」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为反问式回应，暗示说话人认为“没有更多”的合理性已无需论证，暗含对前文假设的质疑或对数量扩张的否定。其“well”语气带轻描淡写，表明说话人对“更多”缺乏必要性或逻辑支撑。此句未明确说明“更多”指何，亦未解释为何“不应有更多”，仅通过语气与结构表达立场。未解决的问题：说话人所指“更多”具体为何物？其判断依据是否已明示？",
+ "anchor": "“Well, why should there be any more?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 119,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "没有更多",
+  "well",
+  "更多",
+  "更多",
+  "不应有更多",
+  "更多"
+ ]
+}

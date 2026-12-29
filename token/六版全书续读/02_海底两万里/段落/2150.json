@@ -1,0 +1,62 @@
+{
+ "id": 2150,
+ "text": "Ned Land did not speak, but he opened his jaws wide enough to frighten a shark. Our strength soon returned, and when I looked round me, I saw we were alone on the platform. The foreign seamen in the Nautilus were contented with the air that circulated in the interior; none of them had come to drink in the open air.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "5",
+   316
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "foreign",
+  "seamen",
+  "circulated",
+  "frighten"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   172
+  ],
+  [
+   172,
+   316
+  ]
+ ],
+ "center": [
+  172,
+  316
+ ],
+ "quote": " The foreign seamen in the Nautilus were contented with the air that circulated in the interior; none of them had come to drink in the open air.",
+ "contrast": "Ned Land did not speak, but he opened his jaws wide enough to frighten a shark.",
+ "previous": 0.5677920579910278,
+ "link": 2355,
+ "similarity": 0.8176,
+ "note": "邻段对照，线索「but」。跨章 2355，共词 strength, enough, returned, opened。",
+ "ask": "结合「foreign」，动机来自自述还是旁观推断？",
+ "interpretation": "这段文字描述了“鹦鹉螺号”上外国水手对舱内空气的满足状态，与主角一行人被迫到甲板呼吸新鲜空气形成对比。他们不需外出，暗示舱内空气虽非自然，但尚可接受。此细节强化了潜艇环境的封闭性与人工调节的合理性。但原文未解释这种空气系统如何运作，也未说明为何水手们不关心外部环境，这仍是未解之谜。",
+ "anchor": "The foreign seamen in the Nautilus were contented with the air that ci",
+ "offset": 173,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 189,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

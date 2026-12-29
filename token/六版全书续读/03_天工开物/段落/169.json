@@ -1,0 +1,49 @@
+{
+ "id": 169,
+ "text": "附：燕脂",
+ "chapter": "造紅花餅法",
+ "source": [
+  [
+   "OEBPS/6272271799654352539_25273-0-0.txt.html",
+   "id00169",
+   4
+  ]
+ ],
+ "heading": false,
+ "role": "史料事例",
+ "alternative": "限制条件",
+ "terms": [
+  "燕脂"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ]
+ ],
+ "center": [
+  0,
+  4
+ ],
+ "quote": "附：燕脂",
+ "contrast": "",
+ "previous": 0.4899600148200989,
+ "link": 455,
+ "similarity": 0.7211,
+ "note": "邻段对照。跨章 455，向量相近，未命中共词。",
+ "ask": "结合「燕脂」，记载来自亲历还是转述？",
+ "interpretation": "“附：燕脂”为文档附加项，指代后文将详述的“燕脂”相关内容，属目录或注释性质。其“附”字表明非正文，而是补充材料；“燕脂”为具体物名，可能指胭脂或相关染料。该短语未展开说明，仅提示读者后续内容。未解决的问题：燕脂具体指何种物质？其用途或来源是否在后文说明？",
+ "anchor": "附：燕脂",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 109,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

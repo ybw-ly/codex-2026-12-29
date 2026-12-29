@@ -1,0 +1,54 @@
+{
+ "id": 197,
+ "text": "“Ned Land,” asked the commander, “you have often heard the roaring of whales?”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "22",
+   78
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "roaring",
+  "whales",
+  "often",
+  "commander"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "“Ned Land,” asked the commander, “you have often heard the roaring of whales?”",
+ "contrast": "",
+ "previous": 0.6012389659881592,
+ "link": 1297,
+ "similarity": 0.7072,
+ "note": "邻段对照。跨章 1297，共词 land。",
+ "ask": "结合「roaring」，答复改变了先前哪项要求？",
+ "interpretation": "指挥官以“Ned Land”为对象提问，明确指向此人过往经验，暗示其熟悉鲸鱼叫声。此句通过直接引语构建对话场景，强化角色互动。提问内容“你常听鲸鱼吼叫”与后文可能的探险或捕鲸行动相关，但未说明为何此刻提及此细节。原文未解释指挥官为何在此刻引出该话题，亦未说明Ned Land是否回应或其态度如何。",
+ "anchor": "“Ned Land,” asked the commander, “you have often heard the roaring of ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 138,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你常听鲸鱼吼叫"
+ ]
+}

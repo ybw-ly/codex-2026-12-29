@@ -1,0 +1,75 @@
+{
+ "id": 1688,
+ "text": "“We agreed to wait for an opportunity,” continued Ned Land, “and the opportunity has arrived. This night we shall be but a few miles from the Spanish coast. It is cloudy. The wind blows freely. I have your word, M. Aronnax, and I rely upon you.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "12",
+   245
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "opportunity",
+  "cloudy",
+  "rely",
+  "agreed"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   156
+  ],
+  [
+   156,
+   170
+  ],
+  [
+   170,
+   193
+  ],
+  [
+   193,
+   214
+  ],
+  [
+   214,
+   245
+  ]
+ ],
+ "center": [
+  93,
+  156
+ ],
+ "quote": " This night we shall be but a few miles from the Spanish coast.",
+ "contrast": "“We agreed to wait for an opportunity,” continued Ned Land, “and the opportunity has arrived.",
+ "previous": 0.48261404037475586,
+ "link": 1582,
+ "similarity": 0.8023,
+ "note": "邻段对照，线索「but」。跨章 1582，共词 rely, word, land。",
+ "ask": "结合「opportunity」，行动改变了谁的处境？",
+ "interpretation": "这句话表明尼德·兰德判断当前时机成熟，他们即将抵达西班牙海岸，距离极近。结合前文“等待机会”与后文“风势有利、天色阴沉”，说明他选择在夜间行动，利用自然条件隐蔽接近目标。但原文未明确说明他们为何选择此时登陆，也未交代登陆后具体计划或潜在风险，这一决策动机尚不清晰。",
+ "anchor": "This night we shall be but a few miles from the Spanish coast.",
+ "offset": 94,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 173,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "等待机会",
+  "风势有利、天色阴沉"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": 1237,
+ "text": "It was a shoal of argonauts traveling along on the surface of the ocean. We could count several hundreds. They belonged to the tubercle kind which are peculiar to the Indian seas.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "20",
+   179
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "traveling",
+  "argonauts",
+  "count",
+  "shoal"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   105
+  ],
+  [
+   105,
+   179
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "It was a shoal of argonauts traveling along on the surface of the ocean.",
+ "contrast": " They belonged to the tubercle kind which are peculiar to the Indian seas.",
+ "previous": 0.44350630044937134,
+ "link": 2241,
+ "similarity": 0.7642,
+ "note": "邻段对照。跨章 2241，共词 argonauts, peculiar, several, ocean。",
+ "ask": "结合「traveling」，行动改变了谁的处境？",
+ "interpretation": "该句明示一群“argonauts”（乌贼类生物）正于海面游动，数量达数百只，属“tubercle kind”（具疣状特征的种类），特有于印度洋海域。短语“traveling along on the surface”强调其浮游于表层的动态行为，与后文“belonged to...Indian seas”形成地理与生态关联。未解问题：为何该物种仅分布于印度洋？是否因洋流或温度限制？",
+ "anchor": "It was a shoal of argonauts traveling along on the surface of the ocea",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 158,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "belonged to...Indian seas"
+ ]
+}

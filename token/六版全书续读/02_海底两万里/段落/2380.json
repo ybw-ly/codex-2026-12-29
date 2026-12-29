@@ -1,0 +1,58 @@
+{
+ "id": 2380,
+ "text": "“Almighty God! Enough! Enough!”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "28",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "enough",
+  "almighty"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   22
+  ],
+  [
+   22,
+   31
+  ]
+ ],
+ "center": [
+  22,
+  31
+ ],
+ "quote": " Enough!”",
+ "contrast": "“Almighty God!",
+ "previous": 0.4206857681274414,
+ "link": 290,
+ "similarity": 0.7804,
+ "note": "邻段对照。跨章 290，向量相近，未命中共词。",
+ "ask": "结合「enough」，转变之前的必要条件是什么？",
+ "interpretation": "“Enough!”是情绪爆发的临界点，表明说话者已承受极限，试图以断言式呼喊终止当前情境。该短语重复两次，强化其不可逆的决断力，暗示此前积累的愤怒或压迫已达到顶点。其与“Almighty God!”并置，显示求助或控诉的宗教色彩，但“Enough!”本身更强调行动上的终结诉求。未解决的问题：为何仅用“Enough!”而非更具体的诉求？是否隐含对权威的无声反抗？",
+ "anchor": "Enough!”",
+ "offset": 23,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 112,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

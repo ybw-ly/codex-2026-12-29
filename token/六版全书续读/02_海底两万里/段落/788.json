@@ -1,0 +1,56 @@
+{
+ "id": 788,
+ "text": "“M. Aronnax,” he asked, “do you know the depth of the ocean?”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "13",
+   61
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "depth",
+  "aronnax",
+  "asked",
+  "know"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   61
+  ]
+ ],
+ "center": [
+  3,
+  61
+ ],
+ "quote": " Aronnax,” he asked, “do you know the depth of the ocean?”",
+ "contrast": "“M.",
+ "previous": 0.5035940408706665,
+ "link": 1163,
+ "similarity": 0.7926,
+ "note": "邻段对照。跨章 1163，共词 aronnax。",
+ "ask": "结合「depth」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是尼摩船长对阿龙纳斯的直接提问，意在测试或引发对方对海洋深度的认知。此问句结构简洁，语气中带试探性，暗示尼摩船长可能掌握某种超越常规的知识。其与后文关于海洋探索的叙述形成铺垫，但未明确说明尼摩船长为何如此关注这一数据，也未交代阿龙纳斯是否知晓真实深度，这使动机与数据来源成为未解之谜。",
+ "anchor": "Aronnax,” he asked, “do you know the depth of the ocean?”",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 139,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

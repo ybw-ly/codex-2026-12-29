@@ -1,0 +1,102 @@
+{
+ "id": 1993,
+ "text": "About half a mile further on, the soil was riddled with ruff’s nests, a sort of laying ground, out of which many birds were issuing. Captain Nemo had some hundreds hunted. They uttered a cry like the braying of an ass, were about the size of a goose, slate color on the body, white beneath, with a yellow line round their throats; they allowed themselves to be killed with a stone, never trying to escape. But the fog did not lift, and at eleven the sun had not yet shown itself. Its absence made me uneasy. Without it no observations were possible. How then could we decide whether we had reached the pole? When I rejoined Captain Nemo, I found him leaning on a piece of rock, silently watching the sky. He seemed impatient and vexed. But what was to be done? This rash and powerful man could not command the sun as he did the sea. Noon arrived without the orb of day showing itself for an instant. We could not even tell its position behind the curtain of fog; and soon the fog turned to snow.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "16",
+   995
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "riddled",
+  "nests",
+  "braying",
+  "throats"
+ ],
+ "spans": [
+  [
+   0,
+   132
+  ],
+  [
+   132,
+   171
+  ],
+  [
+   171,
+   405
+  ],
+  [
+   405,
+   479
+  ],
+  [
+   479,
+   507
+  ],
+  [
+   507,
+   549
+  ],
+  [
+   549,
+   607
+  ],
+  [
+   607,
+   704
+  ],
+  [
+   704,
+   735
+  ],
+  [
+   735,
+   760
+  ],
+  [
+   760,
+   832
+  ],
+  [
+   832,
+   899
+  ],
+  [
+   899,
+   995
+  ]
+ ],
+ "center": [
+  899,
+  995
+ ],
+ "quote": " We could not even tell its position behind the curtain of fog; and soon the fog turned to snow.",
+ "contrast": " But the fog did not lift, and at eleven the sun had not yet shown itself.",
+ "previous": 0.47487762570381165,
+ "link": 2033,
+ "similarity": 0.8615,
+ "note": "邻段对照，线索「But」。跨章 2033，共词 showing, birds, beneath, body。",
+ "ask": "结合「riddled」，观察者看不到什么？",
+ "interpretation": "雾幕遮蔽下，众人无法确定太阳方位，连正午时刻也无日光显现，观测彻底失效。此句承接前文“雾未散、日未出”的困境，强调视觉与测量手段的瘫痪。队长虽能操控海洋，却无力驱散雾气，凸显自然力量的不可控。未解问题：雾为何突然转为雪？是否预示极地气候突变？原文未说明气象转变机制。",
+ "anchor": "We could not even tell its position behind the curtain of fog; and soo",
+ "offset": 900,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 338,
+  "total_tokens": 437,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "雾未散、日未出"
+ ]
+}

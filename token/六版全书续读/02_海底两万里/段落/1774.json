@@ -1,0 +1,86 @@
+{
+ "id": 1774,
+ "text": "As we advanced, I heard a kind of pattering above my head. The noise redoubling, sometimes producing a continual shower, I soon understood the cause. It was rain falling violently, and crisping the surface of the waves. Instinctively the thought flashed across my mind that I should be wet through! By the water! In the midst of the water! I could not help laughing at the odd idea. But indeed, in the thick diving-dress, the liquid element is no longer felt, and one only seems to be in an atmosphere somewhat denser than the terrestrial atmosphere. Nothing more.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "32",
+   564
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "atmosphere",
+  "falling",
+  "flashed",
+  "denser"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   149
+  ],
+  [
+   149,
+   219
+  ],
+  [
+   219,
+   298
+  ],
+  [
+   298,
+   312
+  ],
+  [
+   312,
+   339
+  ],
+  [
+   339,
+   382
+  ],
+  [
+   382,
+   550
+  ],
+  [
+   550,
+   564
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "As we advanced, I heard a kind of pattering above my head.",
+ "contrast": " But indeed, in the thick diving-dress, the liquid element is no longer felt, and one only seems to be in an atmosphere somewhat denser than the terrestrial atmosphere.",
+ "previous": 0.716038167476654,
+ "link": 2278,
+ "similarity": 0.8001,
+ "note": "延续上段，线索「But」。跨章 2278，共词 atmosphere, shower, rain, violently。",
+ "ask": "结合「atmosphere」，观察者看不到什么？",
+ "interpretation": "随着前行，头顶传来类似细碎敲击声，此声随距离拉近而增强，最终化为持续雨点。作者由此推断是暴雨击打水面，激起波纹。该短语为段落起始，以听觉现象引出后续认知，暗示环境异常（水下却闻雨声），为后文“不觉湿身”埋下反差伏笔。未解问题：为何雨声在水下仍可清晰听见？是否因水体密度或声波传播特性所致？",
+ "anchor": "As we advanced, I heard a kind of pattering above my head.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 238,
+  "total_tokens": 353,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不觉湿身"
+ ]
+}

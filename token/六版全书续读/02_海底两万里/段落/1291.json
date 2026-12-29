@@ -1,0 +1,52 @@
+{
+ "id": 1291,
+ "text": "“Certainly not,” said Conseil; “but will you tell us now by what means they extract these pearls?”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "42",
+   98
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "extract",
+  "pearls",
+  "tell",
+  "means"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ]
+ ],
+ "center": [
+  0,
+  98
+ ],
+ "quote": "“Certainly not,” said Conseil; “but will you tell us now by what means they extract these pearls?”",
+ "contrast": "",
+ "previous": 0.49116620421409607,
+ "link": 801,
+ "similarity": 0.7274,
+ "note": "邻段对照，线索「but」。跨章 801，共词 conseil。",
+ "ask": "结合「extract」，答复改变了先前哪项要求？",
+ "interpretation": "Conseil明确拒绝前一问题，转而追问珍珠的提取方式，体现其逻辑推进与求知欲。此句承接前文否定，以转折“but”引出新质询，凸显对话中认知缺口的填补意图。其“by what means”强调方法论层面，暗示技术细节尚未被揭示。原文未解答该方法是否涉及人工或自然过程，亦未说明工具或生物机制，留下技术实现路径的悬而未决。",
+ "anchor": "“Certainly not,” said Conseil; “but will you tell us now by what means",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 142,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

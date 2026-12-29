@@ -1,0 +1,66 @@
+{
+ "id": 628,
+ "text": "At this point indicated on the planisphere one of these currents was rolling, the Kuro-Scivo of the Japanese, the Black River, which, leaving the Gulf of Bengal where it is warmed by the perpendicular rays of a tropical sun, crosses the Straits of Malacca along the coast of Asia, turns into the North Pacific to the Aleutian Islands, carrying with it trunks of camphor-trees and other indigenous productions, and edging the waves of the ocean with the pure indigo of its warm water. It was this current that the Nautilus was to follow. I followed it with my eye; saw it lose itself in the vastness of the Pacific, and felt myself drawn with it, when Ned Land and Conseil appeared at the door of the saloon.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "20",
+   707
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "pacific",
+  "bengal",
+  "indigo",
+  "warmed"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   483
+  ],
+  [
+   483,
+   536
+  ],
+  [
+   536,
+   707
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "At this point indicated on the planisphere one of these currents was rolling, the Kuro-Scivo of the Japanese, the Black River, which, leaving the Gulf of Bengal where it is warmed by the perpendicular rays of a tropical sun, crosses the Straits ",
+ "contrast": " I followed it with my eye; saw it lose itself in the vastness of the Pacific, and felt myself drawn with it, when Ned Land and Conseil appeared at the door of the saloon.",
+ "previous": 0.7308523058891296,
+ "link": 2240,
+ "similarity": 0.7981,
+ "note": "延续上段。跨章 2240，共词 river, current, gulf, waves。",
+ "ask": "结合「pacific」，转变之前的必要条件是什么？",
+ "interpretation": "在星图所示位置，一股洋流正流动，即日本黑潮，它从孟加拉湾出发，经马六甲海峡沿亚洲海岸北上，最终抵达阿留申群岛，携带樟树等物并染上暖水的靛蓝。此流即鹦鹉螺号将追随之流，我目送其融入太平洋，感自身随之漂移。问题：文中未说明为何该洋流在星图上被“标示”，其坐标依据何在？",
+ "anchor": "At this point indicated on the planisphere one of these currents was r",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 276,
+  "total_tokens": 383,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "标示"
+ ]
+}

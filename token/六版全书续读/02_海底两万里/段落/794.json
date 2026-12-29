@@ -1,0 +1,62 @@
+{
+ "id": 794,
+ "text": "During the days and weeks that passed, Captain Nemo was very sparing of his visits. I seldom saw him. The lieutenant pricked the ship’s course regularly on the chart, so I could always tell exactly the route of the Nautilus.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "19",
+   224
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "pricked",
+  "seldom",
+  "weeks",
+  "regularly"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ],
+  [
+   83,
+   101
+  ],
+  [
+   101,
+   224
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "During the days and weeks that passed, Captain Nemo was very sparing of his visits.",
+ "contrast": " The lieutenant pricked the ship’s course regularly on the chart, so I could always tell exactly the route of the Nautilus.",
+ "previous": 0.6535028219223022,
+ "link": 1852,
+ "similarity": 0.7625,
+ "note": "邻段对照。跨章 1852，共词 regularly, lieutenant, days, during。",
+ "ask": "结合「pricked」，行动改变了谁的处境？",
+ "interpretation": "在数日数周内，尼莫船长极少现身，我几乎见不到他。但副官定期在海图上标定航向，使我始终清楚“鹦鹉螺号”的行进路线。此处“very sparing of his visits”表明船长刻意减少与外界接触，而副官的例行操作则构成唯一稳定的信息源。未解问题：为何船长如此回避，是否与外部威胁或内部决策有关？",
+ "anchor": "During the days and weeks that passed, Captain Nemo was very sparing o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 164,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

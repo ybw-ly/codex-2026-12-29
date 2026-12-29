@@ -1,0 +1,73 @@
+{
+  "format": "decomp-review-1",
+  "projectId": "study7-0-0-d7f2e9b1df2dc2e9e7689d48",
+  "domain": "绘画",
+  "title": "绘画 · 维修工位",
+  "version": 0,
+  "summary": "",
+  "reviews": [
+    {
+      "unitId": "u1",
+      "checkId": "c1",
+      "text": "门下沿比柜脚高。盖住小物后，房间深度仍读得出来。",
+      "status": "有限支持",
+      "note": "先只看墙地门，门框的浅灰和地面的中灰能拉开前后。"
+    },
+    {
+      "unitId": "u2",
+      "checkId": "c1",
+      "text": "四条腿中后腿短，前腿长。凳面应压住柜底边，箱盖应高过抽屉。",
+      "status": "待核对",
+      "note": ""
+    },
+    {
+      "unitId": "u3",
+      "checkId": "c1",
+      "text": "眯眼只剩右门、柜面和地上亮斑。最暗处集中在两边和柜下。",
+      "status": "待核对",
+      "note": ""
+    },
+    {
+      "unitId": "u4",
+      "checkId": "c1",
+      "text": "转灰度后仍有之前的明暗层级。红色没有铺到相邻柜面。",
+      "status": "待核对",
+      "note": ""
+    },
+    {
+      "unitId": "u5",
+      "checkId": "c1",
+      "text": "凳面右亮左暗，光斑被腿打断。柜脚下细暗缝不能被亮面吃掉。",
+      "status": "待核对",
+      "note": ""
+    },
+    {
+      "unitId": "u6",
+      "checkId": "c1",
+      "text": "只开这一层，新增的亮边集中在受光侧，不沿所有物体描一圈。",
+      "status": "待核对",
+      "note": ""
+    },
+    {
+      "unitId": "u7",
+      "checkId": "c1",
+      "text": "缩到四分之一，仍能分出亮红工具箱、哑光纸盒和右架的瓶子。",
+      "status": "待核对",
+      "note": ""
+    },
+    {
+      "unitId": "u8",
+      "checkId": "c1",
+      "text": "遮掉纹理仍看得出体积；恢复后远墙不能比箱盖更抢眼。",
+      "status": "待核对",
+      "note": ""
+    },
+    {
+      "unitId": "u9",
+      "checkId": "c1",
+      "text": "缩小后红箱仍是暖色焦点，门外树叶看不清每一片，凳子的腿没有消失。",
+      "status": "待核对",
+      "note": ""
+    }
+  ]
+}

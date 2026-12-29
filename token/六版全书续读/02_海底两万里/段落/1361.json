@@ -1,0 +1,54 @@
+{
+ "id": 1361,
+ "text": "We all three followed in a few seconds, saved by a miracle, and reached the fisherman’s boat.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "51",
+   93
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "miracle",
+  "saved",
+  "seconds",
+  "fisherman"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "We all three followed in a few seconds, saved by a miracle, and reached the fisherman’s boat.",
+ "contrast": "",
+ "previous": 0.5050968527793884,
+ "link": 2400,
+ "similarity": 0.6829,
+ "note": "邻段对照。跨章 2400，共词 fisherman, boat。",
+ "ask": "结合「miracle」，行动改变了谁的处境？",
+ "interpretation": "三人迅速跟进，靠奇迹脱险，抵达渔夫的船。此句强调“奇迹”是脱险的关键，暗示此前有险情，而“in a few seconds”凸显行动之快。动词“reached”与“saved by a miracle”构成因果：奇迹使他们得以及时抵达。未解问题：奇迹如何发生？是否有人预警或环境突变？",
+ "anchor": "We all three followed in a few seconds, saved by a miracle, and reache",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 139,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "奇迹"
+ ]
+}

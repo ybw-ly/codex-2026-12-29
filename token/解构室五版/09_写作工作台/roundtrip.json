@@ -1,0 +1,21 @@
+{
+  "domain": "09_写作工作台",
+  "project": "p3def3c1d9035444e",
+  "node": "n1bf4b4208f114234",
+  "rev": 4,
+  "trial": "解构室 · 09_写作工作台",
+  "card": "item:2524f0f756476567aaf972c9e79aebda",
+  "asset": "made:0cf2741728133d3cf6782b7ebc27427a",
+  "sha": "f83e77acfe0ae386860a79550e7271f72d5a58d4b35fc82c232e4373d929d75b",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

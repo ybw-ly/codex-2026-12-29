@@ -1,0 +1,54 @@
+{
+ "id": 1029,
+ "text": "During low water the natives roamed about near the Nautilus, but were not troublesome; I heard them frequently repeat the word “Assai,” and by their gestures I understood that they invited me to go on land, an invitation that I declined.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "31",
+   237
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "roamed",
+  "troublesome",
+  "gestures",
+  "frequently"
+ ],
+ "spans": [
+  [
+   0,
+   237
+  ]
+ ],
+ "center": [
+  0,
+  237
+ ],
+ "quote": "During low water the natives roamed about near the Nautilus, but were not troublesome; I heard them frequently repeat the word “Assai,” and by their gestures I understood that they invited me to go on land, an invitation that I declined.",
+ "contrast": "",
+ "previous": 0.527525782585144,
+ "link": 2172,
+ "similarity": 0.6667,
+ "note": "邻段对照，线索「but」。跨章 2172，共词 water, land, nautilus。",
+ "ask": "结合「roamed」，答复改变了先前哪项要求？",
+ "interpretation": "在低潮时，当地原住民在鹦鹉螺号附近游荡，但并未造成麻烦。此句明示了时间（低潮）、地点（鹦鹉螺号附近）与行为（游荡），暗示他们虽靠近但无敌意。后文提到他们重复“Assai”并以手势邀请登岸，但主角拒绝。此处“were not troublesome”与后文“邀请”形成对比，暗示原住民行为虽主动但无威胁。未解决的问题：为何低潮时原住民更频繁出现？是否与潮汐影响其活动范围有关？",
+ "anchor": "During low water the natives roamed about near the Nautilus, but were ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 128,
+  "prompt_tokens": 166,
+  "total_tokens": 294,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "邀请"
+ ]
+}

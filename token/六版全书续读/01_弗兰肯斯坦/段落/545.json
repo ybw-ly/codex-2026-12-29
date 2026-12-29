@@ -1,0 +1,71 @@
+{
+ "id": 545,
+ "text": "In this retreat I devoted the morning to labour; but in the evening, when the weather permitted, I walked on the stony beach of the sea, to listen to the waves as they roared and dashed at my feet. It was a monotonous yet ever-changing scene. I thought of Switzerland; it was far different from this desolate and appalling landscape. Its hills are covered with vines, and its cottages are scattered thickly in the plains. Its fair lakes reflect a blue and gentle sky; and, when troubled by the winds, their tumult is but as the play of a lively infant, when compared to the roarings of the giant ocean.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "21",
+   602
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "stony",
+  "dashed",
+  "monotonous",
+  "compared"
+ ],
+ "spans": [
+  [
+   0,
+   197
+  ],
+  [
+   197,
+   242
+  ],
+  [
+   242,
+   333
+  ],
+  [
+   333,
+   421
+  ],
+  [
+   421,
+   602
+  ]
+ ],
+ "center": [
+  0,
+  197
+ ],
+ "quote": "In this retreat I devoted the morning to labour; but in the evening, when the weather permitted, I walked on the stony beach of the sea, to listen to the waves as they roared and dashed at my feet.",
+ "contrast": " Its fair lakes reflect a blue and gentle sky; and, when troubled by the winds, their tumult is but as the play of a lively infant, when compared to the roarings of the giant ocean.",
+ "previous": 0.6179286241531372,
+ "link": 517,
+ "similarity": 0.8106,
+ "note": "邻段对照，线索「but」。跨章 517，共词 vines, lakes, switzerland, blue。",
+ "ask": "结合「stony」，观察者看不到什么？",
+ "interpretation": "作者在隐居地晨间从事劳作，傍晚则趁天气允许漫步海边礁石，聆听海浪冲击脚边的声响。此句通过“morning to labour”与“evening to walk”形成时间与行为的对比，暗示其生活节奏的双重性：劳作与自然沉思并存。海边场景的“monotonous yet ever-changing”与后文对瑞士田园的想象形成空间与情绪的对照，但作者未解释为何选择海边而非其他自然景观，也未说明“劳动”具体指什么，这些细节仍悬而未决。",
+ "anchor": "In this retreat I devoted the morning to labour; but in the evening, w",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 127,
+  "prompt_tokens": 250,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "evening to walk",
+  "劳动"
+ ]
+}

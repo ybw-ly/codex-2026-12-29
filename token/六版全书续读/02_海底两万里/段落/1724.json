@@ -1,0 +1,70 @@
+{
+ "id": 1724,
+ "text": "“I will continue. This is what passed. The merchants of Cadiz had a privilege by which they had the right of receiving all merchandise coming from the West Indies. Now, to disembark these ingots at the port of Vigo was depriving them of their rights. They complained at Madrid, and obtained the consent of the weak-minded Philip that the convoy, without discharging its cargo, should remain sequestered in the roads of Vigo until the enemy had disappeared.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "48",
+   456
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "vigo",
+  "merchants",
+  "receiving",
+  "privilege"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   38
+  ],
+  [
+   38,
+   163
+  ],
+  [
+   163,
+   250
+  ],
+  [
+   250,
+   456
+  ]
+ ],
+ "center": [
+  250,
+  456
+ ],
+ "quote": " They complained at Madrid, and obtained the consent of the weak-minded Philip that the convoy, without discharging its cargo, should remain sequestered in the roads of Vigo until the enemy had disappeared.",
+ "contrast": " The merchants of Cadiz had a privilege by which they had the right of receiving all merchandise coming from the West Indies.",
+ "previous": 0.37863245606422424,
+ "link": 1851,
+ "similarity": 0.6733,
+ "note": "与上段关联较弱，线索「until」。跨章 1851，共词 consent, obtained, passed, will。",
+ "ask": "结合「vigo」，行动改变了谁的处境？",
+ "interpretation": "商人向马德里申诉，因货物卸货地被指定为维戈港，侵犯了他们从西印度群岛进口商品的专营权。他们成功说服了菲利普——被描述为“头脑软弱”的君主——允许船队不卸货滞留维戈港，直到敌军撤离。此处“weak-minded”是作者对菲利普的主观评价，暗示其决策易受压力或非理性影响。但原文未说明为何菲利普会如此轻易妥协，也未解释马德里是否真正支持商人诉求。",
+ "anchor": "They complained at Madrid, and obtained the consent of the weak-minded",
+ "offset": 251,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 209,
+  "total_tokens": 330,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "头脑软弱"
+ ]
+}

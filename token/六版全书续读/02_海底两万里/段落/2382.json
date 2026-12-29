@@ -1,0 +1,58 @@
+{
+ "id": 2382,
+ "text": "In desperation I rushed through the library, mounted the central staircase, and following the upper flight reached the boat. I crept through the opening, which had already admitted my two companions.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "30",
+   199
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "desperation",
+  "crept",
+  "admitted",
+  "central"
+ ],
+ "spans": [
+  [
+   0,
+   124
+  ],
+  [
+   124,
+   199
+  ]
+ ],
+ "center": [
+  0,
+  124
+ ],
+ "quote": "In desperation I rushed through the library, mounted the central staircase, and following the upper flight reached the boat.",
+ "contrast": " I crept through the opening, which had already admitted my two companions.",
+ "previous": 0.2669282853603363,
+ "link": 618,
+ "similarity": 0.7131,
+ "note": "与上段关联较弱。跨章 618，共词 central, staircase, upper。",
+ "ask": "结合「desperation」，动机来自自述还是旁观推断？",
+ "interpretation": "作者因紧迫而冲过图书馆，攀上中央楼梯，显示其行动的急迫性与环境的危险性。此动作直接关联后文“到达船舱”，暗示逃生或任务目标。明示动作顺序与空间转换，但未说明为何选择中央楼梯而非其他路径，亦未解释楼梯结构是否影响通行效率，此为原文未解之细节。",
+ "anchor": "In desperation I rushed through the library, mounted the central stair",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 149,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "到达船舱"
+ ]
+}

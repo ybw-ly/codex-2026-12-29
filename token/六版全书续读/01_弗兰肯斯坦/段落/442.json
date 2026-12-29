@@ -1,0 +1,69 @@
+{
+ "id": 442,
+ "text": "“But this was a luxury of sensation that could not endure; I became fatigued with excess of bodily exertion, and sank on the damp grass in the sick impotence of despair. There was none among the myriads of men that existed who would pity or assist me; and should I feel kindness towards my enemies? No: from that moment I declared everlasting war against the species, and, more than all, against him who had formed me, and sent me forth to this insupportable misery.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "4",
+   466
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "against",
+  "fatigued",
+  "impotence",
+  "damp"
+ ],
+ "spans": [
+  [
+   0,
+   169
+  ],
+  [
+   169,
+   298
+  ],
+  [
+   298,
+   466
+  ]
+ ],
+ "center": [
+  0,
+  169
+ ],
+ "quote": "“But this was a luxury of sensation that could not endure; I became fatigued with excess of bodily exertion, and sank on the damp grass in the sick impotence of despair.",
+ "contrast": " No: from that moment I declared everlasting war against the species, and, more than all, against him who had formed me, and sent me forth to this insupportable misery.",
+ "previous": 0.6845894455909729,
+ "link": 226,
+ "similarity": 0.7701,
+ "note": "延续上段，线索「But」。跨章 226，共词 feel, despair, among。",
+ "ask": "结合「against」，动机来自自述还是旁观推断？",
+ "interpretation": "“但这种感官的奢侈无法持久”指主角因过度刺激而陷入疲惫，身体与精神双重崩溃。此句明示其感官享受的短暂性，与后文“绝望”“战争”形成因果链：感官之乐反成痛苦根源。其“疲惫”与“绝望”为明示状态，而“无人同情”属推断。未解问题：为何“感官奢侈”会直接导致“战争宣言”，其间心理转折未被解释。",
+ "anchor": "“But this was a luxury of sensation that could not endure; I became fa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 218,
+  "total_tokens": 320,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "但这种感官的奢侈无法持久",
+  "绝望",
+  "战争",
+  "疲惫",
+  "绝望",
+  "无人同情",
+  "感官奢侈",
+  "战争宣言"
+ ]
+}

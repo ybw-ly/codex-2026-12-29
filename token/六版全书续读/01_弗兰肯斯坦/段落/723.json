@@ -1,0 +1,64 @@
+{
+ "id": 723,
+ "text": "Scoffing devil! Again do I vow vengeance; again do I devote thee, miserable fiend, to torture and death. Never will I give up my search until he or I perish; and then with what ecstasy shall I join my Elizabeth and my departed friends, who even now prepare for me the reward of my tedious toil and horrible pilgrimage!",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "15",
+   318
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "scoffing",
+  "devote",
+  "reward",
+  "tedious"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   104
+  ],
+  [
+   104,
+   318
+  ]
+ ],
+ "center": [
+  15,
+  104
+ ],
+ "quote": " Again do I vow vengeance; again do I devote thee, miserable fiend, to torture and death.",
+ "contrast": " Never will I give up my search until he or I perish; and then with what ecstasy shall I join my Elizabeth and my departed friends, who even now prepare for me the reward of my tedious toil and horrible pilgrimage!",
+ "previous": 0.6611515283584595,
+ "link": 305,
+ "similarity": 0.7764,
+ "note": "延续上段，线索「until」。跨章 305，共词 devil, vengeance, miserable。",
+ "ask": "结合「scoffing」，答复改变了先前哪项要求？",
+ "interpretation": "该短语表明说话者再次发誓复仇，将对方彻底交予折磨与死亡。此誓言强化其复仇意志的持续性与极端性，与后文“永不放弃搜寻”形成情感与行动上的递进。此处“miserable fiend”是对其敌人的贬斥，凸显其道德立场。但原文未说明为何“再次”发誓，亦未解释其“复仇”是否已实施过，存在未解的行动逻辑断层。",
+ "anchor": "Again do I vow vengeance; again do I devote thee, miserable fiend, to ",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 190,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "永不放弃搜寻",
+  "再次",
+  "复仇"
+ ]
+}

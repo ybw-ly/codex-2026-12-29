@@ -1,0 +1,59 @@
+{
+ "id": 1641,
+ "text": "The next day, the 16th of February, we left the basin which, between Rhodes and Alexandria, is reckoned about 1,500 fathoms in depth, and the Nautilus, passing some distance from Cerigo, quitted the Grecian Archipelago, after having doubled Cape Matapan.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "110",
+   254
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "matapan",
+  "rhodes",
+  "grecian",
+  "doubled"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   254
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "The next day, the 16th of February, we left the basin which, between Rhodes and Alexandria, is reckoned about 1,500 fathoms in depth, and the Nautilus, passing some distance from Cerigo, quitted the Grecian Archipelago, after having doubled Cape",
+ "contrast": " Matapan.",
+ "previous": 0.6061950325965881,
+ "link": 2161,
+ "similarity": 0.74,
+ "note": "邻段对照。跨章 2161，共词 basin, cape, distance, depth。",
+ "ask": "结合「matapan」，转变之前的必要条件是什么？",
+ "interpretation": "次日二月十六日，潜艇离开位于罗得岛与亚历山大之间的深水盆地，该处水深约1500英寻。此段明确交代航行日期与地理坐标，强调从“盆地”这一特定海域启程，为后续航程提供空间基准。文中未说明为何选择此日或此路线，亦未解释“盆地”为何具战略意义，仅陈述事实，未展开推论。",
+ "anchor": "The next day, the 16th of February, we left the basin which, between R",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 188,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "盆地",
+  "盆地"
+ ]
+}

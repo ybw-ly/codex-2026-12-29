@@ -1,0 +1,78 @@
+{
+ "id": 1123,
+ "text": "For some minutes he was immovable, without taking his eye off the point of observation. Then he lowered his glass, and exchanged a few words with his lieutenant. The latter seemed to be a victim to some emotion that he tried in vain to repress. Captain Nemo, having more command over himself, was cool. He seemed, too, to be making some objections, to which the lieutenant replied by formal assurances; at least I concluded so by the difference of their tones and gestures. For myself, I had looked carefully in the direction indicated without seeing anything. The sky and water were lost in the clear line of the horizon.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "18",
+   622
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "lieutenant",
+  "cool",
+  "tones",
+  "exchanged"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   161
+  ],
+  [
+   161,
+   244
+  ],
+  [
+   244,
+   302
+  ],
+  [
+   302,
+   473
+  ],
+  [
+   473,
+   560
+  ],
+  [
+   560,
+   622
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "For some minutes he was immovable, without taking his eye off the point of observation.",
+ "contrast": " Then he lowered his glass, and exchanged a few words with his lieutenant.",
+ "previous": 0.700831413269043,
+ "link": 2217,
+ "similarity": 0.7781,
+ "note": "延续上段。跨章 2217，共词 lieutenant, latter, looked, nemo。",
+ "ask": "结合「lieutenant」，观察者看不到什么？",
+ "interpretation": "他保持静止不动，目光始终锁定观察点，显现出高度专注与警觉。此动作暗示他正等待关键信号或确认某事，与后文他放下望远镜并与副官交谈形成因果衔接。副官情绪失控，而他冷静应对，凸显其控制力。但原文未说明他为何如此专注，也未解释“观察点”具体指什么，仅明示其行为，未揭示动机或目标。",
+ "anchor": "For some minutes he was immovable, without taking his eye off the poin",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 244,
+  "total_tokens": 341,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "观察点"
+ ]
+}

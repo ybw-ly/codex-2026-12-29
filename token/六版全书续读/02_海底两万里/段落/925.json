@@ -1,0 +1,52 @@
+{
+ "id": 925,
+ "text": "“And I do not think,” said the Canadian, “that he would object to our introducing a cargo of cocoanuts on board.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "8",
+   113
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "introducing",
+  "cargo",
+  "cocoanuts",
+  "object"
+ ],
+ "spans": [
+  [
+   0,
+   113
+  ]
+ ],
+ "center": [
+  0,
+  113
+ ],
+ "quote": "“And I do not think,” said the Canadian, “that he would object to our introducing a cargo of cocoanuts on board.”",
+ "contrast": "",
+ "previous": 0.39402133226394653,
+ "link": 2153,
+ "similarity": 0.6489,
+ "note": "邻段对照。跨章 2153，共词 canadian。",
+ "ask": "结合「introducing」，行动改变了谁的处境？",
+ "interpretation": "加拿大人表示，他不认为对方会反对他们把椰子装上船。此句为直接引语，明确传达说话者对他人态度的判断。短语“that he would object to our”表明说话者预设对方可能有异议，但认为该异议不会发生。此判断依赖于对“他”的认知，但原文未说明“他”是谁或为何如此判断，构成未解决的语义缺口。",
+ "anchor": "“And I do not think,” said the Canadian, “that he would object to our ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 144,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

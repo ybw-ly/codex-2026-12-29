@@ -1,0 +1,78 @@
+{
+ "id": 339,
+ "text": "The sudden lighting of the cabin enabled me to examine it minutely. It only contained a table and five stools. The invisible door might be hermetically sealed. No noise was heard. All seemed dead in the interior of this boat. Did it move, did it float on the surface of the ocean, or did it dive into its depths? I could not guess.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "16",
+   331
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "lighting",
+  "minutely",
+  "stools",
+  "enabled"
+ ],
+ "spans": [
+  [
+   0,
+   67
+  ],
+  [
+   67,
+   110
+  ],
+  [
+   110,
+   159
+  ],
+  [
+   159,
+   179
+  ],
+  [
+   179,
+   225
+  ],
+  [
+   225,
+   312
+  ],
+  [
+   312,
+   331
+  ]
+ ],
+ "center": [
+  0,
+  67
+ ],
+ "quote": "The sudden lighting of the cabin enabled me to examine it minutely.",
+ "contrast": " The invisible door might be hermetically sealed.",
+ "previous": 0.3131374418735504,
+ "link": 1804,
+ "similarity": 0.8037,
+ "note": "与上段关联较弱。跨章 1804，共词 guess, heard, ocean, surface。",
+ "ask": "结合「lighting」，观察者看不到什么？",
+ "interpretation": "舱内突然亮起，使我得以细致观察。这一照明事件是后续观察的前提，它揭示了舱内仅有一桌五凳，且无声音、无生命迹象，暗示环境封闭且静止。照明的突兀性与舱内“死寂”形成对比，强化了未知与悬疑。但原文未解释照明来源，也未说明为何仅此瞬间亮起，这仍是未解之谜。",
+ "anchor": "The sudden lighting of the cabin enabled me to examine it minutely.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 189,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "死寂"
+ ]
+}

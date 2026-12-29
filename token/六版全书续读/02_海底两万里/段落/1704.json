@@ -1,0 +1,60 @@
+{
+ "id": 1704,
+ "text": "Suddenly the clock struck eight. The first beat of the hammer on the bell awoke me from my dreams. I trembled as if an invisible eye had plunged into my most secret thoughts, and I hurried from the room.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "28",
+   203
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "hammer",
+  "bell",
+  "dreams",
+  "trembled"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   98
+  ],
+  [
+   98,
+   203
+  ]
+ ],
+ "center": [
+  32,
+  98
+ ],
+ "quote": " The first beat of the hammer on the bell awoke me from my dreams.",
+ "contrast": " I trembled as if an invisible eye had plunged into my most secret thoughts, and I hurried from the room.",
+ "previous": 0.6580270528793335,
+ "link": 2372,
+ "similarity": 0.7027,
+ "note": "邻段对照，线索「if」。跨章 2372，向量相近，未命中共词。",
+ "ask": "结合「hammer」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述钟声第一声敲击唤醒了叙述者，暗示其正沉睡或半梦半醒状态。\"hammer on the bell\" 明确指钟楼的机械敲击，而\"awoke me from my dreams\" 表明其梦境被突然打断，情绪上伴随“trembled”所体现的惊惧。两者构成因果：钟声（外部刺激）→ 梦境中断 → 情绪反应。未解决的问题：为何钟声第一声如此具有心理冲击力？是否与钟声频率、时间点或叙述者心理状态有关？",
+ "anchor": "The first beat of the hammer on the bell awoke me from my dreams.",
+ "offset": 33,
+ "usage": {
+  "completion_tokens": 129,
+  "prompt_tokens": 161,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

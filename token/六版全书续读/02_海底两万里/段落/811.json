@@ -1,0 +1,76 @@
+{
+ "id": 811,
+ "text": "THIS TERRIBLE SPECTACLE WAS the forerunner of the series of maritime catastrophes that the Nautilus was destined to meet with in its route. As long as it went through more frequented waters, we often saw the hulls of shipwrecked vessels that were rotting in the depths, and, deeper down, cannons, bullets, anchors, chains, and a thousand other iron materials eaten up by rust. However, on the 11 th of December, we sighted the Pomotou Islands, the old “dangerous group” of Bougainville, that extend over a space of 500 leagues at E.S.E. to W.N.W., from the Island Ducie to that of Lazareff. This group covers an area of 370 square leagues, and it is formed of sixty groups of islands, among which the Gambier group is remarkable, over which France exercises sway. These are coral islands, slowly raised, but continuous, created by the daily work of polypi. Then this new island will be joined later on to the neighboring groups, and a fifth continent will stretch from New Zealand and New Caledonia, and from thence to the Marquesas.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "3",
+   1033
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "group",
+  "groups",
+  "islands",
+  "leagues"
+ ],
+ "spans": [
+  [
+   0,
+   139
+  ],
+  [
+   139,
+   376
+  ],
+  [
+   376,
+   536
+  ],
+  [
+   536,
+   590
+  ],
+  [
+   590,
+   763
+  ],
+  [
+   763,
+   856
+  ],
+  [
+   856,
+   1033
+  ]
+ ],
+ "center": [
+  0,
+  139
+ ],
+ "quote": "THIS TERRIBLE SPECTACLE WAS the forerunner of the series of maritime catastrophes that the Nautilus was destined to meet with in its route.",
+ "contrast": " However, on the 11 th of December, we sighted the Pomotou Islands, the old “dangerous group” of Bougainville, that extend over a space of 500 leagues at E.S.E.",
+ "previous": 0.500201940536499,
+ "link": 797,
+ "similarity": 0.7885,
+ "note": "邻段对照，线索「However」。跨章 797，共词 group, islands, leagues, chains。",
+ "ask": "结合「group」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表明，眼前所见的海难残骸景象预示了后续一系列海上灾难。作者通过“forerunner”强调此景非偶然，而是后续不幸的开端。前文提及沉船与锈蚀金属，暗示环境危险；后文则转向地理描述，从“Pomotou Islands”起笔，说明灾难发生地与地理背景的关联。但原文未解释为何此景必然导致后续灾难，也未说明“Nautilus”为何会遭遇这些事件。",
+ "anchor": "THIS TERRIBLE SPECTACLE WAS the forerunner of the series of maritime c",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 368,
+  "total_tokens": 477,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

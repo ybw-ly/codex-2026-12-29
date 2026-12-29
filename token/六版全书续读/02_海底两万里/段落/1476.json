@@ -1,0 +1,54 @@
+{
+ "id": 1476,
+ "text": "“If you held a harpoon just now, Master Land, would it not burn your hand?”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "14",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "burn",
+  "held",
+  "harpoon",
+  "just"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "“If you held a harpoon just now, Master Land, would it not burn your hand?”",
+ "contrast": "",
+ "previous": 0.41577574610710144,
+ "link": 1930,
+ "similarity": 0.6763,
+ "note": "邻段对照，线索「If」。跨章 1930，共词 master, land。",
+ "ask": "结合「burn」，答复改变了先前哪项要求？",
+ "interpretation": "该句以假设语气质问“陆先生”是否刚握过捕鲸叉，暗示其灼热，实则暗指陆先生曾参与捕鲸或接触危险工具。短语“just now”强调时间临近，强化紧迫感；“would it not burn”通过反问制造悬念，暗示前文或上下文存在灼伤事件。未明示陆先生是否真握过叉，亦未说明灼伤是否真实发生，仅通过设问引导读者联想。原文未解决：陆先生是否真曾接触捕鲸叉？灼伤是否为虚构或隐喻？",
+ "anchor": "“If you held a harpoon just now, Master Land, would it not burn your h",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 128,
+  "prompt_tokens": 138,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "陆先生"
+ ]
+}

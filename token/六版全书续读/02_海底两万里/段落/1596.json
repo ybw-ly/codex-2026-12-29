@@ -1,0 +1,58 @@
+{
+ "id": 1596,
+ "text": "To my great amazement, Captain Nemo signed to him. The diver answered with his hand, mounted immediately to the surface of the water, and did not appear again.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "65",
+   159
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "amazement",
+  "signed",
+  "diver",
+  "immediately"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ],
+  [
+   50,
+   159
+  ]
+ ],
+ "center": [
+  0,
+  50
+ ],
+ "quote": "To my great amazement, Captain Nemo signed to him.",
+ "contrast": " The diver answered with his hand, mounted immediately to the surface of the water, and did not appear again.",
+ "previous": 0.4337109327316284,
+ "link": 2274,
+ "similarity": 0.8024,
+ "note": "邻段对照。跨章 2274，共词 nemo。",
+ "ask": "结合「amazement」，答复改变了先前哪项要求？",
+ "interpretation": "“to my great amazement”表明叙述者对眼前情景感到震惊，暗示该行为违背常理或预期。Captain Nemo主动用手势与潜水员沟通，说明他并非冷漠或不近人情，而是有意识地回应对方。此举动在当时情境下显得异常，强化了Nemo神秘而有控制力的形象。但未说明Nemo为何选择手势而非语言，也未解释潜水员是否理解其意图，这仍是未解之谜。",
+ "anchor": "To my great amazement, Captain Nemo signed to him.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 150,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "to my great amazement"
+ ]
+}

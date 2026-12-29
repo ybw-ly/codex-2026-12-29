@@ -1,0 +1,69 @@
+{
+ "id": 722,
+ "text": "“Good!” said the disappointed harpooner, who saw his dreams of fresh meat fade away. “And you, M. Aronnax, are you going to dress yourself in those clothes?”",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "6",
+   157
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "disappointed",
+  "dreams",
+  "fade",
+  "clothes"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   84
+  ],
+  [
+   84,
+   97
+  ],
+  [
+   97,
+   157
+  ]
+ ],
+ "center": [
+  7,
+  84
+ ],
+ "quote": " said the disappointed harpooner, who saw his dreams of fresh meat fade away.",
+ "contrast": " Aronnax, are you going to dress yourself in those clothes?”",
+ "previous": 0.34134334325790405,
+ "link": 1315,
+ "similarity": 0.7321,
+ "note": "与上段关联较弱。跨章 1315，共词 aronnax。",
+ "ask": "结合「disappointed」，答复改变了先前哪项要求？",
+ "interpretation": "捕鲸手因未能捕获新鲜肉而感到失望，他“看到梦想破灭”这一表述，暗示其期待落空的瞬间心理状态。该短语与后文“你是否要穿上那些衣服”形成情绪转折，从物质欲望转向身份或行为的质疑。原文未解释“梦想”为何具体指“新鲜肉”，也未说明他为何在失望后仍与阿龙纳斯对话，动机不明。",
+ "anchor": "said the disappointed harpooner, who saw his dreams of fresh meat fade",
+ "offset": 8,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 156,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "看到梦想破灭",
+  "你是否要穿上那些衣服",
+  "梦想",
+  "新鲜肉"
+ ]
+}

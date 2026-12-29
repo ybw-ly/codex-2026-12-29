@@ -1,0 +1,71 @@
+{
+ "id": 689,
+ "text": "I did honor to the repast. It was composed of several kinds of fish, and slices of holothuridæ (excellent zoöphytes), and different sorts of seaweed. Our drink consisted of pure water, to which the captain added some drops of a fermented liquor, extracted by the Kamschatcha method from a seaweed known under the name of Rhodomenia palmata. Captain Nemo ate at first without saying a word. Then he began:",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "42",
+   404
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "seaweed",
+  "slices",
+  "fermented",
+  "liquor"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   149
+  ],
+  [
+   149,
+   340
+  ],
+  [
+   340,
+   389
+  ],
+  [
+   389,
+   404
+  ]
+ ],
+ "center": [
+  149,
+  340
+ ],
+ "quote": " Our drink consisted of pure water, to which the captain added some drops of a fermented liquor, extracted by the Kamschatcha method from a seaweed known under the name of Rhodomenia palmata.",
+ "contrast": " Captain Nemo ate at first without saying a word.",
+ "previous": 0.6313282251358032,
+ "link": 1935,
+ "similarity": 0.7384,
+ "note": "邻段对照。跨章 1935，共词 drink, excellent, water, nemo。",
+ "ask": "结合「seaweed」，答复改变了先前哪项要求？",
+ "interpretation": "这段文字描述了用餐时的饮品构成：纯水基础上，船长加入少量发酵液。该发酵液通过“Kamschatcha方法”从名为Rhodomenia palmata的海藻中提取，暗示其非普通水源，具特殊工艺。此细节与前文“鱼、海参、海藻”等食材共同构成海洋生态饮食体系，凸显船长对自然资源的掌控。未解决的问题：为何仅“滴”量？是否为控制发酵度或避免影响水质？",
+ "anchor": "Our drink consisted of pure water, to which the captain added some dro",
+ "offset": 150,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 213,
+  "total_tokens": 324,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Kamschatcha方法",
+  "鱼、海参、海藻"
+ ]
+}

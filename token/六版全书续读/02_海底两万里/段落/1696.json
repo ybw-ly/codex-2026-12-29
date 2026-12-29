@@ -1,0 +1,54 @@
+{
+ "id": 1696,
+ "text": "What dreadful hours I passed thus, sometimes seeing myself and companions safely landed, sometimes wishing, in spite of my reason, that some unforeseen circumstances would prevent the realization of Ned Land’s project.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "20",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "sometimes",
+  "unforeseen",
+  "project",
+  "wishing"
+ ],
+ "spans": [
+  [
+   0,
+   218
+  ]
+ ],
+ "center": [
+  0,
+  218
+ ],
+ "quote": "What dreadful hours I passed thus, sometimes seeing myself and companions safely landed, sometimes wishing, in spite of my reason, that some unforeseen circumstances would prevent the realization of Ned Land’s project.",
+ "contrast": "",
+ "previous": 0.6242800354957581,
+ "link": 2355,
+ "similarity": 0.7324,
+ "note": "邻段对照。跨章 2355，共词 dreadful, hours, passed, land。",
+ "ask": "结合「sometimes」，动机来自自述还是旁观推断？",
+ "interpretation": "这段文字描述了叙述者在特定情境下经历的煎熬时刻，他时而目睹同伴安全登岸，时而又因理智无法抑制地渴望意外阻止尼德·兰的计划。短语“What dreadful hours I passed thus”点明其心理状态的痛苦与矛盾，与后文“sometimes seeing... sometimes wishing...”形成对照，凸显其内心挣扎。未解决的问题：为何叙述者明知危险仍无法阻止自己陷入这种反复折磨？",
+ "anchor": "What dreadful hours I passed thus, sometimes seeing myself and compani",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 152,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "sometimes seeing... sometimes wishing..."
+ ]
+}

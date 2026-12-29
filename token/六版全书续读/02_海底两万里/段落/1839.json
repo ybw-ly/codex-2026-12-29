@@ -1,0 +1,60 @@
+{
+ "id": 1839,
+ "text": "“A hive!” I replied with a gesture of incredulity.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "42",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "incredulity",
+  "hive",
+  "gesture",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   50
+  ]
+ ],
+ "center": [
+  9,
+  50
+ ],
+ "quote": " I replied with a gesture of incredulity.",
+ "contrast": "“A hive!”",
+ "previous": 0.7842724919319153,
+ "link": 1950,
+ "similarity": 0.767,
+ "note": "延续上段。跨章 1950，共词 incredulity, gesture。",
+ "ask": "结合「incredulity」，答复改变了先前哪项要求？",
+ "interpretation": "“我 replied with a gesture of incredulity”表明说话者以表示难以置信的手势回应“a hive”这一说法，暗示其对当前情境或对方言论感到荒谬或震惊。该短语与“a hive”形成语义对比：前者是情绪反应，后者是具象化比喻，可能指蜂巢或喧闹场所。未解决的问题：说话者为何如此反应？是否因“hive”在语境中隐含负面含义？",
+ "anchor": "I replied with a gesture of incredulity.",
+ "offset": 10,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 123,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我 replied with a gesture of incredulity",
+  "a hive",
+  "a hive"
+ ]
+}

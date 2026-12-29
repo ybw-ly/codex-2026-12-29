@@ -1,0 +1,52 @@
+{
+ "id": 588,
+ "text": "“Are these lenses capable of resisting such pressure?”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "27",
+   54
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "lenses",
+  "resisting",
+  "capable",
+  "pressure"
+ ],
+ "spans": [
+  [
+   0,
+   54
+  ]
+ ],
+ "center": [
+  0,
+  54
+ ],
+ "quote": "“Are these lenses capable of resisting such pressure?”",
+ "contrast": "",
+ "previous": 0.3467899262905121,
+ "link": 133,
+ "similarity": 0.639,
+ "note": "与上段关联较弱。跨章 133，共词 pressure。",
+ "ask": "结合「lenses」，动机来自自述还是旁观推断？",
+ "interpretation": "该句为直接疑问，询问镜片是否具备抵抗特定压力的能力，暗示前文提及压力情境。短语“capable of resisting”强调功能属性，与“such pressure”构成具体测试条件。明示压力存在，但未说明压力来源或数值。猜测：此问可能用于评估产品耐久性，但未解释为何此压力关键或测试标准如何设定。",
+ "anchor": "“Are these lenses capable of resisting such pressure?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 121,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

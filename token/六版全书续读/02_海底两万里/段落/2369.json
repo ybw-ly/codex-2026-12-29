@@ -1,0 +1,83 @@
+{
+ "id": 2369,
+ "text": "The Canadian went out without giving me time to answer. Wishing to verify the course of the Nautilus, I went to the saloon. We were running N.N.E. at frightful speed and more than fifty yards deep. I cast a last look on these wonders of nature, on the riches of art heaped up in this museum, upon the unrivaled collection destined to perish at the bottom of the sea with him who had formed it. I wished to fix an indelible impression of it in my mind. I remained an hour thus, bathed in the light of that luminous ceiling, and passing in review those treasures shining under their glasses. Then I returned to my room.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "17",
+   617
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "review",
+  "bathed",
+  "heaped",
+  "unrivaled"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   123
+  ],
+  [
+   123,
+   146
+  ],
+  [
+   146,
+   197
+  ],
+  [
+   197,
+   393
+  ],
+  [
+   393,
+   451
+  ],
+  [
+   451,
+   589
+  ],
+  [
+   589,
+   617
+  ]
+ ],
+ "center": [
+  55,
+  123
+ ],
+ "quote": " Wishing to verify the course of the Nautilus, I went to the saloon.",
+ "contrast": "The Canadian went out without giving me time to answer.",
+ "previous": 0.8105993270874023,
+ "link": 1804,
+ "similarity": 0.845,
+ "note": "延续上段。跨章 1804，共词 went, shining, remained, returned。",
+ "ask": "结合「review」，观察者看不到什么？",
+ "interpretation": "作者因想确认“鹦鹉螺号”当前航向，主动前往沙龙。此行为直接关联前文“加拿大人未给作者回应便离开”的情境，暗示作者需自行确认航行状态。沙龙内环境（如灯光、展品）与航向无关，但作者选择在此处停留，说明其目的非观赏，而是利用空间静观确认。未解决的问题：为何作者不直接查看仪表盘或询问他人？是否因信任船长或设备故障？",
+ "anchor": "Wishing to verify the course of the Nautilus, I went to the saloon.",
+ "offset": 56,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 260,
+  "total_tokens": 363,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "加拿大人未给作者回应便离开"
+ ]
+}

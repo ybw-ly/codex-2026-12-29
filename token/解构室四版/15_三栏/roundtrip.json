@@ -1,0 +1,21 @@
+{
+  "domain": "15_三栏",
+  "project": "p558e56f0b16544ce",
+  "node": "na4d0783795dd4663",
+  "rev": 4,
+  "trial": "解构室 · 15_三栏",
+  "card": "item:9024ef94c73818509293e0490288a724",
+  "asset": "made:6c5f79b05433d146fd00127cf04ca350",
+  "sha": "8d3038cec746c6d07c5fde92416bd9bfa9fbfd59c843f3399162aa9b5c0f1f55",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

@@ -1,0 +1,77 @@
+{
+ "id": 28,
+ "text": "I was perfectly up in the subject which was the question of the day. How could I be otherwise? I had read and reread all the American and European papers without being any nearer a conclusion. This mystery puzzled me. Under the impossibility of forming an opinion, I jumped from one extreme to the other. That there really was something could not be doubted, and the incredulous were invited to put their finger on the wound of the Scotia.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "4",
+   439
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "doubted",
+  "otherwise",
+  "impossibility",
+  "incredulous"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   94
+  ],
+  [
+   94,
+   192
+  ],
+  [
+   192,
+   217
+  ],
+  [
+   217,
+   304
+  ],
+  [
+   304,
+   439
+  ]
+ ],
+ "center": [
+  304,
+  439
+ ],
+ "quote": " That there really was something could not be doubted, and the incredulous were invited to put their finger on the wound of the Scotia.",
+ "contrast": "I was perfectly up in the subject which was the question of the day.",
+ "previous": 0.595853328704834,
+ "link": 2319,
+ "similarity": 0.7143,
+ "note": "邻段对照。跨章 2319，向量相近，未命中共词。",
+ "ask": "结合「doubted」，动机来自自述还是旁观推断？",
+ "interpretation": "作者承认自己无法形成明确结论，但强调“确实存在某物”这一判断不可动摇，此句与前文“无法接近结论”的矛盾形成张力。后半句“不确信者请触摸 Scotia 的伤口”是具象化呼吁，暗示证据具可感知性。但“Scotia”指代不明，未说明其为何成为证据载体，也未解释为何“触摸伤口”能证伪怀疑者——此为原文未解之谜。",
+ "anchor": "That there really was something could not be doubted, and the incredul",
+ "offset": 305,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 205,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "确实存在某物",
+  "无法接近结论",
+  "不确信者请触摸 Scotia 的伤口",
+  "触摸伤口"
+ ]
+}

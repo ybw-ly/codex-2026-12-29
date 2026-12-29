@@ -1,0 +1,68 @@
+{
+ "id": 791,
+ "text": "“These are some,” I replied, “that I remember. If I am not mistaken, a depth of 8,000 yards has been found in the North Atlantic, and 2,500 yards in the Mediterranean. The most remarkable soundings have been made in the South Atlantic, near the 35th parallel, and they gave 12,000 yards, 14,000 yards, and 15,000 yards. To sum up all, it is reckoned that if the bottom of the sea were leveled, its mean depth would be about one and three-quarter leagues.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "16",
+   455
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "yards",
+  "atlantic",
+  "depth",
+  "remember"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   167
+  ],
+  [
+   167,
+   319
+  ],
+  [
+   319,
+   455
+  ]
+ ],
+ "center": [
+  46,
+  167
+ ],
+ "quote": " If I am not mistaken, a depth of 8,000 yards has been found in the North Atlantic, and 2,500 yards in the Mediterranean.",
+ "contrast": " To sum up all, it is reckoned that if the bottom of the sea were leveled, its mean depth would be about one and three-quarter leagues.”",
+ "previous": 0.3300994336605072,
+ "link": 1853,
+ "similarity": 0.6647,
+ "note": "与上段关联较弱，线索「If」。跨章 1853，共词 yards, depth, leagues, three。",
+ "ask": "结合「yards」，观察者看不到什么？",
+ "interpretation": "作者以“如果我没记错”为前提，引出北太平洋8000码的深度数据，暗示其为个人记忆或二手信息，非绝对确证。该数据与后文地中海2500码、南大西洋12000至15000码形成对比，凸显不同海域深度差异。但未说明数据来源或测量方法，亦未解释为何“平均深度”以“一又四分之三海里”（约7000码）计算，存在统计口径不明的问题。",
+ "anchor": "If I am not mistaken, a depth of 8,000 yards has been found in the Nor",
+ "offset": 47,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 253,
+  "total_tokens": 372,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "如果我没记错",
+  "平均深度",
+  "一又四分之三海里"
+ ]
+}

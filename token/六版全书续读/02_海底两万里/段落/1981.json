@@ -1,0 +1,56 @@
+{
+ "id": 1981,
+ "text": "“Are we at the pole?” I asked the captain, with a beating heart.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "4",
+   64
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "beating",
+  "pole",
+  "heart",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ],
+  [
+   21,
+   64
+  ]
+ ],
+ "center": [
+  21,
+  64
+ ],
+ "quote": " I asked the captain, with a beating heart.",
+ "contrast": "“Are we at the pole?”",
+ "previous": 0.5375351905822754,
+ "link": 1486,
+ "similarity": 0.7832,
+ "note": "邻段对照。跨章 1486，共词 asked。",
+ "ask": "结合「beating」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明说话者在询问是否抵达极点时，内心充满紧张或期待，情绪通过“with a beating heart”显性传达。该短语与“Are we at the pole?”构成因果关系：提问本身是行为，而情绪状态是心理反应。未解决的问题是：为何说话者如此紧张？是否因未知风险或重大意义？此情绪未被解释，仅明示其存在。",
+ "anchor": "I asked the captain, with a beating heart.",
+ "offset": 22,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 127,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

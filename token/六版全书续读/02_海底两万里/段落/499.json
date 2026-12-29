@@ -1,0 +1,52 @@
+{
+ "id": 499,
+ "text": "At that moment Captain Nemo opened a door which stood opposite to that by which I had entered the library, and I passed into an immense drawing-room splendidly lighted.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "89",
+   168
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "opposite",
+  "splendidly",
+  "lighted",
+  "stood"
+ ],
+ "spans": [
+  [
+   0,
+   168
+  ]
+ ],
+ "center": [
+  0,
+  168
+ ],
+ "quote": "At that moment Captain Nemo opened a door which stood opposite to that by which I had entered the library, and I passed into an immense drawing-room splendidly lighted.",
+ "contrast": "",
+ "previous": 0.4468580484390259,
+ "link": 1175,
+ "similarity": 0.7595,
+ "note": "邻段对照。跨章 1175，共词 nemo。",
+ "ask": "结合「opposite」，动机来自自述还是旁观推断？",
+ "interpretation": "此时尼摩船长打开了一扇与我进入图书馆的门相对的门，暗示空间布局对称，且动作具有仪式感。此句明示门的位置关系与人物行动，但未说明为何选择这扇门，也未解释其象征意义或功能用途，读者无法判断此举是否预示后续情节转折。",
+ "anchor": "At that moment Captain Nemo opened a door which stood opposite to that",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 72,
+  "prompt_tokens": 149,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

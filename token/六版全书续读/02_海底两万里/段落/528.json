@@ -1,0 +1,56 @@
+{
+ "id": 528,
+ "text": "“Here, professor, I ought to give you some explanations. Will you be kind enough to listen to me?”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "7",
+   98
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "explanations",
+  "listen",
+  "ought",
+  "kind"
+ ],
+ "spans": [
+  [
+   0,
+   56
+  ],
+  [
+   56,
+   98
+  ]
+ ],
+ "center": [
+  0,
+  56
+ ],
+ "quote": "“Here, professor, I ought to give you some explanations.",
+ "contrast": " Will you be kind enough to listen to me?”",
+ "previous": 0.40733602643013,
+ "link": 827,
+ "similarity": 0.7181,
+ "note": "邻段对照。跨章 827，共词 professor。",
+ "ask": "结合「explanations」，答复改变了先前哪项要求？",
+ "interpretation": "说话者主动向教授提出解释，语气谦恭且带请求意味，暗示此前可能有误解或需澄清的事项。“ought to”表明责任或义务，非强制而是礼貌的义务感。此句为对话开端，设定了后续解释的语境，但未说明具体原因或内容。未解决的问题：说话者为何在此刻选择解释？是否因教授的质疑或情境变化？",
+ "anchor": "“Here, professor, I ought to give you some explanations.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 137,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

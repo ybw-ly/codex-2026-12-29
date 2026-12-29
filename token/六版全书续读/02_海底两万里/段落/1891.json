@@ -1,0 +1,51 @@
+{
+ "id": 1891,
+ "text": "“What, Ned,” said I, “you have not forgotten your old ideas of fishing!”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "29",
+   72
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "ideas",
+  "forgotten",
+  "fishing"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "“What, Ned,” said I, “you have not forgotten your old ideas of fishing!”",
+ "contrast": "",
+ "previous": 0.52493816614151,
+ "link": 1298,
+ "similarity": 0.7276,
+ "note": "邻段对照。跨章 1298，向量相近，未命中共词。",
+ "ask": "结合「ideas」，答复改变了先前哪项要求？",
+ "interpretation": "这句话以反问语气提醒内德未忘旧日钓鱼之念，暗示其行为或态度与过去一致。说话者用“you have not forgotten”强调对方记忆的延续性，暗含对内德固执或重复行为的观察。此句明示对话者与内德的熟悉关系，但未说明内德当前具体行为或说话者为何突然提及此事，其动机或内德的反应仍属未解之点。",
+ "anchor": "“What, Ned,” said I, “you have not forgotten your old ideas of fishing",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 136,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,165 @@
+{
+  "cases": [
+    {
+      "case": "01_弗兰肯斯坦",
+      "project": "pda990faa2f844140",
+      "sha": "9de36b7553d03218e6e395a7e2e6ae93cde6cc3a4e3bdf16e35abb523b5c116c",
+      "rows": 789
+    },
+    {
+      "case": "02_海底两万里",
+      "project": "pa0574c37a1a9495b",
+      "sha": "f275b266f04e6655f235cbe7bab2fc865806aab2003b584b067547aaa28ea5fc",
+      "rows": 2407
+    },
+    {
+      "case": "03_天工开物",
+      "project": "pfd2ff380fd8a40ce",
+      "sha": "6bb7c2107d7ef4b68a3d2d014fe19c6530c6043602519863438442ad59a2399e",
+      "rows": 575
+    },
+    {
+      "case": "04_梦溪笔谈",
+      "project": "p813eef9f5c454860",
+      "sha": "777769a6d03b9a96215f8bd2050c9cbe0a3515be48663f6c5cab96ca5a5e1fc0",
+      "rows": 473
+    },
+    {
+      "case": "05_兔子",
+      "project": "p881b24aee83d4877",
+      "sha": "59f94b2b394b31f424babb5e81f13439faa91074688b5a4a61db82ed46f45325",
+      "rows": 7
+    },
+    {
+      "case": "06_机器人",
+      "project": "p2304ed5277f14d5d",
+      "sha": "9cff739684e98b509e38c1920af9ef4c740241f8d5fffb836a09818a96a9e7d4",
+      "rows": 5
+    },
+    {
+      "case": "07_台钳",
+      "project": "pdef202b05177468d",
+      "sha": "95e24409d7035fc4590783e3262ada36c05f97a37be7c99d72c2e32999d999e7",
+      "rows": 5
+    },
+    {
+      "case": "08_场景搭建",
+      "project": "p57ddd9545fc14245",
+      "sha": "74c51cb63f823ea9dfb34599a41eae9973c88073f33320b18e6937621c1a0080",
+      "rows": 11
+    },
+    {
+      "case": "09_写作工作台",
+      "project": "p3def3c1d9035444e",
+      "sha": "f83e77acfe0ae386860a79550e7271f72d5a58d4b35fc82c232e4373d929d75b",
+      "rows": 10
+    },
+    {
+      "case": "10_资源调度",
+      "project": "p7f530bd1398f4781",
+      "sha": "48241239748719569e5285085da4e1a41c8997cd9cdc50119146fa4862bf91af",
+      "rows": 7
+    },
+    {
+      "case": "11_城市街景",
+      "project": "pc6910238ed3b4c74",
+      "sha": "3a296dddace96cfc9fe433b35d0f690a82a58ee8f77fb1e4dafe5d9b85c85e7e",
+      "rows": 9
+    },
+    {
+      "case": "12_维修工位",
+      "project": "pc9c0b777a1d3419f",
+      "sha": "b84dfe02e0a6947609f084d121f873c006a9a97e60b191188b0c05b632c0d052",
+      "rows": 8
+    },
+    {
+      "case": "13_暗巷",
+      "project": "pcaf61b813fed4065",
+      "sha": "3593e8582a0290370eb2ecb522c18ff0da5cd619d54c386a2ba03177467f6b47",
+      "rows": 8
+    },
+    {
+      "case": "14_旅行风景",
+      "project": "p87e663a1b0054c42",
+      "sha": "cb8f37a1d5023f91aeca40fdc5aa743403c408004998c2553a7ae9b7d37b5858",
+      "rows": 267
+    },
+    {
+      "case": "15_软件教程",
+      "project": "pf72a422b976c4195",
+      "sha": "d155bd14ff63c3cb75afe785fcb02a4c58ffab2c0a9af2ad85b0836c01a412f2",
+      "rows": 34
+    },
+    {
+      "case": "16_访谈",
+      "project": "p98c8272f56314872",
+      "sha": "96aaf17174b3d4d42892d5826ea6baaf91ccf03e7624f71dd1203ac40b144dd2",
+      "rows": 42
+    }
+  ],
+  "appMD5": "dba81aee2548cd171848d01c34a55131",
+  "isolation": "19626 副本，仅回读时有效",
+  "formal": "8826 独立浏览器载入、切换、导出、刷新和关系画布，没有 POST",
+  "install": {
+    "backup": "E:\\agentworkplace3\\creation-base\\backups\\reverse-20261229-132857",
+    "md5": {
+      "main.js": {
+        "original": "9f910c0cec8da6d21e604af8fab41e43",
+        "installed": "dba81aee2548cd171848d01c34a55131"
+      }
+    },
+    "count": 42,
+    "unchanged": true
+  },
+  "custom": [
+    "改件1 789 861097",
+    "改件5 1 2618125",
+    "改件8 11 1989",
+    "改件12 8 1364060",
+    "改件15 34 300079",
+    "1 tidy",
+    "5 clip",
+    "8 pycheck",
+    "12 resize",
+    "15 tidy"
+  ],
+  "ui": [
+    "CASES 16",
+    "engine 0 弗兰肯斯坦",
+    "FORWARD tidy",
+    "engine 1 海底两万里",
+    "FORWARD tidy",
+    "engine 2 天工开物",
+    "FORWARD tidy",
+    "engine 3 梦溪笔谈",
+    "FORWARD tidy",
+    "engine 4 兔子",
+    "RIG 18 条轨道 · 271 个关键帧 · 6 个骨骼对象 1.60 / 1.60 秒",
+    "FORWARD clip",
+    "engine 5 机器人",
+    "RIG 12 条轨道 · 259 个关键帧 · 4 个骨骼对象 2.50 / 2.50 秒",
+    "FORWARD clip",
+    "engine 6 台钳",
+    "RIG 12 条轨道 · 118 个关键帧 · 4 个骨骼对象 1.25 / 1.25 秒",
+    "FORWARD clip",
+    "engine 7 场景搭建",
+    "FORWARD pycheck",
+    "engine 8 写作工作台",
+    "FORWARD pycheck",
+    "engine 9 资源调度",
+    "FORWARD pycheck",
+    "engine 10 城市街景",
+    "FORWARD resize",
+    "engine 11 维修工位",
+    "FORWARD resize",
+    "engine 12 暗巷",
+    "FORWARD resize",
+    "engine 13 旅行风景",
+    "FORWARD tidy",
+    "engine 14 软件教程",
+    "FORWARD tidy",
+    "engine 15 访谈",
+    "FORWARD tidy",
+    "errors [] requests 16"
+  ]
+}

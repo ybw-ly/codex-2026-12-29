@@ -1,0 +1,56 @@
+{
+ "id": 526,
+ "text": "“It is actually a manometer. But by communication with the water, whose external pressure it indicates, it gives our depth at the same time.”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "5",
+   141
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "external",
+  "actually",
+  "indicates",
+  "gives"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   141
+  ]
+ ],
+ "center": [
+  28,
+  141
+ ],
+ "quote": " But by communication with the water, whose external pressure it indicates, it gives our depth at the same time.”",
+ "contrast": "“It is actually a manometer.",
+ "previous": 0.6466308832168579,
+ "link": 2058,
+ "similarity": 0.6916,
+ "note": "邻段对照，线索「But」。跨章 2058，共词 manometer。",
+ "ask": "结合「external」，观察者看不到什么？",
+ "interpretation": "该句说明该装置虽为压力计，但通过与水体的连通，能感知外部水压并同步推算出深度。此处“communication with the water”指物理连通，使压力计能直接响应水压变化；“whose external pressure”明确水体是压力来源。但原文未解释为何水压与深度存在线性关系，也未说明装置如何排除水温或盐度对压力读数的影响。",
+ "anchor": "But by communication with the water, whose external pressure it indica",
+ "offset": 29,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 141,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

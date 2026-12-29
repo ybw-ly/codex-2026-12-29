@@ -1,0 +1,52 @@
+{
+ "id": 896,
+ "text": "“Really?”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "32",
+   9
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "really"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ]
+ ],
+ "center": [
+  0,
+  9
+ ],
+ "quote": "“Really?”",
+ "contrast": "",
+ "previous": 0.31898409128189087,
+ "link": 1448,
+ "similarity": 0.7178,
+ "note": "与上段关联较弱。跨章 1448，向量相近，未命中共词。",
+ "ask": "结合「really」，答复改变了先前哪项要求？",
+ "interpretation": "“Really?” 是一个语气词，用于表达惊讶、质疑或不信任，常出现在对话中作为对前文陈述的反应。它暗示说话者对所听内容持保留态度，可能隐含“你确定吗？”或“这可信吗？”的潜台词。该短语本身无实质信息，但通过语境可推断说话者情绪或立场。未解决的问题是：说话者为何在此刻提出质疑？是否有隐藏动机或未明示的背景信息？",
+ "anchor": "“Really?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 107,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你确定吗？",
+  "这可信吗？"
+ ]
+}

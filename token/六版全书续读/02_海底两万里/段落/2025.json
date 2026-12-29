@@ -1,0 +1,56 @@
+{
+ "id": 2025,
+ "text": "I looked at the last rays crowning the peak, and the shadows mounting by degrees up its slopes. At that moment Captain Nemo, resting with his hand on my shoulder, said:",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "48",
+   168
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "crowning",
+  "mounting",
+  "slopes",
+  "shoulder"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   168
+  ]
+ ],
+ "center": [
+  95,
+  168
+ ],
+ "quote": " At that moment Captain Nemo, resting with his hand on my shoulder, said:",
+ "contrast": "I looked at the last rays crowning the peak, and the shadows mounting by degrees up its slopes.",
+ "previous": 0.6546021699905396,
+ "link": 747,
+ "similarity": 0.766,
+ "note": "邻段对照。跨章 747，共词 rays, moment, nemo。",
+ "ask": "结合「crowning」，观察者看不到什么？",
+ "interpretation": "此时尼莫船长手搭在我肩上，动作自然，暗示他正与我共享观景时刻，同时可能传递某种无声的引导或情感联结。此动作与“last rays”和“shadows mounting”形成视觉与触觉的双重沉浸，强化场景的静谧与权威感。但原文未说明他为何在此刻说话，也未交代其话语内容与眼前景象的关联，这一行为动机尚待解释。",
+ "anchor": "At that moment Captain Nemo, resting with his hand on my shoulder, sai",
+ "offset": 96,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 154,
+  "total_tokens": 251,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

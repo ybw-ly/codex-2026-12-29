@@ -1,0 +1,64 @@
+{
+ "id": 2333,
+ "text": "About four in the afternoon, being no longer able to contain my impatience, I went to the central staircase. The panel was open, and I ventured on to the platform. The captain was still walking up and down with an agitated step. He was looking at the ship, which was five or six miles to leeward.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "36",
+   296
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "impatience",
+  "leeward",
+  "ventured",
+  "afternoon"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   163
+  ],
+  [
+   163,
+   228
+  ],
+  [
+   228,
+   296
+  ]
+ ],
+ "center": [
+  0,
+  108
+ ],
+ "quote": "About four in the afternoon, being no longer able to contain my impatience, I went to the central staircase.",
+ "contrast": " He was looking at the ship, which was five or six miles to leeward.",
+ "previous": 0.722940981388092,
+ "link": 2091,
+ "similarity": 0.7717,
+ "note": "延续上段。跨章 2091，共词 five, went, miles。",
+ "ask": "结合「impatience」，行动改变了谁的处境？",
+ "interpretation": "下午四点左右，我因无法再压抑焦躁情绪而前往中央楼梯。此时船长仍在甲板上踱步，神情焦躁，目光投向五到六海里外的船只。此句明示“我”因等待而焦躁，与船长的焦虑形成情绪呼应，暗示两人皆因等待结果而紧张。未解问题：为何“我”如此急切？是否与船长所关注的船只有关？",
+ "anchor": "About four in the afternoon, being no longer able to contain my impati",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 183,
+  "total_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

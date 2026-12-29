@@ -1,0 +1,71 @@
+{
+ "id": 1485,
+ "text": "At this moment seven men of the crew, mute and immovable as ever, mounted the platform. One carried a harpoon and a line similar to those employed in catching whales. The pinnace was lifted from the bridge, pulled from its socket, and let down into the sea. Six oarsmen took their seats, and the coxswain went to the tiller. Ned, Conseil, and I went to the back of the boat.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "23",
+   374
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "oarsmen",
+  "pulled",
+  "socket",
+  "tiller"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   166
+  ],
+  [
+   166,
+   257
+  ],
+  [
+   257,
+   324
+  ],
+  [
+   324,
+   374
+  ]
+ ],
+ "center": [
+  257,
+  324
+ ],
+ "quote": " Six oarsmen took their seats, and the coxswain went to the tiller.",
+ "contrast": " One carried a harpoon and a line similar to those employed in catching whales.",
+ "previous": 0.5316706299781799,
+ "link": 2230,
+ "similarity": 0.8055,
+ "note": "邻段对照。跨章 2230，共词 lifted, harpoon, took, down。",
+ "ask": "结合「oarsmen」，行动改变了谁的处境？",
+ "interpretation": "六名划桨手入座，舵手前往舵柄处，表明小艇已准备就绪，进入操控阶段。此动作与前文“七名船员登台”“小艇下水”形成操作序列，体现分工明确。舵手位置暗示小艇将由其操控方向，而划桨手负责推进。但原文未说明舵手如何指挥或协调划桨手，也未交代小艇下水后是否立即启航，存在操作流程未展开的问题。",
+ "anchor": "Six oarsmen took their seats, and the coxswain went to the tiller.",
+ "offset": 258,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 213,
+  "total_tokens": 321,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "七名船员登台",
+  "小艇下水"
+ ]
+}

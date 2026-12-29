@@ -1,0 +1,21 @@
+{
+  "domain": "12_维修工位",
+  "project": "pc9c0b777a1d3419f",
+  "node": "ne823999c887049e1",
+  "rev": 4,
+  "trial": "解构室 · 12_维修工位",
+  "card": "item:57f53fc34e7bcea80666a0b58a218fc2",
+  "asset": "made:e899fdae08a6af362485d29234944ac1",
+  "sha": "b84dfe02e0a6947609f084d121f873c006a9a97e60b191188b0c05b632c0d052",
+  "ops": [
+    [
+      "resize",
+      {
+        "width": 774,
+        "height": 435,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

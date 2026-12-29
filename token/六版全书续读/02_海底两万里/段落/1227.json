@@ -1,0 +1,71 @@
+{
+ "id": 1227,
+ "text": "We were furrowing the waters of the Indian Ocean, a vast liquid plain with a surface of 1,200,000,000 acres, and whose waters are so clear and transparent that anyone leaning over them would turn giddy. The Nautilus usually floated between fifty and a hundred fathoms deep. We went on so for some days. To anyone but myself, who had a great love for the sea, the hours would have seemed long and monotonous; but the daily walks on the platform, when I steeped myself in the reviving air of the ocean, the sight of the rich waters through the windows of the saloon, the books in the library, the compiling of my memoirs, took up all my time, and left me not a moment of ennui or weariness.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "10",
+   688
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "anyone",
+  "usually",
+  "walks",
+  "reviving"
+ ],
+ "spans": [
+  [
+   0,
+   202
+  ],
+  [
+   202,
+   273
+  ],
+  [
+   273,
+   302
+  ],
+  [
+   302,
+   547
+  ],
+  [
+   547,
+   688
+  ]
+ ],
+ "center": [
+  0,
+  202
+ ],
+ "quote": "We were furrowing the waters of the Indian Ocean, a vast liquid plain with a surface of 1,200,000,000 acres, and whose waters are so clear and transparent that anyone leaning over them would turn giddy.",
+ "contrast": " To anyone but myself, who had a great love for the sea, the hours would have seemed long and monotonous; but the daily walks on the platform, when I steeped myself in the reviving air of the ocean, the sight of the rich waters through the windo",
+ "previous": 0.6170282363891602,
+ "link": 1852,
+ "similarity": 0.7781,
+ "note": "邻段对照，线索「but」。跨章 1852，共词 books, ocean, library, fathoms。",
+ "ask": "结合「anyone」，观察者看不到什么？",
+ "interpretation": "“furrowing the waters” 是一个比喻，指潜艇在海面下航行时如犁田般划开海水，暗示其持续、稳定、有节奏的移动。短语中“vast liquid plain”强调印度洋的辽阔与平坦，与“furrowing”形成视觉对比：犁地是土地上的动作，而此处是水下，突显航行的深度与广度。明示的是航行状态与海域特征，但未说明为何用“furrowing”而非“slicing”或“plowing”，其隐喻选择未被解释。",
+ "anchor": "We were furrowing the waters of the Indian Ocean, a vast liquid plain ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 285,
+  "total_tokens": 408,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "slicing",
+  "plowing"
+ ]
+}

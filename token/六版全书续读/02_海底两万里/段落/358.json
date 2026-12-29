@@ -1,0 +1,56 @@
+{
+ "id": 358,
+ "text": "The door shut.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "35",
+   14
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "shut",
+  "door"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ]
+ ],
+ "center": [
+  0,
+  14
+ ],
+ "quote": "The door shut.",
+ "contrast": "",
+ "previous": 0.3882341682910919,
+ "link": 1703,
+ "similarity": 0.6345,
+ "note": "邻段对照。跨章 1703，共词 door。",
+ "ask": "结合「shut」，行动改变了谁的处境？",
+ "interpretation": "“the door shut”是动作的完成式，表明门已关闭，动作已发生且无后续。此短语无主语，暗示动作由外力或环境触发，非人物主动。它与前文可能存在的“开门”或“人靠近”形成对比，强调状态突变。未说明是谁或什么导致门关，也未交代门关闭后的情境，留下“为何关”与“后果如何”的悬而未决。",
+ "anchor": "The door shut.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 108,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the door shut",
+  "开门",
+  "人靠近",
+  "为何关",
+  "后果如何"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": 483,
+ "text": "A fiendish rage animated him as he said this; his face was wrinkled into contortions too horrible for human eyes to behold; but presently he calmed himself and proceeded—",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "7",
+   170
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "wrinkled",
+  "calmed",
+  "contortions",
+  "fiendish"
+ ],
+ "spans": [
+  [
+   0,
+   170
+  ]
+ ],
+ "center": [
+  0,
+  170
+ ],
+ "quote": "A fiendish rage animated him as he said this; his face was wrinkled into contortions too horrible for human eyes to behold; but presently he calmed himself and proceeded—",
+ "contrast": "",
+ "previous": 0.5499593615531921,
+ "link": 738,
+ "similarity": 0.6965,
+ "note": "邻段对照，线索「but」。跨章 738，共词 horrible, face, rage, eyes。",
+ "ask": "结合「wrinkled」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述人物在说话时被一种恶魔般的愤怒驱动，面部因极度扭曲而呈现非人形态，暗示其情绪失控但随即自我克制。此短语通过“fiendish rage”与“wrinkled in contortions”形成情绪强度与外貌表现的双重强化，凸显其心理状态的极端性。未解决的问题：为何他能“presently calmed himself”？情绪转变是否具有内在逻辑？",
+ "anchor": "A fiendish rage animated him as he said this; his face was wrinkled in",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 157,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "wrinkled in contortions",
+  "presently calmed himself"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 2306,
+ "text": "“What is that ship, Ned?”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "9",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "ship"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“What is that ship, Ned?”",
+ "contrast": "",
+ "previous": 0.4785444140434265,
+ "link": 2184,
+ "similarity": 0.7326,
+ "note": "邻段对照。跨章 2184，向量相近，未命中共词。",
+ "ask": "结合「ship」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者对“Ned”所指船只的直接询问，明示了对话者正试图识别或确认某艘船的身份。其结构为疑问句，语义聚焦于“那艘船”，暗示说话人已注意到该船但不确定其性质或归属。短语中“Ned”是特定称呼，表明对话者与Ned有直接关联。未解决的问题是：提问者为何仅问“那艘船”而不提其他背景，如位置、时间或目的？",
+ "anchor": "“What is that ship, Ned?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 115,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那艘船",
+  "那艘船"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": 1093,
+ "text": "“M. Aronnax,” quietly answered Captain Nemo, “they will not enter the hatches of the Nautilus in that way, even if they were open.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "95",
+   131
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "enter",
+  "hatches",
+  "quietly",
+  "answered"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   131
+  ]
+ ],
+ "center": [
+  3,
+  131
+ ],
+ "quote": " Aronnax,” quietly answered Captain Nemo, “they will not enter the hatches of the Nautilus in that way, even if they were open.”",
+ "contrast": "“M.",
+ "previous": 0.5743473172187805,
+ "link": 2267,
+ "similarity": 0.829,
+ "note": "邻段对照，线索「if」。跨章 2267，共词 aronnax, will, nautilus。",
+ "ask": "结合「enter」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长平静回应阿龙纳斯，指出敌人不会以那种方式进入鹦鹉螺号舱口，即便舱口敞开。此语暗示船体防御严密，或敌人缺乏有效手段突破。其“quietly”语气强化自信与掌控感，暗示此前已评估过敌情。未说明敌人具体手段或舱口状态，亦未解释为何“即使敞开”也无效，留下防御机制细节未解。",
+ "anchor": "Aronnax,” quietly answered Captain Nemo, “they will not enter the hatc",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 154,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "即使敞开"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "713d15b0dacb69952d943c541947156ab7f9b96679ca9395bc9a541b9d4d4be1",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 960,
+        "height": 540,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 12_讲座画面",
+    "id": "made:5de37a8a59b1bc58e28649575d4fe86f",
+    "version": "e921853a70c9be64"
+  },
+  "output": "forward.png",
+  "sha": "7d6e9db2739d5142e1f06c61ece61bbb14032c6b65ad6d488ef7f4c86836197d"
+}

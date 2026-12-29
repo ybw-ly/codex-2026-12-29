@@ -1,0 +1,51 @@
+{
+ "id": 2361,
+ "text": "“What country is it?”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "9",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "country"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“What country is it?”",
+ "contrast": "",
+ "previous": 0.4300503134727478,
+ "link": 1435,
+ "similarity": 0.7336,
+ "note": "邻段对照。跨章 1435，向量相近，未命中共词。",
+ "ask": "结合「country」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接疑问句，用于询问某地所属国家，语义聚焦于地理归属。其结构“what country”表明提问者已知地点但不确定国别，而“is it”则暗示该地点在语境中已被提及或指代。此句未提供任何背景信息，仅作确认性提问。未解决的问题是：提问者如何得知该地点存在，却不知其国别？",
+ "anchor": "“What country is it?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 111,
+  "total_tokens": 203,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what country"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": 453,
+ "text": "“No, sir, it is clemency. You are my prisoners of war. I keep you, when I could, by a word, plunge you into the depths of the ocean. You attacked me. You came to surprise a secret which no man in the world must penetrate—the secret of my whole existence. And you think that I am going to send you back to that world which must know me no more? Never! In retaining you, it is not you whom I guard—it is myself.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "43",
+   410
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "secret",
+  "world",
+  "send",
+  "plunge"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   54
+  ],
+  [
+   54,
+   132
+  ],
+  [
+   132,
+   149
+  ],
+  [
+   149,
+   254
+  ],
+  [
+   254,
+   343
+  ],
+  [
+   343,
+   350
+  ],
+  [
+   350,
+   410
+  ]
+ ],
+ "center": [
+  350,
+  410
+ ],
+ "quote": " In retaining you, it is not you whom I guard—it is myself.”",
+ "contrast": " You are my prisoners of war.",
+ "previous": 0.5679866671562195,
+ "link": 2275,
+ "similarity": 0.7391,
+ "note": "邻段对照。跨章 2275，共词 keep。",
+ "ask": "结合「secret」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话揭示了说话者保留敌人的动机并非出于对敌人的保护或怜悯，而是出于自我守护。他强调敌人并非被“守护”的对象，真正的守护目标是“自己”。这暗示他所保留的敌人可能与他自身秘密或存在本质相关，敌人是其秘密的威胁或见证者。未解决的问题是：他为何认为敌人会威胁到“自己”，而“自己”又具体指什么？",
+ "anchor": "In retaining you, it is not you whom I guard—it is myself.”",
+ "offset": 351,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 216,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "守护",
+  "自己",
+  "自己",
+  "自己"
+ ]
+}

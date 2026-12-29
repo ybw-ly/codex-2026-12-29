@@ -1,0 +1,57 @@
+{
+ "id": 284,
+ "text": "“Leave me! Leave me!” I said to him.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "32",
+   36
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "leave"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   21
+  ],
+  [
+   21,
+   36
+  ]
+ ],
+ "center": [
+  10,
+  21
+ ],
+ "quote": " Leave me!”",
+ "contrast": " I said to him.",
+ "previous": 0.46887287497520447,
+ "link": 2383,
+ "similarity": 0.7167,
+ "note": "邻段对照。跨章 2383，向量相近，未命中共词。",
+ "ask": "结合「leave」，答复改变了先前哪项要求？",
+ "interpretation": "“Leave me!” 是主角对某人发出的强烈拒绝指令，表明其情绪激动且希望被彻底隔绝。该短语重复两次，强化了情绪的紧迫性与抗拒性，暗示对方的介入已引发主角的强烈不适。此指令未说明对方身份或具体情境，仅聚焦于主角的主观意愿。未解决的问题：为何主角如此抗拒？对方行为是否构成威胁或冒犯？",
+ "anchor": "Leave me!”",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 115,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

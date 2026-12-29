@@ -1,0 +1,55 @@
+{
+ "id": 2357,
+ "text": "“When shall we go?” I asked.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "5",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“When shall we go?”",
+ "contrast": " I asked.",
+ "previous": 0.47934430837631226,
+ "link": 1631,
+ "similarity": 0.8502,
+ "note": "邻段对照。跨章 1631，共词 asked。",
+ "ask": "结合「asked」，答复改变了先前哪项要求？",
+ "interpretation": "“when shall we go?” 是一个直接询问行动时间的疑问句，体现说话人对行程安排的主动推进。该短语以shall强调提议或征询，暗示说话人期待对方回应或共同决策。其简洁结构凸显紧迫感，但未说明具体目的地或原因，也未交代对方是否已知计划。原文未解释为何此刻提出此问，也未说明对方可能的反应或后续行动。",
+ "anchor": "“When shall we go?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 113,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "when shall we go?"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 1263,
+ "text": "This question seemed a very hard one.",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "14",
+   37
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "hard",
+  "question"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "This question seemed a very hard one.",
+ "contrast": "",
+ "previous": 0.4379180371761322,
+ "link": 28,
+ "similarity": 0.6449,
+ "note": "邻段对照。跨章 28，共词 question。",
+ "ask": "结合「hard」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示说话者主观感受，认为此问题“非常难”，暗示其复杂性或挑战性。此判断可能基于当前认知或经验，但未说明“难”的具体标准，如逻辑复杂、缺乏信息或时间紧迫。未解释为何“难”，也未说明是否他人亦觉其难，故“难”的程度与原因仍属未解问题。",
+ "anchor": "This question seemed a very hard one.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 116,
+  "total_tokens": 198,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "非常难"
+ ]
+}

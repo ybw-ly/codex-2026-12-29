@@ -1,0 +1,76 @@
+{
+ "id": 728,
+ "text": "At the captain’s call two of the ship’s crew came to help us to dress in these heavy and impervious clothes, made of India-rubber without seam, and constructed expressly to resist considerable pressure. One would have thought it a suit of armor, both supple and resisting. This suit formed trousers and waistcoat. The trousers were finished off with thick boots, weighted with heavy leaden soles. The texture of the waistcoat was held together by bands of copper, which crossed the chest, protecting it from the great pressure of the water, and leaving the lungs free to act; the sleeves ended in gloves, which in no way restrained the movement of the hands. There was a vast difference noticeable between these consummate apparatus and the old cork breastplates, jackets, and other contrivances in vogue during the eighteenth century.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "12",
+   835
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "trousers",
+  "suit",
+  "waistcoat",
+  "heavy"
+ ],
+ "spans": [
+  [
+   0,
+   202
+  ],
+  [
+   202,
+   272
+  ],
+  [
+   272,
+   313
+  ],
+  [
+   313,
+   396
+  ],
+  [
+   396,
+   641
+  ],
+  [
+   641,
+   658
+  ],
+  [
+   658,
+   835
+  ]
+ ],
+ "center": [
+  0,
+  202
+ ],
+ "quote": "At the captain’s call two of the ship’s crew came to help us to dress in these heavy and impervious clothes, made of India-rubber without seam, and constructed expressly to resist considerable pressure.",
+ "contrast": " There was a vast difference noticeable between these consummate apparatus and the old cork breastplates, jackets, and other contrivances in vogue during the eighteenth century.",
+ "previous": 0.24453049898147583,
+ "link": 1027,
+ "similarity": 0.7083,
+ "note": "与上段关联较弱。跨章 1027，共词 great, water。",
+ "ask": "结合「trousers」，观察者看不到什么？",
+ "interpretation": "在船长召唤下，两名船员前来协助我们穿戴这套厚重无接缝的橡胶服，其设计专为抵抗水压。此服由裤子、背心组成，配铅底靴与铜带胸甲，确保肺部自由呼吸且手部不受限。该装置相较十八世纪的软木护具有显著进步。未解决的问题：为何船长需亲自下令才安排穿戴？是否因操作复杂或安全考量？",
+ "anchor": "At the captain’s call two of the ship’s crew came to help us to dress ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 289,
+  "total_tokens": 386,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

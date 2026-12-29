@@ -1,0 +1,73 @@
+{
+ "id": 192,
+ "text": "Summer passed away in these occupations, and my return to Geneva was fixed for the latter end of autumn; but being delayed by several accidents, winter and snow arrived, the roads were deemed impassable, and my journey was retarded until the ensuing spring. I felt this delay very bitterly; for I longed to see my native town and my beloved friends. My return had only been delayed so long from an unwillingness to leave Clerval in a strange place, before he had become acquainted with any of its inhabitants. The winter, however, was spent cheerfully; and although the spring was uncommonly late, when it came its beauty compensated for its dilatoriness.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "21",
+   655
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "delayed",
+  "winter",
+  "spring",
+  "roads"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   257
+  ],
+  [
+   257,
+   349
+  ],
+  [
+   349,
+   509
+  ],
+  [
+   509,
+   655
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "Summer passed away in these occupations, and my return to Geneva was fixed for the latter end of autumn; but being delayed by several accidents, winter and snow arrived, the roads were deemed impassable, and my journey was retarded until the ens",
+ "contrast": " The winter, however, was spent cheerfully; and although the spring was uncommonly late, when it came its beauty compensated for its dilatoriness.",
+ "previous": 0.5557217001914978,
+ "link": 500,
+ "similarity": 0.7531,
+ "note": "邻段对照，线索「but」。跨章 500，共词 return, delay, geneva, several。",
+ "ask": "结合「delayed」，行动改变了谁的处境？",
+ "interpretation": "夏季在这些事务中悄然流逝，我原定于秋末返回日内瓦，但因意外耽搁，冬雪降临，道路被判定无法通行，行程被迫延至次年春天。此句明示“夏季”与“返回计划”之间的时间关联，暗示原定行程因外部因素被迫推迟。作者未解释“意外”具体为何，亦未说明“这些事务”是否指代工作或社交活动，此为原文未解决之细节。",
+ "anchor": "Summer passed away in these occupations, and my return to Geneva was f",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 248,
+  "total_tokens": 349,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "夏季",
+  "返回计划",
+  "意外",
+  "这些事务"
+ ]
+}

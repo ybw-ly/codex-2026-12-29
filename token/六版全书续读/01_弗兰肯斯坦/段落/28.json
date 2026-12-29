@@ -1,0 +1,68 @@
+{
+ "id": 28,
+ "text": "Yet do not suppose, because I complain a little, or because I can conceive a consolation for my toils which I may never know, that I am wavering in my resolutions. Those are as fixed as fate; and my voyage is only now delayed until the weather shall permit my embarkation. The winter has been dreadfully severe; but the spring promises well, and it is considered as a remarkably early season; so that perhaps I may sail sooner than I expected. I shall do nothing rashly: you know me sufficiently to confide in my prudence and con siderateness whenever the safety of others is committed to my care.",
+ "chapter": "Letter II",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "31",
+   597
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "because",
+  "resolutions",
+  "embarkation",
+  "promises"
+ ],
+ "spans": [
+  [
+   0,
+   163
+  ],
+  [
+   163,
+   272
+  ],
+  [
+   272,
+   443
+  ],
+  [
+   443,
+   597
+  ]
+ ],
+ "center": [
+  443,
+  597
+ ],
+ "quote": " I shall do nothing rashly: you know me sufficiently to confide in my prudence and con siderateness whenever the safety of others is committed to my care.",
+ "contrast": "Yet do not suppose, because I complain a little, or because I can conceive a consolation for my toils which I may never know, that I am wavering in my resolutions.",
+ "previous": 0.6192795634269714,
+ "link": 37,
+ "similarity": 0.7593,
+ "note": "邻段对照，线索「Yet」。跨章 37，共词 rashly。",
+ "ask": "结合「because」，转变之前的必要条件是什么？",
+ "interpretation": "作者强调自己行事谨慎，不会轻率行动，同时暗示他人对其判断力的信任。此句承接前文“我决心坚定”，用“你足够了解我”强化其可靠性，将个人意志与责任担当结合。明示的是作者的克制与他人对其的信任，但未解决的问题是：为何作者如此强调“他人托付安全”时的谨慎，而未说明当前处境中具体风险或他人角色？",
+ "anchor": "I shall do nothing rashly: you know me sufficiently to confide in my p",
+ "offset": 444,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 246,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我决心坚定",
+  "你足够了解我",
+  "他人托付安全"
+ ]
+}

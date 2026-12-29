@@ -1,0 +1,70 @@
+{
+ "id": 1794,
+ "text": "What a light shot through my mind! Atlantis, the ancient Meropis of Theopompus, the Atlantis of Plato, that continent denied by Origen, Jamblichus, D‘Anville, Malte-Brun, and Humboldt, who placed its disappearance among the legendary tales admitted by Posidonius, Pliny, Ammianus Marcellinus, Tertullian, Engel, Buffon, and D’Avezac. I had it there now before my eyes, bearing upon it the unexceptionable testimony of its catastrophe. The region thus ingulfed was beyond Europe, Asia, and Lybia, beyond the columns of Hercules, where those powerful people, the Atlantides, lived, against whom the first wars of ancient Greece were waged.",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "56",
+   637
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "atlantis",
+  "ancient",
+  "beyond",
+  "tales"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   279
+  ],
+  [
+   279,
+   333
+  ],
+  [
+   333,
+   434
+  ],
+  [
+   434,
+   637
+  ]
+ ],
+ "center": [
+  34,
+  279
+ ],
+ "quote": " Atlantis, the ancient Meropis of Theopompus, the Atlantis of Plato, that continent denied by Origen, Jamblichus, D‘Anville, Malte-Brun, and Humboldt, who placed its disappearance among the legendary tales admitted by Posidonius, Pliny, Ammianus",
+ "contrast": " The region thus ingulfed was beyond Europe, Asia, and Lybia, beyond the columns of Hercules, where those powerful people, the Atlantides, lived, against whom the first wars of ancient Greece were waged.",
+ "previous": 0.5864022970199585,
+ "link": 1590,
+ "similarity": 0.6599,
+ "note": "邻段对照。跨章 1590，共词 mind, eyes。",
+ "ask": "结合「atlantis」，观察者看不到什么？",
+ "interpretation": "该段落明确指出“Atlantis”这一名称在不同古文献中被多次提及，如Theopompus所称的“Meropis”与Plato笔下的“Atlantis”，暗示其历史渊源可追溯至多个古代作者。作者将这些名称视为同一地理实体的不同表述，强调其被多位学者（如Origen、Humboldt等）否定或边缘化，但作者却主张其存在并具灾难性沉没的实证。未解决的问题是：为何这些作者虽提及该地，却普遍将其视为传说，而作者却能从“无可争议的证词”中重建其存在？",
+ "anchor": "Atlantis, the ancient Meropis of Theopompus, the Atlantis of Plato, th",
+ "offset": 35,
+ "usage": {
+  "completion_tokens": 138,
+  "prompt_tokens": 280,
+  "total_tokens": 418,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无可争议的证词"
+ ]
+}

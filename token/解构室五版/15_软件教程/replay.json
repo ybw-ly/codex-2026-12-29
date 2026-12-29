@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "end": 5,
+    "frames": 5,
+    "score": 0.0,
+    "motion": 0.002,
+    "meanLight": 176.26,
+    "decoded_sha256": "0256d6b8cdebeea0c3ffb51a8f6ec6758a5453ff035251aef0edd90a239f4fe3"
+  },
+  {
+    "id": 2,
+    "start": 5,
+    "end": 64,
+    "frames": 59,
+    "score": 73.39,
+    "motion": 1.088,
+    "meanLight": 173.72,
+    "decoded_sha256": "1cd385d60937576f905a47ea67c47f7268389dd03fb27c160a1060a3d1b2b111"
+  },
+  {
+    "id": 3,
+    "start": 64,
+    "end": 115,
+    "frames": 51,
+    "score": 104.91,
+    "motion": 0.207,
+    "meanLight": 208.56,
+    "decoded_sha256": "34071018045cd42de3b09deba7bc83a7f6a0822f0b30db2b35ed5c7bfd832128"
+  },
+  {
+    "id": 4,
+    "start": 115,
+    "end": 122,
+    "frames": 7,
+    "score": 28.88,
+    "motion": 0.015,
+    "meanLight": 189.74,
+    "decoded_sha256": "903f071d236c1441a85e1ec9fb4fbbcac8dc73a66083f3ed1dec4b49bec51df9"
+  },
+  {
+    "id": 5,
+    "start": 122,
+    "end": 143,
+    "frames": 21,
+    "score": 21.41,
+    "motion": 0.133,
+    "meanLight": 178.38,
+    "decoded_sha256": "bb90626e86ba895a11c89bf0708957e7ffa82a7c6e61d45b3d647e7561b5424b"
+  },
+  {
+    "id": 6,
+    "start": 143,
+    "end": 159,
+    "frames": 16,
+    "score": 24.2,
+    "motion": 1.228,
+    "meanLight": 207.09,
+    "decoded_sha256": "e42bdbb2394d5ea1246425849ab66f906bbed0901edb20b7c41121ccf771dd36"
+  },
+  {
+    "id": 7,
+    "start": 159,
+    "end": 181,
+    "frames": 22,
+    "score": 62.65,
+    "motion": 0.296,
+    "meanLight": 169.59,
+    "decoded_sha256": "60119661e4bb64aefd94f7cfb037bf3c5a5225ad2aef7784fa3e4b275bd6f404"
+  },
+  {
+    "id": 8,
+    "start": 181,
+    "end": 188,
+    "frames": 7,
+    "score": 57.01,
+    "motion": 11.314,
+    "meanLight": 246.4,
+    "decoded_sha256": "506b33cce657b27ecd36c9bdde3578ddb3bb95c3b67f5440623d60c5f3c715bf"
+  },
+  {
+    "id": 9,
+    "start": 188,
+    "end": 205,
+    "frames": 17,
+    "score": 31.93,
+    "motion": 2.921,
+    "meanLight": 201.28,
+    "decoded_sha256": "7946de16863db7d0ae884ab41bd8c13aa57d30a959c18c985871bf663bdd5192"
+  },
+  {
+    "id": 10,
+    "start": 205,
+    "end": 213,
+    "frames": 8,
+    "score": 80.37,
+    "motion": 4.984,
+    "meanLight": 222.42,
+    "decoded_sha256": "421a6dc4bc8794d3819c95ed0b956254b4cacf830361a502cbca67075df3dd61"
+  },
+  {
+    "id": 11,
+    "start": 213,
+    "end": 224,
+    "frames": 11,
+    "score": 69.29,
+    "motion": 0.183,
+    "meanLight": 170.72,
+    "decoded_sha256": "1cabf31afcc6b8935d5a703251ab57acf68e2a6bea819917a0a4b2675b4e0a73"
+  },
+  {
+    "id": 12,
+    "start": 224,
+    "end": 236,
+    "frames": 12,
+    "score": 40.37,
+    "motion": 0.042,
+    "meanLight": 195.56,
+    "decoded_sha256": "4f8326698e6162d49f41bd5a4ebe5ea97585275717c91c036f2267b593f7b662"
+  },
+  {
+    "id": 13,
+    "start": 236,
+    "end": 245,
+    "frames": 9,
+    "score": 39.82,
+    "motion": 0.524,
+    "meanLight": 170.16,
+    "decoded_sha256": "a57db041feae508ba5ae85bc6b574c00606723017da2760b990ed01a0e83f098"
+  },
+  {
+    "id": 14,
+    "start": 245,
+    "end": 252,
+    "frames": 7,
+    "score": 65.41,
+    "motion": 0.108,
+    "meanLight": 220.58,
+    "decoded_sha256": "0ee2d14bc70e881392afd88be11c6e58db9d30b3273ca58b58ac70c1c2320c2a"
+  },
+  {
+    "id": 15,
+    "start": 252,
+    "end": 260,
+    "frames": 8,
+    "score": 86.87,
+    "motion": 0.009,
+    "meanLight": 190.81,
+    "decoded_sha256": "c8c374f7c03d6688a7090a25f31bd23a31ffa88171287195d66fc771217dfe56"
+  },
+  {
+    "id": 16,
+    "start": 260,
+    "end": 309,
+    "frames": 49,
+    "score": 20.45,
+    "motion": 0.186,
+    "meanLight": 204.55,
+    "decoded_sha256": "c314552f3facefb2f4feece5d26d3e623a004a5cf6d5a8baaaf9933624677845"
+  },
+  {
+    "id": 17,
+    "start": 309,
+    "end": 332,
+    "frames": 23,
+    "score": 61.39,
+    "motion": 2.698,
+    "meanLight": 230.25,
+    "decoded_sha256": "0e147410fed7c6e72647ba242134f7ecb85d5610c59c2fe15c402c90a45ceee4"
+  },
+  {
+    "id": 18,
+    "start": 332,
+    "end": 382,
+    "frames": 50,
+    "score": 65.84,
+    "motion": 0.562,
+    "meanLight": 203.0,
+    "decoded_sha256": "b2d28d33c7dcea1239b7de086a1da9ee3cab9bc07087ecb63fa9561e6849eef8"
+  },
+  {
+    "id": 19,
+    "start": 382,
+    "end": 396,
+    "frames": 14,
+    "score": 66.08,
+    "motion": 3.292,
+    "meanLight": 218.38,
+    "decoded_sha256": "efd57d4f8c4af48c9bf4fab09b82332defcc760544121718be50f06614de0832"
+  },
+  {
+    "id": 20,
+    "start": 396,
+    "end": 404,
+    "frames": 8,
+    "score": 14.54,
+    "motion": 8.064,
+    "meanLight": 251.42,
+    "decoded_sha256": "d6c1d476494bb094c8adcb4bd886fdff0990b8c44a3f4aa6e2d98ac854d904de"
+  },
+  {
+    "id": 21,
+    "start": 404,
+    "end": 449,
+    "frames": 45,
+    "score": 16.81,
+    "motion": 0.128,
+    "meanLight": 212.05,
+    "decoded_sha256": "177ab9f7b37e30f1725e8c5f84747011a813d71f32afd25d49f725b8a90135c6"
+  },
+  {
+    "id": 22,
+    "start": 449,
+    "end": 460,
+    "frames": 11,
+    "score": 16.41,
+    "motion": 0.091,
+    "meanLight": 203.71,
+    "decoded_sha256": "17e2606621643ebe392738d9512d20b8af541298a18834cf9843d836770144f4"
+  },
+  {
+    "id": 23,
+    "start": 460,
+    "end": 476,
+    "frames": 16,
+    "score": 21.73,
+    "motion": 0.077,
+    "meanLight": 191.54,
+    "decoded_sha256": "e6a6ddea7a115a702cf3d51cde1f74fd7a3eba93e260909a57be0beef82ab5d2"
+  },
+  {
+    "id": 24,
+    "start": 476,
+    "end": 506,
+    "frames": 30,
+    "score": 84.71,
+    "motion": 3.189,
+    "meanLight": 216.37,
+    "decoded_sha256": "786766aaabc6a758f4a5f2f357d7c2d9e3368182df838189b59c86e671beea9c"
+  },
+  {
+    "id": 25,
+    "start": 506,
+    "end": 514,
+    "frames": 8,
+    "score": 59.33,
+    "motion": 0.003,
+    "meanLight": 212.02,
+    "decoded_sha256": "5afe03076575c5cda5427dbdb03e0f445a5d7ad42021194fb26f0e70447c99b8"
+  },
+  {
+    "id": 26,
+    "start": 514,
+    "end": 550,
+    "frames": 36,
+    "score": 32.11,
+    "motion": 0.367,
+    "meanLight": 192.48,
+    "decoded_sha256": "50b8fbb84911768f08ad2798a979d709b7bca44658aa3e240fbbdd9ab018b34c"
+  },
+  {
+    "id": 27,
+    "start": 550,
+    "end": 568,
+    "frames": 18,
+    "score": 16.01,
+    "motion": 1.634,
+    "meanLight": 193.21,
+    "decoded_sha256": "7ecb5689b456dd00d09707f2f5ac26ec090fe813a20526e8e66c7b5b7479e167"
+  },
+  {
+    "id": 28,
+    "start": 568,
+    "end": 608,
+    "frames": 40,
+    "score": 38.91,
+    "motion": 0.459,
+    "meanLight": 248.14,
+    "decoded_sha256": "f989ac6dfaf8bc8cf3cd1c36e5ef0479015d3fbdf2fe854833beebcfb7d10bcb"
+  },
+  {
+    "id": 29,
+    "start": 608,
+    "end": 636,
+    "frames": 28,
+    "score": 77.35,
+    "motion": 0.102,
+    "meanLight": 192.94,
+    "decoded_sha256": "88676b3aff1be797975f33ac3a2f9c6d1b1ca789bb7827107849ac0ecc44606d"
+  },
+  {
+    "id": 30,
+    "start": 636,
+    "end": 652,
+    "frames": 16,
+    "score": 68.34,
+    "motion": 5.98,
+    "meanLight": 219.15,
+    "decoded_sha256": "837be093e242fd237c7d9bcf64de97541b559b7ea1f1314d8d23aa7dfbbb6faf"
+  },
+  {
+    "id": 31,
+    "start": 652,
+    "end": 665,
+    "frames": 13,
+    "score": 61.76,
+    "motion": 3.225,
+    "meanLight": 201.27,
+    "decoded_sha256": "10343dc7587facbb91d8942fb6773f110523c73846e713eba9e67f4f72565976"
+  },
+  {
+    "id": 32,
+    "start": 665,
+    "end": 672,
+    "frames": 7,
+    "score": 17.87,
+    "motion": 0.245,
+    "meanLight": 186.97,
+    "decoded_sha256": "c7d9158fb4a957e2b69c66df870cc9e8c3a3916582bc8149639b598480f5c6b3"
+  },
+  {
+    "id": 33,
+    "start": 672,
+    "end": 687,
+    "frames": 15,
+    "score": 20.26,
+    "motion": 0.061,
+    "meanLight": 196.55,
+    "decoded_sha256": "4c44219f872c4159467800d15ccf50e3f51e5611ef3a3760367ce00793268703"
+  },
+  {
+    "id": 34,
+    "start": 687,
+    "end": 746,
+    "frames": 59,
+    "score": 134.59,
+    "motion": 0.687,
+    "meanLight": 141.79,
+    "decoded_sha256": "ae07387e7fff47263ad88ada8e4c4881b17fc7fac5986fbb4c23cfe649f83c00"
+  }
+]

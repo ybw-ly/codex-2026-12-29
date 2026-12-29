@@ -1,0 +1,80 @@
+{
+ "id": 4,
+ "text": "The circumstance on which my story rests was suggested in casual conversation. It was commenced partly as a source of amusement, and partly as an expedient for exercising any untried resources of mind. Other motives were mingled with these as the work proceeded. I am by no means indifferent to the manner in which whatever moral tendencies exist in the sentiments or characters it contains shall affect the reader; yet my chief concern in this respect has been limited to the avoiding the enervating effects of the novels of the present day and to the exhibition of the amiableness of domestic affection, and the excellence of universal virtue. The opinions which naturally spring from the character and situation of the hero are by no means to be conceived as existing always in my own conviction; nor is any inference justly to be drawn from the following pages as prejudicing any philosophical doctrine of whatever kind.",
+ "chapter": "序与书信",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "4",
+   924
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "whatever",
+  "partly",
+  "means",
+  "indifferent"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   201
+  ],
+  [
+   201,
+   262
+  ],
+  [
+   262,
+   507
+  ],
+  [
+   507,
+   645
+  ],
+  [
+   645,
+   890
+  ],
+  [
+   890,
+   924
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "The circumstance on which my story rests was suggested in casual conversation.",
+ "contrast": " I am by no means indifferent to the manner in which whatever moral tendencies exist in the sentiments or characters it contains shall affect the reader; yet my chief concern in this respect has been limited to the avoiding the enervating effect",
+ "previous": 0.6452127695083618,
+ "link": 128,
+ "similarity": 0.7237,
+ "note": "邻段对照，线索「yet」。跨章 128，共词 affection。",
+ "ask": "结合「whatever」，行动改变了谁的处境？",
+ "interpretation": "该短语表明故事的核心情境源于一次随意的交谈，非刻意构思，暗示创作动机具有偶然性。作者强调故事起始时仅为消遣或锻炼思维，未预设严肃意图。此“偶然性”与后文“其他动机随写作推进而混入”形成对比，凸显创作过程的动态性。但未说明该情境如何具体影响情节发展，亦未解释为何“随意”反而成为故事根基，此为原文未解之点。",
+ "anchor": "The circumstance on which my story rests was suggested in casual conve",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 287,
+  "total_tokens": 390,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "偶然性",
+  "其他动机随写作推进而混入",
+  "随意"
+ ]
+}

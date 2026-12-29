@@ -1,0 +1,54 @@
+{
+ "id": 775,
+ "text": "There our diving-dress was taken off, not without some trouble; and, fairly worn out from want of food and sleep, I returned to my room, in great wonder at this surprising excursion at the bottom of the sea.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "27",
+   207
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "fairly",
+  "worn",
+  "wonder",
+  "surprising"
+ ],
+ "spans": [
+  [
+   0,
+   207
+  ]
+ ],
+ "center": [
+  0,
+  207
+ ],
+ "quote": "There our diving-dress was taken off, not without some trouble; and, fairly worn out from want of food and sleep, I returned to my room, in great wonder at this surprising excursion at the bottom of the sea.",
+ "contrast": "",
+ "previous": 0.5851403474807739,
+ "link": 1611,
+ "similarity": 0.7368,
+ "note": "邻段对照。跨章 1611，共词 sleep, returned, room。",
+ "ask": "结合「fairly」，转变之前的必要条件是什么？",
+ "interpretation": "潜水服在那被脱下，过程颇为费力；因饥饿与睡眠不足而筋疲力尽的我，回到房间，对海底之行感到惊讶。此处“not without some trouble”强调脱衣过程困难，暗示装备笨重或环境恶劣。但原文未说明为何脱衣如此费力，也未解释“令人惊讶”的具体原因，仅明示状态与感受，未解释触发惊讶的事件或动机。",
+ "anchor": "There our diving-dress was taken off, not without some trouble; and, f",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 163,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "令人惊讶"
+ ]
+}

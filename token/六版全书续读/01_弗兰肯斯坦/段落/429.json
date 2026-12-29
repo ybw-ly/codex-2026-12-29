@@ -1,0 +1,56 @@
+{
+ "id": 429,
+ "text": "“ ‘Where do these friends reside?’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "30",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "reside",
+  "friends"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ],
+  [
+   33,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  33
+ ],
+ "quote": "“ ‘Where do these friends reside?",
+ "contrast": "’",
+ "previous": 0.4123351275920868,
+ "link": 583,
+ "similarity": 0.6474,
+ "note": "邻段对照。跨章 583，向量相近，未命中共词。",
+ "ask": "结合「reside」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接引语，提问对象是“这些朋友”，询问其居住地，暗示说话者对朋友的居所尚不明确。此句在语境中可能用于确认或引发对朋友位置的讨论，与后续行动或对话有潜在关联。未说明说话者身份或朋友数量，亦未交代为何此刻需确认居所，故其动机与语境背景尚不明确。",
+ "anchor": "“ ‘Where do these friends reside?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 117,
+  "total_tokens": 206,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这些朋友"
+ ]
+}

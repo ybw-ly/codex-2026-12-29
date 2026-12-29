@@ -1,0 +1,56 @@
+{
+ "id": 1740,
+ "text": "I had no sooner expressed this regret than I felt that it must have wounded Captain Nemo.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "64",
+   89
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "expressed",
+  "sooner",
+  "wounded",
+  "regret"
+ ],
+ "spans": [
+  [
+   0,
+   89
+  ]
+ ],
+ "center": [
+  0,
+  89
+ ],
+ "quote": "I had no sooner expressed this regret than I felt that it must have wounded Captain Nemo.",
+ "contrast": "",
+ "previous": 0.4518129825592041,
+ "link": 785,
+ "similarity": 0.8009,
+ "note": "邻段对照。跨章 785，共词 nemo。",
+ "ask": "结合「expressed」，动机来自自述还是旁观推断？",
+ "interpretation": "作者刚表达遗憾，立刻意识到此举可能伤及尼莫船长。此句强调心理反应的即时性，“no sooner...than...”结构凸显因果连贯。作者推测对方情绪受损，但未说明尼莫船长实际反应，也未解释为何“遗憾”会引发“伤害感”。该推测属主观推断，缺乏直接证据支撑。",
+ "anchor": "I had no sooner expressed this regret than I felt that it must have wo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 134,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "no sooner...than...",
+  "遗憾",
+  "伤害感"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": 560,
+ "text": "“I have seen the Nautilus maneuver before the Abraham Lincoln, and I have my own ideas as to its speed. But this is not enough. We must see where we go. We must be able to direct it to the right, to the left, above, below. How do you get to the great depths, where you find an increasing resistance, which is rated by hundreds of atmospheres? How do you return to the surface of the ocean? And how do you maintain yourselves in the requisite medium? Am I asking too much?”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "39",
+   472
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "yourselves",
+  "maintain",
+  "increasing",
+  "asking"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ],
+  [
+   103,
+   127
+  ],
+  [
+   127,
+   152
+  ],
+  [
+   152,
+   222
+  ],
+  [
+   222,
+   342
+  ],
+  [
+   342,
+   389
+  ],
+  [
+   389,
+   449
+  ],
+  [
+   449,
+   472
+  ]
+ ],
+ "center": [
+  342,
+  389
+ ],
+ "quote": " How do you return to the surface of the ocean?",
+ "contrast": " But this is not enough.",
+ "previous": 0.4861822724342346,
+ "link": 2406,
+ "similarity": 0.7485,
+ "note": "邻段对照，线索「But」。跨章 2406，共词 find, right, ocean, nautilus。",
+ "ask": "结合「yourselves」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语聚焦潜艇从深海返回水面的机制，与前文“如何抵达深海”“如何维持介质”形成闭环式技术追问。作者强调深海环境的高压阻力，暗示返程需克服相同或更大挑战。明示的是对返程能力的质疑，隐含对推进系统或浮力控制的未解需求。原文未解决的问题是：具体采用何种装置或原理实现无损上浮，尤其在高压环境下是否依赖机械或化学手段。",
+ "anchor": "How do you return to the surface of the ocean?",
+ "offset": 343,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 220,
+  "total_tokens": 326,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "如何抵达深海",
+  "如何维持介质"
+ ]
+}

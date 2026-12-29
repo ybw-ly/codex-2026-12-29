@@ -1,0 +1,115 @@
+{
+ "id": 2162,
+ "text": "The equator was crossed. Twenty miles to the west were the Guianas, a French territory, on which we could have found an easy refuge; but a stiff breeze was blowing, and the furious waves would not have allowed a single boat to face them. Ned Land understood that, no doubt, for he spoke not a word about it. For my part, I made no allusion to his schemes of flight, for I would not urge him to make an attempt that must inevitably fail. I made the time pass pleasantly by interesting studies. During the days of April 11 th and 12th the Nautilus did not leave the surface of the sea, and the net brought in a marvelous haul of zoöphytes, fish, and reptiles. Some zoöphytes had been fished up by the chain of the nets; they were for the most part beautiful phyctallines, belonging to the actinidian family, and among other species the phyctalis protexta, peculiar to that part of the ocean, with a little cylindrical trunk, ornamented with vertical lines, speckled with red dots, crowning a marvelous blossoming of tentacles. As to the mollusks, they consisted of some I had already observed—turritellas, olive porphyras, with regular lines intercrossed, with red spots standing out plainly against the flesh; odd peteroceras, like petrified scorpions; translucid hyaleas, argonauts, cuttle-fish (excellent eating), and certain species of calmars that naturalists of antiquity have classed among the flying-fish, and that serve principally for bait for cod fishing. I had not an opportunity of studying several species of fish on these shores. Among the cartilaginous ones, petromyzons-pricka, a sort of eel, fifteen inches long, with a greenish head, violet fins, gray-blue back, brown belly, silvered and sown with bright spots, the pupil of the eye encircled with gold—a curious animal that the current of the Amazon had drawn to the sea, for they inhabit fresh waters—tuberculated streaks, with pointed snouts, and a long loose tail, armed with a long jagged sting; little sharks, a yard long, gray and whitish skin, and several rows of teeth, bent back, that are generally known by the name of pantouffles; vespertilios, a kind of red isosceles triangle, half a yard long, to which pectorals are attached by fleshy prolongations that make them look like bats, but that their horny appendage, situated near the nostrils, has given them the name of sea-unicorns; lastly, some species of balistæ, the curassavian, whose spots were of a brilliant gold color, and the capriscus of clear violet, and with varying shades like a pigeon’s throat.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "17",
+   2541
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "species",
+  "spots",
+  "violet",
+  "gray"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   237
+  ],
+  [
+   237,
+   307
+  ],
+  [
+   307,
+   436
+  ],
+  [
+   436,
+   492
+  ],
+  [
+   492,
+   657
+  ],
+  [
+   657,
+   902
+  ],
+  [
+   902,
+   1024
+  ],
+  [
+   1024,
+   1269
+  ],
+  [
+   1269,
+   1464
+  ],
+  [
+   1464,
+   1542
+  ],
+  [
+   1542,
+   1787
+  ],
+  [
+   1787,
+   2032
+  ],
+  [
+   2032,
+   2277
+  ],
+  [
+   2277,
+   2522
+  ],
+  [
+   2522,
+   2541
+  ]
+ ],
+ "center": [
+  24,
+  237
+ ],
+ "quote": " Twenty miles to the west were the Guianas, a French territory, on which we could have found an easy refuge; but a stiff breeze was blowing, and the furious waves would not have allowed a single boat to face them.",
+ "contrast": " As to the mollusks, they consisted of some I had already observed—turritellas, olive porphyras, with regular lines intercrossed, with red spots standing out plainly against the flesh; odd peteroceras, like petrified scorpions; translucid hyalea",
+ "previous": 0.7435390949249268,
+ "link": 797,
+ "similarity": 0.8421,
+ "note": "延续上段，线索「but」。跨章 797，共词 species, fish, gold, among。",
+ "ask": "结合「species」，观察者看不到什么？",
+ "interpretation": "该段落明示：船在赤道以南二十英里处，西边是法属圭亚那，本可作为避难所。但因强风与汹涌海浪，无人能乘小艇靠近。作者未提及其他人物的逃亡计划，因知其必败。此短语与后文“Ned Land沉默”“我未催促”形成对照——地理上可逃，实际却不可行。未解决的问题：为何作者明知可逃却不主动提议？是否因对Ned Land的判断？或另有隐情？",
+ "anchor": "Twenty miles to the west were the Guianas, a French territory, on whic",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 732,
+  "total_tokens": 857,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Ned Land沉默",
+  "我未催促"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": 1954,
+ "text": "“I can well believe you, captain,” said I, in a slightly ironical tone. “I believe you! Let us go ahead! There are no obstacles for us! Let us smash this iceberg! Let us blow it up; and if it resists, let us give the Nautilus wings to fly over it!”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "19",
+   248
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "believe",
+  "resists",
+  "ahead",
+  "ironical"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ],
+  [
+   71,
+   87
+  ],
+  [
+   87,
+   104
+  ],
+  [
+   104,
+   135
+  ],
+  [
+   135,
+   162
+  ],
+  [
+   162,
+   248
+  ]
+ ],
+ "center": [
+  135,
+  162
+ ],
+ "quote": " Let us smash this iceberg!",
+ "contrast": " Let us blow it up; and if it resists, let us give the Nautilus wings to fly over it!”",
+ "previous": 0.6825891137123108,
+ "link": 2245,
+ "similarity": 0.7668,
+ "note": "延续上段，线索「if」。跨章 2245，共词 nautilus。",
+ "ask": "结合「believe」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是说话者在确认对方可信后，提出激进的行动方案，以“砸碎”冰山为具体目标，体现其对技术能力的自信与冒险精神。与前文“Let us go ahead!”呼应，构成连贯的行动号召；后文“if it resists, let us give the Nautilus wings”则暗示其方案的极端性与幻想色彩。未解决的问题：为何选择“砸碎”而非绕行或融化？是否隐含对冰山象征意义的解读？",
+ "anchor": "Let us smash this iceberg!",
+ "offset": 136,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 172,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "砸碎",
+  "砸碎"
+ ]
+}

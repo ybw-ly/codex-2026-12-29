@@ -1,0 +1,58 @@
+{
+ "id": 1494,
+ "text": "“Curse it!” exclaimed the Canadian furiously; “I have missed it!”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "32",
+   65
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "furiously",
+  "missed",
+  "curse",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   65
+  ]
+ ],
+ "center": [
+  11,
+  65
+ ],
+ "quote": " exclaimed the Canadian furiously; “I have missed it!”",
+ "contrast": "“Curse it!”",
+ "previous": 0.4314396381378174,
+ "link": 2036,
+ "similarity": 0.7532,
+ "note": "邻段对照。跨章 2036，共词 exclaimed, canadian。",
+ "ask": "结合「furiously」，答复改变了先前哪项要求？",
+ "interpretation": "该短语表明加拿大人情绪激动地喊出“该死”，并承认自己错过目标。其“furiously”强调情绪强度，与“missed it”形成因果——因失误引发愤怒。此句为直接引语，明示人物反应与事件结果。未解决的问题：为何他如此执着于“它”？是否涉及前文未交代的赌注或任务？",
+ "anchor": "exclaimed the Canadian furiously; “I have missed it!”",
+ "offset": 12,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 131,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "该死"
+ ]
+}

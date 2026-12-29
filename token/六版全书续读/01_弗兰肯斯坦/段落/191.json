@@ -1,0 +1,92 @@
+{
+ "id": 191,
+ "text": "Clerval had never sympathised in my tastes for natural science; and his literary pursuits differed wholly from those which had occupied me. He came to the university with the design of making himself complete master of the oriental languages, as thus he should open a field for the plan of life he had marked out for himself. Resolved to pursue no inglorious career, he turned his eyes toward the East, as affording scope for his spirit of enterprise. The Persian, Arabic, and Sanscrit languages engaged his attention, and I was easily induced to enter on the same studies. Idleness had ever been irksome to me, and now that I wished to fly from reflection, and hated my former studies. I felt great relief in being the fellow-pupil with my friend, and found not only instruction but consolation in the works of the orientalists. I did not, like him, attempt a critical knowledge of their dialects, for I did not contemplate making any other use of them than temporary amusement. I read merely to understand their meaning, and they well repaid my labours. Their melancholy is soothing, and their joy elevating, to a degree I never experienced in studying the authors of any other country. When you read their writings, life appears to consist in a warm sun and a garden of roses—in the smiles and frowns of a fair enemy, and the fire that consumes your own heart. How different from the manly and heroical poetry of Greece and Rome!",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "20",
+   1432
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "making",
+  "languages",
+  "studies",
+  "read"
+ ],
+ "spans": [
+  [
+   0,
+   139
+  ],
+  [
+   139,
+   325
+  ],
+  [
+   325,
+   451
+  ],
+  [
+   451,
+   573
+  ],
+  [
+   573,
+   686
+  ],
+  [
+   686,
+   829
+  ],
+  [
+   829,
+   979
+  ],
+  [
+   979,
+   1055
+  ],
+  [
+   1055,
+   1188
+  ],
+  [
+   1188,
+   1363
+  ],
+  [
+   1363,
+   1432
+  ]
+ ],
+ "center": [
+  0,
+  139
+ ],
+ "quote": "Clerval had never sympathised in my tastes for natural science; and his literary pursuits differed wholly from those which had occupied me.",
+ "contrast": " I felt great relief in being the fellow-pupil with my friend, and found not only instruction but consolation in the works of the orientalists.",
+ "previous": 0.51408451795578,
+ "link": 528,
+ "similarity": 0.7769,
+ "note": "邻段对照，线索「but」。跨章 528，共词 languages, instruction, design, amusement。",
+ "ask": "结合「making」，观察者看不到什么？",
+ "interpretation": "Clerval从不认同我对自然科学的兴趣，他的学术志向完全不同于我。他立志精通东方语言，以此开启自己规划的人生道路，追求不凡事业。他选择东方语言，是因东方文化能激发其进取精神。我虽未深入研究语言学，却因他而被吸引，将阅读视为消遣与慰藉，而非学术追求。东方文学的抒情与情感深度，令我感到前所未有的共鸣，与希腊罗马的英雄诗风截然不同。原文未说明他为何最终放弃东方语言研究，或是否真正实现其人生规划。",
+ "anchor": "Clerval had never sympathised in my tastes for natural science; and hi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 419,
+  "total_tokens": 544,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

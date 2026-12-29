@@ -1,0 +1,60 @@
+{
+ "id": 1347,
+ "text": "About five yards from me a shadow appeared and sank to the ground. The disquieting idea of sharks shot through my mind, but I was mistaken; and once again it was not a monster of the ocean that we had anything to do with.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "37",
+   221
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "disquieting",
+  "shadow",
+  "anything",
+  "sank"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ],
+  [
+   66,
+   221
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "About five yards from me a shadow appeared and sank to the ground.",
+ "contrast": " The disquieting idea of sharks shot through my mind, but I was mistaken; and once again it was not a monster of the ocean that we had anything to do with.",
+ "previous": 0.6063715815544128,
+ "link": 762,
+ "similarity": 0.7099,
+ "note": "邻段对照，线索「but」。跨章 762，共词 mistaken, ground, monster, five。",
+ "ask": "结合「disquieting」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述一个位于作者五码外的阴影突然出现并坠地，暗示某种实体突然现身。此动作引发作者“鲨鱼”的联想，但随即被否定，说明该现象非海洋生物。阴影的“出现”与“下沉”形成视觉对比，强化其突兀性。但未明确该阴影为何物，是否自然现象或人为，原文未解答。",
+ "anchor": "About five yards from me a shadow appeared and sank to the ground.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 164,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鲨鱼",
+  "出现",
+  "下沉"
+ ]
+}

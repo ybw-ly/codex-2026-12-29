@@ -1,0 +1,76 @@
+{
+ "id": 30,
+ "text": "But to return to dearer considerations. Shall I meet you again, after having traversed immense seas, and returned by the most southern cape of Africa or America? I dare not expect such success, yet I cannot bear to look on the reverse of the picture. Continue for the present to write to me by every opportunity: I may receive your letters on some occasions when I need them most to support my spirits. I love you very tenderly. Remember me with affection, should you never hear from me again.—Your affectionate brother,",
+ "chapter": "Letter II",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "33",
+   520
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "reverse",
+  "occasions",
+  "southern",
+  "america"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   161
+  ],
+  [
+   161,
+   250
+  ],
+  [
+   250,
+   402
+  ],
+  [
+   402,
+   428
+  ],
+  [
+   428,
+   520
+  ]
+ ],
+ "center": [
+  39,
+  161
+ ],
+ "quote": " Shall I meet you again, after having traversed immense seas, and returned by the most southern cape of Africa or America?",
+ "contrast": "But to return to dearer considerations.",
+ "previous": 0.6625217199325562,
+ "link": 18,
+ "similarity": 0.7497,
+ "note": "延续上段，线索「But」。跨章 18，共词 meet, return。",
+ "ask": "结合「reverse」，答复改变了先前哪项要求？",
+ "interpretation": "作者设想自己穿越浩瀚海洋、绕行非洲或美洲最南端后重逢对方，此句以地理距离隐喻人生分离之遥远。他虽不敢奢望重逢，却无法接受彻底断绝联系的结局，故强调“继续通信”的必要性。该短语与后文“我可能在最需要精神支撑时收到你的信”形成因果：重逢无望，通信成唯一慰藉。未解问题：为何作者明知重逢无望，仍用“穿越海洋”等宏大意象？是情感投射，还是刻意营造悲壮氛围？",
+ "anchor": "Shall I meet you again, after having traversed immense seas, and retur",
+ "offset": 40,
+ "usage": {
+  "completion_tokens": 129,
+  "prompt_tokens": 225,
+  "total_tokens": 354,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "继续通信",
+  "我可能在最需要精神支撑时收到你的信",
+  "穿越海洋"
+ ]
+}

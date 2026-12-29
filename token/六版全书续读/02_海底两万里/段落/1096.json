@@ -1,0 +1,53 @@
+{
+ "id": 1096,
+ "text": "“Hardly.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "98",
+   9
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "hardly"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ]
+ ],
+ "center": [
+  0,
+  9
+ ],
+ "quote": "“Hardly.”",
+ "contrast": "",
+ "previous": 0.41257575154304504,
+ "link": 836,
+ "similarity": 0.6338,
+ "note": "邻段对照。跨章 836，向量相近，未命中共词。",
+ "ask": "结合「hardly」，观察者看不到什么？",
+ "interpretation": "“Hardly.” 是一个否定副词，表示“几乎不”，常用于强调否定程度。它通常与助动词或情态动词连用，如“hardly ever”或“hardly had he...”。该词在语境中常用于弱化或转折语气，暗示前文所述情况几乎不存在或极不成立。其后常接完成时态或过去时态，以强调动作的未发生性。原文未说明具体语境，故无法判断其是否用于转折、强调或反讽，需结合上下文确认其实际功能。",
+ "anchor": "“Hardly.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 108,
+  "total_tokens": 233,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "几乎不",
+  "hardly ever",
+  "hardly had he..."
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 426,
+ "text": "This question embarrassed me, for certainly Captain Farragut might not have hesitated. He might have thought it his duty to destroy a contrivance of this kind, as he would a gigantic narwhal.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "16",
+   191
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "embarrassed",
+  "contrivance",
+  "duty",
+  "hesitated"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ],
+  [
+   86,
+   191
+  ]
+ ],
+ "center": [
+  0,
+  86
+ ],
+ "quote": "This question embarrassed me, for certainly Captain Farragut might not have hesitated.",
+ "contrast": " He might have thought it his duty to destroy a contrivance of this kind, as he would a gigantic narwhal.",
+ "previous": 0.5782170295715332,
+ "link": 101,
+ "similarity": 0.7664,
+ "note": "邻段对照。跨章 101，共词 farragut, narwhal, kind, question。",
+ "ask": "结合「embarrassed」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话表明说话者因一个关于法拉格特舰长可能行为的问题而感到尴尬。他暗示法拉格特舰长若在类似情境下，不会犹豫，甚至可能视该装置为需摧毁的目标，如同对待一头巨大的独角鲸。此推论基于对法拉格特性格或职责的预设，但未说明该装置是否真实存在或当时是否有明确指令。原文未解释为何“我”会因这个假设而尴尬，也未说明法拉格特是否曾面临类似抉择。",
+ "anchor": "This question embarrassed me, for certainly Captain Farragut might not",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 156,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

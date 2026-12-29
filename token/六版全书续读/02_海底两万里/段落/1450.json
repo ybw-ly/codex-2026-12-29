@@ -1,0 +1,54 @@
+{
+ "id": 1450,
+ "text": "“But the cause of this surprise?”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "73",
+   33
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "surprise",
+  "cause"
+ ],
+ "spans": [
+  [
+   0,
+   33
+  ]
+ ],
+ "center": [
+  0,
+  33
+ ],
+ "quote": "“But the cause of this surprise?”",
+ "contrast": "",
+ "previous": 0.3858661353588104,
+ "link": 1179,
+ "similarity": 0.6188,
+ "note": "邻段对照，线索「But」。跨章 1179，向量相近，未命中共词。",
+ "ask": "结合「surprise」，转变之前的必要条件是什么？",
+ "interpretation": "该短语以转折语气引出对前文“惊讶”现象的追问，暗示作者已观察到某种反常反应，但尚未解释其根源。它与前文的“惊讶”形成因果关联，同时为下文提供解释空间。明示的是对原因的期待，但未说明“惊讶”具体指什么，也未交代触发该惊讶的事件或语境，因此读者仍需等待后续内容以填补这一认知缺口。",
+ "anchor": "“But the cause of this surprise?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 115,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "惊讶",
+  "惊讶",
+  "惊讶"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "project.json",
+  "source_sha": "29625c7f9432f2597052a4b73475664033d67a51bc378f3beedcd90c540994e5",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 08_几何工作室",
+    "id": "made:609942eaf39cc7cb491cb2b0a0d6f77a",
+    "version": "0ff5f84085f05cab"
+  },
+  "output": "forward.txt",
+  "sha": "99f054233f3a3df410896f2289ad8019256c0677f4faceb91bd62d642da3f35a"
+}

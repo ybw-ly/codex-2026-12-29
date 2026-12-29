@@ -1,0 +1,60 @@
+{
+ "id": 818,
+ "text": "Toward evening Clermont-Tonnerre was lost in the distance, and the route of the Nautilus was sensibly changed. After having crossed the Tropic of Capricorn in 135° longitude, it sailed W.N.W., making again for the tropical zone. Although the summer sun was very strong, we did not suffer from heat, for at fifteen or twenty fathoms below the surface the temperature did not rise above from ten to twelve degrees.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "11",
+   412
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "tonnerre",
+  "summer",
+  "clermont",
+  "zone"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   228
+  ],
+  [
+   228,
+   412
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "Toward evening Clermont-Tonnerre was lost in the distance, and the route of the Nautilus was sensibly changed.",
+ "contrast": " Although the summer sun was very strong, we did not suffer from heat, for at fifteen or twenty fathoms below the surface the temperature did not rise above from ten to twelve degrees.",
+ "previous": 0.40836799144744873,
+ "link": 796,
+ "similarity": 0.8029,
+ "note": "邻段对照，线索「Although」。跨章 796，共词 temperature, nautilus。",
+ "ask": "结合「tonnerre」，转变之前的必要条件是什么？",
+ "interpretation": "傍晚时分，克莱尔蒙-东内尔号在远方消失，潜艇航向随之调整。穿越南回归线后，它转向西北西，重返热带海域。虽烈日当空，舱内却无暑热，因水下十五至二十海深处温度仅十至十二度。航向变更与热环境稳定形成对比，暗示深度调节机制。但为何航向调整后仍能保持恒温？原文未解释温度稳定与航向改变的因果关系。",
+ "anchor": "Toward evening Clermont-Tonnerre was lost in the distance, and the rou",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 214,
+  "total_tokens": 320,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

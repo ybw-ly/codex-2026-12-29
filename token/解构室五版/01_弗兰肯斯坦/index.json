@@ -1,0 +1,61 @@
+{
+  "name": "弗兰肯斯坦",
+  "sha": "1e86e91452686239691aeaadecdaa723727eb06b88115b6a87baf15f4932cf92",
+  "source": "Frankenstein.epub",
+  "blocks": 789,
+  "chapters": 24,
+  "parts": [
+    {
+      "file": "part_01/forward.txt",
+      "sha": "0d9790ec84db5b79310168905e8168179a9876a42f6306bd6ebff3fbeed3a050",
+      "size": 95013
+    },
+    {
+      "file": "part_02/forward.txt",
+      "sha": "ce1a5084f8cebf475b72b10a698ffe62590a608fdde3f3348f51f3f4baf0c97b",
+      "size": 95770
+    },
+    {
+      "file": "part_03/forward.txt",
+      "sha": "b6480c541ce5c056d8491254a44d743442a22c21d6a574caf017e4be51d34849",
+      "size": 94705
+    },
+    {
+      "file": "part_04/forward.txt",
+      "sha": "152899c5fcc4be49b0538f985e177e6d7584cbfef39df0a6903e6cc3815b9b55",
+      "size": 95518
+    },
+    {
+      "file": "part_05/forward.txt",
+      "sha": "8cac02ab169ea08ffa91d9ad8ce96dbea3a1621a191cb5aaf3b217c55b065ac1",
+      "size": 95895
+    },
+    {
+      "file": "part_06/forward.txt",
+      "sha": "bdfd0d6b5091b5873e6e3e2314ea85d24f0f33be93647612b9182b7ffea3a69d",
+      "size": 95094
+    },
+    {
+      "file": "part_07/forward.txt",
+      "sha": "5d20114eb38bf281e7ee85e4152c7303d16bf8fba80121b9d22c5ab3a8847f83",
+      "size": 95861
+    },
+    {
+      "file": "part_08/forward.txt",
+      "sha": "53cacb13d0dc61387474c5c03f90c03f0af878639655c8cea5f9e23fbbc6aecb",
+      "size": 47654
+    }
+  ],
+  "units": 789,
+  "segments": 3709,
+  "headings": 29,
+  "chars": 421555,
+  "classes": {
+    "标题": 29,
+    "人物行动": 147,
+    "场景观察": 155,
+    "转折后果": 124,
+    "心理动机": 156,
+    "对话交锋": 178
+  }
+}

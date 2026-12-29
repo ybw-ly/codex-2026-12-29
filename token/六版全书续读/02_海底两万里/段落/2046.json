@@ -1,0 +1,49 @@
+{
+ "id": 2046,
+ "text": "“Serious?”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "16",
+   10
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "serious"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ]
+ ],
+ "center": [
+  0,
+  10
+ ],
+ "quote": "“Serious?”",
+ "contrast": "",
+ "previous": 0.450316846370697,
+ "link": 896,
+ "similarity": 0.6647,
+ "note": "邻段对照。跨章 896，向量相近，未命中共词。",
+ "ask": "结合「serious」，答复改变了先前哪项要求？",
+ "interpretation": "“Serious?” 是一个疑问句，用于质疑对方是否当真或是否在认真对待某事。它常出现在对话中，表达说话人对前文所述内容的惊讶、怀疑或提醒对方严肃对待。该短语本身无具体事件或工艺，但其语境可能暗示前文存在轻率或夸张的表述。未解决的问题是：说话人质疑的对象究竟是什么？是态度、行为，还是某个具体主张？",
+ "anchor": "“Serious?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 109,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

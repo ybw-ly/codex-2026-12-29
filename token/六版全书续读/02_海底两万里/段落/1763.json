@@ -1,0 +1,56 @@
+{
+ "id": 1763,
+ "text": "“Then, M. Aronnax, I propose a curious excursion.”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "21",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "propose",
+  "excursion",
+  "curious",
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   50
+  ]
+ ],
+ "center": [
+  9,
+  50
+ ],
+ "quote": " Aronnax, I propose a curious excursion.”",
+ "contrast": "“Then, M.",
+ "previous": 0.46332740783691406,
+ "link": 465,
+ "similarity": 0.7572,
+ "note": "邻段对照。跨章 465，共词 aronnax。",
+ "ask": "结合「propose」，行动改变了谁的处境？",
+ "interpretation": "尼摩船长提议一次奇特的探险，暗示即将展开的行动非同寻常。此语由尼摩船长说出，表明他主导并策划此行，而“curious”一词强调事件的未知性与冒险性。Aronnax作为被动接受者，其反应未详，但此提议已预示后续情节的转折。未解决的问题：为何此行被称“curious”，其具体目标或风险未明。",
+ "anchor": "Aronnax, I propose a curious excursion.”",
+ "offset": 10,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 126,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

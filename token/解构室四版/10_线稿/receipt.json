@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "7580a8776b8491b5dd0897796c656ba071a9127b33989d738f69cb144d62f22f",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 898,
+        "height": 1200,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 10_线稿",
+    "id": "made:bdf814fe0e337ce5abf6d30d37c4ec1e",
+    "version": "a6e9de5486ea698f"
+  },
+  "output": "forward.png",
+  "sha": "6bb5f8bd6980415aedc591213356d35bdca3c5fceb4eff7b5b0312290dc5d32c"
+}

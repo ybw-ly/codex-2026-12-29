@@ -1,0 +1,81 @@
+{
+ "id": 18,
+ "text": "I shall depart for the latter town in a fortnight or three weeks; and my intention is to hire a ship there, which can easily be done by paying the insurance for the owner, and to engage as many sailors as I think necessary among those who are accustomed to the whale-fishing. I do not intend to sail. until the month of June; and when shall I return? Ah, dear sister, how can I answer this question? If I succeed, many, many months, perhaps years, will pass before you and I may meet. If I fail, you will see me again soon, or never.",
+ "chapter": "Letter I",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "20",
+   533
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "intention",
+  "engage",
+  "whale",
+  "fishing"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   275
+  ],
+  [
+   275,
+   300
+  ],
+  [
+   300,
+   350
+  ],
+  [
+   350,
+   399
+  ],
+  [
+   399,
+   484
+  ],
+  [
+   484,
+   533
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I shall depart for the latter town in a fortnight or three weeks; and my intention is to hire a ship there, which can easily be done by paying the insurance for the owner, and to engage as many sailors as I think necessary among those who are ac",
+ "contrast": " until the month of June; and when shall I return?",
+ "previous": 0.5741720795631409,
+ "link": 30,
+ "similarity": 0.7497,
+ "note": "邻段对照，线索「until」。跨章 30，共词 meet, return。",
+ "ask": "结合「intention」，答复改变了先前哪项要求？",
+ "interpretation": "作者计划在两周或三周内启程前往另一座城镇，此为明确行动时间节点。该短语与后文“六月才启航”形成时间缓冲，暗示筹备期。同时，启程地点与“雇船”“招募熟悉捕鲸者”直接关联，体现行动逻辑。但原文未说明“后者城镇”具体为何地，亦未解释为何选择此地，属未解答细节。",
+ "anchor": "I shall depart for the latter town in a fortnight or three weeks; and ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 242,
+  "total_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "六月才启航",
+  "雇船",
+  "招募熟悉捕鲸者",
+  "后者城镇"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": 1232,
+ "text": "“In the eighty-ninth genus of fishes, classed by Lacépède, belonging to the second lower class of bony, characterized by opercules and bronchial membranes, I remarked the scorpæna, the head of which is furnished with spikes, and which has but one dorsal fin; these creatures are covered or not, with little shells, according to the sub-class to which they belong. The second sub-class gives us specimens of didactyles fourteen or fifteen inches in length, with yellow rays, and heads of a most fantastic appearance. As to the first sub-class, it gives several specimens of that singular-looking fish appropriately called a ‘sea-frog,’ with large head, sometimes swollen with protuberances, bristling with spikes, and covered with tubercles; it has irregular and hideous horns; its body and tail are covered with callosities; its sting makes a dangerous wound; it is both repugnant and horrible to look at.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "15",
+   906
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "class",
+  "spikes",
+  "gives",
+  "covered"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   363
+  ],
+  [
+   363,
+   515
+  ],
+  [
+   515,
+   760
+  ],
+  [
+   760,
+   906
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“In the eighty-ninth genus of fishes, classed by Lacépède, belonging to the second lower class of bony, characterized by opercules and bronchial membranes, I remarked the scorpæna, the head of which is furnished with spikes, and which has but on",
+ "contrast": "d hideous horns; its body and tail are covered with callosities; its sting makes a dangerous wound; it is both repugnant and horrible to look at.”",
+ "previous": 0.7346752285957336,
+ "link": 1339,
+ "similarity": 0.7525,
+ "note": "延续上段，线索「but」。跨章 1339，共词 covered, genus, dorsal, belonging。",
+ "ask": "结合「class」，观察者看不到什么？",
+ "interpretation": "该段落开篇即明确指出，作者在拉克佩德分类体系中第八十九属鱼类的观察基础上展开描述。此短语确立了论述的分类学框架与学术语境，为后文“scorpæna”等物种的形态特征提供归属依据。作者未质疑该分类，亦未补充其科学性，属明示事实。但未说明为何选择此特定属进行详述，亦未解释其在分类学中的独特性或研究价值，此为原文未解决之问题。",
+ "anchor": "“In the eighty-ninth genus of fishes, classed by Lacépède, belonging t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 321,
+  "total_tokens": 435,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

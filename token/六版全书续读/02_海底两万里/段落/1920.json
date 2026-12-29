@@ -1,0 +1,66 @@
+{
+ "id": 1920,
+ "text": "The captain was right. The barbarous and inconsiderate greed of these fishermen will one day cause the disappearance of the last whale in the ocean. Ned Land whistled “Yankee Doodle” between his teeth, thrust his hands into his pockets, and turned his back upon us. But Captain Nemo watched the troop of cetacea, and addressing me said:",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "58",
+   336
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "pockets",
+  "thrust",
+  "addressing",
+  "barbarous"
+ ],
+ "spans": [
+  [
+   0,
+   22
+  ],
+  [
+   22,
+   148
+  ],
+  [
+   148,
+   265
+  ],
+  [
+   265,
+   336
+  ]
+ ],
+ "center": [
+  265,
+  336
+ ],
+ "quote": " But Captain Nemo watched the troop of cetacea, and addressing me said:",
+ "contrast": " The barbarous and inconsiderate greed of these fishermen will one day cause the disappearance of the last whale in the ocean.",
+ "previous": 0.7221524119377136,
+ "link": 2021,
+ "similarity": 0.7871,
+ "note": "延续上段，线索「But」。跨章 2021，共词 cetacea, whale, right, between。",
+ "ask": "结合「pockets」，行动改变了谁的处境？",
+ "interpretation": "此句明示尼莫船长正专注观察鲸群，同时转向说话者，表明他意图沟通或传达观察所得。其动作与前文“Ned Land 转身离去”形成对比，暗示船长未被人类的冷漠所动摇。短语“watched the troop of cetacea”与后文“addressing me said”构成因果：观察引发对话。但原文未说明船长具体说了什么，也未解释他为何选择此时此刻对说话者开口，此为未解决之点。",
+ "anchor": "But Captain Nemo watched the troop of cetacea, and addressing me said:",
+ "offset": 266,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 192,
+  "total_tokens": 307,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Ned Land 转身离去"
+ ]
+}

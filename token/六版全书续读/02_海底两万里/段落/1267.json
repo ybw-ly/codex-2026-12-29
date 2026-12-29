@@ -1,0 +1,104 @@
+{
+ "id": 1267,
+ "text": "This said in a careless tone, Captain Nemo left the saloon. Now, if you were invited to hunt the bear in the mountains of Switzerland, what would you say? “Very well! To-morrow we will go and hunt the bear.” If you were asked to hunt the lion in the plains of Atlas, or the tiger in the Indian jungles, what would you say? “Ha! ha! it seems we are going to hunt the tiger or the lion!” But when you are invited to hunt the shark in its natural element, you would perhaps reflect before accepting the invitation. As for myself, I passed my hand over my forehead, on which stood large drops of cold perspiration. “Let us reflect,” said 1, “and take our time. Hunting otters in submarine forests, as we did in the island of Crespo, will pass; but going up and down at the bottom of the sea, where one is almost certain to meet sharks, is quite another thing! I know well that in certain countries, particularly in the Andaman Islands, the Negroes never hesitate to attack them with a dagger in one hand and a running noose in the other; but I also know that few who affront those creatures ever return alive. However, I am not a negro, and, if I were, I think a little hesitation in this case would not be ill-timed.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "18",
+   1214
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "hunt",
+  "lion",
+  "tiger",
+  "invited"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   154
+  ],
+  [
+   154,
+   166
+  ],
+  [
+   166,
+   322
+  ],
+  [
+   322,
+   327
+  ],
+  [
+   327,
+   331
+  ],
+  [
+   331,
+   385
+  ],
+  [
+   385,
+   511
+  ],
+  [
+   511,
+   610
+  ],
+  [
+   610,
+   656
+  ],
+  [
+   656,
+   855
+  ],
+  [
+   855,
+   1100
+  ],
+  [
+   1100,
+   1105
+  ],
+  [
+   1105,
+   1214
+  ]
+ ],
+ "center": [
+  0,
+  59
+ ],
+ "quote": "This said in a careless tone, Captain Nemo left the saloon.",
+ "contrast": " Now, if you were invited to hunt the bear in the mountains of Switzerland, what would you say?",
+ "previous": 0.767719030380249,
+ "link": 766,
+ "similarity": 0.8031,
+ "note": "延续上段，线索「if」。跨章 766，共词 hesitation, return, little, nemo。",
+ "ask": "结合「hunt」，行动改变了谁的处境？",
+ "interpretation": "这句话表明尼莫船长在说完话后毫不在意地离开，暗示他已做出决定，且态度轻率，未给他人留下思考或拒绝的空间。这一行为与后文“我”对猎鲨的犹豫形成鲜明对比，凸显船长的果断与“我”的谨慎。但原文未解释尼莫为何如此轻率，也未说明他是否已预料到危险，这仍是未解之谜。",
+ "anchor": "This said in a careless tone, Captain Nemo left the saloon.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 400,
+  "total_tokens": 492,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

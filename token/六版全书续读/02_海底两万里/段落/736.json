@@ -1,0 +1,60 @@
+{
+ "id": 736,
+ "text": "With the Ruhmkorff lamp hanging from my belt, and the gun in my hand, I was ready to set out. But to speak the truth, imprisoned in these heavy garments, and glued to the deck by my leaden soles, it was impossible for me to take a step.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "20",
+   236
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "soles",
+  "lamp",
+  "truth",
+  "glued"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   236
+  ]
+ ],
+ "center": [
+  0,
+  93
+ ],
+ "quote": "With the Ruhmkorff lamp hanging from my belt, and the gun in my hand, I was ready to set out.",
+ "contrast": " But to speak the truth, imprisoned in these heavy garments, and glued to the deck by my leaden soles, it was impossible for me to take a step.",
+ "previous": 0.6086477041244507,
+ "link": 2370,
+ "similarity": 0.708,
+ "note": "邻段对照，线索「But」。跨章 2370，向量相近，未命中共词。",
+ "ask": "结合「soles」，动机来自自述还是旁观推断？",
+ "interpretation": "作者描述自身装备状态：Ruhmkorff灯悬于腰间，枪握手中，暗示准备行动。此短语明示其武装与工具就绪，但后文“无法迈步”形成矛盾——装备齐全却受限于沉重衣物与铅靴。此处“准备出发”与“行动受限”构成张力，凸显环境压迫。未解问题：为何装备齐全仍无法行动？是物理限制还是象征性困境？",
+ "anchor": "With the Ruhmkorff lamp hanging from my belt, and the gun in my hand, ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 182,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法迈步",
+  "准备出发",
+  "行动受限"
+ ]
+}

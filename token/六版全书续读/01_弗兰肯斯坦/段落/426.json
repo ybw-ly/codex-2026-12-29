@@ -1,0 +1,61 @@
+{
+ "id": 426,
+ "text": "“ ‘They are kind—they are the most excellent creatures in the world; but, unfortunately, they are prejudiced against me. I have good dispositions; my life has been hitherto harmless, and in some degree beneficial; but a fatal prejudice clouds their eyes, and where they ought to see a feeling and kind friend, they behold only a detestable monster.’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "27",
+   349
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "prejudiced",
+  "beneficial",
+  "prejudice",
+  "detestable"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   349
+  ]
+ ],
+ "center": [
+  0,
+  120
+ ],
+ "quote": "“ ‘They are kind—they are the most excellent creatures in the world; but, unfortunately, they are prejudiced against me.",
+ "contrast": " I have good dispositions; my life has been hitherto harmless, and in some degree beneficial; but a fatal prejudice clouds their eyes, and where they ought to see a feeling and kind friend, they behold only a detestable monster.’",
+ "previous": 0.5736567974090576,
+ "link": 783,
+ "similarity": 0.6886,
+ "note": "邻段对照，线索「but」。跨章 783，共词 excellent, feeling。",
+ "ask": "结合「prejudiced」，观察者看不到什么？",
+ "interpretation": "该段落中，“They are kind—they are the most excellent creatures in the world”明示说话者对“他们”的正面评价，强调其善良与卓越。此评价与后文“prejudiced against me”形成强烈对比，凸显说话者被误解的处境。短语与“fatal prejudice”构成逻辑张力：表面赞美与实际偏见并存。未解决的问题：为何“他们”如此矛盾地既称说话者为“最优秀”，又视其为“怪物”？此矛盾是否暗示认知扭曲？",
+ "anchor": "“ ‘They are kind—they are the most excellent creatures in the world; b",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 193,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他们",
+  "他们",
+  "最优秀",
+  "怪物"
+ ]
+}

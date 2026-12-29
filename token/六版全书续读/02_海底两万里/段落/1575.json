@@ -1,0 +1,52 @@
+{
+ "id": 1575,
+ "text": "“I will not forget, sir.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "43",
+   25
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "forget",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“I will not forget, sir.”",
+ "contrast": "",
+ "previous": 0.4565889835357666,
+ "link": 1479,
+ "similarity": 0.7476,
+ "note": "邻段对照。跨章 1479，向量相近，未命中共词。",
+ "ask": "结合「forget」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是直接引语，表明说话者以坚定态度承诺铭记某事，带有对听者的尊重（“sir”）。它可能用于强调承诺的不可撤销性，或作为情感转折点，暗示此前经历具有重大影响。该短语与上下文中的事件或人物关系紧密相连，但原文未说明“忘记”具体指什么，也未交代“sir”身份及事件背景，因此无法判断其情感色彩或实际后果。",
+ "anchor": "“I will not forget, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 114,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "忘记"
+ ]
+}

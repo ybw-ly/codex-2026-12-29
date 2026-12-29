@@ -1,0 +1,362 @@
+[
+  {
+    "key": "asset:darkharbor:i:6baa144299405034ad86",
+    "title": "0001-0033.25-侧向提包",
+    "source_sha": "b7adfbbc6d83b22df78f38ebc1a5cc2b2bf5722a518608498d01fb5b96f9a796",
+    "media": {
+      "id": "made:5f43c8a6dc0e592b74bdd05210bdd1e0",
+      "version": "b8fffd12b5353527",
+      "sha": "57a56e37aa5939b02f9ba08850225b5c5ac074f4ef464a68dae571dbc152b1a8"
+    },
+    "scene": null,
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "lesson:C01",
+    "title": "C01 轴承座的通孔与沉孔",
+    "source_sha": "c9608e20019ca5e11db5f2186c18d39a9ccd7b12cf1ad74801466c1a5eb1c36f",
+    "media": {
+      "id": "made:8d9cc28f4f737882d3aeca9649a35f83",
+      "version": "a722f0b8a3757007",
+      "sha": "c9608e20019ca5e11db5f2186c18d39a9ccd7b12cf1ad74801466c1a5eb1c36f"
+    },
+    "scene": {
+      "id": "20261229-092107-c7c36_C01 轴承座的通孔与沉孔.battlemap.json",
+      "key": "own:c9608e20019ca5e11db5f2186c18d39a",
+      "preview": 145568
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "film:04_TextOnly",
+    "title": "纯文字编舞",
+    "source_sha": "2628c9909a6a83469d4f18124714699d0c135d82427b4d6faf7fdd6999da121c",
+    "media": {
+      "id": "made:3fc2df14773387489832f1483ffb6e0c",
+      "version": "47a6190cfa88f14c",
+      "sha": "1df9de82736d7046f4be3158ea8a941002b6cc13151cdbf94ea67bd6363544ed"
+    },
+    "scene": null,
+    "frames": "120",
+    "video_sha": "2f7dbd51fe274da1f41931dbf437c74130fa2f8d8219f23f056c18ba3113ac6c",
+    "adopted": false
+  },
+  {
+    "key": "lesson:Y01",
+    "title": "Y01 独栋小屋的六面贴图",
+    "source_sha": "8f236ea610317c6a60b49b3eb335749c3c6e137de53f7cb461dc0dc896b6c0c1",
+    "media": {
+      "id": "made:1e080caaecd1c812fd4308e15dd4ab9d",
+      "version": "35fc02381ee39e31",
+      "sha": "8f236ea610317c6a60b49b3eb335749c3c6e137de53f7cb461dc0dc896b6c0c1"
+    },
+    "scene": {
+      "id": "20261229-093229-0e2b2_G18 用操控器排一列构件 · Y01 独栋小屋的六面贴图.battlemap.json",
+      "key": "own:8f236ea610317c6a60b49b3eb335749c",
+      "preview": 4688
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "lesson:T01",
+    "title": "T01 街区、车辆转轴与路线",
+    "source_sha": "04ffcbce9b948d390dbecbf5775a56290b21f8dd4232e133c1f520affc545f71",
+    "media": {
+      "id": "made:c5b384f4138810ef5a2604f32b37feff",
+      "version": "28cd75242f251800",
+      "sha": "bc70e81a3132a50f84fbb94166f727afad118f8e2fa614c8971a587fe2517c00"
+    },
+    "scene": {
+      "id": "20261229-093413-436fb_T01 街区、车辆转轴与路线.battlemap.json",
+      "key": "own:bc70e81a3132a50f84fbb94166f727af",
+      "preview": 2443752
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "lesson:W01",
+    "title": "W01 铝窗、两条胶条和两侧压条",
+    "source_sha": "dcc50a5e6d9821f76640d72bf836f2b7ab6e8c86d9280154a41ca830e41d8971",
+    "media": {
+      "id": "made:87edf772e50393ce25f1d5c0750d338c",
+      "version": "c20326fb9952f918",
+      "sha": "64dc99403ef7d767fa098d5cb4c59bd56098fdd4af57f2b355f9b28ec0bebda6"
+    },
+    "scene": {
+      "id": "20261229-093008-b65b6_W01 铝窗、两条胶条和两侧压条.battlemap.json",
+      "key": "own:64dc99403ef7d767fa098d5cb4c59bd5",
+      "preview": 19728
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "asset:darkharbor:m:开放设计与动作__kernelcad-wooden-dock",
+    "title": "木码头构架与爬梯 · STEP",
+    "source_sha": "6afff8ca2aef67c310bae85645edd6a997831344d36901c0f83dc2598e625871",
+    "media": {
+      "id": "made:e299bfc427cc0c207807e43f2ddb19ca",
+      "version": "694577fbe69e27ac",
+      "sha": "6afff8ca2aef67c310bae85645edd6a997831344d36901c0f83dc2598e625871"
+    },
+    "scene": {
+      "id": "20261229-092105-b9700_木码头构架与爬梯 · STEP.battlemap.json",
+      "key": "own:6afff8ca2aef67c310bae85645edd6a9",
+      "preview": 92524
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "lesson:G18",
+    "title": "G18 用操控器排一列构件",
+    "source_sha": "4262fd55588aa9c03fc09b6726917371c71173446545ad8e945ab3d72960e0d4",
+    "media": {
+      "id": "made:6203a5aad214b27b76d1d5f37f5f5525",
+      "version": "6d204808f489917f",
+      "sha": "1042673334bb7ea930a9c35f3fcce05aba3e92346f2f2819de99720917a0d8e2"
+    },
+    "scene": {
+      "id": "20261229-093011-2bc2a_G18 用操控器排一列构件.battlemap.json",
+      "key": "own:1042673334bb7ea930a9c35f3fcce05a",
+      "preview": 1760
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "lesson:W01",
+    "title": "W01 铝窗、两条胶条和两侧压条",
+    "source_sha": "dcc50a5e6d9821f76640d72bf836f2b7ab6e8c86d9280154a41ca830e41d8971",
+    "media": {
+      "id": "made:87edf772e50393ce25f1d5c0750d338c",
+      "version": "c20326fb9952f918",
+      "sha": "64dc99403ef7d767fa098d5cb4c59bd56098fdd4af57f2b355f9b28ec0bebda6"
+    },
+    "scene": {
+      "id": "20261229-093008-b65b6_W01 铝窗、两条胶条和两侧压条.battlemap.json",
+      "key": "own:64dc99403ef7d767fa098d5cb4c59bd5",
+      "preview": 19728
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": true
+  },
+  {
+    "key": "lesson:R12",
+    "title": "R12 火、烟和爆发粒子",
+    "source_sha": "e88c8416bd8da1b3f9f19e615dcebdf42f71045799cb4c41f545cb16dd835e35",
+    "media": {
+      "id": "made:0103dde073438cf1b002ca9fc39c9c26",
+      "version": "ea968a3784a17010",
+      "sha": "ec12c8bc55bbf6ba6c71af8a5426ed4496bea8a9c27707a9c4b4655c4e846300"
+    },
+    "scene": null,
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "console:local/Ruby_24fps.mp4",
+    "title": "Ruby_24fps",
+    "source_sha": "45f20b0c3a51f6e6a1e055b075a3414aaa0636a259e0e74ba08162db40c172c6",
+    "media": {
+      "id": "made:dbf73f63227d09ab5287d30bf5a34587",
+      "version": "bc28d30512bfd6a1",
+      "sha": "3d524dbf6a2a6fa128dfa6d947259ed28330a2fbed139d6f17ffbfbc24fb28a8"
+    },
+    "scene": null,
+    "frames": "120",
+    "video_sha": "45f20b0c3a51f6e6a1e055b075a3414aaa0636a259e0e74ba08162db40c172c6",
+    "adopted": true
+  },
+  {
+    "key": "lesson:C01",
+    "title": "C01 轴承座的通孔与沉孔",
+    "source_sha": "c9608e20019ca5e11db5f2186c18d39a9ccd7b12cf1ad74801466c1a5eb1c36f",
+    "media": {
+      "id": "made:8d9cc28f4f737882d3aeca9649a35f83",
+      "version": "a722f0b8a3757007",
+      "sha": "c9608e20019ca5e11db5f2186c18d39a9ccd7b12cf1ad74801466c1a5eb1c36f"
+    },
+    "scene": {
+      "id": "20261229-092107-c7c36_C01 轴承座的通孔与沉孔.battlemap.json",
+      "key": "own:c9608e20019ca5e11db5f2186c18d39a",
+      "preview": 145568
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "snow:孤舟与蓑笠翁",
+    "title": "孤舟与蓑笠翁",
+    "source_sha": "d29a17c53f63aa43a5fbaab8102415738b70c17b426c4bcc2d6acf1dd2393318",
+    "media": {
+      "id": "made:37cc1a4c53d520fe96c8d34cec7e38ec",
+      "version": "13cd68c4e47ae4dc",
+      "sha": "891b6bc67f23034f7730f64166c63c4f2981c3583c850b2e95b899f458c8035c"
+    },
+    "scene": {
+      "id": "20261229-092133-fd1bf_孤舟与蓑笠翁.battlemap.json",
+      "key": "own:891b6bc67f23034f7730f64166c63c4f",
+      "preview": 2414968
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "film:04_TextOnly",
+    "title": "纯文字编舞",
+    "source_sha": "2628c9909a6a83469d4f18124714699d0c135d82427b4d6faf7fdd6999da121c",
+    "media": {
+      "id": "made:3fc2df14773387489832f1483ffb6e0c",
+      "version": "47a6190cfa88f14c",
+      "sha": "1df9de82736d7046f4be3158ea8a941002b6cc13151cdbf94ea67bd6363544ed"
+    },
+    "scene": null,
+    "frames": "120",
+    "video_sha": "2f7dbd51fe274da1f41931dbf437c74130fa2f8d8219f23f056c18ba3113ac6c",
+    "adopted": false
+  },
+  {
+    "key": "lesson:T02",
+    "title": "T02 风车 OBJ、材质和双面叶片",
+    "source_sha": "2347a4e9042871645a8d4d6ad991c57d3f4d265e88cc05c5a36044de2b24395c",
+    "media": {
+      "id": "made:aaf7ac03002469c7bba9f77c6dc6b1b0",
+      "version": "aea19dc7c2d14c2e",
+      "sha": "07b003c1844229fecbd782318ae3aad1dfbcab2527c0941b3ad1d3365c2c77fe"
+    },
+    "scene": {
+      "id": "20261229-093405-90d13_T02 风车 OBJ、材质和双面叶片.battlemap.json",
+      "key": "own:07b003c1844229fecbd782318ae3aad1",
+      "preview": 179788
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "film:02_RubyIn",
+    "title": "换角 · 灰棚",
+    "source_sha": "feb45aae9293aa94e7099207e4979c909317a289f861a5c9a85f89167c207652",
+    "media": {
+      "id": "made:8b5263fea4ba3a9d6cae8f23ea62ee5f",
+      "version": "560b045f39f2585e",
+      "sha": "2c440ed9c1b86fed2a25d87656230cd3458c9d9f8055b24ac4b08e9d48eafd2b"
+    },
+    "scene": null,
+    "frames": "120",
+    "video_sha": "01786c870c7e6c896d124084c7fb1b94a965c605636af2e172baaba55058c498",
+    "adopted": true
+  },
+  {
+    "key": "tide:001",
+    "title": "001 蝠鲼号潜航器",
+    "source_sha": "0204bebf0180989afbce1f6d6a99465e652865a22b366a6e3c6cb6176572b891",
+    "media": {
+      "id": "made:258b1c6fa3cbdc1d1f2d6baac12fa8aa",
+      "version": "e94317fc147b9e0e",
+      "sha": "54ffa58ca674e232e55770f16b708d235345fec5a1e0acf5133ee01dbcf6de69"
+    },
+    "scene": {
+      "id": "20261229-092001-3b08a_001 蝠鲼号潜航器.battlemap.json",
+      "key": "own:54ffa58ca674e232e55770f16b708d23",
+      "preview": 553540
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "film:01_NewDance",
+    "title": "参考图编舞",
+    "source_sha": "3fa8a32e720f9f37085bffffa78b6c1410e03bbad5ae904355a6fdcdef218d6a",
+    "media": {
+      "id": "made:5fd6c1c3e544f3bae56597424a25a8d3",
+      "version": "395a0d28a6509cb7",
+      "sha": "28b2bdc08d380ed5e5b1d02852672f44a0e35f9f0c2673feca22a5ed2e7bed4c"
+    },
+    "scene": null,
+    "frames": "120",
+    "video_sha": "2d1f6b4b6caa3edf77a13cd8772a2db4623991084aea332f05cc19dd733d3081",
+    "adopted": true
+  },
+  {
+    "key": "console:qwen4-fandance/long_final.mp4",
+    "title": "qwen4-fandance · long_final",
+    "source_sha": "ef43a8d0e7f297c9b1a759e21b406e8fa059ce5111668484f0f3940278389596",
+    "media": {
+      "id": "made:f478aea2bd2806e9576c1f7e369df1ff",
+      "version": "09e1341d667fb11b",
+      "sha": "02fd5f103826aad2ea17588810bbde791ab16a15bf5472c8c9a24784a4b7d1a7"
+    },
+    "scene": null,
+    "frames": "714",
+    "video_sha": "ef43a8d0e7f297c9b1a759e21b406e8fa059ce5111668484f0f3940278389596",
+    "adopted": false
+  },
+  {
+    "key": "lesson:U02",
+    "title": "U02 陀螺 · 同一动作的三份引用",
+    "source_sha": "c19f642c67ab20d63fa39931c2b56de0adad51a4d89e3d1509c3967981a6fe4c",
+    "media": {
+      "id": "made:1d79737a55dd54a106d9212b4063b21f",
+      "version": "9a994ef308289dad",
+      "sha": "2036f2314c027895941db4686620f7b991a03ae3c4b940fa1108151b9f966fa1"
+    },
+    "scene": {
+      "id": "20261229-093410-346d8_U02 陀螺 · 同一动作的三份引用.battlemap.json",
+      "key": "own:2036f2314c027895941db4686620f7b9",
+      "preview": 30844
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "lesson:Z01",
+    "title": "Z01 双色灯下的黄色茶壶",
+    "source_sha": "948a9c1737d7a4d730f6150a54709f6e6490c113cca4b3f38ce9b230b24ae980",
+    "media": {
+      "id": "made:f56cfae3269e29f2d76ffcbecf1bcade",
+      "version": "c52d502265e00f31",
+      "sha": "bc9c1bf02c4a3b80a5038233610331a686ee4431926ca9ad38c974cb9d1ac6a2"
+    },
+    "scene": {
+      "id": "20261229-093407-712f8_Z01 双色灯下的黄色茶壶.battlemap.json",
+      "key": "own:bc9c1bf02c4a3b80a5038233610331a6",
+      "preview": 153128
+    },
+    "frames": null,
+    "video_sha": null,
+    "adopted": false
+  },
+  {
+    "key": "film:03_LocalIn",
+    "title": "动作迁移 · 暖棚",
+    "source_sha": "bca7941a3e78fa2bbb01502d403da21fc01a135cad7e79507d74859898414ebf",
+    "media": {
+      "id": "made:cb6ee6d17e4de0d8daeb3ee3dc8ecf25",
+      "version": "6eb1221e857a2639",
+      "sha": "4398c3302e16bb5e953c4ad54f9dbae8e33a1a9c6f28adc38aeb70259ca41eb2"
+    },
+    "scene": null,
+    "frames": "120",
+    "video_sha": "a90897d67c53ae4fb1ffbe52f216b66d7da656b8805219f7c43aae641ebc2b85",
+    "adopted": true
+  }
+]

@@ -1,0 +1,64 @@
+{
+ "id": 399,
+ "text": "“She arrived in safety at a town about twenty leagues from the cottage of De Lacey, when her attendant fell dangerously ill. Safie nursed her with the most devoted affection; but the poor girl died, and the Arabian was left alone, unacquainted with the language of the country, and utterly ignorant of the customs of the world. She fell, however, into good hands. The Italian had mentioned the name of the spot for which they were bound; and, after her death, the woman of the house in which they had lived took care that Safie should arrive in safety at the cottage of her lover.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "21",
+   581
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "safety",
+  "fell",
+  "safie",
+  "customs"
+ ],
+ "spans": [
+  [
+   0,
+   124
+  ],
+  [
+   124,
+   327
+  ],
+  [
+   327,
+   363
+  ],
+  [
+   363,
+   581
+  ]
+ ],
+ "center": [
+  363,
+  581
+ ],
+ "quote": " The Italian had mentioned the name of the spot for which they were bound; and, after her death, the woman of the house in which they had lived took care that Safie should arrive in safety at the cottage of her lover.”",
+ "contrast": " Safie nursed her with the most devoted affection; but the poor girl died, and the Arabian was left alone, unacquainted with the language of the country, and utterly ignorant of the customs of the world.",
+ "previous": 0.7288430333137512,
+ "link": 253,
+ "similarity": 0.7136,
+ "note": "延续上段，线索「but」。跨章 253，共词 cottage, spot, woman, house。",
+ "ask": "结合「safety」，行动改变了谁的处境？",
+ "interpretation": "意大利人曾提及他们所前往之地的名称，这一信息使 Safie 在同伴去世后仍能被妥善安排抵达德莱西的农舍。该短语是关键转折点，它解释了为何 Safie 能在语言不通、孤身无依的情况下被安全送达目的地。但原文未说明意大利人如何传递此信息，也未交代该女子是否主动或被动地执行了这一安排。",
+ "anchor": "The Italian had mentioned the name of the spot for which they were bou",
+ "offset": 364,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 240,
+  "total_tokens": 330,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

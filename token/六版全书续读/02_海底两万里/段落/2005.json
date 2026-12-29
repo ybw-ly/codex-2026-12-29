@@ -1,0 +1,53 @@
+{
+ "id": 2005,
+ "text": "“No; a concert of morses.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "28",
+   26
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "concert",
+  "morses"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“No; a concert of morses.”",
+ "contrast": "",
+ "previous": 0.6282345056533813,
+ "link": 1928,
+ "similarity": 0.5595,
+ "note": "邻段对照。跨章 1928，向量相近，未命中共词。",
+ "ask": "结合「concert」，转变之前的必要条件是什么？",
+ "interpretation": "该短语明示否定前文，转而提出“一曲摩尔斯电码的交响”。此表达将电码符号拟作音乐，暗示通信方式的美学化或艺术化。其“concert”一词暗示多重信号并置，可能隐喻电报系统中不同发报者或信号的交织。但原文未说明“morses”具体指代何种电码组合，亦未解释为何需“交响”，此意象的合理性与语境关联尚存疑问。",
+ "anchor": "“No; a concert of morses.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 116,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "一曲摩尔斯电码的交响",
+  "交响"
+ ]
+}

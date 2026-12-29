@@ -1,0 +1,79 @@
+{
+ "id": 97,
+ "text": "The quay of Brooklyn, and all that part of New York bordering on the East River, was crowded with spectators. Three cheers burst successively from five hundred thousand throats; thousands of handkerchiefs were waved above the heads of the compact mass, saluting the Abraham Lincoln, until she reached the waters of the Hudson, at the point of that elongated peninsula which forms the town of New York. Then the frigate, following the coast of New Jersey along the right bank of the beautiful river, covered with villas, passed between the forts, which saluted her with their heaviest guns. The Abraham Lincoln answered by hoisting the American colors three times, whose thirty-nine stars shone resplendent from the mizzen-peak; then modifying its speed to take the narrow channel marked by buoys placed in the inner bay formed by Sandy Hook Point, it coasted the long sandy beach, where some thousands of spectators gave it one final cheer. The escort of boats and tenders still followed the frigate, and did not leave her until they came abreast of the light-ship whose two lights marked the entrance of New York Channel.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "45",
+   1122
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "channel",
+  "york",
+  "spectators",
+  "river"
+ ],
+ "spans": [
+  [
+   0,
+   109
+  ],
+  [
+   109,
+   354
+  ],
+  [
+   354,
+   401
+  ],
+  [
+   401,
+   589
+  ],
+  [
+   589,
+   834
+  ],
+  [
+   834,
+   940
+  ],
+  [
+   940,
+   1122
+  ]
+ ],
+ "center": [
+  0,
+  109
+ ],
+ "quote": "The quay of Brooklyn, and all that part of New York bordering on the East River, was crowded with spectators.",
+ "contrast": " Three cheers burst successively from five hundred thousand throats; thousands of handkerchiefs were waved above the heads of the compact mass, saluting the Abraham Lincoln, until she reached the waters of the Hudson, at the point of that elonga",
+ "previous": 0.36213862895965576,
+ "link": 1845,
+ "similarity": 0.7037,
+ "note": "与上段关联较弱，线索「until」。跨章 1845，共词 thousands, until, inner, three。",
+ "ask": "结合「channel」，行动改变了谁的处境？",
+ "interpretation": "布鲁克林码头及纽约东河沿岸区域聚集了大量观众，说明此地是观礼核心地带。该短语点明地理范围，与后文“五百万观众欢呼”“军舰驶入哈德逊河”形成空间呼应，暗示人群密集度与事件重要性。但未说明为何此区域被选为观礼点，亦未解释观众如何组织或是否为官方安排，原文未解答。",
+ "anchor": "The quay of Brooklyn, and all that part of New York bordering on the E",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 355,
+  "total_tokens": 450,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "五百万观众欢呼",
+  "军舰驶入哈德逊河"
+ ]
+}

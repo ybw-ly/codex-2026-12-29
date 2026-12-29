@@ -1,0 +1,59 @@
+{
+ "id": 291,
+ "text": "And could not such words from her whom I fondly prized before every other gift of fortune, suffice to chase away the fiend that lurked in my heart? Even as she spoke I drew near to her, as if in terror; lest at that very moment the destroyer had been near to rob me of her.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c09_r1.html",
+   "11",
+   273
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "fondly",
+  "chase",
+  "gift",
+  "near"
+ ],
+ "spans": [
+  [
+   0,
+   147
+  ],
+  [
+   147,
+   273
+  ]
+ ],
+ "center": [
+  0,
+  147
+ ],
+ "quote": "And could not such words from her whom I fondly prized before every other gift of fortune, suffice to chase away the fiend that lurked in my heart?",
+ "contrast": " Even as she spoke I drew near to her, as if in terror; lest at that very moment the destroyer had been near to rob me of her.",
+ "previous": 0.605893611907959,
+ "link": 475,
+ "similarity": 0.6984,
+ "note": "邻段对照，线索「if」。跨章 475，共词 terror, fiend。",
+ "ask": "结合「fondly」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语强调说话者曾珍视对方胜过一切财富，暗示其情感价值远超物质。此情感基础本应足以驱散内心恶魔，但后文“我靠近她时却如恐惧”形成矛盾：情感依附与心理恐惧并存。明示的是情感优先性与行为反常的冲突，猜测的是“恶魔”是否指理性失控或外部威胁。未解问题：为何珍视之情未能转化成心理安全感？",
+ "anchor": "And could not such words from her whom I fondly prized before every ot",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 179,
+  "total_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我靠近她时却如恐惧",
+  "恶魔"
+ ]
+}

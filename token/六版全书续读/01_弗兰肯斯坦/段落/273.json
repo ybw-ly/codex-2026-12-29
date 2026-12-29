@@ -1,0 +1,81 @@
+{
+ "id": 273,
+ "text": "During this conversation I had retired to a corner of the prison-room, where I could conceal the horrid anguish that possessed me. Despair! Who dared talk of that? The poor victim, who on the morrow was to pass the awful boundary between life and death, felt not as I did, such deep and bitter agony. I gnashed my teeth, and ground them together, uttering a groan that came from my inmost soul. Justine started. When she saw who it was, she approached me, and said, “Dear sir, you are very kind to visit me; you, I hope, do not believe that I am guilty?”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "27",
+   554
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "uttering",
+  "groan",
+  "corner",
+  "talk"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   139
+  ],
+  [
+   139,
+   163
+  ],
+  [
+   163,
+   300
+  ],
+  [
+   300,
+   394
+  ],
+  [
+   394,
+   411
+  ],
+  [
+   411,
+   554
+  ]
+ ],
+ "center": [
+  0,
+  130
+ ],
+ "quote": "During this conversation I had retired to a corner of the prison-room, where I could conceal the horrid anguish that possessed me.",
+ "contrast": " When she saw who it was, she approached me, and said, “Dear sir, you are very kind to visit me; you, I hope, do not believe that I am guilty?”",
+ "previous": 0.7165988683700562,
+ "link": 608,
+ "similarity": 0.7788,
+ "note": "延续上段。跨章 608，共词 guilty, poor, justine, death。",
+ "ask": "结合「uttering」，答复改变了先前哪项要求？",
+ "interpretation": "作者在对话中退至牢房角落，是为了隐藏内心剧烈痛苦，暗示其情绪已失控。此举与后文“我咬牙、呻吟”形成行为连贯，凸显其精神崩溃状态。Justine的反应表明她未察觉作者的极端情绪，强化了两人心理距离。未解决的问题：作者为何选择“角落”而非其他隐蔽处？是否因空间象征“孤立”或“审判”？",
+ "anchor": "During this conversation I had retired to a corner of the prison-room,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 249,
+  "total_tokens": 341,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我咬牙、呻吟",
+  "角落",
+  "孤立",
+  "审判"
+ ]
+}

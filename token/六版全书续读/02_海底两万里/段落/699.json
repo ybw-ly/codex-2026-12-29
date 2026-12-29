@@ -1,0 +1,56 @@
+{
+ "id": 699,
+ "text": "“Perfectly, Captain Nemo; but the air that you carry with you must soon be used; when it only contains fifteen per cent. of oxygen, it is no longer fit to breathe.”",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "52",
+   164
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "cent",
+  "contains",
+  "oxygen",
+  "used"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   164
+  ]
+ ],
+ "center": [
+  0,
+  120
+ ],
+ "quote": "“Perfectly, Captain Nemo; but the air that you carry with you must soon be used; when it only contains fifteen per cent.",
+ "contrast": " of oxygen, it is no longer fit to breathe.”",
+ "previous": 0.5752707719802856,
+ "link": 1963,
+ "similarity": 0.6972,
+ "note": "邻段对照，线索「but」。跨章 1963，共词 nemo。",
+ "ask": "结合「cent」，动机来自自述还是旁观推断？",
+ "interpretation": "“Perfectly, Captain Nemo; but the air that you carry with you must soon be used”表明说话者承认对方观点的合理性，但随即转折指出其局限性——所携带的空气有限，氧气浓度降至15%时已无法呼吸。这强调了潜水艇内空气循环系统的紧迫性，暗示氧气储备是关键制约因素。未解决的问题：为何不提前补充氧气或采用更高效的循环技术？",
+ "anchor": "“Perfectly, Captain Nemo; but the air that you carry with you must soo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 158,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

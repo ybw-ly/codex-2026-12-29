@@ -1,0 +1,21 @@
+{
+  "source": "replay.py",
+  "source_sha": "5b3a4b078bc4f82bf5fc0ac5429c9c8e94820f6624d15422c9542e97bef26431",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 双版排程 · 轨迹回放",
+    "id": "made:bdea843c6e3680ba214fe8af4726d2b5",
+    "version": "28e5c6372357d72d"
+  },
+  "output": "forward.txt",
+  "sha": "38c5a90e81a73e72fe011abf10d3460cd63fbd0b2ed5fd31ef3ec0266d0fda77"
+}

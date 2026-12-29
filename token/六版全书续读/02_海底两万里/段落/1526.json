@@ -1,0 +1,58 @@
+{
+ "id": 1526,
+ "text": "Captain Nemo did not take his eye from the knob, suspended by its two concentric circles in the cabin. At a simple gesture the pilot modified the course of the Nautilus every instant.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "64",
+   183
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "concentric",
+  "knob",
+  "circles",
+  "modified"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ],
+  [
+   102,
+   183
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "Captain Nemo did not take his eye from the knob, suspended by its two concentric circles in the cabin.",
+ "contrast": " At a simple gesture the pilot modified the course of the Nautilus every instant.",
+ "previous": 0.4142589569091797,
+ "link": 520,
+ "similarity": 0.7739,
+ "note": "邻段对照。跨章 520，共词 nemo。",
+ "ask": "结合「concentric」，行动改变了谁的处境？",
+ "interpretation": "尼莫船长始终注视着悬于舱内、由两层同心圆支撑的操纵杆，这表明他全神贯注于航行控制。操纵杆的精密结构暗示其功能高度集成，而“不移视线”强调他对航向的绝对掌控。此细节凸显机械操作与人类意志的结合，但未说明为何该装置需双层圆环设计，其结构原理仍存疑。",
+ "anchor": "Captain Nemo did not take his eye from the knob, suspended by its two ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 156,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 96
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不移视线"
+ ]
+}

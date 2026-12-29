@@ -1,0 +1,52 @@
+{
+ "id": 406,
+ "text": "I felt terrified, Conseil was calm, Ned Land roared.",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "25",
+   52
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "roared",
+  "terrified",
+  "calm",
+  "felt"
+ ],
+ "spans": [
+  [
+   0,
+   52
+  ]
+ ],
+ "center": [
+  0,
+  52
+ ],
+ "quote": "I felt terrified, Conseil was calm, Ned Land roared.",
+ "contrast": "",
+ "previous": 0.602516770362854,
+ "link": 414,
+ "similarity": 0.7379,
+ "note": "邻段对照。跨章 414，共词 felt, land, conseil。",
+ "ask": "结合「roared」，动机来自自述还是旁观推断？",
+ "interpretation": "该句通过并列结构呈现三人不同情绪反应：我恐惧、康塞尔冷静、内德·兰德怒吼，形成鲜明对比。短语“felt terrified”强调主观恐惧，“was calm”体现克制，“roared”暗示激烈反抗，三者构成情绪张力。但未说明为何三人反应差异如此悬殊，也未解释“roared”是否针对外部威胁或内部冲突，其动机与情境仍存疑。",
+ "anchor": "I felt terrified, Conseil was calm, Ned Land roared.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 128,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": 1046,
+ "text": "“A shell is not worth the life of a man,” said I.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "48",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "worth",
+  "shell",
+  "life"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ]
+ ],
+ "center": [
+  0,
+  49
+ ],
+ "quote": "“A shell is not worth the life of a man,” said I.",
+ "contrast": "",
+ "previous": 0.32052722573280334,
+ "link": 201,
+ "similarity": 0.6086,
+ "note": "与上段关联较弱。跨章 201，向量相近，未命中共词。",
+ "ask": "结合「worth」，观察者看不到什么？",
+ "interpretation": "这句话是说话者在目睹战争残酷后发出的道德判断，强调生命高于武器价值。其中“shell”指炮弹，象征战争暴力，“life of a man”则直指个体生命尊严。此语句通过对比凸显战争的非理性，暗示说话者反对无意义的牺牲。但原文未说明说话者为何在此时说出此语，也未交代其身份或所处战场情境，使动机与背景存疑。",
+ "anchor": "“A shell is not worth the life of a man,” said I.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 128,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

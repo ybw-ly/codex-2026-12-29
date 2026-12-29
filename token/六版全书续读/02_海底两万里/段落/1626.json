@@ -1,0 +1,52 @@
+{
+ "id": 1626,
+ "text": "“It is outward then!”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "95",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "outward"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“It is outward then!”",
+ "contrast": "",
+ "previous": 0.46567302942276,
+ "link": 575,
+ "similarity": 0.6657,
+ "note": "邻段对照。跨章 575，向量相近，未命中共词。",
+ "ask": "结合「outward」，行动改变了谁的处境？",
+ "interpretation": "这句话是人物在确认某种趋势或结果的方向性，强调其外向性或公开性。它承接前文对某种内在状态的讨论，用“then”表示转折或总结，暗示此前的隐含假设已被证实。短语中的“outward”与“then”构成判断性结论，但未说明“外向”具体指什么，也未解释为何此判断重要。原文未解决“外向”是物理、心理还是社会层面的疑问。",
+ "anchor": "“It is outward then!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 111,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "外向",
+  "外向"
+ ]
+}

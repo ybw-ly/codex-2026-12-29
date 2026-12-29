@@ -1,0 +1,54 @@
+{
+ "id": 497,
+ "text": "“It is excellent,” said I, “but it is not tobacco.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "87",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "tobacco",
+  "excellent"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ]
+ ],
+ "center": [
+  0,
+  51
+ ],
+ "quote": "“It is excellent,” said I, “but it is not tobacco.”",
+ "contrast": "",
+ "previous": 0.5264565944671631,
+ "link": 2066,
+ "similarity": 0.6256,
+ "note": "邻段对照，线索「but」。跨章 2066，向量相近，未命中共词。",
+ "ask": "结合「tobacco」，观察者看不到什么？",
+ "interpretation": "这句话是叙述者对某物的评价，明示其品质上佳，但明确排除其为烟草。该短语通过转折结构“but”强调认知差异：虽认可其优秀，却否定其类别。这种表达暗示说话人对“烟草”有特定期待或认知框架，但未说明为何排除烟草，也未解释“优秀”具体指什么，留下“为何不认同烟草”的未解问题。",
+ "anchor": "“It is excellent,” said I, “but it is not tobacco.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 128,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "烟草",
+  "优秀",
+  "为何不认同烟草"
+ ]
+}

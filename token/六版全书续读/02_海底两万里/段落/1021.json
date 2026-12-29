@@ -1,0 +1,53 @@
+{
+ "id": 1021,
+ "text": "“How many have you counted?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "23",
+   28
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "counted"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“How many have you counted?”",
+ "contrast": "",
+ "previous": 0.3382941782474518,
+ "link": 860,
+ "similarity": 0.6733,
+ "note": "与上段关联较弱。跨章 860，向量相近，未命中共词。",
+ "ask": "结合「counted」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接提问句，询问对方已统计的数量，暗示存在一个可计数的对象集合，且说话者期待对方提供具体数字。其结构“how many + have you counted”表明动作已完成，强调结果而非过程。未说明对象是什么，也未交代计数范围或标准，因此无法判断计数是否准确或是否完整。原文未解决“计数对象为何”及“计数依据是否统一”的问题。",
+ "anchor": "“How many have you counted?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 113,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "how many + have you counted",
+  "计数对象为何",
+  "计数依据是否统一"
+ ]
+}

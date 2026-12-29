@@ -1,0 +1,61 @@
+{
+ "id": 449,
+ "text": "“Yes, sir. But to renounce that unendurable worldly yoke which men believe to be liberty is not perhaps so painful as you think.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "39",
+   129
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "yoke",
+  "renounce",
+  "unendurable",
+  "worldly"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   129
+  ]
+ ],
+ "center": [
+  10,
+  129
+ ],
+ "quote": " But to renounce that unendurable worldly yoke which men believe to be liberty is not perhaps so painful as you think.”",
+ "contrast": "“Yes, sir.",
+ "previous": 0.5353925228118896,
+ "link": 2273,
+ "similarity": 0.6406,
+ "note": "邻段对照，线索「But」。跨章 2273，共词 liberty, think。",
+ "ask": "结合「yoke」，转变之前的必要条件是什么？",
+ "interpretation": "该短语指出世人所误以为的“自由”实为“不可忍受的世俗枷锁”，强调社会普遍认知的错位。作者用“renounce”暗示主动放弃，而“unendurable”强化其痛苦本质，与后文“not perhaps so painful”形成张力。明示的是认知偏差与行为选择的矛盾，但未解释为何“世人”会误认枷锁为自由，亦未说明“放弃”是否真能带来解脱。",
+ "anchor": "But to renounce that unendurable worldly yoke which men believe to be ",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 147,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "自由",
+  "不可忍受的世俗枷锁",
+  "世人",
+  "放弃"
+ ]
+}

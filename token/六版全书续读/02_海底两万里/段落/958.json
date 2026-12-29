@@ -1,0 +1,67 @@
+{
+ "id": 958,
+ "text": "At last, at five o’clock in the evening, loaded with our riches, we quitted the shore, and half an hour after we hailed the Nautilus. No one appeared on our arrival. The enormous iron-plated cylinder seemed deserted. The provisions embarked, I descended to my chamber, and after supper slept soundly.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "41",
+   300
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "plated",
+  "supper",
+  "soundly",
+  "cylinder"
+ ],
+ "spans": [
+  [
+   0,
+   133
+  ],
+  [
+   133,
+   165
+  ],
+  [
+   165,
+   216
+  ],
+  [
+   216,
+   300
+  ]
+ ],
+ "center": [
+  0,
+  133
+ ],
+ "quote": "At last, at five o’clock in the evening, loaded with our riches, we quitted the shore, and half an hour after we hailed the Nautilus.",
+ "contrast": " The enormous iron-plated cylinder seemed deserted.",
+ "previous": 0.6351038813591003,
+ "link": 2355,
+ "similarity": 0.7962,
+ "note": "邻段对照。跨章 2355，共词 deserted, appeared, hour, five。",
+ "ask": "结合「plated」，行动改变了谁的处境？",
+ "interpretation": "“at last, at five o’clock in the evening, loaded with our riches”表明众人终于在黄昏五点完成物资装载，且收获颇丰。此短语强调时间点与成果，暗示此前经历波折或等待。与“we quitted the shore”呼应，显示行动终结与启程。但未说明“riches”具体为何物，亦未解释为何“at last”——原文未明示前因，仅暗示此前有拖延或未遂之尝试。",
+ "anchor": "At last, at five o’clock in the evening, loaded with our riches, we qu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 186,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "at last, at five o",
+  "at last"
+ ]
+}

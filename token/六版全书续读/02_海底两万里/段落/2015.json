@@ -1,0 +1,49 @@
+{
+ "id": 2015,
+ "text": "“What will you do then?”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "38",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“What will you do then?”",
+ "contrast": "",
+ "previous": 0.20364081859588623,
+ "link": 221,
+ "similarity": 0.8602,
+ "note": "与上段关联较弱。跨章 221，向量相近，未命中共词。",
+ "ask": "结合「will」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为直接提问，用于引出后续行动或选择，常出现在转折或压力情境中。它暗示前文已铺垫某种困境或后果，此处要求对方回应应对方案。其“then”一词强调时间或逻辑上的延续性，暗示前文所述事件已发生或即将发生。未明确说明前文内容，故无法判断具体情境。未解决的问题：提问者为何在此时提出此问？是否预设对方已有某种行为？",
+ "anchor": "“What will you do then?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 113,
+  "total_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

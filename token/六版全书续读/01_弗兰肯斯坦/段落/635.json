@@ -1,0 +1,91 @@
+{
+ "id": 635,
+ "text": "Still, as I urged our leaving Ireland with such inquietude and impatience, my father thought it best to yield. We took our passage on board a vessel bound for Havre-de-Grace, and sailed with a fair wind from the Irish shores. It was midnight. I lay on the deck looking at the stars and listening to the dashing of the waves. I hailed the darkness that shut Ireland from my sight; and my pulse beat with a feverish joy when I reflected that I should soon see Geneva. The past appeared to me in the light of a frightful dream; yet the vessel in which I was, the wind that blew me from the detested shore of Ireland, and the sea which surrounded me, told me too forcibly that I was deceived by no vision, and that Clerval, my friend and dearest companion, had fallen a victim to me and the monster of my creation. I repassed, in my memory, my whole life; my quiet happiness while residing with my family in Geneva, the death of my mother, and my departure for Ingolstadt. I remembered, shuddering, the mad enthusiasm that hurried me on to the creation of my hideous enemy, and I called to mind the night in which he first lived. I was unable to pursue the train of thought; a thousand feelings pressed upon me, and I wept bitterly.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "49",
+   1228
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "ireland",
+  "vessel",
+  "creation",
+  "wind"
+ ],
+ "spans": [
+  [
+   0,
+   110
+  ],
+  [
+   110,
+   225
+  ],
+  [
+   225,
+   242
+  ],
+  [
+   242,
+   324
+  ],
+  [
+   324,
+   465
+  ],
+  [
+   465,
+   710
+  ],
+  [
+   710,
+   810
+  ],
+  [
+   810,
+   968
+  ],
+  [
+   968,
+   1125
+  ],
+  [
+   1125,
+   1228
+  ]
+ ],
+ "center": [
+  0,
+  110
+ ],
+ "quote": "Still, as I urged our leaving Ireland with such inquietude and impatience, my father thought it best to yield.",
+ "contrast": " The past appeared to me in the light of a frightful dream; yet the vessel in which I was, the wind that blew me from the detested shore of Ireland, and the sea which surrounded me, told me too forcibly that I was deceived by no vision, and that",
+ "previous": 0.7442476153373718,
+ "link": 286,
+ "similarity": 0.7872,
+ "note": "延续上段，线索「yet」。跨章 286，共词 wind, geneva, thought, bound。",
+ "ask": "结合「ireland」，行动改变了谁的处境？",
+ "interpretation": "尽管我曾急切催促父亲离开爱尔兰，父亲最终还是妥协了。这一“不情愿的妥协”凸显了“我”对离境的焦虑与迫切，与后文“我”在船上的狂喜形成张力。父亲的退让是现实压力下的让步，而“我”的情绪则源于对未来的执念与对过去的悔恨。但原文未解释父亲为何如此轻易让步，也未说明“我”的“不耐烦”是否影响了决策。",
+ "anchor": "Still, as I urged our leaving Ireland with such inquietude and impatie",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 397,
+  "total_tokens": 506,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不情愿的妥协",
+  "不耐烦"
+ ]
+}

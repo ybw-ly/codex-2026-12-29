@@ -1,0 +1,797 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 0401",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 9 章 · 401 “I will not cont",
+     "e": "“I will not contradict you,” replied Ned Land. “But dinner or breakfast, the steward will be welcome, whichever he brings.”",
+     "loc": "第 9 章 · 401 · 先定位原文再独立生成",
+     "n": "这句话是尼德·兰对他人观点的礼貌回应，表明他虽不认同，但选择不争执。此语体现其克制性格，也暗示他更关注实际事务（如餐食安排），而非争辩。该回应与后文“无论晚餐或早餐，管家都受欢迎”形成语义衔接，显示他优先处理生存需求。未解决的问题：为何他如此迅速放弃争执？是否因环境压力或性格使然？",
+     "role": "原文",
+     "match": "“I will not contradict you,” replied Ned Land.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无论晚餐或早餐，管家都受欢迎"
+    },
+    {
+     "t": "第 9 章 · 402 “Master Land, we",
+     "e": "“Master Land, we must conform to the rules on board, and I suppose our appetites are in advance of the dinner-hour.”",
+     "loc": "第 9 章 · 402 · 先定位原文再独立生成",
+     "n": "“Master Land, we must conform to the rules on board”表明说话者强调船上的纪律规范，暗示等级秩序与行为约束；“and I suppose our appetites are in advance of the dinner-hour”则以幽默语气指出众人饥饿感早于用餐时间，形成对前句的轻缓转折。两者共同构成一种礼貌性劝阻，既维护规则又缓解尴尬。未解决的问题：为何说话者不直接提议推迟用餐，而是先强调规则？",
+     "role": "原文",
+     "match": "“Master Land, we must conform to the rules on board, and I suppose our",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 9 章 · 403 “That is just li",
+     "e": "“That is just like you, friend Conseil,” said Ned impatiently. “You are never out of temper, always calm; you would return thanks before grace, and die of hunger rather than complain!”",
+     "loc": "第 9 章 · 403 · 先定位原文再独立生成",
+     "n": "这句话是 Ned 对 Conseil 的直接评价，带有不耐烦语气，意在强调 Conseil 性格一贯的冷静与克制。Ned 用“just like you”暗示这种特质是 Conseil 的固定模式，而“impatiently”则表明 Ned 当下情绪急躁，与 Conseil 的沉稳形成对比。此句为后续描述 Conseil 的行为铺垫，但未解释为何 Ned 此刻特别强调这一点，也未说明 Conseil 是否认同这种评价。",
+     "role": "原文",
+     "match": "“That is just like you, friend Conseil,” said Ned impatiently.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 9 章 · 404 Time was getting",
+     "e": "Time was getting on, and we were fearfully hungry; and this time the steward did not appear. It was rather too long to leave us, if they really had good intentions toward us. Ned Land, tormented by the cravings of hunger, got still more angry; and notwithstanding his promise, I dreaded an explosion when he found himself with one of the crew.",
+     "loc": "第 9 章 · 404 · 先定位原文再独立生成",
+     "n": "时间已晚，我们极度饥饿，而这次管家竟未出现。此句点明环境紧迫与生理需求的矛盾，暗示团队对管家缺席的担忧。饥饿加剧了尼德·兰的怒气，为后续冲突埋下伏笔。但原文未说明管家为何缺席，也未解释“好意”是否真实，仅从“太久了”推断其可能有隐情，属推测。",
+     "role": "原文",
+     "match": "Time was getting on, and we were fearfully hungry; and this time the s",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　好意 / 太久了"
+    },
+    {
+     "t": "第 9 章 · 405 There was no sou",
+     "e": "For two hours more, New Land’s temper increased; he cried, he shouted, but in vain. The walls were deaf. There was no sound to be heard in the boat; all was still as death. It did not move, for I should have felt the trembling motion of the hull under the influence of the screw. Plunged in the depths of the waters, it belonged no longer to earth—this silence was dreadful.",
+     "loc": "第 9 章 · 405 · 先定位原文再独立生成",
+     "n": "该句强调船内绝对寂静，连声音都无，如同死亡般沉寂，与前文“他哭喊却无回应”形成因果：外部喧嚣被墙壁隔绝，内部更无回响。此“死寂”与后文“船未移动”呼应——若螺旋桨运转，船体应有震动，但无，暗示机械失灵或沉没。明示船内无声，猜测“死寂”是否因沉没或人为静默。原文未解释为何“无声音”与“船不动”同时发生，是否因引擎故障或水压影响？",
+     "role": "原文",
+     "match": "There was no sound to be heard in the boat; all was still as death.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他哭喊却无回应 / 死寂 / 船未移动 / 死寂 / 无声音 / 船不动"
+    },
+    {
+     "t": "第 9 章 · 406 I felt terrified",
+     "e": "I felt terrified, Conseil was calm, Ned Land roared.",
+     "loc": "第 9 章 · 406 · 先定位原文再独立生成",
+     "n": "该句通过并列结构呈现三人不同情绪反应：我恐惧、康塞尔冷静、内德·兰德怒吼，形成鲜明对比。短语“felt terrified”强调主观恐惧，“was calm”体现克制，“roared”暗示激烈反抗，三者构成情绪张力。但未说明为何三人反应差异如此悬殊，也未解释“roared”是否针对外部威胁或内部冲突，其动机与情境仍存疑。",
+     "role": "原文",
+     "match": "I felt terrified, Conseil was calm, Ned Land roared.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 9 章 · 407 Just then a nois",
+     "e": "Just then a noise was heard outside. Steps sounded on the metal flags. The locks were turned, the door opened, and the steward appeared.",
+     "loc": "第 9 章 · 407 · 先定位原文再独立生成",
+     "n": "“Just then”表明动作发生于当前叙述的即时转折点，强调事件的突发性。它与后文“steps sounded”“locks turned”等动作形成因果链，暗示外部干扰打断了当前场景。该短语为后续人物登场（steward）埋下伏笔，但未说明是谁制造噪音或为何在此时出现，原文未解释噪音来源与场景中断的直接关联。",
+     "role": "原文",
+     "match": "Just then a noise was heard outside.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　steps sounded / locks turned"
+    },
+    {
+     "t": "第 9 章 · 408 Before I could r",
+     "e": "Before I could rush forward to stop him, the Canadian had thrown him down, and held him by the throat. The steward was choking under the grip of his powerful hand.",
+     "loc": "第 9 章 · 408 · 先定位原文再独立生成",
+     "n": "该句描述了“我”尚未行动前，加拿大人已将对方摔倒并扼住喉咙，动作迅猛且具有压迫性。短语“Before I could rush forward to stop him”强调“我”的反应滞后于加拿大人的行动，凸显其力量与突发性。此动作直接导致“steward”窒息，暗示冲突升级。未解决的问题：为何加拿大人突然出手？是否有预兆或挑衅行为？",
+     "role": "原文",
+     "match": "Before I could rush forward to stop him, the Canadian had thrown him d",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 9 章 · 409 Conseil was alre",
+     "e": "Conseil was already trying to unclasp the harpooner’s hand from his half-suffocated victim, and I was going to fly to the rescue, when suddenly I was nailed to the spot by hearing these words in French:",
+     "loc": "第 9 章 · 409 · 先定位原文再独立生成",
+     "n": "Conseil正试图从半窒息的受害者手中拉开捕鲸手的手，此时我准备上前救援，但突然被钉在原地——因听见法语话语。此句明示Conseil的救援动作与“我”的意图形成并列，暗示两人同时行动却因外部因素中断。未解问题：为何“我”会突然被钉住？是声音的冲击力，还是另有隐情？",
+     "role": "原文",
+     "match": "Conseil was already trying to unclasp the harpooner’s hand from his ha",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 9 章 · 410 “Be quiet, Maste",
+     "e": "“Be quiet, Master Land; and you, professor, will you be so good as to listen to me?”",
+     "loc": "第 9 章 · 410 · 先定位原文再独立生成",
+     "n": "该短语是说话者对两位在场者发出的指令与请求，前者命令“Master Land”安静，后者以礼貌但带强制语气请求“professor”倾听。此句结构体现说话者在场权威性，同时通过“will you be so good as to”软化命令，暗示对方身份尊贵或需尊重。未解决的问题：为何说话者如此强调“安静”与“倾听”，是否因即将披露重要信息？此为明示内容，但动机未明。",
+     "role": "原文",
+     "match": "“Be quiet, Master Land; and you, professor, will you be so good as to ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　安静 / 倾听"
+    },
+    {
+     "t": "第 10 章 · 413 IT WAS THE COMMA",
+     "e": "IT WAS THE COMMANDER of the vessel who thus spoke.",
+     "loc": "第 10 章 · 413 · 先定位原文再独立生成",
+     "n": "这句话明确指出说话者身份为“舰船指挥官”，通过“thus spoke”强调其发言具有权威性与现场性。结构上，“IT WAS...who...”是强调句式，突出主语“the commander of the vessel”，暗示其身份在语境中至关重要。但原文未说明为何此刻他发言，也未交代听众或情境，因此无法判断其发言动机或后续影响。",
+     "role": "原文",
+     "match": "IT WAS THE COMMANDER of the vessel who thus spoke.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　舰船指挥官 / IT WAS...who... / the commander of the vessel"
+    },
+    {
+     "t": "第 10 章 · 414 The steward, nea",
+     "e": "At these words, Ned Land rose suddenly. The steward, nearly strangled, tottered out on a sign from his master; but such was the power of the commander on board, that not a gesture betrayed the resentment which this man must have felt toward the Canadian. Conseil interested in spite of himself, I stupefied, awaited in silence the result of this scene.",
+     "loc": "第 10 章 · 414 · 先定位原文再独立生成",
+     "n": "侍者因被勒得几乎窒息，踉跄着依从主人的示意离开，凸显指挥官在船上的绝对权威。此句明示侍者受制于主子，其“几乎窒息”暗示冲突激烈，而“踉跄”与“依从”形成张力，暗示侍者虽受压迫却无反抗之力。未解问题是：侍者为何被勒？是否与加拿大人有关？原文未明示动机或责任归属。",
+     "role": "原文",
+     "match": "The steward, nearly strangled, tottered out on a sign from his master;",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　几乎窒息 / 踉跄 / 依从"
+    },
+    {
+     "t": "第 10 章 · 415 The commander, l",
+     "e": "The commander, leaning against a corner of the table with his arms folded, scanned us with profound attention. Did he hesitate to speak? Did he regret the words which he had just spoken in French? One might almost think so.",
+     "loc": "第 10 章 · 415 · 先定位原文再独立生成",
+     "n": "指挥官倚在桌角，双臂交叉，目光专注地审视我们。这一姿态暗示他处于戒备或沉思状态，与后文他是否犹豫发言、是否后悔用法语说话形成心理张力。身体语言强化了其内心的矛盾，但原文未明确说明他是否真的后悔，仅通过“one might almost think so”留下推测空间。",
+     "role": "原文",
+     "match": "The commander, leaning against a corner of the table with his arms fol",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　one might almost think so"
+    },
+    {
+     "t": "第 10 章 · 416 After some momen",
+     "e": "After some moments of silence, which not one of us dreamed of breaking, “Gentlemen,” said he, in a calm and penetrating voice, “I speak French, English, German, and Latin equally well. I could, therefore, have answered you at our first interview, but I wished to know you first, then to reflect. The story told by each one, entirely agreeing in the main points, convinced me of your identity. I know now that chance has brought before me M. Pierre Aronnax, Professor of Natural History at the Museum of Paris, intrusted with a scientific mission abroad; Conseil, his servant; and Ned Land, of Canadian origin, harpooner on board the frigate Abraham Lincoln of the navy of the United States of America.”",
+     "loc": "第 10 章 · 416 · 先定位原文再独立生成",
+     "n": "沉默持续片刻，无人愿打破，暗示三人对发言者话语的敬畏或心理戒备。此短语为场景铺垫，强调氛围的凝重与人物的克制。发言者随后自我介绍并确认身份，说明沉默是其掌控局面的前奏，也反映三人尚未完全信任对方。但原文未解释为何沉默如此持久，也未说明发言者如何在沉默中获得权威感。",
+     "role": "原文",
+     "match": "After some moments of silence, which not one of us dreamed of breaking",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 417 This man express",
+     "e": "I bowed assent. It was not a question that the commander put to me. Therefore there was no answer to be made. This man expressed himself with perfect ease, without any accent. His sentences were well turned, his words clear, and his fluency of speech remarkable. Yet I did not recognize in him a fellow-countryman.",
+     "loc": "第 10 章 · 417 · 先定位原文再独立生成",
+     "n": "该句描述此人说话毫无障碍，语调自然，无任何口音，暗示其语言能力纯熟且融入当地。与前文“我未认出他是同乡”形成对比，说明其外貌或口音未显露国籍特征，却以流利表达打破认知预期。未解决的问题：为何此人无口音却非本国人士？其语言能力是否源于长期居住或刻意模仿？",
+     "role": "原文",
+     "match": "This man expressed himself with perfect ease, without any accent.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我未认出他是同乡"
+    },
+    {
+     "t": "第 10 章 · 418 He continued the",
+     "e": "He continued the conversation in these terms:",
+     "loc": "第 10 章 · 418 · 先定位原文再独立生成",
+     "n": "该短语表明说话者延续了先前的对话，且所用措辞与之前一致。这暗示对话具有连贯性，说话者未改变立场或语气，可能在强化观点或维持节奏。未说明是否主动推进或被动回应，也未交代对方反应，因此无法判断对话是否进入新阶段。",
+     "role": "原文",
+     "match": "He continued the conversation in these terms:",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 419 “You have doubtl",
+     "e": "“You have doubtless thought, sir, that I have delayed long in paying you this second visit. The reason is that, your identity recognized, I wished to weigh maturely what part to act toward you. I have hesitated much. Most annoying circumstances have brought you into the presence of a man who has broken all the ties of humanity. You have come to trouble my existence.”",
+     "loc": "第 10 章 · 419 · 先定位原文再独立生成",
+     "n": "该句表明说话者预判对方会质疑其久未登门的动机，暗示其行为非偶然。此预判与后文“欲慎重权衡如何对待你”形成因果：延迟是为权衡，非疏忽。明示“你必然以为我拖延”，暗示对方已形成认知预期。未解决的问题是：为何说话者如此确信对方会如此想？是否因对方身份特殊或此前互动？",
+     "role": "原文",
+     "match": "“You have doubtless thought, sir, that I have delayed long in paying y",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　欲慎重权衡如何对待你 / 你必然以为我拖延"
+    },
+    {
+     "t": "第 10 章 · 420 “Unintentionally",
+     "e": "“Unintentionally!” said I.",
+     "loc": "第 10 章 · 420 · 先定位原文再独立生成",
+     "n": "“Unintentionally!” 是说话者对某事发生方式的强调，表明其并非有意为之，带有意外或非主观的意味。该短语在对话中常用于辩解或澄清责任归属，暗示事件的发生是被动或偶然的。它与说话者语气中的惊讶或自辩相关，但原文未说明具体事件或对方反应，因此无法判断其是否真正“无意”或是否被对方接受。",
+     "role": "原文",
+     "match": "“Unintentionally!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无意"
+    },
+    {
+     "t": "第 10 章 · 421 “Was it unintent",
+     "e": "“Unintentionally?” replied the stranger, raising his voice a little. “Was it unintentionally that the Abraham Lincoln pursued me all over the seas? Was it unintentionally that you took passage in this frigate? Was it unintentionally that your cannon-balls rebounded off the plating of my vessel? Was it unintentionally that Mr. Ned Land struck me with his harpoon?”",
+     "loc": "第 10 章 · 421 · 先定位原文再独立生成",
+     "n": "该句以反问形式质问追捕者，强调“无意”一词与前文“故意”行为的矛盾。通过列举“追捕”“登船”“炮击”“刺杀”等事件，将“无意”与暴力后果并置，凸显对方逻辑漏洞。明示：所有事件皆具主观意图；猜测：对方未意识到自身行为的连贯性。未解决：为何“无意”一词被反复使用，是否暗示叙述者认知偏差？",
+     "role": "原文",
+     "match": "“Was it unintentionally that the Abraham Lincoln pursued me all over t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无意 / 故意 / 追捕 / 登船 / 炮击 / 刺杀 / 无意 / 无意"
+    },
+    {
+     "t": "第 10 章 · 422 But to these rec",
+     "e": "I detected a restrained irritation in these words. But to these recriminations I had a very natural answer to make, and I made it.",
+     "loc": "第 10 章 · 422 · 先定位原文再独立生成",
+     "n": "作者察觉到对方话语中的克制愤怒，随即回应，其回应“非常自然”，暗示反应非刻意或情绪化，而是基于合理立场。此句承接前文“restrained irritation”，表明作者虽感知对方情绪，却未被激怒，反而主动应对。未说明作者具体如何回应，亦未解释为何“自然”，是明示的行动转折，但动机与方式仍存疑。",
+     "role": "原文",
+     "match": "But to these recriminations I had a very natural answer to make, and I",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　非常自然 / 自然"
+    },
+    {
+     "t": "第 10 章 · 423 But you must und",
+     "e": "“Sir,” said I, “no doubt you are ignorant of the discussions which have taken place concerning you in America and Europe. You do not know that divers accidents, caused by collisions with your submarine machine, have excited public feeling in the two continents. I omit the hypotheses without number by which it was sought to explain the inexplicable phenomenon of which you alone possess the secret. But you must understand that, in pursuing you over the high seas of the Pacific, the Abraham Lincoln believed itself to be chasing some powerful sea-monster, of which it was necessary to rid the ocean at any price.”",
+     "loc": "第 10 章 · 423 · 先定位原文再独立生成",
+     "n": "“但你必须明白，在太平洋上追捕你的‘亚伯拉罕·林肯号’，曾坚信自己是在猎杀某种强大海怪，不惜一切代价清除它。”此句明示军舰误判目标为神秘生物，暗示“你”即该生物。联系前文“碰撞事故”与“无人能解之谜”，说明军舰因缺乏认知而误判。未解决的问题：为何“林肯号”未识别出“你”是人类？是否因技术或心理因素导致？",
+     "role": "原文",
+     "match": "But you must understand that, in pursuing you over the high seas of th",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　但你必须明白，在太平洋上追捕你的‘亚伯拉罕·林肯号 / 碰撞事故 / 无人能解之谜 / 林肯号"
+    },
+    {
+     "t": "第 10 章 · 424 A half-smile cur",
+     "e": "A half-smile curled the lips of the commander: then, in a calmer tone:",
+     "loc": "第 10 章 · 424 · 先定位原文再独立生成",
+     "n": "指挥官嘴角浮起半笑，暗示其内心复杂情绪，可能含讽刺或克制；随后语气转为平和，显示其试图控制局面或安抚他人。此过渡表明情绪与语态的调整，强化角色权威与心理张力。未解问题：为何此时选择“半笑”而非全笑或无表情？是否暗示对下属或局势的微妙不满？",
+     "role": "原文",
+     "match": "A half-smile curled the lips of the commander: then, in a calmer tone:",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　半笑"
+    },
+    {
+     "t": "第 10 章 · 425 Aronnax,” he rep",
+     "e": "“M. Aronnax,” he replied, “dare you affirm that your frigate would not as soon have pursued and cannonaded a submarine boat as a monster?”",
+     "loc": "第 10 章 · 425 · 先定位原文再独立生成",
+     "n": "该句中“dare you affirm that your frigate would not as”构成一个反问式挑战，意在质疑阿龙纳斯是否敢断言其军舰不会优先攻击潜艇而非怪物。此短语通过“dare you affirm”制造语义张力，暗示对方立场可能过于武断。其后“would not as”与“as soon...as”结构呼应，强调“优先选择”的对比关系。未解决的问题：为何说话者如此强调“潜艇”与“怪物”的优先级差异？是否隐含对潜艇威胁性的认知？",
+     "role": "原文",
+     "match": "Aronnax,” he replied, “dare you affirm that your frigate would not as ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　as soon...as / 优先选择 / 潜艇 / 怪物"
+    },
+    {
+     "t": "第 10 章 · 426 This question em",
+     "e": "This question embarrassed me, for certainly Captain Farragut might not have hesitated. He might have thought it his duty to destroy a contrivance of this kind, as he would a gigantic narwhal.",
+     "loc": "第 10 章 · 426 · 先定位原文再独立生成",
+     "n": "这句话表明说话者因一个关于法拉格特舰长可能行为的问题而感到尴尬。他暗示法拉格特舰长若在类似情境下，不会犹豫，甚至可能视该装置为需摧毁的目标，如同对待一头巨大的独角鲸。此推论基于对法拉格特性格或职责的预设，但未说明该装置是否真实存在或当时是否有明确指令。原文未解释为何“我”会因这个假设而尴尬，也未说明法拉格特是否曾面临类似抉择。",
+     "role": "原文",
+     "match": "This question embarrassed me, for certainly Captain Farragut might not",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 427 “You understand ",
+     "e": "“You understand then, sir,” continued the stranger, “that I have the right to treat you as enemies?",
+     "loc": "第 10 章 · 427 · 先定位原文再独立生成",
+     "n": "该句为陌生人向对方明确宣告其有权视对方为敌，语气强硬且带有权威性。“you understand then”表明此前已有暗示或对话铺垫，此处是确认对方已知悉此立场。短语“that I have the r”虽未完整，但结合上下文可推断其意为“the right”，即“我拥有权利”。此句核心是确立敌对关系的合法性，但原文未说明“敌人”身份如何界定或为何对方被认定为敌，此点尚无解答。",
+     "role": "原文",
+     "match": "“You understand then, sir,” continued the stranger, “that I have the r",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　you understand then / 我拥有权利 / 敌人"
+    },
+    {
+     "t": "第 10 章 · 428 For what good wo",
+     "e": "I answered nothing, purposely. For what good would it be to discuss such a proposition, when force could destroy the best arguments?",
+     "loc": "第 10 章 · 428 · 先定位原文再独立生成",
+     "n": "作者刻意保持沉默，因他认为辩论无益——暴力可轻易摧毁理性论证。此句强调力量对逻辑的压倒性优势，暗示对话在武力面前徒劳。明示的是作者对辩论价值的否定，猜测其是否预设暴力已实际存在。未解决的问题：作者为何不采取行动，而仅选择沉默？",
+     "role": "原文",
+     "match": "For what good would it be to discuss such a proposition, when force co",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 429 “I have hesitate",
+     "e": "“I have hesitated for some time,” continued the commander; “nothing obliged me to show you hospitality. If I chose to separate myself from you, I should have no interest in seeing you again; I could place you upon the deck of this vessel which has served you as a refuge, I could sink beneath the waters, and forget that you had ever existed. Would not that be my right?”",
+     "loc": "第 10 章 · 429 · 先定位原文再独立生成",
+     "n": "指挥官坦言自己曾长时间犹豫，表明他并非出于善意或义务才接纳对方，而是权衡利弊后的选择。他强调“nothing obliged me”，说明其行为完全自主，无道德或责任约束。此短语与后文“我本可抛弃你们”形成因果：犹豫源于潜在的道德挣扎，但最终他选择保留对方，暗示其行为仍受某种未言明的约束。未解决的问题：他为何最终未选择抛弃？是出于理性计算，还是情感或外部压力？",
+     "role": "原文",
+     "match": "“I have hesitated for some time,” continued the commander; “nothing ob",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我本可抛弃你们"
+    },
+    {
+     "t": "第 10 章 · 430 “It might be the",
+     "e": "“It might be the right of a savage,” I answered, “but not that of a civilized man.”",
+     "loc": "第 10 章 · 430 · 先定位原文再独立生成",
+     "n": "该句通过对比“野蛮人”与“文明人”的权利，暗示文明社会对行为规范有更高要求。前半句承认某种行为在原始社会可能被接受，后半句则否定其在文明社会的正当性，体现作者对道德进步的立场。但原文未说明“文明人”具体指谁，也未定义“野蛮人”的行为标准，因此无法判断此判断是否具有普适性或历史依据。",
+     "role": "原文",
+     "match": "“It might be the right of a savage,” I answered, “but not that of a ci",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　野蛮人 / 文明人 / 文明人 / 野蛮人"
+    },
+    {
+     "t": "第 10 章 · 431 “Professor,” rep",
+     "e": "“Professor,” replied the commander quickly, “I am not what you call a civilized man! I have done with society entirely, for reasons which I alone have the right of appreciating. I do not therefore obey its laws, and I desire you never to allude to them before me again!”",
+     "loc": "第 10 章 · 431 · 先定位原文再独立生成",
+     "n": "指挥官迅速回应：“教授，我并非你所谓的‘文明人’。”此句明示其自我否定社会规范的立场，强调“你称”一词暗示教授对“文明人”的定义，而“我并非”构成直接反驳。其后“已彻底脱离社会”与“不遵从其法律”形成因果链，凸显其行为逻辑。未解问题：为何指挥官仅对“教授”使用此称谓？是否暗示身份或权力关系中的特殊性？",
+     "role": "原文",
+     "match": "“Professor,” replied the commander quickly, “I am not what you call a ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　教授，我并非你所谓的‘文明人 / 你称 / 文明人 / 我并非 / 已彻底脱离社会 / 不遵从其法律 / 教授"
+    },
+    {
+     "t": "第 10 章 · 432 A flash of anger",
+     "e": "This was said plainly. A flash of anger and disdain kindled in the eyes of the Unknown, and I had a glimpse of a terrible past in the life of this man. Not only had he put himself beyond the pale of human laws, but he had made himself independent of them, free in the strictest acceptation of the word, quite beyond their reach! Who then would dare to pursue him at the bottom of the sea, when, on its surface, he defied all attempts made against him? What vessel could resist the shock of his submarine monitor? What cuirass, however thick, could withstand the blows of his spur? No man could demand from him an account of his actions; God, if he believed in one—his conscience, if he had one—were the sole judges to whom he was answerable.",
+     "loc": "第 10 章 · 432 · 先定位原文再独立生成",
+     "n": "“a flash of anger and disdain kindled in the eyes of the Unknown” 描述了“未知者”在听到某人直言不讳后瞬间流露的情绪反应，暗示其性格刚烈且对冒犯极为敏感。此句与后文“他已超越人类法律”形成因果：情绪反应源于被挑战权威，而其行为逻辑正是拒绝服从任何法律。明示的是情绪与行为的关联，猜测的是他是否因被激怒而更易暴露弱点。原文未解决：为何他如此轻易被激怒？是否因过往创伤？",
+     "role": "原文",
+     "match": "A flash of anger and disdain kindled in the eyes of the Unknown, and I",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　a flash of anger and disdain kindled in the eyes of the Unknown / 未知者 / 他已超越人类法律"
+    },
+    {
+     "t": "第 10 章 · 433 I regarded him w",
+     "e": "These reflections crossed my mind rapidly, while the stranger personage was silent, absorbed, and as if wrapped up in himself. I regarded him with fear mingled with interest, as, doubtless, CEdipus regarded the Sphinx.",
+     "loc": "第 10 章 · 433 · 先定位原文再独立生成",
+     "n": "作者将自己面对陌生人的心理状态比作俄狄浦斯面对斯芬克斯，暗示两者皆处于“认知与恐惧交织”的情境中。前者因未知而恐惧，又因神秘感而好奇；后者则因命运之谜而紧张，却也因挑战而着迷。此比喻强化了人物心理的戏剧性，但未解释为何作者选择俄狄浦斯而非其他神话人物，也未说明“斯芬克斯”在文中是否具象征意义。",
+     "role": "原文",
+     "match": "I regarded him with fear mingled with interest, as, doubtless, CEdipus",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　认知与恐惧交织 / 斯芬克斯"
+    },
+    {
+     "t": "第 10 章 · 434 After a rather l",
+     "e": "After a rather long silence, the commander resumed the conversation.",
+     "loc": "第 10 章 · 434 · 先定位原文再独立生成",
+     "n": "该句描述指挥官在一段明显漫长的沉默后重新开口说话，暗示此前存在紧张或未决的氛围，其行为可能意在打破僵局或重新掌控对话节奏。\"rather long silence\" 明示沉默时间较长，\"resumed\" 表明主动重启对话，但未说明沉默原因或指挥官动机。原文未解释沉默期间各方心理或后续对话内容，留下“为何沉默如此之久”的未解问题。",
+     "role": "原文",
+     "match": "After a rather long silence, the commander resumed the conversation.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何沉默如此之久"
+    },
+    {
+     "t": "第 10 章 · 435 You will be free",
+     "e": "“I have hesitated,” said he, “but I have thought that my interest might be reconciled with that pity to which every human being has a right. You will remain on board my vessel, since fate has cast you there. You will be free; and in exchange for this liberty, I shall only impose one single condition. Your word of honor to submit to it will suffice.”",
+     "loc": "第 10 章 · 435 · 先定位原文再独立生成",
+     "n": "他提出让对方留在船上并获得自由，但以一个条件换取此自由。该条件仅限于对方以荣誉承诺接受，暗示其代价极轻，却赋予施予者道德优势。自由与条件形成交换关系，但“仅此一个”强调其单向性与控制性。未解决的问题：为何他如此强调“仅此一个”，是否暗示此前曾有其他条件被拒绝？",
+     "role": "原文",
+     "match": "You will be free; and in exchange for this liberty, I shall only impos",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　仅此一个 / 仅此一个"
+    },
+    {
+     "t": "第 10 章 · 436 “I suppose this ",
+     "e": "“Speak, sir,” I answered. “I suppose this condition is one which a man of honor may accept?”",
+     "loc": "第 10 章 · 436 · 先定位原文再独立生成",
+     "n": "该句是主角在面对某种妥协或屈辱性安排时的试探性回应，他用“我猜”软化语气，暗示对“荣誉”的质疑。短语“a man of honor may accept”将“荣誉”作为道德标准，但未明确该条件是否真正符合荣誉，也未说明对方是否真有资格评判。此处未解决的问题是：主角是否真正认同“荣誉”的定义，还是仅在试探对方立场？",
+     "role": "原文",
+     "match": "“I suppose this condition is one which a man of honor may accept?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我猜 / 荣誉 / 荣誉 / 荣誉"
+    },
+    {
+     "t": "第 10 章 · 437 In thus acting, ",
+     "e": "“Yes, sir; it is this. It is possible that certain events, unforeseen, may oblige me to consign you to your cabins for some hours or some days, as the case may be. As I desire never to use violence, I expect from you, more than all the others, a passive obedience. In thus acting, I take all the responsibility: I acquit you entirely, for I make it an impossibility for you to see what ought not to be seen. Do you accept this condition?”",
+     "loc": "第 10 章 · 437 · 先定位原文再独立生成",
+     "n": "该句表明说话者在采取行动时主动承担全部责任，同时声明对方完全免责。此短语与前文“我绝不使用暴力”及“你将被隔离”形成逻辑闭环：为避免暴力，他选择隔离措施，而隔离的后果由他一人承担，对方无须负责。明示责任归属，但未解释为何“完全免责”在法律或道德上成立，亦未说明若对方反抗是否仍适用此免责条款。",
+     "role": "原文",
+     "match": "In thus acting, I take all the responsibility: I acquit you entirely, ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我绝不使用暴力 / 你将被隔离 / 完全免责"
+    },
+    {
+     "t": "第 10 章 · 438 Then things took",
+     "e": "Then things took place on board which, to say the least, were singular, and which ought not to be seen by people who were not placed beyond the pale of social laws. Among the surprises which the future was preparing for me, this might not be the least.",
+     "loc": "第 10 章 · 438 · 先定位原文再独立生成",
+     "n": "该短语表明船上发生了异常事件，其性质非同寻常，甚至超出常规社会规范。作者用“singular”强调事件的独特性与不可预测性，暗示其可能违背常理或道德。此描述为后续“未来将带给我的惊喜”埋下伏笔，暗示事件具有转折性。但原文未说明事件具体为何，亦未解释为何“非社会规范者”不应目睹，此为未解之点。",
+     "role": "原文",
+     "match": "Then things took place on board which, to say the least, were singular",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未来将带给我的惊喜 / 非社会规范者"
+    },
+    {
+     "t": "第 10 章 · 439 “We accept,” I a",
+     "e": "“We accept,” I answered; “only I will ask your permission, sir, to address one question to you—one only.”",
+     "loc": "第 10 章 · 439 · 先定位原文再独立生成",
+     "n": "我接受对方条件，但明确保留一项特权：仅此一问需获准许。此句结构上以“我们接受”为表层妥协，实则通过“only I will ask your permission”制造权力不对称——我方虽顺从，却保留唯一主动权。该短语与“sir”形成尊卑张力，暗示对话中隐含的控制博弈。未解问题：为何仅此一问？是否暗示后续无权质询？",
+     "role": "原文",
+     "match": "“We accept,” I answered; “only I will ask your permission, sir, to add",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们接受"
+    },
+    {
+     "t": "第 10 章 · 440 “Speak, sir.”",
+     "e": "“Speak, sir.”",
+     "loc": "第 10 章 · 440 · 先定位原文再独立生成",
+     "n": "“Speak, sir.” 是一句直接命令式短语，用于要求对方开口说话，带有权威或催促意味。其结构由动词“speak”和尊称“sir”组成，暗示说话者地位较高或场景正式。该短语未说明说话者身份或语境，仅传达“请说话”的指令。未解决的问题：为何使用“sir”而非其他称谓？是否暗示特定社会关系？",
+     "role": "原文",
+     "match": "“Speak, sir.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　speak / 请说话"
+    },
+    {
+     "t": "第 10 章 · 441 “You said that w",
+     "e": "“You said that we should be free on board.”",
+     "loc": "第 10 章 · 441 · 先定位原文再独立生成",
+     "n": "这句话是对话中一方对另一方先前主张的直接引用，强调“交货时货物应处于自由状态”，即货物在装船时未被任何第三方控制，可自由转移。该短语与贸易术语中的“FOB”（离岸价）相关，暗示交货责任划分。但原文未说明此主张是否被接受或后续如何执行，也未解释“自由”在法律或实务中的具体界定，存在未解决的执行争议。",
+     "role": "原文",
+     "match": "“You said that we should be free on board.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　交货时货物应处于自由状态 / FOB / 自由"
+    },
+    {
+     "t": "第 10 章 · 442 “Entirely.”",
+     "e": "“Entirely.”",
+     "loc": "第 10 章 · 442 · 先定位原文再独立生成",
+     "n": "“Entirely.” 是一个副词，用于强调“完全”或“彻底”，常用于否定句或转折句中以加强语气。它在原文中可能承接前文的某种否定或限制性陈述，表示彻底否定或全然肯定。其与上下文的联系在于，它可能用于修正或强化前文的模糊判断。原文未说明该词所修饰的具体对象或语境，因此无法判断其是否用于强调程度、转折或反讽。",
+     "role": "原文",
+     "match": "“Entirely.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　完全 / 彻底"
+    },
+    {
+     "t": "第 10 章 · 443 “I ask you, then",
+     "e": "“I ask you, then, what you mean by this liberty?”",
+     "loc": "第 10 章 · 443 · 先定位原文再独立生成",
+     "n": "这句话是提问者对“自由”一词的直接质询，意在揭示对方对“自由”的定义或实际理解。其“then”暗示此前已有相关讨论，此处承接并挑战对方立场。该句结构为反问，带有质疑语气，强调语境中“自由”可能被误用或模糊化。未解决的问题：提问者是否已掌握对方对“自由”的具体界定？若未掌握，此句是否有效？",
+     "role": "原文",
+     "match": "“I ask you, then, what you mean by this liberty?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自由 / 自由 / 自由 / 自由"
+    },
+    {
+     "t": "第 10 章 · 444 “Just the libert",
+     "e": "“Just the liberty to go, to come, to see, to observe even all that passes here—save under rare circumstances—the liberty, in short, which we enjoy ourselves, my companions and I.”",
+     "loc": "第 10 章 · 444 · 先定位原文再独立生成",
+     "n": "该短语明示了叙述者及其同伴所享有的自由：可自由出入、观察周遭一切，仅限于罕见例外。此自由与“我们”自身处境形成对照，暗示其珍贵或易逝。但原文未解释为何“罕见例外”具体指什么，也未说明这种自由是否被他人剥夺或是否曾被质疑，这些细节尚无解答。",
+     "role": "原文",
+     "match": "“Just the liberty to go, to come, to see, to observe even all that pas",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们 / 罕见例外"
+    },
+    {
+     "t": "第 10 章 · 445 It was evident t",
+     "e": "It was evident that we did not understand one another.",
+     "loc": "第 10 章 · 445 · 先定位原文再独立生成",
+     "n": "该句明示双方沟通存在根本性误解，暗示此前对话或互动中缺乏有效理解。短语“it was evident”强调这种不理解是显而易见的，非主观臆断，而是客观结果。其与上下文联系在于，它可能承接前文的冲突或沉默，预示后续关系紧张。未解决的问题：为何双方未能理解？是语言、文化、情绪，还是认知差异导致？原文未提供任何解释。",
+     "role": "原文",
+     "match": "It was evident that we did not understand one another.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　it was evident"
+    },
+    {
+     "t": "第 10 章 · 446 “Pardon me, sir,",
+     "e": "“Pardon me, sir,” I resumed, “but this liberty is only what every prisoner has of pacing his prison. It cannot suffice us.”",
+     "loc": "第 10 章 · 446 · 先定位原文再独立生成",
+     "n": "说话者以“Pardon me, sir”开头，表明礼貌但带有转折意图，随后用“resumed”暗示此前对话中断，此刻重新介入。短语“this liberty is only what every prisoner has”明示当前所享自由仅限于囚徒基本权利，即“踱步监狱”之权。此限定与“cannot suffice us”形成对比，暗示需求更高自由。未解决的问题：为何说话者认为“仅此自由”不足够？是否因身份或处境特殊？",
+     "role": "原文",
+     "match": "“Pardon me, sir,” I resumed, “but this liberty is only what every pris",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　踱步监狱 / 仅此自由"
+    },
+    {
+     "t": "第 10 章 · 447 “It must suffice",
+     "e": "“It must suffice you, however.”",
+     "loc": "第 10 章 · 447 · 先定位原文再独立生成",
+     "n": "该句为转折性陈述，意在强调前文所述内容已足够满足对方，但“however”暗示另有隐情或未尽之言。其“must”表主观断言，暗含对听者判断的预设；“suffice you”为委婉表达“足够你”，常用于礼貌性收束。此语与前文形成张力，暗示作者或说话者试图控制对话节奏，但未说明“足够”的具体标准或对方是否真已接受。未解决的问题：何谓“足够”？听者是否真正认同？",
+     "role": "原文",
+     "match": "“It must suffice you, however.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　足够你 / 足够 / 足够"
+    },
+    {
+     "t": "第 10 章 · 448 We must renounce",
+     "e": "“What! We must renounce forever seeing our country, our friends, our relations again?”",
+     "loc": "第 10 章 · 448 · 先定位原文再独立生成",
+     "n": "该短语表达一种彻底割裂的决绝态度，强调“永远不再相见”的不可逆性。其中“renounce forever”是核心动词短语，暗示主动放弃所有情感或联系；“seeing our country, our friends, our relations”列举具体对象，体现情感纽带的全面断裂。明示的是情感上的彻底告别，但未说明为何必须如此，也未解释“renounce”是否为被迫或自愿，这是原文尚未解决的具体问题。",
+     "role": "原文",
+     "match": "We must renounce forever seeing our country, our friends, our relation",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　永远不再相见"
+    },
+    {
+     "t": "第 10 章 · 449 But to renounce ",
+     "e": "“Yes, sir. But to renounce that unendurable worldly yoke which men believe to be liberty is not perhaps so painful as you think.”",
+     "loc": "第 10 章 · 449 · 先定位原文再独立生成",
+     "n": "该短语指出世人所误以为的“自由”实为“不可忍受的世俗枷锁”，强调社会普遍认知的错位。作者用“renounce”暗示主动放弃，而“unendurable”强化其痛苦本质，与后文“not perhaps so painful”形成张力。明示的是认知偏差与行为选择的矛盾，但未解释为何“世人”会误认枷锁为自由，亦未说明“放弃”是否真能带来解脱。",
+     "role": "原文",
+     "match": "But to renounce that unendurable worldly yoke which men believe to be ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　自由 / 不可忍受的世俗枷锁 / 世人 / 放弃"
+    },
+    {
+     "t": "第 10 章 · 450 “Well,” exclaime",
+     "e": "“Well,” exclaimed Ned Land, “never will I give my word of honor not to try to escape.”",
+     "loc": "第 10 章 · 450 · 先定位原文再独立生成",
+     "n": "“well” 表示语气转折，引出强烈情绪；“exclaimed” 显示情绪爆发；“never will I give my word of honor not to” 是双重否定结构，强调“绝不承诺不尝试逃跑”，即他坚决拒绝任何形式的约束。此句明示其叛逃决心，与后文“not to try to escape”形成语义闭环。未解决的问题：为何他如此坚决？是否因船上环境压迫？",
+     "role": "原文",
+     "match": "“Well,” exclaimed Ned Land, “never will I give my word of honor not to",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well / 绝不承诺不尝试逃跑"
+    },
+    {
+     "t": "第 10 章 · 451 “I did not ask y",
+     "e": "“I did not ask you for your word of honor, Master Land,” answered the commander coldly.",
+     "loc": "第 10 章 · 451 · 先定位原文再独立生成",
+     "n": "指挥官冷淡回应，明确拒绝接受“Master Land”的荣誉承诺，暗示其不信任或不屑于对方的誓言。此句以直接否定语气强化立场，凸显权力层级中对形式性承诺的轻视。未说明为何拒绝，也未解释“Master Land”是否曾提出该承诺，留下动机与上下文缺失问题。",
+     "role": "原文",
+     "match": "“I did not ask you for your word of honor, Master Land,” answered the ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 452 “Sir,” I replied",
+     "e": "“Sir,” I replied, beginning to get angry in spite of myself, “you abuse your situation toward us; it is cruelty.”",
+     "loc": "第 10 章 · 452 · 先定位原文再独立生成",
+     "n": "我以“Sir”开头回应，表明对方身份，但“beginning to get angry in spite of myself”揭示情绪失控的矛盾心理——虽试图克制，实则已怒不可遏。“you abuse your situation toward us”直指对方利用权力压迫我方，是道德批判的核心。此句明示情绪与指控的关联，但未说明“abuse”具体指何种行为，亦未解释“situation”的权力结构如何构成压迫。",
+     "role": "原文",
+     "match": "“Sir,” I replied, beginning to get angry in spite of myself, “you abus",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 453 In retaining you",
+     "e": "“No, sir, it is clemency. You are my prisoners of war. I keep you, when I could, by a word, plunge you into the depths of the ocean. You attacked me. You came to surprise a secret which no man in the world must penetrate—the secret of my whole existence. And you think that I am going to send you back to that world which must know me no more? Never! In retaining you, it is not you whom I guard—it is myself.”",
+     "loc": "第 10 章 · 453 · 先定位原文再独立生成",
+     "n": "这句话揭示了说话者保留敌人的动机并非出于对敌人的保护或怜悯，而是出于自我守护。他强调敌人并非被“守护”的对象，真正的守护目标是“自己”。这暗示他所保留的敌人可能与他自身秘密或存在本质相关，敌人是其秘密的威胁或见证者。未解决的问题是：他为何认为敌人会威胁到“自己”，而“自己”又具体指什么？",
+     "role": "原文",
+     "match": "In retaining you, it is not you whom I guard—it is myself.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　守护 / 自己 / 自己 / 自己"
+    },
+    {
+     "t": "第 10 章 · 454 These words indi",
+     "e": "These words indicated a resolution taken on the part of the commander, against which no arguments would prevail.",
+     "loc": "第 10 章 · 454 · 先定位原文再独立生成",
+     "n": "该短语表明指挥官已做出决断，且此决定具有不可动摇性。文中“no arguments would prevail”强化了其权威性与不可逆性，暗示该决定已成定局，无论外界如何反对。但原文未说明该决断的具体内容或触发原因，也未交代其对后续行动的影响，因此读者无法判断其实际后果或指挥官决策的动机。",
+     "role": "原文",
+     "match": "These words indicated a resolution taken on the part of the commander,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 455 “So, sir,” I rej",
+     "e": "“So, sir,” I rejoined, “you give us simply the choice between life and death?”",
+     "loc": "第 10 章 · 455 · 先定位原文再独立生成",
+     "n": "该句中“so, sir,”为礼貌性承接，表明说话人对前文的回应；“you give us simply the choice between”直指对方提供的二元选项，强调“仅此而已”的绝对性；“life and”为未完成的并列结构，暗示死亡是唯一未言明的选项。此短语通过“simply”削弱对方选择的正当性，暗示其残酷性。未解决的问题：为何说话人未完整说出“death”，是否因情绪克制或语境省略？",
+     "role": "原文",
+     "match": "“So, sir,” I rejoined, “you give us simply the choice between life and",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　so, sir, / 仅此而已"
+    },
+    {
+     "t": "第 10 章 · 456 “Simply.”",
+     "e": "“Simply.”",
+     "loc": "第 10 章 · 456 · 先定位原文再独立生成",
+     "n": "“Simply.” 是一个副词，用于强调动作或状态的简洁性，常暗示无需复杂步骤或额外修饰。在语境中，它可能回应前文的复杂说明，以突出简化后的结果或结论。其与前后文的联系在于对比：前文可能铺陈细节，后文则用“Simply.” 总结核心。未解决的问题是：作者为何选择此词而非其他简化表达？是否隐含对读者认知的假设？",
+     "role": "原文",
+     "match": "“Simply.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 457 “My friends,” sa",
+     "e": "“My friends,” said I, “to a question thus put, there is nothing to answer. But no word of honor binds us to the master of this vessel.”",
+     "loc": "第 10 章 · 457 · 先定位原文再独立生成",
+     "n": "说话者以“我的朋友们”开头，表明其在群体中发言，语气带有权威性。他回应“如此提问”时称“无话可答”，暗示问题本身无意义或无法回应，可能因提问方式荒谬或缺乏实质。此句与后文“无荣誉之约束缚我们”形成逻辑递进：既然问题无解，便无需遵守道德义务。未解决的问题：为何说话者认为“无话可答”却仍选择发言？其动机是否隐含对提问者的否定？",
+     "role": "原文",
+     "match": "“My friends,” said I, “to a question thus put, there is nothing to ans",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我的朋友们 / 如此提问 / 无话可答 / 无荣誉之约束缚我们 / 无话可答"
+    },
+    {
+     "t": "第 10 章 · 458 “None, sir,” ans",
+     "e": "“None, sir,” answered the Unknown.",
+     "loc": "第 10 章 · 458 · 先定位原文再独立生成",
+     "n": "“None, sir,” answered the Unknown. 这句是人物直接回应，表明“Unknown”在被问及某事时，明确拒绝或无回应。其简洁语气暗示态度坚决或回避。短语中“None”为否定回答，“sir”体现对对方的尊重或场景正式性。未说明被问何事，也未解释“Unknown”为何如此回应，故其动机或上下文仍存疑。",
+     "role": "原文",
+     "match": "“None, sir,” answered the Unknown.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 459 Then, in a gentl",
+     "e": "Then, in a gentler tone, he continued:",
+     "loc": "第 10 章 · 459 · 先定位原文再独立生成",
+     "n": "该短语表明说话者语气由先前的激烈或严肃转为柔和，暗示情绪或语境的缓和。\"Then\" 表示承接前文，\"in a gentler tone\" 强调语调变化，\"he continued\" 表明话语延续。这种转折常用于作者引导读者注意态度转变，但未说明为何语气变柔和，也未交代听众反应，因此未解决“为何此时语气缓和”的具体动因。",
+     "role": "原文",
+     "match": "Then, in a gentler tone, he continued:",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　为何此时语气缓和"
+    },
+    {
+     "t": "第 10 章 · 460 Let me tell you ",
+     "e": "“Now, permit me to finish what I have to say to you. I know you, M. Aronnax. You and your companions will not, perhaps, have so much to complain of in the chance which has bound you to my fate. You will find among the books which are my favorite study the work which you have published on ‘the depths of the sea.’ I have often read it. You have carried your work as far as terrestrial science permitted you. But you do not know all—you have not seen all. Let me tell you then, professor, that you will not regret the time passed on board my vessel. You are going to visit the land of marvels.”",
+     "loc": "第 10 章 · 460 · 先定位原文再独立生成",
+     "n": "该句是叙述者对阿龙纳斯教授的直接承诺，强调其将经历一段无悔的旅程。前文已铺垫教授对海洋研究的极限认知，此处通过“you will not regret”强化未来体验的价值，暗示未知将超越现有知识。与“you have not seen all”形成因果：未见之物将弥补未知之缺。但原文未解释“奇迹之地”具体为何，亦未说明为何“不后悔”能成立——若无明确回报机制，承诺仍属模糊承诺。",
+     "role": "原文",
+     "match": "Let me tell you then, professor, that you will not regret the time pas",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　奇迹之地 / 不后悔"
+    },
+    {
+     "t": "第 10 章 · 461 My weak point wa",
+     "e": "These words of the commander had a great effect upon me. I cannot deny it. My weak point was touched; and I forgot, for a moment, that the contemplation of these sublime subjects was not worth the loss of liberty. Besides, I trusted to the future to decide this grave question. So I contented myself with saying:",
+     "loc": "第 10 章 · 461 · 先定位原文再独立生成",
+     "n": "指挥官的话触动了我内心的软肋，使我短暂忘却了沉思崇高理念所付出的自由代价。此处“my weak point was touched”直指作者情感上的脆弱处，使理性让位于情绪，从而暂时放弃对自由的坚持。该短语与后文“forgot...loss of liberty”形成因果：情绪波动导致价值判断失衡。未解问题：作者为何在“未来会决定”这一理性预期下仍选择妥协？",
+     "role": "原文",
+     "match": "My weak point was touched; and I forgot, for a moment, that the contem",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　my weak point was touched / forgot...loss of liberty / 未来会决定"
+    },
+    {
+     "t": "第 10 章 · 462 “By what name ou",
+     "e": "“By what name ought I to address you?”",
+     "loc": "第 10 章 · 462 · 先定位原文再独立生成",
+     "n": "该句为直接疑问，询问对方期望被称呼的名号，体现对话者对身份或称谓的不确定。其语法结构“By what name”强调“以何种名称”，“ought to address you”表明社会礼仪或规范层面的义务。此句常用于初次见面或身份模糊时，隐含对尊重与规范的考量。未解决的问题：为何此时提问而非其他场合？是否暗示身份转换或文化差异？",
+     "role": "原文",
+     "match": "“By what name ought I to address you?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　以何种名称 / ought to address you"
+    },
+    {
+     "t": "第 10 章 · 463 “Sir,” replied t",
+     "e": "“Sir,” replied the commander, “I am nothing to you but Captain Nemo; and you and your companions are nothing to me but the passengers of the Nautilus.”",
+     "loc": "第 10 章 · 463 · 先定位原文再独立生成",
+     "n": "指挥官以“Sir”开头回应，表明他正面对一位身份尊贵者，但其后立即用“我对你而言只是尼莫船长”划清界限，将个人身份完全隐退，仅以“尼莫船长”这一角色存在。此句明示他拒绝被当作个体，强调身份的纯粹性与权威性。未解决的问题是：为何他如此强调“仅是尼莫船长”，而不提其他可能的身份？这是否暗示他正试图掩盖真实身份？",
+     "role": "原文",
+     "match": "“Sir,” replied the commander, “I am nothing to you but Captain Nemo; a",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我对你而言只是尼莫船长 / 尼莫船长 / 仅是尼莫船长"
+    },
+    {
+     "t": "第 10 章 · 464 Captain Nemo cal",
+     "e": "Captain Nemo called. A steward appeared. The captain gave him his orders in that strange language which I did not understand. Then, turning toward the Canadian and Conseil:",
+     "loc": "第 10 章 · 464 · 先定位原文再独立生成",
+     "n": "“Captain Nemo called”表明船长主动发出指令，暗示其权威地位与行动主导性。此句为场景启动点，后续“侍者出现”与“下达命令”皆依此展开。语言不通的细节强化神秘感，而转向加拿大人与康塞尔则暗示后续互动将聚焦于他们。未解问题：为何仅在此刻“呼叫”侍者，而非直接对他人下达命令？是否因侍者专司传达？",
+     "role": "原文",
+     "match": "Captain Nemo called.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　侍者出现 / 下达命令 / 呼叫"
+    },
+    {
+     "t": "第 10 章 · 465 Aronnax, our bre",
+     "e": "“A repast awaits you in your cabin,” said he. “Be so good as to follow this man. And now, M. Aronnax, our breakfast is ready. Permit me to lead the way.”",
+     "loc": "第 10 章 · 465 · 先定位原文再独立生成",
+     "n": "Aronnax被邀请前往舱房用餐，此时“our breakfast is ready”表明早餐已备妥，暗示服务已进入下一阶段。此语由叙述者主动说出，体现其主导性，也暗示Aronnax尚未正式用餐，但已进入准备就绪状态。未说明早餐内容或是否已有人享用，亦未交代Aronnax是否接受邀请，这是原文未解决的具体问题。",
+     "role": "原文",
+     "match": "Aronnax, our breakfast is ready.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 466 “I am at your se",
+     "e": "“I am at your service, captain.”",
+     "loc": "第 10 章 · 466 · 先定位原文再独立生成",
+     "n": "这句话是仆从或下属对上级的正式回应，表达服从与随时待命的态度。其中“I am at your service”是固定礼貌用语，常用于服务或服从场景；“captain”则明确身份层级，暗示说话者处于从属地位。该短语强化了权力结构中的角色分工。但原文未说明说话者为何在此刻说出此语，也未交代其与对方互动的具体背景。",
+     "role": "原文",
+     "match": "“I am at your service, captain.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 467 I followed Capta",
+     "e": "I followed Captain Nemo; and as soon as I had passed through the door, I found myself in a kind of passage lighted by electricity, similar to the waist of a ship. After we had proceeded a dozen yards, a second door opened before me.",
+     "loc": "第 10 章 · 467 · 先定位原文再独立生成",
+     "n": "我跟随尼摩船长穿过一扇门后，立即进入一条由电光照明的通道，其结构类似船体中部。此句明示“我”跟随船长进入新空间，且空间照明方式与船体结构相关，暗示环境设计具有船内特征。未解决的问题是：为何“我”能如此轻易跟随船长进入，且通道设计为何如此特殊？",
+     "role": "原文",
+     "match": "I followed Captain Nemo; and as soon as I had passed through the door,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 468 High oaken sideb",
+     "e": "I then entered a dining-room, decorated and furnished in severe taste. High oaken sideboards, inlaid with ebony, stood at the two extremities of the room, and upon their shelves glittered china, porcelain, and glass of inestimable value.",
+     "loc": "第 10 章 · 468 · 先定位原文再独立生成",
+     "n": "这段文字描述了餐厅内对称布置的高大橡木边柜，其表面镶嵌黑檀木，矗立于房间两端。这种陈设强调空间的庄重与秩序，通过材质对比（橡木与黑檀）和位置对称（两端）强化视觉严肃性。柜体高度与“extremities”暗示空间纵深，暗示主人追求古典克制的审美。但未说明为何选择两端而非居中，也未解释“severe taste”如何具体影响使用功能。",
+     "role": "原文",
+     "match": "High oaken sideboards, inlaid with ebony, stood at the two extremities",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 469 The plate on the",
+     "e": "The plate on the table sparkled in the rays which the luminous ceiling shed around while the light was tempered and softened by exquisite paintings.",
+     "loc": "第 10 章 · 469 · 先定位原文再独立生成",
+     "n": "盘子在天花板散发的光线中闪烁，这些光线由发光的天花板投射，且被画作柔化。短语强调盘子因特定光源（天花板）而产生视觉效果，光线被画作调和，暗示环境设计对光影的干预。未解决的问题：为何选择盘子作为视觉焦点？是否暗示某种象征意义？",
+     "role": "原文",
+     "match": "The plate on the table sparkled in the rays which the luminous ceiling",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 470 Captain Nemo ind",
+     "e": "In the center of the room was a table richly laid out. Captain Nemo indicated the place I was to occupy.",
+     "loc": "第 10 章 · 470 · 先定位原文再独立生成",
+     "n": "尼莫船长指定了我应坐的位置，这一动作表明他掌控着空间秩序，暗示其权威性。他通过手势明确分配座位，体现仪式感与等级制度。该短语与前文“房间中央的丰盛餐桌”形成视觉与权力的呼应，但未说明为何他选择此位置，也未解释我是否被赋予特殊角色，这一意图未在文中明确揭示。",
+     "role": "原文",
+     "match": "Captain Nemo indicated the place I was to occupy.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　房间中央的丰盛餐桌"
+    },
+    {
+     "t": "第 10 章 · 471 The breakfast co",
+     "e": "The breakfast consisted of a certain number of dishes, the contents of which were furnished by the sea alone; and I was ignorant of the nature and mode of preparation of some of them. I acknowledged that they were good, but they had a peculiar flavor, which I easily became accustomed to. These different aliments appeared to me to be rich in phosphorus, and I thought they must have a marine origin.",
+     "loc": "第 10 章 · 471 · 先定位原文再独立生成",
+     "n": "早餐包含若干道菜，其食材全部来自海洋，作者对部分菜品的制作方式并不了解。他承认味道不错，但因特殊风味很快适应。他推测这些食物富含磷，应源自海洋。此处“the contents of”明确指菜品所含物质，与“furnished by the sea alone”形成因果关系，强调食材来源单一。未解决的问题：作者如何仅凭口感和磷含量推断海洋来源？此推论是否基于观察或主观联想？",
+     "role": "原文",
+     "match": "The breakfast consisted of a certain number of dishes, the contents of",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 10 章 · 472 Captain Nemo loo",
+     "e": "Captain Nemo looked at me. I asked him no questions, but he guessed my thoughts, and answered of his own accord the questions which I was burning to address to him.",
+     "loc": "第 10 章 · 472 · 先定位原文再独立生成",
+     "n": "Captain Nemo looked at me——这一动作暗示他洞察力极强，能感知对方未言之思。此句为后续“他主动回答我心中所想”埋下伏笔，表明其观察力与心理预判能力。明示的是视觉接触，暗示的是心理互动。未解决的问题是：他如何在无对话前提下精准捕捉对方思维？",
+     "role": "原文",
+     "match": "Captain Nemo looked at me.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他主动回答我心中所想"
+    },
+    {
+     "t": "第 10 章 · 473 For a long time ",
+     "e": "“The greater part of these dishes are unknown to you,” he said to me. “However, you may partake of them without fear. They are wholesome and nourishing. For a long time I have renounced the food of the earth, and I am never ill now. My crew, who are healthy, are fed on the same food.”",
+     "loc": "第 10 章 · 473 · 先定位原文再独立生成",
+     "n": "说话者长期放弃陆地食物，却保持健康无病，以此证明其饮食方式有效。他将自身状态与船员的健康并列，强化说服力。此句与前文“食物无害”形成因果支撑，暗示非传统饮食的益处。但原文未说明“放弃陆地食物”具体指什么，也未解释为何“不生病”与“饮食”必然相关，存在因果未证之疑。",
+     "role": "原文",
+     "match": "For a long time I have renounced the food of the earth, and I am never",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　食物无害 / 放弃陆地食物 / 不生病 / 饮食"
+    },
+    {
+     "t": "第 10 章 · 474 “So,” said I, “a",
+     "e": "“So,” said I, “all these eatables are the produce of the sea?”",
+     "loc": "第 10 章 · 474 · 先定位原文再独立生成",
+     "n": "这句话是叙述者直接引语，表明其对眼前食物来源的惊讶与确认。短语“So”承接前文，暗示此前已有铺垫，如展示海产或提及海洋资源。后半句“all these eatables are the produce of the sea?”以疑问形式强化认知冲击，隐含对“全部”来源的质疑。该句未明确回答是否“全部”，留下认知缺口：是否真无陆产？或叙述者尚未意识到存在陆产？",
+     "role": "原文",
+     "match": "“So,” said I, “all these eatables are the produce of the sea?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　全部 / 全部"
+    },
+    {
+     "t": "第 10 章 · 475 “Yes, professor,",
+     "e": "“Yes, professor, the sea supplies all my wants. Sometimes I cast my nets in tow, and I draw them in ready to break. Sometimes I hunt in the midst of this element, which appears to be inaccessible to man, and quarry the game which dwells in my submarine forests. My flocks, like those of Neptune’s old shepherds, graze fearlessly in the immense prairies of the ocean. I have a vast property there, which I cultivate myself, and which is always sown by the hand of the Creator of all things.”",
+     "loc": "第 10 章 · 475 · 先定位原文再独立生成",
+     "n": "说话者明确承认海洋满足其一切需求，此句为整段的起点与核心主张。后文列举捕鱼、狩猎、放牧等行为，皆为“供给”之具体体现，强化“自给自足”的意象。其“亲手耕耘”与“造物主播种”之语，暗示自然与人力的协作。未解问题：为何说话者不提及海洋资源的有限性或生态代价？此句未解释其“供给”是否依赖掠夺或可持续方式。",
+     "role": "原文",
+     "match": "“Yes, professor, the sea supplies all my wants.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　供给 / 自给自足 / 亲手耕耘 / 造物主播种 / 供给"
+    },
+    {
+     "t": "第 10 章 · 476 “I can understan",
+     "e": "“I can understand perfectly, sir, that your nets furnish excellent fish for your table; I can understand also that you hunt aquatic game in your submarine forests; but I cannot understand at all how a particle of meat, no matter how small, can figure in your bill of fare.”",
+     "loc": "第 10 章 · 476 · 先定位原文再独立生成",
+     "n": "该句明示说话者承认对方捕鱼工具高效，鱼质优良，属事实性认可。其与后文“无法理解肉如何入菜单”形成对比，凸显逻辑转折：前半句为铺垫，后半句为质疑核心。但未解释“为何肉不能入菜单”，也未说明“肉”与“鱼”的语义边界，此问题原文未解决。",
+     "role": "原文",
+     "match": "“I can understand perfectly, sir, that your nets furnish excellent fis",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　无法理解肉如何入菜单 / 为何肉不能入菜单"
+    },
+    {
+     "t": "第 10 章 · 477 “This, which you",
+     "e": "“This, which you believe to be meat, professor, is nothing else than fillet of turtle. Here are also some dolphin’s livers, which you take to be ragout of pork. My cook is a clever fellow, who excels in dressing these various products of the ocean. Taste all these dishes. Here is a preserve of holothuria, which a Malay would declare to be unrivaled in the world; here is a cream, of which the milk has been furnished by the cetacea, and the sugar by the great fucus of the North Sea; and lastly, permit me to offer you some preserve of anemones, which is equal to that of the most delicious fruits.”",
+     "loc": "第 10 章 · 477 · 先定位原文再独立生成",
+     "n": "这段文字通过“this, which you believe to be meat, professor, is nothing else than fillet of turtle”揭示了厨师对食客认知的颠覆：所谓“肉”实为海龟肉，暗示饮食认知的错位。此句与后文“dolphin’s livers”“holothuria preserve”等并列，构成对“海洋食材伪装成陆地食材”的系统性揭露，凸显烹饪技艺的欺骗性与文化误解。未解决的问题：为何教授未质疑或反驳，是否因文化惯性或作者刻意忽略其反应？",
+     "role": "原文",
+     "match": "“This, which you believe to be meat, professor, is nothing else than f",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　holothuria preserve / 海洋食材伪装成陆地食材"
+    },
+    {
+     "t": "第 10 章 · 478 I tasted, more f",
+     "e": "I tasted, more from curiosity than as a connoisseur, while Captain Nemo enchanted me with his extraordinary stories.",
+     "loc": "第 10 章 · 478 · 先定位原文再独立生成",
+     "n": "“我品尝”并非指实际饮食，而是比喻性地指“体验”或“感受”。作者强调自己并非出于专业鉴赏目的，而是出于好奇，与后文“船长尼摩用非凡故事吸引我”形成对照——前者是感官体验，后者是精神吸引。此句暗示作者对尼摩故事的投入非理性驱动，但未说明“品尝”具体指何种感官或心理层面的体验，也未解释“好奇”与“非鉴赏者”如何影响后续情节。",
+     "role": "原文",
+     "match": "I tasted, more from curiosity than as a connoisseur, while Captain Nem",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我品尝 / 体验 / 感受 / 船长尼摩用非凡故事吸引我 / 品尝 / 好奇 / 非鉴赏者"
+    },
+    {
+     "t": "第 10 章 · 479 “You like the se",
+     "e": "“You like the sea, captain?”",
+     "loc": "第 10 章 · 479 · 先定位原文再独立生成",
+     "n": "这句话是对话中对船长的直接提问，表面询问其对海洋的喜好，实则可能暗含试探或建立关系的意图。短语结构简洁，以“you”开头体现对话的互动性，“captain”作为尊称暗示说话者对对方身份的尊重或认知。未明确说明提问目的，但结合语境可能涉及任务分配、情绪引导或角色塑造。未解决的问题：为何此问句在此刻提出？是否与后续情节有直接关联？",
+     "role": "原文",
+     "match": "“You like the sea, captain?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　you"
+    },
+    {
+     "t": "第 10 章 · 480 The sea is every",
+     "e": "“Yes, I love it! The sea is everything. It covers seven-tenths of the terrestrial globe. Its breath is pure and healthy. It is an immense desert, where man is never lonely, for he feels life stirring on all sides. The sea is only the embodiment of a supernatural and wonderful existence. It is nothing but love and emotion; it is the ‘Living Infinite,’ as one of your poets has said. In fact, professor, Nature manifests herself in it by her three kingdoms, mineral, vegetable, and animal. The sea is the vast reservoir of Nature. The globe began with sea, so to speak; and who knows if it will not end with it? In it is supreme tranquillity. The sea does not belong to despots. Upon its surface men can still exercise unjust laws, fight, tear one another to pieces, and be carried away with terrestrial horrors. But at thirty feet below its level, their reign ceases, their influence is quenched, and their power disappears. Ah! sir, live—live in the bosom of the waters! There only is independence! There I recognize no masters! There I am free!”",
+     "loc": "第 10 章 · 480 · 先定位原文再独立生成",
+     "n": "“the sea is everything” 是作者对海洋的绝对性颂扬，将其视为覆盖七成地球、承载生命与情感的终极存在。它既是自然的三界（矿物、植物、动物）之容器，也是超越人类政治与暴力的“独立领域”。作者强调海面之下三十英尺处，人类权力彻底失效，从而将海洋神圣化为自由的象征。但未解释为何仅“三十英尺”即为界限，也未说明“自由”是否真能脱离人类社会结构。",
+     "role": "原文",
+     "match": "The sea is everything.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　the sea is everything / 独立领域 / 三十英尺 / 自由"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

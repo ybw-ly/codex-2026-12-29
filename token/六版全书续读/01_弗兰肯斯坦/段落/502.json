@@ -1,0 +1,68 @@
+{
+ "id": 502,
+ "text": "“I am happy to remark, my dear son, that you have resumed your former pleasures, and seem to be returning to yourself. And yet you are still unhappy, and still avoid our society. For some time I was lost in conjecture as to the cause of this; but yesterday an idea struck me, and if it is well founded, I conjure you to avow it. Reserve on such a point would be not only useless, but draw down treble misery on us all.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "4",
+   419
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "resumed",
+  "reserve",
+  "seem",
+  "remark"
+ ],
+ "spans": [
+  [
+   0,
+   118
+  ],
+  [
+   118,
+   178
+  ],
+  [
+   178,
+   328
+  ],
+  [
+   328,
+   419
+  ]
+ ],
+ "center": [
+  0,
+  118
+ ],
+ "quote": "“I am happy to remark, my dear son, that you have resumed your former pleasures, and seem to be returning to yourself.",
+ "contrast": " And yet you are still unhappy, and still avoid our society.",
+ "previous": 0.4715110659599304,
+ "link": 651,
+ "similarity": 0.7844,
+ "note": "邻段对照，线索「yet」。跨章 651，共词 society, unhappy, yourself, down。",
+ "ask": "结合「resumed」，转变之前的必要条件是什么？",
+ "interpretation": "作者以欣慰口吻指出儿子已重拾旧日享乐，暗示其行为回归常态，但随即转折强调儿子仍感不快、回避社交，形成表面恢复与内在未愈的矛盾。此短语为后续心理剖析铺垫，暗示作者观察细致，但未说明“旧日享乐”具体为何，亦未解释为何“恢复”与“不快”并存。作者未解决的核心问题：儿子为何在行为回归后仍深陷情绪困境？",
+ "anchor": "“I am happy to remark, my dear son, that you have resumed your former ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 216,
+  "total_tokens": 321,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "旧日享乐",
+  "恢复",
+  "不快"
+ ]
+}

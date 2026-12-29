@@ -1,0 +1,58 @@
+{
+ "id": 416,
+ "text": "“I knocked. ‘Who is there?’ said the old man—‘Come in.’",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c15_r1.html",
+   "17",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "knocked",
+  "come"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   26
+  ],
+  [
+   26,
+   55
+  ]
+ ],
+ "center": [
+  26,
+  55
+ ],
+ "quote": "’ said the old man—‘Come in.’",
+ "contrast": "“I knocked.",
+ "previous": 0.5134658217430115,
+ "link": 582,
+ "similarity": 0.6509,
+ "note": "邻段对照。跨章 582，共词 come。",
+ "ask": "结合「knocked」，行动改变了谁的处境？",
+ "interpretation": "该短语是老者回应敲门声的对话，体现其从警惕到允许进入的转变。前句“Who is there?”暗示戒备，后句“Come in”则表示接纳，形成心理转折。此回应与敲门动作构成互动闭环，但未说明老者为何突然放松警惕，也未交代敲门者身份或动机，使情境留有悬念。",
+ "anchor": "’ said the old man—‘Come in.’",
+ "offset": 26,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 128,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

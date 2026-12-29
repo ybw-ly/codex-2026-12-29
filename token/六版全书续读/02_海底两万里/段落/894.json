@@ -1,0 +1,55 @@
+{
+ "id": 894,
+ "text": "“Well, sir?” said Ned Land, who came up to me after the departure of the captain.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "30",
+   81
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "departure",
+  "came",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   81
+  ]
+ ],
+ "center": [
+  12,
+  81
+ ],
+ "quote": " said Ned Land, who came up to me after the departure of the captain.",
+ "contrast": "“Well, sir?”",
+ "previous": 0.429354190826416,
+ "link": 2247,
+ "similarity": 0.801,
+ "note": "邻段对照。跨章 2247，向量相近，未命中共词。",
+ "ask": "结合「departure」，答复改变了先前哪项要求？",
+ "interpretation": "该句描述尼德·兰在船长离开后走近说话者，其动作与身份通过从句“who came up to me after the departure of the captain”明确界定。此从句说明时间点（船长离开后）与空间动作（走近说话者），强化了尼德·兰的主动介入。但原文未说明他为何此时开口，也未交代其情绪或意图，这构成一个未解决的具体问题：他为何在此刻发问？",
+ "anchor": "said Ned Land, who came up to me after the departure of the captain.",
+ "offset": 13,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 136,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

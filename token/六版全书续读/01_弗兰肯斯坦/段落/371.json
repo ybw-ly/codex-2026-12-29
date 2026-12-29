@@ -1,0 +1,76 @@
+{
+ "id": 371,
+ "text": "“These wonderful narrations inspired me with strange feelings. Was man, indeed, at once so powerful, so virtuous and magnificent, yet so vicious and base? He appeared at one time a mere scion of the evil principle, and at another as all that can be conceived of noble and godlike. To be a great and virtuous man appeared the highest honour that can befall a sensitive being; to be base and vicious, as many on record have been, appeared the lowest degradation, a condition more abject than that of the blind mole or harmless worm. For a long time I could not conceive how one man could go forth to murder his fellow, or even why there were laws and governments; but when I heard details of vice and bloodshed, my wonder ceased, and I turned away with disgust and loathing.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "16",
+   772
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "vicious",
+  "virtuous",
+  "base",
+  "appeared"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ],
+  [
+   62,
+   154
+  ],
+  [
+   154,
+   280
+  ],
+  [
+   280,
+   525
+  ],
+  [
+   525,
+   530
+  ],
+  [
+   530,
+   772
+  ]
+ ],
+ "center": [
+  530,
+  772
+ ],
+ "quote": " For a long time I could not conceive how one man could go forth to murder his fellow, or even why there were laws and governments; but when I heard details of vice and bloodshed, my wonder ceased, and I turned away with disgust and loathing.",
+ "contrast": " Was man, indeed, at once so powerful, so virtuous and magnificent, yet so vicious and base?",
+ "previous": 0.6047512888908386,
+ "link": 404,
+ "similarity": 0.7428,
+ "note": "邻段对照，线索「yet」。跨章 404，共词 lowest, wonder, feelings。",
+ "ask": "结合「vicious」，观察者看不到什么？",
+ "interpretation": "作者曾长期无法理解，为何有人会主动去杀害同伴，这反映出他对人性中极端暴力的困惑。此句与前文“人既可崇高亦可卑劣”的矛盾感相呼应，暗示其认知转变：从哲学思辨转向现实厌恶。但原文未解释作者最终如何“理解”或“接受”这种暴力行为，也未说明其道德立场是否因此动摇。",
+ "anchor": "For a long time I could not conceive how one man could go forth to mur",
+ "offset": 531,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 283,
+  "total_tokens": 369,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "人既可崇高亦可卑劣",
+  "理解",
+  "接受"
+ ]
+}

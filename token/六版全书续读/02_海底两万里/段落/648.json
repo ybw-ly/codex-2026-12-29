@@ -1,0 +1,64 @@
+{
+ "id": 648,
+ "text": "Ned Land and Conseil returned to their cabin, and I retired to my chamber. My dinner was ready. It was composed of turtle soup made of the most delicate hawksbills, of a surmullet served with puff paste (the liver of which, prepared by itself, was most delicious), and fillets of the emperor-holocanthus, the savor of which seemed to me superior even to salmon.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "40",
+   361
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "paste",
+  "liver",
+  "fillets",
+  "chamber"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   95
+  ],
+  [
+   95,
+   340
+  ],
+  [
+   340,
+   361
+  ]
+ ],
+ "center": [
+  95,
+  340
+ ],
+ "quote": " It was composed of turtle soup made of the most delicate hawksbills, of a surmullet served with puff paste (the liver of which, prepared by itself, was most delicious), and fillets of the emperor-holocanthus, the savor of which seemed to me sup",
+ "contrast": "Ned Land and Conseil returned to their cabin, and I retired to my chamber.",
+ "previous": 0.5809605717658997,
+ "link": 689,
+ "similarity": 0.7233,
+ "note": "邻段对照。跨章 689，共词 composed。",
+ "ask": "结合「paste」，转变之前的必要条件是什么？",
+ "interpretation": "这段文字描述了作者晚餐的具体组成，其中“turtle soup made of the most delicate hawksbills”明确指出汤品原料为最精致的 Hawksbill 海龟。该短语强调食材的稀有与品质，与后文“surmullet”“emperor-holocanthus”等珍馐并列，共同构建出奢华饮食场景。但原文未说明为何选择 Hawksbill，亦未解释其在当时饮食文化中的地位，这一细节尚待考证。",
+ "anchor": "It was composed of turtle soup made of the most delicate hawksbills, o",
+ "offset": 96,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 204,
+  "total_tokens": 310,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

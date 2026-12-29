@@ -1,0 +1,54 @@
+{
+ "id": 2155,
+ "text": "“I mean that I shall take you with me when I leave this infernal Nautilus.”",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "10",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "infernal",
+  "mean",
+  "leave",
+  "take"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "“I mean that I shall take you with me when I leave this infernal Nautilus.”",
+ "contrast": "",
+ "previous": 0.329431414604187,
+ "link": 550,
+ "similarity": 0.6864,
+ "note": "与上段关联较弱。跨章 550，共词 nautilus。",
+ "ask": "结合「infernal」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明说话者即将离开“鹦鹉螺号”，并明确表示会带对方一同离开。其中“infernal Nautilus”带有强烈情绪色彩，暗示对这艘船的厌恶或不满。该短语与“take you with me”构成因果关系——离开时带走对方是其核心意图。但原文未说明为何此刻决定带对方离开，也未解释“infernal”是否指代当前处境或船体本身，这一动机尚待澄清。",
+ "anchor": "“I mean that I shall take you with me when I leave this infernal Nauti",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 136,
+  "total_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

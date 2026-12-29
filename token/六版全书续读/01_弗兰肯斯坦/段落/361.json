@@ -1,0 +1,72 @@
+{
+ "id": 361,
+ "text": "“Felix seemed ravished with delight when he saw her, every trait of sorrow vanished from his face, and it instantly expressed a degree of ecstatic joy, of which I could hardly have believed it capable; his eyes sparkled as his cheek flushed with pleasure; and at that moment I thought him as beautiful as the stranger. She appeared affected by different feelings; wiping a few tears from her lovely eyes, she held out her hand to Felix, who kissed it rapturously, and called her, as well as I could distinguish, his sweet Arabian. She did not appear to understand him, but smiled. He assisted her to dismount, and dismissing her guide, conducted her into the cottage. Some conversation took place between him and his father; and the young stranger knelt at the old man’s feet, and would have kissed his hand, but he raised her, and embraced her affectionately.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "6",
+   860
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "kissed",
+  "stranger",
+  "hand",
+  "trait"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   318
+  ],
+  [
+   318,
+   530
+  ],
+  [
+   530,
+   580
+  ],
+  [
+   580,
+   667
+  ],
+  [
+   667,
+   860
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“Felix seemed ravished with delight when he saw her, every trait of sorrow vanished from his face, and it instantly expressed a degree of ecstatic joy, of which I could hardly have believed it capable; his eyes sparkled as his cheek flushed with",
+ "contrast": " She did not appear to understand him, but smiled.",
+ "previous": 0.6806366443634033,
+ "link": 385,
+ "similarity": 0.7394,
+ "note": "延续上段，线索「but」。跨章 385，共词 felix, lovely, father。",
+ "ask": "结合「kissed」，行动改变了谁的处境？",
+ "interpretation": "Felix 看到她时表现出极度喜悦，所有悲伤瞬间消失，面部表情转为狂喜，眼睛发亮、脸颊泛红，甚至让作者觉得他比那位陌生女子更美。这说明他情绪被强烈激发，且这种反应超出常理。他主动亲吻她伸出的手，并称她为“sweet Arabian”，但对方未理解却微笑回应。此段明示他情感爆发与行为冲动，但未解释为何他如此激动，也未说明她为何未回应他的称呼。",
+ "anchor": "“Felix seemed ravished with delight when he saw her, every trait of so",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 300,
+  "total_tokens": 412,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

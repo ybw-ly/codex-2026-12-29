@@ -1,0 +1,120 @@
+{
+ "id": 1852,
+ "text": "During the nineteen days mentioned above, no incident of any note happened to signalize our voyage. I saw little of the captain; he was at work. In the library I often found his books left open, especially those on natural history. My work on submarine depths, conned over by him, was covered with marginal notes, often contradicting my theories and systems; but the captain contented himself with thus purging my work; it was very rare for him to discuss it with me. Sometimes I heard the melancholy tones of his organ; but only at night, in the midst of the deepest obscurity, when the Nautilus slept upon the deserted ocean. During this part of our voyage we sailed whole days on the surface of the waves. The sea seemed abandoned. A few sailing-vessels, on the road to India, were making for the Cape of Good Hope. One day we were followed by the boats of a whaler, who, no doubt, took us for some enormous whale of great price; but Captain Nemo did not wish the worthy fellows to lose their time and trouble, so ended the chase by plunging under the water. Our navigation continued until the 13th of March; that day the Nautilus was employed in taking soundings, which greatly interested me. We had then made about 13,000 leagues since our departure from the high seas of the Pacific. The bearings gave us 45° 37’ south latitude, and 37° 53’ west longitude. It was the same water in which Captain Denham, of the Herald, sounded 7,000 fathoms without finding the bottom. There, too, Lieutenant Parker, of the American frigate Congress, could not touch the bottom with 15,140 yards. Captain Nemo intended seeking the bottom of the ocean by a diagonal sufficiently lengthened by means of lateral planes, placed at an angle of forty-five degrees with the water-line of the Nautilus. Then the screw set to work at its maximum speed, its four blades beating the waves with indescribable force. Under this powerful pressure the hull of the Nautilus quivered like a sonorous chord, and sank regularly under the water.",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "7",
+   2014
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "work",
+  "voyage",
+  "often",
+  "bottom"
+ ],
+ "spans": [
+  [
+   0,
+   99
+  ],
+  [
+   99,
+   144
+  ],
+  [
+   144,
+   231
+  ],
+  [
+   231,
+   467
+  ],
+  [
+   467,
+   627
+  ],
+  [
+   627,
+   708
+  ],
+  [
+   708,
+   734
+  ],
+  [
+   734,
+   818
+  ],
+  [
+   818,
+   1061
+  ],
+  [
+   1061,
+   1196
+  ],
+  [
+   1196,
+   1289
+  ],
+  [
+   1289,
+   1362
+  ],
+  [
+   1362,
+   1474
+  ],
+  [
+   1474,
+   1585
+  ],
+  [
+   1585,
+   1783
+  ],
+  [
+   1783,
+   1892
+  ],
+  [
+   1892,
+   2014
+  ]
+ ],
+ "center": [
+  1892,
+  2014
+ ],
+ "quote": " Under this powerful pressure the hull of the Nautilus quivered like a sonorous chord, and sank regularly under the water.",
+ "contrast": " My work on submarine depths, conned over by him, was covered with marginal notes, often contradicting my theories and systems; but the captain contented himself with thus purging my work; it was very rare for him to discuss it with me.",
+ "previous": 0.8151788711547852,
+ "link": 1976,
+ "similarity": 0.8622,
+ "note": "延续上段，线索「but」。跨章 1976，共词 bottom, water, waves, deserted。",
+ "ask": "结合「work」，动机来自自述还是旁观推断？",
+ "interpretation": "在强大压力下，鹦鹉螺号船体如共鸣的弦般震颤，是其下潜时螺旋桨以最大功率推进、四叶桨猛烈击水所致。此描写强调机械力量对船体的物理影响，与前文“斜向平面”“四十度角”等技术设定形成呼应，凸显其下潜方式的极端性。但原文未解释为何船体震颤会“像共鸣的弦”，未说明此比喻是否源于声学或结构共振，亦未提及震颤是否影响航行稳定性。",
+ "anchor": "Under this powerful pressure the hull of the Nautilus quivered like a ",
+ "offset": 1893,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 576,
+  "total_tokens": 694,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "斜向平面",
+  "四十度角",
+  "像共鸣的弦"
+ ]
+}

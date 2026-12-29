@@ -1,0 +1,56 @@
+{
+ "id": 934,
+ "text": "“Well, Ned!” cried Conseil.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "17",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "cried",
+  "conseil"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“Well, Ned!”",
+ "contrast": " cried Conseil.",
+ "previous": 0.583795964717865,
+ "link": 1538,
+ "similarity": 0.777,
+ "note": "邻段对照。跨章 1538，共词 conseil。",
+ "ask": "结合「cried」，答复改变了先前哪项要求？",
+ "interpretation": "“well, ned!”是康塞尔在对话中突然喊出的回应，语气带点惊讶或急切，暗示他正对某事作出即时反应。此短语作为对话的开端，表明说话者情绪上有所触动，可能与前文情节或人物状态有关。但原文未说明他为何如此反应，也未交代“Ned”当前处境，因此无法判断其情绪来源或后续发展。",
+ "anchor": "“Well, Ned!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 112,
+  "total_tokens": 203,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "well, ned!"
+ ]
+}

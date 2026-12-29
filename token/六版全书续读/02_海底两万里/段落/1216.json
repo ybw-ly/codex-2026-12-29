@@ -1,0 +1,57 @@
+{
+ "id": 1216,
+ "text": "“Your dead sleep quietly, at least, captain, out of the reach of sharks.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "64",
+   73
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "quietly",
+  "reach",
+  "dead",
+  "sharks"
+ ],
+ "spans": [
+  [
+   0,
+   73
+  ]
+ ],
+ "center": [
+  0,
+  73
+ ],
+ "quote": "“Your dead sleep quietly, at least, captain, out of the reach of sharks.”",
+ "contrast": "",
+ "previous": 0.563336968421936,
+ "link": 864,
+ "similarity": 0.7072,
+ "note": "邻段对照。跨章 864，向量相近，未命中共词。",
+ "ask": "结合「quietly」，观察者看不到什么？",
+ "interpretation": "该句以“至少”缓和语气，暗示“你死得平静”是相对而言的安慰，强调“远离鲨鱼”这一具体安全状态。此短语将死亡场景与海洋危险并置，形成反讽式慰藉：死亡虽不可逆，但至少未遭鲨鱼袭击。未解决的问题：为何仅强调“鲨鱼”而非其他海洋威胁？是否暗示鲨鱼象征最大风险？",
+ "anchor": "“Your dead sleep quietly, at least, captain, out of the reach of shark",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 135,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "至少",
+  "你死得平静",
+  "远离鲨鱼",
+  "鲨鱼"
+ ]
+}

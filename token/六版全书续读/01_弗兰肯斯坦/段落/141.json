@@ -1,0 +1,71 @@
+{
+ "id": 141,
+ "text": "The summer months passed while I was thus engaged, heart and soul, in one pursuit. It was a most beautiful season; never did the fields bestow a more plentiful harvest, or the vines yield a more luxuriant vintage: but my eyes were insensible to the charms of nature. And the same feelings which made me neglect the scenes around me caused me also to forget those friends who were so many miles absent, and whom I had not seen for so long a time. I knew my silence disquieted them; and I well remembered the words of my father: “I know that while you are pleased with yourself, you will think of us with affection, and we shall hear regularly from you. You must pardon me if I regard any interruption in your correspondence as a proof that your other duties are equally neglected.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "11",
+   780
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "luxuriant",
+  "vintage",
+  "insensible",
+  "neglect"
+ ],
+ "spans": [
+  [
+   0,
+   82
+  ],
+  [
+   82,
+   266
+  ],
+  [
+   266,
+   445
+  ],
+  [
+   445,
+   651
+  ],
+  [
+   651,
+   780
+  ]
+ ],
+ "center": [
+  0,
+  82
+ ],
+ "quote": "The summer months passed while I was thus engaged, heart and soul, in one pursuit.",
+ "contrast": " It was a most beautiful season; never did the fields bestow a more plentiful harvest, or the vines yield a more luxuriant vintage: but my eyes were insensible to the charms of nature.",
+ "previous": 0.6967677474021912,
+ "link": 194,
+ "similarity": 0.7867,
+ "note": "延续上段，线索「but」。跨章 194，共词 summer, fields, season, pursuit。",
+ "ask": "结合「luxuriant」，观察者看不到什么？",
+ "interpretation": "夏季月份流逝时，我全神贯注于某项追求，此句明示作者沉浸于单一事务，忽略外界。该短语与后文“我无视自然之美”“忘记远方朋友”形成因果：专注导致感官与情感的疏离。父亲的训诫暗示通信中断被视作责任懈怠，但原文未说明作者是否意识到这种疏离的后果，亦未交代其最终如何调整行为。",
+ "anchor": "The summer months passed while I was thus engaged, heart and soul, in ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 282,
+  "total_tokens": 376,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我无视自然之美",
+  "忘记远方朋友"
+ ]
+}

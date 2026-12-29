@@ -1,0 +1,90 @@
+{
+ "id": 2230,
+ "text": "There, about ten men with boarding hatchets were ready for the attack. Conseil and I took two hatchets; Ned Land seized a harpoon. The Nautilus had then risen to the surface. One of the sailors, posted on the top ladderstep, unscrewed the bolts of the panels. But hardly were the screws loosed, when the panel rose with great violence, evidently drawn by the suckers of a poulp’s arm. Immediately one of these arms slid like a serpent down the opening, and twenty others were above. With one blow of the axe, Captain Nemo cut this formidable tentacle, that slid wriggling down the ladder. Just as were pressing one on the other to reach the platform, two other arms, lashing the air, came down on the seaman placed before Captain Nemo and lifted him up with irresistible power. Captain Nemo uttered a cry, and rushed out. We hurried after him.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "61",
+   843
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "hatchets",
+  "slid",
+  "arms",
+  "down"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   130
+  ],
+  [
+   130,
+   174
+  ],
+  [
+   174,
+   259
+  ],
+  [
+   259,
+   384
+  ],
+  [
+   384,
+   482
+  ],
+  [
+   482,
+   588
+  ],
+  [
+   588,
+   777
+  ],
+  [
+   777,
+   821
+  ],
+  [
+   821,
+   843
+  ]
+ ],
+ "center": [
+  588,
+  777
+ ],
+ "quote": " Just as were pressing one on the other to reach the platform, two other arms, lashing the air, came down on the seaman placed before Captain Nemo and lifted him up with irresistible power.",
+ "contrast": " But hardly were the screws loosed, when the panel rose with great violence, evidently drawn by the suckers of a poulp’s arm.",
+ "previous": 0.6754557490348816,
+ "link": 2112,
+ "similarity": 0.8286,
+ "note": "延续上段，线索「But」。跨章 2112，共词 screws, posted, immediately, attack。",
+ "ask": "结合「hatchets」，行动改变了谁的处境？",
+ "interpretation": "此时众人正拥挤着争抢登台位置，突然两根触手从空中猛击下方的水手，将其卷起。这一动作与前文“触手吸盘牵引面板”的机制形成连贯性，说明章鱼攻击具有协同性与突发性。原文未解释为何触手选择攻击水手而非直接攻击船员或平台，也未说明水手被卷起后是否被章鱼带入水中。",
+ "anchor": "Just as were pressing one on the other to reach the platform, two othe",
+ "offset": 589,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 309,
+  "total_tokens": 404,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "触手吸盘牵引面板"
+ ]
+}

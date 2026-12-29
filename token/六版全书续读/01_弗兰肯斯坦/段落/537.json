@@ -1,0 +1,63 @@
+{
+ "id": 537,
+ "text": "But he found that a traveller’s life is one that includes much pain amidst its enjoyments. His feelings are ‘for ever on the stretch; and when he begins to sink into repose, he finds himself obliged to quit that on which he rests in pleasure for something new, which again engages his attention, and which also he forsakes for other novelties.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "13",
+   343
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "enjoyments",
+  "novelties",
+  "rests",
+  "traveller"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   335
+  ],
+  [
+   335,
+   343
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "But he found that a traveller’s life is one that includes much pain amidst its enjoyments.",
+ "contrast": " His feelings are ‘for ever on the stretch; and when he begins to sink into repose, he finds himself obliged to quit that on which he rests in pleasure for something new, which again engages his attention, and which also he forsakes for other no",
+ "previous": 0.5657819509506226,
+ "link": 296,
+ "similarity": 0.6759,
+ "note": "邻段对照，线索「But」。跨章 296，共词 pleasure, found。",
+ "ask": "结合「enjoyments」，行动改变了谁的处境？",
+ "interpretation": "该句明示旅行者生活充满痛苦与愉悦交织。作者指出，旅行者常处于持续兴奋状态，一旦沉入安逸便被迫转向新刺激，从而不断放弃旧体验。此短语与后文“必须离开当前愉悦之物”形成因果：愉悦短暂，痛苦源于不断追求新奇。未解决的问题：为何“痛苦”未被具体化？是生理疲惫、文化冲击，还是心理落差？原文未明确区分。",
+ "anchor": "But he found that a traveller’s life is one that includes much pain am",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 189,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "必须离开当前愉悦之物",
+  "痛苦"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 1313,
+ "text": "THE NEXT MORNING AT four o’clock I was awakened by the steward, whom Captain Nemo had placed at my service. I rose hurriedly, dressed, and went into the saloon.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "3",
+   160
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "awakened",
+  "hurriedly",
+  "service",
+  "steward"
+ ],
+ "spans": [
+  [
+   0,
+   107
+  ],
+  [
+   107,
+   160
+  ]
+ ],
+ "center": [
+  0,
+  107
+ ],
+ "quote": "THE NEXT MORNING AT four o’clock I was awakened by the steward, whom Captain Nemo had placed at my service.",
+ "contrast": " I rose hurriedly, dressed, and went into the saloon.",
+ "previous": 0.2993435859680176,
+ "link": 685,
+ "similarity": 0.7634,
+ "note": "与上段关联较弱。跨章 685，共词 dressed, next, morning, saloon。",
+ "ask": "结合「awakened」，行动改变了谁的处境？",
+ "interpretation": "次日清晨四点，仆人唤醒了我，此人是尼摩船长特意安排的。此句明示时间、人物与动作，强调船长对仆人的委派，暗示其服务具有特殊性。仆人作为船长的延伸，体现船上等级秩序。但原文未说明为何船长选择此时刻唤醒，也未解释仆人身份是否仅限于服务，还是承担其他职责。",
+ "anchor": "THE NEXT MORNING AT four o’clock I was awakened by the steward, whom C",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 158,
+  "total_tokens": 249,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

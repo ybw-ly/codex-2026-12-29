@@ -1,0 +1,80 @@
+{
+ "id": 714,
+ "text": "The deep grief which this scene had at first excited quickly gave way to rage and despair. They were dead, and I lived; their murderer also lived, and to destroy him I must drag out my weary existence. I knelt on the grass and kissed the earth, and with quivering lips exclaimed, “By the sacred earth on which I kneel, by the shades that wander near me, by the deep and eternal grief that I feel, I swear; and by thee, O Night, and the spirits that preside over thee, to pursue the daemon who caused this misery until he or I shall perish in mortal conflict. For this purpose I will preserve my life: to execute this dear revenge will I again behold the sun and tread the green herbage of earth, which otherwise should vanish from my eyes for ever. And I call on you, spirits of the dead; and on you, wandering ministers of vengeance, to aid and conduct me in my work. Let the cursed and hellish monster drink deep of agony; let him feel the despair that now torments me.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "6",
+   972
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "thee",
+  "deep",
+  "earth",
+  "lived"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   201
+  ],
+  [
+   201,
+   446
+  ],
+  [
+   446,
+   558
+  ],
+  [
+   558,
+   748
+  ],
+  [
+   748,
+   868
+  ],
+  [
+   868,
+   972
+  ]
+ ],
+ "center": [
+  90,
+  201
+ ],
+ "quote": " They were dead, and I lived; their murderer also lived, and to destroy him I must drag out my weary existence.",
+ "contrast": "at preside over thee, to pursue the daemon who caused this misery until he or I shall perish in mortal conflict.",
+ "previous": 0.7014018893241882,
+ "link": 568,
+ "similarity": 0.7979,
+ "note": "延续上段，线索「until」。跨章 568，共词 despair, daemon, rage, scene。",
+ "ask": "结合「thee」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语揭示主角在目睹亲人死亡后，面对自身与凶手皆存活的现实，产生强烈复仇动机。他将生命视为复仇工具，强调“必须活下来”以完成复仇。此句与后文“我将再次看见太阳”形成因果：生存目的即复仇。但原文未解释他为何确信凶手“也活着”，亦未说明他如何确认凶手身份或位置，这些细节未被展开。",
+ "anchor": "They were dead, and I lived; their murderer also lived, and to destroy",
+ "offset": 91,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 334,
+  "total_tokens": 427,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "必须活下来",
+  "我将再次看见太阳",
+  "也活着"
+ ]
+}

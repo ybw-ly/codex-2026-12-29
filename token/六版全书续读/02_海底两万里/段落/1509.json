@@ -1,0 +1,64 @@
+{
+ "id": 1509,
+ "text": "The next day, February 11th, the larder of the Nautilus was enriched by some more delicate game. A flight of sea-swallows rested on the Nautilus. It was a species of the Sterna nilotica, peculiar to Egypt; its beak is black, head gray and pointed, the eye surrounded by white spots, the back, wings, and tail of a grayish color, the belly and throat white, and claws red. They also took some dozen of Nile ducks, a wild bird of high flavor, its throat and upper part of the head white with black spots.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "47",
+   502
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "throat",
+  "spots",
+  "white",
+  "ducks"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ],
+  [
+   96,
+   145
+  ],
+  [
+   145,
+   371
+  ],
+  [
+   371,
+   502
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "The next day, February 11th, the larder of the Nautilus was enriched by some more delicate game.",
+ "contrast": " They also took some dozen of Nile ducks, a wild bird of high flavor, its throat and upper part of the head white with black spots.",
+ "previous": 0.45469874143600464,
+ "link": 2168,
+ "similarity": 0.776,
+ "note": "邻段对照。跨章 2168，共词 dozen, game, peculiar, species。",
+ "ask": "结合「throat」，观察者看不到什么？",
+ "interpretation": "次日二月十一日，鹦鹉螺号的储藏室因新增猎物而充实。文中明确指出当日捕获了海燕与尼罗鸭，前者为埃及特有物种，后者肉质鲜美。短语“enriched by some more delicate game”表明储藏室因猎物品质优良而增补，与后文对鸟类外貌与风味的描述形成呼应。未解决的问题：为何选择此日狩猎？是否与航行计划或季节性迁徙有关？",
+ "anchor": "The next day, February 11th, the larder of the Nautilus was enriched b",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 246,
+  "total_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

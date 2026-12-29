@@ -1,0 +1,63 @@
+{
+ "id": 1809,
+ "text": "“Underground!” I exclaimed. “And the Nautilus floating still?”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "12",
+   62
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "underground",
+  "floating",
+  "exclaimed",
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   27
+  ],
+  [
+   27,
+   62
+  ]
+ ],
+ "center": [
+  27,
+  62
+ ],
+ "quote": " “And the Nautilus floating still?”",
+ "contrast": " I exclaimed.",
+ "previous": 0.6622425317764282,
+ "link": 544,
+ "similarity": 0.7731,
+ "note": "延续上段。跨章 544，共词 exclaimed。",
+ "ask": "结合「underground」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者在确认潜艇“鹦鹉螺号”是否仍在水下漂浮，暗示其状态异常或令人惊讶。短语“floating still”强调“仍”在漂浮，与前文“Underground!”形成对比，暗示潜艇本应沉没或静止，却仍在移动。此句未解释为何说话者如此惊讶，也未说明“鹦鹉螺号”是否真的在水下，仅呈现观察者的反应。",
+ "anchor": "“And the Nautilus floating still?”",
+ "offset": 28,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 123,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "鹦鹉螺号"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 315,
+ "text": "We had no time to lose, however. We were lying upon the back of a sort of submarine boat, which appeared (as far as I could judge) like a huge fish of steel. Ned Land’s mind was made up on this point. Conseil and I could only agree with him.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "63",
+   241
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "agree",
+  "huge",
+  "lose",
+  "judge"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   157
+  ],
+  [
+   157,
+   200
+  ],
+  [
+   200,
+   241
+  ]
+ ],
+ "center": [
+  32,
+  157
+ ],
+ "quote": " We were lying upon the back of a sort of submarine boat, which appeared (as far as I could judge) like a huge fish of steel.",
+ "contrast": "We had no time to lose, however.",
+ "previous": 0.5856642127037048,
+ "link": 2112,
+ "similarity": 0.7732,
+ "note": "邻段对照，线索「however」。跨章 2112，共词 however, time, land, conseil。",
+ "ask": "结合「agree」，观察者看不到什么？",
+ "interpretation": "我们正躺在一艘类似潜艇的船背上，从我判断看，它像钢铁制成的巨大鱼形。这一描述明确指出交通工具的形态与材质，暗示其非传统船只，且具有生物外形特征。该短语与后文Ned Land的决断形成呼应，说明众人已接受此装置的特殊性。未解决的问题：为何作者用“鱼”作比喻，而未说明其实际功能或动力来源？",
+ "anchor": "We were lying upon the back of a sort of submarine boat, which appeare",
+ "offset": 33,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 176,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

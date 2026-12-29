@@ -1,0 +1,56 @@
+{
+ "id": 126,
+ "text": "“I have no idea, Mr. Aronnax.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "28",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "idea",
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ],
+  [
+   20,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“I have no idea, Mr.",
+ "contrast": " Aronnax.”",
+ "previous": 0.3868655562400818,
+ "link": 397,
+ "similarity": 0.7747,
+ "note": "邻段对照。跨章 397，共词 idea, aronnax。",
+ "ask": "结合「idea」，答复改变了先前哪项要求？",
+ "interpretation": "说话者明确表示对某事毫无头绪，语气中带出无奈或困惑，对象是Mr. Aronnax，暗示对话场景中存在信息不对称或认知差距。该短语与后文“Mr.”形成完整称呼，强化了对话的正式性与人物关系。未说明说话者身份或具体情境，仅知其认知状态。未解决的问题：为何说话者如此确定自己“不知道”，是否因缺乏信息或故意回避？",
+ "anchor": "“I have no idea, Mr.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 118,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不知道"
+ ]
+}

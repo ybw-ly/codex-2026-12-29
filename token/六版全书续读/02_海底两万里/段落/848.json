@@ -1,0 +1,58 @@
+{
+ "id": 848,
+ "text": "On the 10th of February, 1828, the Astrolabe appeared off Tikopia, and D’Urville took as guide and interpreter a deserter found on the island; made his way to Vanikoro, sighted it on the 12th inst., lay among the reefs until the 14th, and not until the 20th did he cast anchor within the barrier in the harbor of Vanou.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "41",
+   319
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "until",
+  "tikopia",
+  "barrier",
+  "harbor"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   319
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "On the 10th of February, 1828, the Astrolabe appeared off Tikopia, and D’Urville took as guide and interpreter a deserter found on the island; made his way to Vanikoro, sighted it on the 12th inst., lay among the reefs until the 14th, and not un",
+ "contrast": "til the 20th did he cast anchor within the barrier in the harbor of Vanou.",
+ "previous": 0.6190579533576965,
+ "link": 1122,
+ "similarity": 0.6665,
+ "note": "邻段对照，线索「until」。跨章 1122，向量相近，未命中共词。",
+ "ask": "结合「until」，行动改变了谁的处境？",
+ "interpretation": "1828年2月10日，阿斯特罗拉布号抵达提科皮亚岛附近，这是其航行中首次接近该岛。此句明示了时间、舰船与地点，为后续行动提供起点。该日期与后续在万尼科罗岛的行动形成时间序列，暗示航行节奏受环境限制。未说明为何选择该日抵达，亦未解释“出现”是否指正式登陆或仅作侦察。原文未解答：为何选此日接近提科皮亚？是否因天气或情报？",
+ "anchor": "On the 10th of February, 1828, the Astrolabe appeared off Tikopia, and",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 219,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "出现"
+ ]
+}

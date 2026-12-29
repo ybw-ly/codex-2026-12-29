@@ -1,0 +1,59 @@
+{
+ "id": 2311,
+ "text": "“No, sir,” he replied; “I cannot tell what nation she belongs to, for she shows no colors. But I can declare she is a man-of-war, for a long pennant flutters from her mainmast.”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "14",
+   177
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "pennant",
+  "mainmast",
+  "nation",
+  "shows"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ],
+  [
+   90,
+   177
+  ]
+ ],
+ "center": [
+  90,
+  177
+ ],
+ "quote": " But I can declare she is a man-of-war, for a long pennant flutters from her mainmast.”",
+ "contrast": "“No, sir,” he replied; “I cannot tell what nation she belongs to, for she shows no colors.",
+ "previous": 0.36148083209991455,
+ "link": 367,
+ "similarity": 0.5895,
+ "note": "与上段关联较弱，线索「But」。跨章 367，共词 cannot。",
+ "ask": "结合「pennant」，观察者看不到什么？",
+ "interpretation": "该句明示通过“长旗飘扬于主桅”这一视觉特征，判断对方为军舰。此判断基于航海惯例中军舰悬挂特定旗帜的规范，与“无国旗”形成对比，凸显其军事属性。但原文未说明该长旗是否为国际通用军旗，亦未解释为何无国旗仍可确认其军舰身份，此细节尚存未解之问。",
+ "anchor": "But I can declare she is a man-of-war, for a long pennant flutters fro",
+ "offset": 91,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 165,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "长旗飘扬于主桅",
+  "无国旗"
+ ]
+}

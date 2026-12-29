@@ -1,0 +1,62 @@
+{
+ "id": 1605,
+ "text": "This done, Captain Nemo pressed a knob, the wire of which communicated with the quarters of the crew. Four men appeared, and, not without some trouble, pushed the chest out of the saloon. Then I heard them hoisting it up the iron staircase by means of pulleys.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "74",
+   260
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "wire",
+  "communicated",
+  "hoisting",
+  "knob"
+ ],
+ "spans": [
+  [
+   0,
+   101
+  ],
+  [
+   101,
+   187
+  ],
+  [
+   187,
+   260
+  ]
+ ],
+ "center": [
+  0,
+  101
+ ],
+ "quote": "This done, Captain Nemo pressed a knob, the wire of which communicated with the quarters of the crew.",
+ "contrast": " Then I heard them hoisting it up the iron staircase by means of pulleys.",
+ "previous": 0.4979906380176544,
+ "link": 2230,
+ "similarity": 0.8064,
+ "note": "邻段对照。跨章 2230，共词 nemo。",
+ "ask": "结合「wire」，行动改变了谁的处境？",
+ "interpretation": "“this done”表明前一动作已完成，此处指舱室准备就绪。Nemo按压的旋钮通过电线连接船员舱，暗示其为远程控制装置，用于触发后续行动。该机制使他能远程指挥搬运，体现其技术掌控力。但原文未说明该旋钮是否需特定权限或是否曾被测试，其可靠性与触发逻辑尚无交代。",
+ "anchor": "This done, Captain Nemo pressed a knob, the wire of which communicated",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 174,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "this done"
+ ]
+}

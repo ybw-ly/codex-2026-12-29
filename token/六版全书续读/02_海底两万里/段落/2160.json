@@ -1,0 +1,84 @@
+{
+ "id": 2160,
+ "text": "When the last heights of the Falklands had disappeared from the horizon, the Nautilus sank to between twenty and twenty-five yards, and followed the American coast. Captain Nemo did not show himself. Until the 3d of April we did not quit the shores of Patagonia, sometimes under the ocean, sometimes at the surface. The Nautilus passed beyond the large estuary formed by the mouth of the Plata, and was, on the 4th of April, fifty-six miles off Uruguay. Its direction was northward, and followed the long windings of the coast of South America. We had then made 16,000 miles since our embarkation in the seas of Japan. About eleven o’clock in the morning the Tropic of Capricorn was crossed on the thirty-seventh meridian, and we passed Cape Frio standing out to sea. Captain Nemo, to Ned Land’s great displeasure, did not like the neighborhood of the inhabited coasts of Brazil, for we went at a giddy speed. Not a fish, not a bird of the swiftest kind could follow us, and the natural curiosities of these seas escaped all observation.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "15",
+   1037
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "april",
+  "sometimes",
+  "heights",
+  "patagonia"
+ ],
+ "spans": [
+  [
+   0,
+   164
+  ],
+  [
+   164,
+   199
+  ],
+  [
+   199,
+   315
+  ],
+  [
+   315,
+   453
+  ],
+  [
+   453,
+   544
+  ],
+  [
+   544,
+   618
+  ],
+  [
+   618,
+   767
+  ],
+  [
+   767,
+   909
+  ],
+  [
+   909,
+   1037
+  ]
+ ],
+ "center": [
+  0,
+  164
+ ],
+ "quote": "When the last heights of the Falklands had disappeared from the horizon, the Nautilus sank to between twenty and twenty-five yards, and followed the American coast.",
+ "contrast": " Until the 3d of April we did not quit the shores of Patagonia, sometimes under the ocean, sometimes at the surface.",
+ "previous": 0.8648451566696167,
+ "link": 797,
+ "similarity": 0.8656,
+ "note": "延续上段，线索「Until」。跨章 797，共词 tropic, miles, direction, crossed。",
+ "ask": "结合「april」，行动改变了谁的处境？",
+ "interpretation": "当福克兰群岛的最后山峰从地平线消失时，鹦鹉螺号下潜至二十至二十五英尺深，沿美国海岸航行。此时尼莫船长未现身，船队在巴塔哥尼亚沿岸徘徊至四月三日，后穿越拉普拉塔河口，于四月四日距乌拉圭五十陆英里。此句标志着航行从南大西洋转向南美大陆，地理坐标与航程数据（如16,000海里）强化了航行的持续性。未解决的问题：为何尼莫船长在福克兰群岛后立即下潜？是否与此前遭遇有关？",
+ "anchor": "When the last heights of the Falklands had disappeared from the horizo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 145,
+  "prompt_tokens": 358,
+  "total_tokens": 503,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

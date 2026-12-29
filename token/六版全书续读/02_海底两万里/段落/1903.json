@@ -1,0 +1,58 @@
+{
+ "id": 1903,
+ "text": "“Because I have seen large whales, sir, whales measuring a hundred feet. I have been even told that those of Hullamoch and Umgallick, of the Aleutian Islands, are sometimes a hundred and fifty feet long.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "41",
+   204
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "whales",
+  "aleutian",
+  "measuring",
+  "hundred"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   204
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "“Because I have seen large whales, sir, whales measuring a hundred feet.",
+ "contrast": " I have been even told that those of Hullamoch and Umgallick, of the Aleutian Islands, are sometimes a hundred and fifty feet long.”",
+ "previous": 0.30048081278800964,
+ "link": 9,
+ "similarity": 0.7804,
+ "note": "与上段关联较弱，线索「Because」。跨章 9，共词 whales, aleutian, islands。",
+ "ask": "结合「whales」，观察者看不到什么？",
+ "interpretation": "说话者以亲身经历为依据，强调自己见过体长百英尺的大型鲸鱼，以此建立可信度。此句为陈述事实，非推测，与后文提及的“Hullamoch和Umgallick地区鲸鱼可达一百五十英尺”形成地域与尺寸上的补充。但原文未说明这些鲸鱼是否为同一物种，亦未解释为何不同地区鲸鱼尺寸差异显著，此点尚无解答。",
+ "anchor": "“Because I have seen large whales, sir, whales measuring a hundred fee",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 164,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Hullamoch和Umgallick地区鲸鱼可达一百五十英尺"
+ ]
+}

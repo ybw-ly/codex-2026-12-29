@@ -1,0 +1,55 @@
+{
+ "id": 1196,
+ "text": "“Will you be so good, then, as to put on your cork-jackets?”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "44",
+   60
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "jackets",
+  "cork",
+  "good",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   60
+  ]
+ ],
+ "center": [
+  0,
+  60
+ ],
+ "quote": "“Will you be so good, then, as to put on your cork-jackets?”",
+ "contrast": "",
+ "previous": 0.4196869730949402,
+ "link": 78,
+ "similarity": 0.6208,
+ "note": "邻段对照。跨章 78，共词 will。",
+ "ask": "结合「jackets」，答复改变了先前哪项要求？",
+ "interpretation": "该句为请求式礼貌用语，通过“Will you be so good...”结构委婉要求对方穿上软木夹克，语气谦和但带点命令意味。“then”暗示前文已有相关指令或情境，“cork-jackets”是特定装备，可能用于防水或保暖。此句明示请求动作，但未说明为何此时需穿此物，也未解释“软木夹克”的功能或场景背景，故其必要性与上下文关联尚不明确。",
+ "anchor": "“Will you be so good, then, as to put on your cork-jackets?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 137,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Will you be so good...",
+  "软木夹克"
+ ]
+}

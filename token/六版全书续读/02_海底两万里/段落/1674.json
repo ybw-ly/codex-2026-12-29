@@ -1,0 +1,52 @@
+{
+ "id": 1674,
+ "text": "From that time no more mollusks, no more articulates, no more zoöphytes; barely a few large fish passing like shadows.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "33",
+   118
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "articulates",
+  "barely",
+  "shadows",
+  "mollusks"
+ ],
+ "spans": [
+  [
+   0,
+   118
+  ]
+ ],
+ "center": [
+  0,
+  118
+ ],
+ "quote": "From that time no more mollusks, no more articulates, no more zoöphytes; barely a few large fish passing like shadows.",
+ "contrast": "",
+ "previous": 0.4241565465927124,
+ "link": 764,
+ "similarity": 0.6733,
+ "note": "邻段对照。跨章 764，共词 mollusks, phytes。",
+ "ask": "结合「articulates」，观察者看不到什么？",
+ "interpretation": "该短语描述生物群落崩溃后的生态真空状态，明确指出软体动物、节肢动物和刺胞动物彻底消失，仅存大型鱼类如影掠过。此句通过“no more”三重否定强调物种灭绝的彻底性，与后文“barely a few large fish”形成对比，凸显生态链断裂的残酷。未解决的问题：为何这些门类在特定时间点集体灭绝？是否与环境剧变直接相关？",
+ "anchor": "From that time no more mollusks, no more articulates, no more zoöphyte",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 150,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

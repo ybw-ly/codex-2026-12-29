@@ -1,0 +1,66 @@
+{
+ "id": 1589,
+ "text": "Among others, I remarked some gobies, mentioned by Aristotle, and commonly known by the name of sea-braches which are more particularly met with in the salt waters lying near the Delta of the Nile. Near them rolled some seabream, half-phosphorescent, a kind of sparus, which the Egyptians ranked among their sacred animals, whose arrival in the waters of their river announced a fertile overflow, and was celebrated by religious ceremonies. I also noticed some cheilines about nine inches long, a bony fish with transparent shell, whose livid color is mixed with red spots; they are great eaters of marine vegetation, which gives them an exquisite flavor. These cheilines were much sought after by the epicures of ancient Rome; the inside, dressed with the soft roe of the lamprey, peacocks’ brains, and tongues of the phenicoptera, composed that divine dish of which Vitellius was so enamored.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "58",
+   894
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "cheilines",
+  "commonly",
+  "egyptians",
+  "sacred"
+ ],
+ "spans": [
+  [
+   0,
+   197
+  ],
+  [
+   197,
+   440
+  ],
+  [
+   440,
+   655
+  ],
+  [
+   655,
+   894
+  ]
+ ],
+ "center": [
+  0,
+  197
+ ],
+ "quote": "Among others, I remarked some gobies, mentioned by Aristotle, and commonly known by the name of sea-braches which are more particularly met with in the salt waters lying near the Delta of the Nile.",
+ "contrast": " These cheilines were much sought after by the epicures of ancient Rome; the inside, dressed with the soft roe of the lamprey, peacocks’ brains, and tongues of the phenicoptera, composed that divine dish of which Vitellius was so enamored.",
+ "previous": 0.46328774094581604,
+ "link": 2241,
+ "similarity": 0.7923,
+ "note": "邻段对照。跨章 2241，共词 among, gobies, whose, bony。",
+ "ask": "结合「cheilines」，观察者看不到什么？",
+ "interpretation": "作者在观察中提及了部分鱼类，其中“gobies”被明确指出曾由亚里士多德记载，且在尼罗河三角洲附近的咸水中常见。此短语将古希腊文献与实地观察结合，暗示作者在验证或延续古典自然知识。但未说明为何“among others”后仅列举gobies，是否暗示其他物种未被记录或未被重视，原文未解答。",
+ "anchor": "Among others, I remarked some gobies, mentioned by Aristotle, and comm",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 308,
+  "total_tokens": 401,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "among others"
+ ]
+}

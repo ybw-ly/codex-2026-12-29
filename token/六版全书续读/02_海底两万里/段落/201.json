@@ -1,0 +1,54 @@
+{
+ "id": 201,
+ "text": "“That will be trifling with the lives of my men.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "26",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "lives",
+  "trifling",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   49
+  ]
+ ],
+ "center": [
+  0,
+  49
+ ],
+ "quote": "“That will be trifling with the lives of my men.”",
+ "contrast": "",
+ "previous": 0.3166244328022003,
+ "link": 1046,
+ "similarity": 0.6086,
+ "note": "与上段关联较弱。跨章 1046，向量相近，未命中共词。",
+ "ask": "结合「lives」，观察者看不到什么？",
+ "interpretation": "这句话直指对士兵生命的轻视，说话者以“trifling”一词强调对方将伤亡视为无足轻重，暗示其决策缺乏对人性与责任的尊重。该短语与上下文中的军事冲突或命令形成直接关联，凸显说话者对己方人员安全的强烈捍卫。但原文未说明“对方”具体是谁，也未交代“轻视”的行为是否已发生，因此无法判断该指控是否成立。",
+ "anchor": "“That will be trifling with the lives of my men.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 124,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "对方",
+  "轻视"
+ ]
+}

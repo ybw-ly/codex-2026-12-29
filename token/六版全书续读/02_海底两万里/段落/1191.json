@@ -1,0 +1,60 @@
+{
+ "id": 1191,
+ "text": "The next morning I went on to the bridge. Captain Nemo was there before me. As soon as he perceived me he came to me.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "39",
+   117
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "bridge",
+  "perceived",
+  "next",
+  "morning"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   75
+  ],
+  [
+   75,
+   117
+  ]
+ ],
+ "center": [
+  41,
+  75
+ ],
+ "quote": " Captain Nemo was there before me.",
+ "contrast": "The next morning I went on to the bridge.",
+ "previous": 0.4566592276096344,
+ "link": 1314,
+ "similarity": 0.8291,
+ "note": "邻段对照。跨章 1314，共词 nemo。",
+ "ask": "结合「bridge」，行动改变了谁的处境？",
+ "interpretation": "该句表明尼莫船长比叙述者更早抵达桥上，暗示其行动具有预判性或主动性。此细节强化了尼莫船长的神秘与掌控力，也暗示两人即将有直接互动。但原文未说明尼莫为何提前到达，也未解释他是否在等待叙述者，这一动机尚无明确交代。",
+ "anchor": "Captain Nemo was there before me.",
+ "offset": 42,
+ "usage": {
+  "completion_tokens": 76,
+  "prompt_tokens": 137,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

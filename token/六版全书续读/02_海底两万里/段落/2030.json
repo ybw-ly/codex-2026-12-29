@@ -1,0 +1,65 @@
+{
+ "id": 2030,
+ "text": "“Adieu, sun! Disappear, thou radiant orb! Rest beneath this open sea, and let a night of six months spread its shadows over my new domains!”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "53",
+   140
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "adieu",
+  "domains",
+  "radiant",
+  "disappear"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   41
+  ],
+  [
+   41,
+   140
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "“Adieu, sun!",
+ "contrast": " Rest beneath this open sea, and let a night of six months spread its shadows over my new domains!”",
+ "previous": 0.6244672536849976,
+ "link": 480,
+ "similarity": 0.6695,
+ "note": "邻段对照。跨章 480，向量相近，未命中共词。",
+ "ask": "结合「adieu」，观察者看不到什么？",
+ "interpretation": "“Adieu, sun!” 是一种戏剧化的告别宣言，表明说话者正以决绝姿态切断与太阳的联系，象征对光明与旧世界的彻底背离。此语与后文“六月之夜”“新领域”形成因果：告别太阳即预示进入漫长黑暗与未知疆土。明示的是情感决裂与时间转换，但未说明“新领域”具体为何地，亦未解释为何“六月之夜”能象征如此极端的黑暗。",
+ "anchor": "“Adieu, sun!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 141,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "六月之夜",
+  "新领域",
+  "新领域",
+  "六月之夜"
+ ]
+}

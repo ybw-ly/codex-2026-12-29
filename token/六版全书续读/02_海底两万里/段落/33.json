@@ -1,0 +1,64 @@
+{
+ "id": 33,
+ "text": "But the hypothesis of a war-machine fell before the declaration of governments. As public interest was in question, and transatlantic communications suffered, their veracity could not be doubted. But, how admit that the construction of this submarine boat had escaped the public eye? For a private gentleman to keep the secret under such circumstances would be very difficult, and for a state whose every act is persistently watched by powerful rivals, certainly impossible.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "9",
+   474
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "public",
+  "governments",
+  "transatlantic",
+  "communications"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ],
+  [
+   79,
+   195
+  ],
+  [
+   195,
+   283
+  ],
+  [
+   283,
+   474
+  ]
+ ],
+ "center": [
+  283,
+  474
+ ],
+ "quote": " For a private gentleman to keep the secret under such circumstances would be very difficult, and for a state whose every act is persistently watched by powerful rivals, certainly impossible.",
+ "contrast": "But the hypothesis of a war-machine fell before the declaration of governments.",
+ "previous": 0.7689215540885925,
+ "link": 24,
+ "similarity": 0.6608,
+ "note": "延续上段，线索「But」。跨章 24，共词 public。",
+ "ask": "结合「public」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语指出，私人人士在通讯受阻、公众关注的环境下难以保守秘密。前文提到政府声明可信，但潜艇建造未被公众察觉，这与私人难守秘密的现实矛盾。作者明示此矛盾，暗示国家更不可能隐匿。未解决的问题是：若非国家主导，是否有其他实体能如此隐秘地完成建造？",
+ "anchor": "For a private gentleman to keep the secret under such circumstances wo",
+ "offset": 284,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 199,
+  "total_tokens": 279,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

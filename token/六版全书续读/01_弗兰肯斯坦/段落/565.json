@@ -1,0 +1,60 @@
+{
+ "id": 565,
+ "text": "I started forward, and exclaimed, “Villain! before you sign my death-warrant, be sure that you are yourself safe.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "17",
+   114
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "villain",
+  "sign",
+  "sure",
+  "warrant"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   114
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "I started forward, and exclaimed, “Villain!",
+ "contrast": " before you sign my death-warrant, be sure that you are yourself safe.”",
+ "previous": 0.45972713828086853,
+ "link": 305,
+ "similarity": 0.6725,
+ "note": "邻段对照。跨章 305，共词 exclaimed。",
+ "ask": "结合「villain」，答复改变了先前哪项要求？",
+ "interpretation": "他向前迈步并怒吼，表明情绪激烈且意图对抗。此动作与呼喊“恶徒！”结合，显示他正以身体姿态强化言语的威慑力，试图在心理上压制对方。明示其处于主动挑衅状态，但未说明为何选择“恶徒”这一称呼，也未解释对方是否真有“签死亡判决”的权力，此点原文未解。",
+ "anchor": "I started forward, and exclaimed, “Villain!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 140,
+  "total_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "恶徒！",
+  "恶徒",
+  "签死亡判决"
+ ]
+}

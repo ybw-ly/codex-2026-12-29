@@ -1,0 +1,54 @@
+{
+ "id": 700,
+ "text": "The magistrate appeared at first perfectly incredulous, but as I continued he became more attentive and interested; I saw him sometimes shudder with horror, at others a lively surprise, unmingled with disbelief, was painted on his countenance.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "23",
+   243
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "incredulous",
+  "attentive",
+  "unmingled",
+  "shudder"
+ ],
+ "spans": [
+  [
+   0,
+   243
+  ]
+ ],
+ "center": [
+  0,
+  243
+ ],
+ "quote": "The magistrate appeared at first perfectly incredulous, but as I continued he became more attentive and interested; I saw him sometimes shudder with horror, at others a lively surprise, unmingled with disbelief, was painted on his countenance.",
+ "contrast": "",
+ "previous": 0.49960216879844666,
+ "link": 588,
+ "similarity": 0.7335,
+ "note": "邻段对照，线索「but」。跨章 588，共词 magistrate, appeared。",
+ "ask": "结合「incredulous」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述官员初始完全不信，但随着叙述推进，其态度转为专注与兴趣。短语“appeared at first perfectly incredulous”明示其初始状态，后接“as I continued”暗示叙述者持续施压或展开细节，从而引发对方反应。此过渡体现认知转变的动态过程。未解决的问题：为何官员在“继续”后反应如此剧烈？是否因叙述内容本身具冲击性？",
+ "anchor": "The magistrate appeared at first perfectly incredulous, but as I conti",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 162,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "继续"
+ ]
+}

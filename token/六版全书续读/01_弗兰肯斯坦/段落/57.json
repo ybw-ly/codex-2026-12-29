@@ -1,0 +1,50 @@
+{
+ "id": 57,
+ "text": "“Yes.”",
+ "chapter": "Letter IV",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "62",
+   6
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   6
+  ]
+ ],
+ "center": [
+  0,
+  6
+ ],
+ "quote": "“Yes.”",
+ "contrast": "",
+ "previous": 0.2906865179538727,
+ "link": 683,
+ "similarity": 0.5365,
+ "note": "与上段关联较弱。跨章 683，向量相近，未命中共词。",
+ "ask": "结合「“Yes.”」，答复改变了先前哪项要求？",
+ "interpretation": "该短语为简短肯定回应，仅由一个词构成，无附加修饰，表明说话者对前文提问或陈述持明确同意态度。其简洁性暗示语境中可能已存在上下文铺垫，使回应无需展开说明。未揭示具体所答内容，亦未说明回应者身份或情绪。原文未解释“yes”为何在此处出现，亦未说明其在对话或论证中的功能，留下“该回应针对何事”的未解问题。",
+ "anchor": "“Yes.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 104,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "yes",
+  "该回应针对何事"
+ ]
+}

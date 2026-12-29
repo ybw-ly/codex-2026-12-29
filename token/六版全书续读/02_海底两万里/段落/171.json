@@ -1,0 +1,50 @@
+{
+ "id": 171,
+ "text": "“Well, sir, you will only get your deserts.”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "32",
+   44
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "deserts",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ]
+ ],
+ "center": [
+  0,
+  44
+ ],
+ "quote": "“Well, sir, you will only get your deserts.”",
+ "contrast": "",
+ "previous": 0.5083313584327698,
+ "link": 1989,
+ "similarity": 0.6515,
+ "note": "邻段对照。跨章 1989，向量相近，未命中共词。",
+ "ask": "结合「deserts」，观察者看不到什么？",
+ "interpretation": "这句话是直接引语，语气带轻蔑与冷峻，暗示对方终将因自身行为受报应。“Well, sir”带有轻微讽刺，将对方置于被评判的位置；“you will only get your deserts”强调因果报应，暗示其后果是必然且应得的。此语未说明报应的具体形式，也未交代说话者身份或语境，因此无法判断其是否真诚或是否为威胁。未解决的问题：说话者为何如此断言？是否有证据支持其判断？",
+ "anchor": "“Well, sir, you will only get your deserts.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 124,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

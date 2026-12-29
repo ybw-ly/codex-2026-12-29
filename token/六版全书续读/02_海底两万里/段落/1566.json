@@ -1,0 +1,58 @@
+{
+ "id": 1566,
+ "text": "“Only one observation—just one. The occasion must be serious, and our first attempt must succeed; if it fails, we shall never find another, and Captain Nemo will never forgive us.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "34",
+   180
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "fails",
+  "occasion",
+  "succeed",
+  "forgive"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   180
+  ]
+ ],
+ "center": [
+  31,
+  180
+ ],
+ "quote": " The occasion must be serious, and our first attempt must succeed; if it fails, we shall never find another, and Captain Nemo will never forgive us.”",
+ "contrast": "“Only one observation—just one.",
+ "previous": 0.3702743649482727,
+ "link": 1947,
+ "similarity": 0.7036,
+ "note": "与上段关联较弱，线索「if」。跨章 1947，共词 will, nemo。",
+ "ask": "结合「fails」，动机来自自述还是旁观推断？",
+ "interpretation": "“the occasion must be serious”表明此行动关乎重大使命，不容轻率；“our first attempt must succeed”强调首次尝试的不可逆性，暗示失败将导致永久性后果。后半句“if it fails, we shall never find another”强化了机会的稀缺性，与“Captain Nemo will never forgive us”形成情感与责任的双重压力。未解决的问题：为何Nemo如此在意这次尝试？其动机是否与外部威胁或内部矛盾相关？",
+ "anchor": "The occasion must be serious, and our first attempt must succeed; if i",
+ "offset": 32,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 155,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the occasion must be serious"
+ ]
+}

@@ -1,0 +1,7 @@
+[
+  {
+    "name": "制表位 4",
+    "expr": "text.expandtabs(4)",
+    "errors": []
+  }
+]

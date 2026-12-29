@@ -1,0 +1,72 @@
+{
+ "id": 1729,
+ "text": "The captain rose, telling me to follow him. I had had time to recover. I obeyed. The saloon was dark, but through the transparent glass the waves were sparkling. I looked.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "53",
+   171
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "recover",
+  "obeyed",
+  "telling",
+  "sparkling"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   70
+  ],
+  [
+   70,
+   80
+  ],
+  [
+   80,
+   161
+  ],
+  [
+   161,
+   171
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "The captain rose, telling me to follow him.",
+ "contrast": " The saloon was dark, but through the transparent glass the waves were sparkling.",
+ "previous": 0.5289897918701172,
+ "link": 2292,
+ "similarity": 0.8096,
+ "note": "邻段对照，线索「but」。跨章 2292，共词 glass, saloon。",
+ "ask": "结合「recover」，观察者看不到什么？",
+ "interpretation": "船长起身并命令我跟随他，这一动作表明他正主导当前情境，暗示即将发生重要事件。他的“起身”是主动行为，“命令”则体现权威与紧迫感。此句与后文“我服从”形成顺承，说明角色间权力结构清晰。但原文未解释为何船长此时突然行动，也未说明他带我前往何处，其动机仍属未解之谜。",
+ "anchor": "The captain rose, telling me to follow him.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 150,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "起身",
+  "命令",
+  "我服从"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 173,
+ "text": "“If this is your present temper, my friend, you will perhaps be glad to see a letter that has been lying here some days for you; it is from your cousin, I believe.”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "29",
+   164
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "lying",
+  "glad",
+  "temper",
+  "perhaps"
+ ],
+ "spans": [
+  [
+   0,
+   164
+  ]
+ ],
+ "center": [
+  0,
+  164
+ ],
+ "quote": "“If this is your present temper, my friend, you will perhaps be glad to see a letter that has been lying here some days for you; it is from your cousin, I believe.”",
+ "contrast": "",
+ "previous": 0.48432686924934387,
+ "link": 176,
+ "similarity": 0.6895,
+ "note": "邻段对照，线索「If」。跨章 176，共词 perhaps, cousin, will。",
+ "ask": "结合「lying」，答复改变了先前哪项要求？",
+ "interpretation": "这句话以“若你此刻心情如此”为前提，暗示说话者观察到对方情绪不佳，故推测其可能因收到信件而感到宽慰。此语既具安抚意图，又暗含对对方心理状态的判断。其与“信件已放数日”形成因果关联，暗示信件内容或能改善当前情绪。但原文未说明信件内容为何，亦未明确“心情不佳”是否属实，故其情绪判断仍属推测。",
+ "anchor": "“If this is your present temper, my friend, you will perhaps be glad t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 154,
+  "total_tokens": 257,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若你此刻心情如此",
+  "信件已放数日",
+  "心情不佳"
+ ]
+}

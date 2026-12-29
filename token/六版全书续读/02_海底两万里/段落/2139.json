@@ -1,0 +1,102 @@
+{
+ "id": 2139,
+ "text": "On that day the ordinary work was accomplished with unusual vigor. Only two yards remained to be raised from the surface. Two yards only separated us from the open sea. But the reservoirs were nearly emptied of air. The little that remained ought to be kept for the workers; not a particle for the Nautilus. When I went back on board, I was half-suffocated. What a night! I know not how to describe it. The next day my breathing was oppressed. Dizziness accompanied the pain in my head, and made me like a drunken man. My companions showed the same symptoms. Some of the crew had rattling in the throat.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "44",
+   603
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "remained",
+  "unusual",
+  "particle",
+  "pain"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ],
+  [
+   66,
+   121
+  ],
+  [
+   121,
+   168
+  ],
+  [
+   168,
+   215
+  ],
+  [
+   215,
+   307
+  ],
+  [
+   307,
+   357
+  ],
+  [
+   357,
+   371
+  ],
+  [
+   371,
+   402
+  ],
+  [
+   402,
+   443
+  ],
+  [
+   443,
+   518
+  ],
+  [
+   518,
+   558
+  ],
+  [
+   558,
+   603
+  ]
+ ],
+ "center": [
+  558,
+  603
+ ],
+ "quote": " Some of the crew had rattling in the throat.",
+ "contrast": " But the reservoirs were nearly emptied of air.",
+ "previous": 0.6720350980758667,
+ "link": 770,
+ "similarity": 0.8257,
+ "note": "延续上段，线索「But」。跨章 770，共词 half, board, nautilus。",
+ "ask": "结合「remained」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示部分舱内空气极度稀薄，导致部分船员出现呼吸道异常反应，即“喉咙发响”，这是缺氧引发的生理症状之一。此现象与前文“水库几乎无空气”“我半窒息”“次日头晕头痛”等描述形成因果链，共同佐证环境缺氧。但原文未解释为何仅“部分船员”出现此症状，而未提及是否因个体体质差异或工作强度不同所致，此问题尚未解决。",
+ "anchor": "Some of the crew had rattling in the throat.",
+ "offset": 559,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 244,
+  "total_tokens": 350,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "喉咙发响",
+  "水库几乎无空气",
+  "我半窒息",
+  "次日头晕头痛",
+  "部分船员"
+ ]
+}

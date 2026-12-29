@@ -1,0 +1,140 @@
+{
+ "id": 2116,
+ "text": "On this day for several hours I used my pickaxe vigorously. The work kept me up. Besides, to work was to quit the Nautilus, and breathe directly the pure air drawn from the reservoirs, and supplied by our apparatus, and to quit the impoverished and vitiated atmosphere. Toward evening the trench was dug one yard deeper. When I returned on board, I was nearly suffocated by the carbonic acid with which the air was filled—ah! if we had only the chemical means to drive away this deleterious gas! We had plenty of oxygen; all this water contained a considerable quantity, and by dissolving it with our powerful piles, it would restore the vivifying fluid. I had thought well over it; but of what good was that, since the carbonic acid produced by our respiration had invaded every part of the vessel? To absorb it, it was necessary to fill some jars with caustic potash, and to shake them incessantly. Now this substance was wanting on board, and nothing could replace it. On that evening, Captain Nemo ought to open the taps of his reservoirs, and let some pure air into the interior of the Nautilus; without this precaution, we could not get rid of the sense of suffocation. The next day, March 26th, I resumed my miner’s work in beginning the fifth yard. The side walls and the lower surface of the iceberg thickened visibly. It was evident that they would meet before the Nautilus was able to disengage itself. Despair seized me for an instant, my pickaxe nearly fell from my hands. What was the good of digging if I must be suffocated, crushed by the water that was turning into stone—a punishment that the ferocity of the savages even would not have invented! Just then Captain Nemo passed near me. I touched his hand and showed him the walls of our prison. The wall to port had advanced to at least four yards from the hull of the Nautilus. The captain understood me, and signed to me to follow him. We went on board. I took off my cork-jacket, and accompanied him into the drawing-room.",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "21",
+   1993
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "quit",
+  "acid",
+  "suffocated",
+  "carbonic"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   80
+  ],
+  [
+   80,
+   269
+  ],
+  [
+   269,
+   320
+  ],
+  [
+   320,
+   425
+  ],
+  [
+   425,
+   495
+  ],
+  [
+   495,
+   654
+  ],
+  [
+   654,
+   799
+  ],
+  [
+   799,
+   900
+  ],
+  [
+   900,
+   971
+  ],
+  [
+   971,
+   1175
+  ],
+  [
+   1175,
+   1256
+  ],
+  [
+   1256,
+   1327
+  ],
+  [
+   1327,
+   1413
+  ],
+  [
+   1413,
+   1485
+  ],
+  [
+   1485,
+   1664
+  ],
+  [
+   1664,
+   1703
+  ],
+  [
+   1703,
+   1762
+  ],
+  [
+   1762,
+   1846
+  ],
+  [
+   1846,
+   1905
+  ],
+  [
+   1905,
+   1923
+  ],
+  [
+   1923,
+   1993
+  ]
+ ],
+ "center": [
+  80,
+  269
+ ],
+ "quote": " Besides, to work was to quit the Nautilus, and breathe directly the pure air drawn from the reservoirs, and supplied by our apparatus, and to quit the impoverished and vitiated atmosphere.",
+ "contrast": " if we had only the chemical means to drive away this deleterious gas!",
+ "previous": 0.5856541395187378,
+ "link": 2091,
+ "similarity": 0.8397,
+ "note": "邻段对照，线索「if」。跨章 2091，共词 seized, nautilus, kept, showed。",
+ "ask": "结合「quit」，行动改变了谁的处境？",
+ "interpretation": "作者强调“工作即脱离潜艇、直接呼吸净化空气”，此句将劳动与生理生存需求绑定，凸显其必要性。工作使他暂时摆脱舱内高浓度二氧化碳的窒息环境，与后文“无氢氧化钾无法吸收二氧化碳”形成对比，揭示生存困境。但文中未解释为何“呼吸净化空气”不能持续——若舱内气体可被持续净化，为何仍需频繁下潜工作？此矛盾未被解决。",
+ "anchor": "Besides, to work was to quit the Nautilus, and breathe directly the pu",
+ "offset": 81,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 561,
+  "total_tokens": 659,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "工作即脱离潜艇、直接呼吸净化空气",
+  "无氢氧化钾无法吸收二氧化碳",
+  "呼吸净化空气"
+ ]
+}

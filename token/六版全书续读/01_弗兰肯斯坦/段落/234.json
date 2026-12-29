@@ -1,0 +1,60 @@
+{
+ "id": 234,
+ "text": "“Justine Moritz! Poor, poor girl, is she the accused? But it is wrongfully; every one knows that; no one believes it, surely, Ernest?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "40",
+   134
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "poor",
+  "believes",
+  "moritz",
+  "wrongfully"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   53
+  ],
+  [
+   53,
+   134
+  ]
+ ],
+ "center": [
+  0,
+  16
+ ],
+ "quote": "“Justine Moritz!",
+ "contrast": " But it is wrongfully; every one knows that; no one believes it, surely, Ernest?”",
+ "previous": 0.7098037004470825,
+ "link": 268,
+ "similarity": 0.7184,
+ "note": "延续上段，线索「But」。跨章 268，共词 poor, girl, justine。",
+ "ask": "结合「poor」，答复改变了先前哪项要求？",
+ "interpretation": "“Justine Moritz!”是对话中突然点名的呼喊，带有情感色彩，暗示说话者对她的遭遇感到同情或震惊。此称呼在上下文中被用来引出对指控的质疑，表明说话者认为她无辜。该短语与后文“wrongfully”“no one believes it”形成因果关联，强化了众人对指控的否定态度。但原文未说明为何此称呼如此突兀，也未解释说话者为何如此强调她的名字。",
+ "anchor": "“Justine Moritz!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 143,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

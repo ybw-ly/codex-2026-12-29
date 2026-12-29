@@ -1,0 +1,70 @@
+{
+ "id": 740,
+ "text": "“Are you mad, my friend?” said he; “or whither does your senseless curiosity lead you? Would you also create for yourself and the world a demoniacal enemy? Peace, peace! learn my miseries, and do not seek to increase your own.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "33",
+   227
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "peace",
+  "demoniacal",
+  "senseless",
+  "whither"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   86
+  ],
+  [
+   86,
+   155
+  ],
+  [
+   155,
+   169
+  ],
+  [
+   169,
+   227
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "“Are you mad, my friend?”",
+ "contrast": " learn my miseries, and do not seek to increase your own.”",
+ "previous": 0.589898943901062,
+ "link": 482,
+ "similarity": 0.7648,
+ "note": "邻段对照。跨章 482，共词 enemy。",
+ "ask": "结合「peace」，答复改变了先前哪项要求？",
+ "interpretation": "“Are you mad, my friend?” 是说话者对听者行为的直接质问，带有强烈情绪色彩，暗示对方行为危险或不合常理。此语句承接前文“senseless curiosity”，将对方的探索动机定性为非理性，进而引出“create a demoniacal enemy”的后果警示。明示的是情绪化劝阻，猜测的是说话者是否曾亲身经历类似后果。未解决的问题是：为何说话者如此恐惧对方的探索？其恐惧是否基于自身经验？",
+ "anchor": "“Are you mad, my friend?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 164,
+  "total_tokens": 275,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "create a demoniacal enemy"
+ ]
+}

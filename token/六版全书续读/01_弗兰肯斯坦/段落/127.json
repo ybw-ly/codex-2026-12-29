@@ -1,0 +1,71 @@
+{
+ "id": 127,
+ "text": "Such were the professor’s words—rather let me say such the words of fate, enounced to destroy me. As he went on, I felt as if my soul were grappling with a palpable enemy; one by one the various keys were touched which formed the mechanism of my being: chord after chord was sounded, and soon my mind was filled with one thought, one conception, one purpose. So much has been done, exclaimed the soul of Frankenstein—more, far more, will I achieve: treading in the steps already marked, I will pioneer a new way, explore unknown powers, and unfold to the world the deepest mysteries of creation.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "18",
+   595
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "chord",
+  "explore",
+  "deepest",
+  "mysteries"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ],
+  [
+   97,
+   342
+  ],
+  [
+   342,
+   358
+  ],
+  [
+   358,
+   595
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "Such were the professor’s words—rather let me say such the words of fate, enounced to destroy me.",
+ "contrast": " As he went on, I felt as if my soul were grappling with a palpable enemy; one by one the various keys were touched which formed the mechanism of my being: chord after chord was sounded, and soon my mind was filled with one thought, one concepti",
+ "previous": 0.6285006403923035,
+ "link": 744,
+ "similarity": 0.7398,
+ "note": "邻段对照，线索「if」。跨章 744，共词 powers, creation, thought。",
+ "ask": "结合「chord」，转变之前的必要条件是什么？",
+ "interpretation": "该短语将教授之言升华为“命运之语”，暗示其话语具有宿命性与毁灭性，直接关联后文“我灵魂与可感之敌搏斗”的心理状态。教授的言语触发了主角内在机制的激活，如“钥匙”“和弦”等隐喻，使他陷入单一执念。但原文未解释为何“命运之语”必然导致毁灭，也未说明“命运”是否由教授主动赋予或被动降临，此为未解之点。",
+ "anchor": "Such were the professor’s words—rather let me say such the words of fa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 248,
+  "total_tokens": 358,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "命运之语",
+  "我灵魂与可感之敌搏斗",
+  "钥匙",
+  "和弦",
+  "命运之语",
+  "命运"
+ ]
+}

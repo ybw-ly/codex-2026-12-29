@@ -1,0 +1,55 @@
+{
+ "id": 420,
+ "text": "“Unintentionally!” said I.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "10",
+   26
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "unintentionally"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   26
+  ]
+ ],
+ "center": [
+  0,
+  18
+ ],
+ "quote": "“Unintentionally!”",
+ "contrast": " said I.",
+ "previous": 0.5461450815200806,
+ "link": 2301,
+ "similarity": 0.8059,
+ "note": "邻段对照。跨章 2301，向量相近，未命中共词。",
+ "ask": "结合「unintentionally」，转变之前的必要条件是什么？",
+ "interpretation": "“Unintentionally!” 是说话者对某事发生方式的强调，表明其并非有意为之，带有意外或非主观的意味。该短语在对话中常用于辩解或澄清责任归属，暗示事件的发生是被动或偶然的。它与说话者语气中的惊讶或自辩相关，但原文未说明具体事件或对方反应，因此无法判断其是否真正“无意”或是否被对方接受。",
+ "anchor": "“Unintentionally!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 115,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无意"
+ ]
+}

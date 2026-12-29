@@ -1,0 +1,21 @@
+{
+  "source": "project.json",
+  "source_sha": "9b814674b11925bd897fa729eade7937ec8de2cab617af70973d4fceba581b83",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 10_素材管理器",
+    "id": "made:c20f062907fbc3c452d02496ecac4ffa",
+    "version": "e572018ce9c998f4"
+  },
+  "output": "forward.txt",
+  "sha": "c1335038db6a278a60e7891eb142d28c5a00481f7b23b0801a1a7da407b5e3fb"
+}

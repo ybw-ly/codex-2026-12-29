@@ -1,0 +1,56 @@
+{
+ "id": 1505,
+ "text": "The dugong came within twenty feet of the boat, stopped, sniffed the air briskly with its large nostrils (not pierced at the extremity, but in the upper part of its muzzle). Then taking a spring he threw himself upon us.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "43",
+   220
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "briskly",
+  "nostrils",
+  "muzzle",
+  "spring"
+ ],
+ "spans": [
+  [
+   0,
+   173
+  ],
+  [
+   173,
+   220
+  ]
+ ],
+ "center": [
+  0,
+  173
+ ],
+ "quote": "The dugong came within twenty feet of the boat, stopped, sniffed the air briskly with its large nostrils (not pierced at the extremity, but in the upper part of its muzzle).",
+ "contrast": " Then taking a spring he threw himself upon us.",
+ "previous": 0.4848439693450928,
+ "link": 767,
+ "similarity": 0.6951,
+ "note": "邻段对照，线索「but」。跨章 767，共词 threw, within, feet。",
+ "ask": "结合「briskly」，行动改变了谁的处境？",
+ "interpretation": "海牛逼近小船二十英尺处停下，用大鼻孔快速嗅探空气，鼻孔位于吻部上端而非末端。这一行为显示其警觉性与环境感知能力，为后续扑向船体做准备。动作顺序体现其主动评估后攻击的策略。未说明其为何选择此时扑击，是否因嗅觉发现异常或受干扰，尚无明确解释。",
+ "anchor": "The dugong came within twenty feet of the boat, stopped, sniffed the a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 168,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

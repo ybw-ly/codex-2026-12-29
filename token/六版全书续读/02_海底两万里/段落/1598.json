@@ -1,0 +1,52 @@
+{
+ "id": 1598,
+ "text": "“You know him, captain?”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "67",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "know"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“You know him, captain?”",
+ "contrast": "",
+ "previous": 0.5158143043518066,
+ "link": 479,
+ "similarity": 0.7674,
+ "note": "邻段对照。跨章 479，向量相近，未命中共词。",
+ "ask": "结合「know」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是提问者对“船长”提出的一个直接疑问，意在确认对方是否认识某人。其结构简洁，语气中性但隐含期待回应。短语中的“him”指代前文提及的某人，而“captain”则表明对话对象身份，暗示场景可能在船上或涉及权威角色。未说明“他”的身份或提问者动机，也未解释为何此刻需要确认认识与否。一个未解决的问题是：提问者为何在此刻强调“你认识他”？",
+ "anchor": "“You know him, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 113,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船长",
+  "你认识他"
+ ]
+}

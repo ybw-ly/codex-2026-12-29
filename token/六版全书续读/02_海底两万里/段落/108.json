@@ -1,0 +1,60 @@
+{
+ "id": 108,
+ "text": "Ned Land was a Canadian, with an uncommon quickness of hand, and who knew no equal in his dangerous occupation. Skill, coolness, audacity, and cunning he possessed in a superior degree, and it must be a cunning whale or a singularly “cute” cachalot to escape the stroke of his harpoon.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "10",
+   285
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "cunning",
+  "uncommon",
+  "skill",
+  "quickness"
+ ],
+ "spans": [
+  [
+   0,
+   111
+  ],
+  [
+   111,
+   285
+  ]
+ ],
+ "center": [
+  0,
+  111
+ ],
+ "quote": "Ned Land was a Canadian, with an uncommon quickness of hand, and who knew no equal in his dangerous occupation.",
+ "contrast": " Skill, coolness, audacity, and cunning he possessed in a superior degree, and it must be a cunning whale or a singularly “cute” cachalot to escape the stroke of his harpoon.",
+ "previous": 0.6188042759895325,
+ "link": 1474,
+ "similarity": 0.7173,
+ "note": "邻段对照。跨章 1474，共词 harpoon, hand, land。",
+ "ask": "结合「cunning」，观察者看不到什么？",
+ "interpretation": "Ned Land是加拿大人，手速异常迅捷，且在危险职业中无人能及。此句明示其国籍与动作敏捷性，暗示其职业为捕鲸者。后文“cunning whale”与“cute cachalot”呼应其“cunning”特质，强调其捕鲸技艺之高超。未解决的问题：为何作者用“uncommon quickness of hand”而非“speed”或“precision”？是否暗示其动作更依赖本能而非技巧？",
+ "anchor": "Ned Land was a Canadian, with an uncommon quickness of hand, and who k",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 187,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "cute cachalot",
+  "speed",
+  "precision"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": 2296,
+ "text": "“The Avenger!” I exclaimed.",
+ "chapter": "第 43 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c43_r1.html",
+   "18",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "avenger",
+  "exclaimed"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   27
+  ]
+ ],
+ "center": [
+  14,
+  27
+ ],
+ "quote": " I exclaimed.",
+ "contrast": "“The Avenger!”",
+ "previous": 0.3914775848388672,
+ "link": 2023,
+ "similarity": 0.8204,
+ "note": "邻段对照。跨章 2023，共词 exclaimed。",
+ "ask": "结合「avenger」，答复改变了先前哪项要求？",
+ "interpretation": "“我惊呼”表明说话者情绪强烈，对“Avenger”一词的反应是即时且激动的。此短语与前文“Avenger”形成语义呼应，暗示该词触发了说话者的情感或认知反应。明示的是情绪爆发，但未说明为何如此激动——是惊讶、认同还是愤怒？原文未解释触发情绪的具体原因，仅留下情绪与对象之间的关联未解。",
+ "anchor": "I exclaimed.",
+ "offset": 15,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 110,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我惊呼"
+ ]
+}

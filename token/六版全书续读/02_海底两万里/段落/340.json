@@ -1,0 +1,52 @@
+{
+ "id": 340,
+ "text": "A noise of bolts was now heard, the door opened and two men appeared.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "17",
+   69
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "bolts",
+  "noise",
+  "door",
+  "appeared"
+ ],
+ "spans": [
+  [
+   0,
+   69
+  ]
+ ],
+ "center": [
+  0,
+  69
+ ],
+ "quote": "A noise of bolts was now heard, the door opened and two men appeared.",
+ "contrast": "",
+ "previous": 0.4537874758243561,
+ "link": 407,
+ "similarity": 0.7196,
+ "note": "邻段对照。跨章 407，共词 noise, door, appeared, opened。",
+ "ask": "结合「bolts」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述门锁转动声后门开启，两名男子现身，暗示空间封闭后突然被打破，制造紧张氛围。\"A noise of bolts\" 明示机械动作，\"door opened\" 是结果，\"two men appeared\" 是视觉突变，三者构成因果链。未解决的问题：为何门锁声后立即开门？是否有人预设机关？",
+ "anchor": "A noise of bolts was now heard, the door opened and two men appeared.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 132,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

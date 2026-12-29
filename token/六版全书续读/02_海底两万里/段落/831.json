@@ -1,0 +1,58 @@
+{
+ "id": 831,
+ "text": "To the N.E. two volcanic islands emerged, of unequal size, surrounded by a coral reef that measured forty miles in circumference.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "24",
+   129
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "unequal",
+  "emerged",
+  "reef",
+  "circumference"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   129
+  ]
+ ],
+ "center": [
+  11,
+  129
+ ],
+ "quote": " two volcanic islands emerged, of unequal size, surrounded by a coral reef that measured forty miles in circumference.",
+ "contrast": "To the N.E.",
+ "previous": 0.36051446199417114,
+ "link": 1634,
+ "similarity": 0.6964,
+ "note": "与上段关联较弱。跨章 1634，共词 emerged, volcanic, measured。",
+ "ask": "结合「unequal」，转变之前的必要条件是什么？",
+ "interpretation": "两个火山岛从海面升起，大小不一，四周环绕着一圈四十英里长的珊瑚礁。此句明示岛屿为火山成因、形态差异明显、且被珊瑚礁包围。珊瑚礁的规模与岛屿的地质活动相关，暗示其形成时间较久。但原文未说明岛屿为何“升起”，亦未解释珊瑚礁如何与火山活动同步形成，此为未解之点。",
+ "anchor": "two volcanic islands emerged, of unequal size, surrounded by a coral r",
+ "offset": 12,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 140,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "升起"
+ ]
+}

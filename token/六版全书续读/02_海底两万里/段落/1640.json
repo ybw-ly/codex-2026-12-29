@@ -1,0 +1,60 @@
+{
+ "id": 1640,
+ "text": "An order was given; the Nautilus tacked about and left the furnace it could not brave with impunity. A quarter of an hour after we were breathing fresh air on the surface. The thought then struck me that, if Ned Land had chosen this part of the sea for our flight, we should never have come alive out of this sea of fire.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "109",
+   321
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "tacked",
+  "furnace",
+  "chosen",
+  "alive"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   171
+  ],
+  [
+   171,
+   321
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "An order was given; the Nautilus tacked about and left the furnace it could not brave with impunity.",
+ "contrast": " The thought then struck me that, if Ned Land had chosen this part of the sea for our flight, we should never have come alive out of this sea of fire.",
+ "previous": 0.5300233960151672,
+ "link": 2355,
+ "similarity": 0.8419,
+ "note": "邻段对照，线索「if」。跨章 2355，共词 hour, part, surface, land。",
+ "ask": "结合「tacked」，转变之前的必要条件是什么？",
+ "interpretation": "指令下达后，鹦鹉螺号立即转向，逃离了那片无法承受的灼热海域。这一动作直接回应了紧急状况，凸显其机动性与生存本能。转向行为与“furnace”形成因果关系——前者是应对后者的方式。但原文未说明是谁下达指令，也未交代为何选择此时转向，这仍是未解之谜。",
+ "anchor": "An order was given; the Nautilus tacked about and left the furnace it ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 188,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

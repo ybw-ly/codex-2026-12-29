@@ -1,0 +1,54 @@
+{
+ "id": 583,
+ "text": "“That involves my telling you how the Nautilus is worked.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "22",
+   58
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "telling",
+  "involves",
+  "worked",
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "“That involves my telling you how the Nautilus is worked.”",
+ "contrast": "",
+ "previous": 0.3387730121612549,
+ "link": 548,
+ "similarity": 0.7122,
+ "note": "与上段关联较弱。跨章 548，共词 nautilus。",
+ "ask": "结合「telling」，答复改变了先前哪项要求？",
+ "interpretation": "这句话表明说话者即将解释“鹦鹉螺号”的运作机制，暗示后续内容将转向技术性说明。短语中的“involves”表明该行为是必要前提，而非随意分享。与前文的神秘感形成转折，预示技术揭秘的开始。但未说明为何此刻才揭示，也未交代听众是否具备理解能力，这构成原文未解决的悬念。",
+ "anchor": "“That involves my telling you how the Nautilus is worked.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 124,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

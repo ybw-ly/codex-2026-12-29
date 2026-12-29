@@ -1,0 +1,50 @@
+{
+ "id": 380,
+ "text": "“So shall I;” replied Ned Land.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "59",
+   31
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "replied",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ]
+ ],
+ "center": [
+  0,
+  31
+ ],
+ "quote": "“So shall I;” replied Ned Land.",
+ "contrast": "",
+ "previous": 0.43138283491134644,
+ "link": 1581,
+ "similarity": 0.862,
+ "note": "邻段对照。跨章 1581，共词 replied, land。",
+ "ask": "结合「replied」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是尼德·兰对前文提议的直接回应，表明他将采取相同行动，语气坚定但无修饰，体现其性格中的决断力。短语“So shall I”是承诺式复述，强调与前文一致的立场，而“replied”说明这是对话中的即时反应。未说明他是否已知前文内容，也未交代其行动后果，因此无法判断其行为是否已引发后续事件。",
+ "anchor": "“So shall I;” replied Ned Land.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 118,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

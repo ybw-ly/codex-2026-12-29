@@ -1,0 +1,57 @@
+{
+ "id": 2194,
+ "text": "“What is the fact?” asked Ned Land.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "25",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "fact",
+  "asked",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ],
+  [
+   19,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“What is the fact?”",
+ "contrast": " asked Ned Land.",
+ "previous": 0.4108200967311859,
+ "link": 1077,
+ "similarity": 0.7873,
+ "note": "邻段对照。跨章 1077，共词 land。",
+ "ask": "结合「fact」，答复改变了先前哪项要求？",
+ "interpretation": "“what is the fact?”是内德·兰德直接质问的句子，表明他要求确认某个具体事实，而非接受模糊解释或主观判断。此句出现在他质疑他人陈述时，凸显其理性、务实甚至怀疑的态度。该短语与上下文中的冲突或信息争议相关，暗示对话中存在未被证实的主张。但原文未说明他质问的具体对象或事实内容，因此无法判断其质疑的性质或动机。",
+ "anchor": "“What is the fact?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 114,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what is the fact?"
+ ]
+}

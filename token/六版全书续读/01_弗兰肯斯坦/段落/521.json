@@ -1,0 +1,56 @@
+{
+ "id": 521,
+ "text": "Pardon this gush of sorrow; these ineffectual words are but a slight tribute to the unexampled worth of Henry, but they soothe my heart, overflowing with the anguish which his remembrance creates. I will proceed with my tale.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "24",
+   225
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "tribute",
+  "overflowing",
+  "gush",
+  "pardon"
+ ],
+ "spans": [
+  [
+   0,
+   196
+  ],
+  [
+   196,
+   225
+  ]
+ ],
+ "center": [
+  0,
+  196
+ ],
+ "quote": "Pardon this gush of sorrow; these ineffectual words are but a slight tribute to the unexampled worth of Henry, but they soothe my heart, overflowing with the anguish which his remembrance creates.",
+ "contrast": " I will proceed with my tale.",
+ "previous": 0.549523651599884,
+ "link": 80,
+ "similarity": 0.7065,
+ "note": "邻段对照，线索「but」。跨章 80，共词 words, will。",
+ "ask": "结合「tribute」，观察者看不到什么？",
+ "interpretation": "作者以“Pardon this gush of sorrow”开篇，承认自己情感失控，用“ineffectual words”自贬言语无力，强调“but a slight tribute”表明对亨利的悼念远不足以匹配其价值。此短语凸显作者情感之真挚与表达之谦卑，形成自我否定与情感宣泄的张力。但原文未说明为何作者如此克制表达，亦未解释“unexampled worth”具体指何。",
+ "anchor": "Pardon this gush of sorrow; these ineffectual words are but a slight t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 169,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

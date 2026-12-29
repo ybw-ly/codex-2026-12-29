@@ -1,0 +1,55 @@
+{
+ "id": 444,
+ "text": "“Just the liberty to go, to come, to see, to observe even all that passes here—save under rare circumstances—the liberty, in short, which we enjoy ourselves, my companions and I.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "34",
+   179
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "liberty",
+  "observe",
+  "save",
+  "ourselves"
+ ],
+ "spans": [
+  [
+   0,
+   179
+  ]
+ ],
+ "center": [
+  0,
+  179
+ ],
+ "quote": "“Just the liberty to go, to come, to see, to observe even all that passes here—save under rare circumstances—the liberty, in short, which we enjoy ourselves, my companions and I.”",
+ "contrast": "",
+ "previous": 0.5284666419029236,
+ "link": 2273,
+ "similarity": 0.5762,
+ "note": "邻段对照。跨章 2273，共词 liberty。",
+ "ask": "结合「liberty」，行动改变了谁的处境？",
+ "interpretation": "该短语明示了叙述者及其同伴所享有的自由：可自由出入、观察周遭一切，仅限于罕见例外。此自由与“我们”自身处境形成对照，暗示其珍贵或易逝。但原文未解释为何“罕见例外”具体指什么，也未说明这种自由是否被他人剥夺或是否曾被质疑，这些细节尚无解答。",
+ "anchor": "“Just the liberty to go, to come, to see, to observe even all that pas",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 160,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们",
+  "罕见例外"
+ ]
+}

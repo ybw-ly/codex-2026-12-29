@@ -1,0 +1,56 @@
+{
+ "id": 850,
+ "text": "However, on the 26th, appeased by some presents, and understanding that they had no reprisals to fear, they led M. Jacquireot to the scene of the wreck.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "43",
+   152
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "appeased",
+  "presents",
+  "understanding",
+  "reprisals"
+ ],
+ "spans": [
+  [
+   0,
+   114
+  ],
+  [
+   114,
+   152
+  ]
+ ],
+ "center": [
+  0,
+  114
+ ],
+ "quote": "However, on the 26th, appeased by some presents, and understanding that they had no reprisals to fear, they led M.",
+ "contrast": " Jacquireot to the scene of the wreck.",
+ "previous": 0.6445345282554626,
+ "link": 2319,
+ "similarity": 0.6584,
+ "note": "邻段对照，线索「However」。跨章 2319，向量相近，未命中共词。",
+ "ask": "结合「appeased」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述事件转折：在26日，因收到礼物安抚，且确认无报复风险，当地人引导Jacquireot前往沉船现场。短语“However, on the 26th”标示时间与转折；“appeased by some presents”说明安抚手段；“understanding that they had no reprisals to fear”揭示其心理状态。未说明礼物具体性质或当地人身份，亦未解释为何此前敌意未消。",
+ "anchor": "However, on the 26th, appeased by some presents, and understanding tha",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 159,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,49 @@
+{
+ "id": 1370,
+ "text": "“To the Nautilus,” said he.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "60",
+   27
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "nautilus"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ]
+ ],
+ "center": [
+  0,
+  27
+ ],
+ "quote": "“To the Nautilus,” said he.",
+ "contrast": "",
+ "previous": 0.3411828875541687,
+ "link": 482,
+ "similarity": 0.7399,
+ "note": "与上段关联较弱。跨章 482，共词 nautilus。",
+ "ask": "结合「nautilus」，答复改变了先前哪项要求？",
+ "interpretation": "该句为直接引语，表明说话者正将话题或目标指向“Nautilus”，暗示其具有特殊意义或即将采取相关行动。此短语作为对话的收束，强化了“Nautilus”在当前语境中的核心地位。但原文未说明“他”为何如此称呼，也未解释“Nautilus”是实体、代号或隐喻，其具体所指仍存疑。",
+ "anchor": "“To the Nautilus,” said he.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 116,
+  "total_tokens": 206,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

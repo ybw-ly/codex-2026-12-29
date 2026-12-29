@@ -1,0 +1,77 @@
+{
+ "id": 476,
+ "text": "“For some days I haunted the spot where these scenes had taken place; sometimes wishing to see you, sometimes resolved to quit the world and its miseries for ever. At length I wandered towards these mountains, and have ranged through their immense recesses, consumed by a burning passion which you alone can gratify. We may not part until you have promised to comply with my requisition. I am alone, and miserable; man will not associate with me; but one as deformed and horrible as myself would not deny herself to me. My companion must be of the same species, and have the same defects. This being you must create.”",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "38",
+   617
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "wishing",
+  "requisition",
+  "associate",
+  "recesses"
+ ],
+ "spans": [
+  [
+   0,
+   163
+  ],
+  [
+   163,
+   316
+  ],
+  [
+   316,
+   387
+  ],
+  [
+   387,
+   519
+  ],
+  [
+   519,
+   588
+  ],
+  [
+   588,
+   617
+  ]
+ ],
+ "center": [
+  0,
+  163
+ ],
+ "quote": "“For some days I haunted the spot where these scenes had taken place; sometimes wishing to see you, sometimes resolved to quit the world and its miseries for ever.",
+ "contrast": " We may not part until you have promised to comply with my requisition.",
+ "previous": 0.637000322341919,
+ "link": 769,
+ "similarity": 0.7885,
+ "note": "邻段对照，线索「until」。跨章 769，共词 burning, create, species, companion。",
+ "ask": "结合「wishing」，观察者看不到什么？",
+ "interpretation": "“我曾数日徘徊于这些场景发生之地”，表明叙述者反复探访事发地点，暗示其对事件的执念与情感残留。此句为后续心理转变铺垫，显示其从回忆转向行动，最终决定创造新生命。该短语与“我独自痛苦”“必须有同类伴侣”形成因果：反复凝视旧地，是其情感未愈的外在表现，推动其走向极端。未解问题：为何仅“数日”徘徊，而未更早行动？是否暗示其尚在犹豫？",
+ "anchor": "“For some days I haunted the spot where these scenes had taken place; ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 243,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我曾数日徘徊于这些场景发生之地",
+  "我独自痛苦",
+  "必须有同类伴侣",
+  "数日"
+ ]
+}

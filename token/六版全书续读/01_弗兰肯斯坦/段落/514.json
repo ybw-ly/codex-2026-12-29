@@ -1,0 +1,64 @@
+{
+ "id": 514,
+ "text": "I threw myself into the carriage that was to convey me away, hardly knowing whither I was going, and careless of what was passing around. I remembered only, and it was with a bitter anguish that I reflected on it, to order that my chemical instruments should be packed to go with me. Filled with dreary imaginations, I passed through many beautiful and majestic scenes; but my eyes were fixed and unobserving. I could only think of the bourne of my travels, and the work which was to occupy me whilst they endured.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "16",
+   514
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "packed",
+  "carriage",
+  "dreary",
+  "imaginations"
+ ],
+ "spans": [
+  [
+   0,
+   137
+  ],
+  [
+   137,
+   283
+  ],
+  [
+   283,
+   409
+  ],
+  [
+   409,
+   514
+  ]
+ ],
+ "center": [
+  0,
+  137
+ ],
+ "quote": "I threw myself into the carriage that was to convey me away, hardly knowing whither I was going, and careless of what was passing around.",
+ "contrast": " Filled with dreary imaginations, I passed through many beautiful and majestic scenes; but my eyes were fixed and unobserving.",
+ "previous": 0.6533293128013611,
+ "link": 118,
+ "similarity": 0.7663,
+ "note": "邻段对照，线索「but」。跨章 118，共词 whither, convey, going, threw。",
+ "ask": "结合「packed」，行动改变了谁的处境？",
+ "interpretation": "作者仓皇投入送行马车，尚不知目的地，亦无暇顾及周遭景致，唯执念于携仪器同行。此“threw myself”显其急迫与无措，非从容之态，暗示其使命紧迫或心境焦灼。与后文“bitter anguish”呼应，说明其行动背后有沉重心理负担。未解之问：为何仅执着于化学仪器？是否暗示其科学使命与情感疏离并存？",
+ "anchor": "I threw myself into the carriage that was to convey me away, hardly kn",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 226,
+  "total_tokens": 329,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

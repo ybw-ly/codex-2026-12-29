@@ -1,0 +1,54 @@
+{
+ "id": 535,
+ "text": "“But not the air you breathe?”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "14",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "breathe"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“But not the air you breathe?”",
+ "contrast": "",
+ "previous": 0.30018872022628784,
+ "link": 709,
+ "similarity": 0.6608,
+ "note": "与上段关联较弱，线索「But」。跨章 709，向量相近，未命中共词。",
+ "ask": "结合「breathe」，答复改变了先前哪项要求？",
+ "interpretation": "该短语以反问语气质疑前文所指的“不包括”范围，暗示空气这一基本生存要素可能被排除在外。它与前文形成对比，强调即使在“不包括”的清单中，空气仍具不可忽视的重要性。此句未明确说明“空气”为何被排除，也未解释为何此排除引发争议，留下“排除标准为何”的未解问题。",
+ "anchor": "“But not the air you breathe?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 115,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不包括",
+  "不包括",
+  "空气",
+  "排除标准为何"
+ ]
+}

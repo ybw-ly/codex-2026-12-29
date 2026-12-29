@@ -1,0 +1,76 @@
+{
+ "id": 909,
+ "text": "“Meat! We are going to eat some meat; and what meat!” he replied. “Real game! No, bread, indeed. I do not say that fish is not good; we must not abuse it; but a piece of fresh venison grilled on live coals will agreeably vary our ordinary course.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "45",
+   247
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "meat",
+  "coals",
+  "agreeably",
+  "vary"
+ ],
+ "spans": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   53
+  ],
+  [
+   53,
+   65
+  ],
+  [
+   65,
+   77
+  ],
+  [
+   77,
+   96
+  ],
+  [
+   96,
+   247
+  ]
+ ],
+ "center": [
+  6,
+  53
+ ],
+ "quote": " We are going to eat some meat; and what meat!”",
+ "contrast": " I do not say that fish is not good; we must not abuse it; but a piece of fresh venison grilled on live coals will agreeably vary our ordinary course.”",
+ "previous": 0.4657343626022339,
+ "link": 992,
+ "similarity": 0.7517,
+ "note": "邻段对照，线索「but」。跨章 992，共词 game。",
+ "ask": "结合「meat」，行动改变了谁的处境？",
+ "interpretation": "该句是人物对即将进食的期待性表达，强调“吃肉”这一行为，并紧接着追问“吃什么肉”，凸显其对食物种类的重视。后文“real game”“venison”等词回应了“what meat”，说明他偏好野味而非家禽或鱼类，暗示饮食选择具有仪式感或地域特色。但原文未解释为何此时突然强调“肉”，也未说明“肉”在当时情境中的象征意义或社会背景。",
+ "anchor": "We are going to eat some meat; and what meat!”",
+ "offset": 7,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 177,
+  "total_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "吃肉",
+  "吃什么肉",
+  "real game"
+ ]
+}

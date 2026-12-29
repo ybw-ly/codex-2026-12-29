@@ -1,0 +1,58 @@
+{
+ "id": 891,
+ "text": "“However, Captain Nemo,” I replied, without noticing the ironical turn of his phrase, “the Nautilus ran aground in open sea. Now the tides are not strong in the Pacific; and if you cannot lighten the Nautilus, I do not see how it will be reinflated.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "27",
+   250
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "lighten",
+  "ironical",
+  "phrase",
+  "noticing"
+ ],
+ "spans": [
+  [
+   0,
+   124
+  ],
+  [
+   124,
+   250
+  ]
+ ],
+ "center": [
+  0,
+  124
+ ],
+ "quote": "“However, Captain Nemo,” I replied, without noticing the ironical turn of his phrase, “the Nautilus ran aground in open sea.",
+ "contrast": " Now the tides are not strong in the Pacific; and if you cannot lighten the Nautilus, I do not see how it will be reinflated.”",
+ "previous": 0.6438359022140503,
+ "link": 1852,
+ "similarity": 0.7691,
+ "note": "邻段对照，线索「However」。跨章 1852，共词 pacific, open, nautilus, nemo。",
+ "ask": "结合「lighten」，转变之前的必要条件是什么？",
+ "interpretation": "我回应时未察觉尼莫船长话语中的讽刺意味，表明我虽在反驳，却未意识到对方言辞的潜台词。此句承接前文对潜艇搁浅的讨论，我以客观事实（潮汐弱、无法排水）反驳其可能的轻率判断。但讽刺未被我察觉，暗示我可能过于自信或疏于观察对方情绪，也未解决“为何尼莫仍坚持不放气”的核心矛盾。",
+ "anchor": "“However, Captain Nemo,” I replied, without noticing the ironical turn",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 179,
+  "total_tokens": 277,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何尼莫仍坚持不放气"
+ ]
+}

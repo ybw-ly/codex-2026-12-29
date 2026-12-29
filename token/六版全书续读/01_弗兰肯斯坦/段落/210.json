@@ -1,0 +1,59 @@
+{
+ "id": 210,
+ "text": "Clerval, who had watched my countenance as I read this letter, was surprised to observe the despair that succeeded to the joy I at first expressed on receiving news from my friends. I threw the letter on the table, and covered my face with my hands.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "16",
+   249
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "table",
+  "letter",
+  "watched",
+  "receiving"
+ ],
+ "spans": [
+  [
+   0,
+   181
+  ],
+  [
+   181,
+   249
+  ]
+ ],
+ "center": [
+  0,
+  181
+ ],
+ "quote": "Clerval, who had watched my countenance as I read this letter, was surprised to observe the despair that succeeded to the joy I at first expressed on receiving news from my friends.",
+ "contrast": " I threw the letter on the table, and covered my face with my hands.",
+ "previous": 0.3236583471298218,
+ "link": 188,
+ "similarity": 0.703,
+ "note": "与上段关联较弱。跨章 188，共词 surprised, clerval。",
+ "ask": "结合「table」，转变之前的必要条件是什么？",
+ "interpretation": "Clerval目睹我读信时的表情变化，从初时的喜悦转为绝望，这一观察揭示了情绪转折的即时性。他的“注视”与“观察”构成对主角心理状态的外部见证，强化了情绪转变的戏剧性。但原文未说明Clerval为何如此关注，也未解释他是否预判了主角的反应，这些属于未明示的动机与心理推断。",
+ "anchor": "Clerval, who had watched my countenance as I read this letter, was sur",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 170,
+  "total_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "注视",
+  "观察"
+ ]
+}

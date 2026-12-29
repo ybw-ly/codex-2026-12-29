@@ -1,0 +1,52 @@
+{
+ "id": 1732,
+ "text": "“Did you know, sir,” he asked, smiling, “that the sea contained such riches?”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "56",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "smiling",
+  "riches",
+  "contained",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "“Did you know, sir,” he asked, smiling, “that the sea contained such riches?”",
+ "contrast": "",
+ "previous": 0.43332192301750183,
+ "link": 2259,
+ "similarity": 0.7517,
+ "note": "邻段对照。跨章 2259，向量相近，未命中共词。",
+ "ask": "结合「smiling」，答复改变了先前哪项要求？",
+ "interpretation": "该句以反问语气开启，通过“smiling”暗示说话者自信或带有诱导性，意在引发听者对“sea contained such riches”的认知转变。短语“Did you know, sir”具社交礼貌色彩，同时“such riches”暗示海洋财富远超听者想象。但原文未说明“riches”具体指什么，也未解释为何说话者如此强调，其真实意图或背景仍存疑。",
+ "anchor": "“Did you know, sir,” he asked, smiling, “that the sea contained such r",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 140,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

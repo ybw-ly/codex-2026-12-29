@@ -1,0 +1,50 @@
+{
+ "id": 1989,
+ "text": "“When you like, sir.”",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "12",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“When you like, sir.”",
+ "contrast": "",
+ "previous": 0.40333092212677,
+ "link": 623,
+ "similarity": 0.7604,
+ "note": "邻段对照。跨章 623，向量相近，未命中共词。",
+ "ask": "结合「“When you like, sir.」，答复改变了先前哪项要求？",
+ "interpretation": "“when you like, sir”是仆人对主人的礼貌回应，表示“您随时吩咐”。它体现等级关系中的服从与等待指令的立场，同时“sir”强化了尊卑语境。该短语无主动提议，仅被动承接命令，暗示仆人无自主权。但为何仆人不主动询问主人意图？原文未解释其沉默背后的动机或社会规范。",
+ "anchor": "“When you like, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 112,
+  "total_tokens": 199,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "when you like, sir",
+  "您随时吩咐"
+ ]
+}

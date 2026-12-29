@@ -1,0 +1,106 @@
+{
+ "id": 2349,
+ "text": "We were again imprisoned, unwilling witnesses of the dreadful drama that was preparing. We had scarcely time to reflect; taking refuge in my room, we looked at each other without speaking. A deep stupor had taken hold of my mind; thought seemed to stand still. I was in that painful state of expectation preceding a dreadful report. I waited, I listened; every sense was merged in that of hearing! The speed of the Nautilus was accelerated. It was preparing to rush. The whole ship trembled. Suddenly I screamed. I felt the shock, but comparatively light. I felt the penetrating power of the steel spur. I heard rattlings and scrapings. But the Nautilus, carried along by its propelling power, passed through the mass of the vessel, like a needle through sail-cloth!",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "52",
+   766
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "preparing",
+  "dreadful",
+  "power",
+  "unwilling"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   188
+  ],
+  [
+   188,
+   260
+  ],
+  [
+   260,
+   332
+  ],
+  [
+   332,
+   397
+  ],
+  [
+   397,
+   440
+  ],
+  [
+   440,
+   466
+  ],
+  [
+   466,
+   491
+  ],
+  [
+   491,
+   512
+  ],
+  [
+   512,
+   555
+  ],
+  [
+   555,
+   603
+  ],
+  [
+   603,
+   636
+  ],
+  [
+   636,
+   766
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "We were again imprisoned, unwilling witnesses of the dreadful drama that was preparing.",
+ "contrast": " I felt the shock, but comparatively light.",
+ "previous": 0.8286399841308594,
+ "link": 2145,
+ "similarity": 0.8648,
+ "note": "延续上段，线索「but」。跨章 2145，共词 felt, mind, suddenly, looked。",
+ "ask": "结合「preparing」，动机来自自述还是旁观推断？",
+ "interpretation": "“我们再次被囚禁，被迫目睹那即将上演的可怕剧目”表明角色被动承受即将发生的灾难，强调其无力改变处境。此句与后文“几乎无暇思考”“全神倾听”形成心理状态递进，暗示危机迫近。但未说明“剧目”具体为何事，也未解释为何“再次被囚禁”，是明示的处境描述，但未交代事件起因与后续影响，是原文未解之谜。",
+ "anchor": "We were again imprisoned, unwilling witnesses of the dreadful drama th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 274,
+  "total_tokens": 378,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们再次被囚禁，被迫目睹那即将上演的可怕剧目",
+  "几乎无暇思考",
+  "全神倾听",
+  "剧目",
+  "再次被囚禁"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": 620,
+ "text": "Mr. Kirwin regarded me with a troubled countenance. He could not help regarding my exclamation as a presumption of my guilt, and said, in rather a severe tone—",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "34",
+   159
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "regarding",
+  "exclamation",
+  "tone",
+  "presumption"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   51
+  ],
+  [
+   51,
+   159
+  ]
+ ],
+ "center": [
+  3,
+  51
+ ],
+ "quote": " Kirwin regarded me with a troubled countenance.",
+ "contrast": " He could not help regarding my exclamation as a presumption of my guilt, and said, in rather a severe tone—",
+ "previous": 0.47346293926239014,
+ "link": 582,
+ "similarity": 0.7115,
+ "note": "邻段对照。跨章 582，共词 kirwin。",
+ "ask": "结合「regarding」，答复改变了先前哪项要求？",
+ "interpretation": "Kirwin的神情忧虑，表明他内心不安，这种表情直接关联他随后将“我的惊呼”解读为“我有罪的预示”，暗示他情绪已先入为主。明示的是他的面部反应与心理判断的因果关系，但未说明为何他如此迅速地将情绪投射到对方行为上，这背后的心理机制原文未解释。",
+ "anchor": "Kirwin regarded me with a troubled countenance.",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 147,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的惊呼",
+  "我有罪的预示"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 1468,
+ "text": "We were leaning on the sides of the pinnace, talking of one thing and another, when Ned Land, stretching out his hand toward a spot on the sea, said:",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "6",
+   149
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "talking",
+  "stretching",
+  "pinnace",
+  "leaning"
+ ],
+ "spans": [
+  [
+   0,
+   149
+  ]
+ ],
+ "center": [
+  0,
+  149
+ ],
+ "quote": "We were leaning on the sides of the pinnace, talking of one thing and another, when Ned Land, stretching out his hand toward a spot on the sea, said:",
+ "contrast": "",
+ "previous": 0.5699188113212585,
+ "link": 114,
+ "similarity": 0.791,
+ "note": "邻段对照。跨章 114，共词 thing, another, land。",
+ "ask": "结合「talking」，答复改变了先前哪项要求？",
+ "interpretation": "众人倚靠小艇边沿闲聊时，环境尚属放松状态，暗示尚未进入紧张情节。此句为场景铺垫，通过“leaning”与“talking”展现人物间非正式互动，为后文Ned Land突然指向海面制造反差。该短语与后文动作形成对比：闲聊中突现专注凝视，暗示即将发生重要事件。但未说明为何众人此时聚集于此，亦未交代对话内容与后续动作的关联性。",
+ "anchor": "We were leaning on the sides of the pinnace, talking of one thing and ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 154,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

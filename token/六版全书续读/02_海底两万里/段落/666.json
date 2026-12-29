@@ -1,0 +1,66 @@
+{
+ "id": 666,
+ "text": "These words pronounced, the second descended. I thought that the Nautilus was about to return to its submarine navigation. I regained the panel and returned to my chamber.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "17",
+   171
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "chamber",
+  "regained",
+  "pronounced",
+  "navigation"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   122
+  ],
+  [
+   122,
+   171
+  ]
+ ],
+ "center": [
+  45,
+  122
+ ],
+ "quote": " I thought that the Nautilus was about to return to its submarine navigation.",
+ "contrast": "These words pronounced, the second descended.",
+ "previous": 0.5259364247322083,
+ "link": 1611,
+ "similarity": 0.7893,
+ "note": "邻段对照。跨章 1611，共词 returned, nautilus。",
+ "ask": "结合「chamber」，转变之前的必要条件是什么？",
+ "interpretation": "我推断“鹦鹉螺号”即将恢复水下航行，这一判断基于“第二人下降”这一动作，暗示此前的悬浮或停泊状态即将结束。但“下降”本身未明确说明是潜入水下还是仅进入舱室，因此“恢复水下航行”是推测。原文未交代“下降”是否触发了机械装置或导航系统，也未说明为何“我”会立刻返回舱室，这些细节尚待解释。",
+ "anchor": "I thought that the Nautilus was about to return to its submarine navig",
+ "offset": 46,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 147,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "第二人下降",
+  "下降",
+  "恢复水下航行",
+  "下降"
+ ]
+}

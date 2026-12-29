@@ -1,0 +1,93 @@
+{
+ "id": 1690,
+ "text": "“To-night, at nine oVigo Bay clock,” said he. “I have warned Conseil. At that moment, Captain Nemo will be shut up in his room, probably in bed. Neither the engineers nor the ship’s crew can see us. Conseil and I will gain the central staircase, and you, M. Aronnax, will remain in the library, two steps from us, waiting my signal. The oars, the mast, and the sail are in the canoe. I have even succeeded in getting in some provisions. I have procured an English wrench, to unfasten the bolts which attach it to the shell of the Nautilus. So all is ready, till to-night.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "14",
+   572
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "ovigo",
+  "procured",
+  "engineers",
+  "mast"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   69
+  ],
+  [
+   69,
+   144
+  ],
+  [
+   144,
+   198
+  ],
+  [
+   198,
+   257
+  ],
+  [
+   257,
+   332
+  ],
+  [
+   332,
+   383
+  ],
+  [
+   383,
+   436
+  ],
+  [
+   436,
+   539
+  ],
+  [
+   539,
+   572
+  ]
+ ],
+ "center": [
+  69,
+  144
+ ],
+ "quote": " At that moment, Captain Nemo will be shut up in his room, probably in bed.",
+ "contrast": " I have procured an English wrench, to unfasten the bolts which attach it to the shell of the Nautilus.",
+ "previous": 0.4483531415462494,
+ "link": 2112,
+ "similarity": 0.8064,
+ "note": "邻段对照。跨章 2112，共词 shut, ready, crew, conseil。",
+ "ask": "结合「ovigo」，行动改变了谁的处境？",
+ "interpretation": "该句明示“那刻尼莫船长将被锁在房间内，大概在床上”，暗示行动窗口期的隐蔽性。此安排依赖尼莫的作息规律与舱室隔离机制，与前文“工程师与船员无法看见我们”形成因果支撑。但原文未说明“锁门”是否为自动或人为操作，亦未解释为何尼莫会“大概在床上”——这是否基于预测或偶然？",
+ "anchor": "At that moment, Captain Nemo will be shut up in his room, probably in ",
+ "offset": 70,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 263,
+  "total_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "那刻尼莫船长将被锁在房间内，大概在床上",
+  "工程师与船员无法看见我们",
+  "锁门",
+  "大概在床上"
+ ]
+}

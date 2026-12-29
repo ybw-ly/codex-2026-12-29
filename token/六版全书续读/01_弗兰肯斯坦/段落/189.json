@@ -1,0 +1,101 @@
+{
+ "id": 189,
+ "text": "M. Krempe was not equally docile; and in my condition at that time, of almost insupportable sensitiveness, his harsh blunt encomiums gave me even more pain than the benevolent approbation of M. Waldman. “D—n the fellow!” cried he; “why, M. Clerval, I assure you he has outstript us all. Ay, stare if you please; but it is nevertheless true. A youngster who, but a few years ago, believed in Cornelius Agrippa as firmly as in the gospel, has now set himself at the head of the university; and if he is not soon pulled down, we shall all be out of countenance.—Ay, ay,” continued he, observing my face expressive of suffering, “M. Frankenstein is modest; an excellent quality in a young man. Young men should be diffident of themselves, you know, M. Clerval: I was myself when young; but that wears out in a very short time.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "18",
+   823
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "young",
+  "docile",
+  "sensitiveness",
+  "blunt"
+ ],
+ "spans": [
+  [
+   0,
+   2
+  ],
+  [
+   2,
+   193
+  ],
+  [
+   193,
+   202
+  ],
+  [
+   202,
+   220
+  ],
+  [
+   220,
+   239
+  ],
+  [
+   239,
+   286
+  ],
+  [
+   286,
+   340
+  ],
+  [
+   340,
+   585
+  ],
+  [
+   585,
+   628
+  ],
+  [
+   628,
+   689
+  ],
+  [
+   689,
+   747
+  ],
+  [
+   747,
+   823
+  ]
+ ],
+ "center": [
+  747,
+  823
+ ],
+ "quote": " Clerval: I was myself when young; but that wears out in a very short time.”",
+ "contrast": " cried he; “why, M.",
+ "previous": 0.7258422374725342,
+ "link": 215,
+ "similarity": 0.7602,
+ "note": "延续上段，线索「why」。跨章 215，共词 young, clerval, pain, fellow。",
+ "ask": "结合「young」，答复改变了先前哪项要求？",
+ "interpretation": "克雷姆对弗兰肯斯坦的夸赞粗鲁刺耳，反而比沃尔登温和的肯定更令敏感的克莱尔痛苦。克雷姆说“我年轻时也如此”，暗示年轻时的谦逊会随时间消退，这与他强调“年轻人应自谦”的劝诫形成矛盾。他明示谦逊会“很快消退”，但未解释为何自己年轻时如此，也未说明“很快”是否指普遍规律或个人经验。",
+ "anchor": "Clerval: I was myself when young; but that wears out in a very short t",
+ "offset": 748,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 328,
+  "total_tokens": 432,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我年轻时也如此",
+  "年轻人应自谦",
+  "很快消退",
+  "很快"
+ ]
+}

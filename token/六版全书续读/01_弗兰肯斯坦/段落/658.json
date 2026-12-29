@@ -1,0 +1,66 @@
+{
+ "id": 658,
+ "text": "In about a week after the arrival of Elizabeth’s letter we returned to Geneva. The sweet girl welcomed me with warm affection; yet tears were in her eyes as she beheld my emaciated frame and feverish cheeks. I saw a change in her also. She was thinner and had lost much of that heavenly vivacity that had before charmed me; but her gentleness and soft looks of compassion made her a more fit companion for one blasted and miserable as I was.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "24",
+   441
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "emaciated",
+  "vivacity",
+  "heavenly",
+  "welcomed"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   207
+  ],
+  [
+   207,
+   235
+  ],
+  [
+   235,
+   441
+  ]
+ ],
+ "center": [
+  78,
+  207
+ ],
+ "quote": " The sweet girl welcomed me with warm affection; yet tears were in her eyes as she beheld my emaciated frame and feverish cheeks.",
+ "contrast": "In about a week after the arrival of Elizabeth’s letter we returned to Geneva.",
+ "previous": 0.6591185927391052,
+ "link": 243,
+ "similarity": 0.7918,
+ "note": "邻段对照，线索「yet」。跨章 243，共词 vivacity, welcomed, arrival, girl。",
+ "ask": "结合「emaciated」，观察者看不到什么？",
+ "interpretation": "女孩以热情迎接我，但眼中含泪，显露出她对我的病弱状态的深切同情。这“yet tears were in her eyes”与前文“warm affection”形成对比，暗示她的情感复杂：既有温柔接纳，又有忧心与怜悯。她的变化——瘦削、活力减退——与我之衰弱形成互文，强化了两人处境的共鸣。但原文未说明她为何在信件抵达后一周才重逢，也未解释她“天赐活力”的丧失是否与我有关。",
+ "anchor": "The sweet girl welcomed me with warm affection; yet tears were in her ",
+ "offset": 79,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 211,
+  "total_tokens": 327,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "天赐活力"
+ ]
+}

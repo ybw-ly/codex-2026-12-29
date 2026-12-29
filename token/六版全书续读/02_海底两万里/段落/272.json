@@ -1,0 +1,51 @@
+{
+ "id": 272,
+ "text": "“You think so?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "19",
+   15
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "think"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“You think so?”",
+ "contrast": "",
+ "previous": 0.42893150448799133,
+ "link": 1943,
+ "similarity": 0.6402,
+ "note": "邻段对照。跨章 1943，共词 think。",
+ "ask": "结合「think」，答复改变了先前哪项要求？",
+ "interpretation": "“你这么认为？”是作者对前文观点的直接质疑，暗示对方观点可能未经充分论证。该短语语气中性偏轻，既非强烈反对，也非完全认同，常用于引导对方反思或补充依据。它与上下文中的具体论点形成互动，但原文未说明对方观点内容，也未揭示作者真实立场，因此无法判断其质疑是礼貌反问还是实质反驳。",
+ "anchor": "“You think so?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 109,
+  "total_tokens": 200,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你这么认为？"
+ ]
+}

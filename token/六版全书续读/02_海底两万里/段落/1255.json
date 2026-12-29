@@ -1,0 +1,60 @@
+{
+ "id": 1255,
+ "text": "“The island of Ceylon, noted for its pearl-fisheries. Would you like to visit one of them, M. Aronnax?”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "6",
+   103
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "noted",
+  "fisheries",
+  "ceylon",
+  "pearl"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ],
+  [
+   53,
+   93
+  ],
+  [
+   93,
+   103
+  ]
+ ],
+ "center": [
+  0,
+  53
+ ],
+ "quote": "“The island of Ceylon, noted for its pearl-fisheries.",
+ "contrast": " Aronnax?”",
+ "previous": 0.4552503228187561,
+ "link": 1599,
+ "similarity": 0.6766,
+ "note": "邻段对照。跨章 1599，共词 aronnax。",
+ "ask": "结合「noted」，行动改变了谁的处境？",
+ "interpretation": "该短语明示锡兰岛以珍珠渔业闻名，是叙述者向阿龙纳斯先生提出参观邀请的前提。此句为背景铺垫，暗示该地具有经济或文化价值，与后文“Would you like to visit one of them”形成因果关联。但原文未说明为何选择此岛，亦未解释珍珠渔业如何运作或其在当时社会中的地位，这一细节缺失构成未解问题。",
+ "anchor": "“The island of Ceylon, noted for its pearl-fisheries.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 146,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,75 @@
+{
+ "id": 199,
+ "text": "“My dear Victor,—You have probably waited impatiently for a letter to fix the date of your return to us; and I was at first tempted to write only a few lines, merely mentioning the day on which I should expect you. But that would be a cruel kindness, and I dare not do it. What would be your surprise, my son, when you expected a happy and glad welcome, to behold, on the contrary, tears and wretchedness? And how, Victor, can I relate our misfortune? Absence cannot have rendered you callous to our joys and griefs; and how shall I inflict pain on my long absent son? I wish to prepare you for the woeful news, but I know it is impossible; even now your eye skims over the page, to seek the words which are to convey to you the horrible tidings.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "4",
+   746
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "victor",
+  "mentioning",
+  "woeful",
+  "page"
+ ],
+ "spans": [
+  [
+   0,
+   214
+  ],
+  [
+   214,
+   272
+  ],
+  [
+   272,
+   405
+  ],
+  [
+   405,
+   451
+  ],
+  [
+   451,
+   568
+  ],
+  [
+   568,
+   746
+  ]
+ ],
+ "center": [
+  0,
+  214
+ ],
+ "quote": "“My dear Victor,—You have probably waited impatiently for a letter to fix the date of your return to us; and I was at first tempted to write only a few lines, merely mentioning the day on which I should expect you.",
+ "contrast": " But that would be a cruel kindness, and I dare not do it.",
+ "previous": 0.5335758328437805,
+ "link": 506,
+ "similarity": 0.8242,
+ "note": "邻段对照，线索「But」。跨章 506，共词 victor, wish, happy, words。",
+ "ask": "结合「victor」，转变之前的必要条件是什么？",
+ "interpretation": "这句开篇表明写信人深知维克多正焦急等待回信，暗示对方有明确的归期预期。这种“等待”状态是后续情感冲击的铺垫，使读者预感到即将传达的消息非同寻常。写信人刻意强调“impatiently”，既体现维克多的迫切，也反衬出自己“不敢只写日期”的犹豫——因深知若仅告知日期，会令对方误以为一切安好，从而加剧后续真相揭露的残酷性。但为何写信人明知维克多会“skims over the page”，仍坚持写信？这尚未解释其心理动机。",
+ "anchor": "“My dear Victor,—You have probably waited impatiently for a letter to ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 137,
+  "prompt_tokens": 290,
+  "total_tokens": 427,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "等待",
+  "不敢只写日期"
+ ]
+}

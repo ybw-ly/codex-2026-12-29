@@ -1,0 +1,56 @@
+{
+ "id": 180,
+ "text": "“When my dearest aunt died, every one was too much occupied in their own grief to notice poor Justine, who had attended her during her illness with the most anxious affection. Poor Justine was very ill; but other trials were reserved for her.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c06_r1.html",
+   "8",
+   242
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "poor",
+  "justine",
+  "notice",
+  "anxious"
+ ],
+ "spans": [
+  [
+   0,
+   175
+  ],
+  [
+   175,
+   242
+  ]
+ ],
+ "center": [
+  0,
+  175
+ ],
+ "quote": "“When my dearest aunt died, every one was too much occupied in their own grief to notice poor Justine, who had attended her during her illness with the most anxious affection.",
+ "contrast": " Poor Justine was very ill; but other trials were reserved for her.",
+ "previous": 0.6859559416770935,
+ "link": 265,
+ "similarity": 0.7097,
+ "note": "延续上段，线索「but」。跨章 265，共词 justine。",
+ "ask": "结合「poor」，行动改变了谁的处境？",
+ "interpretation": "当最亲爱的姨妈去世时，众人皆深陷自身悲痛，无暇顾及曾悉心照料她的简妮。此句点出社会群体在重大丧事中的自我中心反应，凸显简妮被忽视的处境。短语“too much occupied”暗示情感资源被私人哀伤垄断，与简妮的牺牲形成对比。未解问题：为何众人集体失察，是否因阶级或社会角色差异？",
+ "anchor": "“When my dearest aunt died, every one was too much occupied in their o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 167,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,90 @@
+{
+ "id": 373,
+ "text": "“The words induced me to turn towards myself. I learned that the possessions most esteemed by your fellow-creatures were high and unsullied descent united with riches. A man might be respected with only one of these advantages; but, without either, he was considered, except in very rare instances, as a vagabond and a slave, doomed to waste his powers for the profits of the chosen few! And what was I? Of my creation and creator I was absolutely ignorant; but I knew that I possessed no money, no friends, no kind of property. I was, besides, endued with a figure hideously deformed and loathsome; I was not even of the same nature as man. I was more agile than they, and could subsist upon coarser diet; I bore the extremes of heat and cold with less injury to my frame; my stature far exceeded theirs. When I looked around, I saw and heard of none like me. Was I then a monster, a blot upon the earth, from which all men fled, and whom all men disowned?",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "18",
+   957
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "esteemed",
+  "advantages",
+  "instances",
+  "absolutely"
+ ],
+ "spans": [
+  [
+   0,
+   45
+  ],
+  [
+   45,
+   167
+  ],
+  [
+   167,
+   387
+  ],
+  [
+   387,
+   403
+  ],
+  [
+   403,
+   528
+  ],
+  [
+   528,
+   641
+  ],
+  [
+   641,
+   805
+  ],
+  [
+   805,
+   860
+  ],
+  [
+   860,
+   957
+  ]
+ ],
+ "center": [
+  860,
+  957
+ ],
+ "quote": " Was I then a monster, a blot upon the earth, from which all men fled, and whom all men disowned?",
+ "contrast": " A man might be respected with only one of these advantages; but, without either, he was considered, except in very rare instances, as a vagabond and a slave, doomed to waste his powers for the profits of the chosen few!",
+ "previous": 0.642760157585144,
+ "link": 408,
+ "similarity": 0.7795,
+ "note": "邻段对照，线索「but」。跨章 408，共词 loathsome, creation, creator, fellow。",
+ "ask": "结合「esteemed」，观察者看不到什么？",
+ "interpretation": "该句是主角在自我认知后的质问，直指社会对“非人者”的排斥。前文已铺陈其无财无友、形貌可怖、生理异于常人，此句以“怪物”“污点”强化其被驱逐的处境。短语“from which all men fled”与前文“vagabond and slave”形成递进，强调社会排斥的彻底性。但原文未解释“为何人类如此恐惧”，也未说明主角是否被误解或主动被排斥，此问题尚待解答。",
+ "anchor": "Was I then a monster, a blot upon the earth, from which all men fled, ",
+ "offset": 861,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 339,
+  "total_tokens": 461,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "非人者",
+  "怪物",
+  "污点",
+  "vagabond and slave",
+  "为何人类如此恐惧"
+ ]
+}

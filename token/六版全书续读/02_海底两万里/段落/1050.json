@@ -1,0 +1,62 @@
+{
+ "id": 1050,
+ "text": "I went down to the saloon, but found no one there. I ventured to knock at the door that opened into the captain’s room. “Come in,” was the answer.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "52",
+   146
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "ventured",
+  "knock",
+  "answer",
+  "door"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ],
+  [
+   50,
+   119
+  ],
+  [
+   119,
+   146
+  ]
+ ],
+ "center": [
+  50,
+  119
+ ],
+ "quote": " I ventured to knock at the door that opened into the captain’s room.",
+ "contrast": "I went down to the saloon, but found no one there.",
+ "previous": 0.3664242923259735,
+ "link": 1703,
+ "similarity": 0.8051,
+ "note": "与上段关联较弱，线索「but」。跨章 1703，共词 door, opened, saloon, room。",
+ "ask": "结合「ventured」，答复改变了先前哪项要求？",
+ "interpretation": "“我冒险敲了通往船长房间的门”表明说话人明知无人在公共区域，仍主动试探船长房门，暗示其对船长的期待或紧张心理。此句中的“ventured”强调行为的谨慎与风险，与前文“found no one there”形成因果：因无人应答，故选择冒险敲门。未说明敲门后是否被允许进入，或船长是否在内，是原文未解决的细节。",
+ "anchor": "I ventured to knock at the door that opened into the captain’s room.",
+ "offset": 51,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 152,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我冒险敲了通往船长房间的门"
+ ]
+}

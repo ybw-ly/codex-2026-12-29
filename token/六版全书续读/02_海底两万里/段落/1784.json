@@ -1,0 +1,78 @@
+{
+ "id": 1784,
+ "text": "We had now arrived on the first platform, where other surprises awaited me. Before us lay some picturesque ruins which betrayed the hand of man and not that of the Creator. There were vast heaps of stone, among which might be traced the vague and shadowy forms of castles and temples clothed with a world of blossoming zoöphytes, and over which, instead of ivy, seaweed and fucus threw a thick vegetable mantle. But what was this portion of the globe which had been swallowed by cataclysms? Who had placed those rocks and stones like cromlechs of prehistoric times? Where was I? Whither had Captain Nemo’s fancy hurried me?",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "42",
+   623
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "temples",
+  "blossoming",
+  "mantle",
+  "swallowed"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ],
+  [
+   75,
+   172
+  ],
+  [
+   172,
+   411
+  ],
+  [
+   411,
+   490
+  ],
+  [
+   490,
+   565
+  ],
+  [
+   565,
+   578
+  ],
+  [
+   578,
+   623
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "We had now arrived on the first platform, where other surprises awaited me.",
+ "contrast": " There were vast heaps of stone, among which might be traced the vague and shadowy forms of castles and temples clothed with a world of blossoming zoöphytes, and over which, instead of ivy, seaweed and fucus threw a thick vegetable mantle.",
+ "previous": 0.6827579140663147,
+ "link": 2159,
+ "similarity": 0.757,
+ "note": "延续上段，线索「instead」。跨章 2159，共词 fucus, seaweed, phytes, vast。",
+ "ask": "结合「temples」，观察者看不到什么？",
+ "interpretation": "我们抵达第一平台，此处有新奇景象。前有被人造痕迹破坏的遗迹，巨石堆中隐约可见城堡与庙宇轮廓，被藻类覆盖，非自然生长。此地曾遭灾难吞噬，巨石排列如史前巨石阵，引发对位置与目的的疑问。短语“arrived on the first platform”是转折点，引出后续探索与困惑。未解问题：为何此处设平台？平台与“被吞噬之地”有何关联？",
+ "anchor": "We had now arrived on the first platform, where other surprises awaite",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 254,
+  "total_tokens": 361,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被吞噬之地"
+ ]
+}

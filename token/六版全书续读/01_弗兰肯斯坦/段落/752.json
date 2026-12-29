@@ -1,0 +1,57 @@
+{
+ "id": 752,
+ "text": "A scene has just passed of such uncommon interest that although it is highly probable that these papers may never reach you, yet I cannot forbear recording it.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "47",
+   159
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "forbear",
+  "uncommon",
+  "recording",
+  "highly"
+ ],
+ "spans": [
+  [
+   0,
+   159
+  ]
+ ],
+ "center": [
+  0,
+  159
+ ],
+ "quote": "A scene has just passed of such uncommon interest that although it is highly probable that these papers may never reach you, yet I cannot forbear recording it.",
+ "contrast": "",
+ "previous": 0.306756854057312,
+ "link": 44,
+ "similarity": 0.7461,
+ "note": "与上段关联较弱，线索「although」。跨章 44，共词 forbear, recording, probable, papers。",
+ "ask": "结合「forbear」，观察者看不到什么？",
+ "interpretation": "刚发生的场景极富吸引力，作者虽知信件可能无法送达，仍执意记录。此短语强调事件罕见且重要，构成后文“虽可能无读者仍必记”的前提。作者未说明为何该场景“不寻常”，亦未解释“兴趣”具体指什么，仅以主观判断推动行动，留下“何以如此重视”的未解疑问。",
+ "anchor": "A scene has just passed of such uncommon interest that although it is ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 145,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "虽可能无读者仍必记",
+  "不寻常",
+  "兴趣",
+  "何以如此重视"
+ ]
+}

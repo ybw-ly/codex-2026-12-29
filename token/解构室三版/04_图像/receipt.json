@@ -1,0 +1,21 @@
+{
+  "source": "rebuilt.png",
+  "source_sha": "94e77dd2c6d60964733f3f4be99cc5450187a166de239643761ae5411c506d9b",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 774,
+        "height": 435,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 暗巷 · 图层复合与尺寸变体",
+    "id": "made:0590409fef5d2185c765b56f7ff810eb",
+    "version": "55f5ad8ecd0e03cd"
+  },
+  "output": "forward.png",
+  "sha": "abbe7f99b5bee6cc57205ec940f9d7727c74dee5379c3aa1b69843ef97cd49a4"
+}

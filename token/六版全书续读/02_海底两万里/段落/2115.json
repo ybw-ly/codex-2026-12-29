@@ -1,0 +1,64 @@
+{
+ "id": 2115,
+ "text": "“I know it,” he said, in that calm tone which could counteract the most terrible apprehensions. “It is one danger more; but I see no way of escaping it; the only chance of safety is to go quicker than solidification. We must be beforehand with it, that is all.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "20",
+   261
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "quicker",
+  "escaping",
+  "beforehand",
+  "solidification"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ],
+  [
+   95,
+   216
+  ],
+  [
+   216,
+   261
+  ]
+ ],
+ "center": [
+  95,
+  216
+ ],
+ "quote": " “It is one danger more; but I see no way of escaping it; the only chance of safety is to go quicker than solidification.",
+ "contrast": "“I know it,” he said, in that calm tone which could counteract the most terrible apprehensions.",
+ "previous": 0.5914762020111084,
+ "link": 633,
+ "similarity": 0.6524,
+ "note": "邻段对照，线索「but」。跨章 633，共词 escaping。",
+ "ask": "结合「quicker」，动机来自自述还是旁观推断？",
+ "interpretation": "他承认新增了一项危险，但明确表示无法规避，唯一可能的应对是提前于物质凝固过程。此语强调行动必须领先于自然进程，暗示策略性主动。未解决的问题是：为何“提前”能确保安全？原文未解释“更快”与“凝固”之间的物理或逻辑关联。",
+ "anchor": "“It is one danger more; but I see no way of escaping it; the only chan",
+ "offset": 96,
+ "usage": {
+  "completion_tokens": 71,
+  "prompt_tokens": 179,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "提前",
+  "更快",
+  "凝固"
+ ]
+}

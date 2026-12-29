@@ -1,0 +1,55 @@
+{
+ "id": 1310,
+ "text": "“If you, sir, mean to face the sharks, I do not see why your faithful servant should not face them with you.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "61",
+   109
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "face",
+  "faithful",
+  "servant",
+  "mean"
+ ],
+ "spans": [
+  [
+   0,
+   109
+  ]
+ ],
+ "center": [
+  0,
+  109
+ ],
+ "quote": "“If you, sir, mean to face the sharks, I do not see why your faithful servant should not face them with you.”",
+ "contrast": "",
+ "previous": 0.2935291826725006,
+ "link": 1216,
+ "similarity": 0.6639,
+ "note": "与上段关联较弱，线索「If」。跨章 1216，共词 sharks。",
+ "ask": "结合「face」，动机来自自述还是旁观推断？",
+ "interpretation": "该句以“若你打算面对鲨鱼”为前提，随即转折称“我不明白为何你忠实的仆人不能与你一同面对”。此结构凸显仆人主动承接主人风险，暗示忠诚与共担危险的绑定关系。短语“faithful servant”强化身份属性，与“face the sharks”形成行为对等。未解问题：仆人是否真愿冒险？其动机是否仅因忠诚？",
+ "anchor": "“If you, sir, mean to face the sharks, I do not see why your faithful ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 145,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若你打算面对鲨鱼",
+  "我不明白为何你忠实的仆人不能与你一同面对"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 263,
+ "text": "“If master would be so good as to lean on my shoulder, master would swim with much greater ease.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "10",
+   97
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "master",
+  "swim",
+  "ease",
+  "shoulder"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "“If master would be so good as to lean on my shoulder, master would swim with much greater ease.”",
+ "contrast": "",
+ "previous": 0.41707926988601685,
+ "link": 980,
+ "similarity": 0.6548,
+ "note": "邻段对照，线索「If」。跨章 980，共词 master, good。",
+ "ask": "结合「master」，观察者看不到什么？",
+ "interpretation": "该句通过假设性条件句，暗示支撑动作能降低游泳阻力，体现力学原理与身体姿态的关联。短语“lean on my shoulder”是具体动作指令，与“swim with much greater ease”形成因果逻辑。但原文未说明支撑如何实际减少阻力，也未解释“master”与施助者间力量分配机制，属于未解技术细节。",
+ "anchor": "“If master would be so good as to lean on my shoulder, master would sw",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 137,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

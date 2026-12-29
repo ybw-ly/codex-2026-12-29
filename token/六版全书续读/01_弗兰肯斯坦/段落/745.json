@@ -1,0 +1,69 @@
+{
+ "id": 745,
+ "text": "Must I then lose this admirable being? I have longed for a friend; I have sought one who would sympathise with and love me. Behold, on these desert seas I have found such a one; but I fear I have gained him only to know his value and lose him. I would reconcile him to life, but he repulses the idea.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "38",
+   300
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "lose",
+  "admirable",
+  "value",
+  "sympathise"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   123
+  ],
+  [
+   123,
+   243
+  ],
+  [
+   243,
+   300
+  ]
+ ],
+ "center": [
+  123,
+  243
+ ],
+ "quote": " Behold, on these desert seas I have found such a one; but I fear I have gained him only to know his value and lose him.",
+ "contrast": " I have longed for a friend; I have sought one who would sympathise with and love me.",
+ "previous": 0.6710003018379211,
+ "link": 25,
+ "similarity": 0.7604,
+ "note": "延续上段，线索「but」。跨章 25，共词 sympathise, friend, life。",
+ "ask": "结合「lose」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在荒芜的海上意外遇见了渴望已久的知己，但随即担忧此人的珍贵将导致失去。此句明示“发现”与“恐惧失去”的矛盾心理，暗示情感价值与现实风险并存。但“他为何拒绝生命”未解释，也未说明作者如何“挽回”，是明示的困境，非猜测。",
+ "anchor": "Behold, on these desert seas I have found such a one; but I fear I hav",
+ "offset": 124,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 192,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "发现",
+  "恐惧失去",
+  "他为何拒绝生命",
+  "挽回"
+ ]
+}

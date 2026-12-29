@@ -1,0 +1,23 @@
+{
+  "source": "skin.glb",
+  "source_sha": "cbdd143012ea0fe403af55c77df2b050d6ead58c1b8da46389503341b3c5316c",
+  "operations": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1.5,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 07_奶牛",
+    "id": "made:11783f3e435da29cae689efd57115d50",
+    "version": "93eaf7637ec2f074"
+  },
+  "output": "forward.glb",
+  "sha": "bf470825184001993eaa3e45bbd944826b2f4ae0b776520b8697c316013c5d56"
+}

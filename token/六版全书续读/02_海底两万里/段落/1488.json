@@ -1,0 +1,52 @@
+{
+ "id": 1488,
+ "text": "The boat put off, and lifted by the six rowers, drew rapidly toward the dugong, which floated about two miles from the Nautilus.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "26",
+   128
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "lifted",
+  "rowers",
+  "drew",
+  "dugong"
+ ],
+ "spans": [
+  [
+   0,
+   128
+  ]
+ ],
+ "center": [
+  0,
+  128
+ ],
+ "quote": "The boat put off, and lifted by the six rowers, drew rapidly toward the dugong, which floated about two miles from the Nautilus.",
+ "contrast": "",
+ "previous": 0.23182755708694458,
+ "link": 907,
+ "similarity": 0.6924,
+ "note": "与上段关联较弱。跨章 907，共词 rapidly, boat, nautilus。",
+ "ask": "结合「lifted」，行动改变了谁的处境？",
+ "interpretation": "小艇离岸后，由六名划手奋力划动，迅速向约两英里外的海牛靠近。短语“lifted by the six rowers”强调划手提供动力，使小艇脱离静止状态，与“drew rapidly”形成因果关系，体现速度与力量的协同。未说明划手是否同步或小艇是否稳定，此细节尚存疑问。",
+ "anchor": "The boat put off, and lifted by the six rowers, drew rapidly toward th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 147,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

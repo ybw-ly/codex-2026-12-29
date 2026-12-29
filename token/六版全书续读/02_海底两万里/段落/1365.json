@@ -1,0 +1,56 @@
+{
+ "id": 1365,
+ "text": "Once on board, we each, with the help of the sailors, got rid of the heavy copper helmets.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "55",
+   90
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "helmets",
+  "copper",
+  "heavy",
+  "help"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "Once on board, we each, with the help of the sailors, got rid of the heavy copper helmets.",
+ "contrast": "",
+ "previous": 0.47259843349456787,
+ "link": 735,
+ "similarity": 0.6668,
+ "note": "邻段对照。跨章 735，共词 copper。",
+ "ask": "结合「helmets」，行动改变了谁的处境？",
+ "interpretation": "登船后，众人在水手协助下卸下沉重的铜盔。此句强调“登船”为动作起点，“在水手协助下”说明卸盔非个人独立完成，“卸下铜盔”是核心行为，暗示装备沉重或需集体协作。未说明为何卸盔、铜盔用途或是否全部卸下，属原文未解细节。",
+ "anchor": "Once on board, we each, with the help of the sailors, got rid of the h",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 141,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "登船",
+  "在水手协助下",
+  "卸下铜盔"
+ ]
+}

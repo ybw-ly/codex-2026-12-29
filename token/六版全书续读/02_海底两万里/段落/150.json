@@ -1,0 +1,79 @@
+{
+ "id": 150,
+ "text": "I, myself, for whom money had no charms, was not the least attentive on board. Giving but few minutes to my meals, but a few hours to sleep, indifferent to either rain or sunshine, I did not leave the poop of the vessel. Now leaning on the netting of the forecastle, now on the aff-rad, I devoured with eagerness the soft foam which whitened the sea as far as the eye could reach; and how often have I shared the emotion of the majority of the crew when some capricious whale raised its black back above the waves! The poop of the vessel was crowded in a moment. The cabins poured forth a torrent of sailors and officers, each with heaving breast and troubled eye watching the course of the cetacean. I looked, and looked, till I was nearly blind, while Conseil, always phlegmatic, kept repeating in a calm voice:",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "11",
+   813
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "poop",
+  "charms",
+  "sunshine",
+  "foam"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   220
+  ],
+  [
+   220,
+   465
+  ],
+  [
+   465,
+   514
+  ],
+  [
+   514,
+   562
+  ],
+  [
+   562,
+   700
+  ],
+  [
+   700,
+   813
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "I, myself, for whom money had no charms, was not the least attentive on board.",
+ "contrast": " Giving but few minutes to my meals, but a few hours to sleep, indifferent to either rain or sunshine, I did not leave the poop of the vessel.",
+ "previous": 0.5848431587219238,
+ "link": 2091,
+ "similarity": 0.7883,
+ "note": "邻段对照，线索「but」。跨章 2091，共词 looked, often, kept, minutes。",
+ "ask": "结合「poop」，动机来自自述还是旁观推断？",
+ "interpretation": "作者自称虽对金钱无兴趣，却比船上任何人更专注观察捕鲸过程。此句明示其行为与价值观的反差：他不为利益所动，却主动投入全部感官体验。与后文“我几乎失明地凝视”“康塞尔冷静重复”形成对照，凸显其沉浸式观察。未解问题：为何一个对金钱无感的人，会如此主动参与捕鲸？是否另有动机？",
+ "anchor": "I, myself, for whom money had no charms, was not the least attentive o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 302,
+  "total_tokens": 398,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我几乎失明地凝视",
+  "康塞尔冷静重复"
+ ]
+}

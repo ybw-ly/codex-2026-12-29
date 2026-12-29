@@ -1,0 +1,21 @@
+{
+  "source": "timeline.json",
+  "source_sha": "8fe64b25025d666d5676f7d5c7b2ac7718f5caed53d791882c47875f421db716",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 13_并排",
+    "id": "made:1f4e046293d6575b78fdc3e6c4693d1e",
+    "version": "c932c11d824449ca"
+  },
+  "output": "forward.txt",
+  "sha": "7138fedfcba43323e5b6c8687e1144d772b27a847ac64729b36aa96c97c18921"
+}

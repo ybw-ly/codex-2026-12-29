@@ -1,0 +1,63 @@
+{
+ "id": 574,
+ "text": "“Professor, you must not confound statics with dynamics, or you will be exposed to grave errors. There is very little labor spent in attaining the lower regions of the ocean, for all bodies have a tendency to sink. When I wanted to find out the necessary increase of weight required to sink the Nautilus, I had only to calculate the reduction of volume that sea-water acquires according to the depth.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "13",
+   401
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "sink",
+  "errors",
+  "labor",
+  "reduction"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ],
+  [
+   96,
+   214
+  ],
+  [
+   214,
+   401
+  ]
+ ],
+ "center": [
+  214,
+  401
+ ],
+ "quote": " When I wanted to find out the necessary increase of weight required to sink the Nautilus, I had only to calculate the reduction of volume that sea-water acquires according to the depth.”",
+ "contrast": "“Professor, you must not confound statics with dynamics, or you will be exposed to grave errors.",
+ "previous": 0.6710981130599976,
+ "link": 560,
+ "similarity": 0.7079,
+ "note": "延续上段。跨章 560，共词 find, ocean, nautilus。",
+ "ask": "结合「sink」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示作者曾为计算“鹦鹉螺号”下沉所需额外重量而进行物理推演，其核心是利用海水密度随深度变化导致的体积压缩效应。此计算依赖于静态力学原理，与后文“勿混淆静力学与动力学”形成呼应，暗示作者仅用静态模型即可解决下沉问题。未解决的问题是：作者如何确保该静态模型在实际动态航行中仍有效？",
+ "anchor": "When I wanted to find out the necessary increase of weight required to",
+ "offset": 215,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 197,
+  "total_tokens": 290,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "勿混淆静力学与动力学"
+ ]
+}

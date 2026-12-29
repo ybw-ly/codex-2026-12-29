@@ -1,0 +1,72 @@
+{
+ "id": 487,
+ "text": "“You propose,” replied I, “to fly from the habitations of man, to dwell in those wilds where the beasts of the field will be your only companions. How can you, who long for the love and sympathy of man, persevere in this exile? You will return, and again seek their kindness, and you will meet with their detestation; your evil passions will be renewed, and you will then have a companion to aid you in the task of destruction. This may not be: cease to argue the point, for I cannot consent. ”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "11",
+   494
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "habitations",
+  "wilds",
+  "detestation",
+  "dwell"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   227
+  ],
+  [
+   227,
+   427
+  ],
+  [
+   427,
+   492
+  ],
+  [
+   492,
+   494
+  ]
+ ],
+ "center": [
+  0,
+  146
+ ],
+ "quote": "“You propose,” replied I, “to fly from the habitations of man, to dwell in those wilds where the beasts of the field will be your only companions.",
+ "contrast": " This may not be: cease to argue the point, for I cannot consent.",
+ "previous": 0.7706278562545776,
+ "link": 312,
+ "similarity": 0.7963,
+ "note": "延续上段。跨章 312，共词 will, evil, destruction, love。",
+ "ask": "结合「habitations」，答复改变了先前哪项要求？",
+ "interpretation": "说话者直接回应对方的提议，指出其意图是逃离人类聚居地，转向荒野与野兽为伴。这一行为与对方渴望人类情感的矛盾被明确点出，构成核心论点。说话者借此否定对方计划的可行性，暗示其将重蹈覆辙。但未说明为何“野兽”必然导致“毁灭”，也未解释“人类排斥”是否必然发生，属于未解决的逻辑缺口。",
+ "anchor": "“You propose,” replied I, “to fly from the habitations of man, to dwel",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 233,
+  "total_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "野兽",
+  "毁灭",
+  "人类排斥"
+ ]
+}

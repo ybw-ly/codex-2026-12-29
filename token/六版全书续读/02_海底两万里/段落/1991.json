@@ -1,0 +1,88 @@
+{
+ "id": 1991,
+ "text": "Among other zoöphytes, there appeared on the high bottoms some coral shrubs, of that kind which, according to James Ross, live in the antarctic seas to the depth of more than 1,000 yards. Then there were little kingfishers, belonging to the species procellaria pelagica, as well as a large number of asteriads, peculiar to these climates, and starfish studding the soil. But where life abounded most was in the air. There thousands of birds fluttered and flew of all kinds, deafening us with their cries; others crowded the rocks, looking at us as we passed by without fear, and pressing familiarly close by our feet. There were penguins, so agile in the water that they have been taken for the rapid bonitos, heavy and awkward as they are on the ground; they were uttering harsh cries, a large assembly, sober in gesture, but extravagant in clamor. Among the birds I noticed the chionis, of the long-legged family, as large as pigeons, white, with a short conical beak, and the eye framed in a red circle. Conseil laid in a stock of them, for these winged creatures, properly prepared, make an agreeable meat. Albatrosses passed in the air (the expanse of their wings being at least four yards and a half), and justly called the vultures of the ocean; some gigantic petrels, and some damiers, a kind of small duck, the underpart of whose body is black and white; then there were a whole series of petrels, some whitish with brown-bordered wings, others blue, peculiar to the antarctic seas, and so oily, as I told Conseil, that the inhabitants of the Ferroe Islands had nothing to do before lighting them, but to put a wick in.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "14",
+   1628
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "petrels",
+  "cries",
+  "wings",
+  "antarctic"
+ ],
+ "spans": [
+  [
+   0,
+   187
+  ],
+  [
+   187,
+   370
+  ],
+  [
+   370,
+   415
+  ],
+  [
+   415,
+   617
+  ],
+  [
+   617,
+   849
+  ],
+  [
+   849,
+   1006
+  ],
+  [
+   1006,
+   1110
+  ],
+  [
+   1110,
+   1355
+  ],
+  [
+   1355,
+   1600
+  ],
+  [
+   1600,
+   1628
+  ]
+ ],
+ "center": [
+  1355,
+  1600
+ ],
+ "quote": "d white; then there were a whole series of petrels, some whitish with brown-bordered wings, others blue, peculiar to the antarctic seas, and so oily, as I told Conseil, that the inhabitants of the Ferroe Islands had nothing to do before lighting",
+ "contrast": " But where life abounded most was in the air.",
+ "previous": 0.7668945789337158,
+ "link": 2162,
+ "similarity": 0.79,
+ "note": "延续上段，线索「But」。跨章 2162，共词 peculiar, kind, among, whitish。",
+ "ask": "结合「petrels」，观察者看不到什么？",
+ "interpretation": "该段描述南极海域鸟类群落，重点列举多种海鸟，其中“d white; then there were a whole series of petrels, some whitish with”为过渡句，引出后续对“petrels”（海燕类）的分类描述。前文提及“damiers”（黑白鸭类），后接“a whole series of petrels”，说明作者正从单一物种转向群体分类，强调多样性。短语“some whitish with”暗示颜色与翼缘特征的差异，但未完成描述，属未闭合句式。原文未解决的问题：为何作者在此处突然中断描述，是否因篇幅或逻辑衔接？此为明示结构，但未明示中断原因。",
+ "anchor": "d white; then there were a whole series of petrels, some whitish with ",
+ "offset": 1355,
+ "usage": {
+  "completion_tokens": 155,
+  "prompt_tokens": 508,
+  "total_tokens": 663,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

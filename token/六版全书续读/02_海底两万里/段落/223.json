@@ -1,0 +1,54 @@
+{
+ "id": 223,
+ "text": "“Go, Ned,” said the captain. “Engineer, put on more pressure.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "48",
+   62
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "engineer",
+  "pressure"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   62
+  ]
+ ],
+ "center": [
+  0,
+  28
+ ],
+ "quote": "“Go, Ned,” said the captain.",
+ "contrast": " “Engineer, put on more pressure.”",
+ "previous": 0.5679646134376526,
+ "link": 1867,
+ "similarity": 0.7152,
+ "note": "邻段对照。跨章 1867，向量相近，未命中共词。",
+ "ask": "结合「engineer」，答复改变了先前哪项要求？",
+ "interpretation": "船长对 Ned 下达指令，语气果断，暗示操作即将开始或需加速推进。此句为直接引语，明确传达命令，与后文“Engineer, put on more pressure”形成指令链，显示指挥层级与协作流程。但未说明 Ned 的具体任务或当前状态，亦未解释为何此时需加压，故“Go, Ned”背后的操作动机仍属未解之谜。",
+ "anchor": "“Go, Ned,” said the captain.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 127,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

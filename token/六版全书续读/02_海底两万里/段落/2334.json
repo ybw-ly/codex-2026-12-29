@@ -1,0 +1,70 @@
+{
+ "id": 2334,
+ "text": "He was going round it like a wild beast, and drawing it eastward, he allowed them to pursue. But he did not attack. Perhaps he still hesitated? I wished to mediate once more. But I had scarcely spoken, when Captain Nemo imposed silence, saying:",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "37",
+   244
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "eastward",
+  "imposed",
+  "pursue",
+  "hesitated"
+ ],
+ "spans": [
+  [
+   0,
+   92
+  ],
+  [
+   92,
+   115
+  ],
+  [
+   115,
+   143
+  ],
+  [
+   143,
+   174
+  ],
+  [
+   174,
+   244
+  ]
+ ],
+ "center": [
+  0,
+  92
+ ],
+ "quote": "He was going round it like a wild beast, and drawing it eastward, he allowed them to pursue.",
+ "contrast": " But he did not attack.",
+ "previous": 0.6402608156204224,
+ "link": 765,
+ "similarity": 0.757,
+ "note": "邻段对照，线索「But」。跨章 765，共词 nemo。",
+ "ask": "结合「eastward」，动机来自自述还是旁观推断？",
+ "interpretation": "他绕行如野兽般，同时将目标向东牵引，却未发起攻击，显出犹豫或克制。此动作与“允许追击者跟随”形成张力：既主动操控局势，又保留主动权。他未攻击的动机未明，是战术考量还是心理迟疑？原文未解释他为何不反击，也未说明“我”再次调解的时机是否恰当。",
+ "anchor": "He was going round it like a wild beast, and drawing it eastward, he a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 175,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "允许追击者跟随"
+ ]
+}

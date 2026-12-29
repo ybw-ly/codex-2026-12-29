@@ -1,0 +1,64 @@
+{
+ "id": 166,
+ "text": "But I was in reality very ill; and surely nothing but the unbounded and unremitting attentions of my friend could have restored me to life. The form of the monster on whom I had bestowed existence was for ever before my eyes, and I raved incessantly concerning him. Doubtless my words surprised Henry: he at first believed them to be the wanderings of my disturbed imagination; but the pertinacity with which I continually recurred to the same subject, persuaded him that my disorder indeed owed its origin to some uncommon and terrible event.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "22",
+   543
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "incessantly",
+  "disorder",
+  "unbounded",
+  "unremitting"
+ ],
+ "spans": [
+  [
+   0,
+   139
+  ],
+  [
+   139,
+   265
+  ],
+  [
+   265,
+   510
+  ],
+  [
+   510,
+   543
+  ]
+ ],
+ "center": [
+  0,
+  139
+ ],
+ "quote": "But I was in reality very ill; and surely nothing but the unbounded and unremitting attentions of my friend could have restored me to life.",
+ "contrast": " Doubtless my words surprised Henry: he at first believed them to be the wanderings of my disturbed imagination; but the pertinacity with which I continually recurred to the same subject, persuaded him that my disorder indeed owed its origin to ",
+ "previous": 0.7404767274856567,
+ "link": 188,
+ "similarity": 0.7674,
+ "note": "延续上段，线索「But」。跨章 188，共词 surprised, event, restored, subject。",
+ "ask": "结合「incessantly」，转变之前的必要条件是什么？",
+ "interpretation": "作者实则病重，若非友人无休止的照料，恐难康复。此句强调病况之重与救治之依赖，暗示友人行为是唯一救命因素。\"unbounded and unremitting attentions\" 与后文“我”持续呓语、惊扰亨利形成因果：病态行为源于生理虚弱，非纯粹精神失常。但未解释为何友人如此执着照料，亦未说明“我”病重是否与造物行为直接相关。",
+ "anchor": "But I was in reality very ill; and surely nothing but the unbounded an",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 229,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

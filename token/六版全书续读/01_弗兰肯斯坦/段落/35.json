@@ -1,0 +1,76 @@
+{
+ "id": 35,
+ "text": "My dear Sister, I write a few lines in haste, to say that I am safe, and well advanced on my voyage. This letter will reach England by a merchantman now on its homeward voyage from Archangel; more fortunate than I, who may not see my native land, perhaps, for many years. I am, however, in good spirits: my men are bold, and apparently firm of purpose; nor do the floating sheets of ice that continually pass us, indicating the dangers of the region towards which we are advancing, appear to dismay them. We have already reached a very high latitude; but it is the height of summer, and although not so warm as in England, the southern gales, which blow us speedily towards those shores which I so ardently desire to attain, breathe a degree of renovating warmth which I had not expected.",
+ "chapter": "Letter III",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "39",
+   788
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "voyage",
+  "england",
+  "bold",
+  "dismay"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   271
+  ],
+  [
+   271,
+   504
+  ],
+  [
+   504,
+   749
+  ],
+  [
+   749,
+   788
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "My dear Sister, I write a few lines in haste, to say that I am safe, and well advanced on my voyage.",
+ "contrast": " I am, however, in good spirits: my men are bold, and apparently firm of purpose; nor do the floating sheets of ice that continually pass us, indicating the dangers of the region towards which we are advancing, appear to dismay them.",
+ "previous": 0.5681878924369812,
+ "link": 748,
+ "similarity": 0.7975,
+ "note": "邻段对照，线索「however」。跨章 748，共词 england, write, towards, sister。",
+ "ask": "结合「voyage」，行动改变了谁的处境？",
+ "interpretation": "作者以“我亲爱的姐姐”开头，表明书信对象为亲密家人，语气亲昵但内容急促，暗示处境紧迫或时间紧迫。“我匆匆写下几行字”说明写作状态仓促，非为详尽叙述，而是传递核心信息——“我安全”。此短语与后文“已行至高纬度”“冰山不断”“风助航速”等细节形成对照：虽环境险恶、航程艰难，但作者强调自身无恙，凸显其乐观与对家人的报平安意图。未解决的问题：为何作者选择“匆忙”写信，是否因担心信件延误或有其他隐忧？",
+ "anchor": "My dear Sister, I write a few lines in haste, to say that I am safe, a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 144,
+  "prompt_tokens": 294,
+  "total_tokens": 438,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我亲爱的姐姐",
+  "我匆匆写下几行字",
+  "我安全",
+  "已行至高纬度",
+  "冰山不断",
+  "风助航速",
+  "匆忙"
+ ]
+}

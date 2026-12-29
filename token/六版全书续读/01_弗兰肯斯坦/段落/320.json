@@ -1,0 +1,76 @@
+{
+ "id": 320,
+ "text": "“Several changes of day and night passed, and the orb of night had greatly lessened, when I began to distinguish my sensations from each other. I gradually saw plainly the clear stream that supplied me with drink, and the trees that shaded me with their foliage. I was delighted when I first discovered that a pleasant sound, which often saluted my ears, proceeded from the throats of the little winged animals who had often intercepted the light from my eyes. I began also to observe, with greater accuracy, the forms that surrounded me, and to perceive the boundaries of the radiant roof of light which canopied me. Sometimes I tried to imitate the pleasant songs of the birds, but was unable. Sometimes I wished to express my sensations in my own mode, but the uncouth and inarticulate sounds which broke from me frightened me into silence again.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "5",
+   849
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "pleasant",
+  "began",
+  "lessened",
+  "supplied"
+ ],
+ "spans": [
+  [
+   0,
+   143
+  ],
+  [
+   143,
+   262
+  ],
+  [
+   262,
+   460
+  ],
+  [
+   460,
+   617
+  ],
+  [
+   617,
+   695
+  ],
+  [
+   695,
+   849
+  ]
+ ],
+ "center": [
+  0,
+  143
+ ],
+ "quote": "“Several changes of day and night passed, and the orb of night had greatly lessened, when I began to distinguish my sensations from each other.",
+ "contrast": " Sometimes I tried to imitate the pleasant songs of the birds, but was unable.",
+ "previous": 0.8084261417388916,
+ "link": 569,
+ "similarity": 0.7827,
+ "note": "延续上段，线索「but」。跨章 569，共词 began, ears, night, greater。",
+ "ask": "结合「pleasant」，观察者看不到什么？",
+ "interpretation": "“Several changes of day and night passed, and the orb of night had greatly lessened”表明主角在黑暗中度过数个昼夜后，夜空逐渐变浅，暗示其视觉感知正在恢复。此短语与后文“我开始区分感官”“看见清泉与树木”形成因果：夜空变浅是视觉复原的外在标志，感官分化是内在认知的进展。原文未解释“夜空变浅”是否因生理适应或环境变化，亦未说明“orb of night”是否指月亮或天穹。",
+ "anchor": "“Several changes of day and night passed, and the orb of night had gre",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 290,
+  "total_tokens": 409,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我开始区分感官",
+  "看见清泉与树木",
+  "夜空变浅"
+ ]
+}

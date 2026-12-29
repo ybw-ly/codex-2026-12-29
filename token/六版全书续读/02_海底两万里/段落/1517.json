@@ -1,0 +1,49 @@
+{
+ "id": 1517,
+ "text": "I turned, and saw the captain.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "55",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "turned"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "I turned, and saw the captain.",
+ "contrast": "",
+ "previous": 0.5054145455360413,
+ "link": 1094,
+ "similarity": 0.8548,
+ "note": "邻段对照。跨章 1094，向量相近，未命中共词。",
+ "ask": "结合「turned」，转变之前的必要条件是什么？",
+ "interpretation": "该句描述叙述者突然转身并看见船长，动作连贯，暗示此前可能处于背对或未察觉状态。短语“turned”与“saw”构成视觉转折，强调认知上的突变。此句未说明为何转身或船长出现的时机，也未交代叙述者情绪或船长反应，因此无法判断是否预设冲突或意图。具体问题：叙述者为何在此刻转身？船长是否主动出现？",
+ "anchor": "I turned, and saw the captain.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 116,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

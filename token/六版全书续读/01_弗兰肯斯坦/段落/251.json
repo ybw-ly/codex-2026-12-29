@@ -1,0 +1,64 @@
+{
+ "id": 251,
+ "text": "Justine was called on for her defence. As the trial had proceeded, her countenance had altered. Surprise, horror, and misery were strongly expressed. Sometimes she struggled with her tears; but, when she was desired to plead, she collected her powers, and spoke, in an audible, although variable voice.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "5",
+   302
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "audible",
+  "defence",
+  "struggled",
+  "plead"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   95
+  ],
+  [
+   95,
+   149
+  ],
+  [
+   149,
+   302
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "Justine was called on for her defence.",
+ "contrast": " Sometimes she struggled with her tears; but, when she was desired to plead, she collected her powers, and spoke, in an audible, although variable voice.",
+ "previous": 0.7757065296173096,
+ "link": 236,
+ "similarity": 0.6934,
+ "note": "延续上段，线索「but」。跨章 236，共词 justine。",
+ "ask": "结合「audible」，答复改变了先前哪项要求？",
+ "interpretation": "Justine被传唤进行自我辩护，这是庭审中她必须面对的正式程序。此前她的表情已因震惊、恐惧与痛苦而改变，说明她已承受巨大心理压力。此时她虽努力克制情绪，但仍需开口陈述，表明辩护程序已进入关键阶段。此句是庭审推进的转折点，但未说明法官或控方如何回应她的陈述，也未交代她辩护内容是否被采纳。",
+ "anchor": "Justine was called on for her defence.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 172,
+  "total_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

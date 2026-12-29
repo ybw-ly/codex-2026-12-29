@@ -1,0 +1,52 @@
+{
+ "id": 2313,
+ "text": "“Sir,” said Ned Land, “if that vessel passes within a mile of us, I shall throw myself into the sea, and I should advise you to do the same.”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "16",
+   141
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "advise",
+  "throw",
+  "passes",
+  "mile"
+ ],
+ "spans": [
+  [
+   0,
+   141
+  ]
+ ],
+ "center": [
+  0,
+  141
+ ],
+ "quote": "“Sir,” said Ned Land, “if that vessel passes within a mile of us, I shall throw myself into the sea, and I should advise you to do the same.”",
+ "contrast": "",
+ "previous": 0.5672763586044312,
+ "link": 317,
+ "similarity": 0.8297,
+ "note": "邻段对照，线索「if」。跨章 317，共词 land。",
+ "ask": "结合「advise」，答复改变了先前哪项要求？",
+ "interpretation": "陆地上的捕鲸手内德·兰德警告船长，若那艘船距离他们一英里内，他将跳海，也建议船长同他一起。此语明示其极端抗拒被追捕的立场，暗示该船可能为敌方或威胁性存在。他用“Sir”称呼船长，显示其对权威的尊重，但“throw myself into the sea”则暴露其绝望与决绝。未解决的问题：为何他如此恐惧？该船是否真有威胁？",
+ "anchor": "“Sir,” said Ned Land, “if that vessel passes within a mile of us, I sh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 156,
+  "total_tokens": 269,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

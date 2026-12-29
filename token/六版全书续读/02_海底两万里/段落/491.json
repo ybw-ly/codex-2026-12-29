@@ -1,0 +1,54 @@
+{
+ "id": 491,
+ "text": "“This room is not only a library,” said Captain Nemo, “it is also a smoking-room.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "81",
+   82
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "smoking",
+  "room",
+  "library",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   82
+  ]
+ ],
+ "center": [
+  0,
+  82
+ ],
+ "quote": "“This room is not only a library,” said Captain Nemo, “it is also a smoking-room.”",
+ "contrast": "",
+ "previous": 0.5657827854156494,
+ "link": 1259,
+ "similarity": 0.7366,
+ "note": "邻段对照。跨章 1259，共词 nemo。",
+ "ask": "结合「smoking」，观察者看不到什么？",
+ "interpretation": "这句话明示了尼莫船长对房间功能的双重定义，即不仅是藏书之所，亦为吸烟场所。此表述通过“not only...also...”结构强调功能叠加，暗示空间用途的复合性。但原文未说明为何需同时具备这两重功能，亦未解释吸烟与藏书如何共存于同一空间，其设计逻辑尚待推敲。",
+ "anchor": "“This room is not only a library,” said Captain Nemo, “it is also a sm",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 140,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "not only...also..."
+ ]
+}

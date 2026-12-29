@@ -1,0 +1,56 @@
+{
+ "id": 1725,
+ "text": "“But while coming to this decision, on the 22d of October, 1702, the English vessels arrived in Vigo Bay, when Admiral Château-Renaud, in spite of inferior forces, fought bravely. But seeing that the treasure must fall into the enemy’s hands, he burned and scuttled every galleon, which went to the bottom with their immense riches.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "49",
+   333
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "decision",
+  "inferior",
+  "treasure",
+  "burned"
+ ],
+ "spans": [
+  [
+   0,
+   179
+  ],
+  [
+   179,
+   333
+  ]
+ ],
+ "center": [
+  0,
+  179
+ ],
+ "quote": "“But while coming to this decision, on the 22d of October, 1702, the English vessels arrived in Vigo Bay, when Admiral Château-Renaud, in spite of inferior forces, fought bravely.",
+ "contrast": " But seeing that the treasure must fall into the enemy’s hands, he burned and scuttled every galleon, which went to the bottom with their immense riches.”",
+ "previous": 0.5690231919288635,
+ "link": 859,
+ "similarity": 0.6677,
+ "note": "邻段对照，线索「But」。跨章 859，共词 vessels, went。",
+ "ask": "结合「decision」，转变之前的必要条件是什么？",
+ "interpretation": "1702年10月22日，英舰抵达维哥湾之际，法方指挥官夏特鲁-雷诺德虽兵力劣势仍英勇作战，但为防止财宝落入敌手，他下令焚毁并凿沉所有加莱昂，致使巨量财富沉入海底。此句以“while coming to this decision”强调决策时刻与英舰抵达的同步性，暗示其行动是为应对英军逼近而被迫采取的极端措施。未说明他是否曾尝试谈判或拖延时间。",
+ "anchor": "“But while coming to this decision, on the 22d of October, 1702, the E",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 208,
+  "total_tokens": 324,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

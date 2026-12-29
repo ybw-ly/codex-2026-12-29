@@ -1,0 +1,52 @@
+{
+ "id": 805,
+ "text": "“Yes,” replied the Canadian, “a disabled ship that has sunk perpendicularly.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "30",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "disabled",
+  "perpendicularly",
+  "sunk",
+  "ship"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "“Yes,” replied the Canadian, “a disabled ship that has sunk perpendicularly.”",
+ "contrast": "",
+ "previous": 0.49724602699279785,
+ "link": 1941,
+ "similarity": 0.6879,
+ "note": "邻段对照。跨章 1941，共词 canadian。",
+ "ask": "结合「disabled」，答复改变了先前哪项要求？",
+ "interpretation": "加拿大人确认了沉船状态：船体垂直沉没，表明其失事时未倾覆，而是直立沉入水底。此描述暗示沉没过程受控或结构完整，与“disabled”（失能）形成对比——船虽无动力，但未解体。未说明沉没原因或是否人为干预，亦未提及水深或残骸分布，这些细节仍待补充。",
+ "anchor": "“Yes,” replied the Canadian, “a disabled ship that has sunk perpendicu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 134,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

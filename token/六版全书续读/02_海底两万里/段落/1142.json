@@ -1,0 +1,56 @@
+{
+ "id": 1142,
+ "text": "And indeed the table was laid. Evidently Captain Nemo had given this order at the same time that he had hastened the speed of the Nautilus.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "37",
+   139
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "laid",
+  "hastened",
+  "table",
+  "order"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   139
+  ]
+ ],
+ "center": [
+  30,
+  139
+ ],
+ "quote": " Evidently Captain Nemo had given this order at the same time that he had hastened the speed of the Nautilus.",
+ "contrast": "And indeed the table was laid.",
+ "previous": 0.4437675476074219,
+ "link": 470,
+ "similarity": 0.7609,
+ "note": "邻段对照。跨章 470，共词 laid, table, nemo。",
+ "ask": "结合「laid」，行动改变了谁的处境？",
+ "interpretation": "明示：表明确实已摆好餐桌，且尼摩船长同时下达了加速指令。  \n联系：餐桌布置与加速行为在时间上同步，暗示船长在紧急或重要情境下兼顾生活与航行。  \n未解问题：为何加速与摆餐桌同步？是否为应对突发状况，或纯粹为心理安抚？原文未说明动机。",
+ "anchor": "Evidently Captain Nemo had given this order at the same time that he h",
+ "offset": 31,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 150,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

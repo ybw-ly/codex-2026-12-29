@@ -1,0 +1,60 @@
+{
+ "id": 696,
+ "text": "Liberty, however, had been an useless gift to me had I not, as I awakened to reason, at the same time awakened to revenge. As the memory of past misfortunes pressed upon me, I began to reflect on their cause—the monster whom I had created, the miserable daemon whom I had sent abroad into the world for my destruction. I was possessed by a maddening rage when I thought of him, and desired and ardently prayed that I might have him within my grasp to wreak a great and signal revenge on his cursed head.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "19",
+   503
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "awakened",
+  "revenge",
+  "maddening",
+  "prayed"
+ ],
+ "spans": [
+  [
+   0,
+   122
+  ],
+  [
+   122,
+   318
+  ],
+  [
+   318,
+   503
+  ]
+ ],
+ "center": [
+  0,
+  122
+ ],
+ "quote": "Liberty, however, had been an useless gift to me had I not, as I awakened to reason, at the same time awakened to revenge.",
+ "contrast": " I was possessed by a maddening rage when I thought of him, and desired and ardently prayed that I might have him within my grasp to wreak a great and signal revenge on his cursed head.",
+ "previous": 0.6086798906326294,
+ "link": 287,
+ "similarity": 0.7858,
+ "note": "邻段对照，线索「however」。跨章 287，共词 revenge, signal, wreak, ardently。",
+ "ask": "结合「awakened」，转变之前的必要条件是什么？",
+ "interpretation": "自由若无复仇之念，对“我”毫无用处。觉醒理性之时，“我”同步觉醒复仇意志，因过往不幸的回忆激发对造物的怨恨。自由在此成为复仇的工具，而非解放。未解问题：为何“我”在理性觉醒时必然同步产生复仇欲？是否理性本身即被复仇动机所扭曲？",
+ "anchor": "Liberty, however, had been an useless gift to me had I not, as I awake",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 78,
+  "prompt_tokens": 231,
+  "total_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

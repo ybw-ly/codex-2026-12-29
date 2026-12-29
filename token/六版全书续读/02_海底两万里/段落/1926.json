@@ -1,0 +1,63 @@
+{
+ "id": 1926,
+ "text": "“It is useless to expose one’s self, professor. The Nautilus will disperse them. It is armed with a steel spur as good as Master Land’s harpoon, I imagine.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "64",
+   156
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "expose",
+  "self",
+  "disperse",
+  "imagine"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   80
+  ],
+  [
+   80,
+   156
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "“It is useless to expose one’s self, professor.",
+ "contrast": " It is armed with a steel spur as good as Master Land’s harpoon, I imagine.”",
+ "previous": 0.4875416159629822,
+ "link": 2331,
+ "similarity": 0.7554,
+ "note": "邻段对照。跨章 2331，共词 useless, spur, will, nautilus。",
+ "ask": "结合「expose」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话明示了说话者认为教授若贸然行动将毫无意义，暗示当前情境下暴露自身无益。结合后文“Nautilus会驱散他们”及“武装有钢刺”，可推断说话者预判敌方力量不足，且己方装备足以应对，故劝阻教授冒险。未解决的问题是：为何说话者如此确信Nautilus能驱散敌人？是否基于过往经验或当前情报？",
+ "anchor": "“It is useless to expose one’s self, professor.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 149,
+  "total_tokens": 244,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Nautilus会驱散他们",
+  "武装有钢刺"
+ ]
+}

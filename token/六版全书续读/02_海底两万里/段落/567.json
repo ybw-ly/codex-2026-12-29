@@ -1,0 +1,64 @@
+{
+ "id": 567,
+ "text": "“The Nautilus is composed of two hulls, one inside, the other outside, joined by T-shaped irons, which render it very strong. Indeed, owing to this cellular arrangement it resists like a block, as if it were solid. Its sides cannot yield; it coheres spontaneously, and not by the closeness of its rivets; and the homogeneity of its construction, due to the perfect union of the materials, enables it to defy the roughest seas.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "6",
+   426
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "resists",
+  "yield",
+  "hulls",
+  "render"
+ ],
+ "spans": [
+  [
+   0,
+   125
+  ],
+  [
+   125,
+   214
+  ],
+  [
+   214,
+   426
+  ]
+ ],
+ "center": [
+  0,
+  125
+ ],
+ "quote": "“The Nautilus is composed of two hulls, one inside, the other outside, joined by T-shaped irons, which render it very strong.",
+ "contrast": " Indeed, owing to this cellular arrangement it resists like a block, as if it were solid.",
+ "previous": 0.49235692620277405,
+ "link": 548,
+ "similarity": 0.7247,
+ "note": "邻段对照，线索「if」。跨章 548，共词 solid, nautilus。",
+ "ask": "结合「resists」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“鹦鹉螺号由内外两层船体构成”，此结构通过T型铁连接，强化整体刚性。内外层协同形成“蜂窝状”构造，使船体如实体般抗压，非靠铆钉密接，而是材料均匀性促成自愈合韧性。此设计直接关联后文“抵抗狂风巨浪”的能力。未解决的问题：为何选择双层结构而非单层或三层？是否因材料限制或成本考量？",
+ "anchor": "“The Nautilus is composed of two hulls, one inside, the other outside,",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 215,
+  "total_tokens": 321,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号由内外两层船体构成",
+  "蜂窝状",
+  "抵抗狂风巨浪"
+ ]
+}

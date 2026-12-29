@@ -1,0 +1,52 @@
+{
+ "id": 2229,
+ "text": "“We will follow you,” I said; and following Captain Nemo, we went toward the central staircase.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "60",
+   95
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "central",
+  "staircase",
+  "following",
+  "follow"
+ ],
+ "spans": [
+  [
+   0,
+   95
+  ]
+ ],
+ "center": [
+  0,
+  95
+ ],
+ "quote": "“We will follow you,” I said; and following Captain Nemo, we went toward the central staircase.",
+ "contrast": "",
+ "previous": 0.4297400712966919,
+ "link": 716,
+ "similarity": 0.7665,
+ "note": "邻段对照。跨章 716，共词 nemo。",
+ "ask": "结合「central」，行动改变了谁的处境？",
+ "interpretation": "我主动表示跟随尼摩船长，随后确实跟随他走向中央楼梯。此句明示我与同伴的行动选择，与前文“我”对尼摩船长的观察和信任形成因果。动作“following”强调被动跟随，暗示我尚未掌握船内布局。未解决的问题：为何我选择跟随而非询问或探索其他路径？这是否反映我对船长的服从或对未知的恐惧？",
+ "anchor": "“We will follow you,” I said; and following Captain Nemo, we went towa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 139,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": 609,
+ "text": "“I fear that this place is very shocking to you; can I do anything to make you more comfortable?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "23",
+   97
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "shocking",
+  "comfortable",
+  "anything",
+  "make"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "“I fear that this place is very shocking to you; can I do anything to make you more comfortable?”",
+ "contrast": "",
+ "previous": 0.5201399326324463,
+ "link": 506,
+ "similarity": 0.647,
+ "note": "邻段对照。跨章 506，向量相近，未命中共词。",
+ "ask": "结合「shocking」，动机来自自述还是旁观推断？",
+ "interpretation": "说话者担忧对方对当前环境感到不适，主动询问是否能提供帮助，体现其对他人感受的敏感与体贴。短语“can I do anything to”表明其意图是弥补或缓解对方的负面体验，但未说明“shocking”的具体表现，也未明确对方是否真的感到震惊。问题在于：说话者如何判断对方的反应是否真实或严重？",
+ "anchor": "“I fear that this place is very shocking to you; can I do anything to ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 139,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

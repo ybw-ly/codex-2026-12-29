@@ -1,0 +1,62 @@
+{
+ "id": 183,
+ "text": "“Silence!” said the captain. “Up with the helm, reverse the engines.”",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "8",
+   69
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "reverse",
+  "engines",
+  "helm",
+  "silence"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   28
+  ],
+  [
+   28,
+   69
+  ]
+ ],
+ "center": [
+  28,
+  69
+ ],
+ "quote": " “Up with the helm, reverse the engines.”",
+ "contrast": " said the captain.",
+ "previous": 0.5895256996154785,
+ "link": 1012,
+ "similarity": 0.7832,
+ "note": "邻段对照。跨章 1012，向量相近，未命中共词。",
+ "ask": "结合「reverse」，转变之前的必要条件是什么？",
+ "interpretation": "“Up with the helm, reverse the engines”是船长下达的紧急操作指令，明确要求舵手升起舵轮并倒转引擎，以实现船舶转向与减速。该指令与“Silence!”形成语义递进，前者为执行动作，后者为肃静环境的铺垫。但原文未说明为何此时需倒转引擎，亦未交代船舶当前航向或威胁来源，故“倒转引擎”的具体目的仍存疑。",
+ "anchor": "“Up with the helm, reverse the engines.”",
+ "offset": 29,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 128,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "倒转引擎"
+ ]
+}

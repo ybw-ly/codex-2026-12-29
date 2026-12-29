@@ -1,0 +1,49 @@
+{
+ "id": 1094,
+ "text": "I looked at the captain.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "96",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "looked"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "I looked at the captain.",
+ "contrast": "",
+ "previous": 0.46762603521347046,
+ "link": 1517,
+ "similarity": 0.8548,
+ "note": "邻段对照。跨章 1517，向量相近，未命中共词。",
+ "ask": "结合「looked」，观察者看不到什么？",
+ "interpretation": "该句明示“我”将视线转向船长，是视觉动作的直接描述，暗示观察者与被观察者之间存在互动或张力。此动作可能预示后续对话或决策，但未说明观察目的或情绪状态。未解决的问题是：为何此时“我”选择注视船长？是否因紧张、质疑或期待其回应？",
+ "anchor": "I looked at the captain.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 79,
+  "prompt_tokens": 112,
+  "total_tokens": 191,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

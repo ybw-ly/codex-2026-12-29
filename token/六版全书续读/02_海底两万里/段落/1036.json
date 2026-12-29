@@ -1,0 +1,51 @@
+{
+ "id": 1036,
+ "text": "“What discovery?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "38",
+   17
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "discovery"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“What discovery?”",
+ "contrast": "",
+ "previous": 0.5117928981781006,
+ "link": 1461,
+ "similarity": 0.6774,
+ "note": "邻段对照。跨章 1461，向量相近，未命中共词。",
+ "ask": "结合「discovery」，答复改变了先前哪项要求？",
+ "interpretation": "“what discovery?” 是一个疑问句，用于追问某个具体发现的内容，暗示前文提及了某项发现但未详述。该短语与上下文中的信息形成互动，可能指向科学、历史或技术领域中的某个未明确说明的成果。其核心作用是引导对话或文本聚焦于发现本身。但原文未说明该发现为何重要，也未交代提问者身份或语境，因此无法判断其背后动机或后续影响。",
+ "anchor": "“What discovery?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 107,
+  "total_tokens": 206,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "what discovery?"
+ ]
+}

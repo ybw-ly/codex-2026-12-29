@@ -1,0 +1,57 @@
+{
+ "id": 1447,
+ "text": "“What astonishes me is to think that we shall be there the day after tomorrow.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "70",
+   79
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "tomorrow",
+  "astonishes",
+  "think"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "“What astonishes me is to think that we shall be there the day after tomorrow.”",
+ "contrast": "",
+ "previous": 0.4090700149536133,
+ "link": 1266,
+ "similarity": 0.6291,
+ "note": "邻段对照。跨章 1266，共词 tomorrow。",
+ "ask": "结合「tomorrow」，转变之前的必要条件是什么？",
+ "interpretation": "说话者因“我们将在后天抵达”这一设想感到惊讶，暗示该行程极不寻常或出乎意料。此短语强调主观感受，与“后天抵达”形成认知反差，可能因时间紧迫或地点特殊。未说明为何“令人惊讶”，也未交代“我们”身份或目的地性质，故“惊讶”的具体原因尚待厘清。",
+ "anchor": "“What astonishes me is to think that we shall be there the day after t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 133,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们将在后天抵达",
+  "后天抵达",
+  "令人惊讶",
+  "我们",
+  "惊讶"
+ ]
+}

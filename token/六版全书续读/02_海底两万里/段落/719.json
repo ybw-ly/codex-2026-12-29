@@ -1,0 +1,59 @@
+{
+ "id": 719,
+ "text": "THIS CELL WAS, TO speak correctly, the arsenal and wardrobe of the Nautilus. A dozen diving apparatus hung from the partition, waiting our use.",
+ "chapter": "第 15 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c15_r1.html",
+   "3",
+   143
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "arsenal",
+  "wardrobe",
+  "correctly",
+  "cell"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ],
+  [
+   76,
+   143
+  ]
+ ],
+ "center": [
+  0,
+  76
+ ],
+ "quote": "THIS CELL WAS, TO speak correctly, the arsenal and wardrobe of the Nautilus.",
+ "contrast": " A dozen diving apparatus hung from the partition, waiting our use.",
+ "previous": 0.42527803778648376,
+ "link": 1972,
+ "similarity": 0.731,
+ "note": "邻段对照。跨章 1972，共词 apparatus, nautilus。",
+ "ask": "结合「arsenal」，观察者看不到什么？",
+ "interpretation": "该细胞实为“鹦鹉螺号”的装备与服装库，用“arsenal and wardrobe”强调其兼具武器与服饰功能。短语“to speak correctly”表明此为修辞性强调，非字面意思。悬挂的十二套潜水装置印证其“arsenal”属性，暗示功能完备。但未说明为何称“wardrobe”，亦未解释这些服装是否用于特殊任务，此点原文未解。",
+ "anchor": "THIS CELL WAS, TO speak correctly, the arsenal and wardrobe of the Nau",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 146,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "to speak correctly"
+ ]
+}

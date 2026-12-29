@@ -1,0 +1,21 @@
+{
+  "domain": "暗巷 · 图层复合与尺寸变体",
+  "project": "p3ef4219db60c450a",
+  "node": "nfd1e919d2afd4630",
+  "rev": 4,
+  "trial": "解构室 · 暗巷 · 图层复合与尺寸变体",
+  "card": "item:796f20c2a7db90e158086b073022fbd7",
+  "asset": "made:0590409fef5d2185c765b56f7ff810eb",
+  "sha": "abbe7f99b5bee6cc57205ec940f9d7727c74dee5379c3aa1b69843ef97cd49a4",
+  "ops": [
+    [
+      "resize",
+      {
+        "width": 774,
+        "height": 435,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

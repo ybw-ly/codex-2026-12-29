@@ -1,0 +1,91 @@
+{
+ "id": 113,
+ "text": "She died calmly; and her countenance expressed affection even in death. I need not describe the feelings of those whose dearest ties are rent by that most irreparable evil; the void that presents itself to the soul; and the despair that is exhibited on the countenance. It is so long before the mind can persuade itself that she, whom we saw every day, and whose very existence appeared a part of our own, can have departed for ever—that the brightness of a beloved eye can have been extinguished, and the sound of a voice so familiar, and dear to the ear, can be hushed, never more to be heard. These are the reflections of the first days; but when the lapse of time proves the reality of the evil, then the actual bitterness of grief commences. Yet from whom has not that rude hand rent away some dear connection? and why should I describe a sorrow which all have felt, and must feel? The time at length arrives, when grief is rather an indulgence than a necessity; and the smile that plays upon the lips, although it may be deemed a sacrilege, is not banished. My mother was dead, but we had still duties which we ought to perform; we must continue our course with the rest, and learn to think ourselves fortunate, whilst one remains whom the spoiler has not seized.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c03_r1.html",
+   "4",
+   1269
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "rent",
+  "describe",
+  "itself",
+  "evil"
+ ],
+ "spans": [
+  [
+   0,
+   71
+  ],
+  [
+   71,
+   269
+  ],
+  [
+   269,
+   514
+  ],
+  [
+   514,
+   595
+  ],
+  [
+   595,
+   746
+  ],
+  [
+   746,
+   815
+  ],
+  [
+   815,
+   886
+  ],
+  [
+   886,
+   1063
+  ],
+  [
+   1063,
+   1269
+  ]
+ ],
+ "center": [
+  0,
+  71
+ ],
+ "quote": "She died calmly; and her countenance expressed affection even in death.",
+ "contrast": " These are the reflections of the first days; but when the lapse of time proves the reality of the evil, then the actual bitterness of grief commences.",
+ "previous": 0.719135582447052,
+ "link": 288,
+ "similarity": 0.7632,
+ "note": "延续上段，线索「but」。跨章 288，共词 sacrilege, dearest, dead。",
+ "ask": "结合「rent」，转变之前的必要条件是什么？",
+ "interpretation": "她平静离世，面容仍流露爱意，暗示死亡未夺其尊严与温情。此句明示其死状安详，与后文众人悲恸形成对比，凸显“死亡”之不可逆与情感冲击。作者未解释为何她“平静”而他人“绝望”，亦未说明“面容流露爱意”是否为他人观察所得，或其本人意识状态。此短语未解决“平静死亡”与“普遍悲恸”间的情感张力。",
+ "anchor": "She died calmly; and her countenance expressed affection even in death",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 385,
+  "total_tokens": 492,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "死亡",
+  "平静",
+  "绝望",
+  "面容流露爱意",
+  "平静死亡",
+  "普遍悲恸"
+ ]
+}

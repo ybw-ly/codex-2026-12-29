@@ -1,0 +1,60 @@
+{
+ "id": 1169,
+ "text": "“M. Aronnax, will you consent to prescribe for one of my men?” he asked.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "17",
+   72
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "consent",
+  "prescribe",
+  "aronnax",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   62
+  ],
+  [
+   62,
+   72
+  ]
+ ],
+ "center": [
+  3,
+  62
+ ],
+ "quote": " Aronnax, will you consent to prescribe for one of my men?”",
+ "contrast": "“M.",
+ "previous": 0.47479209303855896,
+ "link": 1315,
+ "similarity": 0.8381,
+ "note": "邻段对照。跨章 1315，共词 aronnax。",
+ "ask": "结合「consent」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是尼摩船长对阿龙纳斯提出的请求，意在请他为船员治病。其中“consent”表明尼摩船长尊重阿龙纳斯的医学专业性，而非直接命令。此语暗示船长对阿龙纳斯能力的信任，也体现船上医疗资源的匮乏。但原文未说明该船员病情严重程度，亦未交代阿龙纳斯是否接受，故其最终决定与后续行动仍属未知。",
+ "anchor": "Aronnax, will you consent to prescribe for one of my men?”",
+ "offset": 4,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 137,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": 310,
+ "text": "“Why, Ned, why?”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "58",
+   16
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   16
+  ]
+ ],
+ "center": [
+  0,
+  16
+ ],
+ "quote": "“Why, Ned, why?”",
+ "contrast": "",
+ "previous": 0.2814188003540039,
+ "link": 713,
+ "similarity": 0.7444,
+ "note": "与上段关联较弱，线索「Why」。跨章 713，向量相近，未命中共词。",
+ "ask": "结合「“Why, Ned, why?”」，答复改变了先前哪项要求？",
+ "interpretation": "“Why, Ned, why?” 是一句带有情绪张力的质问，通过重复“why”强调说话者对某事的困惑或不满，同时“Ned”作为称呼暗示对话对象是特定人物，可能关系亲密或存在矛盾。该短语未说明具体事件，但暗示对话中存在未解决的冲突或意外转折。未明确说话者身份或Ned的反应，也未交代触发此问的前因，因此无法判断是责备、惊讶还是无奈。",
+ "anchor": "“Why, Ned, why?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 115,
+  "total_tokens": 223,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

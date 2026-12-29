@@ -1,0 +1,57 @@
+{
+ "id": 1261,
+ "text": "“By the bye, M. Aronnax, you are not afraid of sharks?”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "12",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "afraid",
+  "sharks",
+  "aronnax"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   55
+  ]
+ ],
+ "center": [
+  15,
+  55
+ ],
+ "quote": " Aronnax, you are not afraid of sharks?”",
+ "contrast": "“By the bye, M.",
+ "previous": 0.46222320199012756,
+ "link": 1599,
+ "similarity": 0.7812,
+ "note": "邻段对照。跨章 1599，共词 aronnax。",
+ "ask": "结合「afraid」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语是尼摩船长对阿龙纳斯的直接提问，意在试探其心理状态。提问中“by the bye”暗示非正式插话，但“not afraid of sharks”却带有潜在威胁性，因鲨鱼象征危险。此句明示尼摩的观察与心理操控意图，但未说明阿龙纳斯是否真无惧，亦未解释尼摩为何此刻突然关心其恐惧。原文未解答：尼摩此举是否为测试，或另有隐情？",
+ "anchor": "Aronnax, you are not afraid of sharks?”",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 131,
+  "total_tokens": 239,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "by the bye"
+ ]
+}

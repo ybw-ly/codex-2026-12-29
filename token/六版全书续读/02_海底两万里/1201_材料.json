@@ -1,0 +1,777 @@
+{
+ "format": "reverse-input-2",
+ "cs": [
+  {
+   "title": "02_海底两万里 · 1201",
+   "typ": "书籍",
+   "path": "deep.json",
+   "info": "每段单独请求本机模型，解释为机器初读。原段和定位分开保留。",
+   "rows": [
+    {
+     "t": "第 23 章 · 1201 This precious ma",
+     "e": "Chance had thrown me just by the most precious specimens of this zoöphyte. This coral was more valuable than that found in the Mediterranean, on the coasts of France, Italy, and Barbary. Its tints justified the poetical names of “Flower of Blood” and “Froth of Blood” that trade has given to its most beautiful productions. Coral is sold for £20 per ounce, and in this place the watery beds would make the fortunes of a company of coral-divers. This precious matter, often confounded with other polypi, formed then the inextricable plots called “macciota,” and on which I noticed several beautiful specimens of pink coral.",
+     "loc": "第 23 章 · 1201 · 先定位原文再独立生成",
+     "n": "该短语指出，这种珍贵物质常被误认作其他水螅类生物，且当时以“macciota”形式存在，即混杂难辨的珊瑚丛。此描述强调珊瑚在采集时的辨识困难与商业价值，暗示其经济重要性源于稀缺与混杂状态。未解决的问题：为何“macciota”这种混杂形态在当时未被系统分类或标准化？",
+     "role": "原文",
+     "match": "This precious matter, often confounded with other polypi, formed then ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1202 Real petrified t",
+     "e": "But soon the bushes contract, and the arborizations increase. Real petrified thickets, long joists of fantastic architecture, were disclosed before us. Captain Nemo placed himself under a dark gallery, where by a slight declivity we reached a depth of 100 yards. The light from our lamps produced sometimes magical effects, following the rough outlines of the natural arches, and pendants disposed like lusters, that were tipped with points of fire. Between the coralline shrubs I noticed other polypi not less curious—melites, and irises with articulated ramifications; also some tufts of coral, some green, others red, like seaweed incrusted in their calcareous salts, that naturalists, after long discussion, have definitely classed in the vegetable kingdom. But following the remark of a thinking man, “there is perhaps the real point where life rises obscurely from the sleep of a stone, without detaching itself from the rough point of departure.”",
+     "loc": "第 23 章 · 1202 · 先定位原文再独立生成",
+     "n": "这段文字描述了海底洞穴中突然出现的“真实石化灌木丛”，其形态如长梁般构成奇幻建筑结构。这些结构与后文提到的珊瑚、海葵等生物形成对比，暗示非生命与生命的模糊边界。作者通过“fantastic architecture”强调其视觉奇观，而“real petrified”则强调其物质性与石化状态。但未解释为何这些结构“石化”却仍保留植物形态，也未说明其形成机制是否与生物演化或地质作用相关。",
+     "role": "原文",
+     "match": "Real petrified thickets, long joists of fantastic architecture, were d",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　真实石化灌木丛 / real petrified / 石化"
+    },
+    {
+     "t": "第 23 章 · 1203 At last, after w",
+     "e": "At last, after walking two hours, we had attained a depth of about 300 yards, that is to say, the extreme limit on which coral begins to form. But there was no isolated bush, nor modest brushwood, at the bottom of lofty trees. It was an immense forest of large mineral vegetations, enormous petrified trees, united by garlands of elegant plumarias, sea bindweed, all adorned with clouds and reflections. We passed freely under their high branches, lost in the shade of the waves, while at our feet, tubipores, meandrines, stars, fungi, and caryophyllidæ formed a carpet of flowers sown with dazzling gems. What an indescribable spectacle!",
+     "loc": "第 23 章 · 1203 · 先定位原文再独立生成",
+     "n": "经过两小时跋涉，终于抵达约300码深的海底，此处是珊瑚开始形成的最深极限。这一深度标志着环境从无珊瑚区过渡到珊瑚生长带，为后文“巨大矿物植被”“石化树木”等奇异景观提供了生态前提。作者明示此深度为珊瑚分布下限，但未解释为何此处无珊瑚而出现石化植物，亦未说明这些“矿物植被”是否与珊瑚共生或独立演化，构成未解之谜。",
+     "role": "原文",
+     "match": "At last, after walking two hours, we had attained a depth of about 300",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　巨大矿物植被 / 石化树木 / 矿物植被"
+    },
+    {
+     "t": "第 23 章 · 1204 I and my compani",
+     "e": "Captain Nemo had stopped. I and my companions halted, and turning round, I saw his men were forming a semicircle round their chief. Watching attentively, I observed that four of them carried on their shoulders an object of an oblong shape.",
+     "loc": "第 23 章 · 1204 · 先定位原文再独立生成",
+     "n": "我与同伴停下脚步，转身时看见尼莫船长手下正围成半圆。此动作表明观察者正从静止状态转向主动观察，暗示即将发生重要事件。半圆队形与四人肩扛长形物形成视觉焦点，暗示仪式或搬运行为。但原文未说明为何众人围成半圆，也未解释该物体用途，其与船长权威或当前情境的关联尚不明确。",
+     "role": "原文",
+     "match": "I and my companions halted, and turning round, I saw his men were form",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1205 At the end of th",
+     "e": "We occupied in this place the center of a vast glade surrounded by the lofty foliage of the submarine forest. Our lamps threw over the place a sort of clear twilight that singularly elongated the shadows on the ground. At the end of the glade the darkness increased, and was only relieved by little sparks reflected by the points of coral.",
+     "loc": "第 23 章 · 1205 · 先定位原文再独立生成",
+     "n": "该句描述场景中林间空地尽头光线骤减，黑暗加深，仅靠珊瑚尖端反射的微光稍作点缀。此短语“only relieved”强调黑暗的绝对主导性，暗示光源稀少且微弱，与前文“lamps threw over the place a sort of clear twilight”形成对比，凸显空间纵深带来的视觉压迫感。未解决的问题：为何珊瑚反射的火花仅在“尽头”出现？是否暗示某种结构或生物分布？",
+     "role": "原文",
+     "match": "At the end of the glade the darkness increased, and was only relieved ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　尽头"
+    },
+    {
+     "t": "第 23 章 · 1206 On observing the",
+     "e": "Ned Land and Conseil were near me. We watched, and I thought I was going to witness a strange scene. On observing the ground, I saw that it was raised in certain places by slight excrescences incrusted with limy deposits, and disposed with a regularity that betrayed the hand of man.",
+     "loc": "第 23 章 · 1206 · 先定位原文再独立生成",
+     "n": "我观察地面时发现部分区域隆起，由石灰沉积物构成，排列有序，暗示人为痕迹。此句明确描述视觉发现，与后文“betrayed the hand of man”形成因果：地貌异常→推断人为干预。未解决的问题：为何这些隆起物会形成规则排列？是否为某种工程或自然沉积？原文未解释其功能或目的。",
+     "role": "原文",
+     "match": "On observing the ground, I saw that it was raised in certain places by",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1207 In the midst of ",
+     "e": "In the midst of the glade, on a pedestal of rocks roughly piled up, stood a cross of coral, that extended its long arms that one might have thought were made of petrified blood.",
+     "loc": "第 23 章 · 1207 · 先定位原文再独立生成",
+     "n": "该短语描述了十字架所在的具体位置与基座形态：它位于林间空地中央，立于一堆未经雕琢的乱石堆上，暗示环境粗犷、非人工规整。此设定强化了十字架的荒诞与神秘感，与“珊瑚十字”材质形成视觉反差，暗示其非自然或宗教象征的异化。未解问题：为何石堆如此随意堆砌，是否暗示某种仪式或被遗弃的痕迹？",
+     "role": "原文",
+     "match": "In the midst of the glade, on a pedestal of rocks roughly piled up, st",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　珊瑚十字"
+    },
+    {
+     "t": "第 23 章 · 1208 Upon a sign from",
+     "e": "Upon a sign from Captain Nemo, one of the men advanced; and at some feet from the cross, he began to dig a hole with a pickaxe that he took from his belt. I understood all! This glade was a cemetery, this hole a tomb, this oblong object the body of the man who had died in the night! The captain and his men had come to bury their companion in this general resting-place, at the bottom of this inaccessible ocean!",
+     "loc": "第 23 章 · 1208 · 先定位原文再独立生成",
+     "n": "当尼莫船长示意后，一名手下上前，在十字架附近数英尺处开始用镐挖洞。这一动作直接触发了“我”的认知：此处是墓地，洞是坟墓，长条物是死者遗体。该短语明确展示船长指挥下的仪式性行为，与后续推断形成因果链。但原文未解释为何选择此特定位置，也未说明为何“我”能如此迅速判断死者身份。",
+     "role": "原文",
+     "match": "Upon a sign from Captain Nemo, one of the men advanced; and at some fe",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1209 Captain Nemo, wi",
+     "e": "The grave was being dug slowly; the fish fled on all sides while their retreat was being thus disturbed; I heard the strokes of the pickaxe, which sparkled when it hit upon some flint lost at the bottom of the waters. The hole was soon large and deep enough to receive the body. Then the bearers approached; the body, enveloped in a tissue of white byssus, was lowered into the damp grave. Captain Nemo, with his arms crossed on his breast, and all the friends of he who had loved them, knelt in prayer.",
+     "loc": "第 23 章 · 1209 · 先定位原文再独立生成",
+     "n": "此段描述葬礼场景，Captain Nemo与逝者亲友跪地祈祷，动作庄重。短语“Captain Nemo, with his arms crossed on his breast, and all the friends”明示其与亲友共同参与仪式，暗示情感联结。但原文未说明“friends”具体指谁，亦未解释为何Nemo独以双臂交叉姿势跪拜，其象征意义未被揭示。此细节或为作者刻意留白，引发读者对人物关系与心理状态的猜测。",
+     "role": "原文",
+     "match": "Captain Nemo, with his arms crossed on his breast, and all the friends",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1210 At last the fire",
+     "e": "The grave was then filled in with the rubbish taken from the ground, which formed a slight mound. When this was done, Captain Nemo and his men rose; then, approaching the grave, they knelt again, and all extended their hands in sign of a last adieu. Then the funeral procession returned to the Nautilus, passing under the arches of the forest, in the midst of thickets, along the coral bushes, and still on the ascent. At last the fires on board appeared, and their luminous track guided us to the Nautilus. At one o’clock we had returned.",
+     "loc": "第 23 章 · 1210 · 先定位原文再独立生成",
+     "n": "当众人完成葬礼后返回时，远处的船舰灯火终于显现，其明亮轨迹成为引导路径。这说明Nautilus在森林中仍处于上坡位置，且灯火在黑暗中具有显著指引作用。此句强调视觉引导与环境黑暗的对比，但未说明为何灯火在“最后”才出现，也未解释为何“我们”在返回途中才看到它，暗示观察者位置与船舰距离的动态变化尚未明确。",
+     "role": "原文",
+     "match": "At last the fires on board appeared, and their luminous track guided u",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　最后 / 我们"
+    },
+    {
+     "t": "第 23 章 · 1211 As soon as I had",
+     "e": "As soon as I had changed my clothes, I went up on to the platform, and, a prey to conflicting emotions, I sat down near the binnacle. Captain Nemo joined me. I rose and said to him:",
+     "loc": "第 23 章 · 1211 · 先定位原文再独立生成",
+     "n": "作者描述刚换完衣后立即登上平台，暗示行动迅捷且目的明确，可能为观察或准备后续行动。此句与后文“我坐在罗盘仪旁”形成空间与心理状态的衔接，显示角色在情绪波动中仍保持行动力。未说明为何换衣后立刻登平台，亦未解释“罗盘仪旁”是否具象征意义，此动机尚待原文补充。",
+     "role": "原文",
+     "match": "As soon as I had changed my clothes, I went up on to the platform, and",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我坐在罗盘仪旁 / 罗盘仪旁"
+    },
+    {
+     "t": "第 23 章 · 1212 “So, as I said h",
+     "e": "“So, as I said he would, this man died in the night?”",
+     "loc": "第 23 章 · 1212 · 先定位原文再独立生成",
+     "n": "这句话是对话中对先前预言的确认，暗示说话者早前已预判此人会在夜间死亡，如今结果应验。语气带轻蔑或讽刺，暗示说话者对死亡事件早有预料，可能暗含操控或预知能力。但未说明预言来源或动机，也未解释为何“他”会死在夜间，这仍是未解之谜。",
+     "role": "原文",
+     "match": "“So, as I said he would, this man died in the night?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 23 章 · 1213 “Yes, M.",
+     "e": "“Yes, M. Aronnax.”",
+     "loc": "第 23 章 · 1213 · 先定位原文再独立生成",
+     "n": "“yes, M.”是对话中对称呼“M. Aronnax”的直接回应，表明说话者认同或接受对方观点，同时维持正式称谓。该短语与后文“M. Aronnax”构成完整称呼，暗示对话者身份明确，且语境为正式或权威场合。未说明回应内容，仅确认态度。未解决的问题：为何仅用“yes”而非完整句子？是否隐含情绪或语境转折？",
+     "role": "原文",
+     "match": "“Yes, M.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　yes, M. / yes"
+    },
+    {
+     "t": "第 23 章 · 1214 “And he rests no",
+     "e": "“And he rests now, near his companions, in the coral cemetery?”",
+     "loc": "第 23 章 · 1214 · 先定位原文再独立生成",
+     "n": "该句以疑问语气呈现，暗示角色已逝并安葬于珊瑚墓地，与“同伴”相邻，暗示其死亡与群体相关。短语“coral cemetery”具象化死亡场所，隐含海洋或异域背景。疑问结构表明说话者对现状存疑或确认，但未明确是否属实。未解决的问题：为何选择珊瑚墓地？是否暗示文化或宗教象征？",
+     "role": "原文",
+     "match": "“And he rests now, near his companions, in the coral cemetery?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　同伴"
+    },
+    {
+     "t": "第 23 章 · 1215 We dug the grave",
+     "e": "“Yes, forgotten by all else, but not by us. We dug the grave, and the polypi undertake to seal our dead for eternity.” And burying his face quickly in his hands, he tried in vain to suppress a sob. Then he added: “Our peaceful cemetery is there, some hundred feet below the surface of the waves.”",
+     "loc": "第 23 章 · 1215 · 先定位原文再独立生成",
+     "n": "“我们掘了坟墓，多孔虫将为我们封存亡者于永恒。”此句明示人类主动挖掘坟穴，而多孔虫（polypi）承担封存职责，暗示自然生物参与仪式性埋葬。前后文显示坟墓位于水下百尺，且埋葬者情绪悲恸，说明行为具仪式性与终结性。未解决的问题：多孔虫如何“封存”？其行为是否受控或自发？原文未说明其机制或意图。",
+     "role": "原文",
+     "match": "We dug the grave, and the polypi undertake to seal our dead for eterni",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我们掘了坟墓，多孔虫将为我们封存亡者于永恒。 / 封存"
+    },
+    {
+     "t": "第 23 章 · 1216 “Your dead sleep",
+     "e": "“Your dead sleep quietly, at least, captain, out of the reach of sharks.”",
+     "loc": "第 23 章 · 1216 · 先定位原文再独立生成",
+     "n": "该句以“至少”缓和语气，暗示“你死得平静”是相对而言的安慰，强调“远离鲨鱼”这一具体安全状态。此短语将死亡场景与海洋危险并置，形成反讽式慰藉：死亡虽不可逆，但至少未遭鲨鱼袭击。未解决的问题：为何仅强调“鲨鱼”而非其他海洋威胁？是否暗示鲨鱼象征最大风险？",
+     "role": "原文",
+     "match": "“Your dead sleep quietly, at least, captain, out of the reach of shark",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　至少 / 你死得平静 / 远离鲨鱼 / 鲨鱼"
+    },
+    {
+     "t": "第 23 章 · 1217 “Yes, sir, of sh",
+     "e": "“Yes, sir, of sharks and men,” gravely replied the captain.",
+     "loc": "第 23 章 · 1217 · 先定位原文再独立生成",
+     "n": "这句话是船长对某人提问的正式回应，语气庄重，暗示他即将谈论一个严肃或危险的话题。短语“of sharks and men”表明他将同时涉及鲨鱼与人类，可能指向人与自然的冲突或生存威胁。其“gravely replied”强化了话题的沉重性。但原文未说明他为何如此回答，也未解释“sharks and men”具体指代什么情境，这使读者无法判断其背后的真实意图或语境。",
+     "role": "原文",
+     "match": "“Yes, sir, of sharks and men,” gravely replied the captain.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1220 Thus, in the mid",
+     "e": "WE NOW COME TO the second part of our journey under the sea. The first ended with the moving scene in the coral cemetery, which left such a deep impression on my mind. Thus, in the midst of this great sea, Captain Nemo’s life was passing even to his grave, which he had prepared in one of its deepest abysses. There, not one of the ocean’s monsters could trouble the last sleep of the crew of the Nautilus, of those friends riveted to each other in death as in life. “Nor any man either,” had added the captain. Still the same fierce, implacable defiance toward human society!",
+     "loc": "第 24 章 · 1220 · 先定位原文再独立生成",
+     "n": "“Thus, in the midst of this great sea, Captain Nemo’s life was passing” 描述了尼莫船长在深海中走向生命终点的场景，呼应前文珊瑚墓地的悲壮氛围。此句强调其生命在自然浩瀚中终结，与“他已在深渊中为自己准备坟墓”形成空间与时间上的统一。明示其孤独与决绝，但未解释为何选择此地，亦未说明“生命流逝”是否包含主动或被动意味，是作者未解的细节。",
+     "role": "原文",
+     "match": "Thus, in the midst of this great sea, Captain Nemo’s life was passing ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他已在深渊中为自己准备坟墓 / 生命流逝"
+    },
+    {
+     "t": "第 24 章 · 1221 I could no longe",
+     "e": "I could no longer content myself with the hypothesis which satisfied Conseil.",
+     "loc": "第 24 章 · 1221 · 先定位原文再独立生成",
+     "n": "作者无法再接受那个让康塞尔满意的假设，表明其认知已发生转变。该短语强调作者主观立场的升级，暗示新证据或思考挑战了旧有解释。与“satisfied Conseil”形成对比，凸显作者与康塞尔认知差异。未解决的问题：作者为何突然质疑原假设？是否有外部触发因素？",
+     "role": "原文",
+     "match": "I could no longer content myself with the hypothesis which satisfied C",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1222 That worthy fell",
+     "e": "That worthy fellow persisted in seeing in the commander of the Nautilus one of those unknown savants who return mankind contempt for indifference. For him, he was a misunderstood genius, who, tired of earth’s deceptions, had taken refuge in this inaccessible medium, where he might follow his instincts freely. To my mind, this hypothesis explained but one side of Captain Nemo’s character.",
+     "loc": "第 24 章 · 1222 · 先定位原文再独立生成",
+     "n": "该句描述一位特定人物持续将“鹦鹉螺号”指挥官视为被世人误解的天才，认为他因厌倦陆地社会而遁入深海。此观点仅解释了指挥官性格中“理想主义与孤独”的一面，未触及其行动动机或社会背景。原文未说明这位“值得尊敬的人”是否曾与指挥官接触，也未解释他为何如此执着于这一认知。",
+     "role": "原文",
+     "match": "That worthy fellow persisted in seeing in the commander of the Nautilu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　鹦鹉螺号 / 理想主义与孤独 / 值得尊敬的人"
+    },
+    {
+     "t": "第 24 章 · 1223 Indeed, the myst",
+     "e": "Indeed, the mystery of that last night, during which we had been chained in prison, the sleep, and the precaution so violently taken by the captain of snatching from my eyes the glass I had raised to sweep the horizon, the mortal wound of the man, due to an unaccountable shock of the Nautilus, all put me on a new track. No; Captain Nemo was not satisfied with shunning man. His formidable apparatus not only suited his instinct of freedom, but, perhaps, also the design of some terrible retaliation.",
+     "loc": "第 24 章 · 1223 · 先定位原文再独立生成",
+     "n": "该段落以“Indeed”开篇，强调前文所述事件的关联性，明确指出“那最后夜晚”是关键转折点，当时“我们被锁在监狱中”，这一处境与后续“睡眠”“船长夺走望远镜”“致命伤”等异常事件形成因果链条。这些细节共同促使“我”重新思考船长动机，暗示其行为非偶然，而是蓄意设计。但原文未解释“锁链”如何具体影响“我”的判断，也未说明“睡眠”与“船长夺镜”之间是否存在生理或心理关联。",
+     "role": "原文",
+     "match": "Indeed, the mystery of that last night, during which we had been chain",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　那最后夜晚 / 我们被锁在监狱中 / 睡眠 / 船长夺走望远镜 / 致命伤 / 锁链 / 睡眠 / 船长夺镜"
+    },
+    {
+     "t": "第 24 章 · 1224 At this moment n",
+     "e": "At this moment nothing is clear to me; I catch but a glimpse of light amid all the darkness, and I must confine myself to writing as events shall dictate.",
+     "loc": "第 24 章 · 1224 · 先定位原文再独立生成",
+     "n": "此刻我一无所知，仅在黑暗中瞥见一线微光，表明作者处于认知模糊、信息不足的状态，但尚存微弱希望。此短语与后文“必须依事件发展写作”形成因果：因不明朗，故只能被动记录。未解问题：为何作者不主动寻求澄清？是否暗示其无力或选择沉默？",
+     "role": "原文",
+     "match": "At this moment nothing is clear to me; I catch but a glimpse of light ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　必须依事件发展写作"
+    },
+    {
+     "t": "第 24 章 · 1225 That day, the 24",
+     "e": "That day, the 24th of January, 1868, at noon, the second officer came to take the altitude of the sun. I mounted the platform, lit a cigar, and watched the operation. It seemed to me that the man did not understand French; for several times I made remarks in a loud voice, which must have drawn from him some involuntary sign of attention, if he had understood them; but he remained undisturbed and dumb.",
+     "loc": "第 24 章 · 1225 · 先定位原文再独立生成",
+     "n": "该句明示了具体时间、地点与事件：1868年1月24日中午，二副执行太阳高度测量任务。作者登台观测，暗示其在场参与或监督。短语“at noon”与“太阳高度测量”直接关联，因正午太阳高度最易计算。二副“came”表明其主动执行任务，但后续描述其“不懂法语”与“无反应”，暗示沟通障碍。未解决的问题：为何二副在正午执行测量却无人协助？作者是否因语言不通而无法有效配合？",
+     "role": "原文",
+     "match": "That day, the 24th of January, 1868, at noon, the second officer came ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　太阳高度测量 / 不懂法语 / 无反应"
+    },
+    {
+     "t": "第 24 章 · 1226 As he was taking",
+     "e": "As he was taking observations with the sextant, one of the sailors of the Nautilus (the strong man who had accompanied us on our first submarine excursion to the island of Crespo) came to clean the glasses of the lantern. I examined the fittings of the apparatus, the strength of which was increased a hundredfold by lenticular rings, placed similar to those in a lighthouse, and which projected their brilliance in a horizontal plane. The electric lamp was combined in such a way as to give its most powerful light. Indeed it was produced in vacuo, which insured both its steadiness and its intensity. This vacuum economized the graphite points, between which the luminous arc was developed—an important point of economy for Captain Nemo, who could not easily have replaced them, and under these conditions their waste was imperceptible. When the Nautilus was ready to continue its submarine journey, I went down to the saloon. The panels were closed and the course marked direct west.",
+     "loc": "第 24 章 · 1226 · 先定位原文再独立生成",
+     "n": "当他在用六分仪观测时，一名水手（此前陪同我们首次潜入克雷斯波岛的壮汉）前来擦拭灯罩。此细节暗示观测与照明设备并行运作，水手的介入表明灯组维护需在观测期间同步进行。该水手身份被明确提及，但其行为未影响观测本身，说明任务可并行。未说明为何此时需清洁灯罩，或是否与灯组真空特性相关。",
+     "role": "原文",
+     "match": "As he was taking observations with the sextant, one of the sailors of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1227 We were furrowin",
+     "e": "We were furrowing the waters of the Indian Ocean, a vast liquid plain with a surface of 1,200,000,000 acres, and whose waters are so clear and transparent that anyone leaning over them would turn giddy. The Nautilus usually floated between fifty and a hundred fathoms deep. We went on so for some days. To anyone but myself, who had a great love for the sea, the hours would have seemed long and monotonous; but the daily walks on the platform, when I steeped myself in the reviving air of the ocean, the sight of the rich waters through the windows of the saloon, the books in the library, the compiling of my memoirs, took up all my time, and left me not a moment of ennui or weariness.",
+     "loc": "第 24 章 · 1227 · 先定位原文再独立生成",
+     "n": "“furrowing the waters” 是一个比喻，指潜艇在海面下航行时如犁田般划开海水，暗示其持续、稳定、有节奏的移动。短语中“vast liquid plain”强调印度洋的辽阔与平坦，与“furrowing”形成视觉对比：犁地是土地上的动作，而此处是水下，突显航行的深度与广度。明示的是航行状态与海域特征，但未说明为何用“furrowing”而非“slicing”或“plowing”，其隐喻选择未被解释。",
+     "role": "原文",
+     "match": "We were furrowing the waters of the Indian Ocean, a vast liquid plain ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　slicing / plowing"
+    },
+    {
+     "t": "第 24 章 · 1228 For some days we",
+     "e": "For some days we saw a great number of aquatic birds, sea-mews or gulls. Some were cleverly killed, and, prepared in a certain way, made very acceptable water game. Among large-winged birds, carried a long distance from all lands, and resting upon the waves from the fatigue of their flight, I saw some magnificent albatrosses, uttering discordant cries like the braying of an ass, and birds belonging to the family of the longipennates. The family of the totipalmates was represented by the sea-swallows, which caught the fish from the surface, and by numerous phaetons, or lepturi; among others, the phaeton with red lines, as large as a pigeon, whose white plumage, tinted with pink, shows off to advantage the blackness of its wings.",
+     "loc": "第 24 章 · 1228 · 先定位原文再独立生成",
+     "n": "在数日里，观察到大量水鸟，如海鸥。此句为段落起始，确立观察场景与时间跨度，暗示后续描述皆基于此持续性观察。其后列举的鸟类（如信天翁、海燕等）皆属“水鸟”范畴，与“sea-mews or gull”形成分类呼应。未明确说明观察者身份或地点，亦未解释为何“great number”具特殊意义，此为原文未解答之细节。",
+     "role": "原文",
+     "match": "For some days we saw a great number of aquatic birds, sea-mews or gull",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　水鸟"
+    },
+    {
+     "t": "第 24 章 · 1229 As to the fish, ",
+     "e": "As to the fish, they always provoked our admiration when we surprised the secrets of their aquatic life through the open panels. I saw many kinds which I never before had a chance of observing.",
+     "loc": "第 24 章 · 1229 · 先定位原文再独立生成",
+     "n": "当作者通过打开舱板窥见鱼类的水下生活时，鱼总是引发他们的赞叹。这表明观察行为与情感反应直接关联，而“surprised”暗示发现过程具有偶然性与新奇性。鱼的种类之多与作者此前未见形成对比，强化了“惊喜”的效果。但原文未说明为何鱼的习性或形态会如此令人惊叹，也未解释“open panels”是否为刻意设计的观察装置。",
+     "role": "原文",
+     "match": "As to the fish, they always provoked our admiration when we surprised ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　惊喜"
+    },
+    {
+     "t": "第 24 章 · 1230 their bony shell",
+     "e": "I shall notice chiefly ostracions peculiar to the Red Sea, the Indian Ocean, and that part which washes the coast of tropical America. These fishes, like the tortoise, the armadillo, the sea hedgehog, and the crustacea, are protected by a breastplate which is neither chalky nor stony, but real bone. In some it takes the form of a solid triangle, in others of a solid quadrangle. Among the triangular I saw some an inch and a half in length, with wholesome flesh and a delicious flavor; they are brown at the tail and yellow at the fins, and I recommend their introduction into fresh water, to which a certain number of sea-fish easily accustom themselves. I would also mention quadrangular ostracions, having on the back four large tubercles; some dotted over with white spots on the lower part of the body, and which may be tamed like birds; trigons provided with spikes formed by the lengthening of their bony shell, and which from their strange gruntings are called “sea-pigs”; also dromedaries with large humps in the shape of a cone, whose flesh is very tough and leathery.",
+     "loc": "第 24 章 · 1230 · 先定位原文再独立生成",
+     "n": "这些鱼类的骨质外壳因形态与发声特征而得名“海猪”，其外壳因骨质延长形成尖刺，发声怪异。名称“海猪”源于其声音而非外形，暗示命名依据非视觉特征。原文未解释为何“gruntings”与“海猪”关联，亦未说明是否所有此类鱼皆具此声，或是否仅特定个体如此。",
+     "role": "原文",
+     "match": "their bony shell, and which from their strange gruntings are called “s",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　海猪 / 海猪 / 海猪"
+    },
+    {
+     "t": "第 24 章 · 1231 “Certain fish of",
+     "e": "I now borrow from the daily notes of Master Conseil. “Certain fish of the genus petrodon peculiar to those seas, with red backs and white chests, which are distinguished by three rows of longitudinal filaments, and some electrical, seven inches long, decked in the liveliest colors. Then, as specimens of other kinds, some ovoides, resembling an egg of a dark brown color, marked with white bands and without tails; diodons, real sea porcupines, furnished with spikes, and capable of swelling in such a way as to look like cushions bristling with darts; hippocampi, common to every ocean; some pegasi with lengthened snouts, which their pectoral fins, being much elongated and formed in the shape of wings, allow, if not to fly, at least to shoot into the air; pigeon spatulæ, with tails covered with many rings of shell; macrognathi with long jaws, an excellent fish, nine inches long, and bright with most agreeable colors; pale-colored calliomores, with rugged heads; and plenty of chætodons, with long and tubular muzzles, which kill insects by shooting them, as from an air-gun, with a single drop of water. These we may call the fly-catchers of the seas.",
+     "loc": "第 24 章 · 1231 · 先定位原文再独立生成",
+     "n": "该段落明示“petrodon”属鱼类为特定海域特有，具红背白胸及三排纵向丝状物，部分带电。此描述与其他物种（如卵形、刺猬状、海马等）并列，构成对海洋生物多样性的列举。短语“peculiar to those seas”暗示其分布局限性，但未说明为何仅限此海域，亦未解释其电性功能用途。原文未解决该物种生态位或电性演化机制。",
+     "role": "原文",
+     "match": "“Certain fish of the genus petrodon peculiar to those seas, with red b",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1232 “In the eighty-n",
+     "e": "“In the eighty-ninth genus of fishes, classed by Lacépède, belonging to the second lower class of bony, characterized by opercules and bronchial membranes, I remarked the scorpæna, the head of which is furnished with spikes, and which has but one dorsal fin; these creatures are covered or not, with little shells, according to the sub-class to which they belong. The second sub-class gives us specimens of didactyles fourteen or fifteen inches in length, with yellow rays, and heads of a most fantastic appearance. As to the first sub-class, it gives several specimens of that singular-looking fish appropriately called a ‘sea-frog,’ with large head, sometimes swollen with protuberances, bristling with spikes, and covered with tubercles; it has irregular and hideous horns; its body and tail are covered with callosities; its sting makes a dangerous wound; it is both repugnant and horrible to look at.”",
+     "loc": "第 24 章 · 1232 · 先定位原文再独立生成",
+     "n": "该段落开篇即明确指出，作者在拉克佩德分类体系中第八十九属鱼类的观察基础上展开描述。此短语确立了论述的分类学框架与学术语境，为后文“scorpæna”等物种的形态特征提供归属依据。作者未质疑该分类，亦未补充其科学性，属明示事实。但未说明为何选择此特定属进行详述，亦未解释其在分类学中的独特性或研究价值，此为原文未解决之问题。",
+     "role": "原文",
+     "match": "“In the eighty-ninth genus of fishes, classed by Lacépède, belonging t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1233 From the 21st to",
+     "e": "From the 21st to the 23d of January, the Nautilus went at the rate of two hundred and fifty leagues in twenty-four hours, being five hundred and forty miles, or twenty-two miles an hour. If we recognized so many different varieties of fish, it was because, attracted by the electric light, they tried to follow us, the greater part, however, were soon distanced by our speed, though some kept their place in the waters of the Nautilus for a time. The morning of the 24th, in 12° 5’ south latitude, and 94° 33’ longitude, we observed Keeling Island, a madrepore formation, planted with magnificent cocoas, and which had been visited by Mr. Darwin and Captain Fitzroy. The Nautilus skirted the shores of this desert island for a little distance. Its nets brought up numerous specimens of polypi, and curious shells of molluska. Some precious productions of the species of delphinulae enriched the treasures of Captain Nemo, to which I added an astræ punctifera, a kind of parasite polypus often found fixed to a shell. Soon Keeling Island disappeared from the horizon, and our course was directed to the northwest in the direction of the Indian Peninsula.",
+     "loc": "第 24 章 · 1233 · 先定位原文再独立生成",
+     "n": "从1月21日至23日，鹦鹉螺号以每小时22英里的速度航行，相当于24小时内行进540英里。这一速度使大量鱼类因被电光吸引而靠近，但多数被其高速甩开。该数据凸显潜艇性能之强，也解释为何能捕获大量海洋生物。然而，原文未说明此速度是否为持续状态，亦未提及燃料或动力系统如何支撑如此高速。",
+     "role": "原文",
+     "match": "From the 21st to the 23d of January, the Nautilus went at the rate of ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1234 From Keeling Isl",
+     "e": "From Keeling Island our course was slower and more variable, often taking us into great depths. Several times they made use of the inclined planes, which certain internal levers placed obliquely to the water-line. In that way we went about two miles, but without ever obtaining the greatest depths of the Indian Sea, which soundings of seven thousand fathoms have never reached. As to the temperature of the lower strata, the thermometer invariably indicated 4° above zero. I only observed that, in the upper regions, the water was always colder in the high levels than at the surface of the sea.",
+     "loc": "第 24 章 · 1234 · 先定位原文再独立生成",
+     "n": "从基林岛出发后航程变缓且路径多变，常深入海底。团队多次使用斜坡装置，借助内部斜置杠杆推动船体下潜，行进约两英里，但未触及印度洋最深处（七千英寻未达）。温度方面，底层恒定四度，上层高处水温低于表层。未解决的问题：为何斜坡装置无法突破七千英寻？是否因设备限制或洋流影响？",
+     "role": "原文",
+     "match": "From Keeling Island our course was slower and more variable, often tak",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1235 On the 25th of J",
+     "e": "On the 25th of January, the ocean was entirely deserted; the Nautilus passed the day on the surface, beating the waves with its powerful screw, and making them rebound to a great height. Who under such circumstances would not have taken it for a gigantic cetacean? Three parts of this day I spent on the platform. I watched the sea. Nothing on the horizon, till about four o’clock a steamer running west on our counter. Her masts were visible for an instant, but she could not see the Nautilus, being too low in the water. I fancied this steamboat belonged to the P. O. Company, which runs from Ceylon to Sydney, touching at King George’s Point and Melbourne.",
+     "loc": "第 24 章 · 1235 · 先定位原文再独立生成",
+     "n": "一月二十五日，海洋空无一物，鹦鹉螺号浮于水面，螺旋桨强力搅动波浪，浪花高高弹起，宛如巨型鲸鱼。作者在甲板上观察海面，直至四点才瞥见一艘西行的蒸汽船，因船体低矮未被发现。该船可能属横跨锡兰至悉尼的邮船公司，但其航线与航向未被证实。原文未说明为何该船未察觉鹦鹉螺号，也未解释为何作者能判断其所属公司。",
+     "role": "原文",
+     "match": "On the 25th of January, the ocean was entirely deserted; the Nautilus ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1236 At five o’clock ",
+     "e": "At five o’clock in the evening, before that fleeting twilight which binds night to day in tropical zones, Conseil and I were astonished by a curious spectacle.",
+     "loc": "第 24 章 · 1236 · 先定位原文再独立生成",
+     "n": "傍晚五点，热带地区日暮短暂之际，康塞尔与我目睹奇景。短语“at five o’clock in the evening, before that fleeting twilight”点明时间与地理特征，强调“fleeting twilight”是热带日落的典型现象，暗示视觉奇观恰逢天色未完全暗沉。此设定为后续观察提供自然背景，但未解释为何该时段最易出现奇观，亦未说明“fleeting”如何影响观测条件。",
+     "role": "原文",
+     "match": "At five o’clock in the evening, before that fleeting twilight which bi",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　at five o"
+    },
+    {
+     "t": "第 24 章 · 1237 It was a shoal o",
+     "e": "It was a shoal of argonauts traveling along on the surface of the ocean. We could count several hundreds. They belonged to the tubercle kind which are peculiar to the Indian seas.",
+     "loc": "第 24 章 · 1237 · 先定位原文再独立生成",
+     "n": "该句明示一群“argonauts”（乌贼类生物）正于海面游动，数量达数百只，属“tubercle kind”（具疣状特征的种类），特有于印度洋海域。短语“traveling along on the surface”强调其浮游于表层的动态行为，与后文“belonged to...Indian seas”形成地理与生态关联。未解问题：为何该物种仅分布于印度洋？是否因洋流或温度限制？",
+     "role": "原文",
+     "match": "It was a shoal of argonauts traveling along on the surface of the ocea",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　belonged to...Indian seas"
+    },
+    {
+     "t": "第 24 章 · 1238 These graceful m",
+     "e": "These graceful mollusks moved backward by means of their locomotive tube, through which they propelled the water already drawn in. Of their eight tentacles, six were elongated, and stretched out floating on the water, while the other two, rolled up flat, were spread to the wind like a light sail. I saw their spiral-shaped and fluted shells, which Cuvier justly compares to an elegant skiff. A boat indeed! It bears the creature which secretes it without its adhering to it.",
+     "loc": "第 24 章 · 1238 · 先定位原文再独立生成",
+     "n": "这些优雅的软体动物通过其“运动管”向后移动，该管排出已吸入的水以产生推进力。此机制直接关联其“向后移动”的行为，而“运动管”是实现该动作的关键器官。作者未解释为何该管仅用于排出水而非吸入，亦未说明其结构如何防止水流反向冲击身体。此为原文未解决的具体问题。",
+     "role": "原文",
+     "match": "These graceful mollusks moved backward by means of their locomotive tu",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　运动管 / 向后移动 / 运动管"
+    },
+    {
+     "t": "第 24 章 · 1239 Then I know not ",
+     "e": "For nearly an hour the Nautilus floated in the midst of this shoal of mollusks. Then I know not what sudden fright they took; but as if at a signal every sail was furled, the arms folded, the body drawn in, the shells turned over, changing their center of gravity, and the whole fleet disappeared under the waves. Never did the ships of a squadron maneuver with more unity.",
+     "loc": "第 24 章 · 1239 · 先定位原文再独立生成",
+     "n": "这段描述了章鱼群在毫无预警的情况下集体缩回触手、翻转外壳并潜入水中，动作高度同步，如同受令。作者用“as if at a signal”强调其协调性，暗示存在某种触发机制，但未说明是什么引发反应。明示的是动作统一与突然性，猜测的是触发原因。未解决的问题是：这种集体行为是否由外部刺激或内部机制驱动？",
+     "role": "原文",
+     "match": "Then I know not what sudden fright they took; but as if at a signal ev",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1240 At that moment n",
+     "e": "At that moment night fell suddenly, and the reeds, scarcely raised by the breeze, lay peaceably under the sides of the Nautilus.",
+     "loc": "第 24 章 · 1240 · 先定位原文再独立生成",
+     "n": "此刻夜色骤然降临，芦苇几乎未受风动，静卧于鹦鹉螺号船侧。此句以“突然降临”强调时间转折之迅疾，“scarcely raised by”暗示风力微弱，芦苇未被扰动，衬出环境之宁静。此描写强化了场景的静谧与自然与船体的和谐共处。未解问题：为何夜色“突然”降临，是否与船行速度或地理环境有关？",
+     "role": "原文",
+     "match": "At that moment night fell suddenly, and the reeds, scarcely raised by ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　突然降临 / 突然"
+    },
+    {
+     "t": "第 24 章 · 1241 The next day, 26",
+     "e": "The next day, 26th of January, we cut the equator at the eighty-second meridian, and entered the northern hemisphere. During the day, a formidable troop of sharks accompanied us, terrible creatures, which multiply in these seas, and make them very dangerous. They were “cestracio philippi” sharks, with brown backs and whitish bellies, armed with eleven rows of teeth—eyed sharks—their throat being marked with a large black spot surrounded with white like an eye. There were also some Isabella sharks, with rounded snouts marked with dark spots. These powerful creatures often hurled themselves at the windows of the saloon with such violence as to make us feel very insecure. At such times Ned Land was no longer master of himself. He wanted to go to the surface and harpoon the monsters, particularly certain smooth-hound sharks, whose mouth is studded with teeth like a mosaic; and large tiger-sharks nearly six yards long, the last-named of which seemed to excite him more particularly. But the Nautilus, accelerating her speed, easily left the most rapid of them behind.",
+     "loc": "第 24 章 · 1241 · 先定位原文再独立生成",
+     "n": "该句明示了时间与地理坐标：1月26日，船队穿越赤道，经度为西经82度，正式进入北半球。此坐标点是地理分界线，具有象征意义，标志着从南半球到北半球的过渡。后文鲨鱼群的出现与海域危险性直接关联，暗示赤道附近海域生态变化。但原文未解释为何该经度选择具有特殊意义，也未说明穿越赤道时是否伴随其他自然现象或船员心理变化。",
+     "role": "原文",
+     "match": "The next day, 26th of January, we cut the equator at the eighty-second",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 24 章 · 1242 The 27th of Janu",
+     "e": "The 27th of January, at the entrance of the vast Bay of Bengal, we met repeatedly a forbidding spectacle—dead bodies floating on the surface of the water. They were the dead of the Indian villages, carried by the Ganges to the level of the sea, and which the vultures, the only undertakers of the country, had not been able to devour. But the sharks did not fail to help them at their funereal work.",
+     "loc": "第 24 章 · 1242 · 先定位原文再独立生成",
+     "n": "一月二十七日，我们抵达孟加拉湾入口处时，便频繁目睹浮尸景象。此句为事件起点，明确时间与地点，引出后文所见死尸与自然处理机制。它与“vultures had not been able to devour”形成对比，暗示环境或生态因素导致尸体未被传统方式处理。未解决的问题：为何鲨鱼在秃鹫失效时“帮助”处理尸体？是否因秃鹫无法接触水面？",
+     "role": "原文",
+     "match": "The 27th of January, at the entrance of the vast Bay of Bengal, we met",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　vultures had not been able to devour / 帮助"
+    },
+    {
+     "t": "第 24 章 · 1243 About seven o’cl",
+     "e": "About seven o’clock in the evening, the Nautilus, half immersed, was sailing in a sea of milk. At first sight the ocean seemed lactified. Was it the effect of the lunar rays? No; for the moon, scarcely two days old, was still lying hidden under the horizon in the rays of the sun. The whole sky, though lit by the sidereal rays, seemed black by contrast with the whiteness of the waters.",
+     "loc": "第 24 章 · 1243 · 先定位原文再独立生成",
+     "n": "约七点时，鹦鹉螺号半浸于海面，正航行于乳白色海域。此句明示时间、船体状态与环境特征，暗示其潜行或浮潜状态。半浸说明船体未完全沉没，可能为航行中调整姿态。乳海景象与月光无关，因月龄尚小且未出地平线，故排除自然光影响。此细节为后文“星辉映白水”埋下视觉对比伏笔。未解问题：为何此时海水呈现乳白？是否与船体结构或海水成分有关？",
+     "role": "原文",
+     "match": "About seven o’clock in the evening, the Nautilus, half immersed, was s",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　星辉映白水"
+    },
+    {
+     "t": "第 24 章 · 1244 Conseil could no",
+     "e": "Conseil could not believe his eyes, and questioned me as to the cause of this strange phenomenon. Happily I was able to answer him.",
+     "loc": "第 24 章 · 1244 · 先定位原文再独立生成",
+     "n": "Conseil因眼前景象震惊，立即质询作者原因，显示其对异常现象的强烈反应。此句为明示动作，体现角色间互动与事件突发性。其“questioned me as to the cause”暗示作者需即时解释，但未说明Conseil具体所见为何，亦未交代作者如何“happily”应对，故原文未解其震惊根源与作者自信依据。",
+     "role": "原文",
+     "match": "Conseil could not believe his eyes, and questioned me as to the cause ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　happily"
+    },
+    {
+     "t": "第 24 章 · 1245 “It is called a ",
+     "e": "“It is called a milk sea,” I explained; “a large extent of white wavelets often to be seen on the coasts of Amboyna, and in these parts of the sea.”",
+     "loc": "第 24 章 · 1245 · 先定位原文再独立生成",
+     "n": "“它被称为牛奶海”，我解释道，指沿海地区常现大片白色浪花。此短语明示作者正描述一种视觉现象，其“牛奶海”之名源于浪花泛白如乳。该现象与“Amboyna”及“这些海域”地理关联，暗示特定海区的物理特性。未解问题：为何仅此海域称“牛奶海”，其他相似区域未被如此命名？",
+     "role": "原文",
+     "match": "“It is called a milk sea,” I explained; “a large extent of white wavel",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　它被称为牛奶海 / 牛奶海 / 这些海域 / 牛奶海"
+    },
+    {
+     "t": "第 24 章 · 1246 “But, sir,” said",
+     "e": "“But, sir,” said Conseil, “can you tell me what causes such an effect, for I suppose the water is not really turned into milk?”",
+     "loc": "第 24 章 · 1246 · 先定位原文再独立生成",
+     "n": "Conseil以礼貌但质疑的口吻向对方提问，明确表达他对眼前“水变奶”现象的怀疑，暗示该现象并非真实物理变化。此句结构以“but”转折，表明他虽尊重对方，却坚持理性探究。其提问聚焦于“原因”，隐含对科学解释的期待。未解决的问题是：他为何未直接质疑“水变奶”的真实性，而先问“原因”？这是否暗示他默认现象存在，仅需解释机制？",
+     "role": "原文",
+     "match": "“But, sir,” said Conseil, “can you tell me what causes such an effect,",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　水变奶 / but / 原因 / 水变奶 / 原因"
+    },
+    {
+     "t": "第 24 章 · 1247 “No, my boy; and",
+     "e": "“No, my boy; and the whiteness which surprises you is caused only by the presence of myriads of infusoria, a sort of luminous little worm, gelatinous and without color, of the thickness of a hair, and whose length is not more than the seven-one-thousandths of an inch. These insects adhere to one another sometimes for several leagues.”",
+     "loc": "第 24 章 · 1247 · 先定位原文再独立生成",
+     "n": "“不，孩子；你感到惊讶的白色，仅由无数原生动物造成。”这句话直接解释了视觉现象的成因——白色并非物质本身的颜色，而是微小生物（原生动物）大量聚集反射光线所致。这些生物无色透明、体小如发丝、长度极短，其群聚状态导致视觉上的白色。原文未解释为何这些生物会如此密集分布，也未说明“几英里”距离内如何维持附着状态，属于未解决的细节。",
+     "role": "原文",
+     "match": "“No, my boy; and the whiteness which surprises you is caused only by t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不，孩子；你感到惊讶的白色，仅由无数原生动物造成。 / 几英里"
+    },
+    {
+     "t": "第 24 章 · 1248 “Several leagues",
+     "e": "“Several leagues!” exclaimed Conseil.",
+     "loc": "第 24 章 · 1248 · 先定位原文再独立生成",
+     "n": "“Several leagues!”是康塞尔的惊呼，表明他意识到某个距离或范围远超预期，暗示事件突发且具有冲击性。此短语与前文未明确的“航行”或“探索”情境相关，可能指代船只行进、生物迁徙或危险逼近。原文未说明“几海里”具体指什么，也未解释为何如此震惊，属于明示距离但未明示原因。",
+     "role": "原文",
+     "match": "“Several leagues!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　航行 / 探索 / 几海里"
+    },
+    {
+     "t": "第 24 章 · 1249 You will not be ",
+     "e": "“Yes, my boy; and you need not try to compute the number of these infusoria. You will not be able; for, if I am not mistaken, ships have floated on these milk seas for more than forty miles.”",
+     "loc": "第 24 章 · 1249 · 先定位原文再独立生成",
+     "n": "该句强调“你无法计算这些原生动物的数量”，理由是“若我没记错，船只曾漂浮在这些乳海之上超过四十英里”。此处“你无法计算”与“船只漂浮四十英里”构成因果：因水域规模巨大，故数量无法估算。后者为明示事实，前者为推论。未解决的问题：为何船只漂浮四十英里能证明原生动物数量无法计算？此逻辑链条尚缺明确关联。",
+     "role": "原文",
+     "match": "You will not be able; for, if I am not mistaken, ships have floated on",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　你无法计算这些原生动物的数量 / 若我没记错，船只曾漂浮在这些乳海之上超过四十英里 / 你无法计算 / 船只漂浮四十英里"
+    },
+    {
+     "t": "第 24 章 · 1250 Toward midnight ",
+     "e": "Toward midnight the sea suddenly resumed its usual color; but behind us, even to the limits of the horizon, the sky reflected the whitened waves, and for a long time seemed impregnated with the vague glimmerings of an aurora borealis.",
+     "loc": "第 24 章 · 1250 · 先定位原文再独立生成",
+     "n": "午夜前海面突然恢复原色，但身后至地平线处，天空映着浪花的白光，仿佛被极光般朦胧光辉浸染。此处“behind us”与“to the limits of the horizon”构成空间对比，强调视觉焦点从海面转向天空，暗示观察者移动或视角变化。未解问题：为何仅“身后”天空呈现此现象？是否因光源方向或观察角度所致？",
+     "role": "原文",
+     "match": "Toward midnight the sea suddenly resumed its usual color; but behind u",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　身后"
+    },
+    {
+     "t": "第 25 章 · 1253 ON THE 28TH OF F",
+     "e": "ON THE 28TH OF February, when at noon the Nautilus came to the surface of the sea, in 9° 4’ north latitude, there was land in sight about eight miles to westward. The first thing I noticed was a range of mountains about two thousand feet high, the shapes of which were most capricious. On taking the bearings, I knew that we were nearing the island of Ceylon, the pearl which hangs from the lobe of the Indian Peninsula.",
+     "loc": "第 25 章 · 1253 · 先定位原文再独立生成",
+     "n": "二月二十八日中午，鹦鹉螺号浮出海面，此时位于北纬九度四分，西八海里处可见陆地。此句明示时间、事件与位置，为后续观察山峦与确认接近锡兰岛提供时空锚点。浮出海面暗示此前潜行，与后文“山形奇诡”形成视觉转折。未解决的问题：为何选择正午浮出？是否与观测或导航有关？",
+     "role": "原文",
+     "match": "ON THE 28TH OF February, when at noon the Nautilus came to the surface",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　山形奇诡"
+    },
+    {
+     "t": "第 25 章 · 1254 Captain Nemo and",
+     "e": "Captain Nemo and his second appeared at this moment. The captain glanced at the map. Then, turning to me, said:",
+     "loc": "第 25 章 · 1254 · 先定位原文再独立生成",
+     "n": "此时，尼莫船长与他的副手现身。此句明示两人同时登场，暗示场景转换或情节推进的关键节点。其“appeared at this moment”强调时机巧合，与后文船长查看地图、转向说话形成因果衔接。但未说明为何此刻出现，亦未交代副手角色在此刻的具体作用，此为原文未解之谜。",
+     "role": "原文",
+     "match": "Captain Nemo and his second appeared at this moment.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1255 “The island of C",
+     "e": "“The island of Ceylon, noted for its pearl-fisheries. Would you like to visit one of them, M. Aronnax?”",
+     "loc": "第 25 章 · 1255 · 先定位原文再独立生成",
+     "n": "该短语明示锡兰岛以珍珠渔业闻名，是叙述者向阿龙纳斯先生提出参观邀请的前提。此句为背景铺垫，暗示该地具有经济或文化价值，与后文“Would you like to visit one of them”形成因果关联。但原文未说明为何选择此岛，亦未解释珍珠渔业如何运作或其在当时社会中的地位，这一细节缺失构成未解问题。",
+     "role": "原文",
+     "match": "“The island of Ceylon, noted for its pearl-fisheries.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1256 “Certainly, capt",
+     "e": "“Certainly, captain.”",
+     "loc": "第 25 章 · 1256 · 先定位原文再独立生成",
+     "n": "“Certainly, captain.” 是一句明确的回应，表明说话者接受命令或请求，语气恭敬且服从。它与上下文中的指挥关系直接关联，暗示说话者身份为下属，而“captain”是其上级。该短语无修饰，结构简洁，体现军事或权威场景中的标准应答。未解决的问题：为何说话者在此刻选择如此正式的回应，而非其他可能的表达？",
+     "role": "原文",
+     "match": "“Certainly, captain.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1257 Never mind, I wi",
+     "e": "“Well, the thing is easy. Though if we see the fisheries, we shall not see the fishermen. The annual exportation has not yet begun. Never mind, I will give orders to make for the Gulf of Manaar, where we shall arrive in the night.”",
+     "loc": "第 25 章 · 1257 · 先定位原文再独立生成",
+     "n": "“Never mind”表明说话人对前文所述渔业或渔民问题不以为意，转而聚焦行动指令。他决定下令驶向马纳尔湾，暗示该地是当前任务的核心目标，可能因安全、补给或战略原因。此句连接了“未见渔民”与“即将启程”的行动，显示其优先处理航行而非观察。未解决的问题：为何选择马纳尔湾？是否有预设风险或情报支持此决定？",
+     "role": "原文",
+     "match": "Never mind, I will give orders to make for the Gulf of Manaar, where w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　未见渔民 / 即将启程"
+    },
+    {
+     "t": "第 25 章 · 1258 Soon the Nautilu",
+     "e": "The captain said something to his second, who immediately went out. Soon the Nautilus returned to her native element, and the manometer showed that she was about thirty feet deep.",
+     "loc": "第 25 章 · 1258 · 先定位原文再独立生成",
+     "n": "“Soon the Nautilus returned to her native element”表明潜艇迅速潜入水中，回归其自然活动环境。“manometer showed that she was about thirty feet deep”说明深度计确认此时深度约为三十英尺，印证潜艇已成功下潜。两者共同构成动作与状态的即时反馈，但未说明“native element”具体指代水体或海洋，也未解释为何下潜后立即测量深度。",
+     "role": "原文",
+     "match": "Soon the Nautilus returned to her native element, and the manometer sh",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1259 “Well, sir,” sai",
+     "e": "“Well, sir,” said Captain Nemo, “you and your companions shall visit the Bank of Manaar, and if by chance some fisherman should be there, we shall see him at work.”",
+     "loc": "第 25 章 · 1259 · 先定位原文再独立生成",
+     "n": "“well, sir”是礼貌性开场，暗示对话者身份特殊，需尊重；“shall visit”表明计划具有强制性或安排性，非自愿。此句明示Nemo已决定带众人前往Manaar银行，且隐含“若遇渔民则观察其作业”的目的。未解决的问题：为何选择此地？是否与Nemo的隐秘任务相关？",
+     "role": "原文",
+     "match": "“Well, sir,” said Captain Nemo, “you and your companions shall visit t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well, sir / 若遇渔民则观察其作业"
+    },
+    {
+     "t": "第 25 章 · 1260 “Agreed, captain",
+     "e": "“Agreed, captain!”",
+     "loc": "第 25 章 · 1260 · 先定位原文再独立生成",
+     "n": "“Agreed, captain!” 是一句明确的口头确认，表明说话者接受或支持船长的决定。该短语结构简洁，语气果断，常用于军事或航海场景中体现服从与执行力。其“captain”一词暗示等级制度，而“Agreed”则强化了共识。未说明该回应是否出自自愿或是否伴随其他条件，也未交代船长此前提出的具体指令。",
+     "role": "原文",
+     "match": "“Agreed, captain!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1261 Aronnax, you are",
+     "e": "“By the bye, M. Aronnax, you are not afraid of sharks?”",
+     "loc": "第 25 章 · 1261 · 先定位原文再独立生成",
+     "n": "该短语是尼摩船长对阿龙纳斯的直接提问，意在试探其心理状态。提问中“by the bye”暗示非正式插话，但“not afraid of sharks”却带有潜在威胁性，因鲨鱼象征危险。此句明示尼摩的观察与心理操控意图，但未说明阿龙纳斯是否真无惧，亦未解释尼摩为何此刻突然关心其恐惧。原文未解答：尼摩此举是否为测试，或另有隐情？",
+     "role": "原文",
+     "match": "Aronnax, you are not afraid of sharks?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　by the bye"
+    },
+    {
+     "t": "第 25 章 · 1262 “Sharks!”",
+     "e": "“Sharks!” exclaimed I.",
+     "loc": "第 25 章 · 1262 · 先定位原文再独立生成",
+     "n": "“Sharks!”是说话者突然发出的惊呼，表明他目睹了鲨鱼的出现，情绪上带有震惊或恐惧。该短语作为直接引语，强调事件的突发性，与后文可能描述的危险或反应形成因果联系。明示的是情绪反应和事件触发，但未说明为何看到鲨鱼、是否在特定场景（如海中或岸边），以及后续行动如何展开，这些细节原文未解决。",
+     "role": "原文",
+     "match": "“Sharks!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1263 This question se",
+     "e": "This question seemed a very hard one.",
+     "loc": "第 25 章 · 1263 · 先定位原文再独立生成",
+     "n": "该句明示说话者主观感受，认为此问题“非常难”，暗示其复杂性或挑战性。此判断可能基于当前认知或经验，但未说明“难”的具体标准，如逻辑复杂、缺乏信息或时间紧迫。未解释为何“难”，也未说明是否他人亦觉其难，故“难”的程度与原因仍属未解问题。",
+     "role": "原文",
+     "match": "This question seemed a very hard one.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　非常难"
+    },
+    {
+     "t": "第 25 章 · 1264 “Well?”",
+     "e": "“Well?” continued Captain Nemo.",
+     "loc": "第 25 章 · 1264 · 先定位原文再独立生成",
+     "n": "“well?”是尼摩船长在对话中突然停顿后发出的短促疑问，语气中带试探或轻微不满，暗示他期待对方回应但未得预期答案。此短语与前文语境形成张力，凸显其控制欲与沉默下的情绪波动。但未明确说明他为何如此反应，也未交代对方是否意识到被质问，这一心理动机尚待解析。",
+     "role": "原文",
+     "match": "“Well?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　well?"
+    },
+    {
+     "t": "第 25 章 · 1265 “I admit, captai",
+     "e": "“I admit, captain, that I am not yet very familiar with that kind of fish.”",
+     "loc": "第 25 章 · 1265 · 先定位原文再独立生成",
+     "n": "说话者向船长承认自己对某种鱼还不熟悉，表明其认知局限或缺乏经验。此句为谦逊表达，可能用于缓和对话或转移责任。短语“not yet very familiar”强调当前状态而非永久性，暗示未来可能掌握。未说明为何此鱼特殊，也未解释为何需向船长承认，存在语境缺失。",
+     "role": "原文",
+     "match": "“I admit, captain, that I am not yet very familiar with that kind of f",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1266 “We are accustom",
+     "e": "“We are accustomed to them,” replied Captain Nerno, “and in time you will be too. However, we shall be armed, and on the road we may be able to hunt some of the tribe. It is interesting. So, till tomorrow, sir, and early.”",
+     "loc": "第 25 章 · 1266 · 先定位原文再独立生成",
+     "n": "队长内尔诺表示他们已习惯这些生物，暗示团队已适应环境。他进一步说明未来你也会习惯，同时强调武装准备和狩猎部落成员的可能性，体现生存策略与现实风险并存。此语暗示“习惯”是适应过程的结果，但未明确“习惯”是否包含心理或生理层面。原文未解释“习惯”如何具体形成，也未说明“猎杀部落”是否被官方允许或是否构成道德冲突。",
+     "role": "原文",
+     "match": "“We are accustomed to them,” replied Captain Nerno, “and in time you w",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　习惯 / 习惯 / 习惯 / 猎杀部落"
+    },
+    {
+     "t": "第 25 章 · 1267 This said in a c",
+     "e": "This said in a careless tone, Captain Nemo left the saloon. Now, if you were invited to hunt the bear in the mountains of Switzerland, what would you say? “Very well! To-morrow we will go and hunt the bear.” If you were asked to hunt the lion in the plains of Atlas, or the tiger in the Indian jungles, what would you say? “Ha! ha! it seems we are going to hunt the tiger or the lion!” But when you are invited to hunt the shark in its natural element, you would perhaps reflect before accepting the invitation. As for myself, I passed my hand over my forehead, on which stood large drops of cold perspiration. “Let us reflect,” said 1, “and take our time. Hunting otters in submarine forests, as we did in the island of Crespo, will pass; but going up and down at the bottom of the sea, where one is almost certain to meet sharks, is quite another thing! I know well that in certain countries, particularly in the Andaman Islands, the Negroes never hesitate to attack them with a dagger in one hand and a running noose in the other; but I also know that few who affront those creatures ever return alive. However, I am not a negro, and, if I were, I think a little hesitation in this case would not be ill-timed.”",
+     "loc": "第 25 章 · 1267 · 先定位原文再独立生成",
+     "n": "这句话表明尼莫船长在说完话后毫不在意地离开，暗示他已做出决定，且态度轻率，未给他人留下思考或拒绝的空间。这一行为与后文“我”对猎鲨的犹豫形成鲜明对比，凸显船长的果断与“我”的谨慎。但原文未解释尼莫为何如此轻率，也未说明他是否已预料到危险，这仍是未解之谜。",
+     "role": "原文",
+     "match": "This said in a careless tone, Captain Nemo left the saloon.",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1268 At this moment, ",
+     "e": "At this moment, Conseil and the Canadian entered, quite composed, and even joyous. They knew not what awaited them.",
+     "loc": "第 25 章 · 1268 · 先定位原文再独立生成",
+     "n": "此时，康塞尔与加拿大人平静甚至喜悦地进入，却不知前方等待他们的是什么。此句明示两人情绪稳定、态度积极，与后文“不知等待”形成反差，暗示他们未察觉潜在危机。短语“quite composed, and even joyous”强调其心理状态，但未说明为何如此从容，也未解释他们是否被误导或故意乐观。原文未解释其情绪来源，亦未交代环境是否安全。",
+     "role": "原文",
+     "match": "At this moment, Conseil and the Canadian entered, quite composed, and ",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　不知等待"
+    },
+    {
+     "t": "第 25 章 · 1269 “Faith, sir,” sa",
+     "e": "“Faith, sir,” said Ned Land, “your Captain Nemo—the devil take him—has just made us a very pleasant offer!”",
+     "loc": "第 25 章 · 1269 · 先定位原文再独立生成",
+     "n": "陆地人用“Faith, sir”开头，语气带讽刺，表明他虽表面接受，实则不满。他称“Captain Nemo”为“the devil take him”，直指其敌意，暗示此人虽提供“pleasant offer”，却令人不齿。此语既表态度，也暗含对诺第留斯号行为的质疑。未解问题：为何陆地人明知对方是敌人，仍接受其提议？是否另有隐情？",
+     "role": "原文",
+     "match": "“Faith, sir,” said Ned Land, “your Captain Nemo—the devil take him—has",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1270 “Ah!”",
+     "e": "“Ah!” said I. “You know?”",
+     "loc": "第 25 章 · 1270 · 先定位原文再独立生成",
+     "n": "“Ah!” 是说话者突然意识到对方已知晓某事时的语气词，表达惊讶或确认。它连接前后语境，暗示此前说话者可能以为对方不知情，现因对方的回应而修正认知。该词无实质语义，但强化了对话中的认知转折。未解决的问题：为何说话者此前未察觉对方知情？是否因语境缺失或心理预期偏差？",
+     "role": "原文",
+     "match": "“Ah!”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1271 “If agreeable to",
+     "e": "“If agreeable to you, sir,” interrupted Conseil, “the commander of the Nautilus has invited us to visit the magnificent Ceylon fisheries to-morrow, in your company; he did it kindly, and behaved like a real gentleman.”",
+     "loc": "第 25 章 · 1271 · 先定位原文再独立生成",
+     "n": "Conseil打断话头，以“若您方便，先生”开头，表明他正以礼貌方式转达指令。此短语体现其角色是中介者，将潜艇指挥官的邀请转化为对尼摩船长的请求。该句结构显示尊重与协商，暗示邀请非强制。未明示的是：为何Conseil如此正式转达，是否因船长身份特殊，或他本人受命传达。",
+     "role": "原文",
+     "match": "“If agreeable to you, sir,” interrupted Conseil, “the commander of the",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　若您方便，先生"
+    },
+    {
+     "t": "第 25 章 · 1272 “He said nothing",
+     "e": "“He said nothing more?”",
+     "loc": "第 25 章 · 1272 · 先定位原文再独立生成",
+     "n": "该句为疑问句，明示说话者对“他是否再无其他言辞”存疑，暗示此前对话已结束或中断。其结构“nothing more”强调“无后续”，与上下文语境中人物沉默或对话终止形成呼应。但原文未说明“他为何不再说话”，也未交代提问者动机，此点尚待解释。",
+     "role": "原文",
+     "match": "“He said nothing more?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　他是否再无其他言辞 / 无后续 / 他为何不再说话"
+    },
+    {
+     "t": "第 25 章 · 1273 “Nothing more, s",
+     "e": "“Nothing more, sir, except that he had already spoken to you of this little walk.”",
+     "loc": "第 25 章 · 1273 · 先定位原文再独立生成",
+     "n": "该句明示说话人补充说明，此前对方已被告知“这小路”一事，暗示对话中存在先前沟通。短语“Nothing more”表明无其他事项，但“except that...”构成转折，强调“已提及”这一关键细节。此细节与“小路”相关，暗示场景中存在重复或预设信息。未解决的问题：为何说话人特意强调“已提及”，是否隐含对对方记忆或态度的试探？",
+     "role": "原文",
+     "match": "“Nothing more, sir, except that he had already spoken to you of this l",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　这小路 / except that... / 已提及 / 小路 / 已提及"
+    },
+    {
+     "t": "第 25 章 · 1274 “Sir,” said Cons",
+     "e": "“Sir,” said Conseil, “would you give us some details of the pearl-fishery?”",
+     "loc": "第 25 章 · 1274 · 先定位原文再独立生成",
+     "n": "Conseil以礼貌口吻向对方请求珍珠采集的细节，表明他关注的是具体操作而非泛泛而谈。此句为提问句，暗示对方掌握专业知识，且对话场景处于正式或半正式交流中。该请求与后文可能展开的工艺或地理描述直接关联。但原文未说明对方是否回应，也未交代珍珠采集的具体方法或地点，因此尚不知对方是否具备相关知识或是否愿意详述。",
+     "role": "原文",
+     "match": "“Sir,” said Conseil, “would you give us some details of the pearl-fish",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1275 “As to the fishi",
+     "e": "“As to the fishing itself,” I asked, “or the incidents—which?”",
+     "loc": "第 25 章 · 1275 · 先定位原文再独立生成",
+     "n": "这句话是提问者在区分“捕鱼本身”与“相关事件”的范畴，通过“which?”强调选择性追问，暗示前文提及的“捕鱼”可能包含多个层面。短语“as to”引导话题限定，而“or the incidents”构成并列选项，表明提问者试图厘清叙述焦点。未解决的问题：提问者为何如此区分？是否暗示后文将聚焦事件而非过程？",
+     "role": "原文",
+     "match": "“As to the fishing itself,” I asked, “or the incidents—which?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　捕鱼本身 / 相关事件 / 捕鱼 / as to"
+    },
+    {
+     "t": "第 25 章 · 1276 “On the fishing,",
+     "e": "“On the fishing,” replied the Canadian; “before entering upon the ground, it is as well to know something about it.”",
+     "loc": "第 25 章 · 1276 · 先定位原文再独立生成",
+     "n": "加拿大人回应“关于钓鱼”，强调在涉足实地前应先了解情况。此语暗示行动前需调研，体现务实态度。短语“before entering upon the ground”与“on the fishing”构成因果：因钓鱼需实地操作，故须先掌握环境。未解决的问题：为何“进入实地”前必须“了解”？是否隐含风险或资源考量？",
+     "role": "原文",
+     "match": "“On the fishing,” replied the Canadian; “before entering upon the grou",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　关于钓鱼 / on the fishing / 进入实地 / 了解"
+    },
+    {
+     "t": "第 25 章 · 1277 “Very well; sit ",
+     "e": "“Very well; sit down, my friends, and I will teach you.”",
+     "loc": "第 25 章 · 1277 · 先定位原文再独立生成",
+     "n": "这句话是演讲者对听众的直接指令，语气庄重而权威，表明他即将开始传授知识或指导。短语“Very well”带有确认与过渡意味，暗示前文已达成共识或准备就绪。“sit down”是行为指令，营造出教学或仪式的氛围。“my friends”拉近关系，同时保留距离感，显示其权威性。“I will teach you”明确宣告教学意图，强调单向知识传递。未解决的问题：为何用“friends”而非“students”？是否暗示教学非正式或有情感联结？",
+     "role": "原文",
+     "match": "“Very well; sit down, my friends, and I will teach you.”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　students"
+    },
+    {
+     "t": "第 25 章 · 1278 Ned and Conseil ",
+     "e": "Ned and Conseil seated themselves on an ottoman, and the first thing the Canadian asked was:",
+     "loc": "第 25 章 · 1278 · 先定位原文再独立生成",
+     "n": "Ned与Conseil坐上脚凳后，前者立即开口提问，暗示其行动具有明确目的性。此句为场景过渡，通过“first thing”强调提问的优先性，暗示对话即将展开。脚凳的摆放位置可能象征两人处于相对平等或放松状态，但未说明提问内容或动机。原文未解释为何提问如此迅速，亦未交代提问对象或背景。",
+     "role": "原文",
+     "match": "Ned and Conseil seated themselves on an ottoman, and the first thing t",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1279 “Sir, what is a ",
+     "e": "“Sir, what is a pearl?”",
+     "loc": "第 25 章 · 1279 · 先定位原文再独立生成",
+     "n": "该短语为直接提问，明示对话发起者对珍珠定义的求知意图。其简洁句式暗示提问者身份可能为外行或初学者，而“Sir”一词表明对话对象为男性且具一定权威性。此句未提供任何解释或背景，仅设下认知缺口，需后续回应填补。未解决的问题是：提问者为何在此时提出此问？是否因情境触发？",
+     "role": "原文",
+     "match": "“Sir, what is a pearl?”",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "原句位置核对通过，解释仍需复核。"
+    },
+    {
+     "t": "第 25 章 · 1280 “My worthy Ned,”",
+     "e": "“My worthy Ned,” I answered, “to the poet, a pearl is a tear of the sea; to the Orientals, it is a drop of dew solidified; to the ladies, it is a jewel of an oblong shape, of a brilliancy of mother-of-pearl substance, which they wear on their fingers, their necks, or their ears; for the chemist, it is a mixture of phosphate and carbonate of lime, with a little gelatine; and lastly, for naturalists, it is simply a morbid secretion of the organ that produces the mother-of-pearl among certain bivalves.”",
+     "loc": "第 25 章 · 1280 · 先定位原文再独立生成",
+     "n": "“我的好内德”，我答道，“对诗人而言，珍珠是海之泪；对东方人，它是凝结的露珠；对贵妇，它是椭圆形、如母贝般闪耀的饰物，佩戴于指、颈或耳；对化学家，它是磷酸钙与碳酸钙的混合物，含微量胶质；对博物学家，它只是某些双壳类生物分泌的病态产物。”此处“海之泪”是诗人对珍珠的诗意比喻，与后文科学定义形成鲜明对比，凸显认知差异。但原文未解释为何诗人用“泪”而非“珠”来象征珍珠，也未说明此比喻在文化中是否普遍。",
+     "role": "原文",
+     "match": "“My worthy Ned,” I answered, “to the poet, a pearl is a tear of the se",
+     "test": "检查哪些推断超出了高亮原句。",
+     "caution": "待核措辞　我的好内德 / 海之泪"
+    }
+   ],
+   "lab": {
+    "kind": "reading",
+    "sample": "rx5-static"
+   }
+  }
+ ]
+}

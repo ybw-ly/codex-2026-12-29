@@ -1,0 +1,60 @@
+{
+ "id": 1632,
+ "text": "“Near the island of Santorin, sir,” replied the captain, “and just in the canal which separates Nea Kamenni from Pali Kamenni. I wished to give you a sight of the curious spectacle of a submarine eruption.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "101",
+   206
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "kamenni",
+  "santorin",
+  "eruption",
+  "separates"
+ ],
+ "spans": [
+  [
+   0,
+   126
+  ],
+  [
+   126,
+   206
+  ]
+ ],
+ "center": [
+  0,
+  126
+ ],
+ "quote": "“Near the island of Santorin, sir,” replied the captain, “and just in the canal which separates Nea Kamenni from Pali Kamenni.",
+ "contrast": " I wished to give you a sight of the curious spectacle of a submarine eruption.”",
+ "previous": 0.4021621644496918,
+ "link": 876,
+ "similarity": 0.701,
+ "note": "邻段对照。跨章 876，向量相近，未命中共词。",
+ "ask": "结合「kamenni」，转变之前的必要条件是什么？",
+ "interpretation": "船长明确指出位置在“靠近圣托里尼岛”，并进一步限定在“连接新卡门尼与帕利卡门尼岛的运河”内，说明他正引导观察者聚焦于一处具体地理坐标。此短语与后文“水下喷发”形成空间关联，暗示该现象发生在近岸浅水区。未解决的问题：为何选择此特定水道？是否因地质构造特殊或便于观测？",
+ "anchor": "“Near the island of Santorin, sir,” replied the captain, “and just in ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 171,
+  "total_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "靠近圣托里尼岛",
+  "连接新卡门尼与帕利卡门尼岛的运河",
+  "水下喷发"
+ ]
+}

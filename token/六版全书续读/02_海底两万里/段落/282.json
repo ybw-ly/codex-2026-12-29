@@ -1,0 +1,74 @@
+{
+ "id": 282,
+ "text": "The collision of the frigate with the cetacean had occurred about eleven o’clock the evening before. I reckoned then we should have eight hours to swim before sunrise—an operation quite practicable if we relieved each other. The sea, very calm, was in our favor. Sometimes I tried to pierce the intense darkness that was only dispelled by the phosphorescence caused by our movements. I watched the luminous waves that broke over my hand, whose mirror-like surface was spotted with silvery rings. One might have said that we were in a bath of quicksilver.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "30",
+   554
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "sunrise",
+  "dispelled",
+  "phosphorescence",
+  "mirror"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   224
+  ],
+  [
+   224,
+   262
+  ],
+  [
+   262,
+   383
+  ],
+  [
+   383,
+   495
+  ],
+  [
+   495,
+   554
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "The collision of the frigate with the cetacean had occurred about eleven o’clock the evening before.",
+ "contrast": " I reckoned then we should have eight hours to swim before sunrise—an operation quite practicable if we relieved each other.",
+ "previous": 0.7044002413749695,
+ "link": 1976,
+ "similarity": 0.8062,
+ "note": "延续上段，线索「if」。跨章 1976，共词 tried, sometimes, eight, hours。",
+ "ask": "结合「sunrise」，转变之前的必要条件是什么？",
+ "interpretation": "该短语明确指出前一晚十一点左右发生舰船与鲸类相撞事件，为后续“我们尚有八小时游泳至日出”的时间推算提供依据。作者基于此事件推断出当前时间与逃生窗口，结合海面平静的有利条件，构成生存策略的逻辑前提。但原文未说明为何撞鲸后未立即沉没或人员伤亡，也未解释为何能精确计算八小时窗口，存在未解的时间与物理状态矛盾。",
+ "anchor": "The collision of the frigate with the cetacean had occurred about elev",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 233,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们尚有八小时游泳至日出"
+ ]
+}

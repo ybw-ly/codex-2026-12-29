@@ -1,0 +1,56 @@
+{
+ "id": 1333,
+ "text": "As Captain Nemo pronounced these words, I turned to Conseil and Ned Land. But my two friends had already incased their heads in the metal cap, and they could neither hear nor answer.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "23",
+   182
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "incased",
+  "pronounced",
+  "metal",
+  "hear"
+ ],
+ "spans": [
+  [
+   0,
+   73
+  ],
+  [
+   73,
+   182
+  ]
+ ],
+ "center": [
+  0,
+  73
+ ],
+ "quote": "As Captain Nemo pronounced these words, I turned to Conseil and Ned Land.",
+ "contrast": " But my two friends had already incased their heads in the metal cap, and they could neither hear nor answer.",
+ "previous": 0.42147475481033325,
+ "link": 883,
+ "similarity": 0.7722,
+ "note": "邻段对照，线索「But」。跨章 883，共词 words, nemo。",
+ "ask": "结合「incased」，答复改变了先前哪项要求？",
+ "interpretation": "当尼摩船长说出这些话时，我转向康塞尔和内德·兰德，但两人已戴上金属头罩，无法听见或回应。此句明示“我”的动作与两人状态的对比，凸显当时情境的紧迫性。金属头罩暗示安全或隔离机制，但未说明为何此时需佩戴，亦未解释尼摩船长话语内容及其影响。",
+ "anchor": "As Captain Nemo pronounced these words, I turned to Conseil and Ned La",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 156,
+  "total_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

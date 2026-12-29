@@ -1,0 +1,52 @@
+{
+ "id": 2203,
+ "text": "“Had not its eyes, placed at the back of its head, considerable development?”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "34",
+   77
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "development",
+  "considerable",
+  "placed",
+  "head"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "“Had not its eyes, placed at the back of its head, considerable development?”",
+ "contrast": "",
+ "previous": 0.3023080825805664,
+ "link": 2059,
+ "similarity": 0.5252,
+ "note": "与上段关联较弱。跨章 2059，共词 eyes。",
+ "ask": "结合「development」，转变之前的必要条件是什么？",
+ "interpretation": "该句以虚拟语气质疑：若眼睛位于头部后方，是否应有显著发育？此设问暗示作者正评估某种生物（如蛇或蜥蜴）的视觉结构是否与其头部形态相适应。短语“placed at the back of its head”明确指出解剖位置，而“considerable development”则强调功能演化预期。未解决的问题是：为何作者用虚拟语气？是否隐含对进化合理性或观察数据的质疑？",
+ "anchor": "“Had not its eyes, placed at the back of its head, considerable develo",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 135,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

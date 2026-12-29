@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>头雕工艺台 · 01</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1160px;padding:3vw;background:#f5f2eb;color:#243531;font:16px/1.8 system-ui,"Microsoft YaHei"}header,nav,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}header{border-bottom:1px solid;padding-bottom:12px;letter-spacing:2px}h1,h2{font-family:Georgia,"SimSun",serif;line-height:1.25}h1{font-size:clamp(36px,5vw,64px);margin:35px 0 14px}h2{font-size:29px;margin-top:42px;border-top:1px solid #bab9b0;padding-top:24px}a{color:#14605a;text-underline-offset:4px}nav a{text-decoration:none}button,.btn,input,textarea,select{font:inherit;border:1px solid #a5afa8;background:transparent;padding:6px 14px;border-radius:5px;color:inherit}button,.btn{cursor:pointer;text-decoration:none}button.on,.btn,button:hover{background:#174b43;color:white}small,b,summary{color:#90532f}summary{cursor:pointer;font-weight:bold}.pair,.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid{grid-template-columns:repeat(3,1fr)}figure{margin:0;background:#243035;color:#eee6d7;border-radius:6px;position:relative;overflow:hidden}img{width:100%;display:block;object-fit:contain;max-height:480px}figcaption{padding:8px 14px;background:#1c282c;font-size:14px}section,details{background:#fffdf7;padding:18px 22px;border-radius:6px;margin-top:12px}article{display:grid;grid-template-columns:190px 1fr;border-bottom:1px solid #d7d5ce;padding:18px 0}h3,p{margin:0 0 9px}article p{margin:0}textarea{width:100%;margin:12px 0}input[type=checkbox]{accent-color:#174b43;width:18px;height:18px}code{overflow-wrap:anywhere}footer{margin:28px 0;font-size:14px}#views{margin:20px 0 10px;display:flex;gap:8px;flex-wrap:wrap}label{cursor:pointer} @media(max-width:680px){article,.grid{grid-template-columns:1fr}.pair{gap:4px}figcaption{padding:6px;font-size:12px}button{padding:4px 9px}section{padding:12px}}@media print{button,nav{display:none}article,figure{break-inside:avoid}}
+</style>
+<header>FORM STUDY　/　01<nav><a href="#process">制作规范</a><a href="#print">打样</a><a href="#record">工单</a><a href="#trace">试验记录</a></nav></header>
+<h1>头雕工艺台</h1><p>闭眼写实男像　 /　含颈总高 46 mm　 /　数字样件已复验，实体待试装</p>
+<div id="views"></div><div class="pair"><figure><img id="left" alt="原形"><figcaption>原形 · 裁去肩部</figcaption></figure><figure><img id="right" alt="修形"><figcaption>修形 · 四键各 0.80</figcaption></figure></div>
+<section><p id="tip"></p><nav><a class="btn" download href="Master.blend">取可编辑母版</a><a download href="Lee.glb">原扫描件</a><a href="views.png">四面总览</a><a href="inspection.json">回读数据</a></nav></section>
+<h2 id="process">从参考到交样</h2>
+<p>按当前工单勾选人工确认项。切换视角不会改变工程。更换角色、素体、比例、材料或交付用途时重新开单。</p><div id="steps"></div>
+<h2 id="print">打印分支 · 先试孔，再打头</h2>
+<div class="grid"><figure><img src="solid.png"><figcaption>STL 回读 · 平滑显示</figcaption></figure><figure><img src="socket.png"><figcaption>底面 · 直孔深 7 mm</figcaption></figure><figure><img src="gauge.png"><figcaption>缺口朝左上 · 6.2 / 6.4 / 6.6 mm</figcaption></figure></div>
+<section><nav><a class="btn" download href="Gauge.stl">取孔径试片</a><a download href="Head.stl">取头件 STL</a><a href="alternate.json">6.6 mm 换孔记录</a></nav>
+<p>按毫米导入。成件约 32.55 × 42.21 × 46.00 mm，实心，孔轴穿过 X 0、Y 5，沿 +Z。试片 36 × 12 × 4 mm。针对假设的 6 mm 直销，孔径差分别为 0.2、0.4、0.6 mm，单边各取一半。球头、磁吸、卡扣另建接口。</p>
+<p>用同批树脂、同层厚和同孔轴朝向先打试片。按材料说明完成清洗、干燥和后固化，再量销与孔的两个正交方向。选能徒手插拔、无白痕、晃量可接受的一档。通孔只能初筛，再用同深盲孔样件验证插深、排气与肩颈转动。三孔都不合就重新布档，禁止靠整体缩放改孔。</p>
+<p>切片先避开面中、眼睑、耳缘和孔壁布支撑，从后颈与后脑试排。逐层找首个悬空岛、盲孔积液区、耳缘薄区和大截面，失败回到摆向与支撑。改空心需另做壁厚、排液、通气和内腔检查。设备、材料和防护按厂商说明与安全数据表执行。</p></section>
+<h2>改一件，再复验</h2>
+<section>复制整包，打开 Master.blend 并另存为 MyHead.blend。选中头部，在物体数据 → 形态键中逐个调值。四键都归零可回原形。保持对象名、坐标、单位、键顺序及底面，保存后把另存文件拖到 run.cmd 上。每次新建 run-… 目录，查看 inspection.json、solid.png 和 socket.png。失败目录只供排错。
+<p>在包目录的 PowerShell 中指定孔径可运行 <code>.\run.cmd ".\MyHead.blend" 6.6</code>，脚本接受 6 至 7 mm，试片孔组固定。双击 run.cmd 用当前 Master.blend 和 6.4 mm。<code>.\run.cmd build</code> 从 Lee.glb 重建默认样件。需要本机 Blender 5.2.4 或等效环境。网页图片是本轮快照。</p>
+<b>适用边界</b>　导出器只认随包母版结构。打印副本烘焙形变、延长颈底、细分两级、0.135 mm 体素重建、平滑减面、切平后恢复总高、再开孔。细纹会损失，检查鼻翼和唇线。母版保留 UV 层，封底未重展。没有眼球、口腔、表情绑定、发件和皮肤贴图。</section>
+<h2 id="record">工单与复验记录</h2><section>
+<input id="job" placeholder="项目 / 版本 / 经手人"><select id="hole"><option>待试孔</option><option>6.2 mm</option><option>6.4 mm</option><option>6.6 mm</option><option>重新布档</option></select>
+<textarea id="notes" rows="5" placeholder="参考授权、四键值、目标尺寸、销径、设备与树脂、层厚与方向、固化条件、实测孔径、试装、漆样、返修和确认人"></textarea>
+<nav><button onclick="save()">导出工单 JSON</button><label>恢复工单 <input id="file" type="file" accept=".json" style="max-width:210px"></label><button onclick="print()">打印</button></nav><small id="msg">记录只在当前页面，请在关闭前导出。</small></section>
+<h2 id="trace">路线选择与失败记录</h2>
+<details open><summary>为什么保留两份模型</summary>公开扫描件可快速核对体积，原始 GLB 导入 9,279 点，存在 858 条边界边，焊接后为 8,844 点、0 条边界边。裁颈封口后直接导出仍检出 251 对非共顶点相交面。只看封闭性会漏检。保留拓扑的人工修形便于反复调轮廓，打印另走体素重建。若要特定人物、睁眼表情或动画，重新收参考并重拓扑，不能直接套这组位移。</details>
+<details><summary>失败样图与复验范围</summary><a href="rejected.png">修形过度的首轮正面</a>。新形态键继承已有混合造成叠加，改为各自从 Basis 建立。打磨后曾出现孔边 6 条异常边，调整减面顺序并延长颈部再裁切。现回读两件各为单连通、正体积，未检出非流形或方向异常边、非共顶点相交面。孔径按距底 2 mm 的 X 向截线测量。没有验证全部壁厚、切片、打印、翻模、涂装或实物耐久性。</details>
+<details><summary>依据与署名 · 2026-12-29</summary>Lee Perry-Smith / Infinite-Realities 原扫描，<a href="https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith">three.js GLB 来源</a>，同源扫描<a href="https://github.com/keijiro/InfiniteScan">授权说明</a>及 <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>。本包裁切、修形、缩放、重建并开孔。保留署名，另核肖像用途。<a href="https://docs.blender.org/manual/en/latest/sculpt_paint/sculpting/tool_settings/remesh.html">Blender 重建说明</a>支持在副本烘焙。<a href="https://formlabs.com/global/white-papers/form-4-design-guide/">Form 4 设计指南</a>按特定设备条件讨论间隙和排液。本工单孔组是试验值，不能替代校准。</details>
+<footer>头雕工艺台 · 本机独立版<a href="#views">返回对照 ↑</a></footer>
+<script>
+const $=s=>document.getElementById(s)
+;[0,45,90,180].forEach((a,i)=>{let el=document.createElement('button');el.textContent=['正面','斜面 45°','侧面','后面'][i];el.onclick=()=>{document.querySelectorAll('#views button').forEach(x=>x.classList.toggle('on',x===el));$('left').src='before'+a+'.png';$('right').src='after'+a+'.png';$('tip').textContent=['沿颧弓向下看下颌收窄量。两侧保留自然差异，避免下巴变成尖锥。','观察眉弓到鼻根、鼻翼到面颊的过渡，检查口角有没有被一起拉走。','沿额、鼻尖、唇峰、颏点读侧影。鼻尖与颏部前移，不能压扁唇部。','从耳后追到颈根，比较枕骨体积，确认面部调整没有带动后脑。'][i]};$('views').append(el);if(i===1)el.click()})
+const rows=[
+['定任务','记录角色、年龄感、表情、比例和用途。收同表情的正、侧、左右斜面、后脑与颈接照片，附尺度与授权。透视矛盾时补拍，单张图看不到的区域标作推断。'],
+['搭大形','先摆颅球、面楔、下颌和颈柱。以眉线、鼻底、口裂、颏底设水平线，正侧共用头高。缩小成剪影看额倾、后脑、下巴和颈角。错位就退回机位或大形。'],
+['定骨点','沿眉弓、眶缘、颧峰、下颌角到颏点转面。旋转检查颧弓宽和耳根深度。先镜像搭体块，再按参考恢复偏侧差异。不要用磨平代替转面。'],
+['做五官','闭眼也要保留眼球弧度和睑缘厚度。先鼻根与鼻翼体积，再做鼻孔。口轮匝肌区包住牙弓，最后压口缝。耳轮与对耳轮分层。斜光下有夹痕就退回体块。'],
+['核神态','固定镜头与灰材质，交替看原形与修形。分别调下颌、鼻尖、颏和眉弓，再看混合。翻转正面，检查眼裂倾角、口角高差和偏颏。确认后再加皮纹。'],
+['分数字件','静态雕塑保留可编辑母版。动画件另建眼口环线、眼球、牙舌和口腔，做闭眼、张口、微笑测试，再展 UV、烘焙和复核贴图接缝。发件沿遮挡线拆分，试装检查倒扣与干涉。'],
+['制样与装配','另存打印副本，核对尺寸、法线、连通、自交和孔深。见下方试孔流程。量产翻模另审分型线、倒扣、浇口、排气和材料收缩，先翻一件复量再决定。'],
+['修面与涂装','按材料工艺去支撑，保护孔和配合面。薄底漆配侧光找层纹，返修后复量。先色板验证相容，再铺肤色、冷暖、眉唇、局部光泽和保护层。中性光复拍四面，记录配色与批次。'],
+['交样与返修','交母版、打印件、尺寸记录、试装照、来源和版本。形似问题回大形，针孔与接缝回修面，偏色回色板，松紧回试孔。保留上一版，未实测项目留空。']]
+rows.forEach(([t,d],i)=>$('steps').insertAdjacentHTML('beforeend','<article><label><input type="checkbox"> 0'+(i+1)+'　<strong>'+t+'</strong></label><p>'+d+'</p></article>'))
+const boxes=[...document.querySelectorAll('article input')]
+function save(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,job:$('job').value,hole:$('hole').value,notes:$('notes').value,checked:rows.filter((r,i)=>boxes[i].checked).map(r=>r[0])},null,2)],{type:'application/json'}));a.download='头雕工单.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('file').onchange=async e=>{try{let v=JSON.parse(await e.target.files[0].text());if(v.version!==1||!Array.isArray(v.checked)||!['job','hole','notes'].every(k=>typeof v[k]==='string')||![...$('hole').options].some(o=>o.value===v.hole))throw Error();for(let k of ['job','hole','notes'])$(k).value=v[k];boxes.forEach((x,i)=>x.checked=v.checked.includes(rows[i][0]));$('msg').textContent='已恢复工单'}catch{$('msg').textContent='文件不符合工单格式'}}
+</script></html>

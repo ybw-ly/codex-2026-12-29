@@ -1,0 +1,52 @@
+{
+ "id": 2102,
+ "text": "“Well, captain, can we be delivered before forty-eight hours?”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "7",
+   62
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "delivered",
+  "forty",
+  "eight",
+  "hours"
+ ],
+ "spans": [
+  [
+   0,
+   62
+  ]
+ ],
+ "center": [
+  0,
+  62
+ ],
+ "quote": "“Well, captain, can we be delivered before forty-eight hours?”",
+ "contrast": "",
+ "previous": 0.601457417011261,
+ "link": 1748,
+ "similarity": 0.6135,
+ "note": "邻段对照。跨章 1748，向量相近，未命中共词。",
+ "ask": "结合「delivered」，答复改变了先前哪项要求？",
+ "interpretation": "该句为直接引语，表达请求方对交付时间的紧迫询问，暗示其对时效性有明确要求。短语“before forty-eight hours”明确限定交付期限为48小时，与“can we be delivered”构成条件性询问，隐含对当前进度或承诺的质疑。未说明请求方身份或对方回应内容，故无法判断其是否具备履约能力或是否存在时间压力。",
+ "anchor": "“Well, captain, can we be delivered before forty-eight hours?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 127,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

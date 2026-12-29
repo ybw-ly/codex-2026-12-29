@@ -1,0 +1,71 @@
+{
+ "id": 959,
+ "text": "The next day, January 6, nothing new on board. Not a sound inside, not a sign of life. The boat rested along the edge, in the same place in which we had left it. We resolved to return to the island. Ned Land hoped to be more fortunate than on the day before with regard to the hunt, and wished to visit another part of the forest.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "42",
+   330
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "fortunate",
+  "edge",
+  "hoped",
+  "regard"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   86
+  ],
+  [
+   86,
+   161
+  ],
+  [
+   161,
+   198
+  ],
+  [
+   198,
+   330
+  ]
+ ],
+ "center": [
+  0,
+  46
+ ],
+ "quote": "The next day, January 6, nothing new on board.",
+ "contrast": " Ned Land hoped to be more fortunate than on the day before with regard to the hunt, and wished to visit another part of the forest.",
+ "previous": 0.7500802278518677,
+ "link": 2033,
+ "similarity": 0.8036,
+ "note": "延续上段。跨章 2033，共词 along, next, land。",
+ "ask": "结合「fortunate」，行动改变了谁的处境？",
+ "interpretation": "次日一月六日，船上无新变化，内外寂静无声，船体静止于原位。此句明示时间与状态，强调环境停滞，暗示团队未获进展。与后文“决定返岛”形成因果：因无新动向，故转向行动。未解问题：为何船体“静止”却未被风浪或自然力移动？是否暗示某种超自然或机械异常？",
+ "anchor": "The next day, January 6, nothing new on board.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 191,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "决定返岛",
+  "静止"
+ ]
+}

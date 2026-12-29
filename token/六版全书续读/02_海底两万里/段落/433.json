@@ -1,0 +1,59 @@
+{
+ "id": 433,
+ "text": "These reflections crossed my mind rapidly, while the stranger personage was silent, absorbed, and as if wrapped up in himself. I regarded him with fear mingled with interest, as, doubtless, CEdipus regarded the Sphinx.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "23",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "regarded",
+  "wrapped",
+  "mingled",
+  "absorbed"
+ ],
+ "spans": [
+  [
+   0,
+   126
+  ],
+  [
+   126,
+   218
+  ]
+ ],
+ "center": [
+  126,
+  218
+ ],
+ "quote": " I regarded him with fear mingled with interest, as, doubtless, CEdipus regarded the Sphinx.",
+ "contrast": "These reflections crossed my mind rapidly, while the stranger personage was silent, absorbed, and as if wrapped up in himself.",
+ "previous": 0.5647663474082947,
+ "link": 1140,
+ "similarity": 0.6816,
+ "note": "邻段对照，线索「if」。跨章 1140，共词 absorbed, reflections, fear。",
+ "ask": "结合「regarded」，动机来自自述还是旁观推断？",
+ "interpretation": "作者将自己面对陌生人的心理状态比作俄狄浦斯面对斯芬克斯，暗示两者皆处于“认知与恐惧交织”的情境中。前者因未知而恐惧，又因神秘感而好奇；后者则因命运之谜而紧张，却也因挑战而着迷。此比喻强化了人物心理的戏剧性，但未解释为何作者选择俄狄浦斯而非其他神话人物，也未说明“斯芬克斯”在文中是否具象征意义。",
+ "anchor": "I regarded him with fear mingled with interest, as, doubtless, CEdipus",
+ "offset": 127,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 167,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "认知与恐惧交织",
+  "斯芬克斯"
+ ]
+}

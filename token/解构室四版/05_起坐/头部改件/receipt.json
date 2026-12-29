@@ -1,0 +1,23 @@
+{
+  "source": "paired.glb",
+  "source_sha": "33fb80d84b0677db299b069041725a19e239f5820add4c6ce8b4c073059a8c6d",
+  "operations": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 1,
+        "reverse": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 头部改件",
+    "id": "made:5690d66252c241808a40cb75478d4f88",
+    "version": "da785a2e82ea7937"
+  },
+  "output": "forward.glb",
+  "sha": "ac0521119ee04bf91d93d1d82f743a02495aaaad9ff6cb37fb3ba926e32e6fd7"
+}

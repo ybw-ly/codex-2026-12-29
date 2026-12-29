@@ -1,0 +1,103 @@
+{
+ "id": 2169,
+ "text": "The fishing over, the Nautilus neared the coast. About here a number of sea-turtles were sleeping on the surface of the water. It would have been difficult to capture these precious reptiles, for the least noise awakens them, and their solid skull is proof against the harpoon. But the echeneis effects their capture with extraordinary precision and certainty. This animal is, indeed, a living fishhook, which would make the fortune of an inexperienced fisherman. The crew of the Nautilus tied a ring to the tail of these fish, so large as not to encumber their movements, and to this ring a long cord, lashed to the ship’s side by the other end. The echeneids, thrown into the sea, directly began their game, and fixed themselves to the breastplate of the turtles. Their tenacity was such that they were torn rather than let go their hold. The men hauled them on board, and with them the turtles to which they adhered. They took also several cacouannes a yard long, which weighed 400 lbs. Their carapace covered with large horny plates, thin, transparent, brown, with white and yellow spots, fetch a good price in the market. Besides, they were excellent in an edible point of view, as well as the fresh turtles, which have an exquisite flavor. This day’s fishing brought to a close our stay on the shores of the Amazon, and by nightfall the Nautilus had regained the high seas.",
+ "chapter": "第 40 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c40_r1.html",
+   "24",
+   1379
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "turtles",
+  "capture",
+  "ring",
+  "fishing"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   126
+  ],
+  [
+   126,
+   277
+  ],
+  [
+   277,
+   360
+  ],
+  [
+   360,
+   463
+  ],
+  [
+   463,
+   646
+  ],
+  [
+   646,
+   765
+  ],
+  [
+   765,
+   840
+  ],
+  [
+   840,
+   919
+  ],
+  [
+   919,
+   989
+  ],
+  [
+   989,
+   1126
+  ],
+  [
+   1126,
+   1245
+  ],
+  [
+   1245,
+   1379
+  ]
+ ],
+ "center": [
+  0,
+  48
+ ],
+ "quote": "The fishing over, the Nautilus neared the coast.",
+ "contrast": " But the echeneis effects their capture with extraordinary precision and certainty.",
+ "previous": 0.8231041431427002,
+ "link": 1845,
+ "similarity": 0.8316,
+ "note": "延续上段，线索「But」。跨章 1845，共词 proof, regained, large, game。",
+ "ask": "结合「turtles」，转变之前的必要条件是什么？",
+ "interpretation": "捕鱼结束后，鹦鹉螺号接近海岸，这一句标志着从海上作业转向沿岸活动的转折。它为后文“海龟在水面休憩”提供地理与时间背景，暗示捕捞时机成熟。同时，该句明示航行状态变化，但未说明为何“捕鱼结束”后立即转向海岸——是因资源耗尽？还是计划性安排？原文未解释此决策动机，属未解决细节。",
+ "anchor": "The fishing over, the Nautilus neared the coast.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 419,
+  "total_tokens": 513,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海龟在水面休憩",
+  "捕鱼结束"
+ ]
+}

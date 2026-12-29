@@ -1,0 +1,75 @@
+{
+ "id": 2,
+ "text": "THE EVENT ON WHICH this fiction is founded has been supposed, by Dr. Darwin, and some of the physiological writers of Germany, as not of impossible occurrence. I shall not be supposed as according the remotest degree of serious faith to such an imagination; yet, in assuming it as the basis of a work of fancy, I have not considered myself as merely weaving a series of supernatural terrors. The event on which the interest of the story depends is exempt from the disadvantages of a mere tale of spectres or enchantment. It was recommended by the novelty of the situations which it developes; and, however impossible as a physical fact, affords a point of view to the imagination for the delineating of human passions more comprehensive and commanding than any which the ordinary relations of existing events can yield.",
+ "chapter": "序与书信",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "2",
+   819
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "impossible",
+  "supposed",
+  "event",
+  "imagination"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   159
+  ],
+  [
+   159,
+   391
+  ],
+  [
+   391,
+   520
+  ],
+  [
+   520,
+   765
+  ],
+  [
+   765,
+   819
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "THE EVENT ON WHICH this fiction is founded has been supposed, by Dr.",
+ "contrast": " I shall not be supposed as according the remotest degree of serious faith to such an imagination; yet, in assuming it as the basis of a work of fancy, I have not considered myself as merely weaving a series of supernatural terrors.",
+ "previous": 0.38400575518608093,
+ "link": 134,
+ "similarity": 0.6424,
+ "note": "邻段对照，线索「yet」。跨章 134，共词 supernatural, merely, fancy, considered。",
+ "ask": "结合「impossible」，行动改变了谁的处境？",
+ "interpretation": "该短语表明，作者所构建的虚构作品基础事件，曾被达尔文博士及部分德国生理学家视为在理论上并非完全不可能。这并非作者本人的信念，而是为故事提供一个“可接受的假定前提”。作者借此规避了纯粹超自然题材的局限，强调事件虽违背物理现实，却能激发更宏大的人性描绘。未解决的问题：作者为何选择此特定“假定”而非其他可能的科学或哲学前提？",
+ "anchor": "THE EVENT ON WHICH this fiction is founded has been supposed, by Dr.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 276,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "可接受的假定前提",
+  "假定"
+ ]
+}

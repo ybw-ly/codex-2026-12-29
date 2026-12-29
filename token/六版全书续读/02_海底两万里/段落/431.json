@@ -1,0 +1,68 @@
+{
+ "id": 431,
+ "text": "“Professor,” replied the commander quickly, “I am not what you call a civilized man! I have done with society entirely, for reasons which I alone have the right of appreciating. I do not therefore obey its laws, and I desire you never to allude to them before me again!”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "21",
+   270
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "reasons",
+  "obey",
+  "civilized",
+  "society"
+ ],
+ "spans": [
+  [
+   0,
+   84
+  ],
+  [
+   84,
+   177
+  ],
+  [
+   177,
+   270
+  ]
+ ],
+ "center": [
+  0,
+  84
+ ],
+ "quote": "“Professor,” replied the commander quickly, “I am not what you call a civilized man!",
+ "contrast": " I do not therefore obey its laws, and I desire you never to allude to them before me again!”",
+ "previous": 0.6110033392906189,
+ "link": 2275,
+ "similarity": 0.6718,
+ "note": "邻段对照，线索「therefore」。跨章 2275，向量相近，未命中共词。",
+ "ask": "结合「reasons」，答复改变了先前哪项要求？",
+ "interpretation": "指挥官迅速回应：“教授，我并非你所谓的‘文明人’。”此句明示其自我否定社会规范的立场，强调“你称”一词暗示教授对“文明人”的定义，而“我并非”构成直接反驳。其后“已彻底脱离社会”与“不遵从其法律”形成因果链，凸显其行为逻辑。未解问题：为何指挥官仅对“教授”使用此称谓？是否暗示身份或权力关系中的特殊性？",
+ "anchor": "“Professor,” replied the commander quickly, “I am not what you call a ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 178,
+  "total_tokens": 284,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "教授，我并非你所谓的‘文明人",
+  "你称",
+  "文明人",
+  "我并非",
+  "已彻底脱离社会",
+  "不遵从其法律",
+  "教授"
+ ]
+}

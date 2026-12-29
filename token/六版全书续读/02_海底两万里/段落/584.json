@@ -1,0 +1,50 @@
+{
+ "id": 584,
+ "text": "“I am impatient to learn.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "23",
+   26
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "learn",
+  "impatient"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“I am impatient to learn.”",
+ "contrast": "",
+ "previous": 0.41710489988327026,
+ "link": 1316,
+ "similarity": 0.5905,
+ "note": "邻段对照。跨章 1316，向量相近，未命中共词。",
+ "ask": "结合「learn」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示说话者渴望快速掌握知识，体现其求知欲强。短语“impatient to learn”暗示其不耐烦于缓慢学习过程，可能因目标明确或时间紧迫。此表达与“learn”形成动词搭配，强调学习行为本身，而非学习方式。未解决的问题：为何说话者如此急切？是否因外部压力或内在动机？",
+ "anchor": "“I am impatient to learn.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 112,
+  "total_tokens": 196,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

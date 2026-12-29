@@ -1,0 +1,62 @@
+{
+ "id": 318,
+ "text": "“It was dark when I awoke; I felt cold also, and half-frightened, as it were instinctively, finding myself so desolate. Before I had quitted your apartment, on a sensation of cold, I had covered myself with some clothes; but these were insufficient to secure me from the dews of night. I was a poor, helpless, miserable wretch; I knew, and could distinguish, nothing; but feeling pain invade me on all sides, I sat down and wept.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c11_r1.html",
+   "3",
+   429
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "dews",
+  "cold",
+  "frightened",
+  "helpless"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   285
+  ],
+  [
+   285,
+   429
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "“It was dark when I awoke; I felt cold also, and half-frightened, as it were instinctively, finding myself so desolate.",
+ "contrast": " Before I had quitted your apartment, on a sensation of cold, I had covered myself with some clothes; but these were insufficient to secure me from the dews of night.",
+ "previous": 0.6999596357345581,
+ "link": 226,
+ "similarity": 0.7384,
+ "note": "延续上段，线索「but」。跨章 226，共词 cold, night。",
+ "ask": "结合「dews」，观察者看不到什么？",
+ "interpretation": "醒来时天已黑，主角感到寒冷并半惊惧，这种反应是本能的，源于身处荒凉孤寂的境地。黑暗与寒冷共同触发了情绪，暗示环境恶劣且缺乏安全感。冷感促使他裹衣，但衣物不足，进一步强化无助感。此段明示生理与心理双重不适，但未说明为何“半惊惧”——是因环境陌生，还是预感危险？原文未解释恐惧来源。",
+ "anchor": "“It was dark when I awoke; I felt cold also, and half-frightened, as i",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 224,
+  "total_tokens": 322,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "半惊惧"
+ ]
+}

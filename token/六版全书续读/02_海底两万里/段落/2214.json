@@ -1,0 +1,76 @@
+{
+ "id": 2214,
+ "text": "By this time other poulps appeared at the port light. I counted seven. They formed a procession after the Nautilus, and I heard their beaks gnashing against the iron hull. I continued my work. These monsters kept in the water with such precision that they seemed immovable. Suddenly the Nautilus stopped. A shock made it tremble in every plate.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "45",
+   344
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "procession",
+  "tremble",
+  "precision",
+  "counted"
+ ],
+ "spans": [
+  [
+   0,
+   53
+  ],
+  [
+   53,
+   70
+  ],
+  [
+   70,
+   171
+  ],
+  [
+   171,
+   192
+  ],
+  [
+   192,
+   273
+  ],
+  [
+   273,
+   304
+  ],
+  [
+   304,
+   344
+  ]
+ ],
+ "center": [
+  70,
+  171
+ ],
+ "quote": " They formed a procession after the Nautilus, and I heard their beaks gnashing against the iron hull.",
+ "contrast": "By this time other poulps appeared at the port light.",
+ "previous": 0.5763534307479858,
+ "link": 1845,
+ "similarity": 0.8322,
+ "note": "邻段对照。跨章 1845，共词 counted, immovable, port, against。",
+ "ask": "结合「procession」，行动改变了谁的处境？",
+ "interpretation": "这些生物紧随鹦鹉螺号，排成队列，其喙部撞击铁壳发出声响，暗示它们有组织地跟随，可能具攻击性或受某种引导。队列形态与撞击声共同强化其机械般的同步性。但为何它们不攻击而只是跟随？原文未解释其动机或与鹦鹉螺号的关系，仅描述现象。",
+ "anchor": "They formed a procession after the Nautilus, and I heard their beaks g",
+ "offset": 71,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 191,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

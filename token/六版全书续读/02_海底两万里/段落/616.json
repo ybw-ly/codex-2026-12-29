@@ -1,0 +1,56 @@
+{
+ "id": 616,
+ "text": "The captain pressed an electric clock three times. The pumps began to drive the water from the tanks; the needle of the manometer marked by a different pressure the ascent of the Nautilus, then it stopped.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "8",
+   205
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "drive",
+  "ascent",
+  "needle",
+  "tanks"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ],
+  [
+   50,
+   205
+  ]
+ ],
+ "center": [
+  50,
+  205
+ ],
+ "quote": " The pumps began to drive the water from the tanks; the needle of the manometer marked by a different pressure the ascent of the Nautilus, then it stopped.",
+ "contrast": "The captain pressed an electric clock three times.",
+ "previous": 0.6367860436439514,
+ "link": 1972,
+ "similarity": 0.7582,
+ "note": "邻段对照。跨章 1972，共词 needle, pumps, began, pressure。",
+ "ask": "结合「drive」，动机来自自述还是旁观推断？",
+ "interpretation": "船长按电钟三次后，水泵启动将水从储水箱排出，压力表指针随之变动，反映鹦鹉螺号上升过程中的水压变化，随后指针停止。此处“the needle of the manometer marked by a different pressure”明确显示压力变化与潜艇上升直接相关，但未说明为何压力变化后指针停止，是否因达到目标深度或系统自动关闭，原文未解释。",
+ "anchor": "The pumps began to drive the water from the tanks; the needle of the m",
+ "offset": 51,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 158,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,67 @@
+{
+ "id": 820,
+ "text": "On the 25th of December the Nautilus sailed into the midst of the New Hebrides, discovered by Quiros in 1606, and that Bougainville explored in 1768, and to which Cook gave its present name in 1773. This group is composed principally of nine large islands, that form a band of 120 leagues N.N.E. to S.S.W., between 15° and 20° south latitude, and 164° and 168° longitude. We passed tolerably near to the island of Aurou, that at noon looked like a mass of green woods surmounted by a peak of great height.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "13",
+   505
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "bougainville",
+  "woods",
+  "surmounted",
+  "hebrides"
+ ],
+ "spans": [
+  [
+   0,
+   198
+  ],
+  [
+   198,
+   295
+  ],
+  [
+   295,
+   371
+  ],
+  [
+   371,
+   505
+  ]
+ ],
+ "center": [
+  0,
+  198
+ ],
+ "quote": "On the 25th of December the Nautilus sailed into the midst of the New Hebrides, discovered by Quiros in 1606, and that Bougainville explored in 1768, and to which Cook gave its present name in 1773.",
+ "contrast": " We passed tolerably near to the island of Aurou, that at noon looked like a mass of green woods surmounted by a peak of great height.",
+ "previous": 0.6716713905334473,
+ "link": 1253,
+ "similarity": 0.7752,
+ "note": "延续上段。跨章 1253，共词 noon, latitude, island, nautilus。",
+ "ask": "结合「bougainville」，观察者看不到什么？",
+ "interpretation": "12月25日，“鹦鹉螺号”驶入新赫布里底群岛中心地带，该群岛由1606年奎罗斯首次发现，1768年布干维尔探索，1773年由库克命名。文中明确指出航行日期与地点，强调该群岛地理范围（九岛、南北跨度、经纬度），并以“靠近奥罗岛”为例说明视觉特征。未解决的问题：为何选择此日航行？是否与天文或潮汐有关？",
+ "anchor": "On the 25th of December the Nautilus sailed into the midst of the New ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 267,
+  "total_tokens": 377,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "靠近奥罗岛"
+ ]
+}

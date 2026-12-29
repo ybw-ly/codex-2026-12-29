@@ -1,0 +1,104 @@
+{
+ "id": 769,
+ "text": "His sentence was pronounced, and I could only grieve and be patient. I sat by his bed watching him; his eyes were closed, and I thought he slept; but presently he called to me in a feeble voice, and, bidding me come near, said—“Alas! the strength I relied on is gone; I feel that I shall soon die, and he, my enemy and persecutor, may still be in being. Think not, Walton, that in the last moments of my existence I feel that burning hatred and ardent desire of revenge I once expressed; but I feel myself justified in desiring the death of my adversary. During these last days I have been occupied in examining my past conduct; nor do I find it blamable. In a fit of enthusiastic madness I created a rational creature, and was bound towards him, to assure, as far as was in my power, his happiness and well-being. This was my duty; but there was another still paramount to that. My duties towards the beings of my own species had greater claims to my attention, because they included a greater proportion of happiness or misery. Urged by this view, I refused, and I did right in refusing, to create a companion for the first creature. He showed unparalleled malignity and selfishness, in evil: he destroyed my friends; he devoted to destruction beings who possessed exquisite sensations, happiness, and wisdom; nor do I know where this thirst for vengeance may end. Miserable himself, that he may render no other wretched he ought to die. The task of his destruction was mine, but I have failed. When actuated by selfish and vicious motives I asked you to undertake my unfinished work; and I renew this request now when I am only induced by reason and virtue.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "65",
+   1660
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "greater",
+  "feel",
+  "beings",
+  "destruction"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   233
+  ],
+  [
+   233,
+   353
+  ],
+  [
+   353,
+   554
+  ],
+  [
+   554,
+   655
+  ],
+  [
+   655,
+   814
+  ],
+  [
+   814,
+   879
+  ],
+  [
+   879,
+   1029
+  ],
+  [
+   1029,
+   1135
+  ],
+  [
+   1135,
+   1366
+  ],
+  [
+   1366,
+   1439
+  ],
+  [
+   1439,
+   1496
+  ],
+  [
+   1496,
+   1660
+  ]
+ ],
+ "center": [
+  1496,
+  1660
+ ],
+ "quote": " When actuated by selfish and vicious motives I asked you to undertake my unfinished work; and I renew this request now when I am only induced by reason and virtue.",
+ "contrast": " I sat by his bed watching him; his eyes were closed, and I thought he slept; but presently he called to me in a feeble voice, and, bidding me come near, said—“Alas!",
+ "previous": 0.6571956872940063,
+ "link": 492,
+ "similarity": 0.8126,
+ "note": "邻段对照，线索「but」。跨章 492，共词 creature, request, towards, existence。",
+ "ask": "结合「greater」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在临终前承认，当初请求沃尔顿完成毁灭任务，是出于自私与邪恶动机；如今请求则源于理性与道德。此句揭示其行为转变：从复仇驱动到自我反省后的责任承担。前后对比凸显其道德觉醒，但未解释为何“理性与道德”能正当化“毁灭”这一行为，也未说明其“失败”是否因自身责任缺失。此矛盾尚未解决。",
+ "anchor": "When actuated by selfish and vicious motives I asked you to undertake ",
+ "offset": 1497,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 478,
+  "total_tokens": 569,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "理性与道德",
+  "毁灭",
+  "失败"
+ ]
+}

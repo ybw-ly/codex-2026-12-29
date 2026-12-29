@@ -1,0 +1,52 @@
+{
+ "id": 173,
+ "text": "“When one has the honor of being a savant as you are, sir, one should not expose one’s self to——”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "34",
+   97
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "savant",
+  "expose",
+  "self",
+  "honor"
+ ],
+ "spans": [
+  [
+   0,
+   97
+  ]
+ ],
+ "center": [
+  0,
+  97
+ ],
+ "quote": "“When one has the honor of being a savant as you are, sir, one should not expose one’s self to——”",
+ "contrast": "",
+ "previous": 0.3592053949832916,
+ "link": 460,
+ "similarity": 0.6104,
+ "note": "与上段关联较弱。跨章 460，向量相近，未命中共词。",
+ "ask": "结合「savant」，观察者看不到什么？",
+ "interpretation": "该短语为一种委婉的劝诫，暗示对方身为“savant”（博学之士）应避免暴露于某种风险或不当情境中。其结构以“honor”为前提，赋予对方身份尊贵感，但随即转折为“should not”，形成道德劝诫。此句常用于社交场合中对权威或知识精英的礼貌提醒，隐含对其行为的潜在批评。未解决的问题：为何“savant”身份需如此约束？是否暗示社会对知识者的某种期待？",
+ "anchor": "“When one has the honor of being a savant as you are, sir, one should ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 145,
+  "total_tokens": 258,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

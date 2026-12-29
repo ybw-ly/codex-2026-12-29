@@ -1,0 +1,56 @@
+{
+ "id": 1738,
+ "text": "“Five hundred millions they were,” answered Captain Nemo, “but they are so no longer.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "62",
+   86
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "millions",
+  "longer",
+  "answered",
+  "hundred"
+ ],
+ "spans": [
+  [
+   0,
+   86
+  ]
+ ],
+ "center": [
+  0,
+  86
+ ],
+ "quote": "“Five hundred millions they were,” answered Captain Nemo, “but they are so no longer.”",
+ "contrast": "",
+ "previous": 0.4545963406562805,
+ "link": 2274,
+ "similarity": 0.7272,
+ "note": "邻段对照，线索「but」。跨章 2274，共词 nemo。",
+ "ask": "结合「millions」，答复改变了先前哪项要求？",
+ "interpretation": "“Five hundred millions they were”是尼摩船长对过去某群体数量的陈述，后接“but they are so no longer”表明该群体已不复存在。此句通过对比“曾是”与“已非”，强调消亡的不可逆性。明示的是数量与状态的转变，但未说明“他们”指谁、为何消失，是原文未解决的具体问题。",
+ "anchor": "“Five hundred millions they were,” answered Captain Nemo, “but they ar",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 136,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "曾是",
+  "已非",
+  "他们"
+ ]
+}

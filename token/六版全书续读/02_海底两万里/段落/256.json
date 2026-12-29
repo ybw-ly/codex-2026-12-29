@@ -1,0 +1,88 @@
+{
+ "id": 256,
+ "text": "THIS UNEXPECTED FALL SO stunned me that I have no clear recollection of my sensations at the time. I was at first drawn down to a depth of about twenty feet. I am a good swimmer (though without pretending to rival Byron or Edgar Poe, who were masters of the art), and in that plunge I did not lose my presence of mind. Two vigorous strokes brought me to the surface of the water. My first care was to look for the frigate. Had the crew seen me disappear? Had the Abraham Lincoln veered round? Would the captain put out a boat? Might I hope to be saved?",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "3",
+   552
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "recollection",
+  "sensations",
+  "edgar",
+  "veered"
+ ],
+ "spans": [
+  [
+   0,
+   98
+  ],
+  [
+   98,
+   157
+  ],
+  [
+   157,
+   318
+  ],
+  [
+   318,
+   379
+  ],
+  [
+   379,
+   422
+  ],
+  [
+   422,
+   454
+  ],
+  [
+   454,
+   492
+  ],
+  [
+   492,
+   526
+  ],
+  [
+   526,
+   552
+  ]
+ ],
+ "center": [
+  422,
+  454
+ ],
+ "quote": " Had the crew seen me disappear?",
+ "contrast": " I was at first drawn down to a depth of about twenty feet.",
+ "previous": 0.5267441868782043,
+ "link": 2145,
+ "similarity": 0.8066,
+ "note": "邻段对照。跨章 2145，共词 mind, twenty, feet, surface。",
+ "ask": "结合「recollection」，动机来自自述还是旁观推断？",
+ "interpretation": "该句为作者在落水后浮出水面时的即时心理活动，表达他对船上人员是否目睹自己沉没的担忧。此疑问与前文“unexpected fall”形成因果，体现其对救援可能性的焦虑。同时，它与后文“would the captain put out a boat”构成递进式推测，暗示作者将“被看见”视为救援的前提。但原文未明确说明船员是否确实看到他，也未交代船员反应，这一关键信息仍悬而未决。",
+ "anchor": "Had the crew seen me disappear?",
+ "offset": 423,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 232,
+  "total_tokens": 342,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "unexpected fall",
+  "would the captain put out a boat",
+  "被看见"
+ ]
+}

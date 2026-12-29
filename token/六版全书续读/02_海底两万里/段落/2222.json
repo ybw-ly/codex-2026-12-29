@@ -1,0 +1,66 @@
+{
+ "id": 2222,
+ "text": "“Yes, sir. The screw is stopped. I think that the horny jaw of one of the cuttle-fish is entangled in the blades. That is what prevents our moving.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "53",
+   148
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "prevents",
+  "horny",
+  "entangled",
+  "blades"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   32
+  ],
+  [
+   32,
+   113
+  ],
+  [
+   113,
+   148
+  ]
+ ],
+ "center": [
+  10,
+  32
+ ],
+ "quote": " The screw is stopped.",
+ "contrast": " I think that the horny jaw of one of the cuttle-fish is entangled in the blades.",
+ "previous": 0.5055234432220459,
+ "link": 2058,
+ "similarity": 0.7039,
+ "note": "邻段对照。跨章 2058，向量相近，未命中共词。",
+ "ask": "结合「prevents」，行动改变了谁的处境？",
+ "interpretation": "“Screw is stopped”表明螺旋桨因外部阻碍而无法转动，直接导致船只无法前进。说话者推断是乌贼的角质颚卡在螺旋桨叶片中，说明故障源于生物干扰。此短语是当前段落的核心事实，与“horny jaw”和“blades”构成因果链。但未说明为何乌贼会出现在此处，也未解释是否可移除障碍物。",
+ "anchor": "The screw is stopped.",
+ "offset": 11,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 142,
+  "total_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "Screw is stopped"
+ ]
+}

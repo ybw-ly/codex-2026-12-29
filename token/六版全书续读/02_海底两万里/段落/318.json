@@ -1,0 +1,66 @@
+{
+ "id": 318,
+ "text": "The Canadian might have said still less. It became really necessary to communicate with the beings, whatever they were, shut up inside the machine. I searched all over the outside for an aperture, a panel, or a manhole, to use a technical expression; but the lines of the iron rivets, solidly driven into the joints of the iron plates, were clear and uniform. Besides, the moon disappeared then, and left us in total darkness.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c07_r1.html",
+   "66",
+   426
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "aperture",
+  "iron",
+  "communicate",
+  "rivets"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ],
+  [
+   40,
+   147
+  ],
+  [
+   147,
+   359
+  ],
+  [
+   359,
+   426
+  ]
+ ],
+ "center": [
+  40,
+  147
+ ],
+ "quote": " It became really necessary to communicate with the beings, whatever they were, shut up inside the machine.",
+ "contrast": " I searched all over the outside for an aperture, a panel, or a manhole, to use a technical expression; but the lines of the iron rivets, solidly driven into the joints of the iron plates, were clear and uniform.",
+ "previous": 0.38706210255622864,
+ "link": 2355,
+ "similarity": 0.7371,
+ "note": "邻段对照，线索「but」。跨章 2355，共词 whatever, moon, shut, darkness。",
+ "ask": "结合「aperture」，动机来自自述还是旁观推断？",
+ "interpretation": "此时沟通变得至关重要，因需与机器内未知生物接触。作者在外部搜寻开口或面板未果，因铆钉结构严密统一，暗示机器封闭性极强。月食导致全黑，加剧沟通困境。此处“necessary”凸显紧迫性，但未说明为何“必须沟通”，亦未解释生物是否主动或可被接触，仍存未解之问：为何沟通是唯一选项？",
+ "anchor": "It became really necessary to communicate with the beings, whatever th",
+ "offset": 41,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 203,
+  "total_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "必须沟通"
+ ]
+}

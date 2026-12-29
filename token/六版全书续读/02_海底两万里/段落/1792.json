@@ -1,0 +1,64 @@
+{
+ "id": 1792,
+ "text": "Where was I? Where was I? I must know at any cost. I tried to speak, but Captain Nemo stopped me by a gesture, and picking up a piece of chalk stone advanced to a rock of black basalt, and traced the one word,",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "50",
+   209
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "cost",
+  "basalt",
+  "traced",
+  "picking"
+ ],
+ "spans": [
+  [
+   0,
+   12
+  ],
+  [
+   12,
+   25
+  ],
+  [
+   25,
+   50
+  ],
+  [
+   50,
+   209
+  ]
+ ],
+ "center": [
+  0,
+  12
+ ],
+ "quote": "Where was I?",
+ "contrast": " I tried to speak, but Captain Nemo stopped me by a gesture, and picking up a piece of chalk stone advanced to a rock of black basalt, and traced the one word,",
+ "previous": 0.5879262685775757,
+ "link": 1382,
+ "similarity": 0.7627,
+ "note": "邻段对照，线索「but」。跨章 1382，共词 nemo。",
+ "ask": "结合「cost」，行动改变了谁的处境？",
+ "interpretation": "“Where was I?” 是角色在意识中断后试图找回自身位置的内心追问，体现其对空间与记忆的焦虑。该短语与后文他被尼莫船长阻止说话、被迫在玄武岩上书写“Where was I?”形成动作与心理的呼应，暗示他正试图通过书写确认坐标或身份。但原文未说明“Where was I?”具体指代何地，也未解释为何书写能解决此问题，留下空间与意图的悬而未决。",
+ "anchor": "Where was I?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 157,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

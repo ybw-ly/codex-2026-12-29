@@ -1,0 +1,55 @@
+{
+ "id": 1424,
+ "text": "“This fanciful writer pretends that its name was given to it after the passage of the Israelites, when Pharaoh perished in the waves which closed at the voice of Moses.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "47",
+   169
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "pretends",
+  "pharaoh",
+  "israelites",
+  "moses"
+ ],
+ "spans": [
+  [
+   0,
+   169
+  ]
+ ],
+ "center": [
+  0,
+  169
+ ],
+ "quote": "“This fanciful writer pretends that its name was given to it after the passage of the Israelites, when Pharaoh perished in the waves which closed at the voice of Moses.”",
+ "contrast": "",
+ "previous": 0.21457895636558533,
+ "link": 2189,
+ "similarity": 0.4992,
+ "note": "与上段关联较弱。跨章 2189，向量相近，未命中共词。",
+ "ask": "结合「pretends」，动机来自自述还是旁观推断？",
+ "interpretation": "该句指出某位“幻想性的作者”声称，某物之名是在以色列人渡海、法老被海浪吞没之后才被赋予的。此短语否定该说法的真实性，暗示其为虚构或牵强附会。作者通过“pretends that”明确表达质疑，而“after the passage...”则提供一个具体历史节点。未解决的问题是：为何作者认为该命名时间点不可信？是否有史料支持或反驳？",
+ "anchor": "“This fanciful writer pretends that its name was given to it after the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 152,
+  "total_tokens": 252,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "幻想性的作者",
+  "after the passage..."
+ ]
+}

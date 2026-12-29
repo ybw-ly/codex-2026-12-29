@@ -1,0 +1,78 @@
+{
+ "id": 1349,
+ "text": "The diver did not see us. The shadow of the rock hid us from sight. And how should this poor Indian ever dream that men, beings like himself, should be there under the water watching his movements, and losing no detail of the fishing? Several times he went up in this way, and dived again. He did not carry away more than ten at each plunge, for he was obliged to pull them from the bank to which they adhered by means of their strong byssus. And how many of those oysters for which he risked his life had no pearl in them! I watched him closely; his maneuvers were regular, and for the space of half an hour, no danger appeared to threaten him.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "39",
+   645
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "dream",
+  "pull",
+  "risked",
+  "adhered"
+ ],
+ "spans": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   67
+  ],
+  [
+   67,
+   234
+  ],
+  [
+   234,
+   289
+  ],
+  [
+   289,
+   442
+  ],
+  [
+   442,
+   523
+  ],
+  [
+   523,
+   645
+  ]
+ ],
+ "center": [
+  0,
+  25
+ ],
+ "quote": "The diver did not see us.",
+ "contrast": " And how should this poor Indian ever dream that men, beings like himself, should be there under the water watching his movements, and losing no detail of the fishing?",
+ "previous": 0.7848259806632996,
+ "link": 762,
+ "similarity": 0.7925,
+ "note": "延续上段。跨章 762，共词 diver, watching。",
+ "ask": "结合「dream」，行动改变了谁的处境？",
+ "interpretation": "潜水员未察觉我们存在，因岩石阴影遮蔽了视线。此句明示观察者隐匿于暗处，与后文“他未意识到水下有人监视”形成因果关联。该短语为后续描述其行为无警觉性提供前提。未解决的问题：为何观察者能持续隐蔽而不被岩石阴影或水下环境干扰？此点原文未解释。",
+ "anchor": "The diver did not see us.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 85,
+  "prompt_tokens": 253,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他未意识到水下有人监视"
+ ]
+}

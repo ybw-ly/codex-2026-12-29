@@ -1,0 +1,56 @@
+{
+ "id": 1524,
+ "text": "Electric wires connected the pilot’s cage with the machinery-room, and from there the captain could communicate simultaneously to his Nautilus the direction and the speed. He pressed a metal knob, and at once the speed of the screw diminished.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "62",
+   243
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "wires",
+  "connected",
+  "simultaneously",
+  "communicate"
+ ],
+ "spans": [
+  [
+   0,
+   171
+  ],
+  [
+   171,
+   243
+  ]
+ ],
+ "center": [
+  0,
+  171
+ ],
+ "quote": "Electric wires connected the pilot’s cage with the machinery-room, and from there the captain could communicate simultaneously to his Nautilus the direction and the speed.",
+ "contrast": " He pressed a metal knob, and at once the speed of the screw diminished.",
+ "previous": 0.4834026098251343,
+ "link": 538,
+ "similarity": 0.7243,
+ "note": "邻段对照。跨章 538，共词 speed, screw, electric, nautilus。",
+ "ask": "结合「wires」，行动改变了谁的处境？",
+ "interpretation": "电导线连接了驾驶舱与机械室，使船长能通过电控系统同步操控潜艇的航向与速度。这一设计实现了远程操控，无需人工干预机械部分。电导线是信号传输的物理载体，连接两个关键空间，确保指令即时传递。但原文未说明电导线是否具备双向反馈功能，也未解释其抗干扰能力或故障应对机制。",
+ "anchor": "Electric wires connected the pilot’s cage with the machinery-room, and",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 86,
+  "prompt_tokens": 159,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

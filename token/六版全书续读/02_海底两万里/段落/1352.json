@@ -1,0 +1,52 @@
+{
+ "id": 1352,
+ "text": "The voracious creature shot toward the Indian, who threw himself on one side in order to avoid the shark’s fins; but not its tail, for it struck his chest, and stretched him on the ground.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "42",
+   188
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "voracious",
+  "avoid",
+  "chest",
+  "shark"
+ ],
+ "spans": [
+  [
+   0,
+   188
+  ]
+ ],
+ "center": [
+  0,
+  188
+ ],
+ "quote": "The voracious creature shot toward the Indian, who threw himself on one side in order to avoid the shark’s fins; but not its tail, for it struck his chest, and stretched him on the ground.",
+ "contrast": "",
+ "previous": 0.6689916849136353,
+ "link": 2232,
+ "similarity": 0.651,
+ "note": "延续上段，线索「but」。跨章 2232，共词 avoid, threw。",
+ "ask": "结合「voracious」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述鲨鱼迅猛扑向印第安人，后者本能侧身躲避其鳍，却未能避开尾部攻击。短语“The voracious creature shot toward”强调鲨鱼攻击的突然性与凶猛，与“who threw himself on one side”形成动作对比，凸显人类防御的被动性。未解问题：为何鲨鱼选择攻击胸部而非头部？是否暗示攻击策略有特定目标？",
+ "anchor": "The voracious creature shot toward the Indian, who threw himself on on",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 156,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

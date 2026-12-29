@@ -1,0 +1,85 @@
+{
+ "id": 421,
+ "text": "“Unintentionally?” replied the stranger, raising his voice a little. “Was it unintentionally that the Abraham Lincoln pursued me all over the seas? Was it unintentionally that you took passage in this frigate? Was it unintentionally that your cannon-balls rebounded off the plating of my vessel? Was it unintentionally that Mr. Ned Land struck me with his harpoon?”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "11",
+   365
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "unintentionally",
+  "rebounded",
+  "raising",
+  "stranger"
+ ],
+ "spans": [
+  [
+   0,
+   18
+  ],
+  [
+   18,
+   68
+  ],
+  [
+   68,
+   147
+  ],
+  [
+   147,
+   209
+  ],
+  [
+   209,
+   295
+  ],
+  [
+   295,
+   327
+  ],
+  [
+   327,
+   365
+  ]
+ ],
+ "center": [
+  68,
+  147
+ ],
+ "quote": " “Was it unintentionally that the Abraham Lincoln pursued me all over the seas?",
+ "contrast": " Was it unintentionally that your cannon-balls rebounded off the plating of my vessel?",
+ "previous": 0.6258214712142944,
+ "link": 2319,
+ "similarity": 0.7406,
+ "note": "邻段对照。跨章 2319，共词 harpoon, abraham, lincoln, struck。",
+ "ask": "结合「unintentionally」，转变之前的必要条件是什么？",
+ "interpretation": "该句以反问形式质问追捕者，强调“无意”一词与前文“故意”行为的矛盾。通过列举“追捕”“登船”“炮击”“刺杀”等事件，将“无意”与暴力后果并置，凸显对方逻辑漏洞。明示：所有事件皆具主观意图；猜测：对方未意识到自身行为的连贯性。未解决：为何“无意”一词被反复使用，是否暗示叙述者认知偏差？",
+ "anchor": "“Was it unintentionally that the Abraham Lincoln pursued me all over t",
+ "offset": 69,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 195,
+  "total_tokens": 302,
+  "prompt_tokens_details": {
+   "cached_tokens": 96
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无意",
+  "故意",
+  "追捕",
+  "登船",
+  "炮击",
+  "刺杀",
+  "无意",
+  "无意"
+ ]
+}

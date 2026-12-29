@@ -1,0 +1,56 @@
+{
+ "id": 741,
+ "text": "Frankenstein discovered that I made notes concerning his history: he asked to see them, and then himself corrected and augmented them in many places; but principally in giving the life and spirit to the conversations he held with his enemy. “Since you have preserved my narration,” said he, “I would not that a mutilated one should go down to posterity.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "34",
+   354
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "conversations",
+  "preserved",
+  "notes",
+  "augmented"
+ ],
+ "spans": [
+  [
+   0,
+   240
+  ],
+  [
+   240,
+   354
+  ]
+ ],
+ "center": [
+  0,
+  240
+ ],
+ "quote": "Frankenstein discovered that I made notes concerning his history: he asked to see them, and then himself corrected and augmented them in many places; but principally in giving the life and spirit to the conversations he held with his enemy.",
+ "contrast": " “Since you have preserved my narration,” said he, “I would not that a mutilated one should go down to posterity.”",
+ "previous": 0.501976490020752,
+ "link": 699,
+ "similarity": 0.6818,
+ "note": "邻段对照，线索「but」。跨章 699，共词 history, life。",
+ "ask": "结合「conversations」，答复改变了先前哪项要求？",
+ "interpretation": "弗兰肯斯坦发现我记录了他的历史，他要求查看并亲自修改补充，尤其为与敌人的对话注入生命与精神。他强调保存完整叙述，以免后世得见残缺版本。此行为显示他对历史真实性的执着，也暗示他视“我”为记录者而非纯粹旁观者。但为何他允许“我”保留原始笔记？其动机是否纯粹出于尊重？原文未解释他为何不直接重写全部内容。",
+ "anchor": "Frankenstein discovered that I made notes concerning his history: he a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 185,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

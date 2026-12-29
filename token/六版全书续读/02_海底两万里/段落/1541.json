@@ -1,0 +1,56 @@
+{
+ "id": 1541,
+ "text": "“Then you are wrong, Master Land,” I continued; “this low coast which rounds off to the south is the Egyptian coast. And you, who have such good eyes, Ned, you can see the jetty of Port Said stretching into the sea.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "9",
+   216
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "egyptian",
+  "jetty",
+  "coast",
+  "wrong"
+ ],
+ "spans": [
+  [
+   0,
+   116
+  ],
+  [
+   116,
+   216
+  ]
+ ],
+ "center": [
+  0,
+  116
+ ],
+ "quote": "“Then you are wrong, Master Land,” I continued; “this low coast which rounds off to the south is the Egyptian coast.",
+ "contrast": " And you, who have such good eyes, Ned, you can see the jetty of Port Said stretching into the sea.”",
+ "previous": 0.26411816477775574,
+ "link": 1386,
+ "similarity": 0.6897,
+ "note": "与上段关联较弱。跨章 1386，共词 land。",
+ "ask": "结合「egyptian」，观察者看不到什么？",
+ "interpretation": "“Then you are wrong, Master Land”表明说话者正在纠正“Master Land”的地理判断，其后“this low coast which rounds off to the south is the Egyptian coast”明确指出该低矮海岸线为埃及海岸，与前文认知相悖。此句通过否定对方观点，引出新地理事实，强化论证逻辑。但原文未说明“Master Land”为何误判，也未解释为何说话者能如此肯定，存在认知依据缺失问题。",
+ "anchor": "“Then you are wrong, Master Land,” I continued; “this low coast which ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 170,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

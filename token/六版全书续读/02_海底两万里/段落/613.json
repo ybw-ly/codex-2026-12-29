@@ -1,0 +1,52 @@
+{
+ "id": 613,
+ "text": "The shape of continents allows us to divide the waters into five great portions: the Arctic or Frozen Ocean, the Antarctic or Frozen Ocean, the Indian, the Atlantic, and the Pacific Oceans.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "5",
+   189
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "frozen",
+  "allows",
+  "portions",
+  "oceans"
+ ],
+ "spans": [
+  [
+   0,
+   189
+  ]
+ ],
+ "center": [
+  0,
+  189
+ ],
+ "quote": "The shape of continents allows us to divide the waters into five great portions: the Arctic or Frozen Ocean, the Antarctic or Frozen Ocean, the Indian, the Atlantic, and the Pacific Oceans.",
+ "contrast": "",
+ "previous": 0.610966145992279,
+ "link": 1679,
+ "similarity": 0.6417,
+ "note": "邻段对照。跨章 1679，共词 ocean, atlantic, five。",
+ "ask": "结合「frozen」，观察者看不到什么？",
+ "interpretation": "大陆的轮廓决定了海洋的划分方式，从而自然形成五大海域。这一划分基于地理形态，而非人为定义，暗示海洋边界由陆地轮廓间接界定。但原文未说明为何仅五部分，也未解释若大陆形态变化，划分是否仍成立，这构成一个未解决的推论问题。",
+ "anchor": "The shape of continents allows us to divide the waters into five great",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 68,
+  "prompt_tokens": 152,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

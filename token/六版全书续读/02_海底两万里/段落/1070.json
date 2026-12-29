@@ -1,0 +1,63 @@
+{
+ "id": 1070,
+ "text": "So speaking, Captain Nemo seemed moved, and his emotion gave me a better opinion of him. Then, chart in hand, we reviewed the travels of the French navigator, his voyages of circumnavigation, his double detention at the South Pole, which led to the discovery of Adelaide and Louis Philippe, and fixing the hydrographical bearings of the principal islands of Oceania.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "72",
+   366
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "voyages",
+  "circumnavigation",
+  "hydrographical",
+  "oceania"
+ ],
+ "spans": [
+  [
+   0,
+   88
+  ],
+  [
+   88,
+   333
+  ],
+  [
+   333,
+   366
+  ]
+ ],
+ "center": [
+  88,
+  333
+ ],
+ "quote": " Then, chart in hand, we reviewed the travels of the French navigator, his voyages of circumnavigation, his double detention at the South Pole, which led to the discovery of Adelaide and Louis Philippe, and fixing the hydrographical bearings of ",
+ "contrast": "So speaking, Captain Nemo seemed moved, and his emotion gave me a better opinion of him.",
+ "previous": 0.637306809425354,
+ "link": 2159,
+ "similarity": 0.7347,
+ "note": "邻段对照。跨章 2159，共词 nemo。",
+ "ask": "结合「voyages」，动机来自自述还是旁观推断？",
+ "interpretation": "此时，手持海图，他们回顾了这位法国航海家的航行轨迹，说明他们正借助地图与历史记录梳理其探险路线。这一动作暗示了对航海数据的系统性复盘，也凸显了海图在地理确认中的核心作用。但原文未说明为何此刻要重审这些旧迹，也未解释“双次南极滞留”与“发现阿德莱德与路易·菲利普”之间的具体关联。",
+ "anchor": "Then, chart in hand, we reviewed the travels of the French navigator, ",
+ "offset": 89,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 193,
+  "total_tokens": 291,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "双次南极滞留",
+  "发现阿德莱德与路易·菲利普"
+ ]
+}

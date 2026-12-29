@@ -1,0 +1,73 @@
+{
+ "id": 1928,
+ "text": "“Wait, M. Aronnax,” said Captain Nemo. “We will show you something you have never yet seen. We have no pity for these ferocious creatures. They are nothing but mouth and teeth.”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "66",
+   177
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "pity",
+  "ferocious",
+  "something",
+  "show"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   38
+  ],
+  [
+   38,
+   91
+  ],
+  [
+   91,
+   138
+  ],
+  [
+   138,
+   177
+  ]
+ ],
+ "center": [
+  9,
+  38
+ ],
+ "quote": " Aronnax,” said Captain Nemo.",
+ "contrast": " “We will show you something you have never yet seen.",
+ "previous": 0.5840696096420288,
+ "link": 540,
+ "similarity": 0.792,
+ "note": "邻段对照，线索「yet」。跨章 540，共词 aronnax, will, nemo。",
+ "ask": "结合「pity」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是尼摩船长对阿龙纳斯的直接对话，表明他即将展示某种前所未见之物，暗示后续将有震撼性场景。尼摩船长以“我们”自称，体现其主导地位，同时“你从未见过”强化了事件的特殊性。此句明示尼摩的权威与冷酷态度，但未说明“什么”未见，也未解释为何“无怜悯”，构成原文未解决的具体问题：尼摩为何如此决绝？",
+ "anchor": "Aronnax,” said Captain Nemo.",
+ "offset": 10,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 154,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们",
+  "你从未见过",
+  "什么",
+  "无怜悯"
+ ]
+}

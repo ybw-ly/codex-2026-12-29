@@ -1,0 +1,72 @@
+{
+ "id": 544,
+ "text": "On the whole island there were but three miserable huts, and one of these was vacant when I arrived. This I hired. It contained but two rooms, and these exhibited all the squalidness of the most miserable penury. The thatch had fallen in, the walls were unplastered, and the door was off its hinges. I ordered it to be repaired, bought some furniture, and took possession; an incident which would, doubtless, have occasioned some surprise, had not all the senses of the cottagers been benumbed by want and squalid poverty. As it was, I lived ungazed at and unmolested, hardly thanked for the pittance of food and clothes which I gave; so much does suffering blunt even the coarsest sensations of men.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "20",
+   700
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "huts",
+  "squalidness",
+  "penury",
+  "ordered"
+ ],
+ "spans": [
+  [
+   0,
+   100
+  ],
+  [
+   100,
+   114
+  ],
+  [
+   114,
+   212
+  ],
+  [
+   212,
+   299
+  ],
+  [
+   299,
+   522
+  ],
+  [
+   522,
+   700
+  ]
+ ],
+ "center": [
+  0,
+  100
+ ],
+ "quote": "On the whole island there were but three miserable huts, and one of these was vacant when I arrived.",
+ "contrast": " As it was, I lived ungazed at and unmolested, hardly thanked for the pittance of food and clothes which I gave; so much does suffering blunt even the coarsest sensations of men.",
+ "previous": 0.6703289747238159,
+ "link": 326,
+ "similarity": 0.7832,
+ "note": "延续上段，线索「but」。跨章 326，共词 huts, bought, door, hardly。",
+ "ask": "结合「huts」，观察者看不到什么？",
+ "interpretation": "岛上仅存三间破败小屋，其中一间我抵达时空着，遂租下。此屋仅两室，破败至极：茅顶塌陷、墙未抹灰、门轴脱落。我命人修缮、置办家具，安顿下来。因居民长期困于贫困麻木，无人惊异或过问。此句明示岛上环境荒凉、居民麻木，暗示主角行为反常却未遭阻挠。未解问题：为何仅三间屋？是否暗示岛屿被遗弃？",
+ "anchor": "On the whole island there were but three miserable huts, and one of th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 117,
+  "prompt_tokens": 275,
+  "total_tokens": 392,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

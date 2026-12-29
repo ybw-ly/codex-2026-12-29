@@ -1,0 +1,72 @@
+{
+ "id": 533,
+ "text": "I enjoyed this scene; and yet my enjoyment was embittered both by the memory of the past, and the anticipation of the future. I was formed for peaceful happiness. During my youthful days discontent never visited my mind; and if I was ever overcome by ennui, the sight of what is beautiful in nature, or the study of what is excellent and sublime in the productions of man, could always interest my heart, and communicate elasticity to my spirits. But I am a blasted tree; the bolt has entered my soul; and I felt then that I should survive to exhibit, what I shall soon cease to be—a miserable spectacle of wrecked humanity, pitiable to others, and intolerable to myself.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "9",
+   671
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "productions",
+  "communicate",
+  "bolt",
+  "wrecked"
+ ],
+ "spans": [
+  [
+   0,
+   125
+  ],
+  [
+   125,
+   162
+  ],
+  [
+   162,
+   407
+  ],
+  [
+   407,
+   446
+  ],
+  [
+   446,
+   671
+  ]
+ ],
+ "center": [
+  0,
+  125
+ ],
+ "quote": "I enjoyed this scene; and yet my enjoyment was embittered both by the memory of the past, and the anticipation of the future.",
+ "contrast": " But I am a blasted tree; the bolt has entered my soul; and I felt then that I should survive to exhibit, what I shall soon cease to be—a miserable spectacle of wrecked humanity, pitiable to others, and intolerable to myself.",
+ "previous": 0.6052666306495667,
+ "link": 721,
+ "similarity": 0.8083,
+ "note": "邻段对照，线索「yet」。跨章 721，共词 spirits, soul, happiness, miserable。",
+ "ask": "结合「productions」，观察者看不到什么？",
+ "interpretation": "作者表面享受当下场景，但愉悦被过去记忆与未来预感所扭曲。此短语点明其情感矛盾：享受是明示的，而“embittered”暗示深层痛苦，与后文“blasted tree”“bolt entered my soul”形成因果关联。作者将当下愉悦与自我毁灭的宿命并置，凸显心理撕裂。未解问题：为何“过去”与“未来”能同时侵蚀当下愉悦？是否暗示时间维度对主观体验的不可逆侵蚀？",
+ "anchor": "I enjoyed this scene; and yet my enjoyment was embittered both by the ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 260,
+  "total_tokens": 370,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "bolt entered my soul",
+  "过去",
+  "未来"
+ ]
+}

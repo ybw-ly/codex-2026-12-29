@@ -1,0 +1,78 @@
+{
+ "id": 726,
+ "text": "My courage and perseverance were invigorated by these scoffing words; I resolved not to fail in my purpose; and, calling on Heaven to support me, I continued with unabated fervour to traverse immense deserts until the ocean appeared at a distance and formed the utmost boundary of the horizon. Oh! how unlike it was to the blue seas of the south! Covered with ice, it was only to be distinguished from land by its superior wildness and ruggedness. The Greeks wept for joy when they beheld the Mediterranean from the hills of Asia, and hailed with rapture the boundary of their toils. I did not weep; but I knelt down and, with a full heart, thanked my guiding spirit for conducting me in safety to the place where I hoped, notwithstanding my adversary’s gibe, to meet and grapple with him.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "18",
+   789
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "boundary",
+  "perseverance",
+  "scoffing",
+  "calling"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   293
+  ],
+  [
+   293,
+   297
+  ],
+  [
+   297,
+   346
+  ],
+  [
+   346,
+   447
+  ],
+  [
+   447,
+   583
+  ],
+  [
+   583,
+   789
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "My courage and perseverance were invigorated by these scoffing words; I resolved not to fail in my purpose; and, calling on Heaven to support me, I continued with unabated fervour to traverse immense deserts until the ocean appeared at a distanc",
+ "contrast": " I did not weep; but I knelt down and, with a full heart, thanked my guiding spirit for conducting me in safety to the place where I hoped, notwithstanding my adversary’s gibe, to meet and grapple with him.",
+ "previous": 0.6788428425788879,
+ "link": 224,
+ "similarity": 0.7873,
+ "note": "延续上段，线索「until」。跨章 224，共词 south, support, words。",
+ "ask": "结合「boundary」，行动改变了谁的处境？",
+ "interpretation": "作者因对方的嘲讽话语而激发了勇气与坚持，这并非情绪被动反应，而是主动转化负面刺激为动力。嘲讽成为激励其完成目标的催化剂，与后文“不失败于初衷”形成因果链。此短语强调心理韧性，但未说明为何这些话语能如此强烈地激发他——是性格使然？还是情境特殊？原文未解释其心理机制或情绪转化的具体过程。",
+ "anchor": "My courage and perseverance were invigorated by these scoffing words; ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 289,
+  "total_tokens": 382,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不失败于初衷"
+ ]
+}

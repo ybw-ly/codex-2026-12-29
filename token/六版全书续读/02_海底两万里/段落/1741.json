@@ -1,0 +1,80 @@
+{
+ "id": 1741,
+ "text": "“Barren!” he exclaimed, with animation. “Do you think then, sir, that these riches are lost because I gather them? Is it for myself alone, according to your idea, that I take the trouble to collect these treasures? Who told you that I did not make a good use of it? Do you think I am ignorant that there are suffering beings and oppressed races on this earth, miserable creatures to console, victims to avenge? Do you not understand?”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "65",
+   434
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "animation",
+  "races",
+  "miserable",
+  "victims"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   39
+  ],
+  [
+   39,
+   114
+  ],
+  [
+   114,
+   214
+  ],
+  [
+   214,
+   265
+  ],
+  [
+   265,
+   410
+  ],
+  [
+   410,
+   434
+  ]
+ ],
+ "center": [
+  39,
+  114
+ ],
+ "quote": " “Do you think then, sir, that these riches are lost because I gather them?",
+ "contrast": " Do you think I am ignorant that there are suffering beings and oppressed races on this earth, miserable creatures to console, victims to avenge?",
+ "previous": 0.4723958373069763,
+ "link": 1854,
+ "similarity": 0.7093,
+ "note": "邻段对照，线索「because」。跨章 1854，共词 exclaimed。",
+ "ask": "结合「animation」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是说话者对听者质疑的直接回应，意在反驳“财富因他收集而丧失”的观点。他强调自己并非为私利而积累，而是为更宏大的目的服务。此句承接前文“Barren!”的激动情绪，通过反问强化立场。明示其行动有正当性，但未说明“好用途”具体指什么，也未解释为何听者会误解其动机。原文未解决“他如何证明自己用途之正当”这一关键问题。",
+ "anchor": "“Do you think then, sir, that these riches are lost because I gather t",
+ "offset": 40,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 214,
+  "total_tokens": 325,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "财富因他收集而丧失",
+  "好用途",
+  "他如何证明自己用途之正当"
+ ]
+}

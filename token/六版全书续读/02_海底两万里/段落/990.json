@@ -1,0 +1,74 @@
+{
+ "id": 990,
+ "text": "But if my wishes were satisfied by the possession of the bird of paradise, the Canadian’s were not yet. Happily about two o’clock Ned Land brought down a magnificent hog, from the brood of those the natives call “barioutang.” The animal came in time for us to procure real quadruped meat, and he was well received. Ned Land was very proud of his shot. The hog, hit by the electric ball, fell stone dead. The Canadian skinned and cleaned it properly, after having taken half a dozen cutlets, destined to furnish us with a grilled repast in the evening. Then the hunt was resumed, which was still more marked by Ned and Conseil’s exploits.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "73",
+   637
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "wishes",
+  "proud",
+  "procure",
+  "quadruped"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ],
+  [
+   103,
+   314
+  ],
+  [
+   314,
+   351
+  ],
+  [
+   351,
+   403
+  ],
+  [
+   403,
+   551
+  ],
+  [
+   551,
+   637
+  ]
+ ],
+ "center": [
+  103,
+  314
+ ],
+ "quote": " Happily about two o’clock Ned Land brought down a magnificent hog, from the brood of those the natives call “barioutang.” The animal came in time for us to procure real quadruped meat, and he was well received.",
+ "contrast": "But if my wishes were satisfied by the possession of the bird of paradise, the Canadian’s were not yet.",
+ "previous": 0.5463987588882446,
+ "link": 2021,
+ "similarity": 0.7711,
+ "note": "邻段对照，线索「But」。跨章 2021，共词 canadian, land。",
+ "ask": "结合「wishes」，行动改变了谁的处境？",
+ "interpretation": "在两点半左右，内德·兰德成功猎杀一头壮硕的野猪，这为团队提供了真正的四足动物肉食，解决了此前缺乏陆生动物肉的困境。这一猎获不仅满足了生存需求，也因野猪体型庞大、肉质优良而具有象征意义。兰德的骄傲与加拿大人的满意形成呼应，凸显猎物价值。但原文未说明为何“野猪”被称作“barioutang”，也未解释为何猎杀后立即被处理，其紧迫性是否与环境或时间有关。",
+ "anchor": "Happily about two o’clock Ned Land brought down a magnificent hog, fro",
+ "offset": 104,
+ "usage": {
+  "completion_tokens": 121,
+  "prompt_tokens": 262,
+  "total_tokens": 383,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "野猪"
+ ]
+}

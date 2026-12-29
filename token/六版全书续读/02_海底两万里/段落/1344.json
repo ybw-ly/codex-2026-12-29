@@ -1,0 +1,112 @@
+{
+ "id": 1344,
+ "text": "At this moment there opened before us a large grotto, dug in a picturesque heap of rocks, and carpeted with all the thick warp of the submarine flora. At first it seemed very dark to me. The solar rays seemed to be extinguished by successive gradations, until its vague transparency became nothing more than drowned light. Captain Nemo entered; we followed. My eyes soon accustomed themselves to this relative state of darkness. I could distinguish the arches springing capriciously from natural pillars, standing broad upon their granite base, like the heavy columns of Tuscan architecture. Why had our incomprehensible guide led us to the bottom of this submarine crypt? I was soon to know. After descending a rather sharp declivity, our feet trod the bottom of a kind of circular pit. There Captain Nemo stopped, and with his hand indicated an object I had not yet perceived. It was an oyster of extraordinary dimensions, a gigantic tridacne, a goblet which could have contained a whole lake of holy water, a basin the breadth of which was more than two yards and a half, and consequently larger than that ornamenting the saloon of the Nautilus. I approached this extraordinary mollusk. It adhered by its byssus to a table of granite, and there, isolated, it developed itself in the calm waters of the grotto. I estimated the weight of this tridacne at 600 pounds. Such an oyster would contain thirty pounds of meat; and one must have the stomach of a Gargantua to demolish some dozens of them.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "34",
+   1497
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "grotto",
+  "tridacne",
+  "granite",
+  "oyster"
+ ],
+ "spans": [
+  [
+   0,
+   150
+  ],
+  [
+   150,
+   186
+  ],
+  [
+   186,
+   322
+  ],
+  [
+   322,
+   357
+  ],
+  [
+   357,
+   428
+  ],
+  [
+   428,
+   591
+  ],
+  [
+   591,
+   672
+  ],
+  [
+   672,
+   692
+  ],
+  [
+   692,
+   787
+  ],
+  [
+   787,
+   878
+  ],
+  [
+   878,
+   1123
+  ],
+  [
+   1123,
+   1148
+  ],
+  [
+   1148,
+   1189
+  ],
+  [
+   1189,
+   1312
+  ],
+  [
+   1312,
+   1367
+  ],
+  [
+   1367,
+   1497
+  ]
+ ],
+ "center": [
+  0,
+  150
+ ],
+ "quote": "At this moment there opened before us a large grotto, dug in a picturesque heap of rocks, and carpeted with all the thick warp of the submarine flora.",
+ "contrast": " The solar rays seemed to be extinguished by successive gradations, until its vague transparency became nothing more than drowned light.",
+ "previous": 0.8137724995613098,
+ "link": 2159,
+ "similarity": 0.8068,
+ "note": "延续上段，线索「until」。跨章 2159，共词 dozens, bottom, soon, submarine。",
+ "ask": "结合「grotto」，观察者看不到什么？",
+ "interpretation": "此刻，眼前豁然开朗，一个巨大的洞穴展现在我们面前，它由风景如画的岩石堆砌而成。这一描述明示了环境的自然构造与视觉美感，暗示洞穴非人工开凿，而是地质与生物共同塑造的产物。短语“dug in a picturesque heap of rocks”强调其原始性与艺术性，与后文“submarine flora”形成生态呼应。然而，原文未解释为何此洞穴会成为Nemo引导我们至此的目的地，其功能或象征意义仍悬而未决。",
+ "anchor": "At this moment there opened before us a large grotto, dug in a picture",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 445,
+  "total_tokens": 565,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

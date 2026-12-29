@@ -1,0 +1,72 @@
+{
+ "id": 764,
+ "text": "September 9th, the ice began to move, and roarings like thunder were heard at a distance as the islands split and cracked in every direction. We were in the most imminent peril; but, as we could only remain passive, my chief attention was occupied by my unfortunate guest, whose illness increased in such a degree that he was entirely confined to his bed. The ice cracked behind us, and was driven with force towards the north; a breeze sprung from the west, and on the 11 th the passage towards the south became perfectly free. When the sailors saw this, and that their return to their native country was apparently assured, a shout of tumultuous joy broke from them, loud and long-continued. Frankenstein, who was dozing, awoke and asked the cause of the tumult. “They shout,” I said, “because they will soon return to England.”",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "60",
+   830
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "cracked",
+  "shout",
+  "roarings",
+  "split"
+ ],
+ "spans": [
+  [
+   0,
+   141
+  ],
+  [
+   141,
+   355
+  ],
+  [
+   355,
+   528
+  ],
+  [
+   528,
+   693
+  ],
+  [
+   693,
+   764
+  ],
+  [
+   764,
+   830
+  ]
+ ],
+ "center": [
+  0,
+  141
+ ],
+ "quote": "September 9th, the ice began to move, and roarings like thunder were heard at a distance as the islands split and cracked in every direction.",
+ "contrast": " We were in the most imminent peril; but, as we could only remain passive, my chief attention was occupied by my unfortunate guest, whose illness increased in such a degree that he was entirely confined to his bed.",
+ "previous": 0.5469089150428772,
+ "link": 635,
+ "similarity": 0.7117,
+ "note": "邻段对照，线索「but」。跨章 635，共词 passage, soon。",
+ "ask": "结合「cracked」，行动改变了谁的处境？",
+ "interpretation": "九月九日，冰层开始移动，远处传来如雷般的轰鸣，岛屿随之四面崩裂。这一自然现象标志着冰封环境的剧变，直接威胁到船上人员的安全，也暗示着冰障的消退。冰裂声与移动方向（向北）为后续冰面解冻铺路，为船员最终脱困创造条件。但原文未说明冰层移动是否因气候突变或洋流作用，也未解释为何冰裂声如此剧烈，其物理机制未被解释。",
+ "anchor": "September 9th, the ice began to move, and roarings like thunder were h",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 115,
+  "prompt_tokens": 298,
+  "total_tokens": 413,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

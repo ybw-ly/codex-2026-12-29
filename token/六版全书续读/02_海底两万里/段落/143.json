@@ -1,0 +1,67 @@
+{
+ "id": 143,
+ "text": "The 30th of June, the frigate spoke to some American whalers, from whom we learned that they knew nothing about the narwhal. But one of them, the captain of the Monroe, knowing that Ned Land had shipped on board the Abraham Lincoln, begged for his help in chasing a whale they had in sight. Commander Farragut, desirous of seeing Ned Land at work, gave him permission to go on board the Monroe. And fate served our Canadian so well that, instead of one whale, he harpooned two with a double blow, striking one straight to the heart and catching the other after some minutes’ pursuit.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "4",
+   583
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "monroe",
+  "whale",
+  "chasing",
+  "desirous"
+ ],
+ "spans": [
+  [
+   0,
+   124
+  ],
+  [
+   124,
+   290
+  ],
+  [
+   290,
+   394
+  ],
+  [
+   394,
+   583
+  ]
+ ],
+ "center": [
+  0,
+  124
+ ],
+ "quote": "The 30th of June, the frigate spoke to some American whalers, from whom we learned that they knew nothing about the narwhal.",
+ "contrast": " But one of them, the captain of the Monroe, knowing that Ned Land had shipped on board the Abraham Lincoln, begged for his help in chasing a whale they had in sight.",
+ "previous": 0.5847994089126587,
+ "link": 101,
+ "similarity": 0.7483,
+ "note": "邻段对照，线索「But」。跨章 101，共词 board, farragut, narwhal, frigate。",
+ "ask": "结合「monroe」，答复改变了先前哪项要求？",
+ "interpretation": "六月三十日，护卫舰与几艘美国捕鲸船相遇，其中一艘名为“Monroe”的船长因知晓加拿大人Ned Land曾登船“亚伯拉罕·林肯号”，请求他协助捕鲸。指挥官法拉格特为观察Ned Land的捕鲸能力，准许其登船。Ned Land果然不负所望，一击双鲸，一鲸直中要害，另一鲸经追捕后被捕获。此处“spoke to”指海上相遇交流，与后续请求协助形成因果。未解问题：为何Ned Land在“亚伯拉罕·林肯号”上未被安排捕鲸任务，却因偶然被邀请？",
+ "anchor": "The 30th of June, the frigate spoke to some American whalers, from who",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 153,
+  "prompt_tokens": 253,
+  "total_tokens": 406,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "亚伯拉罕·林肯号",
+  "亚伯拉罕·林肯号"
+ ]
+}

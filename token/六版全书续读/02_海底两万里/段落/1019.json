@@ -1,0 +1,76 @@
+{
+ "id": 1019,
+ "text": "“Savages!” he echoed ironically. “So you are astonished, professor, at having set foot on a strange land and finding savages? Savages! Where are there not any? Besides, are they worse than others, these whom you call savages?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "21",
+   226
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "savages",
+  "echoed",
+  "ironically",
+  "worse"
+ ],
+ "spans": [
+  [
+   0,
+   10
+  ],
+  [
+   10,
+   32
+  ],
+  [
+   32,
+   125
+  ],
+  [
+   125,
+   134
+  ],
+  [
+   134,
+   159
+  ],
+  [
+   159,
+   226
+  ]
+ ],
+ "center": [
+  32,
+  125
+ ],
+ "quote": " “So you are astonished, professor, at having set foot on a strange land and finding savages?",
+ "contrast": "“Savages!”",
+ "previous": 0.7891995906829834,
+ "link": 1267,
+ "similarity": 0.7141,
+ "note": "延续上段。跨章 1267，向量相近，未命中共词。",
+ "ask": "结合「savages」，观察者看不到什么？",
+ "interpretation": "该短语是说话者对教授的反问，意在揭示教授对陌生土地与原住民的震惊实属多余。说话者以“教授”称呼对方，暗示其学术身份，却用“astonished”一词讽刺其认知局限。此句与后文“Savages!”形成语义张力，前者强调教授的惊讶，后者则质疑其价值判断。未解决的问题：说话者如何定义“陌生土地”与“野蛮人”的边界？是否隐含文化优越感？",
+ "anchor": "“So you are astonished, professor, at having set foot on a strange lan",
+ "offset": 33,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 170,
+  "total_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 95
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "教授",
+  "陌生土地",
+  "野蛮人"
+ ]
+}

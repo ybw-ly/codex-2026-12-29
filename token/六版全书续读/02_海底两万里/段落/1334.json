@@ -1,0 +1,52 @@
+{
+ "id": 1334,
+ "text": "One last question remained to ask of Captain Nemo.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "24",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "remained",
+  "question",
+  "last",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ]
+ ],
+ "center": [
+  0,
+  50
+ ],
+ "quote": "One last question remained to ask of Captain Nemo.",
+ "contrast": "",
+ "previous": 0.5964909195899963,
+ "link": 604,
+ "similarity": 0.8554,
+ "note": "邻段对照。跨章 604，共词 question, last, nemo。",
+ "ask": "结合「remained」，答复改变了先前哪项要求？",
+ "interpretation": "该句表明在当前情境下，尚有一项未被提出或解答的问题，对象是船长尼莫。它暗示此前已有若干问题被讨论或询问，但仍未完成对尼莫的质询。此短语具有悬置感，预示即将展开的对话或揭示。未解决的问题在于：究竟为何此问题被保留到最后？是否因尼莫的神秘性或情节需要？原文未说明其优先级或动机。",
+ "anchor": "One last question remained to ask of Captain Nemo.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 122,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

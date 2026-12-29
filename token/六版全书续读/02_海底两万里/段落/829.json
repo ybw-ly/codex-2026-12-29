@@ -1,0 +1,52 @@
+{
+ "id": 829,
+ "text": "“We are there now.”",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "22",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“We are there now.”",
+ "contrast": "",
+ "previous": 0.6051487922668457,
+ "link": 1559,
+ "similarity": 0.6995,
+ "note": "邻段对照。跨章 1559，向量相近，未命中共词。",
+ "ask": "结合「“We are there now.”」，行动改变了谁的处境？",
+ "interpretation": "“我们已经在那里了”是当前段落中明确陈述的结论性语句，表明某种状态或目标已达成。它与前文所述的行动或准备过程形成呼应，暗示此前的铺垫已导向此结果。该短语具有总结性，但未说明“那里”具体指代何地或何事，也未解释为何此刻认定“已到达”。原文未解决“那里”的确切含义及其判定标准。",
+ "anchor": "“We are there now.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 110,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们已经在那里了",
+  "那里",
+  "已到达",
+  "那里"
+ ]
+}

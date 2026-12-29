@@ -1,0 +1,69 @@
+{
+ "id": 260,
+ "text": "I cannot pretend to describe what I then felt. I had before experienced sensations of horror; and I have endeavoured to bestow upon them adequate expressions, but words cannot convey an idea of the heart-sickening despair that I then endured. The person to whom I addressed myself added, that Justine had already confessed her guilt. “That evidence,” he observed, “was hardly required in so glaring a case, but I am glad of it; and, indeed, none of our judges like to condemn a criminal upon circumstantial evidence, be it ever so decisive.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "14",
+   541
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "evidence",
+  "adequate",
+  "condemn",
+  "circumstantial"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ],
+  [
+   46,
+   242
+  ],
+  [
+   242,
+   333
+  ],
+  [
+   333,
+   541
+  ]
+ ],
+ "center": [
+  46,
+  242
+ ],
+ "quote": " I had before experienced sensations of horror; and I have endeavoured to bestow upon them adequate expressions, but words cannot convey an idea of the heart-sickening despair that I then endured.",
+ "contrast": " “That evidence,” he observed, “was hardly required in so glaring a case, but I am glad of it; and, indeed, none of our judges like to condemn a criminal upon circumstantial evidence, be it ever so decisive.”",
+ "previous": 0.6565470099449158,
+ "link": 641,
+ "similarity": 0.7291,
+ "note": "邻段对照，线索「but」。跨章 641，共词 idea, horror, words, ever。",
+ "ask": "结合「evidence」，动机来自自述还是旁观推断？",
+ "interpretation": "作者此前曾感受过恐怖，且曾努力用语言表达，但当前情境的绝望远超以往。此句明示作者有经验积累，但强调“无法传达”，凸显当前情绪的极端性。与后文“Justine已认罪”形成对比：过去恐惧可言，此刻绝望不可言。未解决的问题：为何作者强调“曾尽力表达”，却仍称“无法传达”？是否暗示语言系统本身对极端情绪的失效？",
+ "anchor": "I had before experienced sensations of horror; and I have endeavoured ",
+ "offset": 47,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 231,
+  "total_tokens": 331,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无法传达",
+  "Justine已认罪",
+  "曾尽力表达",
+  "无法传达"
+ ]
+}

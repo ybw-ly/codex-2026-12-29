@@ -1,0 +1,84 @@
+{
+ "id": 2322,
+ "text": "Captain Nemo was terrible to hear; he was still more terrible to see. His face was deadly pale, with a spasm at his heart. For an instant it must have ceased to beat. His pupils were fearfully contracted. He did not speak, he roared, as, with his body thrown forward, he wrung the Canadian’s shoulders. Then, leaving him, and turning to the ship of war, whose shot was still raining around him, he exclaimed, with a powerful voice, “Ah, ship of an accursed nation, you know who I am! I do not want your colors to know you by. Look and I will show you mine!”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "25",
+   557
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "terrible",
+  "pupils",
+  "roared",
+  "accursed"
+ ],
+ "spans": [
+  [
+   0,
+   69
+  ],
+  [
+   69,
+   122
+  ],
+  [
+   122,
+   166
+  ],
+  [
+   166,
+   204
+  ],
+  [
+   204,
+   302
+  ],
+  [
+   302,
+   483
+  ],
+  [
+   483,
+   525
+  ],
+  [
+   525,
+   557
+  ]
+ ],
+ "center": [
+  0,
+  69
+ ],
+ "quote": "Captain Nemo was terrible to hear; he was still more terrible to see.",
+ "contrast": " His face was deadly pale, with a spasm at his heart.",
+ "previous": 0.707866370677948,
+ "link": 1129,
+ "similarity": 0.8087,
+ "note": "延续上段。跨章 1129，共词 know, shoulders, face, body。",
+ "ask": "结合「terrible」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语强调尼莫船长的威慑力不仅体现在声音上，更在视觉上令人恐惧。他面色惨白、瞳孔收缩、心脏似停跳，这些生理细节强化了“更可怕”的视觉冲击。他咆哮而非言语，以肢体动作和怒吼展示力量，与后文“展示旗帜”形成动作与姿态的递进。未解决的问题：为何他选择“展示旗帜”而非直接攻击？是否暗示其身份认同或复仇动机？",
+ "anchor": "Captain Nemo was terrible to hear; he was still more terrible to see.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 253,
+  "total_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "更可怕",
+  "展示旗帜",
+  "展示旗帜"
+ ]
+}

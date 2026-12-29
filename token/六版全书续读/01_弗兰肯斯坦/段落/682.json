@@ -1,0 +1,58 @@
+{
+ "id": 682,
+ "text": "Elizabeth observed my agitation for some time in timid and fearful silence; but there was something in my glance which communicated terror to her, and trembling she asked, “What is it that agitates you, my dear Victor? What is it you fear?”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "5",
+   240
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "agitates",
+  "glance",
+  "timid",
+  "communicated"
+ ],
+ "spans": [
+  [
+   0,
+   218
+  ],
+  [
+   218,
+   240
+  ]
+ ],
+ "center": [
+  0,
+  218
+ ],
+ "quote": "Elizabeth observed my agitation for some time in timid and fearful silence; but there was something in my glance which communicated terror to her, and trembling she asked, “What is it that agitates you, my dear Victor?",
+ "contrast": " What is it you fear?”",
+ "previous": 0.5502863526344299,
+ "link": 162,
+ "similarity": 0.6886,
+ "note": "邻段对照，线索「but」。跨章 162，共词 victor, dear。",
+ "ask": "结合「agitates」，动机来自自述还是旁观推断？",
+ "interpretation": "伊丽莎白目睹我情绪激动，却以怯懦沉默应对，说明她虽察觉异常，却因恐惧而不敢直面。她的“timid and fearful silence”暗示她内心不安，可能源于对未知威胁的预感。此短语与后文“glance communicated terror”形成因果：我的眼神引发她的恐惧，而她沉默是恐惧的外在表现。未解问题：为何她不主动询问或寻求解释？是性格使然，还是另有隐情？",
+ "anchor": "Elizabeth observed my agitation for some time in timid and fearful sil",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 163,
+  "total_tokens": 270,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "glance communicated terror"
+ ]
+}

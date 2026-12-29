@@ -1,0 +1,61 @@
+{
+ "id": 1955,
+ "text": "“Over it, sir!” said Captain Nemo quietly. “No, not over it, but under it!”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "20",
+   75
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "quietly",
+  "nemo"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   42
+  ],
+  [
+   42,
+   75
+  ]
+ ],
+ "center": [
+  42,
+  75
+ ],
+ "quote": " “No, not over it, but under it!”",
+ "contrast": " said Captain Nemo quietly.",
+ "previous": 0.6880618333816528,
+ "link": 2297,
+ "similarity": 0.7736,
+ "note": "延续上段，线索「but」。跨章 2297，共词 nemo。",
+ "ask": "结合「quietly」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是尼摩船长对“在它上面”的否定，明确指出应“在它下面”，暗示行动方向或位置需调整。此回应与前文“Over it, sir!”形成直接对立，体现决策的修正。其“under it”可能指避开表面或进入水下，但原文未说明“它”具体指代何物，也未解释为何需从“下”而非“上”操作，这一语义模糊点尚未解决。",
+ "anchor": "“No, not over it, but under it!”",
+ "offset": 43,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 134,
+  "total_tokens": 235,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在它上面",
+  "在它下面"
+ ]
+}

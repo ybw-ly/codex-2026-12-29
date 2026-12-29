@@ -1,0 +1,49 @@
+{
+ "id": 1256,
+ "text": "“Certainly, captain.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "7",
+   21
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "certainly"
+ ],
+ "spans": [
+  [
+   0,
+   21
+  ]
+ ],
+ "center": [
+  0,
+  21
+ ],
+ "quote": "“Certainly, captain.”",
+ "contrast": "",
+ "previous": 0.36640477180480957,
+ "link": 200,
+ "similarity": 0.836,
+ "note": "与上段关联较弱。跨章 200，共词 certainly。",
+ "ask": "结合「certainly」，行动改变了谁的处境？",
+ "interpretation": "“Certainly, captain.” 是一句明确的回应，表明说话者接受命令或请求，语气恭敬且服从。它与上下文中的指挥关系直接关联，暗示说话者身份为下属，而“captain”是其上级。该短语无修饰，结构简洁，体现军事或权威场景中的标准应答。未解决的问题：为何说话者在此刻选择如此正式的回应，而非其他可能的表达？",
+ "anchor": "“Certainly, captain.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 110,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

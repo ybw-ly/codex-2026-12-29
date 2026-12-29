@@ -1,0 +1,104 @@
+{
+ "id": 1851,
+ "text": "All the day of the 22d of February we passed in the Sargasso Sea, where such fish as are partial to marine plants and fuci find abundant nourishment. The next, the ocean had returned to its accustomed aspect. From this time for nineteen days, from the 23d of February to the 12th of March, the Nautilus kept in the middle of the Atlantic, carrying us at a constant speed of a hundred leagues in twenty-four hours. Captain Nemo evidently intended accomplishing his submarine programme, and I imagined that he intended, after doubling Cape Horn, to return to the Australian seas of the Pacific. Ned Land had cause for fear. In these large seas, void of islands, we could not attempt to leave the boat. Nor had we any means of opposing Captain Nemo’s will. Our only course was to submit; but what we could neither gain by force nor cunning, I liked to think might be obtained by persuasion. This voyage ended, would he not consent to restore our liberty, under an oath never to reveal his existence—an oath of honor which we should have religiously kept? But we must consider that delicate question with the captain. But was I free to claim this liberty? Had he not himself said from the beginning, in the firmest manner, that the secret of his life exacted from him our lasting imprisonment on board the Nautilus? And would not my four months’ silence appear to him a tacit acceptance of our situation? And would not a return to the subject result in raising suspicions which might be hurtful to our projects if at some future time a favorable opportunity offered to return to them?",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "6",
+   1580
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "oath",
+  "intended",
+  "return",
+  "february"
+ ],
+ "spans": [
+  [
+   0,
+   149
+  ],
+  [
+   149,
+   208
+  ],
+  [
+   208,
+   413
+  ],
+  [
+   413,
+   592
+  ],
+  [
+   592,
+   621
+  ],
+  [
+   621,
+   699
+  ],
+  [
+   699,
+   753
+  ],
+  [
+   753,
+   887
+  ],
+  [
+   887,
+   1051
+  ],
+  [
+   1051,
+   1113
+  ],
+  [
+   1113,
+   1151
+  ],
+  [
+   1151,
+   1311
+  ],
+  [
+   1311,
+   1400
+  ],
+  [
+   1400,
+   1580
+  ]
+ ],
+ "center": [
+  0,
+  149
+ ],
+ "quote": "All the day of the 22d of February we passed in the Sargasso Sea, where such fish as are partial to marine plants and fuci find abundant nourishment.",
+ "contrast": " Our only course was to submit; but what we could neither gain by force nor cunning, I liked to think might be obtained by persuasion.",
+ "previous": 0.4526118040084839,
+ "link": 2159,
+ "similarity": 0.8531,
+ "note": "邻段对照，线索「but」。跨章 2159，共词 return, liked, four, fuci。",
+ "ask": "结合「oath」，动机来自自述还是旁观推断？",
+ "interpretation": "二月二十二日全天航行于萨拉戈萨海，此处海藻丰茂，适合依赖海生植物与海带的鱼类栖息。此段明示航行状态与生态背景，暗示环境对后续行动无碍。但未说明为何停留此地，亦未解释此停留与船长计划的关联性，更未交代是否为刻意观察或被迫停泊。此细节虽具地理意义，却未解答船长为何在此处停留，是否为战略部署之开端。",
+ "anchor": "All the day of the 22d of February we passed in the Sargasso Sea, wher",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 460,
+  "total_tokens": 569,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

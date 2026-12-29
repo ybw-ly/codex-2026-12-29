@@ -1,0 +1,23 @@
+def serial(n, setup=3, press=2):
+    return n * (setup + press)
+
+def alternate(n, setup=3, press=2):
+    return setup + press + (n - 1) * max(setup, press)
+
+def compare(n, workers=2):
+    if n < 1 or workers < 1:
+        raise ValueError("版数与人数应为正整数")
+    return serial(n) - (alternate(n) if workers >= 2 else serial(n))
+
+if __name__ == "__main__":
+    assert compare(1, 2) == 0
+    assert compare(6, 1) == 0
+    assert compare(6, 2) == 10
+    assert compare(20, 2) == 38
+    try:
+        compare(0, 1)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("expected ValueError")
+    print("5 replay cases verified")

@@ -1,0 +1,52 @@
+{
+ "id": 2264,
+ "text": "“But I and my companions are ready to keep this manuscript in store; and, if you will put us at liberty—”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "29",
+   105
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "store",
+  "manuscript",
+  "keep",
+  "liberty"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ]
+ ],
+ "center": [
+  0,
+  105
+ ],
+ "quote": "“But I and my companions are ready to keep this manuscript in store; and, if you will put us at liberty—”",
+ "contrast": "",
+ "previous": 0.29654091596603394,
+ "link": 1132,
+ "similarity": 0.6231,
+ "note": "与上段关联较弱，线索「But」。跨章 1132，共词 companions。",
+ "ask": "结合「store」，答复改变了先前哪项要求？",
+ "interpretation": "说话者与同伴愿保管该手稿，前提是对方允许他们自由行动。此句表明保管行为是条件性承诺，暗示手稿价值或敏感性，需获授权方可保留。\"in store\" 暗示暂存非永久处置，与“if you will put us at liberty”形成条件呼应。未解决的问题：为何说话者需对方许可？是否涉及所有权或保密协议？",
+ "anchor": "“But I and my companions are ready to keep this manuscript in store; a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 140,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

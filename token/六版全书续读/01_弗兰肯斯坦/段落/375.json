@@ -1,0 +1,83 @@
+{
+ "id": 375,
+ "text": "“Of what a strange nature is knowledge! It clings to the mind, when it has once seized on it, like a lichen on the rock. I wished sometimes to shake off all thought and feeling; but I learned that there was but one means to overcome the sensation of pain, and that was death—a state which I feared yet did not understand. I admired virtue and good feelings, and loved the gentle manners and amiable qualities of my cottagers; but I was shut out from intercourse with them, except through means which I obtained by stealth, when I was unseen and unknown, and which rather increased than satisfied the desire I had of becoming one among my fellows. The gentle words of Agatha, and the animated smiles of the charming Arabian, were not for me. The mild exhortations of the old man, and the lively conversation of the loved Felix, were not for me. Miserable, unhappy wretch!",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "20",
+   870
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "means",
+  "fellows",
+  "exhortations",
+  "loved"
+ ],
+ "spans": [
+  [
+   0,
+   39
+  ],
+  [
+   39,
+   120
+  ],
+  [
+   120,
+   321
+  ],
+  [
+   321,
+   566
+  ],
+  [
+   566,
+   646
+  ],
+  [
+   646,
+   740
+  ],
+  [
+   740,
+   843
+  ],
+  [
+   843,
+   870
+  ]
+ ],
+ "center": [
+  740,
+  843
+ ],
+ "quote": " The mild exhortations of the old man, and the lively conversation of the loved Felix, were not for me.",
+ "contrast": " I wished sometimes to shake off all thought and feeling; but I learned that there was but one means to overcome the sensation of pain, and that was death—a state which I feared yet did not understand.",
+ "previous": 0.7125096321105957,
+ "link": 353,
+ "similarity": 0.7743,
+ "note": "延续上段，线索「but」。跨章 353，共词 gentle, agatha, wretch, felix。",
+ "ask": "结合「means」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语描述主角对老者温和劝诫与费利克斯活泼交谈的排斥，暗示其内心隔绝与社交渴望的矛盾。他虽向往这些正面互动，却因身份隐匿而无法真正参与，强化其“被排斥”的处境。原文未解决的问题是：为何他明知这些交流“非为我”，仍持续渴望融入？这是否源于深层心理需求，或仅是表面的社交饥渴？",
+ "anchor": "The mild exhortations of the old man, and the lively conversation of t",
+ "offset": 741,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 306,
+  "total_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被排斥",
+  "非为我"
+ ]
+}

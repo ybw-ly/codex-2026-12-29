@@ -1,0 +1,78 @@
+{
+ "id": 81,
+ "text": "“You see, my friend, it has to do with the monster—the famous narwhal. We are going to purge it from the seas. The author of a work in quarto, in two volumes, on the ‘Mysteries of the Great Submarine Grounds’ cannot forbear embarking with Commander Farragut. A glorious mission, but a dangerous one! We cannot tell where we may go; these animals can be very capricious. But we will go whether or no; we have got a captain who is pretty wide awake.”",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "29",
+   448
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "purge",
+  "quarto",
+  "grounds",
+  "glorious"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ],
+  [
+   70,
+   110
+  ],
+  [
+   110,
+   258
+  ],
+  [
+   258,
+   299
+  ],
+  [
+   299,
+   369
+  ],
+  [
+   369,
+   448
+  ]
+ ],
+ "center": [
+  0,
+  70
+ ],
+ "quote": "“You see, my friend, it has to do with the monster—the famous narwhal.",
+ "contrast": " A glorious mission, but a dangerous one!",
+ "previous": 0.30096161365509033,
+ "link": 2319,
+ "similarity": 0.7938,
+ "note": "与上段关联较弱，线索「but」。跨章 2319，共词 farragut, narwhal, dangerous, monster。",
+ "ask": "结合「purge」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话开门见山，将话题引向“怪物”——即著名的独角鲸，暗示即将展开的行动与其相关。说话者以“你瞧，朋友”拉近距离，语气带点戏剧性，强调事件的重要性。短语“the famous narwhal”明确点出目标对象，但未说明“怪物”是真实生物还是传说，也未解释为何要“清除”它。此处明示了行动对象，但未解决“清除”的动机或科学依据。",
+ "anchor": "“You see, my friend, it has to do with the monster—the famous narwhal.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 104,
+  "prompt_tokens": 231,
+  "total_tokens": 335,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "怪物",
+  "你瞧，朋友",
+  "怪物",
+  "清除",
+  "清除"
+ ]
+}

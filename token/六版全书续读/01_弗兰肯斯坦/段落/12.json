@@ -1,0 +1,112 @@
+{
+ "id": 12,
+ "text": "I am already far north of London; and as I walk in the streets of Petersburgh, I feel a cold northern breeze play upon my cheeks, which braces my nerves, and fills me with delight. Do you understand this feeling? This breeze, which has travelled from the regions towards which I am advancing, gives me a foretaste of those icy climes. Inspirited by this wind of promise, my day dreams become more fervent and vivid. I try in vain to be persuaded that the pole is the seat of frost and desolation; it ever presents itself to my imagination as the region of beauty and delight. There, Margaret, the sun is for ever visible; its broad disk just skirting the horizon, and diffusing a perpetual splendour. There—for with your leave, my sister, I will put some trust in preceding navigators—there snow and frost are banished; and, sailing over a calm sea, we may be wafted to a land surpassing in wonders and in beauty every region hitherto discovered on the habitable globe. Its productions and features may be without example, as the phenomena of the heavenly bodies undoubtedly are in those undiscovered solitudes. What may not be expected in a country of eternal hght? I may there discover the wondrous power which attracts the needle; and may regulate a thousand celestial observations, that require only this voyage to render their seeming eccentricities consistent for ever. I shall satiate my ardent curiosity with the sight of a part of the world never before visited, and may tread a land never before imprinted by the foot of man. These are my enticements, and they are sufficient to conquer all fear of danger or death, and to induce me to commence this laborious voyage with the joy a child feels when he embarks in a little boat, with his holiday mates, on an expedition of discovery up his native river. But, supposing all these conjectures to be false, you cannot contest the inestimable benefit which I shall confer on all mankind to the last generation, by discovering a passage near the pole to those countries, to reach which at present so many months are requisite; or by ascertaining the secret of the magnet, which, if at all possible, can only be effected by an undertaking such as mine.",
+ "chapter": "Letter I",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_prf_r1.html",
+   "14",
+   2205
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "pole",
+  "frost",
+  "region",
+  "breeze"
+ ],
+ "spans": [
+  [
+   0,
+   180
+  ],
+  [
+   180,
+   212
+  ],
+  [
+   212,
+   334
+  ],
+  [
+   334,
+   415
+  ],
+  [
+   415,
+   575
+  ],
+  [
+   575,
+   700
+  ],
+  [
+   700,
+   945
+  ],
+  [
+   945,
+   969
+  ],
+  [
+   969,
+   1111
+  ],
+  [
+   1111,
+   1166
+  ],
+  [
+   1166,
+   1375
+  ],
+  [
+   1375,
+   1535
+  ],
+  [
+   1535,
+   1780
+  ],
+  [
+   1780,
+   1812
+  ],
+  [
+   1812,
+   2057
+  ],
+  [
+   2057,
+   2205
+  ]
+ ],
+ "center": [
+  0,
+  180
+ ],
+ "quote": "I am already far north of London; and as I walk in the streets of Petersburgh, I feel a cold northern breeze play upon my cheeks, which braces my nerves, and fills me with delight.",
+ "contrast": " But, supposing all these conjectures to be false, you cannot contest the inestimable benefit which I shall confer on all mankind to the last generation, by discovering a passage near the pole to those countries, to reach which at present so man",
+ "previous": 0.5656402707099915,
+ "link": 29,
+ "similarity": 0.7998,
+ "note": "邻段对照，线索「But」。跨章 29，共词 land, regions, secret, undertaking。",
+ "ask": "结合「pole」，观察者看不到什么？",
+ "interpretation": "作者已行至伦敦以北，漫步彼得堡街头，寒风拂面，令其精神振奋、心生愉悦。此风来自他即将抵达的极北之地，预示着冰雪奇境，激发其幻想与探索欲。他将极地想象为光明永恒、无霜无雪、充满奇观之地，甚至可借此破解磁力之谜。虽有风险，但其动机源于对未知的渴望与对人类福祉的贡献。未解问题：作者为何如此笃信极地之美与科学价值，而未考虑实际生存挑战或导航风险？",
+ "anchor": "I am already far north of London; and as I walk in the streets of Pete",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 126,
+  "prompt_tokens": 589,
+  "total_tokens": 715,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

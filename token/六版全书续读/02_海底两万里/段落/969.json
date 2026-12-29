@@ -1,0 +1,56 @@
+{
+ "id": 969,
+ "text": "However, a bird peculiar to these lands, and which has never passed the limits of the Arrow and Papuan islands, was wanting in this collection. But fortune reserved it for me before long.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "52",
+   187
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "lands",
+  "arrow",
+  "papuan",
+  "wanting"
+ ],
+ "spans": [
+  [
+   0,
+   143
+  ],
+  [
+   143,
+   187
+  ]
+ ],
+ "center": [
+  0,
+  143
+ ],
+ "quote": "However, a bird peculiar to these lands, and which has never passed the limits of the Arrow and Papuan islands, was wanting in this collection.",
+ "contrast": " But fortune reserved it for me before long.",
+ "previous": 0.6100825071334839,
+ "link": 2162,
+ "similarity": 0.6529,
+ "note": "邻段对照，线索「However」。跨章 2162，共词 peculiar, long。",
+ "ask": "结合「lands」，观察者看不到什么？",
+ "interpretation": "该段落明示一种特有鸟类仅限于箭岛与巴布亚岛之间，从未越界，而当前收藏中缺少它。作者暗示自己后来幸运获得此鸟，暗示其稀缺性与个人际遇。短语“never passed the limits”强调地理限制，与“peculiar to these lands”形成空间限定的双重强调。未解决的问题：为何作者未在初期收集时获得它？是否因地理或时间限制？",
+ "anchor": "However, a bird peculiar to these lands, and which has never passed th",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 154,
+  "total_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

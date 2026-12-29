@@ -1,0 +1,70 @@
+{
+ "id": 1647,
+ "text": "Our speed was now twenty-five miles an hour. It may be well understood that Ned Land, to his great disgust, was obliged to renounce his intended flight. He could not launch the pinnace, going at the rate of twelve or thirteen yards every second. To quit the Nautilus under such conditions would be as bad as jumping from a train going at full speed—an imprudent thing, to say the least of it. Besides, our vessel only mounted to the surface of the waves at night to renew its stock of air; it was steered entirely by the compass and the log.",
+ "chapter": "第 30 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c30_r1.html",
+   "6",
+   541
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "launch",
+  "stock",
+  "renounce",
+  "thirteen"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ],
+  [
+   44,
+   152
+  ],
+  [
+   152,
+   245
+  ],
+  [
+   245,
+   392
+  ],
+  [
+   392,
+   541
+  ]
+ ],
+ "center": [
+  0,
+  44
+ ],
+ "quote": "Our speed was now twenty-five miles an hour.",
+ "contrast": " It may be well understood that Ned Land, to his great disgust, was obliged to renounce his intended flight.",
+ "previous": 0.5860097408294678,
+ "link": 1009,
+ "similarity": 0.7963,
+ "note": "邻段对照。跨章 1009，共词 land, nautilus。",
+ "ask": "结合「launch」，行动改变了谁的处境？",
+ "interpretation": "当前段落明确指出潜艇“鹦鹉螺号”正以每小时二十五英里的速度航行，这一速度使尼德·兰无法实施其逃跑计划。该速度与后文提到的每秒十二至十三码的行进速率相呼应，凸显其高速度带来的物理限制。明示的是速度数值与行动不可行性之间的因果关系。未解决的问题是：为何该速度在夜间仅允许潜艇短暂浮出水面，而未解释其与空气补给机制的直接关联。",
+ "anchor": "Our speed was now twenty-five miles an hour.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 230,
+  "total_tokens": 339,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

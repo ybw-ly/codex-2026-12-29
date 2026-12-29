@@ -1,0 +1,52 @@
+{
+ "id": 214,
+ "text": "“To go instantly to Geneva: come with me, Henry, to order the horses.”",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "20",
+   70
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "horses",
+  "order",
+  "instantly",
+  "henry"
+ ],
+ "spans": [
+  [
+   0,
+   70
+  ]
+ ],
+ "center": [
+  0,
+  70
+ ],
+ "quote": "“To go instantly to Geneva: come with me, Henry, to order the horses.”",
+ "contrast": "",
+ "previous": 0.3915359377861023,
+ "link": 176,
+ "similarity": 0.595,
+ "note": "邻段对照。跨章 176，共词 henry。",
+ "ask": "结合「horses」，行动改变了谁的处境？",
+ "interpretation": "该句明示说话者欲立即前往日内瓦，且需亨利同行协助备马。短语“To go instantly to Geneva”为行动指令，“come with me”为邀请或命令，“to order the horses”是具体执行动作，暗示行程紧迫且需后勤准备。未解决的问题是：为何此行如此紧急？是否与政治或军事事件相关？原文未提供背景或动机。",
+ "anchor": "“To go instantly to Geneva: come with me, Henry, to order the horses.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 134,
+  "total_tokens": 221,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,72 @@
+{
+ "id": 137,
+ "text": "I see by your eagerness, and the wonder and hope which your eyes express, my friend, that you expect to be informed of the secret with which I am acquainted; that cannot be: listen patiently until the end of my story, and you will easily perceive why I am reserved upon that subject. I will not lead you on, unguarded and ardent as I then was, to your destruction and infallible misery. Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge, and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "7",
+   640
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "unguarded",
+  "example",
+  "acquirement",
+  "eagerness"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   283
+  ],
+  [
+   283,
+   386
+  ],
+  [
+   386,
+   631
+  ],
+  [
+   631,
+   640
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "I see by your eagerness, and the wonder and hope which your eyes express, my friend, that you expect to be informed of the secret with which I am acquainted; that cannot be: listen patiently until the end of my story, and you will easily perceiv",
+ "contrast": " Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge, and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature wi",
+ "previous": 0.6403824090957642,
+ "link": 77,
+ "similarity": 0.7618,
+ "note": "邻段对照，线索「until」。跨章 77，共词 perceive, will, easily, knowledge。",
+ "ask": "结合「unguarded」，观察者看不到什么？",
+ "interpretation": "作者通过观察对方眼神中的急切、惊奇与希望，判断其渴望得知秘密。这一观察是直接明示的，表明作者具备敏锐的察言观色能力，也暗示对方尚未理解“知识危险”的核心。作者因此拒绝直接告知，将此作为后续警示的铺垫。但未说明对方是否真正理解“危险”含义，也未解释为何“眼睛”成为判断依据——这仍是未解之谜。",
+ "anchor": "I see by your eagerness, and the wonder and hope which your eyes expre",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 261,
+  "total_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "知识危险",
+  "危险",
+  "眼睛"
+ ]
+}

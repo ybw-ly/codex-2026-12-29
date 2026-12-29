@@ -1,0 +1,525 @@
+[
+  {
+    "name": "战术地图",
+    "source": "暗精灵战术地图_灰暗插画_04.png",
+    "inputSha": "6bed68a37706646397bf229dbfb0b772ae5e81e4e420e4003388adaecaad241a",
+    "summary": "原件 1120 × 1120，画稿 970 × 970　·　一张带有菱形网格的深色背景图，图中散布着多个不规则色块：橙色块位于中左、中下、右下；绿色块位于中右、右下；紫色块位于中上、中左、中右、右下；灰色块位于中上偏右；另有几个小灰块和一个灰白色小矩形块位于中左下方。整体为平面构图，无真实体积或空间纵深。　·　本机视觉讲解 + 分层取样",
+    "count": 8,
+    "package": "11_战术地图.zip",
+    "sha": "5dcbaac65eeaa6c45b1dc4f96d65aae9104886b63ed59665fbcd47dd7e1d4030",
+    "proof": {
+      "op": "resize",
+      "args": {
+        "width": 680,
+        "height": 680,
+        "fit": "fill"
+      },
+      "id": "made:775de872c5cb6b3a44a530238fe25abb",
+      "version": "9ef08abb84cc587a",
+      "sha": "22e4b394b410495895ad70ec4a093554edb56a310f2a2ebab7f1004e5aa86af3"
+    },
+    "final": "合成画.png",
+    "finalSha": "22e4b394b410495895ad70ec4a093554edb56a310f2a2ebab7f1004e5aa86af3",
+    "originalPath": "I:\\03-Assets\\G-跑团素材\\暗精灵战术地图_灰暗插画\\暗精灵战术地图_灰暗插画_04.png",
+    "artCheck": {
+      "w": 970,
+      "h": 970,
+      "alphaExact": true,
+      "transparentPixels": 0,
+      "fifthLayerChanged": 42783
+    }
+  },
+  {
+    "name": "母舰插画",
+    "source": "母舰_骸骨宇航员.png",
+    "inputSha": "605788603424341040092530dbc22597ecc90039c8a621a954df4074a94e0571",
+    "summary": "原件 832 × 1216，画稿 664 × 970　·　一名头盔内露出骷髅头的宇航员，坐姿，身体略微前倾，左手搭在膝盖，右手扶在座椅边缘，背景为舱内结构，右侧有破损的窗户或面板，左上角有方形设备。　·　本机视觉讲解 + 分层取样",
+    "count": 8,
+    "package": "12_母舰插画.zip",
+    "sha": "74fce77b7195c222cab884686369a3a3dc07d4b4bcc9a7ffe886ff5e45c3adad",
+    "proof": {
+      "op": "resize",
+      "args": {
+        "width": 465,
+        "height": 680,
+        "fit": "fill"
+      },
+      "id": "made:67616b3c30468b5faac59ae3b024d26e",
+      "version": "1ff7886a79e05287",
+      "sha": "9b188234890d072a15d69e645f30dc00870e19325257f5ac732c856818e28b3f"
+    },
+    "final": "合成画.png",
+    "finalSha": "9b188234890d072a15d69e645f30dc00870e19325257f5ac732c856818e28b3f",
+    "originalPath": "I:\\03-Assets\\G-跑团素材\\母舰_骸骨宇航员.png",
+    "artCheck": {
+      "w": 664,
+      "h": 970,
+      "alphaExact": true,
+      "transparentPixels": 0,
+      "fifthLayerChanged": 177145
+    }
+  },
+  {
+    "name": "纹理模型甲",
+    "source": "model.glb",
+    "inputSha": "68714985922dc3bf5469e160ef71938735ced26d11e7c0d18e2efc8c05eb7367",
+    "summary": "22,447 顶点 · 40,000 三角面 · 长轴 X　·　按成品拓扑重采样 · 不保留原贴图、原骨架",
+    "count": 7,
+    "package": "21_纹理模型甲.zip",
+    "sha": "1f0c98b11a1cd4700b040ffb604943a4fff77710fefc1b7a3504376bd894d661",
+    "proof": {
+      "op": "transform",
+      "args": {
+        "yaw": 15,
+        "axis": "x",
+        "length": 3,
+        "pivot": "floor"
+      },
+      "id": "made:2c13b515678e7cf199ed1b50d7a802f0",
+      "version": "c575d91ad14611ba",
+      "sha": "226684294db1cf5bf685b0ff03472f72f54893536fcda19ce5987d8194dc8c49"
+    },
+    "final": "装配体.glb",
+    "finalSha": "226684294db1cf5bf685b0ff03472f72f54893536fcda19ce5987d8194dc8c49",
+    "originalPath": "I:\\03-Assets\\模型数字图书馆\\12-开源项目样例\\hunyuan3d-paint-case1\\model.glb"
+  },
+  {
+    "name": "纹理模型乙",
+    "source": "model.glb",
+    "inputSha": "9288dfe1f0a8708863650c72a5cc2c2e434e7737be65cbd0bf2570effe740b8e",
+    "summary": "22,151 顶点 · 40,000 三角面 · 长轴 Y　·　按成品拓扑重采样 · 不保留原贴图、原骨架",
+    "count": 7,
+    "package": "22_纹理模型乙.zip",
+    "sha": "31fe1dd86b92144e38f05d84d723fdf3fee6b050209789499e29ad6f98aa905a",
+    "proof": {
+      "op": "transform",
+      "args": {
+        "yaw": 15,
+        "axis": "x",
+        "length": 3,
+        "pivot": "floor"
+      },
+      "id": "made:7ccda64db92575f6dda6533d8978f694",
+      "version": "00c3841aeb89b1c8",
+      "sha": "0ac48f8a19a48e48c5bc5caf31d469ef12d7ecb999995a6dfe5d565dba2f07de"
+    },
+    "final": "装配体.glb",
+    "finalSha": "0ac48f8a19a48e48c5bc5caf31d469ef12d7ecb999995a6dfe5d565dba2f07de",
+    "originalPath": "I:\\03-Assets\\模型数字图书馆\\12-开源项目样例\\hunyuan3d-paint-case2\\model.glb"
+  },
+  {
+    "name": "扫描鸟",
+    "source": "model.glb",
+    "inputSha": "bb59726f598ab4a4e4c431b9789317f5b2f4252a6fb57364d929f5e1ddd7b5bb",
+    "summary": "7,702 顶点 · 9,477 三角面 · 长轴 X　·　按成品拓扑重采样 · 不保留原贴图、原骨架",
+    "count": 7,
+    "package": "23_扫描鸟.zip",
+    "sha": "aa62c5e7a80881309e37b3a61f1b52ce239ab30dee993c8c41ee1ae676f45675",
+    "proof": {
+      "op": "transform",
+      "args": {
+        "yaw": 15,
+        "axis": "x",
+        "length": 3,
+        "pivot": "floor"
+      },
+      "id": "made:c651963a0d559db7308b1a46af4a846c",
+      "version": "777c937cda59cecb",
+      "sha": "61c533dae6f0cf94ed0d480aae49ac9f0f95150ba541817d925f8b6a1afd39b2"
+    },
+    "final": "装配体.glb",
+    "finalSha": "61c533dae6f0cf94ed0d480aae49ac9f0f95150ba541817d925f8b6a1afd39b2",
+    "originalPath": "I:\\03-Assets\\模型数字图书馆\\12-开源项目样例\\unirig-bird\\model.glb"
+  },
+  {
+    "name": "威尔斯小说选集",
+    "source": "The War of the Worlds.epub",
+    "inputSha": "4a57c5001e082ba03e6ac32de3f7ed5e62935528e0f456d75fd5816a63665942",
+    "summary": "114 节 · 17950 段 · 1015127 字符。展开14689，转向1170，对话1108，追问555　·　逐段词面线索（需核对语义） · 本机模型精读 5 个代表段",
+    "count": 5,
+    "package": "31_威尔斯小说选集.zip",
+    "sha": "13b8e39b501fe8eb8f10b8c75c948175c59088989e426a140494c073bd4f210d",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "Headerb88cf7e122364fba937d38fed17593cd=>修订稿"
+      },
+      "id": "made:3015a5bdd9c3d07d6dd497992db1dd84",
+      "version": "c2ac501f380e017b",
+      "sha": "094eb930895da4621b7ef0cb9e0390e6199db1bc409a912c5ac024d116025252",
+      "parts": [
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Headerb88cf7e122364fba937d38fed17593cd=>修订稿"
+          },
+          "id": "made:3015a5bdd9c3d07d6dd497992db1dd84",
+          "version": "c2ac501f380e017b",
+          "sha": "094eb930895da4621b7ef0cb9e0390e6199db1bc409a912c5ac024d116025252"
+        },
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Header1d7a60317e88405092954376daeec830=>修订稿"
+          },
+          "id": "made:025908ac996a9cb5e389f83726c6b01b",
+          "version": "85bc7fe7cc5d0238",
+          "sha": "93f702d8d78af16b329560f55e136ca01436fa21b9deeba5f78e051778635511"
+        },
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Header0dc92933767f4405b670d07c05f37e0b=>修订稿"
+          },
+          "id": "made:3ff7445f9f0459d10515fc23a684520d",
+          "version": "a59330df5f16dfba",
+          "sha": "ae1f038a1364f23d026c99af0e7878a7aabdd76b1f383baa7e522b05ee61c0dd"
+        },
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Headerc006b67fbe594e07b4fe29ba502ad551=>修订稿"
+          },
+          "id": "made:c5a419fd3f620695fe16bb1a22d2205b",
+          "version": "5417438ba62cb6ea",
+          "sha": "b6f4d5f4930309271bfb43254de2b1def78121a311791313ac8de24774164ef4"
+        },
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Header687f3868e98c494588ce9e1bdcffdd50=>修订稿"
+          },
+          "id": "made:89361aa0f3fe3ce2e3f22b1bc4fe04c3",
+          "version": "2ad0cb5e95379e6a",
+          "sha": "06961712218627d8ef624071fb59d3f24486714670151238d6fe01628bd68019"
+        },
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Header3089fe058f8e452e8985db55373233ea=>修订稿"
+          },
+          "id": "made:0490eef03069a38d8f44148e3a5f2a65",
+          "version": "0e7a33bf3c74c581",
+          "sha": "1be467c16e066fac6704cc9804914319cf140665d45a1ce917e557ad025285e0"
+        }
+      ]
+    },
+    "final": "修订稿.txt",
+    "finalSha": "f9c2877f80a08add9d1b9cd9bc4ab8658d5cf6b62e7d40fdd1680555ac1829dd",
+    "originalPath": "I:\\02-Books\\电子书\\文学小说\\奇幻科幻\\H. G. Wells\\The War of the Worlds.epub",
+    "bookCheck": {
+      "paras": 17950,
+      "deep": 5,
+      "bodyExact": true
+    }
+  },
+  {
+    "name": "营造法式",
+    "source": "营造法式.epub",
+    "inputSha": "bbb1c52987aef116b6c058630566fb64fb09b982d7ac9e860171a27c5879d1fb",
+    "summary": "5 节 · 524 段 · 8155 字符。展开455，对话40，定位10，因果8　·　逐段词面线索（需核对语义） · 本机模型精读 5 个代表段",
+    "count": 5,
+    "package": "32_营造法式.zip",
+    "sha": "cdf3d83a79b4e71150317dc8186fb2de9db452dfdbcb70edb95ab59d6d29e5ea",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "Headere73aa569185c42e9a9b1cf26929a0b54=>修订稿"
+      },
+      "id": "made:f7144a83e79c74297a8588876b98f830",
+      "version": "2ce3c9ba5f7fc9d1",
+      "sha": "cbdc40736f874ec75fd496a2c5212d45cf4d0eeb2ace6a6fb1302647207ed46f"
+    },
+    "final": "修订稿.txt",
+    "finalSha": "cbdc40736f874ec75fd496a2c5212d45cf4d0eeb2ace6a6fb1302647207ed46f",
+    "originalPath": "I:\\02-Books\\电子书\\非虚构\\中文技术与工艺\\营造法式.epub",
+    "bookCheck": {
+      "paras": 524,
+      "deep": 5,
+      "bodyExact": true
+    }
+  },
+  {
+    "name": "齐民要术",
+    "source": "齐民要术.epub",
+    "inputSha": "0e793cb741f556dfd9a2476a38754c289a94d693e0ba3f825ef8cb5cbd8752df",
+    "summary": "101 节 · 17105 段 · 697696 字符。定位6773，展开6152，对话2096，条件1062　·　逐段词面线索（需核对语义） · 本机模型精读 4 个代表段",
+    "count": 5,
+    "package": "33_齐民要术.zip",
+    "sha": "913f4b8bb43f91e16714a795dee5074a4b462315405ac8a55fb1c39963be390b",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "Header63c01e3fb51141ffa3d1ff3ea890d806=>修订稿"
+      },
+      "id": "made:c606d4ab92214652faff92ef1884e322",
+      "version": "e3d7332c2f2f8a46",
+      "sha": "84864985af1e49ed02091266f8a8342b105541b4fdf0aeaf3008684f8f10468e",
+      "parts": [
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Header63c01e3fb51141ffa3d1ff3ea890d806=>修订稿"
+          },
+          "id": "made:c606d4ab92214652faff92ef1884e322",
+          "version": "e3d7332c2f2f8a46",
+          "sha": "84864985af1e49ed02091266f8a8342b105541b4fdf0aeaf3008684f8f10468e"
+        },
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Header0af65dab34974d9f8ce9ba6269ababb2=>修订稿"
+          },
+          "id": "made:4ff620d57099b124795ca0672d9861d9",
+          "version": "090772d9f7daf919",
+          "sha": "2125e2bedc27dcb8dd260999b9a4f35947869fc5ab33e0df14c3fe7ea2173093"
+        },
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Headere80eb1f450d84c6f9b6573bc30e6ba42=>修订稿"
+          },
+          "id": "made:15a40a03162295ad29d3e963844145d0",
+          "version": "0826a7b2ecc2091f",
+          "sha": "4531fabad265fa919095dbd7a68c52e75aca15ad7a4a87b4a036cf45c76c3832"
+        },
+        {
+          "op": "replace",
+          "args": {
+            "rules": "Header55b8148f89be46e889be0082db41180f=>修订稿"
+          },
+          "id": "made:c2574037db2d53a28504bc4fbd400c9a",
+          "version": "daf5d48af95b7cc9",
+          "sha": "a21e99306ce464c1da34c2c81cb929a7a4b4b61b89def97caf40d41d68aca3f7"
+        }
+      ]
+    },
+    "final": "修订稿.txt",
+    "finalSha": "fc1a5c388d9bc95d31589b59fa6faa067efc21d4d4f41617b4efeedd8d405968",
+    "originalPath": "I:\\02-Books\\电子书\\非虚构\\中文技术与工艺\\齐民要术.epub",
+    "bookCheck": {
+      "paras": 17105,
+      "deep": 4,
+      "bodyExact": true
+    }
+  },
+  {
+    "name": "园冶",
+    "source": "园冶.epub",
+    "inputSha": "6241563a06a3220c6dce0f9ae45a3cad1ab2e5f1a8294b4d16f17a402302e54e",
+    "summary": "23 节 · 2541 段 · 140615 字符。展开1275，定位834，条件122，因果111　·　逐段词面线索（需核对语义） · 本机模型精读 5 个代表段",
+    "count": 5,
+    "package": "34_园冶.zip",
+    "sha": "dfb8934925414178ff5fc94f50d7f23c0453c395ad632e0ca692e2cf6437a4a1",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "Headerc44e20c1c0af4801811216d685774108=>修订稿"
+      },
+      "id": "made:85c7a575a20bdf95ca02931eb3219f1e",
+      "version": "2d2b80ede01579f9",
+      "sha": "3d4c2c64082c4a820dea3cc5e325e45638a17abe0261b2e17229fb179533d9aa"
+    },
+    "final": "修订稿.txt",
+    "finalSha": "3d4c2c64082c4a820dea3cc5e325e45638a17abe0261b2e17229fb179533d9aa",
+    "originalPath": "I:\\02-Books\\电子书\\非虚构\\中文技术与工艺\\园冶.epub",
+    "bookCheck": {
+      "paras": 2541,
+      "deep": 5,
+      "bodyExact": true
+    }
+  },
+  {
+    "name": "分册检索",
+    "source": "分册检索.webm",
+    "inputSha": "d7c98775e4c6f073ddf9280d3632ce63054005069f7e09fee1f770eb16cc3215",
+    "summary": "从 4 个界面状态推断，触发位置需校正。",
+    "count": 5,
+    "package": "41_分册检索.zip",
+    "sha": "48af655ed0e77fcb957ce7345c95397dff2fb669263c866d9578b83dea931592",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "<title>=> <title>练习版 · "
+      },
+      "id": "made:7395d7c07d475ae2e25fcfdf7a34cec6",
+      "version": "3b88f4037837f858",
+      "sha": "d1c9433321f97a5a01836aee807fa8f3196659159be03f3bcf5e242629f825c8",
+      "frames": 4
+    },
+    "final": "可操作练习.html",
+    "finalSha": "7c7724a21500daddfc38bd09cf0115a4e7b0bb98a09126b423c4bcab0d405925",
+    "originalPath": "I:\\04-AI\\codex\\2026-12-29\\ui\\work\\r6\\samples\\分册检索.webm"
+  },
+  {
+    "name": "场景手册",
+    "source": "场景搭建手册.webm",
+    "inputSha": "c921706dade5f33254d6114574c23505027e2e63747a7d1866eaff2aeb8009cc",
+    "summary": "从 4 个界面状态推断，触发位置需校正。",
+    "count": 5,
+    "package": "42_场景手册.zip",
+    "sha": "9bc17e6ab4763c68728efffb4c720e3f3965dd4e7c86d17d4f5348093a323070",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "<title>=> <title>练习版 · "
+      },
+      "id": "made:c111354c883556c9ae7ac9cf1b4ab57c",
+      "version": "d1d1537ae8288eaa",
+      "sha": "fb47314b9b5e7573a90451cf726356c5af9c28b2f5b773a0abf6ba4eaa7bec34",
+      "frames": 4
+    },
+    "final": "可操作练习.html",
+    "finalSha": "e55ce462b530ecf5db59dce75dee36f7e593f2be6953d22b71f175208e4a07a3",
+    "originalPath": "I:\\04-AI\\codex\\2026-12-29\\ui\\work\\r6\\samples\\场景搭建手册.webm"
+  },
+  {
+    "name": "讨论画布",
+    "source": "北路讨论画布.png",
+    "inputSha": "236cb4c202f0d9dec537986202fc5d72b1b6d65d70383eef983362b1b2584c48",
+    "summary": "从 1 个界面状态推断，触发位置需校正。",
+    "count": 5,
+    "package": "43_讨论画布.zip",
+    "sha": "74fdf6e962c6046d0227ec51ed49abd6c65d0f156a15f39b95c07a2ff8bfdb0f",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "<title>=> <title>练习版 · "
+      },
+      "id": "made:0038081d7e2ba95419c1ffa878babb4c",
+      "version": "fba834942e93bddc",
+      "sha": "2f53baad7430ad13753d6ba5dc0544eee6a027c3b2203b23c778bcc5fe51bbbd"
+    },
+    "final": "可操作练习.html",
+    "finalSha": "2f53baad7430ad13753d6ba5dc0544eee6a027c3b2203b23c778bcc5fe51bbbd",
+    "originalPath": "I:\\04-AI\\codex\\2026-12-29\\ui\\work\\r6\\samples\\北路讨论画布.png"
+  },
+  {
+    "name": "取材册",
+    "source": "取材册.webm",
+    "inputSha": "d653c6b178186f8a85cc4324a5206f0d68a9efac3cbcc968b46c728f74f866e7",
+    "summary": "从 4 个界面状态推断，触发位置需校正。",
+    "count": 5,
+    "package": "44_取材册.zip",
+    "sha": "8294ff0bfde5f5022b9082d6c55559605197128e6ebc8c0b4c8c23a42f9d50f8",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "<title>=> <title>练习版 · "
+      },
+      "id": "made:8205ff006319ab5b7e18e46897c41e01",
+      "version": "69419dbc15843cb9",
+      "sha": "f3a25effc71db07a383363d7eb3079099a23522cdfd073b99555bb36d5d5f6ad",
+      "frames": 4
+    },
+    "final": "可操作练习.html",
+    "finalSha": "1ee1b33dde14cd41b8110c2ac0e4d247826daf73c74741141f00f35d28daafec",
+    "originalPath": "I:\\04-AI\\codex\\2026-12-29\\ui\\work\\r6\\hold\\取材册.webm"
+  },
+  {
+    "name": "研究工作台",
+    "source": "研究工作台.webm",
+    "inputSha": "d3601ff77d1b9bcedea8ba6ef03c239669de2d4fb78792780effb65ed9ee9228",
+    "summary": "从 4 个界面状态推断，触发位置需校正。",
+    "count": 5,
+    "package": "45_研究工作台.zip",
+    "sha": "f84f4389924793431410f44bfdfa8db87fbadc662f61aaff686b8a843719b830",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "<title>=> <title>练习版 · "
+      },
+      "id": "made:1af1763042026bc5aaaf0a63961edac6",
+      "version": "0d3605fbce110b47",
+      "sha": "f77316d098eb12360d1418bac2c92d9d8b375e54dc38f5327834ef182fa944d8",
+      "frames": 4
+    },
+    "final": "可操作练习.html",
+    "finalSha": "8dc1c5618a1d22221d91a0325981416dff656486bb60fd7f92ecfe474ab5965a",
+    "originalPath": "I:\\04-AI\\codex\\2026-12-29\\ui\\work\\r6\\blind\\研究工作台.webm"
+  },
+  {
+    "name": "片头设计",
+    "source": "7月20日.mp4",
+    "inputSha": "75a1c3e137e09b1604906dfd76b93d8f635a144778c81e00fb74b66c0540a3ad",
+    "summary": "43.61 秒 · 8 段 · 0 条字幕　·　音轨电平，无可靠语音",
+    "count": 5,
+    "package": "51_片头设计.zip",
+    "sha": "7fc5ac44794835f908b2c7282943038b3e8b75292e03566fd71dfe2890665d71",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "Header06124221d541493c8aa4355b8291d8e6=>字幕交付稿"
+      },
+      "id": "made:ce877fe76881bb2d00dd1b7925bbc4fb",
+      "version": "7366b9b592ea5dba",
+      "sha": "7ca28bc16b713efe2a11bc821d74e026f3d350806ac4763479f69289a755f68f"
+    },
+    "final": "短片.webm",
+    "finalSha": "810c4423aa3dd1daa456939b9cba4b16109b6eee70f5d5f4090482e4da6431a4",
+    "originalPath": "I:\\01-Media\\视频归档\\教程\\7月20日.mp4"
+  },
+  {
+    "name": "画布录屏",
+    "source": "北路讨论画布.webm",
+    "inputSha": "a4f77d2622f0c04994f2bbf3b10d5a838e5f4afe35d205a47bb14a4e3397bd0f",
+    "summary": "6.92 秒 · 4 段 · 0 条字幕　·　无音轨",
+    "count": 5,
+    "package": "52_画布录屏.zip",
+    "sha": "05b6978c35121b8419afd83f491c2b189ba525699dde7dadd03fd1187b8a6783",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "Header8c6ba307c65945d5a5454b440e8b6908=>字幕交付稿"
+      },
+      "id": "made:a116bcc4adce928ec1c426f3e508da2c",
+      "version": "492484b3f474c551",
+      "sha": "05e3fbbdc26ea72ef4784af40c900572b56ce889d7ee8837753c4797b14b8bea"
+    },
+    "final": "短片.webm",
+    "finalSha": "dcf85c160ab5e5ff3d783b2932efec09c1b2d42928c7822fbffa742ae8d7353c",
+    "originalPath": "I:\\04-AI\\codex\\2026-12-29\\ui\\work\\r6\\samples\\北路讨论画布.webm"
+  },
+  {
+    "name": "风光节选",
+    "source": "风光成片节选.mp4",
+    "inputSha": "f207d965920c3f797c5cd7b60bc4cda3d417d3c11386854bd8423bcab6e87463",
+    "summary": "45.23 秒 · 3 段 · 0 条字幕　·　无音轨",
+    "count": 5,
+    "package": "53_风光节选.zip",
+    "sha": "940888e927484583c8dadaf0d7278344927a7cd6f4004316026d097dcff6c60b",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "Header96ae89f7ef44437cbb79367802f88d4f=>字幕交付稿"
+      },
+      "id": "made:c54bd1dfa118feabf1c51434b93397d0",
+      "version": "fda4fdc4ed486719",
+      "sha": "188298c58032136a44eac1fd00f20ca36dc97066bb8721b7cf2876fd7d1f8361"
+    },
+    "final": "短片.webm",
+    "finalSha": "b8a55a215f4a999093de41c485beaf296d2349eddbe694a909ad2b1846cc6ede",
+    "originalPath": "I:\\04-AI\\codex\\2026-12-29\\token\\work\\v9\\风光成片节选.mp4"
+  },
+  {
+    "name": "英语解说",
+    "source": "英语解说节选.mp4",
+    "inputSha": "4a6c4b28770c2afaa1645ab1f6a6e362d8e1274d734bcf56a83d4f5f58924ea9",
+    "summary": "48.03 秒 · 3 段 · 8 条字幕　·　本机语音识别 · en · 需校正",
+    "count": 5,
+    "package": "54_英语解说.zip",
+    "sha": "4bd066d3e32e5840a969d01082667b05d7e8fcbe32965a06b2f15544cfa49b3c",
+    "proof": {
+      "op": "replace",
+      "args": {
+        "rules": "Headerb70fe026c9604b7f853889f062a04b01=>字幕交付稿"
+      },
+      "id": "made:719524e187d59da90b4a67a71b96fe89",
+      "version": "e2f1babcb1e8fe9b",
+      "sha": "a10e2c2689cddd3b010efae0032704ba24d47a920ea6f5cfb1b3d33537d765eb"
+    },
+    "final": "短片.webm",
+    "finalSha": "2504658c963893add4ac674850d6f8395f39eb6a9e00dd88e9536917dbbb02a7",
+    "originalPath": "I:\\04-AI\\codex\\2026-12-29\\token\\work\\v9\\英语解说节选.mp4"
+  }
+]

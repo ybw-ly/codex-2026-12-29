@@ -1,0 +1,63 @@
+{
+ "id": 526,
+ "text": "LONDON WAS OUR PRESENT point of rest; we determined to remain several months in this wonderful and celebrated city. Clerval desired the intercourse of the men of genius and talent who flourished at this time; but this was with me a secondary object; I was principally occupied with the means of obtaining the information necessary for the completion of my promise, and quickly availed myself of the letters of introduction that I had brought with me, addressed to the most distinguished natural philosophers.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "2",
+   508
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "celebrated",
+  "secondary",
+  "obtaining",
+  "introduction"
+ ],
+ "spans": [
+  [
+   0,
+   115
+  ],
+  [
+   115,
+   360
+  ],
+  [
+   360,
+   508
+  ]
+ ],
+ "center": [
+  0,
+  115
+ ],
+ "quote": "LONDON WAS OUR PRESENT point of rest; we determined to remain several months in this wonderful and celebrated city.",
+ "contrast": " Clerval desired the intercourse of the men of genius and talent who flourished at this time; but this was with me a secondary object; I was principally occupied with the means of obtaining the information necessary for the completion of my prom",
+ "previous": 0.4081241190433502,
+ "link": 133,
+ "similarity": 0.6989,
+ "note": "邻段对照，线索「but」。跨章 133，共词 point, natural, object。",
+ "ask": "结合「celebrated」，答复改变了先前哪项要求？",
+ "interpretation": "伦敦是我们当前的休憩之地，我们决定在此停留数月。此句明示作者与同伴暂居伦敦的决定，为后文展开科学交流与信息搜集埋下伏笔。该决定与“获取完成承诺所需信息”直接相关，因停留时间足够支持后续行动。但原文未说明为何选择伦敦而非其他城市，亦未解释“承诺”具体内容，此为未解之点。",
+ "anchor": "LONDON WAS OUR PRESENT point of rest; we determined to remain several ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 211,
+  "total_tokens": 301,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "获取完成承诺所需信息",
+  "承诺"
+ ]
+}

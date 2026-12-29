@@ -1,0 +1,76 @@
+{
+ "id": 370,
+ "text": "“The book from which Felix instructed Safie was Volney’s Ruins of Empires. I should not have understood the purport of this book, had not Felix, in reading it, given very minute explanations. He had chosen this work, he said, because the declamatory style was framed in imitation of the eastern authors. Through this work I obtained a cursory knowledge of history, and a view of the several empires at present existing in the world; it gave me an insight into the manners, governments, and religions of the different nations of the earth. I heard of the slothful Asiatics; of the stupendous genius and mental activity of the Grecians; of the wars and wonderful virtue of the early Romans—of their subsequent degenerating—of the decline of that mighty empire; of chivalry, Christianity, and kings. I heard of the discovery of the American hemisphere, and wept with Safie over the hapless fate of its original inhabitants.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "15",
+   920
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "empires",
+  "book",
+  "safie",
+  "instructed"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   191
+  ],
+  [
+   191,
+   303
+  ],
+  [
+   303,
+   538
+  ],
+  [
+   538,
+   783
+  ],
+  [
+   783,
+   796
+  ],
+  [
+   796,
+   920
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "“The book from which Felix instructed Safie was Volney’s Ruins of Empires.",
+ "contrast": " He had chosen this work, he said, because the declamatory style was framed in imitation of the eastern authors.",
+ "previous": 0.494617223739624,
+ "link": 406,
+ "similarity": 0.7218,
+ "note": "邻段对照，线索「because」。跨章 406，共词 book, virtue, mighty, understood。",
+ "ask": "结合「empires」，观察者看不到什么？",
+ "interpretation": "该句明示弗里西安选择《帝国的废墟》作为教材，目的是让萨菲接受历史与文明知识。此书风格模仿东方作家，使萨菲得以粗略了解世界各帝国、宗教与风俗。该书内容涵盖亚洲惰性、希腊智慧、罗马兴衰、骑士精神与美洲发现等，间接说明弗里西安教育方式的系统性。但原文未解释为何他选此书而非其他，亦未说明萨菲是否真正吸收了这些知识。",
+ "anchor": "“The book from which Felix instructed Safie was Volney’s Ruins of Empi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 318,
+  "total_tokens": 425,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

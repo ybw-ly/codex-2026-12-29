@@ -1,0 +1,52 @@
+{
+ "id": 1922,
+ "text": "“Yes, captain,” I replied.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "60",
+   26
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“Yes, captain,” I replied.",
+ "contrast": "",
+ "previous": 0.3546007573604584,
+ "link": 825,
+ "similarity": 0.749,
+ "note": "与上段关联较弱。跨章 825，向量相近，未命中共词。",
+ "ask": "结合「replied」，答复改变了先前哪项要求？",
+ "interpretation": "该句为直接引语，表明说话者以“是的，船长”回应，语气恭敬且服从。短语“yes, captain”体现对上级的尊重，而“replied”说明这是对先前指令或提问的即时回应。此句无修饰语，结构简洁，凸显场景中权力层级与服从关系。未说明回应的具体内容或船长所发指令，故无法判断其行为动机或后续发展。",
+ "anchor": "“Yes, captain,” I replied.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 114,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "是的，船长",
+  "yes, captain"
+ ]
+}

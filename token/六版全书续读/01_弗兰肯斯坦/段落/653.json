@@ -1,0 +1,50 @@
+{
+ "id": 653,
+ "text": "—ELIZABETH LAVENZA.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "18",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "lavenza",
+  "elizabeth"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "—ELIZABETH LAVENZA.",
+ "contrast": "",
+ "previous": 0.13830456137657166,
+ "link": 185,
+ "similarity": 0.9703,
+ "note": "与上段关联较弱。跨章 185，共词 lavenza, elizabeth。",
+ "ask": "结合「lavenza」，观察者看不到什么？",
+ "interpretation": "“ELIZABETH LAVENZA”是文本中明确出现的人名，作为人物标识被提及，暗示其在情节中具有特定角色或关联。该名字未附带任何描述或背景，仅作为标签存在，可能用于后续情节展开或人物关系建立。当前段落未解释其身份或作用，也未说明为何在此处被强调。未解决的问题是：为何作者在此处单独列出此名，而不与其他角色并列？",
+ "anchor": "—ELIZABETH LAVENZA.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 120,
+  "total_tokens": 220,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

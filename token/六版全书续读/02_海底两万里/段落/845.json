@@ -1,0 +1,63 @@
+{
+ "id": 845,
+ "text": "There it collected numerous relics of the wreck—iron utensils, anchors, pulley-strops, swivel-guns, an eighteen-pound shot, fragments of astronomical instruments, a piece of crown-work, and a bronze clock, bearing this inscription: “Bazin m’a fait,” the mark of the foundry of the arsenal at Brest about 1785. There could be no further doubt.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "38",
+   342
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "utensils",
+  "astronomical",
+  "crown",
+  "arsenal"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   309
+  ],
+  [
+   309,
+   342
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "There it collected numerous relics of the wreck—iron utensils, anchors, pulley-strops, swivel-guns, an eighteen-pound shot, fragments of astronomical instruments, a piece of crown-work, and a bronze clock, bearing this inscription: “Bazin m’a fa",
+ "contrast": "it,” the mark of the foundry of the arsenal at Brest about 1785.",
+ "previous": 0.4371006488800049,
+ "link": 2295,
+ "similarity": 0.6114,
+ "note": "邻段对照。跨章 2295，共词 brest, guns。",
+ "ask": "结合「utensils」，转变之前的必要条件是什么？",
+ "interpretation": "该段落明确指出，在某处（“there”）收集到大量沉船遗物，其中包括铁制器具与锚具。这些物品作为实物证据，佐证了沉船身份，与后文提到的炮弹、天文仪器、钟表等共同构成完整物证链。铁器与锚具的材质和用途暗示沉船曾为军舰或商船，但未说明为何这些器物集中于此，也未解释“there”具体指代哪处遗址。",
+ "anchor": "There it collected numerous relics of the wreck—iron utensils, anchors",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 198,
+  "total_tokens": 305,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "there",
+  "there"
+ ]
+}

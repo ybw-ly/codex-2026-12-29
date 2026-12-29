@@ -1,0 +1,52 @@
+{
+ "id": 2397,
+ "text": "My head struck on a piece of iron, and with the violent shock I lost all consciousness.",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "45",
+   87
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "consciousness",
+  "piece",
+  "violent",
+  "shock"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "My head struck on a piece of iron, and with the violent shock I lost all consciousness.",
+ "contrast": "",
+ "previous": 0.5727937817573547,
+ "link": 297,
+ "similarity": 0.7189,
+ "note": "邻段对照。跨章 297，共词 struck。",
+ "ask": "结合「consciousness」，转变之前的必要条件是什么？",
+ "interpretation": "头部撞击铁物引发剧烈冲击，直接导致意识丧失。此处“violent shock”是物理冲击的直接结果，与“lost all consciousness”构成因果关系。铁物作为硬质障碍物，强化了冲击的破坏性。但原文未说明撞击后是否立即失去意识，或是否伴随其他生理反应，如呼吸暂停或肌肉僵直，这些细节未被记录。",
+ "anchor": "My head struck on a piece of iron, and with the violent shock I lost a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 136,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

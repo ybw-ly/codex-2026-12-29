@@ -1,0 +1,55 @@
+{
+ "id": 185,
+ "text": "“Right the helm, go ahead,” cried the captain.",
+ "chapter": "第 6 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c06_r1.html",
+   "10",
+   46
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "ahead",
+  "helm",
+  "cried",
+  "right"
+ ],
+ "spans": [
+  [
+   0,
+   46
+  ]
+ ],
+ "center": [
+  0,
+  46
+ ],
+ "quote": "“Right the helm, go ahead,” cried the captain.",
+ "contrast": "",
+ "previous": 0.46875,
+ "link": 1260,
+ "similarity": 0.6898,
+ "note": "邻段对照。跨章 1260，向量相近，未命中共词。",
+ "ask": "结合「ahead」，行动改变了谁的处境？",
+ "interpretation": "船长高喊“右舵，全速前进”，是直接下达航行指令，体现指挥权威与紧急情境。“right the helm”属航海术语，意为调整舵向右转；“go ahead”则为加速指令。两者并置，暗示船正需迅速转向并提速。但原文未说明为何需右转、是否遇障碍或风向变化，也未交代船长为何如此急切，这些因果关系尚待补充。",
+ "anchor": "“Right the helm, go ahead,” cried the captain.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 124,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "右舵，全速前进",
+  "right the helm"
+ ]
+}

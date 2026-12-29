@@ -1,0 +1,62 @@
+{
+ "id": 519,
+ "text": "I entered the captain’s room; it had a severe, almost a monkish, aspect. A small iron bedstead, a table, some articles for the toilet; the whole lighted by a skylight. No comforts, the strictest necessaries only.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "109",
+   212
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "articles",
+  "strictest",
+  "severe",
+  "monkish"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   167
+  ],
+  [
+   167,
+   212
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "I entered the captain’s room; it had a severe, almost a monkish, aspect.",
+ "contrast": " A small iron bedstead, a table, some articles for the toilet; the whole lighted by a skylight.",
+ "previous": 0.41851502656936646,
+ "link": 1703,
+ "similarity": 0.6771,
+ "note": "邻段对照。跨章 1703，共词 aspect, room。",
+ "ask": "结合「articles」，观察者看不到什么？",
+ "interpretation": "进入船长室后，其陈设简朴到近乎苦行僧式，铁床、木桌、洗漱用品，仅靠天窗照明，无任何舒适物，仅存必需品。此“severe, almost a monkish aspect”直接点明空间氛围的压抑与克制，暗示船长生活自律或环境功能化。但为何如此布置？是否因船长身份或航行需求？原文未解释动机。",
+ "anchor": "I entered the captain’s room; it had a severe, almost a monkish, aspec",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 173,
+  "total_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "severe, almost a monkish aspect"
+ ]
+}

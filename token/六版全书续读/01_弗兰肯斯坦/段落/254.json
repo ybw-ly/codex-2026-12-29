@@ -1,0 +1,77 @@
+{
+ "id": 254,
+ "text": "“I know,” continued the unhappy victim, “how heavily and fatally this one circumstance weighs against me, but I have no power of explaining it; and when I have expressed my utter ignorance, I am only left to conjecture concerning the probabilities by which it might have been placed in my pocket. But here also I am checked. I believe that I have no enemy on earth, and none surely would have been so wicked as to destroy me wantonly. Did the murderer place it there? I know of no opportunity afforded him for so doing; or, if I had, why should he have stolen the jewel, to part with it again so soon?",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "8",
+   601
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "wicked",
+  "wantonly",
+  "heavily",
+  "checked"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   296
+  ],
+  [
+   296,
+   324
+  ],
+  [
+   324,
+   434
+  ],
+  [
+   434,
+   467
+  ],
+  [
+   467,
+   601
+  ]
+ ],
+ "center": [
+  467,
+  601
+ ],
+ "quote": " I know of no opportunity afforded him for so doing; or, if I had, why should he have stolen the jewel, to part with it again so soon?",
+ "contrast": "“I know,” continued the unhappy victim, “how heavily and fatally this one circumstance weighs against me, but I have no power of explaining it; and when I have expressed my utter ignorance, I am only left to conjecture concerning the probabiliti",
+ "previous": 0.6460766196250916,
+ "link": 655,
+ "similarity": 0.7188,
+ "note": "邻段对照，线索「but」。跨章 655，共词 destroy, power, place。",
+ "ask": "结合「wicked」，行动改变了谁的处境？",
+ "interpretation": "该句表明说话人认为凶手没有机会实施行为，或即便有机会，动机也不成立。前半句“我找不到他作案的机会”是明示判断，后半句“若真有，为何要偷后又归还”是反问式推理，隐含对动机的质疑。此逻辑链将“无机会”与“无动机”并置，构成双重排除。但原文未解决的核心问题：是否可能有第三方在不知情下误置珠宝？此假设未被讨论。",
+ "anchor": "I know of no opportunity afforded him for so doing; or, if I had, why ",
+ "offset": 468,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 250,
+  "total_tokens": 360,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我找不到他作案的机会",
+  "若真有，为何要偷后又归还",
+  "无机会",
+  "无动机"
+ ]
+}

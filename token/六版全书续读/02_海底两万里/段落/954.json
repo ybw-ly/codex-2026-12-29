@@ -1,0 +1,59 @@
+{
+ "id": 954,
+ "text": "“How time flies on firm ground!” sighed Ned Land.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "37",
+   49
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "flies",
+  "firm",
+  "sighed",
+  "ground"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   49
+  ]
+ ],
+ "center": [
+  32,
+  49
+ ],
+ "quote": " sighed Ned Land.",
+ "contrast": "“How time flies on firm ground!”",
+ "previous": 0.3821942210197449,
+ "link": 675,
+ "similarity": 0.8042,
+ "note": "邻段对照。跨章 675，共词 land。",
+ "ask": "结合「flies」，行动改变了谁的处境？",
+ "interpretation": "Ned Land发出叹息，表明他对当前处境的无奈或厌倦。这一动作与前文“时间在坚实地面上飞逝”形成对比，暗示他虽身处稳定环境，内心却感到时光虚度、无趣或被困。叹息是情绪的外显，强化了他对现状的消极态度。但原文未说明他为何叹气，也未交代“坚实地面”是否指物理环境或隐喻状态，这一矛盾尚待解释。",
+ "anchor": "sighed Ned Land.",
+ "offset": 33,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 117,
+  "total_tokens": 216,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "时间在坚实地面上飞逝",
+  "坚实地面"
+ ]
+}

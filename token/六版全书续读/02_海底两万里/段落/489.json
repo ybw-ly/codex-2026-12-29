@@ -1,0 +1,63 @@
+{
+ "id": 489,
+ "text": "I thanked Captain Nemo, and went up to the shelves of the library. Works on science, morals, and literature abounded in every language; but I did not see one single work on political economy; that subject appeared to be strictly proscribed. Strange to say, all these books were irregularly arranged, in whatever language they were written; and this medley proved that the captain of the Nautilus must have read indiscriminately the books which he took up by chance.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "79",
+   465
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "books",
+  "language",
+  "thanked",
+  "morals"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ],
+  [
+   66,
+   240
+  ],
+  [
+   240,
+   465
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "I thanked Captain Nemo, and went up to the shelves of the library.",
+ "contrast": " Works on science, morals, and literature abounded in every language; but I did not see one single work on political economy; that subject appeared to be strictly proscribed.",
+ "previous": 0.6494170427322388,
+ "link": 1742,
+ "similarity": 0.7321,
+ "note": "邻段对照，线索「but」。跨章 1742，共词 whatever, nemo, nautilus。",
+ "ask": "结合「books」，动机来自自述还是旁观推断？",
+ "interpretation": "作者感谢尼莫船长后走向书架，这一动作标志着从社交互动转向个人探索，暗示其对知识的主动追求。此句为后续观察“无政治经济学书籍”及“书籍杂乱排列”提供行为前提，凸显作者在图书馆的自主性。但未说明作者为何感谢尼莫，也未解释其进入图书馆的动机，仅明示动作，未明示心理或背景。",
+ "anchor": "I thanked Captain Nemo, and went up to the shelves of the library.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 213,
+  "total_tokens": 303,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "无政治经济学书籍",
+  "书籍杂乱排列"
+ ]
+}

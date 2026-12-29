@@ -1,0 +1,63 @@
+{
+ "id": 1335,
+ "text": "“And our arms?” asked I. “Our guns?”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "25",
+   36
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "guns",
+  "arms",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   24
+  ],
+  [
+   24,
+   36
+  ]
+ ],
+ "center": [
+  0,
+  15
+ ],
+ "quote": "“And our arms?”",
+ "contrast": " asked I.",
+ "previous": 0.42269814014434814,
+ "link": 1631,
+ "similarity": 0.7749,
+ "note": "邻段对照。跨章 1631，共词 asked。",
+ "ask": "结合「guns」，答复改变了先前哪项要求？",
+ "interpretation": "“and our arms?” 是一个直接的质询句，用于追问前文提及的军事力量或装备是否也包含在讨论范围内。它与“our guns?”形成并列结构，暗示说话者在确认武装力量的完整性，可能隐含对防御或进攻能力的担忧。该短语明示了对“武装”的关注，但未说明具体语境中“arms”指代何种武器或战略资源，也未解释为何此时提出此问题，仍需结合上下文判断其紧迫性或意图。",
+ "anchor": "“And our arms?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 116,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "and our arms?",
+  "our guns?",
+  "武装"
+ ]
+}

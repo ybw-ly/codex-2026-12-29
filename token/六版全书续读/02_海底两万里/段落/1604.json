@@ -1,0 +1,52 @@
+{
+ "id": 1604,
+ "text": "The chest was securely fastened, and the captain wrote an address on the lid, in characters which must have belonged to Modern Greece.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "73",
+   134
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "wrote",
+  "characters",
+  "greece",
+  "address"
+ ],
+ "spans": [
+  [
+   0,
+   134
+  ]
+ ],
+ "center": [
+  0,
+  134
+ ],
+ "quote": "The chest was securely fastened, and the captain wrote an address on the lid, in characters which must have belonged to Modern Greece.",
+ "contrast": "",
+ "previous": 0.4959943890571594,
+ "link": 2260,
+ "similarity": 0.5865,
+ "note": "邻段对照。跨章 2260，向量相近，未命中共词。",
+ "ask": "结合「wrote」，观察者看不到什么？",
+ "interpretation": "箱子被牢固封存，船长在箱盖上写下地址，字迹属于现代希腊。此句明示箱子已封存且地址为希腊文字，暗示其内容物可能与希腊有关，或运输路径涉及希腊。但未说明为何选择希腊文字、地址是否真实有效，以及封存是否为防篡改或仅形式。原文未解释船长为何使用希腊文字，也未说明该地址是否可被识别。",
+ "anchor": "The chest was securely fastened, and the captain wrote an address on t",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 142,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

@@ -1,0 +1,83 @@
+{
+ "id": 779,
+ "text": "I was admiring the magnificent aspect of the ocean when Captain Nemo appeared. He did not seem to be aware of my presence, and began a series of astronomical observations. Then, when he had finished, he went and leaned on the cage of the watchlight, and gazed abstractedly on the ocean. In the meantime, a number of the sailors of the Nautilus, all strong and healthy men, had come up on to the platform. They came to draw up the nets that had been laid all night. These sailors were evidently of different nations, although the European type was visible in all of them. I recognized some unmistakable Irishmen, Frenchmen, some Slavs, and a Greek or a Candiote. They were civil, and only used that odd language among themselves, the origin of which I could not guess, neither could I question them.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "4",
+   798
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "sailors",
+  "astronomical",
+  "gazed",
+  "unmistakable"
+ ],
+ "spans": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   171
+  ],
+  [
+   171,
+   286
+  ],
+  [
+   286,
+   404
+  ],
+  [
+   404,
+   464
+  ],
+  [
+   464,
+   570
+  ],
+  [
+   570,
+   661
+  ],
+  [
+   661,
+   798
+  ]
+ ],
+ "center": [
+  0,
+  78
+ ],
+ "quote": "I was admiring the magnificent aspect of the ocean when Captain Nemo appeared.",
+ "contrast": " These sailors were evidently of different nations, although the European type was visible in all of them.",
+ "previous": 0.47506266832351685,
+ "link": 883,
+ "similarity": 0.8422,
+ "note": "邻段对照，线索「although」。跨章 883，共词 platform, nemo。",
+ "ask": "结合「sailors」，观察者看不到什么？",
+ "interpretation": "作者正凝视海洋壮丽景象时，尼莫船长突然出现，未察觉作者存在，随即开始天文观测。此句点明场景转换：作者的静态欣赏被船长的主动行为打断，暗示尼莫的专注与神秘。作者未参与互动，仅作为旁观者，强化其“被观察者”身份。未解决的问题：为何尼莫此时观测？是否与后续“凝望海洋”有内在关联？",
+ "anchor": "I was admiring the magnificent aspect of the ocean when Captain Nemo a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 291,
+  "total_tokens": 388,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被观察者",
+  "凝望海洋"
+ ]
+}

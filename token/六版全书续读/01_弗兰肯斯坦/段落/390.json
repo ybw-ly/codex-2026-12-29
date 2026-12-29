@@ -1,0 +1,60 @@
+{
+ "id": 390,
+ "text": "“Safie resolved to remain with her father until the moment of his departure, before which time the Turk renewed his promise that she should be united to his deliverer; and Felix remained with them in expectation of that event; and in the meantime he enjoyed the society of the Arabian, who exhibited towards him the simplest and tenderest affection. They conversed with one another through the means of an interpreter, and sometimes with the interpretation of looks; and Safie sang to him the divine airs of her native country.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c14_r1.html",
+   "12",
+   527
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "safie",
+  "simplest",
+  "tenderest",
+  "interpretation"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   349
+  ],
+  [
+   349,
+   527
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“Safie resolved to remain with her father until the moment of his departure, before which time the Turk renewed his promise that she should be united to his deliverer; and Felix remained with them in expectation of that event; and in the meantim",
+ "contrast": " They conversed with one another through the means of an interpreter, and sometimes with the interpretation of looks; and Safie sang to him the divine airs of her native country.",
+ "previous": 0.42284461855888367,
+ "link": 363,
+ "similarity": 0.6945,
+ "note": "邻段对照，线索「until」。跨章 363，共词 safie, arabian, felix, towards。",
+ "ask": "结合「safie」，答复改变了先前哪项要求？",
+ "interpretation": "萨菲决定陪伴父亲直至他启程，此决定与土耳其人此前承诺她将与解救者结合形成时间上的张力。费利克斯则等待这一时刻，期间与阿拉伯人建立亲密关系，通过翻译或眼神交流沟通，萨菲还为他演唱故乡歌曲。此处“departure”是明确事件节点，但未说明父亲启程后萨菲是否仍会遵守承诺，亦未交代土耳其人承诺是否兑现，其真实性与后续发展仍存疑。",
+ "anchor": "“Safie resolved to remain with her father until the moment of his depa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 221,
+  "total_tokens": 326,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

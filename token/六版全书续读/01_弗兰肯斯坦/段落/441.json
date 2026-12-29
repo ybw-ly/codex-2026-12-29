@@ -1,0 +1,80 @@
+{
+ "id": 441,
+ "text": "“When night came, I quitted my retreat, and wandered in the wood; and now, no longer restrained by the fear of discovery, I gave vent to my anguish in fearful howlings. I was like a wild beast that had broken the toils; destroying the objects that obstructed me, and ranging through the wood with a stag-like swiftness. O! what a miserable night I passed! the cold stars shone in mockery, and the bare trees waved their branches above me: now and then the sweet voice of a bird burst forth amidst the universal stillness. All, save I, were at rest or in enjoyment: I, like the arch-fiend, bore a hell within me; and, finding myself unsym pathised with, wished to tear up the trees, spread havoc and destruction around me, and then to have sat down and enjoyed the ruin.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "3",
+   769
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "trees",
+  "wood",
+  "vent",
+  "obstructed"
+ ],
+ "spans": [
+  [
+   0,
+   168
+  ],
+  [
+   168,
+   319
+  ],
+  [
+   319,
+   322
+  ],
+  [
+   322,
+   355
+  ],
+  [
+   355,
+   521
+  ],
+  [
+   521,
+   766
+  ],
+  [
+   766,
+   769
+  ]
+ ],
+ "center": [
+  0,
+  168
+ ],
+ "quote": "“When night came, I quitted my retreat, and wandered in the wood; and now, no longer restrained by the fear of discovery, I gave vent to my anguish in fearful howlings.",
+ "contrast": " All, save I, were at rest or in enjoyment: I, like the arch-fiend, bore a hell within me; and, finding myself unsym pathised with, wished to tear up the trees, spread havoc and destruction around me, and then to have sat down and enjoyed the ru",
+ "previous": 0.6989285945892334,
+ "link": 226,
+ "similarity": 0.7924,
+ "note": "延续上段。跨章 226，共词 night, anguish, cold。",
+ "ask": "结合「trees」，观察者看不到什么？",
+ "interpretation": "当夜幕降临，叙述者离开隐居之所，步入森林，这一行为标志着他从自我禁锢中解脱，不再畏惧被发现。此句为后续情绪爆发与破坏欲铺垫，暗示他已放弃伪装，转向原始本能。与后文“不再受制于恐惧”“如野兽般破坏”形成因果，凸显心理崩溃的转折点。但原文未解释为何选择此时行动，亦未说明“隐居之所”具体位置或环境，此为未解细节。",
+ "anchor": "“When night came, I quitted my retreat, and wandered in the wood; and ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 297,
+  "total_tokens": 406,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "不再受制于恐惧",
+  "如野兽般破坏",
+  "隐居之所"
+ ]
+}

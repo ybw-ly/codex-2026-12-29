@@ -1,0 +1,68 @@
+{
+ "id": 395,
+ "text": "“Good!” said he. “That accounts for those roarings we heard when the supposed narwhal sighted the Abraham Lincoln.”",
+ "chapter": "第 9 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c09_r1.html",
+   "14",
+   115
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "accounts",
+  "roarings",
+  "supposed",
+  "sighted"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   16
+  ],
+  [
+   16,
+   115
+  ]
+ ],
+ "center": [
+  16,
+  115
+ ],
+ "quote": " “That accounts for those roarings we heard when the supposed narwhal sighted the Abraham Lincoln.”",
+ "contrast": "“Good!”",
+ "previous": 0.4813404381275177,
+ "link": 239,
+ "similarity": 0.7736,
+ "note": "邻段对照。跨章 239，共词 abraham, lincoln。",
+ "ask": "结合「accounts」，行动改变了谁的处境？",
+ "interpretation": "“that accounts for”表明说话人将此前听到的“咆哮声”归因于“疑似独角鲸”接近“亚伯拉罕·林肯号”的事件。此句明示了因果关系，即咆哮声的来源被解释为独角鲸的出现。但未说明“咆哮声”是否真实存在，亦未确认“独角鲸”是否真实，仅以假设语气描述。原文未解决：这些“咆哮声”是否由人类或机械制造？",
+ "anchor": "“That accounts for those roarings we heard when the supposed narwhal s",
+ "offset": 17,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 142,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "that accounts for",
+  "咆哮声",
+  "疑似独角鲸",
+  "亚伯拉罕·林肯号",
+  "咆哮声",
+  "独角鲸",
+  "咆哮声"
+ ]
+}

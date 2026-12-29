@@ -1,0 +1,60 @@
+{
+ "id": 608,
+ "text": "I stared at the singular person who spoke thus. Was he playing upon my credulity? The future would decide that.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "47",
+   111
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "stared",
+  "playing",
+  "decide",
+  "credulity"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   81
+  ],
+  [
+   81,
+   111
+  ]
+ ],
+ "center": [
+  0,
+  47
+ ],
+ "quote": "I stared at the singular person who spoke thus.",
+ "contrast": " Was he playing upon my credulity?",
+ "previous": 0.36463096737861633,
+ "link": 432,
+ "similarity": 0.6967,
+ "note": "与上段关联较弱。跨章 432，向量相近，未命中共词。",
+ "ask": "结合「stared」，动机来自自述还是旁观推断？",
+ "interpretation": "作者凝视着唯一发言者，暗示其话语具有特殊性或不可忽视的影响力。此动作强化了“singular person”的重要性，表明作者在心理上已将其与他人区隔。该短语与后文“Was he playing upon my credulity?”形成因果关联——凝视是观察与怀疑的起点。但原文未说明作者为何仅凝视此人，未解释其视觉反应是否源于情绪或理性判断。",
+ "anchor": "I stared at the singular person who spoke thus.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 135,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

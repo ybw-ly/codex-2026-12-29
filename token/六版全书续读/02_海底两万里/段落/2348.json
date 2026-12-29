@@ -1,0 +1,78 @@
+{
+ "id": 2348,
+ "text": "Ned Land was resolute, Conseil calm, myself so nervous that I knew not how to contain myself. We all passed into the library; but the moment I pushed the door opening on the central staircase, I heard the upper panel close sharply. The Canadian rushed on to the stairs, but I stopped him. A well-known hissing noise told me that the water was running into the reservoirs, and in a few minutes the Nautilus was some yards beneath the surface of the waves. I understood the maneuver. It was too late to act. The Nautilus did not wish to strike at the impenetrable cuirass, but below the water-line, where the metallic covering no longer protected it.",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "51",
+   648
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "resolute",
+  "late",
+  "cuirass",
+  "stairs"
+ ],
+ "spans": [
+  [
+   0,
+   93
+  ],
+  [
+   93,
+   231
+  ],
+  [
+   231,
+   288
+  ],
+  [
+   288,
+   454
+  ],
+  [
+   454,
+   481
+  ],
+  [
+   481,
+   505
+  ],
+  [
+   505,
+   648
+  ]
+ ],
+ "center": [
+  505,
+  648
+ ],
+ "quote": " The Nautilus did not wish to strike at the impenetrable cuirass, but below the water-line, where the metallic covering no longer protected it.",
+ "contrast": " We all passed into the library; but the moment I pushed the door opening on the central staircase, I heard the upper panel close sharply.",
+ "previous": 0.4625939130783081,
+ "link": 2355,
+ "similarity": 0.8525,
+ "note": "邻段对照，线索「but」。跨章 2355，共词 water, beneath, below, stopped。",
+ "ask": "结合「resolute」，动机来自自述还是旁观推断？",
+ "interpretation": "潜艇未攻击无法穿透的盔甲，而是选择水线下目标，因水下金属防护失效。此策略暗示其攻击目标在水下结构，非表面装甲。作者通过“hissing noise”与“water running into reservoirs”暗示水下操作，但未说明为何水下结构更易击破，亦未解释为何不直接攻击水线以上部分。",
+ "anchor": "The Nautilus did not wish to strike at the impenetrable cuirass, but b",
+ "offset": 506,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 265,
+  "total_tokens": 347,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "water running into reservoirs"
+ ]
+}

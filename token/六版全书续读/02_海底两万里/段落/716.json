@@ -1,0 +1,56 @@
+{
+ "id": 716,
+ "text": "Captain Nemo then led me aft; and in passing before Ned and Conseil’s cabin, I called my two companions, who followed immediately. We then came to a kind of cell near the machinery-room, in which we were to put on our walking-dress.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "69",
+   232
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "machinery",
+  "cell",
+  "walking",
+  "dress"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   232
+  ]
+ ],
+ "center": [
+  0,
+  130
+ ],
+ "quote": "Captain Nemo then led me aft; and in passing before Ned and Conseil’s cabin, I called my two companions, who followed immediately.",
+ "contrast": " We then came to a kind of cell near the machinery-room, in which we were to put on our walking-dress.",
+ "previous": 0.4463989734649658,
+ "link": 1175,
+ "similarity": 0.7976,
+ "note": "邻段对照。跨章 1175，共词 cabin, near, nemo。",
+ "ask": "结合「machinery」，行动改变了谁的处境？",
+ "interpretation": "船长尼莫带领我向船尾走去，途中经过内德与康赛尔的舱室，他特意叫了这两人跟随。这一动作表明尼莫对同伴的行动有明确安排，且路径设计暗示舱室位置靠近机械室。此处“passing before”是明示的路径顺序，但未说明为何特意经过而非直接前往更衣处，也未解释尼莫是否在观察舱室状态，这是原文未解答的细节。",
+ "anchor": "Captain Nemo then led me aft; and in passing before Ned and Conseil’s ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 172,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

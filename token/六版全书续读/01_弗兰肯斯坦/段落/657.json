@@ -1,0 +1,80 @@
+{
+ "id": 657,
+ "text": "In this state of mind I wrote to Elizabeth. My letter was calm and affectionate. “I fear, my beloved girl,” I said, “little happiness remains for us on earth; yet all that I may one day enjoy is centred in you. Chase away your idle fears; to you alone do I consecrate my life and my endeavours for contentment. I have one secret, Elizabeth, a dreadful one; when revealed to you it will chill your frame with horror, and then, far from being surprised at my misery, you will only wonder that I survive what I have endured. I will confide this tale of misery and terror to you the day after our marriage shall take place; for, my sweet cousin, there must be perfect confidence between us. But until then, I conjure you, do not mention or allude to it. This I most earnestly entreat, and I know you will comply.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "23",
+   809
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "chase",
+  "consecrate",
+  "contentment",
+  "idle"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   80
+  ],
+  [
+   80,
+   210
+  ],
+  [
+   210,
+   310
+  ],
+  [
+   310,
+   521
+  ],
+  [
+   521,
+   686
+  ],
+  [
+   686,
+   749
+  ],
+  [
+   749,
+   809
+  ]
+ ],
+ "center": [
+  0,
+  43
+ ],
+ "quote": "In this state of mind I wrote to Elizabeth.",
+ "contrast": " “I fear, my beloved girl,” I said, “little happiness remains for us on earth; yet all that I may one day enjoy is centred in you.",
+ "previous": 0.8174304962158203,
+ "link": 290,
+ "similarity": 0.7953,
+ "note": "延续上段，线索「yet」。跨章 290，共词 elizabeth, calm。",
+ "ask": "结合「chase」，动机来自自述还是旁观推断？",
+ "interpretation": "作者在特定心理状态下致信伊丽莎白，信中语气平静而深情，却暗藏重大秘密。他将婚姻后才透露的恐怖往事托付给伊丽莎白，强调必须保持绝对信任，并恳求她在此之前不得提及。此句点明写作动机与心理状态，是后续所有行为的起点。但作者为何选择此时写信？是否因情绪波动或外部压力？原文未解释触发点。",
+ "anchor": "In this state of mind I wrote to Elizabeth.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 300,
+  "total_tokens": 395,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

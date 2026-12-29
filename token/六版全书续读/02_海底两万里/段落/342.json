@@ -1,0 +1,68 @@
+{
+ "id": 342,
+ "text": "The second stranger merits a more detailed description. A disciple of Gratiolet or Engel would have read his face like an open book. I made out his prevailing qualities directly: self-confidence—because his head was well set on his shoulders, and his black eyes looked around with cold assurance; calmness—for his skin, rather pale, showed his coolness of blood; energy—evinced by the rapid contraction of his lofty brows; and courage—because his deep breathing denoted great power of lungs.",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c08_r1.html",
+   "19",
+   491
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "because",
+  "engel",
+  "calmness",
+  "contraction"
+ ],
+ "spans": [
+  [
+   0,
+   55
+  ],
+  [
+   55,
+   132
+  ],
+  [
+   132,
+   377
+  ],
+  [
+   377,
+   491
+  ]
+ ],
+ "center": [
+  377,
+  491
+ ],
+ "quote": " by the rapid contraction of his lofty brows; and courage—because his deep breathing denoted great power of lungs.",
+ "contrast": " I made out his prevailing qualities directly: self-confidence—because his head was well set on his shoulders, and his black eyes looked around with cold assurance; calmness—for his skin, rather pale, showed his coolness of blood; energy—evinced",
+ "previous": 0.5773987770080566,
+ "link": 109,
+ "similarity": 0.6596,
+ "note": "邻段对照，线索「because」。跨章 109，共词 face。",
+ "ask": "结合「because」，动机来自自述还是旁观推断？",
+ "interpretation": "该段通过外貌细节推断人物性格，其中“by the rapid contraction of his lofty brows”明示其“能量”特征，即眉间紧蹙反映精神专注与行动力。后半句“courage—because his deep breathing denoted great power of lungs”则将呼吸深度与肺活量关联，暗示勇气源于体能支撑。但原文未解释为何“深呼吸”必然代表“勇气”，此因果关系属推测，缺乏生理或心理机制支撑。",
+ "anchor": "by the rapid contraction of his lofty brows; and courage—because his d",
+ "offset": 378,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 216,
+  "total_tokens": 321,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "能量",
+  "深呼吸",
+  "勇气"
+ ]
+}

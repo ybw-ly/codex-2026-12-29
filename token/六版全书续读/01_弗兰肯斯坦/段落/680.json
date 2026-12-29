@@ -1,0 +1,64 @@
+{
+ "id": 680,
+ "text": "The wind, which had fallen in the south, now rose with great violence in the west. The moon had reached her summit in the heavens and was beginning to descend; the clouds swept across it swifter than the flight of the vulture and dimmed her rays, while the lake reflected the scene of the busy heavens, rendered still busier by the restless waves that were beginning to rise. Suddenly a heavy storm of rain descended.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "3",
+   417
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "beginning",
+  "heavens",
+  "west",
+  "dimmed"
+ ],
+ "spans": [
+  [
+   0,
+   82
+  ],
+  [
+   82,
+   327
+  ],
+  [
+   327,
+   375
+  ],
+  [
+   375,
+   417
+  ]
+ ],
+ "center": [
+  0,
+  82
+ ],
+ "quote": "The wind, which had fallen in the south, now rose with great violence in the west.",
+ "contrast": " The moon had reached her summit in the heavens and was beginning to descend; the clouds swept across it swifter than the flight of the vulture and dimmed her rays, while the lake reflected the scene of the busy heavens, rendered still busier by",
+ "previous": 0.5719620585441589,
+ "link": 223,
+ "similarity": 0.7596,
+ "note": "邻段对照。跨章 223，共词 heavens, storm, lake。",
+ "ask": "结合「beginning」，行动改变了谁的处境？",
+ "interpretation": "风此前在南方减弱，此刻在西方猛烈增强，这一转变暗示天气系统正从稳定转向剧烈动荡。作者通过“with great violence”强调风势突变的破坏性，与后文暴雨、云层疾驰形成因果呼应。此句明示风向与强度的突变，但未说明为何风从南转西，也未解释其对湖面或月光的具体影响，这一因果链条尚待补充。",
+ "anchor": "The wind, which had fallen in the south, now rose with great violence ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 203,
+  "total_tokens": 299,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

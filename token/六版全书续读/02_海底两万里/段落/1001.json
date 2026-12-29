@@ -1,0 +1,56 @@
+{
+ "id": 1001,
+ "text": "WE LOOKED AT THE edge of the forest without rising, my hand stopping in the action of putting it to my mouth, Ned Land’s completing its office.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "3",
+   143
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "office",
+  "edge",
+  "stopping",
+  "putting"
+ ],
+ "spans": [
+  [
+   0,
+   143
+  ]
+ ],
+ "center": [
+  0,
+  143
+ ],
+ "quote": "WE LOOKED AT THE edge of the forest without rising, my hand stopping in the action of putting it to my mouth, Ned Land’s completing its office.",
+ "contrast": "",
+ "previous": 0.3546449542045593,
+ "link": 336,
+ "similarity": 0.7426,
+ "note": "与上段关联较弱。跨章 336，共词 hand, land。",
+ "ask": "结合「office」，行动改变了谁的处境？",
+ "interpretation": "我们凝视森林边缘却未起身，我的手在即将放入口中时停住，暗示动作被中断。此句通过“未起身”与“手停住”形成视觉与动作的双重静止，强化场景的凝滞感。与Ned Land“完成其动作”形成对比，暗示两人行为不同步。未说明为何手停住，是本能反应还是意识选择？原文未解释触发中断的具体原因。",
+ "anchor": "WE LOOKED AT THE edge of the forest without rising, my hand stopping i",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 148,
+  "total_tokens": 243,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "未起身",
+  "手停住",
+  "完成其动作"
+ ]
+}

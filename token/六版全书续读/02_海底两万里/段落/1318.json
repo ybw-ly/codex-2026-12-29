@@ -1,0 +1,52 @@
+{
+ "id": 1318,
+ "text": "“And my companions, captain?”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "8",
+   29
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "companions"
+ ],
+ "spans": [
+  [
+   0,
+   29
+  ]
+ ],
+ "center": [
+  0,
+  29
+ ],
+ "quote": "“And my companions, captain?”",
+ "contrast": "",
+ "previous": 0.429731547832489,
+ "link": 1193,
+ "similarity": 0.7622,
+ "note": "邻段对照。跨章 1193，共词 companions。",
+ "ask": "结合「companions」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是角色向船长提出的一个直接询问，表明他不仅关心自己，也关注同行者是否同样受到关注或处理。短语中的“my companions”暗示团队协作或共同命运，而“captain”则确立了对话层级，显示角色对权威的尊重或期待回应。该句未说明同伴当前状态，仅提出疑问，留下“同伴是否被忽视”或“是否需共同行动”的未解问题。",
+ "anchor": "“And my companions, captain?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 113,
+  "total_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "同伴是否被忽视",
+  "是否需共同行动"
+ ]
+}

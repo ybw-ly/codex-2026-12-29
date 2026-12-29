@@ -1,0 +1,65 @@
+{
+ "id": 268,
+ "text": "“Rise, my poor girl,” said Elizabeth, “why do you kneel, if you are innocent? I am not one of your enemies; I believed you guiltless, notwithstanding every evidence, until I heard that you had yourself declared your guilt. That report, you say, is false; and be assured, dear Justine, that nothing can shake my confidence in you for a moment, but your own confession.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "22",
+   368
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "kneel",
+  "report",
+  "declared",
+  "shake"
+ ],
+ "spans": [
+  [
+   0,
+   77
+  ],
+  [
+   77,
+   222
+  ],
+  [
+   222,
+   368
+  ]
+ ],
+ "center": [
+  0,
+  77
+ ],
+ "quote": "“Rise, my poor girl,” said Elizabeth, “why do you kneel, if you are innocent?",
+ "contrast": " That report, you say, is false; and be assured, dear Justine, that nothing can shake my confidence in you for a moment, but your own confession.”",
+ "previous": 0.5806285738945007,
+ "link": 244,
+ "similarity": 0.7666,
+ "note": "邻段对照，线索「why」。跨章 244，共词 innocent, elizabeth。",
+ "ask": "结合「kneel」，动机来自自述还是旁观推断？",
+ "interpretation": "伊丽莎白对被控罪的简·莫尔顿说“起来，可怜的女孩”，强调她跪着是因自认有罪，但伊丽莎白坚信简无罪。她指出自己并非敌人，曾无视所有证据仍相信简无辜，直到听到“你自认有罪”的传言。此语暗示伊丽莎白的信念基于简未主动承认罪行，而传言是她动摇的唯一可能。但原文未说明“传言”是否被证实，也未解释伊丽莎白为何仅凭“传言”就改变立场。",
+ "anchor": "“Rise, my poor girl,” said Elizabeth, “why do you kneel, if you are in",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 208,
+  "total_tokens": 331,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "起来，可怜的女孩",
+  "你自认有罪",
+  "传言",
+  "传言"
+ ]
+}

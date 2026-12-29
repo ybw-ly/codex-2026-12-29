@@ -1,0 +1,79 @@
+{
+ "id": 1329,
+ "text": "“Here we are, M. Aronnax,” said Captain Nemo. “You see that inclosed bay? Here, in a month, will be assembled the numerous fishing-boats of the exporters, and these are the waters their divers will ransack so boldly. Happily, this bay is well situated for that kind of fishing. It is sheltered from the strongest winds; the sea is never very rough here, which makes it favorable for the diver’s work. We will now put on our dresses, and begin our walk.”",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "19",
+   453
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "fishing",
+  "assembled",
+  "inclosed",
+  "month"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   45
+  ],
+  [
+   45,
+   73
+  ],
+  [
+   73,
+   216
+  ],
+  [
+   216,
+   277
+  ],
+  [
+   277,
+   400
+  ],
+  [
+   400,
+   453
+  ]
+ ],
+ "center": [
+  73,
+  216
+ ],
+ "quote": " Here, in a month, will be assembled the numerous fishing-boats of the exporters, and these are the waters their divers will ransack so boldly.",
+ "contrast": " Aronnax,” said Captain Nemo.",
+ "previous": 0.4680928885936737,
+ "link": 1728,
+ "similarity": 0.791,
+ "note": "邻段对照。跨章 1728，共词 will, aronnax, nemo。",
+ "ask": "结合「fishing」，行动改变了谁的处境？",
+ "interpretation": "该句明示未来一个月内，大量渔船将聚集于该海湾，暗示此处为渔业热点。此预测与前文“海湾适合潜水作业”形成因果：因风浪小、避风，故适合潜水者作业，从而吸引渔船聚集。未解决的问题是：为何这些渔船会“如此大胆”地进行捕捞？原文未解释其背后动机或风险评估。",
+ "anchor": "Here, in a month, will be assembled the numerous fishing-boats of the ",
+ "offset": 74,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 227,
+  "total_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "海湾适合潜水作业",
+  "如此大胆"
+ ]
+}

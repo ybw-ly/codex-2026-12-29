@@ -1,0 +1,64 @@
+{
+ "id": 1222,
+ "text": "That worthy fellow persisted in seeing in the commander of the Nautilus one of those unknown savants who return mankind contempt for indifference. For him, he was a misunderstood genius, who, tired of earth’s deceptions, had taken refuge in this inaccessible medium, where he might follow his instincts freely. To my mind, this hypothesis explained but one side of Captain Nemo’s character.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "5",
+   390
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "indifference",
+  "genius",
+  "instincts",
+  "character"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   310
+  ],
+  [
+   310,
+   390
+  ]
+ ],
+ "center": [
+  0,
+  146
+ ],
+ "quote": "That worthy fellow persisted in seeing in the commander of the Nautilus one of those unknown savants who return mankind contempt for indifference.",
+ "contrast": " To my mind, this hypothesis explained but one side of Captain Nemo’s character.",
+ "previous": 0.4980910122394562,
+ "link": 1375,
+ "similarity": 0.7478,
+ "note": "邻段对照，线索「but」。跨章 1375，共词 nemo。",
+ "ask": "结合「indifference」，动机来自自述还是旁观推断？",
+ "interpretation": "该句描述一位特定人物持续将“鹦鹉螺号”指挥官视为被世人误解的天才，认为他因厌倦陆地社会而遁入深海。此观点仅解释了指挥官性格中“理想主义与孤独”的一面，未触及其行动动机或社会背景。原文未说明这位“值得尊敬的人”是否曾与指挥官接触，也未解释他为何如此执着于这一认知。",
+ "anchor": "That worthy fellow persisted in seeing in the commander of the Nautilu",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 191,
+  "total_tokens": 282,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "理想主义与孤独",
+  "值得尊敬的人"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 2321,
+ "text": "“Fool!” exclaimed the captain. “Do you wish to be pierced by the spur of the Nautilus before it is hurled at this vessel?”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "24",
+   122
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "pierced",
+  "hurled",
+  "fool",
+  "spur"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   30
+  ],
+  [
+   30,
+   122
+  ]
+ ],
+ "center": [
+  30,
+  122
+ ],
+ "quote": " “Do you wish to be pierced by the spur of the Nautilus before it is hurled at this vessel?”",
+ "contrast": " exclaimed the captain.",
+ "previous": 0.44064193964004517,
+ "link": 1932,
+ "similarity": 0.7766,
+ "note": "邻段对照。跨章 1932，共词 nautilus。",
+ "ask": "结合「pierced」，答复改变了先前哪项要求？",
+ "interpretation": "船长警告对方，若不回避，将被鹦鹉螺号的尖刺刺穿。此语暗示攻击即将发生，尖刺是武器，而“在被掷向敌船前”表明攻击尚未执行，尚有时间反应。该短语强调紧迫性与后果严重性，但未说明尖刺如何被“掷出”，也未交代对方是否真有时间躲避。原文未解释“掷出”机制或防御可行性。",
+ "anchor": "“Do you wish to be pierced by the spur of the Nautilus before it is hu",
+ "offset": 31,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 150,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "在被掷向敌船前",
+  "掷出",
+  "掷出"
+ ]
+}

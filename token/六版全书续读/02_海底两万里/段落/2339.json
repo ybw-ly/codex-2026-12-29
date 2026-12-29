@@ -1,0 +1,59 @@
+{
+ "id": 2339,
+ "text": "“I do not know; but whatever it is, it will be sunk before night. In any case, it is better to perish with it, than be made accomplices in a retaliation, the justice of which we cannot judge.”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "42",
+   192
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "retaliation",
+  "accomplices",
+  "justice",
+  "sunk"
+ ],
+ "spans": [
+  [
+   0,
+   65
+  ],
+  [
+   65,
+   192
+  ]
+ ],
+ "center": [
+  65,
+  192
+ ],
+ "quote": " In any case, it is better to perish with it, than be made accomplices in a retaliation, the justice of which we cannot judge.”",
+ "contrast": "“I do not know; but whatever it is, it will be sunk before night.",
+ "previous": 0.39798837900161743,
+ "link": 1693,
+ "similarity": 0.6617,
+ "note": "邻段对照，线索「but」。跨章 1693，向量相近，未命中共词。",
+ "ask": "结合「retaliation」，转变之前的必要条件是什么？",
+ "interpretation": "该短语表达一种决绝的牺牲态度：即便未知危险何在，也宁愿与之同归于尽，也不愿沦为报复行为的共犯。其核心逻辑是，若报复之正义存疑，则参与其中即等于背负道德污点。此判断与前文“沉没前夜”形成时间紧迫感，强化选择的极端性。未解问题：为何“我们无法判断其正义”？原文未说明判断依据或道德标准。",
+ "anchor": "In any case, it is better to perish with it, than be made accomplices ",
+ "offset": 66,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 164,
+  "total_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "沉没前夜",
+  "我们无法判断其正义"
+ ]
+}

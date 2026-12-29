@@ -1,0 +1,52 @@
+{
+ "id": 2258,
+ "text": "“Sir,” I said coldly, “I have to speak to you on a matter that admits of no delay.”",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "23",
+   83
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "delay",
+  "coldly",
+  "admits",
+  "matter"
+ ],
+ "spans": [
+  [
+   0,
+   83
+  ]
+ ],
+ "center": [
+  0,
+  83
+ ],
+ "quote": "“Sir,” I said coldly, “I have to speak to you on a matter that admits of no delay.”",
+ "contrast": "",
+ "previous": 0.47174814343452454,
+ "link": 452,
+ "similarity": 0.643,
+ "note": "邻段对照。跨章 452，向量相近，未命中共词。",
+ "ask": "结合「delay」，答复改变了先前哪项要求？",
+ "interpretation": "说话者以“Sir”称呼对方，语气冷淡，表明态度严肃且带有距离感；“admits of no delay”强调此事紧迫，不容拖延。该短语与“coldly”形成语义强化，暗示事件重要性高、情绪紧张。但原文未说明具体是什么“matter”，也未交代对方身份或背景，因此无法判断为何此言如此郑重。",
+ "anchor": "“Sir,” I said coldly, “I have to speak to you on a matter that admits ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 145,
+  "total_tokens": 229,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

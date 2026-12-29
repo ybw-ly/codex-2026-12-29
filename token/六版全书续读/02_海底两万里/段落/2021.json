@@ -1,0 +1,108 @@
+{
+ "id": 2021,
+ "text": "That point settled, I sought Ned Land. I wanted to take him with me. But the obstinate Canadian refused, and I saw that his taciturnity and his bad humor grew day by day. After all I was not sorry for his obstinacy under the circumstances. Indeed, there were too many seals on shore, and we ought not to lay such temptations in this unreflecting fisherman’s way. Breakfast over, we went on shore. The Nautilus had gone some miles further up in the night. It was a whole league from the coast, above which reared a sharp peak about five hundred yards high. The boat took with me Captain Nemo, two men of the crew, and the instruments, which consisted of a chronometer, a telescope, and a barometer. While crossing, I saw numerous whales belonging to the three kinds peculiar to the southern seas: the whale, or the English “right whale,” which has no dorsal fin; the “humpback,” or balænopteron, with reeved chest, and large whitish fins, which, in spite of its name, do not form wings; and the finback, of a yellowish-brown, the liveliest of all the cetacea. This powerful creature is heard a long way off when he throws to a great height columns of air and vapor, which look like whirlwinds of smoke. These different mammals were disporting themselves in troops in the quiet waters; and I could see that this basin of the Antarctic Pole served as a place of refuge to the cetacea too closely tracked by the hunters. I also noticed long whitish lines of salpæ, a kind of gregarious mollusk, and large medusæ floating between the reeds.",
+ "chapter": "第 37 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c37_r1.html",
+   "44",
+   1535
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "whitish",
+  "cetacea",
+  "whale",
+  "shore"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ],
+  [
+   38,
+   68
+  ],
+  [
+   68,
+   170
+  ],
+  [
+   170,
+   239
+  ],
+  [
+   239,
+   362
+  ],
+  [
+   362,
+   396
+  ],
+  [
+   396,
+   454
+  ],
+  [
+   454,
+   555
+  ],
+  [
+   555,
+   697
+  ],
+  [
+   697,
+   942
+  ],
+  [
+   942,
+   1058
+  ],
+  [
+   1058,
+   1201
+  ],
+  [
+   1201,
+   1416
+  ],
+  [
+   1416,
+   1535
+  ]
+ ],
+ "center": [
+  396,
+  454
+ ],
+ "quote": " The Nautilus had gone some miles further up in the night.",
+ "contrast": " But the obstinate Canadian refused, and I saw that his taciturnity and his bad humor grew day by day.",
+ "previous": 0.5806868076324463,
+ "link": 2172,
+ "similarity": 0.8837,
+ "note": "邻段对照，线索「But」。跨章 2172，共词 whitish, large, medus, belonging。",
+ "ask": "结合「whitish」，观察者看不到什么？",
+ "interpretation": "该句明示“鹦鹉螺号在夜间已向上游行数英里”，暗示潜艇在无人察觉时主动远离海岸，为后续登陆行动预留安全距离。此动作与后文“距岸一整里”形成空间衔接，也解释为何登陆时需乘小艇而非直接靠岸。未解决的问题：作者未说明潜艇为何选择“夜间”移动，是否为规避人类活动或自然因素？",
+ "anchor": "The Nautilus had gone some miles further up in the night.",
+ "offset": 397,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 476,
+  "total_tokens": 568,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号在夜间已向上游行数英里",
+  "距岸一整里",
+  "夜间"
+ ]
+}

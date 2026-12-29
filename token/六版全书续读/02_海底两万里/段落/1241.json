@@ -1,0 +1,84 @@
+{
+ "id": 1241,
+ "text": "The next day, 26th of January, we cut the equator at the eighty-second meridian, and entered the northern hemisphere. During the day, a formidable troop of sharks accompanied us, terrible creatures, which multiply in these seas, and make them very dangerous. They were “cestracio philippi” sharks, with brown backs and whitish bellies, armed with eleven rows of teeth—eyed sharks—their throat being marked with a large black spot surrounded with white like an eye. There were also some Isabella sharks, with rounded snouts marked with dark spots. These powerful creatures often hurled themselves at the windows of the saloon with such violence as to make us feel very insecure. At such times Ned Land was no longer master of himself. He wanted to go to the surface and harpoon the monsters, particularly certain smooth-hound sharks, whose mouth is studded with teeth like a mosaic; and large tiger-sharks nearly six yards long, the last-named of which seemed to excite him more particularly. But the Nautilus, accelerating her speed, easily left the most rapid of them behind.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c24_r1.html",
+   "24",
+   1076
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "sharks",
+  "particularly",
+  "creatures",
+  "teeth"
+ ],
+ "spans": [
+  [
+   0,
+   117
+  ],
+  [
+   117,
+   258
+  ],
+  [
+   258,
+   464
+  ],
+  [
+   464,
+   546
+  ],
+  [
+   546,
+   677
+  ],
+  [
+   677,
+   733
+  ],
+  [
+   733,
+   978
+  ],
+  [
+   978,
+   991
+  ],
+  [
+   991,
+   1076
+  ]
+ ],
+ "center": [
+  0,
+  117
+ ],
+ "quote": "The next day, 26th of January, we cut the equator at the eighty-second meridian, and entered the northern hemisphere.",
+ "contrast": " But the Nautilus, accelerating her speed, easily left the most rapid of them behind.",
+ "previous": 0.5827228426933289,
+ "link": 797,
+ "similarity": 0.8413,
+ "note": "邻段对照，线索「But」。跨章 797，共词 particularly, equator, nearly, during。",
+ "ask": "结合「sharks」，行动改变了谁的处境？",
+ "interpretation": "该句明示了时间与地理坐标：1月26日，船队穿越赤道，经度为西经82度，正式进入北半球。此坐标点是地理分界线，具有象征意义，标志着从南半球到北半球的过渡。后文鲨鱼群的出现与海域危险性直接关联，暗示赤道附近海域生态变化。但原文未解释为何该经度选择具有特殊意义，也未说明穿越赤道时是否伴随其他自然现象或船员心理变化。",
+ "anchor": "The next day, 26th of January, we cut the equator at the eighty-second",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 349,
+  "total_tokens": 465,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

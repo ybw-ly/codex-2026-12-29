@@ -1,0 +1,64 @@
+{
+ "id": 697,
+ "text": "“And the means of getting free?” I asked.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "50",
+   41
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "getting",
+  "free",
+  "means",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   32
+  ],
+  [
+   32,
+   41
+  ]
+ ],
+ "center": [
+  0,
+  32
+ ],
+ "quote": "“And the means of getting free?”",
+ "contrast": " I asked.",
+ "previous": 0.35106003284454346,
+ "link": 1727,
+ "similarity": 0.782,
+ "note": "与上段关联较弱。跨章 1727，共词 asked。",
+ "ask": "结合「getting」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是提问句，直指“如何获得自由”的具体路径或方法，暗示对话者已默认存在某种束缚状态。其结构为“the means of + 动名词”，强调“手段”而非“目的”，凸显对操作性方案的迫切需求。此问句承接前文对自由状态的讨论，但未说明“自由”指何种情境（政治、经济、精神等），也未回应“谁被束缚”或“为何需解缚”，故其核心问题仍悬而未决。",
+ "anchor": "“And the means of getting free?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 113,
+  "prompt_tokens": 117,
+  "total_tokens": 230,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "如何获得自由",
+  "the means of + 动名词",
+  "手段",
+  "目的",
+  "自由",
+  "谁被束缚",
+  "为何需解缚"
+ ]
+}

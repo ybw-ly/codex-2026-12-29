@@ -1,0 +1,86 @@
+{
+  "name": "海底两万里",
+  "sha": "c48436fdcd1927ba1d41b98b67e78ec92744966f5ba0f2ffed485707177cf6ef",
+  "source": "Twenty Thousand Leagues Under the Sea.epub",
+  "blocks": 2407,
+  "chapters": 46,
+  "parts": [
+    {
+      "file": "part_01/forward.txt",
+      "sha": "78db357a6964d3921fd65a0c0f79be8e3a82370580491036e47270e751af404c",
+      "size": 95927
+    },
+    {
+      "file": "part_02/forward.txt",
+      "sha": "b772e681718b167cd4b361ed1a2648210ad889811ecbfadaaef823aebad125db",
+      "size": 95926
+    },
+    {
+      "file": "part_03/forward.txt",
+      "sha": "4be2e27264fce193549e6dbb69397eb7d851e27e38334b82fbd44f13a9a21c0f",
+      "size": 95971
+    },
+    {
+      "file": "part_04/forward.txt",
+      "sha": "4fee12b83b9e7dd1268cba010325963bba24177026ff91f9664880a10ff7c0fe",
+      "size": 94700
+    },
+    {
+      "file": "part_05/forward.txt",
+      "sha": "2ebcc769a8b9a1f71b844e5802d3ac3161708811474f089fcd93f6110915e66d",
+      "size": 95540
+    },
+    {
+      "file": "part_06/forward.txt",
+      "sha": "c0355daf511a55a6bf1dc0566dbc64e4159c96b0fa08475200214af22a5b7719",
+      "size": 95865
+    },
+    {
+      "file": "part_07/forward.txt",
+      "sha": "8bade691efff83041d80be66e76231df6813be2a20d90a4e3cb49411e8bd48e4",
+      "size": 94449
+    },
+    {
+      "file": "part_08/forward.txt",
+      "sha": "f3e0f7625b6c3dee2fb5612a20daf7cbb6d577ab1d30f79c01c94500bb219b7f",
+      "size": 95717
+    },
+    {
+      "file": "part_09/forward.txt",
+      "sha": "8d06c31b10ceda906107f04ddf3bb51c2c4632aa19decbb9cf0931beae0012fa",
+      "size": 95778
+    },
+    {
+      "file": "part_10/forward.txt",
+      "sha": "bd5bc6e8d36b5d9ddf554e4d039049233e370997b2fa215e1b8d3b527518cf5f",
+      "size": 95666
+    },
+    {
+      "file": "part_11/forward.txt",
+      "sha": "fe283fd0d78ec3b794cec1dca0646c4dadf03c26353139a32b46b7e055ff5d22",
+      "size": 95954
+    },
+    {
+      "file": "part_12/forward.txt",
+      "sha": "fcf2fc060f5954f87a55767b06743c2524681b5eeb893585cc0b901c9bf00337",
+      "size": 95668
+    },
+    {
+      "file": "part_13/forward.txt",
+      "sha": "d46e112aee5b294c49a2cddb5e7eec47a873aeaa27bbaa43ab636aae50c97047",
+      "size": 87046
+    }
+  ],
+  "units": 2407,
+  "segments": 7186,
+  "headings": 92,
+  "chars": 611452,
+  "classes": {
+    "标题": 92,
+    "心理动机": 385,
+    "场景观察": 482,
+    "人物行动": 438,
+    "转折后果": 414,
+    "对话交锋": 596
+  }
+}

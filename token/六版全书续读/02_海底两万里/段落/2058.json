@@ -1,0 +1,63 @@
+{
+ "id": 2058,
+ "text": "“That, sir, is being done at this moment. You can hear the pump working. Look at the needle of the manometer; it shows that the Nautilus is rising, but the block of ice is rising with it; and, until some obstacle stops its ascending motion, our position cannot be altered.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "28",
+   273
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "rising",
+  "stops",
+  "pump",
+  "ascending"
+ ],
+ "spans": [
+  [
+   0,
+   41
+  ],
+  [
+   41,
+   72
+  ],
+  [
+   72,
+   273
+  ]
+ ],
+ "center": [
+  72,
+  273
+ ],
+ "quote": " Look at the needle of the manometer; it shows that the Nautilus is rising, but the block of ice is rising with it; and, until some obstacle stops its ascending motion, our position cannot be altered.”",
+ "contrast": " You can hear the pump working.",
+ "previous": 0.5866283774375916,
+ "link": 1972,
+ "similarity": 0.7761,
+ "note": "邻段对照，线索「but」。跨章 1972，共词 needle, working, look, nautilus。",
+ "ask": "结合「rising」，行动改变了谁的处境？",
+ "interpretation": "该句通过观察压强计指针，明确指出“鹦鹉螺号”正在上升，这是当前状态的客观证据。指针变化与冰块同步上升，说明冰块并非静止，而是随潜艇运动。此描述强化了“正在上升”的动态性，但未解释为何冰块会随潜艇上升——是因浮力作用？还是机械牵引？原文未说明冰块与潜艇的物理关联机制。",
+ "anchor": "Look at the needle of the manometer; it shows that the Nautilus is ris",
+ "offset": 73,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 179,
+  "total_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号",
+  "正在上升"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "domain": "06_长颈鹿",
+  "project": "p1bff108972bb439e",
+  "node": "n833be13394874d05",
+  "rev": 4,
+  "trial": "解构室 · 06_长颈鹿",
+  "card": "item:3d7c5dcd58514e6d6d3d5c5dcd83a102",
+  "asset": "made:a8f6684161a84e0a88d610c94484812d",
+  "sha": "0106559177b4c2824c8e58a7550c2ceba5941bbf30a6a2d00482b2622b81d4f4",
+  "ops": [
+    [
+      "clip",
+      {
+        "clip": 0,
+        "start": 0,
+        "end": 100,
+        "speed": 0.8,
+        "reverse": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

@@ -1,0 +1,55 @@
+{
+ "id": 2209,
+ "text": "“What a horrible beast!” he cried.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "40",
+   34
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "horrible",
+  "beast",
+  "cried"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ],
+  [
+   24,
+   34
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“What a horrible beast!”",
+ "contrast": " he cried.",
+ "previous": 0.3887886106967926,
+ "link": 1503,
+ "similarity": 0.7912,
+ "note": "邻段对照。跨章 1503，共词 cried。",
+ "ask": "结合「horrible」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语是角色对某物或某人的强烈负面评价，明示其主观厌恶情绪。其中“horrible”强调极度可怕或可憎，“beast”暗示非人或野蛮特质，二者结合强化了贬义强度。此句为直接引语，无修饰语，凸显情绪爆发性。未解决的问题：为何该角色如此反应？是否有前文铺垫？该短语是否用于讽刺或真实恐惧？",
+ "anchor": "“What a horrible beast!”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 113,
+  "total_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

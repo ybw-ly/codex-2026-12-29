@@ -1,0 +1,52 @@
+{
+ "id": 2365,
+ "text": "“I will follow you.”",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "13",
+   20
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "follow",
+  "will"
+ ],
+ "spans": [
+  [
+   0,
+   20
+  ]
+ ],
+ "center": [
+  0,
+  20
+ ],
+ "quote": "“I will follow you.”",
+ "contrast": "",
+ "previous": 0.37023648619651794,
+ "link": 1172,
+ "similarity": 0.8683,
+ "note": "与上段关联较弱。跨章 1172，共词 follow。",
+ "ask": "结合「follow」，行动改变了谁的处境？",
+ "interpretation": "“我将跟随你”是直接陈述的承诺，表明说话者选择服从或追随对方，可能出于信任、义务或情境压力。该短语在语境中具有明确的行动指向，与后续可能发生的互动或决策紧密关联。但原文未说明“你”是谁、为何跟随、跟随的后果或双方关系，这些细节未被明示，需结合上下文推断。",
+ "anchor": "“I will follow you.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 110,
+  "total_tokens": 197,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我将跟随你"
+ ]
+}

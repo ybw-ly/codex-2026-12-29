@@ -1,0 +1,74 @@
+{
+ "id": 2329,
+ "text": "“You do not know? Very well! So much the better! Its nationality to you, at least, will be a secret. Go down!”",
+ "chapter": "第 44 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c44_r1.html",
+   "32",
+   110
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "nationality",
+  "secret",
+  "better",
+  "least"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ],
+  [
+   17,
+   28
+  ],
+  [
+   28,
+   48
+  ],
+  [
+   48,
+   100
+  ],
+  [
+   100,
+   110
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“You do not know?",
+ "contrast": " So much the better!",
+ "previous": 0.5516532063484192,
+ "link": 992,
+ "similarity": 0.6942,
+ "note": "邻段对照。跨章 992，共词 down。",
+ "ask": "结合「nationality」，行动改变了谁的处境？",
+ "interpretation": "“你不知道？”这一短语是说话者确认对方缺乏关键信息的直接质问，带有轻微的讽刺与掌控感。它紧接在对方“不知道”的沉默后，暗示说话者掌握着对方未知的“国籍”秘密，从而强化了权力不对等。此语句与“Go down!”形成因果链条：因对方不知，故无需隐瞒，可直接命令其行动。未解问题：说话者为何强调“至少对你保密”，暗示其对“国籍”信息的掌握范围更广？",
+ "anchor": "“You do not know?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 135,
+  "total_tokens": 247,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你不知道？",
+  "不知道",
+  "国籍",
+  "至少对你保密",
+  "国籍"
+ ]
+}

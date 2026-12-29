@@ -1,0 +1,56 @@
+{
+ "id": 802,
+ "text": "“I want master to look.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "27",
+   24
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "want",
+  "look",
+  "master"
+ ],
+ "spans": [
+  [
+   0,
+   24
+  ]
+ ],
+ "center": [
+  0,
+  24
+ ],
+ "quote": "“I want master to look.”",
+ "contrast": "",
+ "previous": 0.4152774214744568,
+ "link": 1133,
+ "similarity": 0.7009,
+ "note": "邻段对照。跨章 1133，共词 master。",
+ "ask": "结合「want」，观察者看不到什么？",
+ "interpretation": "该句明示说话者希望“主人”（master）亲自查看某物，暗示存在一个被观察对象，且说话者认为该对象值得主人关注。此句未说明“看”的目的或对象性质，也未交代“主人”是否知情或是否愿意。猜测：说话者可能在请求权威者确认或评判，但未说明为何此请求重要，也未解释“主人”与说话者的关系。原文未解决“为何需要主人亲自查看”这一动机问题。",
+ "anchor": "“I want master to look.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 112,
+  "total_tokens": 218,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "主人",
+  "主人",
+  "主人",
+  "为何需要主人亲自查看"
+ ]
+}

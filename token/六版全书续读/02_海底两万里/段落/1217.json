@@ -1,0 +1,51 @@
+{
+ "id": 1217,
+ "text": "“Yes, sir, of sharks and men,” gravely replied the captain.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "65",
+   59
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "gravely",
+  "sharks",
+  "replied"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ]
+ ],
+ "center": [
+  0,
+  59
+ ],
+ "quote": "“Yes, sir, of sharks and men,” gravely replied the captain.",
+ "contrast": "",
+ "previous": 0.6853536367416382,
+ "link": 825,
+ "similarity": 0.7329,
+ "note": "延续上段。跨章 825，向量相近，未命中共词。",
+ "ask": "结合「gravely」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是船长对某人提问的正式回应，语气庄重，暗示他即将谈论一个严肃或危险的话题。短语“of sharks and men”表明他将同时涉及鲨鱼与人类，可能指向人与自然的冲突或生存威胁。其“gravely replied”强化了话题的沉重性。但原文未说明他为何如此回答，也未解释“sharks and men”具体指代什么情境，这使读者无法判断其背后的真实意图或语境。",
+ "anchor": "“Yes, sir, of sharks and men,” gravely replied the captain.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 130,
+  "total_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

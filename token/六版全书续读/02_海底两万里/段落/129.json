@@ -1,0 +1,64 @@
+{
+ "id": 129,
+ "text": "“Without your perceiving it. And if you are not crushed by such a pressure, it is because the air penetrates the interior of your body with equal pressure. Hence perfect equilibrium between the interior and exterior pressure, which thus neutralize each other, and which allows you to bear it without inconvenience. But in the water it is another thing.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "31",
+   353
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "场景观察",
+ "terms": [
+  "pressure",
+  "interior",
+  "hence",
+  "allows"
+ ],
+ "spans": [
+  [
+   0,
+   28
+  ],
+  [
+   28,
+   155
+  ],
+  [
+   155,
+   314
+  ],
+  [
+   314,
+   353
+  ]
+ ],
+ "center": [
+  28,
+  155
+ ],
+ "quote": " And if you are not crushed by such a pressure, it is because the air penetrates the interior of your body with equal pressure.",
+ "contrast": " But in the water it is another thing.”",
+ "previous": 0.48154571652412415,
+ "link": 576,
+ "similarity": 0.6637,
+ "note": "邻段对照，线索「if」。跨章 576，共词 pressure, equal, each, water。",
+ "ask": "结合「pressure」，转变之前的必要条件是什么？",
+ "interpretation": "空气在体内与外界压力相等，形成平衡，故人不会被压垮。此平衡使内外压力相互抵消，从而无不适感。但水下则不同，因水压远大于空气压，无法形成同等平衡。原文未解释为何水压无法被体内空气抵消，亦未说明人体如何适应水压。",
+ "anchor": "And if you are not crushed by such a pressure, it is because the air p",
+ "offset": 29,
+ "usage": {
+  "completion_tokens": 75,
+  "prompt_tokens": 187,
+  "total_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

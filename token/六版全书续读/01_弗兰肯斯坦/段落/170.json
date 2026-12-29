@@ -1,0 +1,67 @@
+{
+ "id": 170,
+ "text": "I trembled. One subject! what could it be? Could he allude to an object on whom I dared not even think?",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "26",
+   103
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "人物行动",
+ "terms": [
+  "allude",
+  "trembled",
+  "subject",
+  "dared"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   24
+  ],
+  [
+   24,
+   42
+  ],
+  [
+   42,
+   103
+  ]
+ ],
+ "center": [
+  42,
+  103
+ ],
+ "quote": " Could he allude to an object on whom I dared not even think?",
+ "contrast": " One subject!",
+ "previous": 0.42287880182266235,
+ "link": 224,
+ "similarity": 0.7065,
+ "note": "邻段对照。跨章 224，共词 object。",
+ "ask": "结合「allude」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表达说话者对“他是否提及某人”的恐惧，此人是说话者连想都不敢想的对象。短语“dared not even think”强调心理上的禁忌与压抑，暗示此人具有强烈的情感或道德禁忌。此句通过疑问语气强化悬念，暗示对方可能触及敏感话题。未解决的问题：为何说话者对“某人”如此忌讳？是否因过去经历或社会压力？",
+ "anchor": "Could he allude to an object on whom I dared not even think?",
+ "offset": 43,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 142,
+  "total_tokens": 232,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他是否提及某人",
+  "某人"
+ ]
+}

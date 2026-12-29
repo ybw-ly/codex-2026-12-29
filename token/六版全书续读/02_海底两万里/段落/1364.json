@@ -1,0 +1,54 @@
+{
+ "id": 1364,
+ "text": "At a sign from the captain we regained the bank, and following the road already traversed, came in about half an hour to the anchor which held the canoe of the Nautilus to the earth.",
+ "chapter": "第 26 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c26_r1.html",
+   "54",
+   182
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "traversed",
+  "canoe",
+  "regained",
+  "anchor"
+ ],
+ "spans": [
+  [
+   0,
+   182
+  ]
+ ],
+ "center": [
+  0,
+  182
+ ],
+ "quote": "At a sign from the captain we regained the bank, and following the road already traversed, came in about half an hour to the anchor which held the canoe of the Nautilus to the earth.",
+ "contrast": "",
+ "previous": 0.4942653179168701,
+ "link": 1210,
+ "similarity": 0.7339,
+ "note": "邻段对照。跨章 1210，共词 sign, nautilus。",
+ "ask": "结合「traversed」，转变之前的必要条件是什么？",
+ "interpretation": "我们遵从船长示意返回河岸，沿先前路径行进约半小时，抵达停泊着“鹦鹉螺号”独木舟的锚点。此句明示行动由船长指挥，路径重复利用，暗示熟悉地形。但未说明为何返回河岸，亦未解释独木舟为何锚定于地，其用途或状态仍存疑。",
+ "anchor": "At a sign from the captain we regained the bank, and following the roa",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 156,
+  "total_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "鹦鹉螺号"
+ ]
+}

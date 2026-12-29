@@ -1,0 +1,55 @@
+{
+ "id": 637,
+ "text": "“It is the end of the end!” said Ned Land.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "29",
+   42
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   27
+  ],
+  [
+   27,
+   42
+  ]
+ ],
+ "center": [
+  27,
+  42
+ ],
+ "quote": " said Ned Land.",
+ "contrast": "“It is the end of the end!”",
+ "previous": 0.45480096340179443,
+ "link": 923,
+ "similarity": 0.8451,
+ "note": "邻段对照。跨章 923，共词 land。",
+ "ask": "结合「land」，行动改变了谁的处境？",
+ "interpretation": "said Ned Land 是对人物发言的直接引述标记，表明此句为角色台词，非叙述者转述。它将“it is the end of the end”这一宣告性语句锚定在角色身份上，强化其主观立场。该短语与前文无动作描写，仅作语言呈现，暗示场景中无其他对话或动作干扰。未说明为何此语句被强调，也未解释“end of the end”的具体语境含义。",
+ "anchor": "said Ned Land.",
+ "offset": 28,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 116,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "it is the end of the end"
+ ]
+}

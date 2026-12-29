@@ -1,0 +1,61 @@
+{
+ "id": 1456,
+ "text": "“Certainly,” replied Captain Nemo quietly. “A long time ago nature made under this tongue of land what man has this day made on its surface.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "79",
+   141
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "tongue",
+  "quietly",
+  "nature",
+  "certainly"
+ ],
+ "spans": [
+  [
+   0,
+   42
+  ],
+  [
+   42,
+   141
+  ]
+ ],
+ "center": [
+  42,
+  141
+ ],
+ "quote": " “A long time ago nature made under this tongue of land what man has this day made on its surface.”",
+ "contrast": "“Certainly,” replied Captain Nemo quietly.",
+ "previous": 0.3262823820114136,
+ "link": 1523,
+ "similarity": 0.7179,
+ "note": "与上段关联较弱。跨章 1523，共词 nemo。",
+ "ask": "结合「tongue」，观察者看不到什么？",
+ "interpretation": "该短语强调自然在远古时期于陆地之下形成的结构，与人类今日在地表建造的成果形成对比。自然的“地下造物”暗示地质或生物遗迹，而“人所造”则指向现代工程，二者在时间与方式上形成张力。但原文未说明“自然造物”具体为何物，也未解释“人所造”是否指建筑或科技，这一对比的深层意义尚不明确。",
+ "anchor": "“A long time ago nature made under this tongue of land what man has th",
+ "offset": 43,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 146,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "地下造物",
+  "人所造",
+  "自然造物",
+  "人所造"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": 163,
+ "text": "“Do not ask me,” cried I, putting my hands before my eyes, for I thought I saw the dreaded spectre glide into the room; “he can tell.—Oh, save me! save me!” I imagined that the monster seized me; I struggled furiously, and fell down in a fit.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "19",
+   242
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "save",
+  "spectre",
+  "putting",
+  "dreaded"
+ ],
+ "spans": [
+  [
+   0,
+   146
+  ],
+  [
+   146,
+   156
+  ],
+  [
+   156,
+   242
+  ]
+ ],
+ "center": [
+  0,
+  146
+ ],
+ "quote": "“Do not ask me,” cried I, putting my hands before my eyes, for I thought I saw the dreaded spectre glide into the room; “he can tell.—Oh, save me!",
+ "contrast": " I imagined that the monster seized me; I struggled furiously, and fell down in a fit.",
+ "previous": 0.5590318441390991,
+ "link": 556,
+ "similarity": 0.7136,
+ "note": "邻段对照。跨章 556，向量相近，未命中共词。",
+ "ask": "结合「save」，动机来自自述还是旁观推断？",
+ "interpretation": "“Do not ask me,” cried I, putting my hands before my eyes，是角色在视觉惊吓下的本能反应，表明他误以为看见了恐怖幻象，故以手遮目并拒绝回应提问。此动作与“he can tell”形成因果：他以为怪物现身，故推卸责任。但未说明“他”是谁，也未解释为何角色突然认为“他”能解答，是明示的生理反应与心理错觉的结合。原文未解决“为何角色会误判‘他’为解救者”这一认知矛盾。",
+ "anchor": "“Do not ask me,” cried I, putting my hands before my eyes, for I thoug",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 183,
+  "total_tokens": 306,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "为何角色会误判‘他"
+ ]
+}

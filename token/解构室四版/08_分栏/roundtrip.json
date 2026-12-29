@@ -1,0 +1,21 @@
+{
+  "domain": "08_分栏",
+  "project": "p47afbe33741f4050",
+  "node": "nd257d2874e1f478f",
+  "rev": 4,
+  "trial": "解构室 · 08_分栏",
+  "card": "item:a539521890d35f2301cc821cabc172fa",
+  "asset": "made:f6800a3a8be69791c0c90d1a8a8c7216",
+  "sha": "2fb1f81808ed3713fd5e1064021ef76cc2bb886a24c77b9effca1321cc0bc25a",
+  "ops": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

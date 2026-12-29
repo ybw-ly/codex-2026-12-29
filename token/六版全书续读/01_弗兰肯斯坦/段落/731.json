@@ -1,0 +1,83 @@
+{
+ "id": 731,
+ "text": "By the quantity of provision which I had consumed, I should guess that I had passed three weeks in this journey; and the continual protraction of hope, returning back upon the heart, often wrung bitter drops of despondency and grief from my eyes. Despair had indeed almost secured her prey, and I should soon have sunk beneath this misery. Once, after the poor animals that conveyed me had with incredible toil gained the summit of a sloping ice-mountain, and one, sinking under his fatigue, died, I viewed the expanse before me with anguish, when suddenly my eye caught a dark speck upon the dusky plain. I strained my sight to discover what it could be, and uttered a wild cry of ecstasy when I distinguished a sledge and the distorted proportions of a well-known form within. Oh! with what a burning gush did hope revisit my heart! warm tears filled my eyes, which I hastily wiped away that they might not intercept the view I had of the daemon; but still my sight was dimmed by the burning drops until, giving way to the emotions that oppressed me, I wept aloud.",
+ "chapter": "第 24 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c24_r1.html",
+   "23",
+   1066
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "drops",
+  "burning",
+  "sight",
+  "secured"
+ ],
+ "spans": [
+  [
+   0,
+   246
+  ],
+  [
+   246,
+   339
+  ],
+  [
+   339,
+   584
+  ],
+  [
+   584,
+   605
+  ],
+  [
+   605,
+   778
+  ],
+  [
+   778,
+   782
+  ],
+  [
+   782,
+   834
+  ],
+  [
+   834,
+   1066
+  ]
+ ],
+ "center": [
+  0,
+  246
+ ],
+ "quote": "By the quantity of provision which I had consumed, I should guess that I had passed three weeks in this journey; and the continual protraction of hope, returning back upon the heart, often wrung bitter drops of despondency and grief from my eyes.",
+ "contrast": " warm tears filled my eyes, which I hastily wiped away that they might not intercept the view I had of the daemon; but still my sight was dimmed by the burning drops until, giving way to the emotions that oppressed me, I wept aloud.",
+ "previous": 0.7124660611152649,
+ "link": 692,
+ "similarity": 0.8191,
+ "note": "延续上段，线索「but」。跨章 692，共词 hope, eyes, tears, misery。",
+ "ask": "结合「drops」，观察者看不到什么？",
+ "interpretation": "通过消耗的物资数量，作者推断自己已在旅途中度过三周，这是以物质消耗为客观依据的估算，而非主观感受。该短语与后文“希望的反复”形成对比——物资消耗是可量化的现实，而情感波动是主观的、不可控的。未解决的问题：作者如何确定“三周”这个时间？是否依赖日历或生物节律？原文未提供校准依据。",
+ "anchor": "By the quantity of provision which I had consumed, I should guess that",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 345,
+  "total_tokens": 440,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "希望的反复",
+  "三周"
+ ]
+}

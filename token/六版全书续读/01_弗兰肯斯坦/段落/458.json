@@ -1,0 +1,84 @@
+{
+ "id": 458,
+ "text": "“I continued to wind among the paths of the wood, until I came to its boundary, which was skirted by a deep and rapid river, into which many of the trees bent their branches, now budding with the fresh spring. Here I paused, not exactly knowing what path to pursue, when I heard the sound of voices that induced me to conceal myself under the shade of a cypress. I was scarcely hid, when a young girl came running towards the spot where I was concealed, laughing, as if she ran from some one in sport. She continued her course along the precipitous sides of the river, when suddenly her foot slipt, and she fell into the rapid stream. I rushed from my hiding-place; and, with extreme labour from the force of the current, saved her, and dragged her to shore. She was senseless; and I endeavoured by every means in my power to restore animation, when I was suddenly interrupted by the approach of a rustic, who was probably the person from whom she had playfully fled. On seeing me, he darted towards me, and tearing the girl from my arms, hastened towards the deeper parts of the wood. I followed speedily, I hardly knew why; but when the man saw me draw near, he aimed a gun, which he carried, at my body, and fired. I sunk to the ground, and my injurer, with increased swiftness, escaped into the wood.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "20",
+   1304
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "rapid",
+  "wood",
+  "river",
+  "girl"
+ ],
+ "spans": [
+  [
+   0,
+   209
+  ],
+  [
+   209,
+   362
+  ],
+  [
+   362,
+   501
+  ],
+  [
+   501,
+   634
+  ],
+  [
+   634,
+   758
+  ],
+  [
+   758,
+   967
+  ],
+  [
+   967,
+   1085
+  ],
+  [
+   1085,
+   1217
+  ],
+  [
+   1217,
+   1304
+  ]
+ ],
+ "center": [
+  1217,
+  1304
+ ],
+ "quote": " I sunk to the ground, and my injurer, with increased swiftness, escaped into the wood.",
+ "contrast": "“I continued to wind among the paths of the wood, until I came to its boundary, which was skirted by a deep and rapid river, into which many of the trees bent their branches, now budding with the fresh spring.",
+ "previous": 0.6295938491821289,
+ "link": 688,
+ "similarity": 0.7496,
+ "note": "邻段对照，线索「until」。跨章 688，共词 running, fired, swiftness, towards。",
+ "ask": "结合「rapid」，行动改变了谁的处境？",
+ "interpretation": "作者描述自己在救下落水少女后，被追赶者夺走女孩并开枪击中，随即倒地。短语“I sunk to the ground, and my injurer, with increased swiftness, escape”表明：作者受伤倒地，而施暴者趁机迅速逃离现场。此句强调施暴者动作之快与作者无力反抗的被动状态，暗示事件转折点——救人者反遭攻击。但原文未说明作者是否受伤致命，或施暴者是否被后续追捕，这一关键后果未交代。",
+ "anchor": "I sunk to the ground, and my injurer, with increased swiftness, escape",
+ "offset": 1218,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 417,
+  "total_tokens": 537,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

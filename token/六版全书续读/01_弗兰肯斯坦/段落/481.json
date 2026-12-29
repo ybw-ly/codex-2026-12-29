@@ -1,0 +1,68 @@
+{
+ "id": 481,
+ "text": "“I do refuse it,” I replied; “and no torture shall ever extort a consent from me. You may render me the most miserable of men, but you shall never make me base in my own eyes. Shall I create another like yourself, whose joint wickedness might desolate the world! Begone! I have answered you; you may torture me, but I will never consent.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "5",
+   338
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "consent",
+  "torture",
+  "base",
+  "extort"
+ ],
+ "spans": [
+  [
+   0,
+   81
+  ],
+  [
+   81,
+   175
+  ],
+  [
+   175,
+   262
+  ],
+  [
+   262,
+   270
+  ],
+  [
+   270,
+   338
+  ]
+ ],
+ "center": [
+  270,
+  338
+ ],
+ "quote": " I have answered you; you may torture me, but I will never consent.”",
+ "contrast": " You may render me the most miserable of men, but you shall never make me base in my own eyes.",
+ "previous": 0.4828171730041504,
+ "link": 312,
+ "similarity": 0.7934,
+ "note": "邻段对照，线索「but」。跨章 312，共词 make, miserable, will。",
+ "ask": "结合「consent」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是角色在拒绝妥协后的最终立场声明，明确表示无论遭受何种折磨，都不会屈服。前半句“I have answered you”表明对话已终结，后半句“you may torture me, but I will never consent”强调其意志不可动摇。此语与前文“no torture shall ever extort a consent”形成递进，强化其道德底线。未解决的问题：角色为何如此极端地拒绝合作？是否因恐惧被复制？",
+ "anchor": "I have answered you; you may torture me, but I will never consent.”",
+ "offset": 271,
+ "usage": {
+  "completion_tokens": 99,
+  "prompt_tokens": 195,
+  "total_tokens": 294,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

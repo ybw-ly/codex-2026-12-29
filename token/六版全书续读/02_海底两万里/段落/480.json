@@ -1,0 +1,129 @@
+{
+ "id": 480,
+ "text": "“Yes, I love it! The sea is everything. It covers seven-tenths of the terrestrial globe. Its breath is pure and healthy. It is an immense desert, where man is never lonely, for he feels life stirring on all sides. The sea is only the embodiment of a supernatural and wonderful existence. It is nothing but love and emotion; it is the ‘Living Infinite,’ as one of your poets has said. In fact, professor, Nature manifests herself in it by her three kingdoms, mineral, vegetable, and animal. The sea is the vast reservoir of Nature. The globe began with sea, so to speak; and who knows if it will not end with it? In it is supreme tranquillity. The sea does not belong to despots. Upon its surface men can still exercise unjust laws, fight, tear one another to pieces, and be carried away with terrestrial horrors. But at thirty feet below its level, their reign ceases, their influence is quenched, and their power disappears. Ah! sir, live—live in the bosom of the waters! There only is independence! There I recognize no masters! There I am free!”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "70",
+   1048
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "love",
+  "terrestrial",
+  "live",
+  "globe"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   39
+  ],
+  [
+   39,
+   88
+  ],
+  [
+   88,
+   120
+  ],
+  [
+   120,
+   213
+  ],
+  [
+   213,
+   287
+  ],
+  [
+   287,
+   383
+  ],
+  [
+   383,
+   489
+  ],
+  [
+   489,
+   530
+  ],
+  [
+   530,
+   611
+  ],
+  [
+   611,
+   642
+  ],
+  [
+   642,
+   678
+  ],
+  [
+   678,
+   812
+  ],
+  [
+   812,
+   925
+  ],
+  [
+   925,
+   929
+  ],
+  [
+   929,
+   972
+  ],
+  [
+   972,
+   1000
+  ],
+  [
+   1000,
+   1030
+  ],
+  [
+   1030,
+   1048
+  ]
+ ],
+ "center": [
+  16,
+  39
+ ],
+ "quote": " The sea is everything.",
+ "contrast": " It is nothing but love and emotion; it is the ‘Living Infinite,’ as one of your poets has said.",
+ "previous": 0.5566860437393188,
+ "link": 783,
+ "similarity": 0.757,
+ "note": "邻段对照，线索「but」。跨章 783，共词 existence, life, professor。",
+ "ask": "结合「love」，观察者看不到什么？",
+ "interpretation": "“the sea is everything” 是作者对海洋的绝对性颂扬，将其视为覆盖七成地球、承载生命与情感的终极存在。它既是自然的三界（矿物、植物、动物）之容器，也是超越人类政治与暴力的“独立领域”。作者强调海面之下三十英尺处，人类权力彻底失效，从而将海洋神圣化为自由的象征。但未解释为何仅“三十英尺”即为界限，也未说明“自由”是否真能脱离人类社会结构。",
+ "anchor": "The sea is everything.",
+ "offset": 17,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 343,
+  "total_tokens": 455,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the sea is everything",
+  "独立领域",
+  "三十英尺",
+  "自由"
+ ]
+}

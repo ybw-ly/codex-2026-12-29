@@ -1,0 +1,70 @@
+{
+ "id": 161,
+ "text": "The frigate was then in 31° 15’ north latitude and 136° 42’ east longitude. The coast of Japan still remained less than two hundred miles to leeward. Night was approaching. They had just struck eight bells; large clouds veiled the face of the moon, then in its first quarter. The sea undulated peaceably under the stern of the vessel.",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c05_r1.html",
+   "22",
+   334
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "veiled",
+  "peaceably",
+  "bells",
+  "leeward"
+ ],
+ "spans": [
+  [
+   0,
+   75
+  ],
+  [
+   75,
+   149
+  ],
+  [
+   149,
+   172
+  ],
+  [
+   172,
+   275
+  ],
+  [
+   275,
+   334
+  ]
+ ],
+ "center": [
+  0,
+  75
+ ],
+ "quote": "The frigate was then in 31° 15’ north latitude and 136° 42’ east longitude.",
+ "contrast": " They had just struck eight bells; large clouds veiled the face of the moon, then in its first quarter.",
+ "previous": 0.5857162475585938,
+ "link": 286,
+ "similarity": 0.7825,
+ "note": "邻段对照。跨章 286，共词 moon, east, frigate, just。",
+ "ask": "结合「veiled」，行动改变了谁的处境？",
+ "interpretation": "该句明示舰船正位于北纬31度15分、东经136度42分，属日本沿海区域，距岸不足两百海里。此坐标与后文“日本海岸仍位于下风向”形成地理呼应，暗示航行方向与风向关系。但原文未说明该坐标如何被确定，亦未解释为何选择此点作为叙述基准，其精确性与测量工具未被提及，属未解细节。",
+ "anchor": "The frigate was then in 31° 15’ north latitude and 136° 42’ east longi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 103,
+  "prompt_tokens": 213,
+  "total_tokens": 316,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "日本海岸仍位于下风向"
+ ]
+}

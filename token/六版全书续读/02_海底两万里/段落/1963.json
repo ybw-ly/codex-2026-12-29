@@ -1,0 +1,54 @@
+{
+ "id": 1963,
+ "text": "“The only difficulty,” continued Captain Nemo, “is that of remaining several days without renewing our provision of air.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "28",
+   121
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "remaining",
+  "provision",
+  "renewing",
+  "difficulty"
+ ],
+ "spans": [
+  [
+   0,
+   121
+  ]
+ ],
+ "center": [
+  0,
+  121
+ ],
+ "quote": "“The only difficulty,” continued Captain Nemo, “is that of remaining several days without renewing our provision of air.”",
+ "contrast": "",
+ "previous": 0.29601985216140747,
+ "link": 1859,
+ "similarity": 0.7283,
+ "note": "与上段关联较弱。跨章 1859，共词 nemo。",
+ "ask": "结合「remaining」，动机来自自述还是旁观推断？",
+ "interpretation": "“the only difficulty”明确指当前唯一障碍，即“remaining several days without renewing our provision of air”，强调空气补给中断的紧迫性。此句承接前文，凸显潜艇环境的致命限制，与“continued”呼应，表明是持续性挑战。未解决的问题：为何不提前储备或循环空气？原文未提技术方案或应对措施。",
+ "anchor": "“The only difficulty,” continued Captain Nemo, “is that of remaining s",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 80,
+  "prompt_tokens": 139,
+  "total_tokens": 219,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "the only difficulty"
+ ]
+}

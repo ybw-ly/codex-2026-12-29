@@ -1,0 +1,60 @@
+{
+ "id": 1573,
+ "text": "“In that case, I should seek to make myself master of the pinnace. I know how it is worked. We must get inside, and the bolts once drawn, we shall come to the surface of the water, without even the pilot, who is in the bows, perceiving our flight.”",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "41",
+   248
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "perceiving",
+  "bows",
+  "inside",
+  "pinnace"
+ ],
+ "spans": [
+  [
+   0,
+   66
+  ],
+  [
+   66,
+   91
+  ],
+  [
+   91,
+   248
+  ]
+ ],
+ "center": [
+  0,
+  66
+ ],
+ "quote": "“In that case, I should seek to make myself master of the pinnace.",
+ "contrast": " We must get inside, and the bolts once drawn, we shall come to the surface of the water, without even the pilot, who is in the bows, perceiving our flight.”",
+ "previous": 0.3603646457195282,
+ "link": 548,
+ "similarity": 0.7212,
+ "note": "与上段关联较弱。跨章 548，共词 bolts, surface, water。",
+ "ask": "结合「perceiving」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明说话者在特定情境下将主动夺取小艇的控制权，其掌握操作方法是行动前提。此决策依赖于后续步骤——进入艇内、拉动舱门栓、浮出水面——并预设艇上人员（尤其是舵手）不会察觉。明示的是行动目标与技术可行性，隐含的是对他人警觉性的低估。未解决的问题是：如何在不被发现的情况下实施夺取，且无明确手段说明如何规避艇上人员的反应。",
+ "anchor": "“In that case, I should seek to make myself master of the pinnace.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 178,
+  "total_tokens": 285,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

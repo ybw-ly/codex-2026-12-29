@@ -1,0 +1,71 @@
+{
+ "id": 535,
+ "text": "We left Oxford with regret, and proceeded to Matlock, which was our next place of rest. The country in the neighborhood of this village resembled, to a greater degree, the scenery of Switzerland; but everything is on a lower scale, and the green hills want the crown of distant white Alps, which always attend on the piny mountains of my native country. We visited the wondrous cave, and the little cabinets of natural history, where the curiosities are disposed in the same manner as in the collections at Servox and Chamounix. The latter name made me tremble when pronounced by Henry; and I hastened to quit Matlock, with which that terrible scene was thus associated.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c19_r1.html",
+   "11",
+   670
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "matlock",
+  "resembled",
+  "piny",
+  "disposed"
+ ],
+ "spans": [
+  [
+   0,
+   87
+  ],
+  [
+   87,
+   332
+  ],
+  [
+   332,
+   353
+  ],
+  [
+   353,
+   528
+  ],
+  [
+   528,
+   670
+  ]
+ ],
+ "center": [
+  0,
+  87
+ ],
+ "quote": "We left Oxford with regret, and proceeded to Matlock, which was our next place of rest.",
+ "contrast": " The country in the neighborhood of this village resembled, to a greater degree, the scenery of Switzerland; but everything is on a lower scale, and the green hills want the crown of distant white Alps, which always attend on the piny mountains ",
+ "previous": 0.7358672618865967,
+ "link": 523,
+ "similarity": 0.7078,
+ "note": "延续上段，线索「but」。跨章 523，共词 scenery, country, white, latter。",
+ "ask": "结合「matlock」，观察者看不到什么？",
+ "interpretation": "作者离开牛津时心怀不舍，随即前往马特洛克作为下一站。此地周边风景类似瑞士，但规模较小，缺乏远处雪峰的壮丽，令作者怀念故乡阿尔卑斯山的景色。他参观了洞穴与自然史陈列馆，其布置方式与塞沃克斯和夏蒙尼相似，后者名字触发他因亨利提及而心生恐惧，遂匆匆离场。未解问题：为何“塞沃克斯”与“夏蒙尼”引发作者恐惧？是否与地理或历史背景有关？",
+ "anchor": "We left Oxford with regret, and proceeded to Matlock, which was our ne",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 257,
+  "total_tokens": 376,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "塞沃克斯",
+  "夏蒙尼"
+ ]
+}

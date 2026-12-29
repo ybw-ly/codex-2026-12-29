@@ -1,0 +1,60 @@
+{
+ "id": 555,
+ "text": "Next to the kitchen was the berth-room of the vessel, sixteen feet long. But the door was shut, and I could not see the management of it, which might have given me an idea of the number of men employed on board the Nautilus.",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "34",
+   224
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "kitchen",
+  "berth",
+  "sixteen",
+  "management"
+ ],
+ "spans": [
+  [
+   0,
+   72
+  ],
+  [
+   72,
+   224
+  ]
+ ],
+ "center": [
+  0,
+  72
+ ],
+ "quote": "Next to the kitchen was the berth-room of the vessel, sixteen feet long.",
+ "contrast": " But the door was shut, and I could not see the management of it, which might have given me an idea of the number of men employed on board the Nautilus.",
+ "previous": 0.6169597506523132,
+ "link": 339,
+ "similarity": 0.6902,
+ "note": "邻段对照，线索「But」。跨章 339，共词 door。",
+ "ask": "结合「kitchen」，观察者看不到什么？",
+ "interpretation": "该句明示“船舱内厨房旁设有一间十六英尺长的舱房”，暗示空间布局紧凑。此尺寸与“厨房”相邻，暗示船体空间有限，可能影响人员配置观察。但未说明舱房实际用途或是否容纳船员，故无法推断船员数量。原文未解决“十六英尺长是否与船员数量存在直接关联”这一问题。",
+ "anchor": "Next to the kitchen was the berth-room of the vessel, sixteen feet lon",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 166,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船舱内厨房旁设有一间十六英尺长的舱房",
+  "厨房",
+  "十六英尺长是否与船员数量存在直接关联"
+ ]
+}

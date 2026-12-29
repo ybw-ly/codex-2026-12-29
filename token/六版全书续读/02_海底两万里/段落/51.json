@@ -1,0 +1,57 @@
+{
+ "id": 51,
+ "text": "J. B. HOBSON",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "29",
+   12
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "hobson"
+ ],
+ "spans": [
+  [
+   0,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   5,
+   12
+  ]
+ ],
+ "center": [
+  5,
+  12
+ ],
+ "quote": " HOBSON",
+ "contrast": "J.",
+ "previous": 0.5699451565742493,
+ "link": 375,
+ "similarity": 0.7553,
+ "note": "邻段对照。跨章 375，向量相近，未命中共词。",
+ "ask": "结合「hobson」，行动改变了谁的处境？",
+ "interpretation": "HOBSON是作者姓名，全称J. B. HOBSON，表明该段落出自其著作或论述。文中未直接引用其观点，但署名暗示其学术立场或研究背景。该短语与上下文无直接论证关联，仅作作者标识。未解决的问题：为何仅以姓名署名，而非书名或主题词？是否暗示作者身份对内容权威性有影响？",
+ "anchor": "HOBSON",
+ "offset": 6,
+ "usage": {
+  "completion_tokens": 91,
+  "prompt_tokens": 111,
+  "total_tokens": 202,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

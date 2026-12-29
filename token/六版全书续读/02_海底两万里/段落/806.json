@@ -1,0 +1,95 @@
+{
+ "id": 806,
+ "text": "Ned Land was right; we were close to a vessel of which the tattered shrouds still hung from their chains. The keel seemed to be in good order, and it had been wrecked at most some few hours. Three stumps of masts, broken off about two feet above the bridge, showed that the vessel had had to sacrifice its masts. But, lying on its side, it had filled, and it was heeling over to port. This skeleton of what it had once been was a sad spectacle as it lay lost under the waves; but sadder still was the sight of the bridge, where some corpses, bound with ropes, were still lying. I counted five—four men, one of whom was standing at the helm, and a woman standing by the poop holding an infant in her arms. She was quite young. I could distinguish her features, which the water had not decomposed, by the brilliant light from the Nautilus. In one despairing effort, she had raised her infant above her head, poor little thing, whose arms encircled its mother’s neck. The attitude of the four sailors was frightful, distorted as they were by their convulsive movements, while making a last effort to free themselves from the cords that bound them to the vessel. The steersman alone, calm, with a grave, clear face, his gray hair glued to his forehead, and his hand clutching the wheel of the helm, seemed even then to be guiding the three broken masts through the depths of the ocean.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "31",
+   1381
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "effort",
+  "masts",
+  "infant",
+  "bridge"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ],
+  [
+   105,
+   190
+  ],
+  [
+   190,
+   312
+  ],
+  [
+   312,
+   384
+  ],
+  [
+   384,
+   577
+  ],
+  [
+   577,
+   704
+  ],
+  [
+   704,
+   725
+  ],
+  [
+   725,
+   837
+  ],
+  [
+   837,
+   964
+  ],
+  [
+   964,
+   1158
+  ],
+  [
+   1158,
+   1381
+  ]
+ ],
+ "center": [
+  0,
+  105
+ ],
+ "quote": "Ned Land was right; we were close to a vessel of which the tattered shrouds still hung from their chains.",
+ "contrast": " But, lying on its side, it had filled, and it was heeling over to port.",
+ "previous": 0.5628727078437805,
+ "link": 2312,
+ "similarity": 0.7977,
+ "note": "邻段对照，线索「But」。跨章 2312，共词 nautilus。",
+ "ask": "结合「effort」，观察者看不到什么？",
+ "interpretation": "Ned Land 的判断准确，他们靠近一艘残骸，其破败的帆索仍悬于缆链上，暗示船只刚遭破坏不久。此短语点明观察对象的即时状态，与后文“船体完好、仅数小时前沉没”形成呼应，强化“近在咫尺”的紧迫感。未解问题：为何 Ned Land 能如此精准判断？是否有视觉或仪器辅助？原文未说明其依据。",
+ "anchor": "Ned Land was right; we were close to a vessel of which the tattered sh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 434,
+  "total_tokens": 531,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "船体完好、仅数小时前沉没",
+  "近在咫尺"
+ ]
+}

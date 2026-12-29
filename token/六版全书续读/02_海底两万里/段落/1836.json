@@ -1,0 +1,122 @@
+{
+ "id": 1836,
+ "text": "We continued ascending. The steps became more and more perpendicular and narrow. Deep excavations, which we were obliged to cross, cut them here and there; sloping masses had to be turned. We slid upon our knees and crawled along. But Conseil’s dexterity and the Canadian’s strength surmounted all obstacles. At a height of about thirty-one feet, the nature of the ground changed without becoming more practicable. To the conglomerate and trachyte succeeded black basalt, the first dispread in layers full of bubbles, the latter forming regular prisms, placed like a colonnade supporting the spring of the immense vault, an admirable specimen of natural architecture. Between the blocks of basalt wound long streams of lava, long since grown cold, encrusted with bituminous rays; and in some places there were spread large carpets of sulphur. A more powerful light shone through the upper crater, shedding a vague glimmer over these volcanic depressions forever buried in the bosom of this extinguished mountain. But our upward march was soon stopped at a height of about two hundred and fifty feet by impassable obstacles. There was a complete vaulted arch overhanging us, and our ascent was changed to a circular walk. At the last change vegetable life began to struggle with the mineral. Some shrubs, and even some trees, grew from the fractures of the walls. I recognized some euphorbias, with the caustic sugar coming from them; heliotropes, quite incapable of justifying their name, sadly drooped their clusters of flowers, both their color and perfume half gone. Here and there some chrysanthemums grew timidly at the foot of an aloe with long sickly looking leaves. But between the streams of lava, I saw some little violets still slightly perfumed, and I admit that I smelt them with delight. Perfume is the soul of the flower, and sea-flowers, those splendid hydrophytes, have no soul.",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "39",
+   1895
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "perfume",
+  "obstacles",
+  "basalt",
+  "streams"
+ ],
+ "spans": [
+  [
+   0,
+   23
+  ],
+  [
+   23,
+   80
+  ],
+  [
+   80,
+   188
+  ],
+  [
+   188,
+   230
+  ],
+  [
+   230,
+   308
+  ],
+  [
+   308,
+   414
+  ],
+  [
+   414,
+   659
+  ],
+  [
+   659,
+   667
+  ],
+  [
+   667,
+   842
+  ],
+  [
+   842,
+   1012
+  ],
+  [
+   1012,
+   1123
+  ],
+  [
+   1123,
+   1220
+  ],
+  [
+   1220,
+   1290
+  ],
+  [
+   1290,
+   1362
+  ],
+  [
+   1362,
+   1569
+  ],
+  [
+   1569,
+   1673
+  ],
+  [
+   1673,
+   1801
+  ],
+  [
+   1801,
+   1895
+  ]
+ ],
+ "center": [
+  1673,
+  1801
+ ],
+ "quote": " But between the streams of lava, I saw some little violets still slightly perfumed, and I admit that I smelt them with delight.",
+ "contrast": " But Conseil’s dexterity and the Canadian’s strength surmounted all obstacles.",
+ "previous": 0.4940987527370453,
+ "link": 1202,
+ "similarity": 0.7916,
+ "note": "邻段对照，线索「But」。跨章 1202，共词 architecture, long, shrubs, between。",
+ "ask": "结合「perfume」，观察者看不到什么？",
+ "interpretation": "在熔岩流之间，作者发现几株仍带香气的小紫罗兰，这与前文描述的火山地貌形成鲜明对比：坚硬的黑色玄武岩、凝固的熔岩流与硫磺地毯构成荒芜环境，而紫罗兰的出现暗示生命在极端条件下仍顽强存在。作者强调“香气”是花之灵魂，暗示其珍贵性，但未解释为何紫罗兰能在此处存活——是否因微小裂缝提供养分？原文未解答这一生态适应机制。",
+ "anchor": "But between the streams of lava, I saw some little violets still sligh",
+ "offset": 1674,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 525,
+  "total_tokens": 637,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "香气"
+ ]
+}

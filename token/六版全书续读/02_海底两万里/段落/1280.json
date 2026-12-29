@@ -1,0 +1,63 @@
+{
+ "id": 1280,
+ "text": "“My worthy Ned,” I answered, “to the poet, a pearl is a tear of the sea; to the Orientals, it is a drop of dew solidified; to the ladies, it is a jewel of an oblong shape, of a brilliancy of mother-of-pearl substance, which they wear on their fingers, their necks, or their ears; for the chemist, it is a mixture of phosphate and carbonate of lime, with a little gelatine; and lastly, for naturalists, it is simply a morbid secretion of the organ that produces the mother-of-pearl among certain bivalves.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "31",
+   505
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "对话交锋",
+ "terms": [
+  "pearl",
+  "mother",
+  "poet",
+  "jewel"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   490
+  ],
+  [
+   490,
+   505
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“My worthy Ned,” I answered, “to the poet, a pearl is a tear of the sea; to the Orientals, it is a drop of dew solidified; to the ladies, it is a jewel of an oblong shape, of a brilliancy of mother-of-pearl substance, which they wear on their fi",
+ "contrast": "ngers, their necks, or their ears; for the chemist, it is a mixture of phosphate and carbonate of lime, with a little gelatine; and lastly, for naturalists, it is simply a morbid secretion of the organ that produces the mother-of-pearl among cer",
+ "previous": 0.6103465557098389,
+ "link": 510,
+ "similarity": 0.6669,
+ "note": "邻段对照。跨章 510，共词 among。",
+ "ask": "结合「pearl」，观察者看不到什么？",
+ "interpretation": "“我的好内德”，我答道，“对诗人而言，珍珠是海之泪；对东方人，它是凝结的露珠；对贵妇，它是椭圆形、如母贝般闪耀的饰物，佩戴于指、颈或耳；对化学家，它是磷酸钙与碳酸钙的混合物，含微量胶质；对博物学家，它只是某些双壳类生物分泌的病态产物。”此处“海之泪”是诗人对珍珠的诗意比喻，与后文科学定义形成鲜明对比，凸显认知差异。但原文未解释为何诗人用“泪”而非“珠”来象征珍珠，也未说明此比喻在文化中是否普遍。",
+ "anchor": "“My worthy Ned,” I answered, “to the poet, a pearl is a tear of the se",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 149,
+  "prompt_tokens": 252,
+  "total_tokens": 401,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我的好内德",
+  "海之泪"
+ ]
+}

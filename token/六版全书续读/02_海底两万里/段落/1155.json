@@ -1,0 +1,67 @@
+{
+ "id": 1155,
+ "text": "THE NEXT DAY I WOKE with my head singularly clear. To my great surprise I was in my own room. My companions, no doubt, had been reinstated in their cabin, without having perceived it any more than I. Of what had passed during the night they were as ignorant as I was, and to penetrate this mystery I only reckoned upon the chances of the future.",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "3",
+   345
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "woke",
+  "singularly",
+  "chances",
+  "reinstated"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ],
+  [
+   50,
+   93
+  ],
+  [
+   93,
+   199
+  ],
+  [
+   199,
+   345
+  ]
+ ],
+ "center": [
+  50,
+  93
+ ],
+ "quote": " To my great surprise I was in my own room.",
+ "contrast": " Of what had passed during the night they were as ignorant as I was, and to penetrate this mystery I only reckoned upon the chances of the future.",
+ "previous": 0.3945170044898987,
+ "link": 381,
+ "similarity": 0.7345,
+ "note": "邻段对照。跨章 381，共词 cabin, companions, night。",
+ "ask": "结合「woke」，转变之前的必要条件是什么？",
+ "interpretation": "作者醒来后发现自己回到自己房间，这与前夜经历的异常状态形成鲜明对比，暗示同伴并未经历相同变化，强化了事件的孤立性。短语“to my great surprise”强调认知反差，暗示作者对自身处境的困惑。此句与后文“同伴不知情”形成因果关联，但未解释为何作者能独醒而同伴未觉，仍属未解之谜。",
+ "anchor": "To my great surprise I was in my own room.",
+ "offset": 51,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 190,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "to my great surprise",
+  "同伴不知情"
+ ]
+}

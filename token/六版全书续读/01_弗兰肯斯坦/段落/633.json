@@ -1,0 +1,68 @@
+{
+ "id": 633,
+ "text": "My father tried to awaken in me the feelings of affection. He talked of Geneva, which I should soon visit—of Elizabeth and Ernest; but these words only drew deep groans from me. Sometimes, indeed, I felt a wish for happiness; and thought, with melancholy delight, of my beloved cousin; or longed, with a devouring maladie du pays, to see once more the blue lake and rapid Rhone that had been so dear to me in early childhood: but my general state of feeling was a torpor in which a prison was as welcome a residence as the divinest scene in nature; and these fits were seldom interrupted but by paroxysms of anguish and despair. At these moments I often endeavoured to put an end to the existence I loathed; and it required unceasing attendance and vigilance to restrain me from committing some dreadful act of violence.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "47",
+   820
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "awaken",
+  "pays",
+  "rhone",
+  "torpor"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   177
+  ],
+  [
+   177,
+   422
+  ],
+  [
+   422,
+   628
+  ],
+  [
+   628,
+   820
+  ]
+ ],
+ "center": [
+  0,
+  58
+ ],
+ "quote": "My father tried to awaken in me the feelings of affection.",
+ "contrast": " He talked of Geneva, which I should soon visit—of Elizabeth and Ernest; but these words only drew deep groans from me.",
+ "previous": 0.7216998338699341,
+ "link": 508,
+ "similarity": 0.7914,
+ "note": "延续上段，线索「but」。跨章 508，共词 once, happiness, often, father。",
+ "ask": "结合「awaken」，动机来自自述还是旁观推断？",
+ "interpretation": "父亲试图唤起我对亲情的感知，但这一努力并未奏效。他提及日内瓦、伊丽莎白与埃内斯特，却只引发我的痛苦呻吟。我虽偶有对幸福的渴望，但整体情绪仍陷于麻木，甚至向往监牢胜过自然美景。父亲的意图与我的实际感受形成鲜明对比，其失败暗示情感唤醒在特定心理状态下难以实现。原文未说明父亲为何选择这些具体对象，也未解释为何这些话语无法触动我。",
+ "anchor": "My father tried to awaken in me the feelings of affection.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 296,
+  "total_tokens": 404,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

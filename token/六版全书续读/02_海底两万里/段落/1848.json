@@ -1,0 +1,106 @@
+{
+ "id": 1848,
+ "text": "THAT DAY THE NAUTILUS crossed a singular part of the Atlantic Ocean. No one can be ignorant of the existence of a current of warm water, known by the name of the Gulf Stream. After leaving the Gulf of Mexico, about the twenty-fifth degree of north latitude, this current divides into two arms, the principal one going toward the coast of Ireland and Norway, while the second bends to the south about the height of the Azores; then, touching the African shore, and describing a lengthened oval, returns to the Antilles. This second arm—it is rather a collar than an arm—surrounds with its circles of warm water that portion of the cold, quiet, immovable ocean called the Sargasso Sea, a perfect lake in the open Atlantic: it takes no less than three years for the great current to pass round it. Such was the region the Nautilus was now visiting, a perfect meadow, a close carpet of seaweed, fucus, and tropical berries, so thick and so compact that the stem of a vessel could hardly tear its way through it. And Captain Nemo, not wishing to entangle his screw in this herbaceous mass, kept some yards beneath the surface of the waves. The name Sargasso comes from the Spanish word sargazzo which signifies kelp. This kelp or varech, or berry-plant, is the principal formation of this immense bank. And this is the reason, according to the learned Maury, the author of The Physical Geography of the Globe, why these hydrophytes unite in the peaceful basin of the Atlantic. The only explanation which can be given, he says, seems to me to result from the experience known to all the world. Place in a vase some fragments of cork or other floating body, and give to the water in the vase a circular movement the scattered fragments will unite in a group in the center of the liquid surface, that is to say, in the part least agitated. In the phenomenon we are considering, the Atlantic is the vase, the Gulf Stream the circular current, and the Sargasso Sea the central point at which the floating bodies unite.",
+ "chapter": "第 34 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c34_r1.html",
+   "3",
+   2008
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "sargasso",
+  "unite",
+  "vase",
+  "current"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   174
+  ],
+  [
+   174,
+   419
+  ],
+  [
+   419,
+   518
+  ],
+  [
+   518,
+   763
+  ],
+  [
+   763,
+   794
+  ],
+  [
+   794,
+   1007
+  ],
+  [
+   1007,
+   1134
+  ],
+  [
+   1134,
+   1211
+  ],
+  [
+   1211,
+   1297
+  ],
+  [
+   1297,
+   1471
+  ],
+  [
+   1471,
+   1587
+  ],
+  [
+   1587,
+   1831
+  ],
+  [
+   1831,
+   2008
+  ]
+ ],
+ "center": [
+  1831,
+  2008
+ ],
+ "quote": " In the phenomenon we are considering, the Atlantic is the vase, the Gulf Stream the circular current, and the Sargasso Sea the central point at which the floating bodies unite.",
+ "contrast": " And this is the reason, according to the learned Maury, the author of The Physical Geography of the Globe, why these hydrophytes unite in the peaceful basin of the Atlantic.",
+ "previous": 0.7593739032745361,
+ "link": 2240,
+ "similarity": 0.8205,
+ "note": "延续上段，线索「why」。跨章 2240，共词 current, atlantic, stream, gulf。",
+ "ask": "结合「sargasso」，转变之前的必要条件是什么？",
+ "interpretation": "该段落通过类比解释Sargasso海的形成机制：将大西洋比作盛水的容器，墨西哥湾暖流比作旋转水流，Sargasso海则为水流中心最平静处。浮游植物因水流作用聚集于此，如同容器中轻质物在旋转水面中心聚拢。此比喻源自Maury的观察，强调水流动力学原理。但原文未解释为何暖流旋转能稳定形成“中心静区”，也未说明为何植物仅在此处密集而不随洋流扩散。",
+ "anchor": "In the phenomenon we are considering, the Atlantic is the vase, the Gu",
+ "offset": 1832,
+ "usage": {
+  "completion_tokens": 114,
+  "prompt_tokens": 556,
+  "total_tokens": 670,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "中心静区"
+ ]
+}

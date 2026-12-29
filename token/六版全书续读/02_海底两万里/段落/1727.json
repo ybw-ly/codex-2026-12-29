@@ -1,0 +1,55 @@
+{
+ "id": 1727,
+ "text": "“Well?” I asked.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "51",
+   16
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   7
+  ],
+  [
+   7,
+   16
+  ]
+ ],
+ "center": [
+  7,
+  16
+ ],
+ "quote": " I asked.",
+ "contrast": "“Well?”",
+ "previous": 0.4225694239139557,
+ "link": 2069,
+ "similarity": 0.8531,
+ "note": "邻段对照。跨章 2069，共词 asked。",
+ "ask": "结合「asked」，答复改变了先前哪项要求？",
+ "interpretation": "“我问”是对话中一个简短的提问动作，表明说话者在等待回应或推动对话继续。它与前文“Well?”形成语义呼应，后者是试探性语气，而“I asked”则更明确地将动作指向提问行为本身。该短语未说明提问内容或对象，仅表明动作发生。未解决的问题是：此问句是否带有情绪色彩？是否隐含对前文的不满或期待？",
+ "anchor": "I asked.",
+ "offset": 8,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 108,
+  "total_tokens": 205,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我问"
+ ]
+}

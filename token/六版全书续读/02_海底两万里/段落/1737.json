@@ -1,0 +1,58 @@
+{
+ "id": 1737,
+ "text": "“A society which has received from the Spanish government the privilege of seeking these buried galleons. The shareholders are led on by the allurement of an enormous bounty, for they value these rich shipwrecks at five hundred millions.”",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "61",
+   238
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "shareholders",
+  "privilege",
+  "shipwrecks",
+  "society"
+ ],
+ "spans": [
+  [
+   0,
+   105
+  ],
+  [
+   105,
+   238
+  ]
+ ],
+ "center": [
+  0,
+  105
+ ],
+ "quote": "“A society which has received from the Spanish government the privilege of seeking these buried galleons.",
+ "contrast": " The shareholders are led on by the allurement of an enormous bounty, for they value these rich shipwrecks at five hundred millions.”",
+ "previous": 0.19833655655384064,
+ "link": 514,
+ "similarity": 0.5643,
+ "note": "与上段关联较弱。跨章 514，向量相近，未命中共词。",
+ "ask": "结合「shareholders」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语指一个获得西班牙政府特许权的组织，可合法搜寻沉没西班牙商船。此特权是政府授予的，暗示其合法性与官方背书，而“股东被巨额回报吸引”则说明该组织运作动机源于经济利益。特许权与估值五亿的宝藏形成因果链，但原文未说明该特许权是否附带限制或费用，亦未解释政府为何授予此权。",
+ "anchor": "“A society which has received from the Spanish government the privileg",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 159,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "股东被巨额回报吸引"
+ ]
+}

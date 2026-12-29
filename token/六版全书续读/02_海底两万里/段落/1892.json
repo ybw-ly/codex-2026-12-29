@@ -1,0 +1,58 @@
+{
+ "id": 1892,
+ "text": "“Can a whale-fisher ever forget his old trade, sir? Can he ever tire of the emotions caused by such a chase?”",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "30",
+   109
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "ever",
+  "tire",
+  "emotions",
+  "fisher"
+ ],
+ "spans": [
+  [
+   0,
+   51
+  ],
+  [
+   51,
+   109
+  ]
+ ],
+ "center": [
+  0,
+  51
+ ],
+ "quote": "“Can a whale-fisher ever forget his old trade, sir?",
+ "contrast": " Can he ever tire of the emotions caused by such a chase?”",
+ "previous": 0.5761319398880005,
+ "link": 2289,
+ "similarity": 0.6394,
+ "note": "邻段对照。跨章 2289，共词 ever。",
+ "ask": "结合「ever」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语以反问句式强调捕鲸人对旧职业的深刻依恋，暗示其记忆与情感难以割舍。通过“ever forget”与“sir”的礼貌转折，强化了提问的严肃性与对职业身份的尊重。此句与后文“tire of the emotions”形成递进，共同构建捕鲸人心理状态的矛盾性。未解决的问题：为何“旧贸易”能引发如此持久的情感？是否因经济依赖或文化认同？",
+ "anchor": "“Can a whale-fisher ever forget his old trade, sir?",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 142,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "旧贸易"
+ ]
+}

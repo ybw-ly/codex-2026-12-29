@@ -1,0 +1,21 @@
+{
+  "source": "outline.md",
+  "source_sha": "9d114dc0cae9ba0529e931efa5624fd0cf1b2a6edba930655b3551f6672e7394",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 茶经 · 证据导读",
+    "id": "made:7912693f8b24e5bd6218bbbd2a28d195",
+    "version": "70c7a35015f789aa"
+  },
+  "output": "forward.md",
+  "sha": "ffadfe4f515fe3745be79b49c6a1db46fb06345e5096020e9cff064725c1458d"
+}

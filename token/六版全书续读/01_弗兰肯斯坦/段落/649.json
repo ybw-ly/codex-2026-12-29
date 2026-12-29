@@ -1,0 +1,70 @@
+{
+ "id": 649,
+ "text": "“Explanation! you may possibly say; what can Elizabeth have to explain? If you really say this, my questions are answered, and all my doubts satisfied. But you are distant from me, and it is possible that you may dread, and yet be pleased with this explanation; and, in a probability of this being the case, I dare not any longer postpone writing what, during your absence, I have often wished to express to you, but have never had the courage to begin.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "14",
+   453
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "explanation",
+  "possibly",
+  "probability",
+  "writing"
+ ],
+ "spans": [
+  [
+   0,
+   13
+  ],
+  [
+   13,
+   71
+  ],
+  [
+   71,
+   151
+  ],
+  [
+   151,
+   396
+  ],
+  [
+   396,
+   453
+  ]
+ ],
+ "center": [
+  13,
+  71
+ ],
+ "quote": " you may possibly say; what can Elizabeth have to explain?",
+ "contrast": " If you really say this, my questions are answered, and all my doubts satisfied.",
+ "previous": 0.5970832109451294,
+ "link": 506,
+ "similarity": 0.7214,
+ "note": "邻段对照，线索「If」。跨章 506，向量相近，未命中共词。",
+ "ask": "结合「explanation」，答复改变了先前哪项要求？",
+ "interpretation": "该短语是作者对读者可能反应的预设，暗示读者或他人会质疑伊丽莎白为何需要解释。作者借此引出自己写作的动机——并非因伊丽莎白有错，而是因距离与顾虑使作者不敢久候。此句为后续情感倾诉铺垫，明示作者的犹豫与情感张力，但未解释“伊丽莎白是否真有可解释之事”，此点原文未明示，属未解决之疑问。",
+ "anchor": "you may possibly say; what can Elizabeth have to explain?",
+ "offset": 14,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 210,
+  "total_tokens": 315,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "伊丽莎白是否真有可解释之事"
+ ]
+}

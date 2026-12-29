@@ -1,0 +1,82 @@
+{
+ "id": 774,
+ "text": "Happily the voracious creatures do not see well. They passed without seeing us, brushing us with their brownish fins, and we escaped by a miracle from a danger certainly greater than meeting a tiger full-face in the forest. Half an hour after, guided by the electric light, we reached the Nautilus. The outside door had been left open, and Captain Nemo closed it as soon as we had entered the first cell. He then pressed a knob. I heard the pumps working in the midst of the vessel. I felt the water sinking from around me, and in a few moments the cell was entirely empty. The inside door then opened, and we entered the vestry.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c16_r1.html",
+   "26",
+   629
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "cell",
+  "entered",
+  "door",
+  "brownish"
+ ],
+ "spans": [
+  [
+   0,
+   48
+  ],
+  [
+   48,
+   223
+  ],
+  [
+   223,
+   298
+  ],
+  [
+   298,
+   404
+  ],
+  [
+   404,
+   428
+  ],
+  [
+   428,
+   482
+  ],
+  [
+   482,
+   573
+  ],
+  [
+   573,
+   629
+  ]
+ ],
+ "center": [
+  48,
+  223
+ ],
+ "quote": " They passed without seeing us, brushing us with their brownish fins, and we escaped by a miracle from a danger certainly greater than meeting a tiger full-face in the forest.",
+ "contrast": " The inside door then opened, and we entered the vestry.",
+ "previous": 0.6607419848442078,
+ "link": 738,
+ "similarity": 0.8343,
+ "note": "延续上段。跨章 738，共词 door, felt, opened, soon。",
+ "ask": "结合「cell」，行动改变了谁的处境？",
+ "interpretation": "这群贪婪生物未察觉我们，仅以棕褐色鳍掠过，暗示其视觉极差，使我们得以侥幸脱险。此句与后文“我们逃过比正面遭遇老虎更危险的境地”形成对比，凸显生物威胁之大与人类逃脱之侥幸。未解问题：为何这些生物不主动攻击，仅“刷”过即走？是否因环境或本能？",
+ "anchor": "They passed without seeing us, brushing us with their brownish fins, a",
+ "offset": 49,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 254,
+  "total_tokens": 341,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们逃过比正面遭遇老虎更危险的境地"
+ ]
+}

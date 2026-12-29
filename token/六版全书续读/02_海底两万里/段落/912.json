@@ -1,0 +1,61 @@
+{
+ "id": 912,
+ "text": "“Well said, M. Aronnax,” replied the Canadian, whose teeth seemed sharpened like the edge of a hatchet; “but I will eat tiger—loin of tiger—if there is no other quadruped on this island.”",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "48",
+   187
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "tiger",
+  "hatchet",
+  "quadruped",
+  "edge"
+ ],
+ "spans": [
+  [
+   0,
+   14
+  ],
+  [
+   14,
+   187
+  ]
+ ],
+ "center": [
+  14,
+  187
+ ],
+ "quote": " Aronnax,” replied the Canadian, whose teeth seemed sharpened like the edge of a hatchet; “but I will eat tiger—loin of tiger—if there is no other quadruped on this island.”",
+ "contrast": "“Well said, M.",
+ "previous": 0.41100844740867615,
+ "link": 1565,
+ "similarity": 0.7404,
+ "note": "邻段对照，线索「but」。跨章 1565，共词 aronnax。",
+ "ask": "结合「tiger」，观察者看不到什么？",
+ "interpretation": "该句描写加拿大人回应阿龙纳斯时的外貌特征，用“牙齿如斧刃”强化其粗犷、野性形象，暗示其饮食偏好与原始生存本能。此比喻与后文“吃老虎肉”的宣言形成视觉与行为上的呼应，凸显角色的强悍。但原文未解释为何“牙齿如斧刃”与“吃老虎”之间存在必然联系，也未说明此比喻是否具象征意义。",
+ "anchor": "Aronnax,” replied the Canadian, whose teeth seemed sharpened like the ",
+ "offset": 15,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 166,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "牙齿如斧刃",
+  "吃老虎肉",
+  "牙齿如斧刃",
+  "吃老虎"
+ ]
+}

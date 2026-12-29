@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "11a08156be65c8105317e4e71456c824cf353b61e97340ca6e6e1651cbf05f7f",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 774,
+        "height": 435,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 13_暗巷",
+    "id": "made:6a3ad8085ffe16dff62fab82a412297f",
+    "version": "b044230fd9429174"
+  },
+  "output": "forward.png",
+  "sha": "3593e8582a0290370eb2ecb522c18ff0da5cd619d54c386a2ba03177467f6b47"
+}

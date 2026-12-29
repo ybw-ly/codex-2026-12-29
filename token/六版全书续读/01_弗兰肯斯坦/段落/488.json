@@ -1,0 +1,72 @@
+{
+ "id": 488,
+ "text": "“How inconstant are your feelings! but a moment ago you were moved by my representations, and why do you again harden yourself to my complaints? I swear to you, by the earth which I inhabit, and by you that made me, that, with the companion you bestow, I will quit the neighbourhood of man, and dwell as it may chance in the most savage of places. My evil passions will have fled, for I shall meet with sympathy! my life will flow quietly away, and, in my dying moments, I shall not curse my maker.”",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c17_r1.html",
+   "12",
+   499
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "inconstant",
+  "representations",
+  "complaints",
+  "quietly"
+ ],
+ "spans": [
+  [
+   0,
+   34
+  ],
+  [
+   34,
+   144
+  ],
+  [
+   144,
+   347
+  ],
+  [
+   347,
+   412
+  ],
+  [
+   412,
+   499
+  ]
+ ],
+ "center": [
+  347,
+  412
+ ],
+ "quote": " My evil passions will have fled, for I shall meet with sympathy!",
+ "contrast": " but a moment ago you were moved by my representations, and why do you again harden yourself to my complaints?",
+ "previous": 0.7784835696220398,
+ "link": 786,
+ "similarity": 0.8107,
+ "note": "延续上段，线索「but」。跨章 786，共词 will, quit, away, feelings。",
+ "ask": "结合「inconstant」，动机来自自述还是旁观推断？",
+ "interpretation": "该句表明造物主赋予的“恶欲”将因获得同类同情而消退，是其逃离人类社会、追求安宁的动机。此语与前文“我将栖身荒野”形成因果：同情是消解激情的条件。但原文未解释“同情”如何实现——是自然环境赋予？还是同类存在？此问题未被解答，属于明示因果链中的空白。",
+ "anchor": "My evil passions will have fled, for I shall meet with sympathy!",
+ "offset": 348,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 228,
+  "total_tokens": 318,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "恶欲",
+  "我将栖身荒野",
+  "同情"
+ ]
+}

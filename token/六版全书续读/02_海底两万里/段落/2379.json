@@ -1,0 +1,75 @@
+{
+ "id": 2379,
+ "text": "I was going to open it, when a sigh from Captain Nemo nailed me to the spot. I knew that he was rising. I could even see him, for the light from the library came through to the saloon. He came toward me silently, with his arms crossed, gliding like a specter rather than walking. His breast was swelling with sobs; and I heard him murmur these words (the last which ever struck my ear):",
+ "chapter": "第 45 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c45_r1.html",
+   "27",
+   386
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "swelling",
+  "sobs",
+  "murmur",
+  "nailed"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ],
+  [
+   76,
+   103
+  ],
+  [
+   103,
+   184
+  ],
+  [
+   184,
+   279
+  ],
+  [
+   279,
+   386
+  ]
+ ],
+ "center": [
+  0,
+  76
+ ],
+ "quote": "I was going to open it, when a sigh from Captain Nemo nailed me to the spot.",
+ "contrast": " His breast was swelling with sobs; and I heard him murmur these words (the last which ever struck my ear):",
+ "previous": 0.6052258014678955,
+ "link": 2350,
+ "similarity": 0.8044,
+ "note": "邻段对照。跨章 2350，共词 open, saloon, going, nemo。",
+ "ask": "结合「swelling」，动机来自自述还是旁观推断？",
+ "interpretation": "“我正要打开它，却被尼莫船长一声叹息钉在原地”，表明主角即将采取行动时被突然打断。此句暗示尼莫船长的出现具有压迫性，其“叹息”是触发主角停顿的关键动作，而非语言交流。该短语与后文“他正升起”“光从图书馆照进沙龙”形成空间与时间上的衔接，暗示尼莫的出现是视觉与听觉双重冲击。未解决的问题：为何“叹息”能“钉住”主角？是否因尼莫情绪状态或主角心理预期？",
+ "anchor": "I was going to open it, when a sigh from Captain Nemo nailed me to the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 210,
+  "total_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我正要打开它，却被尼莫船长一声叹息钉在原地",
+  "叹息",
+  "他正升起",
+  "光从图书馆照进沙龙",
+  "叹息",
+  "钉住"
+ ]
+}

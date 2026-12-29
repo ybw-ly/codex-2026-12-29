@@ -1,0 +1,59 @@
+{
+ "id": 1560,
+ "text": "Ned Land’s logic pressed me hard, and I felt myself beaten on that ground. I knew not what argument would now tell in my favor.",
+ "chapter": "第 29 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c29_r1.html",
+   "28",
+   127
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "logic",
+  "beaten",
+  "argument",
+  "favor"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   127
+  ]
+ ],
+ "center": [
+  0,
+  74
+ ],
+ "quote": "Ned Land’s logic pressed me hard, and I felt myself beaten on that ground.",
+ "contrast": " I knew not what argument would now tell in my favor.",
+ "previous": 0.4416210651397705,
+ "link": 114,
+ "similarity": 0.684,
+ "note": "邻段对照。跨章 114，共词 pressed, land。",
+ "ask": "结合「logic」，动机来自自述还是旁观推断？",
+ "interpretation": "Ned Land的逻辑极具说服力，使叙述者在理性层面感到无力反驳。此句明示叙述者在论点交锋中处于劣势，其“被击败”的感受暗示Land的推理严密且具压倒性。该短语与后文“我不知何以自辩”形成因果衔接，凸显逻辑对抗的后果。未解决的问题：叙述者为何未提前预判Land的论点？其心理准备是否不足？",
+ "anchor": "Ned Land’s logic pressed me hard, and I felt myself beaten on that gro",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 147,
+  "total_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "被击败",
+  "我不知何以自辩"
+ ]
+}

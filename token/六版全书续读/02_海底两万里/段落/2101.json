@@ -1,0 +1,64 @@
+{
+ "id": 2101,
+ "text": "“Just so; but they will only yield two days’ supply of air. Now, for thirty-six hours we have been hidden under the water, and already the heavy atmosphere of the Nautilus requires renewal. In forty-eight hours our reserve will be exhausted.”",
+ "chapter": "第 39 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c39_r1.html",
+   "6",
+   242
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "yield",
+  "requires",
+  "hours",
+  "hidden"
+ ],
+ "spans": [
+  [
+   0,
+   59
+  ],
+  [
+   59,
+   189
+  ],
+  [
+   189,
+   242
+  ]
+ ],
+ "center": [
+  59,
+  189
+ ],
+ "quote": " Now, for thirty-six hours we have been hidden under the water, and already the heavy atmosphere of the Nautilus requires renewal.",
+ "contrast": "“Just so; but they will only yield two days’ supply of air.",
+ "previous": 0.5521267652511597,
+ "link": 1876,
+ "similarity": 0.7294,
+ "note": "邻段对照，线索「but」。跨章 1876，共词 hours, nautilus。",
+ "ask": "结合「yield」，转变之前的必要条件是什么？",
+ "interpretation": "当前段落说明潜艇已潜行三十六小时，空气储备即将耗尽。作者通过“三十六小时”与“四十八小时”的时间对比，强调氧气补给的紧迫性。短语“already the heavy atmosphere...requires renewal”表明水下环境导致空气密度增加，加剧了供氧压力。未解决的问题是：为何水下三十六小时空气消耗速度比陆地快？这是否与潜艇密闭结构或水压有关？",
+ "anchor": "Now, for thirty-six hours we have been hidden under the water, and alr",
+ "offset": 60,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 169,
+  "total_tokens": 269,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "三十六小时",
+  "四十八小时",
+  "already the heavy atmosphere...requires renewal"
+ ]
+}

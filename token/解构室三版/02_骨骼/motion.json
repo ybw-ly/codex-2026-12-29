@@ -1,0 +1,263 @@
+{
+  "sha": "d69b27a603a60171321dc6e5a987732834c9054c78e01ccf640aceac295b7244",
+  "rig": [
+    {
+      "id": 49,
+      "name": "root",
+      "parent": "Rig",
+      "vertices": 0
+    },
+    {
+      "id": 30,
+      "name": "hips",
+      "parent": "root",
+      "vertices": 866
+    },
+    {
+      "id": 21,
+      "name": "spine",
+      "parent": "hips",
+      "vertices": 1141
+    },
+    {
+      "id": 20,
+      "name": "chest",
+      "parent": "spine",
+      "vertices": 760
+    },
+    {
+      "id": 9,
+      "name": "upperarm.l",
+      "parent": "chest",
+      "vertices": 294
+    },
+    {
+      "id": 8,
+      "name": "lowerarm.l",
+      "parent": "upperarm.l",
+      "vertices": 414
+    },
+    {
+      "id": 7,
+      "name": "wrist.l",
+      "parent": "lowerarm.l",
+      "vertices": 180
+    },
+    {
+      "id": 6,
+      "name": "hand.l",
+      "parent": "wrist.l",
+      "vertices": 212
+    },
+    {
+      "id": 5,
+      "name": "handslot.l",
+      "parent": "hand.l",
+      "vertices": 0
+    },
+    {
+      "id": 16,
+      "name": "upperarm.r",
+      "parent": "chest",
+      "vertices": 294
+    },
+    {
+      "id": 15,
+      "name": "lowerarm.r",
+      "parent": "upperarm.r",
+      "vertices": 414
+    },
+    {
+      "id": 14,
+      "name": "wrist.r",
+      "parent": "lowerarm.r",
+      "vertices": 180
+    },
+    {
+      "id": 13,
+      "name": "hand.r",
+      "parent": "wrist.r",
+      "vertices": 212
+    },
+    {
+      "id": 12,
+      "name": "handslot.r",
+      "parent": "hand.r",
+      "vertices": 0
+    },
+    {
+      "id": 18,
+      "name": "head",
+      "parent": "chest",
+      "vertices": 727
+    },
+    {
+      "id": 25,
+      "name": "upperleg.l",
+      "parent": "hips",
+      "vertices": 303
+    },
+    {
+      "id": 24,
+      "name": "lowerleg.l",
+      "parent": "upperleg.l",
+      "vertices": 365
+    },
+    {
+      "id": 23,
+      "name": "foot.l",
+      "parent": "lowerleg.l",
+      "vertices": 285
+    },
+    {
+      "id": 22,
+      "name": "toes.l",
+      "parent": "foot.l",
+      "vertices": 229
+    },
+    {
+      "id": 29,
+      "name": "upperleg.r",
+      "parent": "hips",
+      "vertices": 303
+    },
+    {
+      "id": 28,
+      "name": "lowerleg.r",
+      "parent": "upperleg.r",
+      "vertices": 365
+    },
+    {
+      "id": 27,
+      "name": "foot.r",
+      "parent": "lowerleg.r",
+      "vertices": 285
+    },
+    {
+      "id": 26,
+      "name": "toes.r",
+      "parent": "foot.r",
+      "vertices": 229
+    },
+    {
+      "id": 31,
+      "name": "kneeIK.l",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 37,
+      "name": "control-toe-roll.l",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 36,
+      "name": "control-heel-roll.l",
+      "parent": "control-toe-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 34,
+      "name": "control-foot-roll.l",
+      "parent": "control-heel-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 32,
+      "name": "heelIK.l",
+      "parent": "control-foot-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 33,
+      "name": "IK-foot.l",
+      "parent": "control-foot-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 35,
+      "name": "IK-toe.l",
+      "parent": "control-heel-roll.l",
+      "vertices": 0
+    },
+    {
+      "id": 38,
+      "name": "kneeIK.r",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 44,
+      "name": "control-toe-roll.r",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 43,
+      "name": "control-heel-roll.r",
+      "parent": "control-toe-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 41,
+      "name": "control-foot-roll.r",
+      "parent": "control-heel-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 39,
+      "name": "heelIK.r",
+      "parent": "control-foot-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 40,
+      "name": "IK-foot.r",
+      "parent": "control-foot-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 42,
+      "name": "IK-toe.r",
+      "parent": "control-heel-roll.r",
+      "vertices": 0
+    },
+    {
+      "id": 45,
+      "name": "elbowIK.l",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 46,
+      "name": "handIK.l",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 47,
+      "name": "elbowIK.r",
+      "parent": "root",
+      "vertices": 0
+    },
+    {
+      "id": 48,
+      "name": "handIK.r",
+      "parent": "root",
+      "vertices": 0
+    }
+  ],
+  "vertices": 3716,
+  "weightError": 1.1920928955078125e-07,
+  "clips": [
+    {
+      "name": "Walking_A + Jump_Full_Short",
+      "index": 0,
+      "duration": 1.986667,
+      "channels": 123,
+      "keys": 9348
+    }
+  ],
+  "meshes": 15
+}

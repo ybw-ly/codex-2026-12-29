@@ -1,0 +1,64 @@
+{
+ "id": 589,
+ "text": "“Perfectly. Glass, which breaks at a blow, is, nevertheless, capable of offering considerable resistance. During some experiments of fishing by electric light in 1864 in the Northern Seas, we saw plates less than a third of an inch thick resist a pressure of sixteen atmospheres. Now, the glass that I use is not less than thirty times thicker.”",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "28",
+   345
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "glass",
+  "less",
+  "breaks",
+  "thicker"
+ ],
+ "spans": [
+  [
+   0,
+   11
+  ],
+  [
+   11,
+   105
+  ],
+  [
+   105,
+   279
+  ],
+  [
+   279,
+   345
+  ]
+ ],
+ "center": [
+  11,
+  105
+ ],
+ "quote": " Glass, which breaks at a blow, is, nevertheless, capable of offering considerable resistance.",
+ "contrast": " During some experiments of fishing by electric light in 1864 in the Northern Seas, we saw plates less than a third of an inch thick resist a pressure of sixteen atmospheres.",
+ "previous": 0.5606409907341003,
+ "link": 638,
+ "similarity": 0.6387,
+ "note": "邻段对照。跨章 638，共词 resistance, plates, electric, light。",
+ "ask": "结合「glass」，观察者看不到什么？",
+ "interpretation": "玻璃虽易碎，却仍能提供相当阻力。1864年北冰洋电灯捕鱼实验中，不足一英寸厚的玻璃板承受十六个大气压未破。作者所用玻璃厚达三十倍，故其抗压能力更强。此例以实验证明玻璃抗压性与厚度正相关。未解问题：为何如此厚的玻璃在实验中未提及具体受力方式或温度影响？",
+ "anchor": "Glass, which breaks at a blow, is, nevertheless, capable of offering c",
+ "offset": 12,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 191,
+  "total_tokens": 286,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

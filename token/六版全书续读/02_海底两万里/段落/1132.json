@@ -1,0 +1,52 @@
+{
+ "id": 1132,
+ "text": "“You must be confined, with your companions, until I think fit to release you.”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c22_r1.html",
+   "27",
+   79
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "confined",
+  "release",
+  "until",
+  "companions"
+ ],
+ "spans": [
+  [
+   0,
+   79
+  ]
+ ],
+ "center": [
+  0,
+  79
+ ],
+ "quote": "“You must be confined, with your companions, until I think fit to release you.”",
+ "contrast": "",
+ "previous": 0.3470485210418701,
+ "link": 453,
+ "similarity": 0.6274,
+ "note": "与上段关联较弱，线索「until」。跨章 453，共词 think。",
+ "ask": "结合「confined」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示说话者拥有绝对权威，可单方面决定囚禁期限，且“with your companions”表明群体受控，非个体行为。\"until I think fit\"强调主观判断权，无时间限定，凸显权力弹性。未解决的问题：何为“think fit”的具体标准？是否可申诉或监督？原文未提供任何约束机制或程序说明。",
+ "anchor": "“You must be confined, with your companions, until I think fit to rele",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 82,
+  "prompt_tokens": 132,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

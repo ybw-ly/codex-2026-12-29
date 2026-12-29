@@ -1,0 +1,54 @@
+{
+ "id": 1271,
+ "text": "“If agreeable to you, sir,” interrupted Conseil, “the commander of the Nautilus has invited us to visit the magnificent Ceylon fisheries to-morrow, in your company; he did it kindly, and behaved like a real gentleman.”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "22",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "fisheries",
+  "kindly",
+  "interrupted",
+  "gentleman"
+ ],
+ "spans": [
+  [
+   0,
+   218
+  ]
+ ],
+ "center": [
+  0,
+  218
+ ],
+ "quote": "“If agreeable to you, sir,” interrupted Conseil, “the commander of the Nautilus has invited us to visit the magnificent Ceylon fisheries to-morrow, in your company; he did it kindly, and behaved like a real gentleman.”",
+ "contrast": "",
+ "previous": 0.24343761801719666,
+ "link": 996,
+ "similarity": 0.7252,
+ "note": "与上段关联较弱，线索「If」。跨章 996，共词 conseil, nautilus。",
+ "ask": "结合「fisheries」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil打断话头，以“若您方便，先生”开头，表明他正以礼貌方式转达指令。此短语体现其角色是中介者，将潜艇指挥官的邀请转化为对尼摩船长的请求。该句结构显示尊重与协商，暗示邀请非强制。未明示的是：为何Conseil如此正式转达，是否因船长身份特殊，或他本人受命传达。",
+ "anchor": "“If agreeable to you, sir,” interrupted Conseil, “the commander of the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 167,
+  "total_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "若您方便，先生"
+ ]
+}

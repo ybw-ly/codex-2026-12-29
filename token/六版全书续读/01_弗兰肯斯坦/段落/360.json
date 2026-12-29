@@ -1,0 +1,75 @@
+{
+ "id": 360,
+ "text": "“It was a lady on horseback, accompanied by a countryman as a guide. The lady was dressed in a dark suit, and covered with a thick black veil. Agatha asked a question; to which the stranger only replied by pronouncing, in a sweet accent, the name of Felix. Her voice was musical, but unlike that of either of my friends. On hearing this word, Felix came up hastily to the lady; who, when she saw him, threw up her veil, and I beheld a countenance of angelic beauty and expression. Her hair of a shining raven black, and curiously braided; her eyes were dark, but gentle, although animated; her features of a regular proportion, and her complexion wondrously fair, each cheek tinged with a lovely pink.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c13_r1.html",
+   "5",
+   701
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "场景观察",
+ "terms": [
+  "veil",
+  "lady",
+  "black",
+  "horseback"
+ ],
+ "spans": [
+  [
+   0,
+   68
+  ],
+  [
+   68,
+   142
+  ],
+  [
+   142,
+   256
+  ],
+  [
+   256,
+   320
+  ],
+  [
+   320,
+   480
+  ],
+  [
+   480,
+   701
+  ]
+ ],
+ "center": [
+  0,
+  68
+ ],
+ "quote": "“It was a lady on horseback, accompanied by a countryman as a guide.",
+ "contrast": " Her voice was musical, but unlike that of either of my friends.",
+ "previous": 0.41987481713294983,
+ "link": 249,
+ "similarity": 0.6562,
+ "note": "邻段对照，线索「but」。跨章 249，共词 dressed, threw, beauty, countenance。",
+ "ask": "结合「veil」，答复改变了先前哪项要求？",
+ "interpretation": "该句明示一位骑马的女士，由一名本地人陪同引路，暗示场景具有地域性与仪式感。女士着深色套装并戴黑纱，与后续“抛开面纱”形成视觉对比，强化神秘感。陪同者身份为“countryman”，暗示非城市背景，可能具向导或见证者功能。此句为后续“Felix认出女士”埋下空间与身份伏笔，但未说明为何选择此引导者，亦未解释女士为何骑马而至，其动机与目的仍悬而未决。",
+ "anchor": "“It was a lady on horseback, accompanied by a countryman as a guide.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 280,
+  "total_tokens": 404,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "抛开面纱",
+  "Felix认出女士"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 933,
+ "text": "“Ho! ho!” said Ned Land, moving his jaws significantly.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "16",
+   55
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "significantly",
+  "jaws",
+  "moving",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   9,
+   55
+  ]
+ ],
+ "center": [
+  0,
+  4
+ ],
+ "quote": "“Ho!",
+ "contrast": " said Ned Land, moving his jaws significantly.",
+ "previous": 0.3895328640937805,
+ "link": 2188,
+ "similarity": 0.7863,
+ "note": "邻段对照。跨章 2188，共词 land。",
+ "ask": "结合「significantly」，行动改变了谁的处境？",
+ "interpretation": "“Ho!”是尼德·兰发出的拟声词，模拟咳嗽或清嗓，结合“moving his jaws significantly”暗示他正刻意模仿或强调某种声音。该短语在上下文中可能用于表达不耐烦、嘲讽或掩饰情绪，与人物性格或当前情境相关。但原文未说明他为何发出此声，也未解释其对情节发展的具体作用，因此其动机与语境关联仍存疑。",
+ "anchor": "“Ho!",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 117,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

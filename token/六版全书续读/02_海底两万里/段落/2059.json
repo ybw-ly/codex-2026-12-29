@@ -1,0 +1,103 @@
+{
+ "id": 2059,
+ "text": "Indeed, the Nautilus still held the same position to starboard; doubtless it would right itself when the block stopped. But at this moment who knows if we may not strike the upper part of the iceberg, and if we may not be frightfully crushed between the two glassy surfaces? I reflected on all the consequences of our position. Captain Nemo never took his eyes off the manometer. Since the fall of the iceberg, the Nautilus had risen about a hundred and fifty feet, but it still made the same angle with the perpendicular. Suddenly a slight movement was felt in the hold. Evidently it was righting a little. Things hanging in the saloon were sensibly returning to their normal position. The partitions were nearing the upright. No one spoke. With beating hearts we watched and felt the straightening. The boards became horizontal under our feet. Ten minutes passed.",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "29",
+   865
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "position",
+  "iceberg",
+  "frightfully",
+  "surfaces"
+ ],
+ "spans": [
+  [
+   0,
+   119
+  ],
+  [
+   119,
+   274
+  ],
+  [
+   274,
+   327
+  ],
+  [
+   327,
+   379
+  ],
+  [
+   379,
+   522
+  ],
+  [
+   522,
+   571
+  ],
+  [
+   571,
+   607
+  ],
+  [
+   607,
+   686
+  ],
+  [
+   686,
+   727
+  ],
+  [
+   727,
+   741
+  ],
+  [
+   741,
+   800
+  ],
+  [
+   800,
+   845
+  ],
+  [
+   845,
+   865
+  ]
+ ],
+ "center": [
+  0,
+  119
+ ],
+ "quote": "Indeed, the Nautilus still held the same position to starboard; doubtless it would right itself when the block stopped.",
+ "contrast": " But at this moment who knows if we may not strike the upper part of the iceberg, and if we may not be frightfully crushed between the two glassy surfaces?",
+ "previous": 0.7696800827980042,
+ "link": 2341,
+ "similarity": 0.8383,
+ "note": "延续上段，线索「But」。跨章 2341，共词 nautilus, nemo。",
+ "ask": "结合「position」，转变之前的必要条件是什么？",
+ "interpretation": "“Indeed, the Nautilus still held the same position to starboard”表明潜艇在右侧保持倾斜未变，暗示其尚未恢复平衡。后接“doubtless it would right itself when the block stopped”说明作者推测若冰块停止移动，潜艇会自行复位。此推测与后文“轻微晃动”“隔板趋近垂直”形成因果呼应，显示潜艇正被动调整姿态。但未解释为何冰块停止后潜艇未立即复位，亦未说明“block”具体指代何物，属原文未解之谜。",
+ "anchor": "Indeed, the Nautilus still held the same position to starboard; doubtl",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 123,
+  "prompt_tokens": 296,
+  "total_tokens": 419,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "轻微晃动",
+  "隔板趋近垂直"
+ ]
+}

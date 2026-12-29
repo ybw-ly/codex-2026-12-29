@@ -1,0 +1,82 @@
+{
+ "id": 1420,
+ "text": "“Yes and no, M. Aronnax,” replied Captain Nemo, who seemed to know the Red Sea by heart. “That which is no longer dangerous for a modern vessel, well rigged, strongly built, and master of its own course, thanks to obedient steam, offered all sorts of perils to the ships of the ancients. Picture to yourself those first navigators venturing in ships made of planks sewn with the cords of the palm trees, saturated with the grease of the seadog, and covered with powdered resin! They had not even instruments wherewith to take their bearings, and they went by guess among currents of which they scarcely knew anything. Under such conditions shipwrecks were, and must have been, numerous. But in our time, steamers running between Suez and the South Seas have nothing more to fear from the fury of this gulf, in spite of contrary trade winds. The captain and passengers do not prepare for their departure by offering propitiatory sacrifices; and, on their return, they no longer go ornamented with wreaths and gilt fillets to thank the gods in the neighboring temple.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "43",
+   1066
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "ships",
+  "rigged",
+  "strongly",
+  "planks"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   88
+  ],
+  [
+   88,
+   287
+  ],
+  [
+   287,
+   477
+  ],
+  [
+   477,
+   617
+  ],
+  [
+   617,
+   686
+  ],
+  [
+   686,
+   840
+  ],
+  [
+   840,
+   1066
+  ]
+ ],
+ "center": [
+  15,
+  88
+ ],
+ "quote": " Aronnax,” replied Captain Nemo, who seemed to know the Red Sea by heart.",
+ "contrast": " But in our time, steamers running between Suez and the South Seas have nothing more to fear from the fury of this gulf, in spite of contrary trade winds.",
+ "previous": 0.41063830256462097,
+ "link": 2159,
+ "similarity": 0.7819,
+ "note": "邻段对照，线索「But」。跨章 2159，共词 navigators, numerous, return, course。",
+ "ask": "结合「ships」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长以“似乎对红海了如指掌”回应阿龙纳斯，暗示他对这片海域的历史与自然风险有深刻认知。他对比古代航海者所用简陋船只与现代蒸汽船的优越性，强调技术进步消除了昔日的致命威胁。此短语为后文论证提供前提：他对红海的熟悉并非泛泛之谈，而是基于对古代航海困境与现代航海安全的对比。未解问题：尼莫船长为何如此熟悉红海？是否曾亲身经历或研究过其历史？",
+ "anchor": "Aronnax,” replied Captain Nemo, who seemed to know the Red Sea by hear",
+ "offset": 16,
+ "usage": {
+  "completion_tokens": 119,
+  "prompt_tokens": 352,
+  "total_tokens": 471,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "似乎对红海了如指掌"
+ ]
+}

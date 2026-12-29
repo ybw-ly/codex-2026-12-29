@@ -1,0 +1,63 @@
+{
+ "id": 2213,
+ "text": "“That is no reason,” I replied. “The arms and tails of these animals are reformed by redintegration; and, in seven years, the tail of Bouguer’s cuttle-fish has no doubt had time to grow.”",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "44",
+   187
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "bouguer",
+  "grow",
+  "reformed",
+  "redintegration"
+ ],
+ "spans": [
+  [
+   0,
+   31
+  ],
+  [
+   31,
+   187
+  ]
+ ],
+ "center": [
+  31,
+  187
+ ],
+ "quote": " “The arms and tails of these animals are reformed by redintegration; and, in seven years, the tail of Bouguer’s cuttle-fish has no doubt had time to grow.”",
+ "contrast": "“That is no reason,” I replied.",
+ "previous": 0.5527134537696838,
+ "link": 312,
+ "similarity": 0.6095,
+ "note": "邻段对照。跨章 312，共词 animals。",
+ "ask": "结合「bouguer」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示“这些动物的触手和尾巴通过‘红整’（redintegration）机制再生”，并以“布格尔的墨鱼尾巴在七年时间足以再生”佐证其可行性。此处“红整”指生物体受损部位经时间恢复原状的自然过程，与“七年”形成因果关联。但原文未说明“红整”是否适用于所有动物，亦未解释“布格尔墨鱼”为何被选作例证，其数据来源与实验依据尚不明确。",
+ "anchor": "“The arms and tails of these animals are reformed by redintegration; a",
+ "offset": 32,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 163,
+  "total_tokens": 274,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这些动物的触手和尾巴通过‘红整",
+  "布格尔的墨鱼尾巴在七年时间足以再生",
+  "红整",
+  "七年",
+  "红整",
+  "布格尔墨鱼"
+ ]
+}

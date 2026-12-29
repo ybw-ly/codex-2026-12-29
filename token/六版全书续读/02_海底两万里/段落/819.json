@@ -1,0 +1,64 @@
+{
+ "id": 819,
+ "text": "On December 15, we left to the east the bewitching group of the Societies and the graceful Tahiti, queen of the Pacific. I saw in the morning, some miles to the windward, the elevated summits of the island. These waters furnished our table with excellent fish, mackerel, bonitos, and albicores, and some varieties of a sea-serpent called munirophis.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "12",
+   349
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "societies",
+  "bonitos",
+  "graceful",
+  "windward"
+ ],
+ "spans": [
+  [
+   0,
+   120
+  ],
+  [
+   120,
+   206
+  ],
+  [
+   206,
+   349
+  ]
+ ],
+ "center": [
+  0,
+  120
+ ],
+ "quote": "On December 15, we left to the east the bewitching group of the Societies and the graceful Tahiti, queen of the Pacific.",
+ "contrast": " These waters furnished our table with excellent fish, mackerel, bonitos, and albicores, and some varieties of a sea-serpent called munirophis.",
+ "previous": 0.5553339123725891,
+ "link": 797,
+ "similarity": 0.7488,
+ "note": "邻段对照。跨章 797，共词 bonitos, graceful, windward, december。",
+ "ask": "结合「societies」，观察者看不到什么？",
+ "interpretation": "十二月十五日，船队向东驶离社会群岛，该群岛被作者形容为“迷人”。此句明示航行方向与时间，暗示此前已在此停留。作者随后描述从风向一侧远眺岛屿山峰，说明视角与距离。但未解释为何称其“迷人”，也未说明“向东离开”是否因补给或航线规划，此为原文未解决之具体问题。",
+ "anchor": "On December 15, we left to the east the bewitching group of the Societ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 89,
+  "prompt_tokens": 206,
+  "total_tokens": 295,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "迷人",
+  "迷人",
+  "向东离开"
+ ]
+}

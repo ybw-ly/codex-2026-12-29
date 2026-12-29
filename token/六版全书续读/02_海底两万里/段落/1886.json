@@ -1,0 +1,54 @@
+{
+ "id": 1886,
+ "text": "The Canadian shook his head, passed his hand across his forehead, and left the room without answering.",
+ "chapter": "第 35 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c35_r1.html",
+   "24",
+   102
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "对话交锋",
+ "terms": [
+  "shook",
+  "forehead",
+  "answering",
+  "across"
+ ],
+ "spans": [
+  [
+   0,
+   102
+  ]
+ ],
+ "center": [
+  0,
+  102
+ ],
+ "quote": "The Canadian shook his head, passed his hand across his forehead, and left the room without answering.",
+ "contrast": "",
+ "previous": 0.324602872133255,
+ "link": 1550,
+ "similarity": 0.7239,
+ "note": "与上段关联较弱。跨章 1550，共词 answering, canadian。",
+ "ask": "结合「shook」，行动改变了谁的处境？",
+ "interpretation": "加拿大人摇头并用手抹过额头，是典型的肢体语言，暗示他拒绝或不认同当前对话内容。这一动作与他随后未作回应、直接离开房间形成连贯性，强化其决绝态度。动作顺序显示情绪从否定到回避的递进。但原文未说明他为何拒绝，也未交代“抹额头”是否因疲惫或愤怒，此细节动机尚不明。",
+ "anchor": "The Canadian shook his head, passed his hand across his forehead, and ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 135,
+  "total_tokens": 222,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "抹额头"
+ ]
+}

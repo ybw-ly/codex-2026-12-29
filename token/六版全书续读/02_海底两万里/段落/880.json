@@ -1,0 +1,67 @@
+{
+ "id": 880,
+ "text": "Indeed the situation was dangerous, but the Nautilus seemed to slide like magic off these rocks. It did not follow the routes of the Astrolabe and the Boussole exactly, for they proved fatal to Dumont d’Urville. It bore more northward, coasted the island of Murray, and came back to the southwest toward Cumberland Passage. I thought it was going to pass it by, when, going back to northwest, it went through a large quantity of islands and islets little known, toward the Island Sound and Canal Mauvais.",
+ "chapter": "第 19 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c19_r1.html",
+   "16",
+   504
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "slide",
+  "northward",
+  "coasted",
+  "islets"
+ ],
+ "spans": [
+  [
+   0,
+   96
+  ],
+  [
+   96,
+   211
+  ],
+  [
+   211,
+   323
+  ],
+  [
+   323,
+   504
+  ]
+ ],
+ "center": [
+  0,
+  96
+ ],
+ "quote": "Indeed the situation was dangerous, but the Nautilus seemed to slide like magic off these rocks.",
+ "contrast": " I thought it was going to pass it by, when, going back to northwest, it went through a large quantity of islands and islets little known, toward the Island Sound and Canal Mauvais.",
+ "previous": 0.5745800137519836,
+ "link": 2075,
+ "similarity": 0.8001,
+ "note": "邻段对照，线索「but」。跨章 2075，共词 follow, thought, nautilus。",
+ "ask": "结合「slide」，转变之前的必要条件是什么？",
+ "interpretation": "该句明示当时处境危险，但鹦鹉螺号却如魔术般避开礁石。此“滑动”暗示其机动性极佳，与前文“Astrolabe”和“Boussole”因循旧路致险形成对比，凸显其路径选择的冒险性。但“滑动”是否指机械操控或自然漂移，原文未明示，亦未解释其如何规避危险，留下操作原理未解之谜。",
+ "anchor": "Indeed the situation was dangerous, but the Nautilus seemed to slide l",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 227,
+  "total_tokens": 327,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "滑动",
+  "滑动"
+ ]
+}

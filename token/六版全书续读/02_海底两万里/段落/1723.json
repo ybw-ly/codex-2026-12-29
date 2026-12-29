@@ -1,0 +1,54 @@
+{
+ "id": 1723,
+ "text": "“Perfectly,” said I, not knowing the end proposed by this historical lesson.",
+ "chapter": "第 31 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c31_r1.html",
+   "47",
+   76
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "historical",
+  "proposed",
+  "lesson",
+  "knowing"
+ ],
+ "spans": [
+  [
+   0,
+   76
+  ]
+ ],
+ "center": [
+  0,
+  76
+ ],
+ "quote": "“Perfectly,” said I, not knowing the end proposed by this historical lesson.",
+ "contrast": "",
+ "previous": 0.3705807030200958,
+ "link": 1554,
+ "similarity": 0.5706,
+ "note": "与上段关联较弱。跨章 1554，向量相近，未命中共词。",
+ "ask": "结合「historical」，转变之前的必要条件是什么？",
+ "interpretation": "“Perfectly,” said I，表明说话人自认理解或认同当前情境，但后半句“not knowing the end proposed by this historical lesson”揭示其认知盲区——他误以为自己已掌握历史教训的意图，实则未触及核心目的。此句构成认知错位：表面肯定，内里无知。未解问题：为何说话人会误判历史教训的“终点”？是信息缺失，还是主观误读？",
+ "anchor": "“Perfectly,” said I, not knowing the end proposed by this historical l",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 133,
+  "total_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "终点"
+ ]
+}

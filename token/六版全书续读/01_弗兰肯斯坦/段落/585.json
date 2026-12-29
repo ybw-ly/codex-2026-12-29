@@ -1,0 +1,68 @@
+{
+ "id": 585,
+ "text": "This answer startled me; but I presently recovered myself. I was innocent; that could easily be proved: accordingly I followed my conductor in silence, and was led to one of the best houses in the town. I was ready to sink from fatigue and hunger; but, being surrounded by a crowd, I thought it politic to rouse all my strength, that no physical debility might be construed into apprehension or conscious guilt. Little did I then expect the calamity that was in a few moments to overwhelm me, and extinguish in horror and despair all fear of ignominy or death.",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c20_r1.html",
+   "37",
+   560
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "startled",
+  "rouse",
+  "debility",
+  "overwhelm"
+ ],
+ "spans": [
+  [
+   0,
+   58
+  ],
+  [
+   58,
+   202
+  ],
+  [
+   202,
+   411
+  ],
+  [
+   411,
+   560
+  ]
+ ],
+ "center": [
+  411,
+  560
+ ],
+ "quote": " Little did I then expect the calamity that was in a few moments to overwhelm me, and extinguish in horror and despair all fear of ignominy or death.",
+ "contrast": "This answer startled me; but I presently recovered myself.",
+ "previous": 0.42489200830459595,
+ "link": 160,
+ "similarity": 0.7727,
+ "note": "邻段对照，线索「but」。跨章 160，共词 expect, thought。",
+ "ask": "结合「startled」，转变之前的必要条件是什么？",
+ "interpretation": "作者当时并未预料到即将降临的灾难，它将在数分钟内彻底摧毁他，使他陷入恐惧与绝望。此句强调作者对后续事件的完全无准备，与前文“我已无罪”“强撑体面”形成反差——他以为自己能安然脱身，却未料到命运转折之剧烈。原文未解释灾难具体为何物，也未说明为何“数分钟内”即发生，属未解之谜。",
+ "anchor": "Little did I then expect the calamity that was in a few moments to ove",
+ "offset": 412,
+ "usage": {
+  "completion_tokens": 101,
+  "prompt_tokens": 237,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我已无罪",
+  "强撑体面",
+  "数分钟内"
+ ]
+}

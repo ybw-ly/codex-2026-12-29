@@ -1,0 +1,54 @@
+{
+ "id": 1049,
+ "text": "At this moment the canoes approached the Nautilus, and a shower of arrows alighted on her.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "51",
+   90
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "canoes",
+  "shower",
+  "arrows",
+  "alighted"
+ ],
+ "spans": [
+  [
+   0,
+   90
+  ]
+ ],
+ "center": [
+  0,
+  90
+ ],
+ "quote": "At this moment the canoes approached the Nautilus, and a shower of arrows alighted on her.",
+ "contrast": "",
+ "previous": 0.6768658757209778,
+ "link": 2312,
+ "similarity": 0.7112,
+ "note": "延续上段。跨章 2312，共词 nautilus。",
+ "ask": "结合「canoes」，行动改变了谁的处境？",
+ "interpretation": "此时独木舟逼近鹦鹉螺号，箭矢如雨般落下。此句明示敌方从水陆夹击，箭雨象征攻击强度。短语“at this moment”强调时间点的紧迫性，与“approached”形成动态衔接，暗示防御方无缓冲时间。“shower of arrows”通过比喻强化视觉冲击力，但未说明箭矢来源或是否致命。原文未解释为何敌方选择此攻击方式，亦未交代鹦鹉螺号是否已察觉威胁。",
+ "anchor": "At this moment the canoes approached the Nautilus, and a shower of arr",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 111,
+  "prompt_tokens": 137,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "at this moment"
+ ]
+}

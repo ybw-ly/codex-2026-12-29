@@ -1,0 +1,57 @@
+{
+ "id": 1519,
+ "text": "“The entrance cannot be easy?”",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "57",
+   30
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "entrance",
+  "easy",
+  "cannot"
+ ],
+ "spans": [
+  [
+   0,
+   30
+  ]
+ ],
+ "center": [
+  0,
+  30
+ ],
+ "quote": "“The entrance cannot be easy?”",
+ "contrast": "",
+ "previous": 0.5005277991294861,
+ "link": 1040,
+ "similarity": 0.6058,
+ "note": "邻段对照。跨章 1040，向量相近，未命中共词。",
+ "ask": "结合「entrance」，答复改变了先前哪项要求？",
+ "interpretation": "该句为疑问句，明示对“入口不可能简单”的质疑，暗示作者认为入口应具备一定难度或复杂性。短语中“cannot be easy”构成否定判断，与后文可能的“实际设计”或“安全考量”形成逻辑关联。但原文未说明“为何不能简单”，也未解释“入口”具体指代何种设施或情境，此问题尚待补充。",
+ "anchor": "“The entrance cannot be easy?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 113,
+  "total_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "入口不可能简单",
+  "实际设计",
+  "安全考量",
+  "为何不能简单",
+  "入口"
+ ]
+}

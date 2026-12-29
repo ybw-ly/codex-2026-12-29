@@ -1,0 +1,51 @@
+{
+ "id": 2272,
+ "text": "He looked at me with his arms crossed.",
+ "chapter": "第 42 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c42_r1.html",
+   "37",
+   38
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "crossed",
+  "arms",
+  "looked"
+ ],
+ "spans": [
+  [
+   0,
+   38
+  ]
+ ],
+ "center": [
+  0,
+  38
+ ],
+ "quote": "He looked at me with his arms crossed.",
+ "contrast": "",
+ "previous": 0.37783604860305786,
+ "link": 2220,
+ "similarity": 0.6619,
+ "note": "与上段关联较弱。跨章 2220，共词 looked。",
+ "ask": "结合「crossed」，观察者看不到什么？",
+ "interpretation": "该句描述一个具体动作：他双臂交叉，凝视着“我”。此姿态常暗示防御、不满或沉思，但原文未明确其情绪。动作与姿态的结合强化了场景的张力，但未说明为何他如此注视，也未交代“我”的反应。原文未解决的核心问题：他双臂交叉的动机是什么？是无声抗议、冷静观察，还是其他未言明的心理状态？",
+ "anchor": "He looked at me with his arms crossed.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 94,
+  "prompt_tokens": 118,
+  "total_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

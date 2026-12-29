@@ -1,0 +1,81 @@
+{
+ "id": 313,
+ "text": "“Why do you call to my remembrance,” I rejoined, “circumstances, of which I shudder to reflect, that I have been the miserable origin and author? Cursed be the day, abhorred devil, in which you first saw light! Cursed (although I curse myself) be the hands that formed you! You have made me wretched beyond expression. You have left me no power to consider whether I am just to you or not. Begone! relieve me from the sight of your detested form.”",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c10_r1.html",
+   "17",
+   447
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "cursed",
+  "shudder",
+  "origin",
+  "detested"
+ ],
+ "spans": [
+  [
+   0,
+   145
+  ],
+  [
+   145,
+   210
+  ],
+  [
+   210,
+   273
+  ],
+  [
+   273,
+   318
+  ],
+  [
+   318,
+   389
+  ],
+  [
+   389,
+   397
+  ],
+  [
+   397,
+   447
+  ]
+ ],
+ "center": [
+  0,
+  145
+ ],
+ "quote": "“Why do you call to my remembrance,” I rejoined, “circumstances, of which I shudder to reflect, that I have been the miserable origin and author?",
+ "contrast": " relieve me from the sight of your detested form.”",
+ "previous": 0.7875118255615234,
+ "link": 782,
+ "similarity": 0.8115,
+ "note": "延续上段，线索「Why」。跨章 782，共词 form, power。",
+ "ask": "结合「cursed」，转变之前的必要条件是什么？",
+ "interpretation": "该句是说话者对“你为何唤起我记忆中那些令我恐惧的往事”的直接回应，明确表达他对自身创造行为的悔恨。短语“circumstances, of which I shudder to reflect”与后文“我诅咒自己”“你使我痛苦”形成因果链，凸显其心理崩溃状态。明示的是情绪与责任的断裂，但未解释“为何这些回忆被唤起”——是对方主动提及，还是他潜意识触发？原文未交代触发机制。",
+ "anchor": "“Why do you call to my remembrance,” I rejoined, “circumstances, of wh",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 231,
+  "total_tokens": 343,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你为何唤起我记忆中那些令我恐惧的往事",
+  "我诅咒自己",
+  "你使我痛苦",
+  "为何这些回忆被唤起"
+ ]
+}

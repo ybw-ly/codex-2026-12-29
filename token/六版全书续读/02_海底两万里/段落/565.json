@@ -1,0 +1,82 @@
+{
+ "id": 565,
+ "text": "“Here, M. Aronnax, are the several dimensions of the boat you are in. It is an elongated cylinder with conical ends. It is very like a cigar in shape, a shape already adopted in London in several constructions of the same sort. The length of this cylinder, from stem to stern, is exactly 232 feet, and its maximum breadth is twenty-six feet. It is not built quite like your long-voyage steamers, but its lines are sufficiently long, and its curves prolonged enough, to allow the water to slide off easily, and oppose no obstacle to its passage. These two dimensions enable you to obtain by a simple calculation the surface and cubic contents of the Nautilus. Its area measures 6,032 feet; and its contents about 1,500 cubic yards; that is to say, when completely immersed it displaces 50,000 feet of water, or weighs 1,500 tons.",
+ "chapter": "第 12 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c12_r1.html",
+   "4",
+   828
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "cylinder",
+  "contents",
+  "cubic",
+  "dimensions"
+ ],
+ "spans": [
+  [
+   0,
+   9
+  ],
+  [
+   9,
+   69
+  ],
+  [
+   69,
+   116
+  ],
+  [
+   116,
+   227
+  ],
+  [
+   227,
+   341
+  ],
+  [
+   341,
+   544
+  ],
+  [
+   544,
+   658
+  ],
+  [
+   658,
+   828
+  ]
+ ],
+ "center": [
+  9,
+  69
+ ],
+ "quote": " Aronnax, are the several dimensions of the boat you are in.",
+ "contrast": " It is not built quite like your long-voyage steamers, but its lines are sufficiently long, and its curves prolonged enough, to allow the water to slide off easily, and oppose no obstacle to its passage.",
+ "previous": 0.5290502309799194,
+ "link": 619,
+ "similarity": 0.703,
+ "note": "邻段对照，线索「but」。跨章 619，共词 shape, feet, cigar, water。",
+ "ask": "结合「cylinder」，观察者看不到什么？",
+ "interpretation": "这段文字以“Here, M. Aronnax, are the several dimensions of the boat you are in”开篇，明确向阿龙纳斯展示其所在船只的尺寸数据。此句为明示性引导语，旨在引出后文对船体形状、长度、宽度及排水量的量化说明。作者通过具体数字（如232英尺长、26英尺宽）与物理计算（表面积、体积、排水量）建立严谨的工程描述。未解决的问题是：为何作者强调“形状像雪茄”并提及伦敦同类设计，却未解释该设计在流体力学上的独特优势或与传统船型的差异。",
+ "anchor": "Aronnax, are the several dimensions of the boat you are in.",
+ "offset": 10,
+ "usage": {
+  "completion_tokens": 146,
+  "prompt_tokens": 319,
+  "total_tokens": 465,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "形状像雪茄"
+ ]
+}

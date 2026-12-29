@@ -1,0 +1,59 @@
+{
+ "id": 659,
+ "text": "That day I commenced the journal of these adventures which has enabled me to relate them with more scrupulous exactitude and minute detail. I wrote it on paper made from the zostera marina.",
+ "chapter": "第 14 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c14_r1.html",
+   "10",
+   189
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "人物行动",
+ "terms": [
+  "commenced",
+  "journal",
+  "scrupulous",
+  "wrote"
+ ],
+ "spans": [
+  [
+   0,
+   139
+  ],
+  [
+   139,
+   189
+  ]
+ ],
+ "center": [
+  139,
+  189
+ ],
+ "quote": " I wrote it on paper made from the zostera marina.",
+ "contrast": "That day I commenced the journal of these adventures which has enabled me to relate them with more scrupulous exactitude and minute detail.",
+ "previous": 0.392306923866272,
+ "link": 35,
+ "similarity": 0.6203,
+ "note": "邻段对照。跨章 35，向量相近，未命中共词。",
+ "ask": "结合「commenced」，观察者看不到什么？",
+ "interpretation": "作者在记录冒险经历时使用了由 zostera marina（一种海草）制成的纸张，这暗示其写作材料来源特殊，可能与环境或生存条件相关。该细节强化了文本的“真实”与“原始”质感，因纸张本身即为冒险环境产物。但原文未说明为何选择此材料，亦未解释其是否影响书写体验或保存性，这一技术选择的动机仍存疑。",
+ "anchor": "I wrote it on paper made from the zostera marina.",
+ "offset": 140,
+ "usage": {
+  "completion_tokens": 95,
+  "prompt_tokens": 153,
+  "total_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "真实",
+  "原始"
+ ]
+}

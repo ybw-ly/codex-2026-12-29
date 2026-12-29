@@ -1,0 +1,63 @@
+{
+ "id": 506,
+ "text": "Captain Nemo was silent, and seemed lost in a profound reverie. I contemplated him with deep interest, analyzing in silence the strange expression of his countenance. Leaning on his elbow against an angle of a costly mosaic table, he no longer saw me—he had forgotten my presence.",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "96",
+   280
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "mosaic",
+  "reverie",
+  "countenance",
+  "profound"
+ ],
+ "spans": [
+  [
+   0,
+   63
+  ],
+  [
+   63,
+   166
+  ],
+  [
+   166,
+   280
+  ]
+ ],
+ "center": [
+  0,
+  63
+ ],
+ "quote": "Captain Nemo was silent, and seemed lost in a profound reverie.",
+ "contrast": " Leaning on his elbow against an angle of a costly mosaic table, he no longer saw me—he had forgotten my presence.",
+ "previous": 0.5706932544708252,
+ "link": 1124,
+ "similarity": 0.7914,
+ "note": "邻段对照。跨章 1124，共词 nemo。",
+ "ask": "结合「mosaic」，动机来自自述还是旁观推断？",
+ "interpretation": "尼莫船长沉默不语，仿佛陷入深沉的沉思。这一状态表明他精神脱离现实，专注内心世界，与后文“他不再看我”形成因果：沉思使他忽略外界。沉默与“深沉的沉思”构成行为与心理的统一，暗示其内心正经历重大事件。但未说明他为何沉思，以及沉思内容是否与读者或他人相关，仍属未解之谜。",
+ "anchor": "Captain Nemo was silent, and seemed lost in a profound reverie.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 98,
+  "prompt_tokens": 173,
+  "total_tokens": 271,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "他不再看我",
+  "深沉的沉思"
+ ]
+}

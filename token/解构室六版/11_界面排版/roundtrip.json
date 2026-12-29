@@ -1,0 +1,21 @@
+{
+  "domain": "11_界面排版",
+  "project": "p640bdf6473d842c1",
+  "node": "nc180631f278b409d",
+  "rev": 4,
+  "trial": "解构室 · 11_界面排版",
+  "card": "item:117d8a84355938cf6b3d7cbee6702618",
+  "asset": "made:72307094e5bb2550104bc350b73cd538",
+  "sha": "40d31c4c0ff4a87d89992a1dd468c8d495bfb3c1b47c864b7f61820b7f9b9ef3",
+  "ops": [
+    [
+      "resize",
+      {
+        "width": 960,
+        "height": 540,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

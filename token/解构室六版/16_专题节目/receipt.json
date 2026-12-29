@@ -1,0 +1,21 @@
+{
+  "source": "timeline.json",
+  "source_sha": "bae701a73ce44919917205a37c1227f8b7c772af570b7c16b11c3d5870e554e3",
+  "operations": [
+    [
+      "tidy",
+      {
+        "gaps": 1,
+        "left": false,
+        "cjk": false
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 16_专题节目",
+    "id": "made:edf4ca82f16d27fc3fc8e60c43c4830a",
+    "version": "a143ba45a26772eb"
+  },
+  "output": "forward.txt",
+  "sha": "8a4e1c3a43d84f8b3d0ec789e6e794e5c83bc6d449b3c2d94f30459017570a8d"
+}

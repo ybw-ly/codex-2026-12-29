@@ -1,0 +1,57 @@
+{
+ "id": 1300,
+ "text": "“But,” said I, “it is not a question of fishing for them with an iron swivel, hoisting them into the vessel, cutting off their tails with a blow of the chopper, ripping them up, and throwing their hearts into the sea!”",
+ "chapter": "第 25 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c25_r1.html",
+   "51",
+   218
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "swivel",
+  "hoisting",
+  "cutting",
+  "hearts"
+ ],
+ "spans": [
+  [
+   0,
+   218
+  ]
+ ],
+ "center": [
+  0,
+  218
+ ],
+ "quote": "“But,” said I, “it is not a question of fishing for them with an iron swivel, hoisting them into the vessel, cutting off their tails with a blow of the chopper, ripping them up, and throwing their hearts into the sea!”",
+ "contrast": "",
+ "previous": 0.5062706470489502,
+ "link": 1919,
+ "similarity": 0.6441,
+ "note": "邻段对照，线索「But」。跨章 1919，向量相近，未命中共词。",
+ "ask": "结合「swivel」，观察者看不到什么？",
+ "interpretation": "“但”，我说，“这并非用铁钩捕捞、吊上船、砍断尾巴、剖开躯体、将心脏抛入海中的事！”此句以排比式动作揭露猎杀过程，强调“并非如此”以否定暴力机械性。短语“But,” said I，为转折引语，暗示前文或语境中存在对猎杀的简化描述，此处则揭示其残酷细节。未解问题：作者为何用“铁钩”而非“渔网”？是否隐喻工具象征权力？",
+ "anchor": "“But,” said I, “it is not a question of fishing for them with an iron ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 172,
+  "total_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 94
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "这并非用铁钩捕捞、吊上船、砍断尾巴、剖开躯体、将心脏抛入海中的事！",
+  "并非如此",
+  "铁钩",
+  "渔网"
+ ]
+}

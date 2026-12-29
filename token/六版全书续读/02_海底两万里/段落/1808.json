@@ -1,0 +1,51 @@
+{
+ "id": 1808,
+ "text": "“Underground, sir.”",
+ "chapter": "第 33 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c33_r1.html",
+   "11",
+   19
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "场景观察",
+ "terms": [
+  "underground"
+ ],
+ "spans": [
+  [
+   0,
+   19
+  ]
+ ],
+ "center": [
+  0,
+  19
+ ],
+ "quote": "“Underground, sir.”",
+ "contrast": "",
+ "previous": 0.5061994194984436,
+ "link": 1955,
+ "similarity": 0.7143,
+ "note": "邻段对照。跨章 1955，向量相近，未命中共词。",
+ "ask": "结合「underground」，行动改变了谁的处境？",
+ "interpretation": "“Underground, sir.” 是一名工作人员对上级的明确指令或报告，表明某人或某物位于地下空间，可能涉及地铁、隧道或地下设施。该短语结构简洁，语气恭敬，暗示场景中存在等级关系与紧急性。其“sir”表明对话对象为男性上级，而“underground”则限定空间位置。未说明具体情境，如是否为紧急疏散、调度指令或日常通报，尚需结合上下文判断。",
+ "anchor": "“Underground, sir.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 112,
+  "total_tokens": 214,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "underground"
+ ]
+}

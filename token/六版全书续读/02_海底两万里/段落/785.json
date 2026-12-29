@@ -1,0 +1,52 @@
+{
+ "id": 785,
+ "text": "When Captain Nemo spoke thus, he seemed altogether changed, and aroused an extraordinary emotion in me.",
+ "chapter": "第 17 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c17_r1.html",
+   "10",
+   103
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "altogether",
+  "aroused",
+  "extraordinary",
+  "emotion"
+ ],
+ "spans": [
+  [
+   0,
+   103
+  ]
+ ],
+ "center": [
+  0,
+  103
+ ],
+ "quote": "When Captain Nemo spoke thus, he seemed altogether changed, and aroused an extraordinary emotion in me.",
+ "contrast": "",
+ "previous": 0.4097636938095093,
+ "link": 2274,
+ "similarity": 0.8259,
+ "note": "邻段对照。跨章 2274，共词 nemo。",
+ "ask": "结合「altogether」，动机来自自述还是旁观推断？",
+ "interpretation": "当尼莫船长如此说话时，他显得截然不同，令我产生强烈情绪。此处“spoke thus”指其言语方式或内容引发转变，“seemed altogether changed”表明其外在或内在状态发生显著变化，与“aroused an extraordinary emotion”形成因果关联。原文未解释为何此言会引发如此转变，亦未说明“thus”具体指何内容，属未解细节。",
+ "anchor": "When Captain Nemo spoke thus, he seemed altogether changed, and arouse",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 135,
+  "total_tokens": 227,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

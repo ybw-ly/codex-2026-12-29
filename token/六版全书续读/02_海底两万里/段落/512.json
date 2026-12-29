@@ -1,0 +1,59 @@
+{
+ "id": 512,
+ "text": "Therefore, to estimate the value of this collection was simply impossible. Captain Nemo must have expended millions in the acquirement of these various specimens, and I was thinking what source he could have drawn from, to have been able thus to gratify his fancy for collecting, when I was interrupted by these words:",
+ "chapter": "第 10 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c10_r1.html",
+   "102",
+   318
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "source",
+  "interrupted",
+  "estimate",
+  "fancy"
+ ],
+ "spans": [
+  [
+   0,
+   74
+  ],
+  [
+   74,
+   318
+  ]
+ ],
+ "center": [
+  74,
+  318
+ ],
+ "quote": " Captain Nemo must have expended millions in the acquirement of these various specimens, and I was thinking what source he could have drawn from, to have been able thus to gratify his fancy for collecting, when I was interrupted by these words:",
+ "contrast": "Therefore, to estimate the value of this collection was simply impossible.",
+ "previous": 0.49690455198287964,
+ "link": 1345,
+ "similarity": 0.721,
+ "note": "邻段对照，线索「Therefore」。跨章 1345，共词 value, nemo。",
+ "ask": "结合「source」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示尼莫船长为收集这些标本耗费了巨资，暗示其财力雄厚且行为非为实用目的。此推断与后文“我思考他资金来源”直接关联，构成因果链条。但原文未说明“数百万”是否为估算值，亦未解释其资金如何合法或非法获取，此财务细节仍属未解之谜。",
+ "anchor": "Captain Nemo must have expended millions in the acquirement of these v",
+ "offset": 75,
+ "usage": {
+  "completion_tokens": 84,
+  "prompt_tokens": 176,
+  "total_tokens": 260,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我思考他资金来源",
+  "数百万"
+ ]
+}

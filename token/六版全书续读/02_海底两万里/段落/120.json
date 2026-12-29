@@ -1,0 +1,56 @@
+{
+ "id": 120,
+ "text": "“Wooden ships—that is possible,” replied the Canadian; “but I have never seen it done; and, until further proof, I deny that whales, cetaceans, or sea-unicorns could ever produce the effect you describe.”",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "22",
+   204
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "心理动机",
+ "terms": [
+  "unicorns",
+  "wooden",
+  "proof",
+  "deny"
+ ],
+ "spans": [
+  [
+   0,
+   204
+  ]
+ ],
+ "center": [
+  0,
+  204
+ ],
+ "quote": "“Wooden ships—that is possible,” replied the Canadian; “but I have never seen it done; and, until further proof, I deny that whales, cetaceans, or sea-unicorns could ever produce the effect you describe.”",
+ "contrast": "",
+ "previous": 0.5660414695739746,
+ "link": 2307,
+ "similarity": 0.6243,
+ "note": "邻段对照，线索「but」。跨章 2307，共词 canadian。",
+ "ask": "结合「unicorns」，观察者看不到什么？",
+ "interpretation": "加拿大人承认木船在理论上可行，但强调自己从未见过实际案例，因此对鲸类或海独角兽产生所述效果持否定态度。他将“可能”与“未见”直接挂钩，暗示经验主义立场。未解决的问题是：他为何仅凭“未见”就否定超自然或生物机制？这是否隐含对科学实证的过度依赖？",
+ "anchor": "“Wooden ships—that is possible,” replied the Canadian; “but I have nev",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 83,
+  "prompt_tokens": 167,
+  "total_tokens": 250,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "可能",
+  "未见",
+  "未见"
+ ]
+}

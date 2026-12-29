@@ -1,0 +1,52 @@
+{
+ "id": 549,
+ "text": "“But how do you get back on board?”",
+ "chapter": "第 11 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c11_r1.html",
+   "28",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "back",
+  "board"
+ ],
+ "spans": [
+  [
+   0,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  35
+ ],
+ "quote": "“But how do you get back on board?”",
+ "contrast": "",
+ "previous": 0.40723615884780884,
+ "link": 733,
+ "similarity": 0.7066,
+ "note": "邻段对照，线索「But」。跨章 733，向量相近，未命中共词。",
+ "ask": "结合「back」，转变之前的必要条件是什么？",
+ "interpretation": "该短语为直接提问，暗示说话者已脱离当前情境或系统，需重新接入。其“back on board”隐含先前曾参与或在场，现因某种原因被排除。此句未说明脱离原因或返回机制，仅设问，未提供解决方案或上下文。未明示“board”具体指代何物，亦未说明“how”所指路径，故核心问题仍悬而未决：如何实现“返回”的条件与方式？",
+ "anchor": "“But how do you get back on board?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 119,
+  "total_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "返回"
+ ]
+}

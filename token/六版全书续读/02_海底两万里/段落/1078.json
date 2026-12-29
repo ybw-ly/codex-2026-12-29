@@ -1,0 +1,55 @@
+{
+ "id": 1078,
+ "text": "“If you will excuse me, sir,” answered Conseil, “friend Ned is busy making a kangaroo-pie, which will be a marvel.”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "80",
+   115
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "excuse",
+  "kangaroo",
+  "busy",
+  "marvel"
+ ],
+ "spans": [
+  [
+   0,
+   115
+  ]
+ ],
+ "center": [
+  0,
+  115
+ ],
+ "quote": "“If you will excuse me, sir,” answered Conseil, “friend Ned is busy making a kangaroo-pie, which will be a marvel.”",
+ "contrast": "",
+ "previous": 0.5771214962005615,
+ "link": 913,
+ "similarity": 0.7943,
+ "note": "邻段对照，线索「If」。跨章 913，共词 friend, conseil。",
+ "ask": "结合「excuse」，转变之前的必要条件是什么？",
+ "interpretation": "Conseil礼貌地打断对方，说明朋友Ned正忙着制作“袋鼠派”，暗示这道点心非同寻常。此句结构为礼貌性让步，用“if you will excuse me”软化打断，后接具体事务说明。短语“friend Ned is busy making”点明人物与行为，但未说明派的制作状态或是否完成。原文未解释“marvel”具体指风味、外观还是工艺难度，亦未交代Ned为何此时制作。",
+ "anchor": "“If you will excuse me, sir,” answered Conseil, “friend Ned is busy ma",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 148,
+  "total_tokens": 256,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "袋鼠派",
+  "if you will excuse me"
+ ]
+}

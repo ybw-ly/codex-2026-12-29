@@ -1,0 +1,21 @@
+{
+  "source": "edited.png",
+  "source_sha": "66b8ac50efc82aed2a089b3aa9926aaca3c4047e73df17fc1573ecd1b4b6cce3",
+  "operations": [
+    [
+      "resize",
+      {
+        "width": 192,
+        "height": 192,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "artifact": {
+    "name": "解构室 · 12_红绿墙",
+    "id": "made:bb9ab6fa55f9db21152a05966c6b8069",
+    "version": "20e6aa685a283ca1"
+  },
+  "output": "forward.png",
+  "sha": "fd448c5b0bb87e6b60a582117bba5ada3cf3d90940ada51c94c164b31d2d38b3"
+}

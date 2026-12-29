@@ -1,0 +1,66 @@
+{
+ "id": 1947,
+ "text": "“Ah! sir,” said Captain Nemo, in an ironical tone, “you will always be the same. You see nothing but difficulties and obstacles. I affirm that not only can the Nautilus disengage itself, but also that it can go further still.”",
+ "chapter": "第 36 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c36_r1.html",
+   "12",
+   226
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "affirm",
+  "disengage",
+  "ironical",
+  "obstacles"
+ ],
+ "spans": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   80
+  ],
+  [
+   80,
+   128
+  ],
+  [
+   128,
+   226
+  ]
+ ],
+ "center": [
+  4,
+  80
+ ],
+ "quote": " sir,” said Captain Nemo, in an ironical tone, “you will always be the same.",
+ "contrast": " You see nothing but difficulties and obstacles.",
+ "previous": 0.5773171186447144,
+ "link": 1410,
+ "similarity": 0.8194,
+ "note": "邻段对照，线索「but」。跨章 1410，共词 nemo, nautilus。",
+ "ask": "结合「affirm」，动机来自自述还是旁观推断？",
+ "interpretation": "Nemo以讽刺口吻称呼对方为“sir”，暗示其一贯悲观，视一切为障碍。此称呼非正式敬语，而是带有轻蔑意味的称谓，强化其对对方认知的否定。他随即断言潜艇可脱困并继续前行，此断言与“you will always be the same”形成对比，凸显其自信与对方固执的对立。未解决的问题：Nemo为何如此确信对方“永远如此”，是否基于过往经验？",
+ "anchor": "sir,” said Captain Nemo, in an ironical tone, “you will always be the ",
+ "offset": 5,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 175,
+  "total_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "永远如此"
+ ]
+}

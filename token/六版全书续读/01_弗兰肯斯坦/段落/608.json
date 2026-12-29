@@ -1,0 +1,76 @@
+{
+ "id": 608,
+ "text": "One day, while I was gradually recovering, I was seated in a chair, my eyes half open, and my cheeks livid like those in death. I was overcome by gloom and misery, and often reflected I had better seek death than desire to remain in a world which to me was replete with wretchedness. At one time I considered whether I should not declare myself guilty, and suffer the penalty of the law, less innocent than poor Justine had been. Such were my thoughts when the door of my apartment was opened and Mr. Kirwin entered. His countenance expressed sympathy and compassion; he drew a chair close to mine, and addressed me in French—",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "22",
+   626
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "chair",
+  "livid",
+  "replete",
+  "declare"
+ ],
+ "spans": [
+  [
+   0,
+   127
+  ],
+  [
+   127,
+   283
+  ],
+  [
+   283,
+   429
+  ],
+  [
+   429,
+   500
+  ],
+  [
+   500,
+   516
+  ],
+  [
+   516,
+   626
+  ]
+ ],
+ "center": [
+  0,
+  127
+ ],
+ "quote": "One day, while I was gradually recovering, I was seated in a chair, my eyes half open, and my cheeks livid like those in death.",
+ "contrast": " His countenance expressed sympathy and compassion; he drew a chair close to mine, and addressed me in French—",
+ "previous": 0.751640796661377,
+ "link": 273,
+ "similarity": 0.7788,
+ "note": "延续上段。跨章 273，共词 guilty, death, poor, justine。",
+ "ask": "结合「chair」，答复改变了先前哪项要求？",
+ "interpretation": "该句描述主角在康复过程中身体虚弱、精神萎靡的状态，通过“半睁的眼睛”“如死人般苍白的脸颊”等细节，强化其濒临崩溃的生理与心理状态。短语“gradually recovering”暗示恢复过程缓慢且痛苦，与后文“寻求死亡”的念头形成因果关联。明示其身体虚弱，猜测其精神状态已严重受创。未解决的问题：为何康复过程如此缓慢？是否与之前事件直接相关？",
+ "anchor": "One day, while I was gradually recovering, I was seated in a chair, my",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 255,
+  "total_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "半睁的眼睛",
+  "如死人般苍白的脸颊",
+  "寻求死亡"
+ ]
+}

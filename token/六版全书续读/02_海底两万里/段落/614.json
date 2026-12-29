@@ -1,0 +1,66 @@
+{
+ "id": 614,
+ "text": "The Pacific Ocean extends from north to south between the two polar circles, and from east to west between Asia and America, over an extent of 145 degrees of longitude. It is the quietest of seas; its currents are broad and slow, it has medium tides and abundant rain. Such was the ocean that my fate destined me first to travel over under these strange conditions.",
+ "chapter": "第 13 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c13_r1.html",
+   "6",
+   365
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "extends",
+  "travel",
+  "slow",
+  "abundant"
+ ],
+ "spans": [
+  [
+   0,
+   168
+  ],
+  [
+   168,
+   268
+  ],
+  [
+   268,
+   365
+  ]
+ ],
+ "center": [
+  0,
+  168
+ ],
+ "quote": "The Pacific Ocean extends from north to south between the two polar circles, and from east to west between Asia and America, over an extent of 145 degrees of longitude.",
+ "contrast": " Such was the ocean that my fate destined me first to travel over under these strange conditions.",
+ "previous": 0.6029327511787415,
+ "link": 1848,
+ "similarity": 0.6703,
+ "note": "邻段对照。跨章 1848，共词 circles, ocean, north, south。",
+ "ask": "结合「extends」，观察者看不到什么？",
+ "interpretation": "太平洋南北跨越两极圈，地理范围明确，强调其纬度跨度之广。此描述为后文“我命运所安排的奇异航行”提供空间背景，暗示其地理特殊性。但原文未解释为何“安静”“缓流”等特征与“命运”直接关联，也未说明“奇异”具体指什么，属于未解之点。",
+ "anchor": "The Pacific Ocean extends from north to south between the two polar ci",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 191,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我命运所安排的奇异航行",
+  "安静",
+  "缓流",
+  "命运",
+  "奇异"
+ ]
+}

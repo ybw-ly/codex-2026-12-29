@@ -1,0 +1,98 @@
+{
+ "id": 140,
+ "text": "These thoughts supported my spirits, while I pursued my undertaking with unremitting ardour. My cheek had grown pale with study, and my person had become emaciated with confinement. Sometimes, on the very brink of certainty, I failed; yet still I clung to the hope which the next day or the next hour might realise. One secret which I alone possessed was the hope to which I had dedicated myself; and the moon gazed on my midnight labours, while, with unrelaxed and breathless eagerness, I pursued nature to her hiding-places. Who shall conceive the horrors of my secret toil, as I dabbled among the unhallowed damps of the grave, or tortured the living animal to animate the lifeless clay? My limbs now tremble and my eyes swim with the remembrance; but then a resistless, and almost frantic, impulse urged me forward; I seemed to have lost all soul or sensation but for this one pursuit. It was indeed but a passing trance that only made me feel with renewed acuteness so soon as, the unnatural stimulus ceasing to operate, I had returned to my old habits. I collected bones from charnel-houses; and disturbed, with profane fingers, the tremendous secrets of the human frame. In a solitary chamber, or rather cell, at the top of the house, and separated from all the other apartments by a gallery and staircase, I kept my workshop of filthy creation: my eye-balls were starting from their sockets in attending to the details of my employment. The dissecting room and the slaughterhouse furnished many of my materials; and often did my human nature turn with loathing from my occupation, whilst, still urged on by an eagerness which perpetually increased, I brought my work near to a conclusion.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c04_r1.html",
+   "10",
+   1696
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "eagerness",
+  "urged",
+  "secret",
+  "pursued"
+ ],
+ "spans": [
+  [
+   0,
+   92
+  ],
+  [
+   92,
+   181
+  ],
+  [
+   181,
+   315
+  ],
+  [
+   315,
+   526
+  ],
+  [
+   526,
+   690
+  ],
+  [
+   690,
+   889
+  ],
+  [
+   889,
+   1058
+  ],
+  [
+   1058,
+   1177
+  ],
+  [
+   1177,
+   1422
+  ],
+  [
+   1422,
+   1444
+  ],
+  [
+   1444,
+   1689
+  ],
+  [
+   1689,
+   1696
+  ]
+ ],
+ "center": [
+  0,
+  92
+ ],
+ "quote": "These thoughts supported my spirits, while I pursued my undertaking with unremitting ardour.",
+ "contrast": " Sometimes, on the very brink of certainty, I failed; yet still I clung to the hope which the next day or the next hour might realise.",
+ "previous": 0.7464317083358765,
+ "link": 149,
+ "similarity": 0.8411,
+ "note": "延续上段，线索「yet」。跨章 149，共词 breathless, nature, grave, disturbed。",
+ "ask": "结合「eagerness」，动机来自自述还是旁观推断？",
+ "interpretation": "这些思绪支撑着我的精神，使我持续投入这项事业。作者在极度孤独与肉体衰弱中仍保持亢奋，说明其内在动力源于对秘密目标的执着。月光见证其深夜劳作，暗示其行为非理性且违背自然。他收集尸骨、解剖活体，只为实现“生命之泥”的复活，这种执念已超越常人理智。但为何他未被道德或生理痛苦彻底击垮？原文未解释其心理机制如何维持如此极端的专注。",
+ "anchor": "These thoughts supported my spirits, while I pursued my undertaking wi",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 110,
+  "prompt_tokens": 478,
+  "total_tokens": 588,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "生命之泥"
+ ]
+}

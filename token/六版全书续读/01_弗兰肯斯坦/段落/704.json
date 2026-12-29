@@ -1,0 +1,58 @@
+{
+ "id": 704,
+ "text": "As I spoke, rage sparkled in my eyes; the magistrate was intimidated: —“You are mistaken,” said he, “I will exert myself; and if it is in my power to seize the monster, be assured that he shall suffer punishment proportionate to his crimes. But I fear, from what you have yourself described to be his properties, that this will prove impracticable; and thus, while every proper measure is pursued, you should make up your mind to disappointment.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c23_r1.html",
+   "27",
+   446
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "proper",
+  "sparkled",
+  "exert",
+  "measure"
+ ],
+ "spans": [
+  [
+   0,
+   240
+  ],
+  [
+   240,
+   446
+  ]
+ ],
+ "center": [
+  0,
+  240
+ ],
+ "quote": "As I spoke, rage sparkled in my eyes; the magistrate was intimidated: —“You are mistaken,” said he, “I will exert myself; and if it is in my power to seize the monster, be assured that he shall suffer punishment proportionate to his crimes.",
+ "contrast": " But I fear, from what you have yourself described to be his properties, that this will prove impracticable; and thus, while every proper measure is pursued, you should make up your mind to disappointment.”",
+ "previous": 0.5947531461715698,
+ "link": 755,
+ "similarity": 0.6968,
+ "note": "邻段对照，线索「if」。跨章 755，共词 sparkled, eyes。",
+ "ask": "结合「proper」，动机来自自述还是旁观推断？",
+ "interpretation": "说话时，我眼中燃起怒火，使法官心生畏惧。此句明示我情绪激烈，且直接导致法官态度软化。法官随后的回应虽称愿尽力惩治怪物，但实则因我描述的怪物特性而预判失败，暗示其行动受限。此处未解的问题是：为何法官仅因“我描述的特性”就断定无法抓捕？是否另有隐情未明？",
+ "anchor": "As I spoke, rage sparkled in my eyes; the magistrate was intimidated: ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 93,
+  "prompt_tokens": 215,
+  "total_tokens": 308,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我描述的特性"
+ ]
+}

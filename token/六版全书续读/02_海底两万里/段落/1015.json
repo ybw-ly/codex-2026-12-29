@@ -1,0 +1,66 @@
+{
+ "id": 1015,
+ "text": "He shuddered, and, turning round, said: “Ah! it is you, professor? Well, have you had a good hunt? Have you botanized successfully?”",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "17",
+   132
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "shuddered",
+  "successfully",
+  "botanized",
+  "hunt"
+ ],
+ "spans": [
+  [
+   0,
+   44
+  ],
+  [
+   44,
+   66
+  ],
+  [
+   66,
+   98
+  ],
+  [
+   98,
+   132
+  ]
+ ],
+ "center": [
+  98,
+  132
+ ],
+ "quote": " Have you botanized successfully?”",
+ "contrast": "He shuddered, and, turning round, said: “Ah!",
+ "previous": 0.5132554769515991,
+ "link": 1806,
+ "similarity": 0.7132,
+ "note": "邻段对照。跨章 1806，共词 professor。",
+ "ask": "结合「shuddered」，答复改变了先前哪项要求？",
+ "interpretation": "“Have you botanized successfully?” 是对对方植物采集成果的直接询问，暗示对话者此前可能在野外进行过植物考察。该短语与“shuddered”和“turning round”形成情绪与动作的转折，表明说话人对教授的出现感到意外或不悦。但“botanized”一词未说明其是否为专业术语或俚语，原文未解释为何用此词而非“collected plants”，也未说明教授是否真有植物采集行为。",
+ "anchor": "Have you botanized successfully?”",
+ "offset": 99,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 145,
+  "total_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "collected plants"
+ ]
+}

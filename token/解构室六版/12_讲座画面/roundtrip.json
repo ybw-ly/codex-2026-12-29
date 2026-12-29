@@ -1,0 +1,21 @@
+{
+  "domain": "12_讲座画面",
+  "project": "p61c9fc0036554ce2",
+  "node": "n6517859762b6488e",
+  "rev": 4,
+  "trial": "解构室 · 12_讲座画面",
+  "card": "item:48de2764682bfae4dab30a424dc8fd1f",
+  "asset": "made:5de37a8a59b1bc58e28649575d4fe86f",
+  "sha": "7d6e9db2739d5142e1f06c61ece61bbb14032c6b65ad6d488ef7f4c86836197d",
+  "ops": [
+    [
+      "resize",
+      {
+        "width": 960,
+        "height": 540,
+        "fit": "fill"
+      }
+    ]
+  ],
+  "scope": "19626 隔离数据库"
+}

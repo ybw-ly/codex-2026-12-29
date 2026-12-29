@@ -1,0 +1,52 @@
+{
+ "id": 662,
+ "text": "“Have you, then, some other attachment?”",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "28",
+   40
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "attachment"
+ ],
+ "spans": [
+  [
+   0,
+   40
+  ]
+ ],
+ "center": [
+  0,
+  40
+ ],
+ "quote": "“Have you, then, some other attachment?”",
+ "contrast": "",
+ "previous": 0.3419981598854065,
+ "link": 765,
+ "similarity": 0.6185,
+ "note": "与上段关联较弱。跨章 765，向量相近，未命中共词。",
+ "ask": "结合「attachment」，答复改变了先前哪项要求？",
+ "interpretation": "该句为转折质询，暗示前文已提及某人情感依附，现质疑是否存在其他未言明的牵连。\"then\"强化语境延续性，\"some other attachment\"含糊指涉非当前讨论对象的情感或责任。明示为对前文的追问，但未明确“其他”为何物，亦未说明“attachment”是否指情感、义务或物质关系，此模糊性构成原文未解之问：究竟何种“其他”被质疑？",
+ "anchor": "“Have you, then, some other attachment?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 107,
+  "prompt_tokens": 121,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "其他",
+  "其他"
+ ]
+}

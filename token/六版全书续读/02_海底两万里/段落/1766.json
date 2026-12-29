@@ -1,0 +1,49 @@
+{
+ "id": 1766,
+ "text": "“Most willingly.”",
+ "chapter": "第 32 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c32_r1.html",
+   "24",
+   17
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "willingly"
+ ],
+ "spans": [
+  [
+   0,
+   17
+  ]
+ ],
+ "center": [
+  0,
+  17
+ ],
+ "quote": "“Most willingly.”",
+ "contrast": "",
+ "previous": 0.25845518708229065,
+ "link": 1423,
+ "similarity": 0.7418,
+ "note": "与上段关联较弱。跨章 1423，共词 willingly。",
+ "ask": "结合「willingly」，动机来自自述还是旁观推断？",
+ "interpretation": "“Most willingly.” 表示最大程度的自愿与积极态度，常用于回应请求或承诺，暗示说话者毫无勉强地接受或执行某事。此处语境中，它强化了说话者对某项行动的主动参与，可能与前文的请求或提议形成呼应。但原文未说明该语句具体回应何事，亦未交代其背后动机或语境压力，因此无法判断其“最”是否具夸张或真实程度。",
+ "anchor": "“Most willingly.”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 108,
+  "total_tokens": 208,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

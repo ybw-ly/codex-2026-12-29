@@ -1,0 +1,56 @@
+{
+ "id": 851,
+ "text": "There, in three or four fathoms of water, between the reefs of Pacou and Vanou, lay anchors, cannons, pigs of lead and iron, imbedded in the limy concretions. The large boat and the whaler belonging to the Astrolabe were sent to this place, and, not without some difficulty, their crews hauled up an anchor weighing 1,800 pounds, a brass gun, some pigs of iron, and two copper swivel-guns.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c18_r1.html",
+   "44",
+   389
+  ]
+ ],
+ "heading": false,
+ "role": "场景观察",
+ "alternative": "转折后果",
+ "terms": [
+  "pigs",
+  "imbedded",
+  "limy",
+  "concretions"
+ ],
+ "spans": [
+  [
+   0,
+   158
+  ],
+  [
+   158,
+   389
+  ]
+ ],
+ "center": [
+  0,
+  158
+ ],
+ "quote": "There, in three or four fathoms of water, between the reefs of Pacou and Vanou, lay anchors, cannons, pigs of lead and iron, imbedded in the limy concretions.",
+ "contrast": " The large boat and the whaler belonging to the Astrolabe were sent to this place, and, not without some difficulty, their crews hauled up an anchor weighing 1,800 pounds, a brass gun, some pigs of iron, and two copper swivel-guns.",
+ "previous": 0.4499055743217468,
+ "link": 1852,
+ "similarity": 0.6305,
+ "note": "邻段对照。跨章 1852，共词 whaler, fathoms, four, water。",
+ "ask": "结合「pigs」，观察者看不到什么？",
+ "interpretation": "此处水深三至四英寻，位于帕库与凡乌礁石之间，沉船残骸与金属物被石灰岩包裹。探险船队克服困难打捞出重达1800磅的锚、一门铜炮、铁块及两门铜制转膛炮。该短语标定打捞地点，其地理坐标与水深为后续操作提供依据，暗示此处曾是船只失事或沉没区域。未说明为何这些物品集中于此，亦未解释为何未被更早发现。",
+ "anchor": "There, in three or four fathoms of water, between the reefs of Pacou a",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 116,
+  "prompt_tokens": 222,
+  "total_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

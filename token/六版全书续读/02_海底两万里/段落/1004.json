@@ -1,0 +1,57 @@
+{
+ "id": 1004,
+ "text": "“Are they apes?” cried Ned Land.",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c21_r1.html",
+   "6",
+   32
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "心理动机",
+ "terms": [
+  "apes",
+  "cried",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   16
+  ],
+  [
+   16,
+   32
+  ]
+ ],
+ "center": [
+  16,
+  32
+ ],
+ "quote": " cried Ned Land.",
+ "contrast": "“Are they apes?”",
+ "previous": 0.428651362657547,
+ "link": 2194,
+ "similarity": 0.7741,
+ "note": "邻段对照。跨章 2194，共词 land。",
+ "ask": "结合「apes」，答复改变了先前哪项要求？",
+ "interpretation": "Ned Land的呼喊“Are they apes?”是情绪激动的直接反应，表明他正面对令人震惊的景象，且语气带有质疑或惊愕。该短语以“cried”开头，强调其声音的突兀与情绪强度，暗示他并非冷静观察，而是被视觉冲击触发本能反应。此句未说明他所见之物的确切形态，仅通过疑问句表达认知冲突。未解决的问题是：他为何如此迅速地将所见与“猿猴”关联？是否基于先前经验或文化刻板印象？",
+ "anchor": "cried Ned Land.",
+ "offset": 17,
+ "usage": {
+  "completion_tokens": 122,
+  "prompt_tokens": 115,
+  "total_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "猿猴"
+ ]
+}

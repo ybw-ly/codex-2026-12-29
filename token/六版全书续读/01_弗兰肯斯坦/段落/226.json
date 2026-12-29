@@ -1,0 +1,69 @@
+{
+ "id": 226,
+ "text": "No one can conceive the anguish I suffered during the remainder of the night, which I spent, cold and wet, in the open air. But I did not feel the inconvenience of the weather; my imagination was busy in scenes of evil and despair. I considered the being whom I had cast among mankind, and endowed with the will and power to effect purposes of horror, such as the deed which he had now done, nearly in the light of my own vampire, my own spirit let loose from the grave, and forced to destroy all that was dear to me.",
+ "chapter": "第 7 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c07_r1.html",
+   "32",
+   517
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "purposes",
+  "endowed",
+  "remainder",
+  "deed"
+ ],
+ "spans": [
+  [
+   0,
+   123
+  ],
+  [
+   123,
+   231
+  ],
+  [
+   231,
+   476
+  ],
+  [
+   476,
+   517
+  ]
+ ],
+ "center": [
+  0,
+  123
+ ],
+ "quote": "No one can conceive the anguish I suffered during the remainder of the night, which I spent, cold and wet, in the open air.",
+ "contrast": " But I did not feel the inconvenience of the weather; my imagination was busy in scenes of evil and despair.",
+ "previous": 0.7527225613594055,
+ "link": 149,
+ "similarity": 0.825,
+ "note": "延续上段，线索「But」。跨章 149，共词 grave, forced, nearly, cold。",
+ "ask": "结合「purposes」，动机来自自述还是旁观推断？",
+ "interpretation": "该句明示作者在余夜承受的痛苦无人能想象，强调其心理创伤之深。此 anguish 与后文“冷湿露天”形成对比——外在环境虽恶劣，但作者未觉不适，因内心被“邪恶与绝望的场景”占据。他将所造之物比作自己“吸血鬼灵魂”，暗示其行为源于自我投射。未解决的问题：为何“无人能想象”这种痛苦？是否因情绪极端而脱离常理？",
+ "anchor": "No one can conceive the anguish I suffered during the remainder of the",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 226,
+  "total_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "冷湿露天",
+  "邪恶与绝望的场景",
+  "吸血鬼灵魂",
+  "无人能想象"
+ ]
+}

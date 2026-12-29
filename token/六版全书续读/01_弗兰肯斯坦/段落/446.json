@@ -1,0 +1,72 @@
+{
+ "id": 446,
+ "text": "“When my hunger was appeased, I directed my steps towards the well-known path that conducted to the cottage. All there was at peace. I crept into my hovel, and remained in silent expectation of the accustomed hour when the family arose. That hour passed, the sun mounted high in the heavens, but the cottagers did not appear. I trembled violently, apprehending some dreadful misfortune. The inside of the cottage was dark, and I heard no motion; I cannot describe the agony of this suspense.",
+ "chapter": "第 16 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c16_r1.html",
+   "8",
+   491
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "心理动机",
+ "terms": [
+  "hour",
+  "mounted",
+  "cottage",
+  "suspense"
+ ],
+ "spans": [
+  [
+   0,
+   108
+  ],
+  [
+   108,
+   132
+  ],
+  [
+   132,
+   236
+  ],
+  [
+   236,
+   325
+  ],
+  [
+   325,
+   386
+  ],
+  [
+   386,
+   491
+  ]
+ ],
+ "center": [
+  386,
+  491
+ ],
+ "quote": " The inside of the cottage was dark, and I heard no motion; I cannot describe the agony of this suspense.",
+ "contrast": " That hour passed, the sun mounted high in the heavens, but the cottagers did not appear.",
+ "previous": 0.7344419360160828,
+ "link": 415,
+ "similarity": 0.7992,
+ "note": "延续上段，线索「but」。跨章 415，共词 hour, cottage, hovel, silent。",
+ "ask": "结合「hour」，行动改变了谁的处境？",
+ "interpretation": "此句描述主角进入小屋后所见所闻：屋内漆黑，毫无动静，令其无法忍受悬而未决的恐惧。黑暗与无声构成感官剥夺，强化心理压迫感，与前文“crept”“silent expectation”呼应，凸显其孤立无援。但原文未解释为何屋内无光无声——是人为遮蔽？自然昏暗？抑或已无人居住？此问题未被解答。",
+ "anchor": "The inside of the cottage was dark, and I heard no motion; I cannot de",
+ "offset": 387,
+ "usage": {
+  "completion_tokens": 97,
+  "prompt_tokens": 222,
+  "total_tokens": 319,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

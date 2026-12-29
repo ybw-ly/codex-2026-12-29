@@ -1,0 +1,55 @@
+{
+ "id": 124,
+ "text": "“And why this powerful organization?” demanded Ned.",
+ "chapter": "第 4 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c04_r1.html",
+   "26",
+   51
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "demanded",
+  "organization",
+  "powerful"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ],
+  [
+   37,
+   51
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“And why this powerful organization?”",
+ "contrast": " demanded Ned.",
+ "previous": 0.43407589197158813,
+ "link": 310,
+ "similarity": 0.7025,
+ "note": "邻段对照，线索「why」。跨章 310，向量相近，未命中共词。",
+ "ask": "结合「demanded」，动机来自自述还是旁观推断？",
+ "interpretation": "这句话是角色Ned对某个强大组织的直接质问，语气带有质疑和探究意图。它暗示该组织在当前情境中具有关键地位，但其存在或行为尚未被充分解释。短语中的“powerful organization”与Ned的“demanded”形成张力，表明他期待一个明确答案。原文未说明该组织为何如此强大，或Ned为何对此特别关注，这构成一个未解决的悬念。",
+ "anchor": "“And why this powerful organization?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 115,
+  "total_tokens": 211,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

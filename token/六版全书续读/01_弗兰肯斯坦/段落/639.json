@@ -1,0 +1,58 @@
+{
+ "id": 639,
+ "text": "My father yielded at length to my desire to avoid society, and strove by various arguments to banish my despair. Sometimes he thought that I felt deeply the degradation of being obliged to answer a charge of murder, and he endeavoured to prove to me the futility of pride.",
+ "chapter": "第 22 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c22_r1.html",
+   "3",
+   272
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "yielded",
+  "strove",
+  "banish",
+  "degradation"
+ ],
+ "spans": [
+  [
+   0,
+   112
+  ],
+  [
+   112,
+   272
+  ]
+ ],
+ "center": [
+  0,
+  112
+ ],
+ "quote": "My father yielded at length to my desire to avoid society, and strove by various arguments to banish my despair.",
+ "contrast": " Sometimes he thought that I felt deeply the degradation of being obliged to answer a charge of murder, and he endeavoured to prove to me the futility of pride.",
+ "previous": 0.6313973665237427,
+ "link": 284,
+ "similarity": 0.7112,
+ "note": "邻段对照。跨章 284，共词 arguments, society, endeavoured, father。",
+ "ask": "结合「yielded」，动机来自自述还是旁观推断？",
+ "interpretation": "父亲最终屈从于我回避社交的意愿，并努力用各种理由劝我摆脱绝望。此句表明父亲虽不认同我的选择，但因我坚持而妥协，同时主动介入心理疏导。他“strive”表明其行为具有主动性，但未说明具体手段是否有效。原文未交代我为何回避社会，也未明确父亲是否真正理解我的处境。",
+ "anchor": "My father yielded at length to my desire to avoid society, and strove ",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 81,
+  "prompt_tokens": 174,
+  "total_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "strive"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 96,
+ "text": "“Go ahead,” cried Commander Farragut.",
+ "chapter": "第 3 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c03_r1.html",
+   "44",
+   37
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "ahead",
+  "farragut",
+  "cried",
+  "commander"
+ ],
+ "spans": [
+  [
+   0,
+   37
+  ]
+ ],
+ "center": [
+  0,
+  37
+ ],
+ "quote": "“Go ahead,” cried Commander Farragut.",
+ "contrast": "",
+ "previous": 0.4428119659423828,
+ "link": 185,
+ "similarity": 0.6008,
+ "note": "邻段对照。跨章 185，共词 ahead, cried。",
+ "ask": "结合「ahead」，答复改变了先前哪项要求？",
+ "interpretation": "“Go ahead,” cried Commander Farragut 是一句命令式呼喊，表明指挥官法拉格特下达了行动指令，语气急促且带有权威性。该短语直接触发后续行动，暗示此前已有紧张或决策时刻。其“cried”一词强化了现场紧迫感，但未说明具体行动内容或对象，也未交代为何此时下达命令。原文未解释“Go ahead”在此语境中的确切含义，是通用指令还是特定战术术语？",
+ "anchor": "“Go ahead,” cried Commander Farragut.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 120,
+  "total_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

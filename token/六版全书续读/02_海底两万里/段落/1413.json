@@ -1,0 +1,68 @@
+{
+ "id": 1413,
+ "text": "“Detestable, M. Aronnax. The Greek and Latin historians do not speak favorably of it, and Strabo says it is very dangerous during the Etesian winds, and in the rainy season. The Arabian Edrisi portrays it under the name of the Gulf of Colzoum, and relates that vessels perished there in great numbers on the sand-banks, and that no one would risk sailing in the night. It is, he pretends, a sea subject to fearful hurricanes, strewn with inhospitable islands, and ‘which offers nothing good either on its surface or in its depths.’ Such, too, is the opinion of Arrian, Agatharcides, and Artemidorus.”",
+ "chapter": "第 27 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c27_r1.html",
+   "36",
+   600
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "strabo",
+  "edrisi",
+  "pretends",
+  "inhospitable"
+ ],
+ "spans": [
+  [
+   0,
+   15
+  ],
+  [
+   15,
+   24
+  ],
+  [
+   24,
+   173
+  ],
+  [
+   173,
+   368
+  ],
+  [
+   368,
+   600
+  ]
+ ],
+ "center": [
+  24,
+  173
+ ],
+ "quote": " The Greek and Latin historians do not speak favorably of it, and Strabo says it is very dangerous during the Etesian winds, and in the rainy season.",
+ "contrast": " Aronnax.",
+ "previous": 0.5885369777679443,
+ "link": 878,
+ "similarity": 0.6346,
+ "note": "邻段对照。跨章 878，共词 detestable。",
+ "ask": "结合「strabo」，动机来自自述还是旁观推断？",
+ "interpretation": "希腊与拉丁史学家对这片海域评价负面，斯特拉波明确指出其在季风与雨季时极为危险。此描述与其他史料如伊德里西和阿利安的记载形成互证，皆强调其风暴频发、暗礁密布、航行风险高。但原文未说明为何这些史家未实地考察，亦未解释为何不同文明对同一海域的危险性描述高度一致，这背后是否存在共同的航海经验或文化认知？",
+ "anchor": "The Greek and Latin historians do not speak favorably of it, and Strab",
+ "offset": 25,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 265,
+  "total_tokens": 367,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

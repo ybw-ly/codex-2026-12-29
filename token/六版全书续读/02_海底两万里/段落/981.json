@@ -1,0 +1,60 @@
+{
+ "id": 981,
+ "text": "“No, my boy; you have made an excellent stroke. Take one of these living birds, and carry it in your hand.”",
+ "chapter": "第 20 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c20_r1.html",
+   "64",
+   107
+  ]
+ ],
+ "heading": false,
+ "role": "人物行动",
+ "alternative": "转折后果",
+ "terms": [
+  "stroke",
+  "carry",
+  "living",
+  "excellent"
+ ],
+ "spans": [
+  [
+   0,
+   47
+  ],
+  [
+   47,
+   107
+  ]
+ ],
+ "center": [
+  47,
+  107
+ ],
+ "quote": " Take one of these living birds, and carry it in your hand.”",
+ "contrast": "“No, my boy; you have made an excellent stroke.",
+ "previous": 0.5043553709983826,
+ "link": 239,
+ "similarity": 0.6639,
+ "note": "邻段对照。跨章 239，向量相近，未命中共词。",
+ "ask": "结合「stroke」，行动改变了谁的处境？",
+ "interpretation": "这句话指示某人取一只活鸟并持于掌中，暗示该行为具有仪式性或象征性，可能用于测试、展示或某种实验。活鸟的“活着”状态与“携带在手”形成张力，强调即时性与脆弱性。此动作与前文“excellent stroke”呼应，暗示其有特定目的或价值。但原文未说明为何要“携带活鸟”，也未解释其后续影响或观察者反应，这一动机仍存疑。",
+ "anchor": "Take one of these living birds, and carry it in your hand.”",
+ "offset": 48,
+ "usage": {
+  "completion_tokens": 106,
+  "prompt_tokens": 140,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "活着",
+  "携带在手",
+  "携带活鸟"
+ ]
+}

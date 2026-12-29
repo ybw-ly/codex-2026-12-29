@@ -1,0 +1,70 @@
+{
+ "id": 263,
+ "text": "This was a dire blow to poor Elizabeth, who had relied with firmness upon Justine’s innocence. “Alas!” said she, “how shall I ever again believe in human goodness? Justine, whom I loved and esteemed as my sister, how could she put on those smiles of innocence only to betray? her mild eyes seemed incapable of any severity or guile, and yet she has committed a murder.”",
+ "chapter": "第 8 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c08_r1.html",
+   "17",
+   369
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "心理动机",
+ "terms": [
+  "innocence",
+  "esteemed",
+  "betray",
+  "relied"
+ ],
+ "spans": [
+  [
+   0,
+   94
+  ],
+  [
+   94,
+   102
+  ],
+  [
+   102,
+   163
+  ],
+  [
+   163,
+   275
+  ],
+  [
+   275,
+   369
+  ]
+ ],
+ "center": [
+  0,
+  94
+ ],
+ "quote": "This was a dire blow to poor Elizabeth, who had relied with firmness upon Justine’s innocence.",
+ "contrast": " her mild eyes seemed incapable of any severity or guile, and yet she has committed a murder.”",
+ "previous": 0.6215776205062866,
+ "link": 243,
+ "similarity": 0.8149,
+ "note": "邻段对照，线索「yet」。跨章 243，共词 innocence, justine, alas, poor。",
+ "ask": "结合「innocence」，转变之前的必要条件是什么？",
+ "interpretation": "这段文字描述了伊丽莎白因刚被证实的“简·莫尔”（Justine）的罪行而遭受的心理重创。她曾坚定地相信简的清白，这种信念被彻底击碎。短语“This was a dire blow to poor Elizabeth”明确指出她遭受的打击之严重，而“who had relied with firmness upon Justine’s innocence”则说明她信念的根基——即对简的信赖——被现实摧毁。未解决的问题是：为何伊丽莎白如此坚定地相信简，而这种信念在她得知真相后是否曾被其他因素动摇？",
+ "anchor": "This was a dire blow to poor Elizabeth, who had relied with firmness u",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 132,
+  "prompt_tokens": 200,
+  "total_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "简·莫尔"
+ ]
+}

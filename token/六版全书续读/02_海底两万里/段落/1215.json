@@ -1,0 +1,63 @@
+{
+ "id": 1215,
+ "text": "“Yes, forgotten by all else, but not by us. We dug the grave, and the polypi undertake to seal our dead for eternity.” And burying his face quickly in his hands, he tried in vain to suppress a sob. Then he added: “Our peaceful cemetery is there, some hundred feet below the surface of the waves.”",
+ "chapter": "第 23 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c23_r1.html",
+   "63",
+   296
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "burying",
+  "undertake",
+  "seal",
+  "vain"
+ ],
+ "spans": [
+  [
+   0,
+   43
+  ],
+  [
+   43,
+   197
+  ],
+  [
+   197,
+   296
+  ]
+ ],
+ "center": [
+  43,
+  197
+ ],
+ "quote": " We dug the grave, and the polypi undertake to seal our dead for eternity.” And burying his face quickly in his hands, he tried in vain to suppress a sob.",
+ "contrast": "“Yes, forgotten by all else, but not by us.",
+ "previous": 0.5957111120223999,
+ "link": 1220,
+ "similarity": 0.6693,
+ "note": "邻段对照，线索「but」。跨章 1220，共词 cemetery, grave, added。",
+ "ask": "结合「burying」，动机来自自述还是旁观推断？",
+ "interpretation": "“我们掘了坟墓，多孔虫将为我们封存亡者于永恒。”此句明示人类主动挖掘坟穴，而多孔虫（polypi）承担封存职责，暗示自然生物参与仪式性埋葬。前后文显示坟墓位于水下百尺，且埋葬者情绪悲恸，说明行为具仪式性与终结性。未解决的问题：多孔虫如何“封存”？其行为是否受控或自发？原文未说明其机制或意图。",
+ "anchor": "We dug the grave, and the polypi undertake to seal our dead for eterni",
+ "offset": 44,
+ "usage": {
+  "completion_tokens": 109,
+  "prompt_tokens": 187,
+  "total_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "我们掘了坟墓，多孔虫将为我们封存亡者于永恒。",
+  "封存"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": 1481,
+ "text": "“Thank you, sir,” said Ned Land, his eyes flaming.",
+ "chapter": "第 28 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c28_r1.html",
+   "19",
+   50
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "人物行动",
+ "terms": [
+  "thank",
+  "flaming",
+  "eyes",
+  "land"
+ ],
+ "spans": [
+  [
+   0,
+   50
+  ]
+ ],
+ "center": [
+  0,
+  50
+ ],
+ "quote": "“Thank you, sir,” said Ned Land, his eyes flaming.",
+ "contrast": "",
+ "previous": 0.2737196683883667,
+ "link": 1581,
+ "similarity": 0.8149,
+ "note": "与上段关联较弱。跨章 1581，共词 land。",
+ "ask": "结合「thank」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是尼德·兰对某人表达感谢，但“eyes flaming”暗示他情绪激烈，感谢中夹杂着愤怒或不满。此描写通过外貌细节强化人物性格，暗示其表面礼貌下隐藏强烈情绪。原文未解释他为何感谢，也未说明“sir”指谁，导致动机不明。此句明示动作与神态，但未明示原因或对象，留下情绪与语境的悬而未决。",
+ "anchor": "“Thank you, sir,” said Ned Land, his eyes flaming.",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 128,
+  "total_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

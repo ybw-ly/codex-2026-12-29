@@ -1,0 +1,54 @@
+{
+ "id": 34,
+ "text": "After inquiries made in England, France, Russia, Prussia, Spain, Italy, and America, even in Turkey, the hypothesis of a submarine monitor was definitely rejected.",
+ "chapter": "第 2 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c02_r1.html",
+   "10",
+   163
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "对话交锋",
+ "terms": [
+  "turkey",
+  "monitor",
+  "prussia",
+  "definitely"
+ ],
+ "spans": [
+  [
+   0,
+   163
+  ]
+ ],
+ "center": [
+  0,
+  163
+ ],
+ "quote": "After inquiries made in England, France, Russia, Prussia, Spain, Italy, and America, even in Turkey, the hypothesis of a submarine monitor was definitely rejected.",
+ "contrast": "",
+ "previous": 0.5933781862258911,
+ "link": 423,
+ "similarity": 0.5996,
+ "note": "邻段对照。跨章 423，共词 america, submarine。",
+ "ask": "结合「turkey」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语表明，为验证“水下监控器”假说，调查已覆盖多个主要国家，包括英法俄普西意等，显示其评估范围广泛且具权威性。这些国家的调查结果共同否定了该假说，暗示其缺乏可行性或证据支持。但原文未说明调查具体如何执行，亦未解释为何这些国家的结论具决定性，仍存疑其调查方法是否全面或中立。",
+ "anchor": "After inquiries made in England, France, Russia, Prussia, Spain, Italy",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 96,
+  "prompt_tokens": 150,
+  "total_tokens": 246,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "水下监控器"
+ ]
+}

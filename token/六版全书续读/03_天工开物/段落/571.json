@@ -1,0 +1,52 @@
+{
+ "id": 571,
+ "text": "附：瑪瑙水晶琉璃",
+ "chapter": "玉",
+ "source": [
+  [
+   "OEBPS/6272271799654352539_25273-0-3.txt.html",
+   "id00571",
+   8
+  ]
+ ],
+ "heading": false,
+ "role": "材料结构",
+ "alternative": "限制条件",
+ "terms": [
+  "水晶",
+  "瑪瑙",
+  "琉璃",
+  "瑙水"
+ ],
+ "spans": [
+  [
+   0,
+   8
+  ]
+ ],
+ "center": [
+  0,
+  8
+ ],
+ "quote": "附：瑪瑙水晶琉璃",
+ "contrast": "",
+ "previous": 0.49465692043304443,
+ "link": 248,
+ "similarity": 0.5297,
+ "note": "邻段对照。跨章 248，共词 琉璃。",
+ "ask": "结合「水晶」，材料改变会影响哪一部分？",
+ "interpretation": "该短语为附录标题，明示其后内容属补充材料，列举“瑪瑙”“水晶”“琉璃”三类材质，暗示后续将讨论相关器物或工艺。三者皆为传统装饰或器皿用料，但原文未说明其用途或分类依据，亦未解释为何并列。问题在于：为何此三者被并置，是否因材质特性、文化象征或工艺关联？原文未提供判断标准。",
+ "anchor": "附：瑪瑙水晶琉璃",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 100,
+  "prompt_tokens": 113,
+  "total_tokens": 213,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": []
+}

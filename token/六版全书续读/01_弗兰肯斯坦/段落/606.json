@@ -1,0 +1,65 @@
+{
+ "id": 606,
+ "text": "As the images that floated before me became more distinct, I grew feverish; a darkness pressed around me: no one was near me who soothed me with the gentle voice of love; no dear hand supported me. The physician came and prescribed medicines, and the old woman prepared them for me; but utter carelessness was visible in the first, and the expression of brutality was strongly marked in the visage of the second. Who could be interested in the fate of a murderer, but the hangman who would gain his fee?",
+ "chapter": "第 21 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c21_r1.html",
+   "20",
+   503
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "场景观察",
+ "terms": [
+  "floated",
+  "physician",
+  "brutality",
+  "visage"
+ ],
+ "spans": [
+  [
+   0,
+   197
+  ],
+  [
+   197,
+   412
+  ],
+  [
+   412,
+   503
+  ]
+ ],
+ "center": [
+  412,
+  503
+ ],
+ "quote": " Who could be interested in the fate of a murderer, but the hangman who would gain his fee?",
+ "contrast": " The physician came and prescribed medicines, and the old woman prepared them for me; but utter carelessness was visible in the first, and the expression of brutality was strongly marked in the visage of the second.",
+ "previous": 0.6368178725242615,
+ "link": 149,
+ "similarity": 0.728,
+ "note": "邻段对照，线索「but」。跨章 149，共词 hand, became。",
+ "ask": "结合「floated」，动机来自自述还是旁观推断？",
+ "interpretation": "该短语以反问句式强调：除行刑者外，无人关心凶手命运。前文描述作者病中孤立无援，医者冷漠、老妇粗暴，暗示社会对“罪人”的漠视。短语将“hangman”作为唯一“利益相关者”，凸显其职业性冷漠，而非道德关怀。原文未解释为何作者自认“凶手”，亦未说明“行刑者”是否真有动机——此为未解之谜。",
+ "anchor": "Who could be interested in the fate of a murderer, but the hangman who",
+ "offset": 413,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 224,
+  "total_tokens": 329,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "罪人",
+  "利益相关者",
+  "凶手",
+  "行刑者"
+ ]
+}

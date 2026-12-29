@@ -1,0 +1,55 @@
+{
+ "id": 2063,
+ "text": "“Certainly,” he replied; “since the reservoirs are not empty; and, when empty, the Nautilus must rise to the surface of the sea.”",
+ "chapter": "第 38 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c38_r1.html",
+   "33",
+   129
+  ]
+ ],
+ "heading": false,
+ "role": "心理动机",
+ "alternative": "转折后果",
+ "terms": [
+  "empty",
+  "rise",
+  "since",
+  "reservoirs"
+ ],
+ "spans": [
+  [
+   0,
+   129
+  ]
+ ],
+ "center": [
+  0,
+  129
+ ],
+ "quote": "“Certainly,” he replied; “since the reservoirs are not empty; and, when empty, the Nautilus must rise to the surface of the sea.”",
+ "contrast": "",
+ "previous": 0.4304262399673462,
+ "link": 570,
+ "similarity": 0.7827,
+ "note": "邻段对照。跨章 570，共词 reservoirs, surface, nautilus。",
+ "ask": "结合「empty」，动机来自自述还是旁观推断？",
+ "interpretation": "他肯定地回应，指出因储水舱未空，潜艇无需浮起。此回应建立在“储水舱状态”与“潜艇浮力”的直接因果关系上，即水舱排水时潜艇才会上浮。但原文未说明若储水舱部分排空或压力变化是否仍适用此规则，也未解释“空”与“浮”的临界点如何界定，属于未解决的技术细节。",
+ "anchor": "“Certainly,” he replied; “since the reservoirs are not empty; and, whe",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 92,
+  "prompt_tokens": 150,
+  "total_tokens": 242,
+  "prompt_tokens_details": {
+   "cached_tokens": 92
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "储水舱状态",
+  "潜艇浮力"
+ ]
+}

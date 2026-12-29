@@ -1,0 +1,59 @@
+{
+ "id": 159,
+ "text": "“You have guessed right; I have lately been so deeply engaged in one occupation that I have not allowed myself sufficient rest, as you see: but I hope, I sincerely hope, that all these employments are now at an end, and that I am at length free.”",
+ "chapter": "第 5 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c05_r1.html",
+   "15",
+   246
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "对话交锋",
+ "terms": [
+  "guessed",
+  "lately",
+  "employments",
+  "hope"
+ ],
+ "spans": [
+  [
+   0,
+   245
+  ],
+  [
+   245,
+   246
+  ]
+ ],
+ "center": [
+  0,
+  245
+ ],
+ "quote": "“You have guessed right; I have lately been so deeply engaged in one occupation that I have not allowed myself sufficient rest, as you see: but I hope, I sincerely hope, that all these employments are now at an end, and that I am at length free.",
+ "contrast": "”",
+ "previous": 0.5827541947364807,
+ "link": 771,
+ "similarity": 0.7333,
+ "note": "邻段对照，线索「but」。跨章 771，向量相近，未命中共词。",
+ "ask": "结合「guessed」，转变之前的必要条件是什么？",
+ "interpretation": "说话者承认对方猜测正确，表明自己近期因某项事务过度投入，导致休息不足。此短语强调“你猜对了”，暗示此前对话中对方已提出合理推断，而说话者现在主动承认，以示坦诚。其“deeply engaged”与“not allowed sufficient rest”形成因果，说明工作强度直接导致身体状态。未解决的问题：说话者所指“one occupation”具体为何？是否涉及危险或隐秘事务？",
+ "anchor": "“You have guessed right; I have lately been so deeply engaged in one o",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 170,
+  "total_tokens": 272,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "你猜对了",
+  "not allowed sufficient rest"
+ ]
+}

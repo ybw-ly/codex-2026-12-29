@@ -1,0 +1,58 @@
+{
+ "id": 2215,
+ "text": "“Have we struck anything?” I asked.",
+ "chapter": "第 41 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411433366_oeb_c41_r1.html",
+   "46",
+   35
+  ]
+ ],
+ "heading": false,
+ "role": "对话交锋",
+ "alternative": "转折后果",
+ "terms": [
+  "anything",
+  "struck",
+  "asked"
+ ],
+ "spans": [
+  [
+   0,
+   26
+  ],
+  [
+   26,
+   35
+  ]
+ ],
+ "center": [
+  0,
+  26
+ ],
+ "quote": "“Have we struck anything?”",
+ "contrast": " I asked.",
+ "previous": 0.49502813816070557,
+ "link": 2062,
+ "similarity": 0.8222,
+ "note": "邻段对照。跨章 2062，共词 asked。",
+ "ask": "结合「anything」，答复改变了先前哪项要求？",
+ "interpretation": "这句话是说话者在勘探或挖掘过程中主动询问是否发现有价值资源，如矿藏或文物。其语气带试探与期待，暗示此前未获明确成果。短语“struck anything”中的“struck”指“击中”或“发现”，常用于矿业语境，与“anything”构成模糊但实用的疑问结构，强调结果的不确定性。未解决的问题：说话者为何在此刻提问？是否因前序动作无果而焦虑？",
+ "anchor": "“Have we struck anything?”",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 102,
+  "prompt_tokens": 115,
+  "total_tokens": 217,
+  "prompt_tokens_details": {
+   "cached_tokens": 93
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "击中",
+  "发现"
+ ]
+}

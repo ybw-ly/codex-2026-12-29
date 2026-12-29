@@ -1,0 +1,66 @@
+{
+ "id": 511,
+ "text": "To England, therefore, I was bound, and it was understood that my union with Elizabeth should take place immediately on my return. My father’s age rendered him extremely averse to delay. For myself, there was one reward I promised myself from my detested toils—one consolation for my unparalleled sufferings; it was the prospect of that day when, enfranchised from my miserable slavery, I might claim Elizabeth, and forget the past in my union with her.",
+ "chapter": "第 18 章",
+ "source": [
+  [
+   "OEBPS/bano_9781411432222_oeb_c18_r1.html",
+   "13",
+   453
+  ]
+ ],
+ "heading": false,
+ "role": "转折后果",
+ "alternative": "人物行动",
+ "terms": [
+  "union",
+  "extremely",
+  "reward",
+  "slavery"
+ ],
+ "spans": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   186
+  ],
+  [
+   186,
+   431
+  ],
+  [
+   431,
+   453
+  ]
+ ],
+ "center": [
+  0,
+  130
+ ],
+ "quote": "To England, therefore, I was bound, and it was understood that my union with Elizabeth should take place immediately on my return.",
+ "contrast": " For myself, there was one reward I promised myself from my detested toils—one consolation for my unparalleled sufferings; it was the prospect of that day when, enfranchised from my miserable slavery, I might claim Elizabeth, and forget the past",
+ "previous": 0.6728957891464233,
+ "link": 656,
+ "similarity": 0.7732,
+ "note": "延续上段，线索「therefore」。跨章 656，共词 union, immediately, elizabeth, therefore。",
+ "ask": "结合「union」，转变之前的必要条件是什么？",
+ "interpretation": "作者因家庭压力与个人期待，不得不返回英格兰，且其与伊丽莎白的婚约已成共识。父亲年迈不愿拖延，作者则视此归国为摆脱奴役、迎娶伊丽莎白的唯一慰藉。此短语明确点出作者行动的必然性与婚约的既定性，但未说明为何伊丽莎白未随行或婚约未遭反对，亦未解释作者“奴隶”身份如何被社会接受。",
+ "anchor": "To England, therefore, I was bound, and it was understood that my unio",
+ "offset": 0,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 212,
+  "total_tokens": 317,
+  "prompt_tokens_details": {
+   "cached_tokens": 91
+  }
+ },
+ "method": "先定位原文再独立生成",
+ "model": "Qwen3-VL 8B Instruct GGUF",
+ "unchecked": [
+  "奴隶"
+ ]
+}
